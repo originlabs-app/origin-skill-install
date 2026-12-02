@@ -1313,7 +1313,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public F13819 <https://www.service-public.gouv.fr/particuliers/vosdroits/F13819>, relevée le 18/11/2026
 - Service-Public F31209, Abandon de poste par un salarié dans le secteur privé, vérifié le 06/08/2026 <https://www.service-public.gouv.fr/particuliers/vosdroits/F31209>, relevée le 19/11/2026
 - Service-Public F31225 <https://www.service-public.gouv.fr/particuliers/vosdroits/F31225>, relevée le 10/10/2026
-- Service-Public F987, Indemnité de licenciement du salarié en CDI <https://www.service-public.gouv.fr/particuliers/vosdroits/F987>, relevée le 19/11/2026
+- Service-Public F987, Indemnité de licenciement du salarié en CDI <https://www.service-public.gouv.fr/particuliers/vosdroits/F987>, relevée le 02/12/2026
 
 ## Savoir quels produits ou clients me rapportent vraiment (`marge-par-produit-fr`)
 
@@ -2222,6 +2222,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - BOFiP, BOI-TVA-DECLA-10-10-20 (redevable de la taxe : livraisons de biens et prestations de services, détermination du redevable, version du 21/04/2021) <https://bofip.impots.gouv.fr/bofip/3218-PGP.html/identifiant=BOI-TVA-DECLA-10-10-20-20210421>, relevée le 29/11/2026
 - BOFiP, BOI-TVA-DECLA-10-10-20, § 531 à 538 (travaux de construction par un sous-traitant, version du 21/04/2021) <https://bofip.impots.gouv.fr/bofip/3218-PGP.html/identifiant=BOI-TVA-DECLA-10-10-20-20210421>, relevée le 18/11/2026
 - BOFiP, BOI-TVA-DECLA-40-10-20 (franchise en base, conséquences, 01/07/2026) : pas de déclaration de TVA sauf acquisitions intracommunautaires taxables et importations de biens, pas de TVA déductible <https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701>, relevée le 19/11/2026
+- BOFiP, BOI-TVA-DED-10-30 (naissance du droit à déduction, version du 18/01/2023), § 1 et 10 <https://bofip.impots.gouv.fr/bofip/1505-PGP.html>, relevée le 02/12/2026
 - BOFiP, BOI-TVA-LIQ-30-20-90-40 (taux réduits des travaux, version du 09/09/2026), § 20 <https://bofip.impots.gouv.fr/bofip/1742-PGP.html/identifiant=BOI-TVA-LIQ-30-20-90-40-20260909>, relevée le 29/11/2026
 - BOFiP, Inversement du redevable de la taxe : travaux de construction (article 283, 2 nonies du CGI, actualité de 2014) <https://bofip.impots.gouv.fr/bofip/9100-PGP.html/identifiant=ACTU-2014-00020>, relevée le 29/11/2026
 - Code général des impôts, article 271 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053545646>, relevée le 19/11/2026
@@ -2275,7 +2276,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - BOFiP, BAREME - TVA - Seuils de chiffres d'affaires relatifs au régime simplifié de déclaration (BOI-BAREME-000036, version du 01/07/2026) <https://bofip.impots.gouv.fr/bofip/9368-PGP.html/identifiant=BOI-BAREME-000036-20260701>, relevée le 19/11/2026
 - BOFiP, BOI-BAREME-000036, version du 24/05/2023 (seuils de la franchise 2023-2025) <https://bofip.impots.gouv.fr/bofip/9368-PGP.html/identifiant=BOI-BAREME-000036-20230524>, relevée le 29/11/2026
 - BOFiP, BOI-RES-TVA-000198, version du 01/07/2026 (commentaires retirés) <https://bofip.impots.gouv.fr/bofip/14620-PGP.html/identifiant=BOI-RES-TVA-000198-20260701>, relevée le 29/11/2026
-- BOFiP, BOI-TVA-DECLA-40-10-10, Franchise en base de droit commun, champ d'application et limites à considérer (version du 01/07/2026) <https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701>, relevée le 19/11/2026
+- BOFiP, BOI-TVA-DECLA-40-10-10, Franchise en base de droit commun, champ d'application et limites à considérer (version du 01/07/2026) <https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701>, relevée le 02/12/2026
 - BOFiP, BOI-TVA-DECLA-40-10-20, Franchise en base de droit commun, conséquences de la franchise (version du 01/07/2026) <https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701>, relevée le 29/11/2026
 - Code des impositions sur les biens et services, art. L233-3 (version du 01/01/2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054524584>, relevée le 29/11/2026
 - Code des impositions sur les biens et services, art. L233-9 (version du 01/01/2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054524566>, relevée le 29/11/2026
@@ -2306,6 +2307,7 @@ Aucune source datée n'est rattachée à cette compétence.
 
 ## Vendre ou transmettre son entreprise (`vendre-transmettre-entreprise-fr`)
 
+- BOFiP, BOI-ENR-DG-50-10-20 (enregistrement, paiement des droits, redevable de l'impôt), version du 27/02/2014, § 10 et 210 à 230 <https://bofip.impots.gouv.fr/bofip/2375-PGP.html/identifiant=BOI-ENR-DG-50-10-20-20140227>, relevée le 02/12/2026
 - Code civil, art. 1593 (frais d'actes à la charge de l'acheteur) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006441351>, relevée le 29/11/2026
 - Code de commerce, art. D23-10-2 (modalités d'information), en vigueur depuis le 01/01/2016 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031794676>, relevée le 29/11/2026
 - Code de commerce, art. L. 23-10-1 (information des salariés au plus tard un mois avant la vente de plus de 50 % des titres, société sans obligation de comité social et économique de cinquante salariés ou plus ; version en vigueur depuis le 28/05/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140991>, relevée le 18/11/2026
@@ -2336,6 +2338,6 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code général des impôts, art. 787 B (pacte Dutreil : exonération de 75 % de la valeur des titres transmis, engagement collectif de deux ans, engagement individuel de six ans, fonction de direction) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542700>, relevée le 18/11/2026
 - Code général des impôts, art. 790 (réduction de 50 % des droits sur les donations en pleine propriété de titres remplissant les conditions de l'article 787 B, donateur de moins de soixante-dix ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024430025>, relevée le 18/11/2026
 - Code général des impôts, art. 790 B (abattement de 31 865 euros sur les donations aux petits-enfants) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026292596>, relevée le 18/11/2026
-- Service-Public Entreprendre, A18893, Vente de fonds de commerce : la procédure de la loi Hamon évolue (publié le 23/07/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18893>, relevée le 29/11/2026
-- Service-Public, F31130, contribution sur les hauts revenus (vérifié le 15/04/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31130>, relevée le 29/11/2026
+- Service-Public Entreprendre, A18893, Vente de fonds de commerce : la procédure de la loi Hamon évolue (publié le 23/07/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18893>, relevée le 02/12/2026
+- Service-Public, F31130, contribution sur les hauts revenus (vérifié le 15/04/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31130>, relevée le 02/12/2026
 - impots.gouv.fr, Dirigeant de PME partant à la retraite, comment sera imposée la plus-value (modifié le 03/09/2026) <https://www.impots.gouv.fr/particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value-que-je>, relevée le 29/11/2026

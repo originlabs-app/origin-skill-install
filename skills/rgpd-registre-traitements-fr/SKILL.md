@@ -21,6 +21,14 @@ license: CC-BY-4.0
    (b) finalité, (c) personnes et données, (d) destinataires (comptable, prestataires),
    (e) transferts hors Union le cas échéant, (f) durée, (g) mesures de sécurité, (f) et (g)
    « dans la mesure du possible » (texte relevé le 20/09/2026).
+   Quand la personne demande combien de fiches : numéroter les fiches, annoncer le total en
+   première phrase et vérifier avant d'envoyer qu'il est égal à la liste, partout dans la
+   réponse. Dire d'où vient le nombre : chaque activité citée par la personne est soit une
+   fiche, soit regroupée avec une autre de même finalité (le dire : formulaire de contact et
+   prise de rendez-vous = une fiche si la finalité est la même, deux sinon), soit facultative
+   (traitement occasionnel et sans risque, que la CNIL recommande d'inscrire en cas de doute),
+   et compter à part obligatoires et facultatives. Exemple : 8 activités citées, dont 1 envoi
+   unique = 7 fiches obligatoires + 1 facultative, et non « 8 fiches » sans explication.
 3. **Traduire le résultat de l'outil** en phrases de dirigeant ; ne pas raconter la
    vérification ni recopier ses codes.
 4. **Une question finale seulement si un fait change la réponse** (rôle de l'entreprise,

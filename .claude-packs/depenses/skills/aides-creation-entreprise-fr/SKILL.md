@@ -278,6 +278,11 @@ dans [Exemples calculés](references/exemples-calcules.md), les règles datées 
 5. **La réponse d'abord.** Le chiffre ou la conclusion ouvre la réponse ; les réserves viennent après, en une ou deux phrases.
    Pas d'introduction qui annonce qu'on ne peut pas répondre.
 
+Avant d'envoyer, refaire chaque calcul et vérifier que les montants de la réponse sont cohérents entre eux : pour
+l'ARCE, le total annoncé, chaque versement et le tableau sont tous **après** la retenue de 3 % (60 % de 20 000 € de
+droits font 12 000 € de capital, 11 640 € estimés après retenue, soit deux versements de 5 820 € et non de 6 000 €) ;
+quand l'outil de calcul est disponible, reprendre ses montants plutôt que de calculer à la main.
+
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la
 personne veut agir, pas des obligations. Ne jamais dire à la personne quel choix faire entre ARCE et maintien : montrer
 les chiffres et les critères.

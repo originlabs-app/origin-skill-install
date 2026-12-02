@@ -140,7 +140,10 @@ balayage de 0 à 100 % de salaire les rend visibles.
    donne pas « plus de dividendes » d'autant, car l'impôt sur les sociétés monte. Au taux réduit et au-dessus de
    42 500 €, l'impôt sur les sociétés vaut 6 375 € + 25 % × (bénéfice − 42 500 €). Bouclage de chaque scénario avant de
    l'écrire : coût du salaire + impôt sur les sociétés + dotation à la réserve + dividendes = enveloppe. Un scénario qui
-   ne boucle pas ne s'écrit pas.
+   ne boucle pas ne s'écrit pas. Mini-exemple (taux réduit, capital de 1 000 €, donc 100 € de réserve légale) : enveloppe
+   60 000 €, coût du salaire 12 000 € ; bénéfice 48 000 € ; impôt sur les sociétés 6 375 + 25 % × 5 500 = 7 750 € ;
+   dividendes 48 000 − 7 750 − 100 = 40 150 € ; bouclage 12 000 + 7 750 + 100 + 40 150 = 60 000 €. Sans salaire :
+   impôt 10 750 €, dividendes 49 150 € ; les 12 000 € de salaire ôtent donc 9 000 € de dividendes, pas 12 000 €.
 5. Cotisations : aucune pour un président de SAS ou de SASU ; pour le gérant majoritaire, seule la fraction qui dépasse
    10 % de la base ci-dessus. L'assiette des cotisations du travailleur indépendant (rémunération et fraction de dividendes
    au-delà du seuil) subit un abattement de 26 % (Code de la sécurité sociale, art. L136-3, III, borné par un plancher et un
@@ -316,6 +319,9 @@ questions à peser sont dans [Cas types et arbitrages](references/cas-types-et-a
 6. **Les données de la personne priment** sur les taux de la fiche ; **vérifier chaque chiffre avant de l'écrire** (chaîne de
    soustractions, sens de la conclusion, seuil de retraite) et dire le niveau de preuve de chaque affirmation (lu sur une
    page officielle à telle date, ou non relevé).
+   Avant d'envoyer, refaire chaque opération de la réponse (chaque ligne de tableau comprise) et vérifier que les chiffres
+   sont cohérents entre eux et avec la phrase écrite à côté ; quand l'outil `remuneration_dirigeant_comparer` est
+   disponible, reprendre ses montants plutôt que de calculer à la main.
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la
 personne veut agir, pas des obligations.

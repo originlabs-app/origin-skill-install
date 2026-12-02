@@ -119,6 +119,8 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 3. **Prévenir** quand une règle vient de changer (champ `prudence`) : Smic au 1er décembre 2026 (voir plus haut), aide à l'embauche (1er novembre 2025 pour l'aide unique, 8 mars 2026 pour les autres cas), gratification minimale de stage et calcul du plafond horaire à compter du 1er janvier 2027.
 4. **Rien de mémoire** : une règle, un taux ou un calendrier absent de la fiche et de l'outil se renvoie à sa source (voir « Avant de répondre »).
 
+Avant de répondre, **refaire chaque calcul** (reprendre les chiffres de l'outil quand il est branché) et relire la réponse : chaque date, durée et montant doit être cohérent avec les autres et avec la date du jour (règle 6 de l'ordre des règles). Une durée écrite tient dans la période calculée : un stage du 28 septembre au 18 décembre dure moins de trois mois, on n'y écrit jamais « les sept premiers mois ».
+
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**

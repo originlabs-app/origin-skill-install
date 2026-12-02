@@ -86,7 +86,7 @@ Une règle toute faite (« mon salaire divisé par tant », « le tarif d'un con
 - Frais annuels maximum avec ce tarif = tarif x jours x (1 − taux total) − net voulu.
 - Exemple (activité libérale à 25,8 %, 36 000 euros nets voulus, 3 000 euros de frais, 202 jours) : à 300 euros, le net est atteint dès 176 jours facturés, et tient jusqu'à 8 965,20 euros de frais par an.
 
-**Un contre-exemple se calcule avant de s'écrire.** N'affirmer « avec tels frais » ou « avec tant de jours, la règle ne suffit plus » qu'après avoir refait le calcul avec ces valeurs, et donner le résultat. Les frais et les jours déjà donnés sont ceux du premier calcul : ils ne peuvent pas en changer la conclusion. Sans calcul, donner seulement le point de bascule.
+**Un contre-exemple se calcule avant de s'écrire.** N'affirmer « avec tels frais » ou « avec tant de jours, la règle ne suffit plus » qu'après avoir refait le calcul avec ces valeurs, et donner le résultat. Les frais et les jours déjà donnés sont ceux du premier calcul : ils ne peuvent pas en changer la conclusion. Sans calcul, donner seulement le point de bascule. Dans l'exemple ci-dessus, écrire « avec 3 000 euros de frais, 300 euros ne suffisent pas » serait faux : 300 x 202 x 0,742 − 3 000 = 41 965,20 euros, soit 5 965,20 euros de plus que les 36 000 voulus ; la règle ne casse qu'au-delà de 8 965,20 euros de frais ou sous 176 jours.
 
 ## Pièges fréquents
 
@@ -114,6 +114,8 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, jamais une date de lecture (« consultée le ») (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) ni un nom de circulaire sans lien. N'écrire « j'ai lu » ou « vérifié » que pour une page réellement ouverte pendant la conversation ; sinon le lien vient de la fiche et se dit ainsi. Ce qui n'est pas relu en ligne le dit (« source à vérifier ; à reconfirmer avant d'agir »), et une réponse ne se contredit jamais sur ce qu'elle a consulté.
 2. **Ne jamais inventer** : un fait manquant donne une question et aucun chiffre ; dire l'hypothèse retenue (cinq jours par semaine, fériés non travaillés, activité non artisanale, TVA à 20 %) et ce qui n'est pas calculé (impôt sur le revenu, ACRE, régime réel, TVA à reverser, prix du marché).
 3. **Prévenir** quand une règle vient de changer (champ `prudence`) : taux de cotisations de l'activité libérale au 01/01/2026, plafonds de 2026, taux de l'ACRE pour les créations du 01/07/2026.
+
+Avant d'envoyer, refaire chaque calcul de la réponse et vérifier que ses chiffres et ses phrases sont cohérents entre eux (un net, un écart, un « au-dessus » ou « en dessous » doivent se retrouver par l'opération écrite) ; quand l'outil `tarif_prestation_calculer` est disponible, citer ses chiffres plutôt que de calculer à la main.
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
 

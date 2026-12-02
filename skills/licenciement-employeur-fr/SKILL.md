@@ -4,7 +4,7 @@ description: "Licencier un salarié en CDI (côté employeur). Méthode professi
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/07/2026 et le 19/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/07/2026 et le 02/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Licencier un salarié en CDI (côté employeur)
 
@@ -251,6 +251,12 @@ Un licenciement économique « de façade », un poste aussitôt recréé ou un 
 - **Calculer l'ancienneté du montant à la date de la lettre** au lieu de la fin du préavis, ou, à l'inverse,
   **apprécier le seuil de 8 mois à la fin du préavis** au lieu de la date d'envoi.
 - **Oublier une prime annuelle** dans la formule des 3 derniers mois, ou la compter en entier.
+- **Carrière à temps plein puis à temps partiel (ou l'inverse) : prendre l'ancien bulletin, ou le salaire
+  actuel sur toute la carrière.** La seule base est le salaire de référence **actuel**, converti à la durée
+  de travail de chaque période (L3123-5 ; Service-Public F987, vérifié le 20/11/2026). Mini-exemple : 4 ans à
+  temps plein puis 2 ans à 80 %, salaire de référence actuel 1 600 € à 80 %, soit 1 600 / 0,8 = 2 000 € à
+  temps plein : (2 000 × 1/4 × 4) + (1 600 × 1/4 × 2) = 2 000 + 800 = **2 800 €**. Faux : 1 600 € sur les
+  6 ans (2 400 €), ou le salaire de l'époque à temps plein à la place des 2 000 €.
 - **Avancer de mémoire** un palier de préavis conventionnel, un taux, un délai ou un arrêt.
 - **Licencier pour faute grave un salarié qui ne vient plus** sans avoir regardé la procédure d'abandon de
   poste (section suivante) ni vérifié qu'il n'est pas en arrêt ou protégé.
@@ -273,6 +279,11 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
    un palier conventionnel ou un arrêt que la fiche ne donne pas ne s'avance pas de mémoire : indiquer où le
    lire (article, page officielle, texte de la convention) ou le marquer « non vérifié ».
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
+
+Avant de répondre, **refaire chaque calcul** (durées, dates, montants) et vérifier que les chiffres de la
+réponse sont cohérents entre eux et avec ceux donnés par la personne (effectif, ancienneté, salaire) ; pour
+l'indemnité, le préavis et les délais, s'appuyer sur l'outil de chiffrage, sauf le calcul par période
+temps plein / temps partiel, qui se fait à la main.
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
 bonnes habitudes quand la personne veut agir, pas des obligations.

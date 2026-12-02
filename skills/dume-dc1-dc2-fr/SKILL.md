@@ -50,11 +50,13 @@ La candidature répond à trois questions de l'acheteur : **qui êtes-vous**, **
 concourir** (aucun motif d'exclusion), **en êtes-vous capable** (capacités économiques,
 financières, techniques et professionnelles demandées par le RC).
 
+**Règle du DUME, à donner entière, en une seule phrase** : l'acheteur doit toujours accepter un DUME et ne peut jamais le refuser (R2143-4 : « l'acheteur accepte »), et il peut en plus l'exiger dans le RC (service-public F32144, vérifiée le 01/04/2026). Ne jamais écrire seule l'une des deux moitiés : ni « le DUME n'est jamais obligatoire », ni « l'acheteur peut accepter le DUME », ni « si le RC accepte le DUME ».
+
 Deux supports possibles. Les formulaires du ministère de l'Économie (DAJ) : **DC1**,
 lettre de candidature avec la déclaration sur l'honneur, et **DC2**, déclaration du
 candidat pour les capacités (support de la déclaration et des renseignements de R2143-3). Ou le **DUME**,
 document unique de marché européen, que l'acheteur doit accepter à la place des deux (R2143-4) : le candidat choisit en principe entre les deux
-supports. Le DUME n'est jamais obligatoire en principe (service-public F32144) ; l'acheteur peut toutefois l'exiger
+supports. Aucun texte n'impose le DUME par principe (service-public F32144), mais l'acheteur peut l'exiger
 dans le RC (« l'acheteur exige parfois que la réponse soit transmise avec un DUME », F32144) et ne peut jamais le refuser (R2143-4) :
 lire le RC avant de dire lequel remplir. L'acheteur ne peut donc jamais imposer DC1 et DC2 contre un DUME. Le code ne nomme ni DC1 ni DC2 : ce sont des
 **modèles facultatifs**, pas la norme ; l'acheteur peut en proposer d'autres. Le RC dit ce qu'il veut. Le DUME

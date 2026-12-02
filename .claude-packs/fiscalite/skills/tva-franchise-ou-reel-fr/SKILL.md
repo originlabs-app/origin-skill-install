@@ -4,7 +4,7 @@ description: "Dois-je facturer la TVA, et à partir de quand ?. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 04/10/2026 et le 29/11/2026, sauf 10 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 04/10/2026 et le 02/12/2026, sauf 10 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Dois-je facturer la TVA, et à partir de quand ?
 
@@ -82,7 +82,8 @@ en franchise. Ces montants sont en vigueur depuis le 01/01/2025 (CGI art. 293 B)
 
 | Situation | Franchise | TVA à facturer |
 | --- | --- | --- |
-| Plafond de base dépassé l'an dernier | Terminée | Dès le 1er janvier de l'année |
+| Plafond de base dépassé l'an dernier, plafond majoré respecté l'an dernier | Terminée | Dès le 1er janvier de l'année |
+| Plafond majoré dépassé l'an dernier (ou une année d'avant) | Terminée depuis l'an dernier | Depuis la date du dépassement, l'an dernier, et non depuis le 1er janvier de cette année : les factures sans TVA émises entre ces deux dates sont aussi à régulariser ([BOFiP BOI-TVA-DECLA-40-10-10, § 130](https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701), version du 01/07/2026, lu le 02/12/2026) ; demander la date ou les factures datées |
 | Plafond de base dépassé cette année, plafond majoré respecté | Continue cette année | Dès le 1er janvier de l'année suivante |
 | Plafond majoré dépassé cette année | Terminée | Dès la date du dépassement : sont taxées les opérations dont le fait générateur intervient à compter de ce jour ; une prestation exécutée avant, même encaissée après, ne l'est pas ([BOFiP, § 160](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), lu le 29/11/2026) |
 

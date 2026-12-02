@@ -4,7 +4,7 @@ description: "Savoir quand et par qui la TVA est due. Méthode professionnelle f
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 27/09/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 27/09/2026 et le 02/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Savoir quand et par qui la TVA est due
 
@@ -54,6 +54,8 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 
 **La réponse courte.** Pour des **biens**, la TVA est due à la livraison, même si le client paie plus tard ; un acompte encaissé avant la livraison est dû à son encaissement. Pour des **services**, elle est due à l'encaissement du prix, sauf si l'entreprise
 a opté pour le paiement de la TVA d'après les débits : elle est alors due à la facture. Pour un **achat de biens dans l'Union**, elle est due le 15 du mois qui suit la livraison, ou à la facture si elle est plus tôt (article 269 du Code général des impôts, relu sur Légifrance le 18/11/2026 ; BOFiP BOI-TVA-BASE-20-50-10, relu le même jour ; BOFiP BOI-TVA-BASE-20-10 et BOI-TVA-BASE-20-20, lus le 29/11/2026). Exception : un service acheté à un prestataire étranger et autoliquidé est dû à la réalisation du service (voir plus bas).
+
+**Et pour le client : il déduit à la date où la TVA devient exigible chez son fournisseur, jamais « selon ses propres règles »** : pour un service, le client ne déduit donc qu'au paiement tant que le prestataire n'a pas opté pour les débits, et dès la facture si le prestataire a opté (sa facture le mentionne), si bien que l'option du prestataire avance aussi la déduction de ses clients ; pour des biens, à la livraison (CGI, art. 271, I, 2, relu le 19/11/2026 ; BOFiP BOI-TVA-DED-10-30, § 1 et 10, version du 18/01/2023, lu le 02/12/2026). À dire dès qu'on demande ce qu'un choix change pour les clients.
 
 **Ce que le calcul apporte que le texte seul ne donne pas.**
 

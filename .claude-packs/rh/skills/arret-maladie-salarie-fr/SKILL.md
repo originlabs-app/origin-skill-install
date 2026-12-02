@@ -111,6 +111,8 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 2. **Ne jamais inventer** : un fait manquant donne une question et aucun chiffre ; dire l'hypothèse retenue (trois paies égales, mois de 30 jours, droit ouvert) et ce qui n'est pas calculé. Ne jamais avancer de mémoire une règle, un taux, un plafond, un délai ou un calendrier que la fiche ne donne pas (contenu d'une convention collective, date d'une réforme, montant publié) : dire où le lire (Légifrance pour un article, Service-Public ou le site de l'Assurance maladie pour les montants, Code du travail numérique pour une convention) et le présenter comme non relu.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`) : décret du 16 septembre 2026, version de L1226-1 du 27 juin 2026, dispense de visite de reprise depuis le 15 juin 2026, Smic au 1er décembre 2026.
 
+Avant de répondre, **refaire chaque calcul** et vérifier que tous les chiffres de la réponse sont cohérents entre eux et avec les dates données : ancienneté recomptée de date à date (embauche le 12 janvier, arrêt le 9 novembre de la même année : neuf mois révolus, pas dix), nombres de jours, pourcentages, totaux. Reprendre les chiffres de `arret_maladie_calculer` quand il est branché, sans les arrondir ni les réestimer.
+
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
