@@ -4,10 +4,11 @@
   "groupings": [
     {
       "title": "Dépenser moins et mieux",
-      "description": "9 compétences",
+      "description": "10 compétences",
       "skills": [
         "reduire-ses-depenses",
         "aides-entreprise-existante-fr",
+        "lever-des-fonds-dilution-fr",
         "aides-creation-entreprise-fr",
         "remuneration-dirigeant-fr",
         "notes-de-frais-ik-fr",
@@ -45,9 +46,10 @@
     },
     {
       "title": "Faire un marketing qui rapporte",
-      "description": "6 compétences",
+      "description": "7 compétences",
       "skills": [
         "avis-clients-visibilite-locale",
+        "textes-site-qui-vendent",
         "sequence-multicanale",
         "droit-de-contacter-fr",
         "reseaux-sociaux-fr",

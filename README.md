@@ -4,7 +4,7 @@
 > **Avec la [compétence sur les devis](https://originskill.ai/skills/devis-conforme-fr?ref=github&utm_source=github&utm_medium=depot-public)**, votre assistant relève les mentions à vérifier sur ce devis de dépannage, dont le détail des travaux, le taux horaire, les frais de déplacement et la durée de validité.  
 > Puis, si vous ne l’avez pas dit, il vous demande « Le devis est pour un particulier ou pour un professionnel ? »
 
-OriginSkill rassemble 104 compétences pour les dirigeants de petites entreprises et les indépendants en France, sur des sujets comme la TVA, la paie, la facturation et les appels d’offres.
+OriginSkill rassemble 106 compétences pour les dirigeants de petites entreprises et les indépendants en France, sur des sujets comme la TVA, la paie, la facturation et les appels d’offres.
 
 ## Installer une compétence
 
@@ -65,16 +65,17 @@ Nous n’avons pas démontré que nous faisons mieux que Paperasse.
 
 Les règles datées s’étendent du 26/06/2026 au 02/12/2026.
 
-## Les 104 compétences, par besoin
+## Les 106 compétences, par besoin
 
-Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-9) (9) · [Trouver plus de clients](#trouver-plus-de-clients-10) (10) · [Soigner mon image de marque](#soigner-mon-image-de-marque-4) (4) · [Faire un marketing qui rapporte](#faire-un-marketing-qui-rapporte-6) (6) · [Vendre plus et mieux](#vendre-plus-et-mieux-16) (16) · [Gérer mes RH](#gérer-mes-rh-21) (21) · [Tenir ma comptabilité](#tenir-ma-comptabilité-12) (12) · [Maîtriser ma fiscalité](#maîtriser-ma-fiscalité-11) (11) · [Faire en interne](#faire-en-interne-15) (15)
+Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [Trouver plus de clients](#trouver-plus-de-clients-10) (10) · [Soigner mon image de marque](#soigner-mon-image-de-marque-4) (4) · [Faire un marketing qui rapporte](#faire-un-marketing-qui-rapporte-7) (7) · [Vendre plus et mieux](#vendre-plus-et-mieux-16) (16) · [Gérer mes RH](#gérer-mes-rh-21) (21) · [Tenir ma comptabilité](#tenir-ma-comptabilité-12) (12) · [Maîtriser ma fiscalité](#maîtriser-ma-fiscalité-11) (11) · [Faire en interne](#faire-en-interne-15) (15)
 
-### Dépenser moins et mieux (9)
+### Dépenser moins et mieux (10)
 
 | Je veux | Compétence | Page |
 |---|---|---|
 | Réduire ses dépenses | [`reduire-ses-depenses`](skills/reduire-ses-depenses/SKILL.md) | [voir](https://originskill.ai/skills/reduire-ses-depenses?ref=github&utm_source=github&utm_medium=depot-public) |
 | Aides pour une entreprise déjà créée | [`aides-entreprise-existante-fr`](skills/aides-entreprise-existante-fr/SKILL.md) | [voir](https://originskill.ai/skills/aides-entreprise-existante-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Lever des fonds sans trop me diluer | [`lever-des-fonds-dilution-fr`](skills/lever-des-fonds-dilution-fr/SKILL.md) | [voir](https://originskill.ai/skills/lever-des-fonds-dilution-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Toucher les aides à la création | [`aides-creation-entreprise-fr`](skills/aides-creation-entreprise-fr/SKILL.md) | [voir](https://originskill.ai/skills/aides-creation-entreprise-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Savoir combien me verser | [`remuneration-dirigeant-fr`](skills/remuneration-dirigeant-fr/SKILL.md) | [voir](https://originskill.ai/skills/remuneration-dirigeant-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Rembourser frais et kilomètres | [`notes-de-frais-ik-fr`](skills/notes-de-frais-ik-fr/SKILL.md) | [voir](https://originskill.ai/skills/notes-de-frais-ik-fr?ref=github&utm_source=github&utm_medium=depot-public) |
@@ -107,11 +108,12 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-9) (9) · [Tr
 | Positionner ma marque | [`plateforme-de-marque`](skills/plateforme-de-marque/SKILL.md) | [voir](https://originskill.ai/skills/plateforme-de-marque?ref=github&utm_source=github&utm_medium=depot-public) |
 | Protéger mon nom et mon logo | [`depot-marque-fr`](skills/depot-marque-fr/SKILL.md) | [voir](https://originskill.ai/skills/depot-marque-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Faire un marketing qui rapporte (6)
+### Faire un marketing qui rapporte (7)
 
 | Je veux | Compétence | Page |
 |---|---|---|
 | Avis clients et visibilité locale | [`avis-clients-visibilite-locale`](skills/avis-clients-visibilite-locale/SKILL.md) | [voir](https://originskill.ai/skills/avis-clients-visibilite-locale?ref=github&utm_source=github&utm_medium=depot-public) |
+| Écrire les textes de mon site qui font vendre | [`textes-site-qui-vendent`](skills/textes-site-qui-vendent/SKILL.md) | [voir](https://originskill.ai/skills/textes-site-qui-vendent?ref=github&utm_source=github&utm_medium=depot-public) |
 | Lancer une prospection en séquence | [`sequence-multicanale`](skills/sequence-multicanale/SKILL.md) | [voir](https://originskill.ai/skills/sequence-multicanale?ref=github&utm_source=github&utm_medium=depot-public) |
 | Savoir si j’ai le droit de démarcher | [`droit-de-contacter-fr`](skills/droit-de-contacter-fr/SKILL.md) | [voir](https://originskill.ai/skills/droit-de-contacter-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Choisir mes réseaux sociaux | [`reseaux-sociaux-fr`](skills/reseaux-sociaux-fr/SKILL.md) | [voir](https://originskill.ai/skills/reseaux-sociaux-fr?ref=github&utm_source=github&utm_medium=depot-public) |

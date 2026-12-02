@@ -1241,6 +1241,30 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Wikipédia (anglais), Newsvendor model <https://en.wikipedia.org/wiki/Newsvendor_model>, relevée le 18/11/2026
 - Wikipédia (anglais), Rule of three (statistics) <https://en.wikipedia.org/wiki/Rule_of_three_%28statistics%29>, relevée le 18/11/2026
 
+## Lever des fonds sans trop me diluer (`lever-des-fonds-dilution-fr`)
+
+- AMF, Crowdfunding : une nouvelle façon d'investir (15/11/2023) <https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/financement-participatif-crowdfunding/crowdfunding-financement-participatif-une-nouvelle-facon-dinvestir>, relevée le 02/12/2026
+- AMF, règlement général, version en vigueur du 30/06/2026 au 10/09/2026 (articles 211-2, 211-3, 212-43 à 212-47) <https://www.amf-france.org/en/eli/fr/aai/amf/rg/20260630/notes>, relevée le 02/12/2026
+- BOFiP, BOI-BIC-CHAMP-80-20-20-10, jeunes entreprises innovantes : conditions (version courante) <https://bofip.impots.gouv.fr/doctrine/pgp/5356-PGP>, relevée le 29/11/2026
+- BOFiP, BOI-RSA-ES-20-40-10, BSPCE : champ d'application (version du 28/05/2026) <https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-10>, relevée le 02/12/2026
+- BOFiP, BOI-RSA-ES-20-40-20, BSPCE : émission et prix d'acquisition (version du 28/05/2026) <https://bofip.impots.gouv.fr/doctrine/BOI-RSA-ES-20-40-20>, relevée le 02/12/2026
+- BOFiP, actualité ACTU-2025-00073 du 16/07/2025, relèvement du seuil de dépenses de recherche des JEI (loi n° 2025-199, article 22) <https://bofip.impots.gouv.fr/bofip/14664-PGP.html/ACTU-2025-00073>, relevée le 29/11/2026
+- BOFiP, actualité ACTU-2025-00124 du 12/08/2025, aménagements du régime des BSPCE (loi n° 2025-127, article 92) <https://bofip.impots.gouv.fr/doctrine/pgp/14758-PGP>, relevée le 29/11/2026
+- Brad Feld, Term Sheet : Anti-Dilution (feld.com, 21/03/2005) <https://feld.com/category/term-sheet>, relevée le 29/11/2026
+- CCI Paris Île-de-France, Valorisation et levée de fonds <https://www.entreprises.cci-paris-idf.fr/web/financement/valorisation-levee-de-fonds>, relevée le 29/11/2026
+- Congrès des notaires de France, 118e Congrès (2022), Les BSA-AIR, un financement innovant <https://www.rapport-congresdesnotaires.fr/2022-rapport-du-118e-congres/les-bsa-air-un-financement-innovant>, relevée le 29/11/2026
+- Légifrance, code de commerce, article L225-132 (version en vigueur depuis le 01/10/2016) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029329359>, relevée le 02/12/2026
+- Légifrance, code de commerce, article L225-136 (version en vigueur depuis le 15/06/2024) <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000049720353/2026-11-29>, relevée le 29/11/2026
+- Légifrance, code de commerce, article L225-138 (version en vigueur depuis le 01/01/2021) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042339701>, relevée le 02/12/2026
+- Légifrance, code de commerce, article L227-2 (version en vigueur depuis le 23/10/2019) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039260228>, relevée le 29/11/2026
+- Légifrance, code monétaire et financier, article L411-2 (version en vigueur depuis le 24/12/2021) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563789>, relevée le 02/12/2026
+- Service-Public Entreprendre, Augmenter le capital social de l'entreprise (vérifié le 01/01/2024) <https://entreprendre.service-public.gouv.fr/vosdroits/F36607>, relevée le 29/11/2026
+- Service-Public Entreprendre, Réduction d'impôt IR-PME pour souscription au capital (vérifié le 22/10/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F37091>, relevée le 02/12/2026
+- Service-Public, Prélèvements sociaux sur les revenus du patrimoine et de placement (F2329, vérifié le 30/06/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2329>, relevée le 29/11/2026
+- Venture Hacks (Nivi), The Option Pool Shuffle (10/04/2007) <https://venturehacks.com/option-pool-shuffle>, relevée le 29/11/2026
+- Y Combinator, SAFE documents (page courante) <https://www.ycombinator.com/documents>, relevée le 29/11/2026
+- impots.gouv, J'ai vendu des BSPCE : comment sont imposés les gains ? (modifiée le 17/07/2026) <https://www.impots.gouv.fr/particulier/questions/jai-vendu-des-bons-de-souscription-de-parts-de-createurs-dentreprise-ou-bspce>, relevée le 29/11/2026
+
 ## Remplir et relire la déclaration de résultats 2033 (`liasse-2033-fr`)
 
 - BIC - Obligations fiscales et comptables dans le cadre du régime du réel normal d'imposition - Forme et contenu de la déclaration spéciale de résultats <https://bofip.impots.gouv.fr/bofip/3385-PGP.html/identifiant=BOI-BIC-DECLA-30-10-10-20-20170217>, relevée le 03/10/2026
@@ -2205,6 +2229,58 @@ Aucune source datée n'est rattachée à cette compétence.
 - Université de Waterloo, diapositives de cours sur l'entretien sur le problème (cours qui cite Running Lean, O'Reilly, 2012) <https://student.cs.uwaterloo.ca/~cs445/Winter2026/Week02/02e_ProblemInterview_slides.pdf>, relevée le 11/10/2026
 - Wikipédia (en anglais), Customer development <https://en.wikipedia.org/wiki/Customer_development>, relevée le 11/10/2026
 - Yevgeniy Brikman, compte rendu de lecture de The Mom Test (ybrikman.com), 29/03/2023 <https://www.ybrikman.com/blog/2023/03/29/the-mom-test/>, relevée le 11/10/2026
+
+## Écrire les textes de mon site qui font vendre (`textes-site-qui-vendent`)
+
+- Assemblée nationale, dossier législatif du projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne (Sénat n° 118, AN n° 2518) <https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53140>, relevée le 29/11/2026
+- Assemblée nationale, projet de loi n° 2518 portant diverses dispositions d'adaptation au droit de l'Union européenne (déposé le 20/02/2026) <https://www.assemblee-nationale.fr/17/projets/pl2518.asp>, relevée le 29/11/2026
+- Directive (UE) 2024/825, article 4 <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=OJ%3AL_202400825>, relevée le 29/11/2026
+- EUR-Lex, directive (UE) 2024/825 du 28/02/2024 (JO L du 06/03/2024), donner aux consommateurs les moyens d'agir en faveur de la transition verte <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024L0825>, relevée le 29/11/2026
+- Guillaume Leclerc, avocat, Allégations environnementales : depuis le 27 septembre 2026, la directive s'applique, la France n'a pas transposé, Village de la Justice (28/09/2026) <https://www.village-justice.com/articles/allegations-environnementales-septembre-2026-directive-applique-france-pas,59252.html>, relevée le 29/11/2026
+- Influence at Work (Robert Cialdini), The 7 Principles of Persuasion (page sans date affichée) <https://www.influenceatwork.com/7-principles-of-persuasion/>, relevée le 29/11/2026
+- Institut national de la consommation, Comment puis-je comprendre une publicité comparative par les prix ? (page sans date) <https://www.inc-conso.fr/node/3886?lang=en>, relevée le 29/11/2026
+- Institut national de la consommation, Les pratiques commerciales déloyales (publiée le 02/06/2019, modifiée le 21/02/2020 selon les métadonnées de la page) <https://www.inc-conso.fr/content/les-pratiques-commerciales-deloyales>, relevée le 29/11/2026
+- Jakob Nielsen, How Users Read on the Web, Nielsen Norman Group (30/09/1997) <https://www.nngroup.com/articles/how-users-read-on-the-web/>, relevée le 29/11/2026
+- Joanna Wiebe, How long should your page be?, Copyhackers (15/07/2014) <https://copyhackers.com/2014/07/long-pages/>, relevée le 29/11/2026
+- Jones Day, EU Commission pushes for transposition of the EmpCo Directive on environmental claims (source secondaire, cabinet d'avocats) <https://trendingnowinesg.jonesday.com/post/102n0qd/eu-commission-pushes-for-transposition-of-the-empco-directive-on-environmental-cl>, relevée le 29/11/2026
+- Kara Pernice, F-Shaped Pattern of Reading on the Web: Misunderstood, But Still Relevant, Nielsen Norman Group (12/11/2017, révisé le 19/08/2026) <https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/>, relevée le 29/11/2026
+- Légifrance, Code de la consommation, article L111-7-2 (en vigueur depuis le 17/02/2024, modifié par la loi n° 2024-449 du 21/05/2024, art. 52) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571119>, relevée le 29/11/2026
+- Légifrance, Code de la consommation, article L121-2 (en vigueur depuis le 28/05/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563114>, relevée le 29/11/2026
+- Légifrance, Code de la consommation, article L121-4 (en vigueur depuis le 28/05/2022, ordonnance n° 2021-1734 du 22/12/2021) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563107>, relevée le 29/11/2026
+- Légifrance, Code de la consommation, section Publicité comparative (articles L122-1 à L122-7 ; L122-1 en vigueur depuis le 01/07/2016, ordonnance n° 2016-301) <https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032227360>, relevée le 29/11/2026
+- Légifrance, Code de la consommation, section réglementaire contenant les articles D111-6 à D111-12 (D111-9 à D111-12 en vigueur depuis le 09/07/2024) <https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032807114/>, relevée le 29/11/2026
+- Légifrance, article 1 <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006425436>, relevée le 29/11/2026
+- Légifrance, article 131-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417259>, relevée le 29/11/2026
+- Légifrance, article 131-38 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417334>, relevée le 29/11/2026
+- Légifrance, article 131-41 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417342>, relevée le 29/11/2026
+- Légifrance, article D111-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049915027>, relevée le 29/11/2026
+- Légifrance, article D111-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049915046>, relevée le 29/11/2026
+- Légifrance, article D229-106 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045576372>, relevée le 29/11/2026
+- Légifrance, article D229-107 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045576384>, relevée le 29/11/2026
+- Légifrance, article D229-108 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045576391>, relevée le 29/11/2026
+- Légifrance, article D229-109 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045576414>, relevée le 29/11/2026
+- Légifrance, article L112-1-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044549592>, relevée le 29/11/2026
+- Légifrance, article L121-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563111>, relevée le 29/11/2026
+- Légifrance, article L122-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032227222>, relevée le 29/11/2026
+- Légifrance, article L122-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039382281>, relevée le 29/11/2026
+- Légifrance, article L122-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032227214>, relevée le 29/11/2026
+- Légifrance, article L131-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045296587>, relevée le 29/11/2026
+- Légifrance, article L131-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032227132>, relevée le 29/11/2026
+- Légifrance, article L132-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532070>, relevée le 29/11/2026
+- Légifrance, article L229-68 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043960256>, relevée le 29/11/2026
+- Légifrance, article L229-69 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043960258>, relevée le 29/11/2026
+- Légifrance, article L541-9-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041555718>, relevée le 29/11/2026
+- Légifrance, décret n° 2017-1436 du 29/09/2017 relatif aux obligations d'information relatives aux avis en ligne de consommateurs (JORF du 05/10/2017) <https://www.legifrance.gouv.fr/jorf/id/JORFARTI000035720943>, relevée le 29/11/2026
+- Légifrance, loi n° 94-665 du 4 août 1994 relative à l'emploi de la langue française, articles 2 et 4 <https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000349929>, relevée le 29/11/2026
+- Mary Brown, What is the StoryBrand framework?, IMPACT <https://www.impactplus.com/blog/what-is-the-storybrand-framework>, relevée le 29/11/2026
+- Ministère de la Culture, Garantir l'emploi du français (page sans date) <https://www.culture.gouv.fr/thematiques/langue-francaise-et-langues-de-france/agir-pour-les-langues/garantir-l-emploi-du-francais>, relevée le 29/11/2026
+- Ministère de la Transition écologique, FAQ sur l'article 13-I de la loi AGEC (couverture « mise à jour septembre 2025 », partie 2 « mise à jour octobre 2023 ») <https://www.ecologie.gouv.fr/sites/default/files/documents/FAQ_article_13-I_AGEC_version-novembre_2025_vF_FR.pdf>, relevée le 29/11/2026
+- Ministère de la Transition écologique, Lutte contre l'éco-blanchiment dans les publicités (publiée le 01/03/2023) <https://www.ecologie.gouv.fr/politiques-publiques/lutte-contre-leco-blanchiment-publicites>, relevée le 29/11/2026
+- Office québécois de la langue française, Principes de rédaction pour le Web (dernière mise à jour : 2023) <https://vitrinelinguistique.oqlf.gouv.qc.ca/25035/banque-de-depannage-linguistique/la-redaction-et-la-communication/redaction-pour-le-web/principes-de-redaction-pour-le-web>, relevée le 29/11/2026
+- Salesforce, Ann Handley's top writing tips (entretien au Marketing Cloudcast, sans date ni auteur affichés) <https://salesforce.com/content/blogs/us/en/2016/10/ann-handleys-top-writing-tips.html>, relevée le 29/11/2026
+- Service-Public Entreprendre, Affichage des prix : règles à respecter (vérifié le 02/07/2024) <https://entreprendre.service-public.gouv.fr/vosdroits/F23175>, relevée le 29/11/2026
+- Service-Public, Droit à l'image et respect de la vie privée (vérifié le 06/05/2022) <https://www.service-public.gouv.fr/particuliers/vosdroits/F32103>, relevée le 29/11/2026
+- Smart Passive Income, épisode 393, Got StoryBrand? An Interview with Donald Miller (16/10/2019) <https://www.smartpassiveincome.com/session393>, relevée le 29/11/2026
 
 ## Prévoir ma trésorerie sur 12 mois (`tresorerie-12-mois-fr`)
 
