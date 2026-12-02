@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Pour citer ces compétences, utilisez les informations ci-dessous."
+title: "OriginSkill, compétences métier françaises"
+authors:
+  - name: OriginSkill
+license: CC-BY-4.0
+url: https://originskill.ai
+repository-code: https://github.com/originlabs-app/origin-skill-install

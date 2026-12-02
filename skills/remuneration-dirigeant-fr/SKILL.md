@@ -1,9 +1,10 @@
 ---
 name: remuneration-dirigeant-fr
 description: "Combien me verser en salaire et en dividendes. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un créateur ou un dirigeant se demande s'il doit se payer un salaire, des dividendes, ou les deux ; Savoir combien coûte un salaire à la société et combien il en reste net, avant puis après impôt ; Comparer, pour des dividendes, l'impôt forfaitaire (la flat tax) et le barème de l'impôt sur le revenu."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 13/07/2026 et le 10/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 13/07/2026 et le 29/11/2026, sauf 27 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Combien me verser en salaire et en dividendes
 
@@ -28,21 +29,38 @@ une SA, une SCI, une société d'exercice libéral ; le calcul détaillé des di
 de leur déclaration (fiche `affectation-resultat-dividendes-fr`) ; la décision en assemblée (fiche
 `pv-decisions-associes-fr`) ; le conseil patrimonial (épargne retraite, assurance vie). Orienter en le disant.
 
+Pour les échéances de l'entreprise, préférer `calendrier-obligations-fr`.
+
 ## Les faits qui décident
 
 Sept faits décident du résultat, auxquels s'ajoute ce que la personne veut précisément (voir plus bas). Les connaître, sinon donner la comparaison pour ce que l'on sait, avec les
 hypothèses dites, et poser en fin de réponse la question de ce qui manque.
 
 - **La forme et le statut du dirigeant.** SAS, SASU : le président est assimilé salarié. EURL : le gérant associé
-  unique est travailleur indépendant. SARL : tout dépend d'un fait, le gérant est-il majoritaire (en simplifiant, plus de
-  la moitié des parts) ? Majoritaire, il est travailleur indépendant ; minoritaire ou égalitaire, assimilé salarié. La
-  définition exacte (parts du foyer, autres gérants) n'est pas relevée ici.
+  unique est travailleur indépendant. SARL : tout dépend d'un total, **les parts de tous les gérants ensemble**
+  ([Code de la sécurité sociale, art. L311-3, 11°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284232), lu le 29/11/2026 ; la
+  [version applicable au 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151645) garde le même 11°). Les gérants relèvent du régime général (assimilés
+  salariés, « minoritaires ou égalitaires ») « à condition que lesdits gérants ne possèdent pas ensemble plus de la
+  moitié du capital social » ; au-delà de la moitié, ils sont travailleurs indépendants (« majoritaires »), même si
+  aucun ne dépasse la moitié à lui seul : deux cogérants à 50 % chacun ont ensemble 100 % et sont tous deux
+  travailleurs indépendants. Comptent comme parts d'un gérant celles que détiennent, en pleine propriété ou en
+  usufruit, son conjoint, son partenaire de PACS et ses enfants mineurs non émancipés. Demander donc les parts de chaque
+  gérant et de ce cercle ; l'entrée `gerant_majoritaire` de l'outil se renseigne avec ce total. Si la question ne dit pas si le gérant est
+  majoritaire, **ne pas le supposer** : dire en tête de réponse que tout dépend de ce fait, chiffrer les deux cas (dividendes
+  sans cotisations pour le minoritaire ou l'égalitaire ; au-delà du seuil de 10 % pour le majoritaire), poser la question,
+  et ne tirer aucune conclusion ferme avant la réponse. Le nombre d'associés ne tranche pas : avec trois associés, un gérant peut
+  détenir plus de la moitié des parts ; ne jamais écrire « probablement pas majoritaire ».
 - **L'enveloppe** : le résultat annuel de la société avant rémunération du dirigeant et avant impôt sur les sociétés.
   Ce n'est pas la trésorerie disponible.
 - **Le capital social** (et, pour le gérant majoritaire, les primes d'émission et le solde moyen des comptes courants
-  du foyer) : il fixe la réserve légale et le seuil de 10 %.
+  du foyer) : il fixe la réserve légale et le seuil de 10 %. Pour ce seuil, le texte compte le capital et les primes
+  **détenus par le dirigeant et son foyer** (sa quote-part, pas le capital entier) et les comptes courants du foyer
+  (Code de la sécurité sociale, art. L136-3, II, 2°) : avec 70 % des parts, 70 % du capital entre dans la base.
 - **La part des dividendes du foyer** : 100 % pour un associé unique, moins s'il y a d'autres associés.
-- **Le foyer fiscal** : nombre de parts, autres revenus imposables.
+- **Le foyer fiscal** : nombre de parts, autres revenus imposables, et tranche marginale d'imposition (dividende
+  compris) : sans elle, la comparaison flat tax ou barème reste conditionnelle.
+- **Les autres associés** : leur nature (personnes physiques, sociétés, fonds) décide du taux réduit d'impôt sur les
+  sociétés ; leur part décide de ce qui revient au dirigeant.
 - **Le taux de cotisations du gérant majoritaire** : le taux officiel est non relevé ici ; à lire sur le simulateur de
   l'Urssaf ou chez l'expert-comptable, en demandant sur quelle base il est exprimé. À défaut, l'outil applique une règle
   indicative sourcée (environ 45 % de la rémunération nette, sources secondaires non officielles, non relues) et le dit :
@@ -99,6 +117,77 @@ premiers 42 500 €). La flat tax ou le barème change selon le revenu du foyer 
 tranche à 30 %, parce que seule une partie des dividendes y est imposée. Sur une enveloppe, ces effets se croisent ; le
 balayage de 0 à 100 % de salaire les rend visibles.
 
+**Ordre des calculs pour des dividendes** (à suivre avant d'écrire un chiffre) :
+
+0. Répondre d'abord à la question posée (voir le contrat de réponse, règle 5) ; les étapes suivantes chiffrent, elles ne
+   remplacent pas la réponse.
+1. Statut du dirigeant et part qu'il détient (si inconnue, la demander ou chiffrer plusieurs cas, sans la supposer).
+2. Impôt sur les sociétés, **calculé sur le bénéfice après coût du salaire** (enveloppe moins coût total du salaire pour la
+   société, jamais sur l'enveloppe entière quand il y a un salaire) : 15 % sur les 42 500 premiers euros seulement si **toutes** les conditions sont réunies (chiffre
+   d'affaires sous 10 M€, capital entièrement libéré, détenu à 75 % au moins par des personnes physiques, directement ou
+   par des sociétés elles-mêmes détenues à 75 % par des personnes physiques) ; la participation des sociétés de
+   capital-risque, fonds communs de placement à risques, fonds professionnels de capital investissement, sociétés de
+   développement régional et sociétés financières d'innovation, sans lien de dépendance, n'est pas comptée pour ce 75 %
+   (Code général des impôts, art. 219, I, b) : si le capital compte une société ou un fonds, demander sa forme avant de
+   conclure, au lieu de refuser le taux réduit. Le plafond de 42 500 € s'apprécie par période de douze mois. Une condition
+   que la question ne dit pas (capital libéré, par exemple) se pose en hypothèse dite. Un salaire n'est déductible que s'il
+   correspond à un travail effectif et n'est pas excessif eu égard au service rendu (Code général des impôts, art. 39, 1-1°) :
+   à dire quand on recommande un montant.
+3. Réserve légale, bénéfice distribuable et approbation des comptes (fiche `affectation-resultat-dividendes-fr`).
+4. Part des dividendes qui revient au dirigeant : le dividende total à distribuer est le dividende voulu divisé par sa part.
+   Chaîne de contrôle d'un scénario avec salaire : enveloppe − coût du salaire = bénéfice ; bénéfice − impôt sur les sociétés
+   − réserve légale = dividendes distribuables ; refaire cette soustraction avant d'écrire le net, un salaire plus bas ne
+   donne pas « plus de dividendes » d'autant, car l'impôt sur les sociétés monte. Au taux réduit et au-dessus de
+   42 500 €, l'impôt sur les sociétés vaut 6 375 € + 25 % × (bénéfice − 42 500 €). Bouclage de chaque scénario avant de
+   l'écrire : coût du salaire + impôt sur les sociétés + dotation à la réserve + dividendes = enveloppe. Un scénario qui
+   ne boucle pas ne s'écrit pas.
+5. Cotisations : aucune pour un président de SAS ou de SASU ; pour le gérant majoritaire, seule la fraction qui dépasse
+   10 % de la base ci-dessus. L'assiette des cotisations du travailleur indépendant (rémunération et fraction de dividendes
+   au-delà du seuil) subit un abattement de 26 % (Code de la sécurité sociale, art. L136-3, III, borné par un plancher et un
+   plafond fixés par décret) : le dire pour toute EURL ou SARL majoritaire, même si l'effet sur le taux n'est pas relevé.
+6. Impôt sur le revenu : l'impôt de 12,8 % de la flat tax porte sur **tout** le dividende brut, y compris la fraction qui
+   supporte des cotisations (Code général des impôts, art. 117 quater, I : revenus « retenus pour leur montant brut »). Seuls
+   les 18,6 % de prélèvements sociaux ne portent que sur la fraction non soumise aux cotisations.
+7. Option pour le barème : à comparer sur le foyer entier. Avec l'abattement de 40 % et les 6,8 points de CSG déductibles,
+   le barème coûte 0,6 × t − 0,068 × t = 0,532 × t du dividende brut (t, la tranche marginale dividende compris) contre
+   0,128 pour l'impôt de la flat tax : il gagne tant que t reste sous 12,8 / 53,2 soit environ 24 %, donc à 0 % et 11 %, pas
+   à 30 % sauf dividende à cheval sur deux tranches ; les prélèvements sociaux sont les mêmes des deux côtés. Un seuil
+   « autour de 21 % » (12,8 / 0,6) oublierait la CSG déductible. Décote et quotient familial non calculés.
+   Pour chiffrer le barème, poser dans l'ordre : dividende brut D ; prélèvements sociaux 18,6 % × D ; revenu imposable
+   0,6 × D − 0,068 × D = 0,532 × D ; impôt = 0,532 × D × t ; net = D − prélèvements sociaux − impôt. Repère pour
+   1 000 € de dividende brut, à multiplier ensuite : prélèvements sociaux 186 € ; flat tax : 128 € d'impôt, net 686 € ;
+   barème à 11 % : 58,52 € d'impôt, net 755,48 € ; avec une tranche à 30 % : 159,60 € d'impôt, net 654,40 €, donc moins
+   que les 686 € du forfaitaire. Relire chaque net : il doit aller dans le sens de la conclusion écrite à côté.
+8. Acompte de 12,8 % et calendrier de paiement (tableau des échéances ci-dessous).
+
+**Prendre de l'argent dans la société avant l'approbation des comptes** (« j'ai besoin de cette somme maintenant »).
+Le solde du compte ne dit rien : passer ces voies une par une, avec leur condition (textes lus le 29/11/2026).
+
+- **Bénéfice de l'exercice en cours** : seulement par un acompte sur dividendes, sur un bilan certifié par un commissaire
+  aux comptes, calculé « compte tenu du report bénéficiaire » ([C. com., art. L232-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229031)).
+- **Report à nouveau** (bénéfice passé non distribué) : seule l'assemblée qui approuve les comptes de l'exercice dont le
+  bénéfice distribuable l'inclut peut décider de le distribuer. Une assemblée tenue en cours d'année, qui n'approuve pas
+  ces comptes, prend une décision annulable ([Cour de cassation, chambre commerciale, 12 février 2025,
+  n° 23-11.410](https://www.legifrance.gouv.fr/juri/id/JURITEXT000051243647), point 16, publié au bulletin). Avant l'approbation, la voie qui tient compte de ce report est
+  l'acompte ci-dessus.
+- **Réserves dont l'assemblée a la disposition** : elle peut en décider la distribution en nommant les postes prélevés ;
+  rien si les capitaux propres sont ou deviendraient inférieurs au capital augmenté des réserves non distribuables
+  ([C. com., art. L232-11](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229026) ; le même article fait prélever les dividendes par priorité sur le
+  bénéfice distribuable de l'exercice).
+- **Compte courant d'associé** : si la société doit de l'argent à la personne, elle lui rembourse un prêt, pas un
+  dividende, aux conditions des statuts ou de la convention
+  ([Service-Public, F32966](https://entreprendre.service-public.gouv.fr/vosdroits/F32966)).
+- **Rémunération** : décidée selon les statuts, avec ses cotisations.
+- **Interdit, à peine de nullité** : emprunter à la société ou s'y mettre à découvert, pour les gérants et associés
+  personnes physiques d'une SARL ([L223-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006223124)) comme pour le président et les dirigeants d'une SAS
+  ([L227-12](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006227093), qui renvoie à [L225-43](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020465599)) ; conjoint, ascendants et
+  descendants compris.
+- **Dépense qui est celle de la société** (local, matériel) : elle la paie elle-même, aucun dividende n'est nécessaire.
+  Une dépense personnelle du dirigeant payée par la société reste interdite : user de mauvaise foi des biens de la
+  société, contre son intérêt, à des fins personnelles est un délit pour le gérant de SARL
+  ([C. com., art. L241-3, 4°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028312103)) comme pour le président et les dirigeants de SAS
+  ([L242-6, 3°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028312097), applicable par [L244-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048539531)).
+
 **Exemple chiffré** (taux de 2026, relevé du 30/09/2026, sans les cotisations propres à l'entreprise). SASU, 100 000 €
 avant rémunération et impôt sur les sociétés, capital de 1 000 €, célibataire, taux réduit d'impôt sur les sociétés :
 
@@ -119,9 +208,10 @@ en ligne à ce jour, sauf mention) :
 | --- | --- | --- |
 | Flat tax (PFU) sur les dividendes | 31,4 % = 12,8 % d'impôt + 18,6 % de prélèvements sociaux, pour les dividendes payés depuis le 01/01/2026 (30 % = 12,8 % + 17,2 % en 2025) ; le taux dépend de la date de mise en paiement | Service-Public Entreprendre (actualité A18796) ; impots.gouv.fr, « Les revenus mobiliers » (relu le 13/07/2026) |
 | CSG sur les revenus du capital | 10,6 % depuis le 01/01/2026 (9,2 % avant), loi de financement de la Sécurité sociale pour 2026, art. 12 ; la CSG sur les salaires reste à 9,2 % | pages professionnelles concordantes (Hagnéré, Legea), texte de loi non relu |
-| Option pour le barème | abattement de 40 % sur les dividendes, 6,8 points de CSG déductibles ; option globale pour tous les revenus du capital du foyer ; plus irrévocable à compter de 2026 (à confirmer) | Service-Public (F34913) |
-| Impôt sur les sociétés | 25 % ; 15 % sur les 42 500 premiers euros sous conditions (chiffre d'affaires sous 10 M€, capital libéré détenu à 75 % par des personnes physiques) | Service-Public Entreprendre (F23575), BOFiP IS-LIQ-20-10 |
-| Gérant majoritaire, dividendes | fraction au-delà de 10 % du capital, des primes et des comptes courants du foyer soumise aux cotisations | notice Urssaf des revenus 2026 (relue le 13/07/2026) |
+| Option pour le barème | abattement de 40 % sur les dividendes, 6,8 points de CSG déductibles du revenu imposable de l'année de leur paiement ; option globale pour tous les revenus du capital du foyer (case 2OP de la déclaration, faite après le paiement) ; **plus irrévocable à compter de 2026** (impots.gouv.fr : « À compter de 2026, le caractère irrévocable de cette option a été supprimé » ; l'article 200 A, 2 du Code général des impôts disait « option expresse et irrévocable » [jusqu'au 20/02/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042909847), il dit « option expresse » [depuis le 21/02/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546896), exercée au plus tard à la date limite de déclaration : deux versions lues le 29/11/2026, le point est établi) | [impots.gouv.fr, « Les revenus mobiliers »](https://www.impots.gouv.fr/particulier/les-revenus-mobiliers) (relu le 29/11/2026) ; Code général des impôts, art. 154 quinquies, II et art. 200 A, 2 (Légifrance, lus le 29/11/2026) |
+| Acompte de 12,8 % sur les dividendes | prélevé par la société à chaque versement sur le dividende brut (en plus des prélèvements sociaux), puis imputé sur l'impôt de l'année ou restitué ; **dispense possible** si le revenu fiscal de référence de l'avant-dernière année est inférieur à 50 000 € (célibataire, divorcé, veuf) ou 75 000 € (imposition commune), sur attestation sur l'honneur remise à la société **avant le 30 novembre de l'année précédant le paiement** | Code général des impôts, art. 117 quater et 242 quater (Légifrance, lus le 18/11/2026) ; impots.gouv.fr, « Les revenus mobiliers » (relu le 18/11/2026) |
+| Impôt sur les sociétés | 25 % ; 15 % sur les 42 500 premiers euros par période de douze mois, sous conditions (chiffre d'affaires sous 10 M€, capital entièrement libéré, détenu à 75 % au moins par des personnes physiques ou par des sociétés elles-mêmes détenues à 75 % par des personnes physiques ; parts de sociétés de capital-risque, fonds de capital investissement et assimilés, sans lien de dépendance, neutralisées) | Code général des impôts, art. 219, I, b (Légifrance, lu le 18/11/2026) ; Service-Public Entreprendre (F23575) ; BOFiP IS-LIQ-20-10 |
+| Gérant majoritaire, dividendes | fraction des dividendes perçus par le dirigeant, son conjoint ou partenaire de PACS et ses enfants mineurs qui dépasse 10 % de la somme du capital et des primes d'émission **détenus par eux** et de leurs comptes courants d'associé ; le texte prévoit aussi un abattement de 26 % sur l'assiette | [Code de la sécurité sociale, art. L136-3, II, 2° et III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284498) (lu le 29/11/2026) ; notice Urssaf des revenus 2026 (relue le 13/07/2026) |
 | Barème de l'impôt sur le revenu (revenus de 2025) | 0 % jusqu'à 11 600 € ; 11 % jusqu'à 29 579 € ; 30 % jusqu'à 84 577 € ; 41 % jusqu'à 181 917 € ; 45 % au-delà, par part | Service-Public (A18045), loi n° 2026-103 du 19 février 2026, art. 4 |
 | Plafond de la Sécurité sociale 2026 | 48 060 € | arrêté du 22 décembre 2025 |
 | Président (ou gérant minoritaire ou égalitaire) assimilé salarié, cotisations patronales 2026 | maladie 13 % ; vieillesse plafonnée 8,55 % (jusqu'au plafond) ; vieillesse déplafonnée 2,11 % ; allocations familiales 5,25 % ; Fnal 0,10 % (moins de 50 salariés, jusqu'au plafond) ; contribution solidarité autonomie 0,30 % ; ni assurance chômage ni réduction générale | Urssaf, taux du secteur privé et Fnal : pages officielles identifiées, taux lus dans des extraits concordants de pages professionnelles, non relus en ligne |
@@ -129,7 +219,9 @@ en ligne à ce jour, sauf mention) :
 | Retraite complémentaire Agirc-Arrco 2026 (salarié / employeur) | tranche 1 (jusqu'au plafond) 3,15 % / 4,72 % ; tranche 2 (du plafond à 8 plafonds) 8,64 % / 12,95 % ; contribution d'équilibre général 0,86 % / 1,29 % (tranche 1) et 1,08 % / 1,62 % (tranche 2) ; contribution d'équilibre technique 0,14 % / 0,21 % sur toute la rémunération dès qu'elle dépasse le plafond | Agirc-Arrco, barèmes 2026 : page officielle identifiée, non relue en ligne |
 | CSG et CRDS sur un salaire | CSG 9,2 % (dont 6,8 % déductible de l'impôt sur le revenu) et CRDS 0,5 %, sur 98,25 % du brut jusqu'à 4 plafonds, 100 % au-delà | Urssaf, taux du secteur privé : extraits de recherche concordants, page non relue |
 | Déduction de 10 % sur les salaires (impôt sur le revenu) | 10 % du salaire imposable pour frais professionnels, plafonnée à 14 555 € pour les rémunérations de 2025 | impots.gouv.fr, déduction forfaitaire de 10 % : extrait de recherche, page non relue |
-| Trimestre de retraite validé | 150 fois le SMIC horaire du 1er janvier (12,02 € en 2026, soit 1 803 € bruts par trimestre), quatre trimestres au plus par an | Code de la sécurité sociale, art. R351-9 : règle connue du rédacteur, **non relue en ligne** (le SMIC vient de la table des paramètres sociaux d'OriginSkill) ; à relire sur Légifrance avant de s'y fier |
+| Trimestre de retraite validé | 150 fois le SMIC horaire **en vigueur au 1er janvier de l'année** (12,02 € au 01/01/2026, soit 1 803 € bruts par trimestre et 7 212 € pour quatre trimestres), quatre trimestres au plus par an. Le SMIC est monté à 12,31 € le 01/06/2026 puis à 12,51 € le 01/12/2026 (décret n° 2026-1082) : cela ne change pas le seuil de 2026 ; 12,51 € servira pour 2027 s'il est encore en vigueur au 01/01/2027 (1 876,50 € par trimestre, 7 506 € pour quatre), à relire à cette date | [Code de la sécurité sociale, art. R351-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053335598) (lu le 29/11/2026 : « en vigueur au 1er janvier de l'année considérée ») ; décret n° 2025-1228 du 17 décembre 2025 (12,02 € au 01/01/2026) ; arrêté du 22 mai 2026 (12,31 € au 01/06/2026), Légifrance, lus le 19/11/2026 ; [décret n° 2026-1082 du 25 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987) (12,51 € au 01/12/2026), lu le 29/11/2026 |
+| SMIC horaire brut en novembre 2026 | 12,31 € du 01/06 au 30/11/2026 : à utiliser pour un salaire au SMIC de ces mois, pas pour le seuil d'un trimestre de 2026 | Service-Public (F2300), lu le 19/11/2026 |
+| SMIC horaire brut à compter de décembre 2026 | 12,51 € depuis le 01/12/2026, soit 1 897,35 € pour 35 heures : à utiliser pour un salaire au SMIC de ces mois, pas pour le seuil d'un trimestre de 2026 | [Décret n° 2026-1082](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987), lu le 29/11/2026 |
 
 Le barème des revenus perçus en 2026 n'est pas voté à cette date : l'estimation prend celui des revenus de 2025. Les
 lignes de cotisations du président (maladie, vieillesse, allocations familiales, retraite complémentaire, CSG-CRDS) sont
@@ -138,17 +230,46 @@ assimilé salarié, ces taux suffisent à chiffrer le salaire ligne par ligne, m
 cotisations, CSG-CRDS, net, impôt. Chiffrer avec eux en disant leur source et la date de recherche, plutôt que de refuser
 de chiffrer. Seul le gérant majoritaire (travailleur indépendant) n'a pas de taux officiels relevés ici.
 
+**Échéances des dividendes** (à dater avant de répondre ; la date du jour de la question compte) :
+
+| Quand | Quoi |
+| --- | --- |
+| Bénéfice de l'exercice clos | des dividendes ne se versent qu'après approbation des comptes : le bénéfice de 2026 est en général versé en 2027, au taux de flat tax de l'année de mise en paiement |
+| Avant le 30 novembre de l'année N-1 | demande de dispense de l'acompte de 12,8 % pour des dividendes payés en année N : en novembre 2026, elle vise les dividendes payés en 2027 ; pour des dividendes payés en 2026, ce délai est passé et l'acompte est imputé ou restitué à la déclaration de revenus |
+| Mise en paiement | le taux de flat tax (30 % avant 2026, 31,4 % depuis) dépend de la date de paiement, pas de l'exercice |
+| Déclaration de revenus suivante | choix de la flat tax ou du barème (case 2OP), l'option n'étant plus irrévocable depuis 2026 |
+| Acompte sur dividendes (avant l'approbation des comptes) | possible seulement si un bilan intermédiaire certifié par un commissaire aux comptes montre un bénéfice depuis la clôture précédente, après réserves et pertes antérieures, et dans la limite de ce bénéfice (Code de commerce, art. L232-12) ; sans cela, dividende fictif. Un solde bancaire ne suffit jamais |
+| Dividendes payés en 2027 | le taux de prélèvements sociaux de 2027 n'est pas relevé : le lire sur impots.gouv.fr avant de chiffrer un paiement en 2027 |
+
 ## Pièges fréquents
 
 - **Comparer sur le seul net.** Zéro salaire peut rapporter plus net aujourd'hui et ne valider aucun trimestre de
   retraite : un trimestre se valide à 150 fois le SMIC horaire du 1er janvier (1 803 € bruts en 2026, soit 7 212 € pour les
-  quatre trimestres), et l'outil dit combien de trimestres valide chaque scénario. Le montant de la pension, lui, n'est pas
+  quatre trimestres : un brut annuel de 7 200 € n'en valide que trois ; toujours viser au moins le seuil, arrondi au-dessus,
+  et ne pas utiliser pour 2026 le SMIC de 12,31 € du 1er juin ni celui de 12,51 € du 1er décembre), et l'outil dit combien de trimestres valide chaque scénario. Le montant de la pension, lui, n'est pas
   calculé.
+- **Répondre « oui, c'est possible » à « puis-je me verser la trésorerie ? ».** Un solde de compte n'est pas un bénéfice
+  distribuable : ouvrir par le fait décisif (bénéfice distribuable après approbation des comptes, ou réserves distribuables
+  décidées en assemblée, ou acompte appuyé sur un bilan intermédiaire ; le report à nouveau ne se distribue pas par une
+  assemblée tenue en cours d'année, mais l'acompte en tient compte), puis chiffrer. Le chiffre ne remplace pas la réponse.
+- **Écarter les chiffres de la personne.** Un ratio, un taux ou un coût donnés par son comptable ou dans la question
+  s'utilisent tels quels pour tous les scénarios ; ses propres taux ne servent qu'en contrôle, présenté après. Ne pas
+  conclure sur un autre ratio que celui de la question.
+- **Une phrase d'ouverture que le tableau contredit.** Écrire la conclusion après le tableau et la relire contre lui
+  (quel scénario a le net le plus haut, avant et après impôt).
 - **Se verser des dividendes sans bénéfice distribuable** ou avant l'approbation des comptes : c'est un dividende fictif
   (fiche `affectation-resultat-dividendes-fr`).
 - **Confondre l'enveloppe et la trésorerie.** Une société peut avoir un bénéfice sans argent disponible.
 - **Oublier l'impôt sur les sociétés.** Les dividendes se prennent sur ce qui reste après lui.
 - **Appliquer 30 % à des dividendes de 2026.** Le taux est de 31,4 % pour les dividendes payés depuis le 01/01/2026.
+- **Dire que la flat tax ne porte que sur une partie du dividende** d'un gérant majoritaire : l'impôt de 12,8 % porte sur
+  tout le dividende brut ; seuls les prélèvements sociaux de 18,6 % laissent la place aux cotisations sur la fraction
+  au-delà du seuil de 10 %.
+- **Refuser le taux réduit de 15 % parce qu'un associé est une société ou un fonds** sans regarder sa forme : certains fonds
+  sont neutralisés pour le seuil de 75 %.
+- **Oublier l'acompte de 12,8 % et sa dispense**, ou en donner la date limite sans dire pour quelle année de paiement elle vaut.
+- **Poser une hypothèse comme un fait**, ou titrer un résultat qui en dépend (foyer, statut, part détenue) : le titre et
+  l'introduction donnent le résultat qui ne dépend d'aucune hypothèse non confirmée, l'autre vient ensuite, conditionnel.
 - **Croire le capital de 1 € sans conséquence en EURL ou en SARL.** Au-delà de 10 % du capital, les dividendes du gérant
   majoritaire supportent des cotisations ; augmenter le capital ou les comptes courants a un coût et des conséquences
   (un capital versé est bloqué) à peser avant de choisir.
@@ -164,14 +285,14 @@ de chiffrer. Seul le gérant majoritaire (travailleur indépendant) n'a pas de t
 ## Méthodes proposées (jamais imposées)
 
 1. **Du besoin du foyer au mélange de rémunération** : partir de ce dont le foyer a besoin chaque mois, puis du revenu
-   que la société peut financer, et tester trois niveaux de salaire. Détails : `methode-besoin-du-foyer`.
+   que la société peut financer, et tester trois niveaux de salaire. Détails : [Méthode : du besoin du foyer au mélange de rémunération](references/methode-besoin-du-foyer.md).
 2. **Les trois scénarios et le balayage** : salaire, dividendes, mixte sur la même enveloppe, lire le balayage de 0 à
-   100 %, puis passer en revue ce qui n'est pas dans le chiffre. Détails : `methode-trois-scenarios`.
+   100 %, puis passer en revue ce qui n'est pas dans le chiffre. Détails : [Méthode : les trois scénarios et le balayage](references/methode-trois-scenarios.md).
 
 Elles ne se valent pas toujours : la première convient à un créateur dont la première question est « de quoi ai-je besoin
 pour vivre ? » et dont la société n'a pas encore de bénéfice ; la seconde à un dirigeant dont la société dégage déjà un
 résultat. La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Les cas types et les
-questions à peser sont dans `cas-types-et-arbitrages` ; le vocabulaire dans `glossaire`.
+questions à peser sont dans [Cas types et arbitrages](references/cas-types-et-arbitrages.md) ; le vocabulaire dans [Glossaire](references/glossaire.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -184,25 +305,36 @@ questions à peser sont dans `cas-types-et-arbitrages` ; le vocabulaire dans `gl
    cite l'ordre de grandeur « autour de 40 à 45 % du net selon les sources secondaires, à vérifier » sans l'appliquer. Ne jamais en
    déduire un net ou un coût.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`) : c'est le cas du taux de la flat tax en 2026.
+4. **Pas de règle, de taux ni de calendrier « de mémoire ».** Une règle, un taux, un seuil ou une date que la fiche ne donne
+   pas ne s'avance pas : dire où le lire (Légifrance, impots.gouv.fr, Service-Public, Urssaf, simulateur de l'Urssaf) ou le
+   chercher sur la page officielle avant de répondre. Un site de cabinet, de presse ou de gestion de patrimoine se cite comme
+   tel, jamais comme « notice Urssaf » ni comme source officielle.
+
+5. **Répondre d'abord à la question posée**, dans la première phrase, avec le fait décisif même non demandé (statut,
+   bénéfice distribuable, date de paiement et dispense d'acompte, forme juridique manquante). Le calcul vient ensuite à
+   l'appui ; il ne remplace pas la réponse et ne la contredit pas.
+6. **Les données de la personne priment** sur les taux de la fiche ; **vérifier chaque chiffre avant de l'écrire** (chaîne de
+   soustractions, sens de la conclusion, seuil de retraite) et dire le niveau de preuve de chaque affirmation (lu sur une
+   page officielle à telle date, ou non relevé).
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la
 personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur « dirigeant ».
+L'exécution exacte est servie par le connecteur, avec le service de calcul pour les dirigeants.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `remuneration_dirigeant_comparer` (nom servi : `orizon_remuneration_dirigeant_comparer`) | Pour une enveloppe : salaire, dividendes et mixte, avec coût pour la société, cotisations, impôt sur les sociétés et impôt économisé, réserve légale, flat tax ou barème (le moins cher retenu), cotisations sur les dividendes au-delà de 10 % du capital pour le gérant majoritaire, net avant et après impôt sur le revenu, balayage de 0 à 100 % de salaire, hypothèses et ce qui n'est pas calculé | Dès qu'une enveloppe et une forme sont connues |
+| `remuneration_dirigeant_comparer` (nom servi : `originskill_remuneration_dirigeant_comparer`) | Pour une enveloppe : salaire, dividendes et mixte, avec coût pour la société, cotisations, impôt sur les sociétés et impôt économisé, réserve légale, flat tax ou barème (le moins cher retenu), cotisations sur les dividendes au-delà de 10 % du capital pour le gérant majoritaire, net avant et après impôt sur le revenu, balayage de 0 à 100 % de salaire, hypothèses et ce qui n'est pas calculé | Dès qu'une enveloppe et une forme sont connues |
 
 Entrées : `forme_juridique` est indispensable, avec `enveloppe_eur` pour comparer salaire et dividendes (sans enveloppe,
 donner `remuneration_brute_cible_eur`, `cout_total_salaire_eur` ou des dividendes voulus). `remuneration_brute_cible_eur` : le brut annuel voulu ; l'outil rend le coût pour
@@ -232,7 +364,7 @@ la question à poser ; `prudence` se dit une fois. Chaque appel répond sous la 
 Sans taux de cotisations pour le gérant majoritaire, l'outil NE chiffre PAS (ni net, ni coût du salaire) : il rend la question
 décisive (taux réel lu sur l'appel de cotisations ou au simulateur de l'Urssaf, **et sur quelle base il est exprimé**) et cite, sans
 l'appliquer, la règle indicative `cotisations-gerant-majoritaire-taux-indicatif` (autour de 40 à 45 % du net selon des sources
-secondaires non officielles, pages non relues, `garanti: non`). Relancer avec le taux de la personne, qui déclenche le calcul.
+secondaires non officielles, pages non relues, règle non vérifiée). Relancer avec le taux de la personne, qui déclenche le calcul.
 `cotisations_tns_pct_assiette` est le taux sur l'assiette (la rémunération brute versée et la fraction de dividendes
 au-delà de 10 % du capital : la forme que donne un expert-comptable) ; `cotisations_tns_pct_du_net` est le même taux sur
 la rémunération nette (45 % du net valent environ 31 % de l'assiette ; l'outil convertit et le dit). Ne pas confondre les
@@ -251,10 +383,9 @@ L'outil calcule ; il ne rédige rien, n'envoie rien et ne recommande rien. Le ch
 | Suivre une méthode (« guide-moi pour décider ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« le salaire minimum, ça sert à quoi ? ») | Conversation libre, faits justes, sans chiffre inventé | outil seulement si une enveloppe est donnée |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les cas types restent utiles. Le calcul exact, les lignes de cotisations et
-les règles servies ne sont pas garantis : le dire, et indiquer `garanti: non`.
+Les connaissances, les pièges, les méthodes et les cas types restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 
 ## Documents
 
@@ -267,220 +398,36 @@ comparaison ne contient pas.
 
 Les taux officiels de cotisations par poste du gérant majoritaire en 2026 (seul un ordre de grandeur indicatif non officiel est porté, avec ses sources secondaires) ; le taux d'accident du travail, le versement mobilité, la
 prévoyance et la mutuelle obligatoires, la formation professionnelle et la taxe d'apprentissage ; le montant de la pension
-(seuls les trimestres validés sont comptés, d'après une règle non relue en ligne) ; les modalités 2026 de l'ACRE et des autres aides de début d'activité ; la décote et le
+(seuls les trimestres validés sont comptés) ; les modalités 2026 de l'ACRE et des autres aides de début d'activité ; la décote et le
 plafonnement du quotient familial de l'impôt sur le revenu ; le barème des revenus de 2026 ; les contributions sur les hauts
-revenus ; l'assiette exacte des cotisations sur les dividendes du gérant majoritaire (application ou non de l'abattement de
-40 %) ; les règles de décision de la rémunération selon les statuts. Pour chacun, le dire et orienter vers l'Urssaf, le
+revenus ; l'assiette exacte des cotisations sur les dividendes du gérant majoritaire (le texte prévoit un abattement de 26 % sur l'assiette,
+son effet sur les taux n'est pas relevé ; l'application de l'abattement de 40 % des dividendes n'est pas relevée) ; les règles de décision de la rémunération selon les statuts. Pour chacun, le dire et orienter vers l'Urssaf, le
 simulateur de l'Urssaf, les statuts ou un professionnel pour un enjeu important.
 
-### Annexe : cas-types-et-arbitrages
+## Annexes
 
-# Cas types et arbitrages
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-Cas types pour situer une question, avec ce qui décide et les questions à peser. Les chiffres viennent du calcul, à la date
-du relevé du 30/09/2026 ; ce sont des exemples, pas des règles.
-
-## A. Président de SASU, première année, bénéfice faible ou nul
-
-- Ce qui décide : la trésorerie, pas l'optimisation. Sans bénéfice, pas de dividendes ; un salaire n'est possible que si la
-  société peut le financer.
-- À peser : le niveau de rémunération qui couvre le besoin du foyer ; ce que le dirigeant accepte de ne pas valider en retraite
-  ou en protection la première année (un trimestre se valide à 1 803 € bruts en 2026, soit 7 212 € pour l'année : une petite
-rémunération annuelle suffit à valider les quatre trimestres, c'est un seuil bas à atteindre, pas un salaire complet ; règle
-non relue en ligne) ; les aides de début d'activité
-  (modalités 2026 non relevées ici).
-- À ne pas faire : se verser des dividendes au prétexte que le compte bancaire est approvisionné. Il faut un bénéfice distribuable et
-  l'approbation des comptes (fiche `affectation-resultat-dividendes-fr`).
-
-## B. Président de SASU, société qui dégage un résultat
-
-- Exemple : 100 000 € avant rémunération et impôt sur les sociétés, capital de 1 000 €, célibataire : tout en salaire laisse
-  49 123,84 € nets après impôt sur le revenu, tout en dividendes 58 691,77 € (barème retenu), moitié-moitié 56 097,11 €.
-- Ce qui décide : les dividendes ne supportent aucune cotisation en SAS, donc l'écart de net favorise souvent les dividendes.
-- À peser : la retraite et la protection que seul le salaire ouvre ; la prévoyance et la mutuelle ; un projet de crédit (demander
-  à la banque comment elle lit salaire et dividendes) ; les autres revenus du foyer, qui changent le choix entre flat tax et
-  barème.
-
-## C. Gérant associé unique d'EURL à l'IS, capital de 1 000 €
-
-- Ce qui décide : le seuil de 10 % du capital. Avec 1 000 € de capital et sans compte courant, le seuil est de 100 € : presque
-  tous les dividendes supportent des cotisations de travailleur indépendant, au lieu des prélèvements sociaux de 18,6 %.
-- Illustration avec un taux supposé de 45 % de la rémunération nette (ordre de grandeur de sites professionnels, non
-  officiel, à remplacer par le taux du simulateur de l'Urssaf) : 100 000 € d'enveloppe laissent environ 57 240,84 € nets après
-  impôt en tout salaire, 47 249,69 € en tout dividendes. Dans ce cas les dividendes ne sont plus l'avantage qu'ils sont en SASU.
-- Chiffrer une augmentation de capital : en donnant le montant de l'augmentation de capital, l'outil rend le seuil de 10 % avant et après et le gain
-  annuel à dividendes constants (exemple de banc, capital et comptes courants du foyer de 23 000 €, 36 000 € de dividendes,
-  taux de 40 % supposé par l'expert-comptable : 33 700 € soumis à cotisations, puis 30 700 € après une augmentation de
-  30 000 €, soit 642 € par an avant impôt sur le revenu), puis l'effet distinct de la réserve légale à enveloppe constante.
-- À peser : relever le capital ou les comptes courants d'associés (un capital versé est bloqué, un compte courant est une
-  créance que la société doit rembourser) ; les cotisations supportées ouvrent des droits ; changer de forme juridique est
-  une autre question, hors de cette fiche.
-
-## D. SARL à plusieurs associés, gérant majoritaire
-
-- Ce qui décide : la part des dividendes qui revient au gérant et à son foyer, et la base du seuil de 10 % (capital, primes,
-  comptes courants du foyer). Les dividendes se partagent selon les parts : le reste va aux autres associés.
-- À peser : les autres associés n'ont pas les mêmes cotisations ; une rémunération du gérant réduit le bénéfice de tous ; la
-  décision suit les statuts (fiche `pv-decisions-associes-fr`).
-
-## E. SARL, gérant minoritaire ou égalitaire
-
-- Ce qui décide : le gérant est assimilé salarié, comme un président de SAS (l'outil le nomme « gérant assimilé salarié », jamais « président ») ; la règle des 10 % ne s'applique pas. Le calcul
-  se fait comme pour une SASU. Ce statut dépend de la détention des parts : le faire confirmer si la répartition change.
-
-## Questions à peser dans tous les cas
-
-1. Retraite : quels trimestres et quel niveau de pension veut-on construire ?
-2. Protection : indemnités en cas de maladie, invalidité, décès : différentes selon le statut, non chiffrées ici.
-3. Projets : crédit, location, autres besoins qui regardent les revenus déclarés.
-4. Trésorerie : la société peut-elle financer le salaire et les cotisations chaque mois ?
-5. Foyer : le conjoint a-t-il des revenus ? Le nombre de parts change la comparaison entre flat tax et barème.
-6. Horizon : un choix d'une année, ou un régime pour plusieurs années ? Les taux et le barème bougent chaque année.
-
-## Ce que le calcul ne dit pas
-
-La rémunération du dirigeant doit aussi rester cohérente avec son travail et la situation de la société ; ce que l'administration
-admet ou non n'est pas relevé ici. Pour un enjeu important, un professionnel peut relire la comparaison avec les chiffres réels
-de la société.
-
-### Annexe : glossaire
-
-# Glossaire
-
-| Terme | Définition courte |
-| --- | --- |
-| Enveloppe | Résultat annuel de la société avant rémunération du dirigeant et avant impôt sur les sociétés : ce qu'elle peut consacrer au dirigeant et à l'impôt. Ce n'est pas la trésorerie. |
-| Assimilé salarié | Statut social du président de SAS ou de SASU (et du gérant non majoritaire de SARL) : régime général de la Sécurité sociale, cotisations comme un salarié, sans assurance chômage. |
-| Travailleur indépendant (TNS) | Statut social du gérant majoritaire de SARL et du gérant associé unique d'EURL : cotisations propres aux indépendants, en réforme en 2026. |
-| Gérant majoritaire | En simplifiant, gérant qui détient plus de la moitié des parts de la SARL, seul ou avec son foyer. La définition exacte n'est pas relevée ici. |
-| Coût pour la société | Ce que la rémunération coûte vraiment : salaire brut plus cotisations patronales (assimilé salarié), ou rémunération brute versée (gérant majoritaire). |
-| Brut, net avant impôt, net après impôt | Brut : avant cotisations salariales. Net avant impôt : après cotisations et CSG-CRDS. Net après impôt : après l'impôt sur le revenu estimé. |
-| Cotisations patronales, salariales | Les premières sont payées par la société en plus du brut, les secondes sont retenues sur le brut. |
-| CSG, CRDS | Contributions sociales sur les revenus d'activité (9,2 % et 0,5 % en 2026) et, avec d'autres prélèvements, sur les revenus du capital (CSG à 10,6 % depuis le 01/01/2026). |
-| Plafond de la Sécurité sociale | Montant annuel (48 060 € en 2026) qui sépare les tranches de plusieurs cotisations. |
-| Impôt sur les sociétés (IS) | Impôt sur le bénéfice de la société : 15 % sur les premiers 42 500 € sous conditions, 25 % sinon. |
-| IS économisé | Différence entre l'impôt que la société paierait sans rémunération et celui qu'elle paie avec : le salaire est une charge déductible, pas le dividende. |
-| Dividende | Part du bénéfice distribuée aux associés après impôt sur les sociétés, réserve légale et décision des associés. Jamais déductible. |
-| Réserve légale | Prélèvement de 5 % du bénéfice jusqu'à ce qu'elle atteigne 10 % du capital : il reste dans la société. |
-| Flat tax (PFU) | Prélèvement forfaitaire unique sur les dividendes : 31,4 % en 2026 (12,8 % d'impôt et 18,6 % de prélèvements sociaux). |
-| Option pour le barème | Choix, pour tous les revenus du capital du foyer, d'imposer les dividendes au barème progressif avec un abattement de 40 %. |
-| Seuil de 10 % | Pour le gérant majoritaire : la part des dividendes qui dépasse 10 % du capital, des primes d'émission et des comptes courants du foyer supporte des cotisations. |
-| Dividendes voulus | Dividendes bruts, ou nets avant impôt sur le revenu (après cotisations sur la part au-delà de 10 % du capital et prélèvements sociaux), que la personne veut se verser ; l'outil en déduit l'enveloppe nécessaire. |
-| Taux indicatif | Ordre de grandeur des cotisations du gérant majoritaire (autour de 40 à 45 % de la rémunération nette selon des sources secondaires non officielles et non relues) : dit en clair, jamais appliqué à un montant. Sans taux fourni, l'outil ne chiffre ni le net ni le coût du salaire et pose la question. |
-| Part de salaire | Fraction de l'enveloppe consacrée à la rémunération (coût pour la société), de 0 à 100 %. |
-| Balayage | Le même calcul répété pour des parts de salaire de 0 à 100 % par pas de 10 %. |
-| Quotient familial | Division du revenu imposable du foyer par son nombre de parts avant d'appliquer le barème. |
-
-### Annexe : methode-besoin-du-foyer
-
-# Méthode : du besoin du foyer au mélange de rémunération
-
-Méthode proposée, jamais imposée. Elle convient à un créateur ou à un dirigeant dont la première question est « de quoi ai-je
-besoin pour vivre ? », surtout quand la société n'a pas encore de bénéfice ou que son résultat est incertain.
-
-## Les étapes
-
-1. **Chiffrer le besoin du foyer.** Combien faut-il recevoir chaque mois, net, pour payer logement, crédits et vie
-   courante ? Le noter en euros par mois, puis par an. C'est la personne qui le sait ; ne pas le deviner.
-2. **Situer la société.** Quel résultat annuel avant rémunération et avant impôt sur les sociétés (l'enveloppe) la société
-   peut-elle viser, et quelle trésorerie a-t-elle vraiment ? Une première année peut n'avoir aucun bénéfice : dans ce cas les
-   dividendes ne sont pas possibles, seul un salaire est envisageable si la trésorerie le permet.
-3. **Fixer un plancher de salaire.** C'est le niveau qui couvre le besoin net du foyer, ou qui valide des droits
-   (retraite, protection). Le calcul donne le seuil qui valide les quatre trimestres de retraite
-   (7 212 € bruts par an en 2026, d'après une règle non relue en ligne ; à confirmer auprès de la
-   caisse de retraite) ; le seuil se compare au besoin du foyer : le plancher est le plus haut des deux.
-4. **Faire tourner la comparaison à trois niveaux de salaire.** Avec l'enveloppe, appeler le calcul en faisant varier la
-   part de salaire (par exemple le plancher, un niveau intermédiaire, tout en salaire) et lire le net après impôt et le coût
-   pour la société de chaque niveau.
-5. **Ajouter les dividendes seulement quand ils sont possibles.** Il faut un bénéfice distribuable, l'approbation des
-   comptes et une décision des associés (fiche `affectation-resultat-dividendes-fr`). Pour un gérant majoritaire, regarder le
-   seuil de 10 % avant.
-6. **Dire ce qui n'est pas dans le chiffre.** Retraite, prévoyance, chômage, aides de début d'activité, cotisations propres à
-   l'entreprise : les énumérer, et dire lesquelles la personne doit vérifier.
-7. **Revoir chaque année.** Les taux, l'enveloppe et la situation du foyer changent : refaire la comparaison à chaque
-   exercice et à chaque changement important.
-
-## Questions à poser (la plus discriminante d'abord)
-
-- Quel statut exact : président de SAS ou de SASU, gérant associé unique d'EURL, gérant de SARL majoritaire ou non ?
-- Quel besoin net mensuel pour le foyer ?
-- Quel résultat la société peut-elle viser sur l'année, avant toute rémunération ?
-- Quel capital, et quels comptes courants d'associés, pour un gérant majoritaire ?
-- Quels autres revenus dans le foyer, et combien de parts fiscales ?
-
-## Limites
-
-La méthode part du besoin et non du meilleur net : elle peut conduire à un salaire plus élevé que le calcul seul ne le
-proposerait, pour valider des droits ou pour rassurer une banque (comment un établissement lit un salaire et des dividendes
-n'est pas relevé ici). Elle ne dit rien d'un changement de forme juridique.
-
-### Annexe : methode-trois-scenarios
-
-# Méthode : les trois scénarios et le balayage
-
-Méthode proposée, jamais imposée. Elle convient à un dirigeant dont la société dégage déjà un résultat et qui veut voir
-l'effet de chaque répartition sur le net, l'impôt sur les sociétés et les prélèvements.
-
-## Les étapes
-
-1. **Fixer l'enveloppe et le statut.** Forme juridique, statut du gérant de SARL, résultat annuel avant rémunération et avant
-   impôt sur les sociétés. Poser en début de réponse les hypothèses prises faute d'information.
-2. **Appeler le calcul.** Trois scénarios sur la même enveloppe : tout en salaire, tout en dividendes, mixte (une part de salaire
-   au choix de la personne, la moitié par défaut). Le calcul rend aussi un balayage de 0 à 100 % de salaire par pas de 10 %.
-3. **Lire dans l'ordre.** D'abord le net après impôt sur le revenu de chaque scénario ; ensuite le coût pour la société ;
-   puis l'impôt sur les sociétés économisé et les cotisations ; enfin, pour un gérant majoritaire, la part des dividendes
-   soumise à cotisations.
-4. **Repérer les effets qui bougent.** La flat tax contre le barème (l'option est globale pour le foyer), les tranches du
-   plafond de la Sécurité sociale, le taux réduit d'impôt sur les sociétés qui s'arrête à 42 500 € de bénéfice, le seuil de
-   10 % du capital. Un point du balayage qui saute d'un pas à l'autre s'explique par l'un d'eux.
-5. **Ne pas prendre le meilleur point pour une recommandation.** Le point le plus haut du balayage est le plus haut net
-   après impôt, pas le meilleur choix : il ne tient compte ni de la retraite ni de la prévoyance ni de la trésorerie.
-6. **Passer en revue ce qui n'est pas dans le chiffre.** Retraite (trimestres, montant), prévoyance et mutuelle, chômage
-   (aucun droit pour un président ou un gérant majoritaire), aides de début d'activité, cotisations propres à l'entreprise,
-   décote et plafonnement du quotient familial de l'impôt sur le revenu.
-7. **Conclure avec les hypothèses et le statut de la source.** Dire que les taux de 2026 sont appliqués, que le barème de
-   l'impôt sur le revenu est celui des revenus de 2025 et que les règles n'ont pas toutes été relues sur les pages
-   officielles (le champ `garanti`).
-
-## Cas du gérant majoritaire
-
-Le taux officiel de cotisations du gérant n'est pas relevé. Demander le taux (simulateur de l'Urssaf, expert-comptable) et sa
-base (sur la rémunération nette ou sur l'assiette). Sans taux, l'outil NE chiffre PAS : ni net ni coût du salaire, la question décisive est posée (un ordre de grandeur
-autour de 40 à 45 % du net selon les sources secondaires, à vérifier, est dit en clair sans être appliqué à un montant ; ne jamais en
-tirer un net mensuel). Avec le taux de la personne, le calcul se fait. Le même taux sur
-l'assiette est appliqué à la part des dividendes au-delà de 10 % du capital, des primes et des comptes courants du foyer, ce
-qui est une approximation à dire.
-
-## Quand la personne donne un objectif plutôt qu'une enveloppe
-
-- **Un salaire voulu** : en brut ou en coût total pour la société.
-- **Des dividendes voulus** : bruts ou nets avant impôt sur le revenu ; l'outil rend l'enveloppe nécessaire, avec l'impôt sur les sociétés, la réserve légale et, pour
-  un gérant majoritaire, la part soumise à cotisations.
-- **Une augmentation de capital** : elle déplace le seuil de 10 % (gain annuel à dividendes
-  constants) et elle fait monter la réserve légale (moins de dividendes distribués à enveloppe constante). Ces deux effets se
-  lisent séparément : comparer « avant » et « après » à enveloppe constante mélange les deux et fausse le gain. Sans dividendes
-  visés ni enveloppe, poser la question au lieu de chiffrer.
-
-## Limites
-
-Un exercice de douze mois, tout le bénéfice distribué dans le scénario dividendes, pas de pertes antérieures, pas de réserves
-statutaires. Pour le distribuable exact : fiche `affectation-resultat-dividendes-fr`.
+- [Cas types et arbitrages](references/cas-types-et-arbitrages.md)
+- [Glossaire](references/glossaire.md)
+- [Méthode : du besoin du foyer au mélange de rémunération](references/methode-besoin-du-foyer.md)
+- [Méthode : les trois scénarios et le balayage](references/methode-trois-scenarios.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Comparer salaire, dividendes ou mélange des deux pour un dirigeant** (outil `orizon_remuneration_dirigeant_comparer`) : Pour un résultat donné, compare ce qui reste au dirigeant (et ce que coûte la société) selon qu'il se paie en salaire, en dividendes ou en mélangeant les deux.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Comparer salaire, dividendes ou mélange des deux pour un dirigeant** (outil `originskill_remuneration_dirigeant_comparer`) : Pour un résultat donné, compare ce qui reste au dirigeant (et ce que coûte la société) selon qu'il se paie en salaire, en dividendes ou en mélangeant les deux.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

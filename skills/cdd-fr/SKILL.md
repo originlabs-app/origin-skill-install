@@ -1,9 +1,10 @@
 ---
 name: cdd-fr
 description: "Terminer, renouveler ou enchaîner un CDD. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un CDD approche de son terme : que faire, quoi payer, quels documents remettre ; Calculer la prime de fin de contrat (indemnité de précarité), ou savoir si elle est due ; Vouloir renouveler un CDD, ou en conclure un nouveau sur le même poste : combien de fois, jusqu'à quelle durée, avec quel délai de carence."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/09/2026 et le 10/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/09/2026 et le 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Terminer, renouveler ou enchaîner un CDD
 
@@ -80,7 +81,7 @@ plafonnée à un mois de salaire.
 **Renouvellement et durée maximale.** À défaut d'accord de branche : deux renouvellements, et
 une durée totale, renouvellements compris, plafonnée (18 mois en règle générale, moins ou plus
 dans des cas précis, et un régime propre au CDD à objet défini). Les règles datées sont dans
-`regles-terme-renouvellement`. Un accord de branche peut prévoir autre chose,
+[Règles datées : cas de recours, terme, durée maximale, renouvellement](references/regles-terme-renouvellement.md). Un accord de branche peut prévoir autre chose,
 et les CDD conclus au titre de certains recours particuliers échappent à ces limites : lire la
 convention et qualifier le recours avant de conclure.
 
@@ -122,10 +123,10 @@ valeurs sont « à confirmer selon la convention applicable ».
 
 1. **Fin de CDD en quatre questions** : où en est le terme, que devient la relation (fin,
    renouvellement, CDI), que doit-on payer et remettre, et un nouveau CDD sur ce poste est-il
-   prévu. Détails : `methode-fin-de-cdd`.
+   prévu. Détails : [Méthode : fin de CDD en quatre questions](references/methode-fin-de-cdd.md).
 2. **Contrôle de régularité avant l'échéance** : relire le CDD point par point pour repérer ce
    qui expose à une requalification, puis décider avec un juriste si besoin. Détails :
-   `methode-controle-regularite`.
+   [Méthode : contrôle de régularité d'un CDD avant l'échéance](references/methode-controle-regularite.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
 
@@ -141,15 +142,15 @@ bonnes habitudes quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur RH partagé avec les fiches
+L'exécution exacte est servie par le connecteur, avec le service de calcul pour les ressources humaines, commun aux fiches
 `contrat-travail-fr`, `rupture-periode-essai-fr`, `rupture-conventionnelle-fr` et
 `licenciement-employeur-fr`.
 
@@ -161,12 +162,12 @@ L'exécution exacte est servie par le connecteur, sur le moteur RH partagé avec
 | `delais_rh_calculer` (`cdd_carence_reprise`) | Date de reprise au plus tôt après la carence, d'après la fin du contrat et les jours d'ouverture de l'établissement (liste de jours de la semaine ; fériés comptés fermés sauf indication) ; sans les jours d'ouverture, la date pour trois calendriers usuels avec la question | La personne veut savoir à partir de quand elle peut reprendre quelqu'un sur le même poste |
 | `delais_rh_calculer` (`cdd_dossier_fin`) | Fin du contrat, prime de fin de contrat (mêmes règles que `indemnites_calculer`) et pièces de fin à prévoir ; les délais de remise de ces pièces ne sont pas relevés, l'outil le dit | Le CDD arrive à son terme : que prévoir et que payer |
 | `situation_verifier` (blocs `contrat`, `risques`) | Contrôle des mentions du CDD (motif précis, terme, renouvellement, poste, convention, rémunération, caisse de retraite), signalement d'un CDD non écrit, signaux qui imposent un avocat ; bloc `essai` pour l'essai d'un CDD | On relit un CDD, ou un signal de risque apparaît |
-| `article_texte` (nom servi : `orizon_article_texte`) | Lire à la demande le texte officiel d'un article sur Légifrance, à une date donnée, et le comparer à nos relevés | Un point n'est pas relevé (requalification, carence, poursuite après le terme, accord de branche) ou un texte vient de changer |
-| `convention_collective` (nom servi : `orizon_convention_collective`) | Retrouver la convention collective (IDCC) à partir du SIREN ou d'un IDCC lu sur le contrat ; ne rend pas de texte de clause sur le CDD (thèmes préchargés : licenciement, préavis, essai, rupture conventionnelle) | La durée maximale, les renouvellements, la carence ou le taux de l'indemnité peuvent dépendre de la branche |
-| `convention_article` (nom servi : `orizon_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `orizon_fiche` ; sinon, renvoyer vers le texte de la convention sur Légifrance (liste des IDCC) sans citer d'article de mémoire.** |
+| `article_texte` (nom servi : `originskill_article_texte`) | Lire à la demande le texte officiel d'un article sur Légifrance, à une date donnée, et le comparer à nos relevés | Un point n'est pas relevé (requalification, carence, poursuite après le terme, accord de branche) ou un texte vient de changer |
+| `convention_collective` (nom servi : `originskill_convention_collective`) | Retrouver la convention collective (IDCC) à partir du SIREN ou d'un IDCC lu sur le contrat ; ne rend pas de texte de clause sur le CDD (thèmes préchargés : licenciement, préavis, essai, rupture conventionnelle) | La durée maximale, les renouvellements, la carence ou le taux de l'indemnité peuvent dépendre de la branche |
+| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, renvoyer vers le texte de la convention sur Légifrance (liste des IDCC) sans citer d'article de mémoire.** |
 
 Le terme, la durée maximale et le renouvellement se calculent avec `cdd_terme_renouvellement` ; les règles datées
-correspondantes sont aussi dans `regles-terme-renouvellement` et se citent avec leur date de relevé.
+correspondantes sont aussi dans [Règles datées : cas de recours, terme, durée maximale, renouvellement](references/regles-terme-renouvellement.md) et se citent avec leur date de relevé.
 Une entrée que l'outil ne comprend pas est dite dans `manquant` : la corriger, ne jamais la laisser passer.
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /
@@ -181,11 +182,9 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 | Suivre une méthode (« guide-moi ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi une prime de précarité ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Les règles datées, les calculs
-exacts et les cas de référence du moteur ne sont pas garantis : le dire, et indiquer
-`garanti: non`.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 
 ## Documents
 
@@ -206,174 +205,36 @@ conséquences de la requalification ; rupture anticipée ; accords de branche su
 renouvellements et le taux de l'indemnité ; interdits de recours. Pour chacun, lire le texte
 (`article_texte`) ou la convention avant de conclure, et le dire au client.
 
-### Annexe : glossaire
+## Annexes
 
-# Glossaire
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-| Terme | Définition courte |
-| --- | --- |
-| CDD | Contrat de travail à durée déterminée, conclu pour une tâche précise et temporaire dans un cas listé par la loi. |
-| Terme | Date de fin du CDD ; précise, ou fixée par un événement (retour du remplacé, objet réalisé) quand la loi l'admet. |
-| Durée minimale | Durée en dessous de laquelle un CDD à terme imprécis ne peut se terminer. |
-| Indemnité de fin de contrat | Dite « prime de précarité » : complément de salaire dû à la fin du CDD, sauf exclusion. |
-| Rémunération brute totale | Assiette de l'indemnité : ce qui a été versé au salarié pendant le contrat. |
-| Délai de carence | Temps à respecter avant un nouveau CDD sur le même poste. |
-| Jour ouvrable | Tous les jours sauf le dimanche et les jours fériés (le samedi compte). |
-| Jour d'ouverture | Jour où l'entreprise ou l'établissement est ouvert (base de la carence). |
-| Renouvellement | Prolongation du CDD par clause du contrat ou avenant soumis au salarié avant le terme initial. |
-| Requalification | Décision du juge qui transforme un CDD irrégulier en CDI. |
-| Objet défini | CDD des ingénieurs et cadres conclu pour un projet, sur accord de branche ou d'entreprise. |
-| IDCC | Identifiant de la convention collective applicable. |
-
-### Annexe : liens-ressources
-
-# Ressources : fin de CDD
-
-Pays : France, secteur privé. Les règles datées sont dans les règles RH d'OriginSkill : chaque calcul cite l'article, son lien Légifrance et la date du dernier relevé. Cette page donne les
-liens utiles et les pièces à demander ; elle ne remplace pas la règle citée par l'outil.
-
-## Pièces à demander au client
-
-- Le CDD signé, ses avenants et leurs dates de remise.
-- La convention collective applicable (IDCC lu sur le contrat ou la fiche de paie).
-- Les bulletins de paie du contrat (rémunération brute totale versée).
-- Les CDD précédents sur le même poste (dates de début et de fin, renouvellements).
-- Toute proposition de CDI faite au salarié, avec sa réponse.
-
-## Textes du Code du travail relevés
-
-- Cas de recours : L1242-2. Terme : L1242-7. Durée maximale : L1242-8-1 ; objet défini : L1242-8-2.
-- Mentions : L1242-12. Transmission : L1242-13. Essai du CDD : L1242-10 et L1242-11.
-- Indemnité de fin : L1243-8 ; taux réduit : L1243-9 ; exclusions : L1243-10 ; poursuite en CDI et
-  essai : L1243-11. Renouvellement : L1243-13-1.
-- Carence (formule supplétive) : L1244-3-1. Requalification (retard de transmission) : L1245-1.
-- Documents de fin de contrat : D1234-6 (certificat de travail), R1234-9 (attestation France Travail).
-- Légifrance : https://www.legifrance.gouv.fr
-- Service-Public, conclusion d'un CDD (F36) : https://www.service-public.fr/particuliers/vosdroits/F36
-- Convention collective : https://www.legifrance.gouv.fr/conv_coll/
-
-## Cas particuliers
-
-Rupture anticipée, inaptitude d'un salarié en CDD, salarié protégé, intérim, apprentissage et
-fonction publique : hors de cette fiche ; orienter vers un juriste en droit du travail.
-
-### Annexe : methode-controle-regularite
-
-# Méthode : contrôle de régularité d'un CDD avant l'échéance
-
-À utiliser quand la fin approche, ou quand un CDD a été enchaîné ou renouvelé. La structure est la
-nôtre ; les points de contrôle viennent des textes relevés. Le contrôle repère ce qui expose à une
-requalification, il n'en mesure pas les conséquences et ne juge pas le motif.
-
-1. **Écrit et transmission.** Le CDD existe-t-il par écrit ? A-t-il été remis dans les deux jours
-   ouvrables suivant l'embauche (calcul des délais d'une procédure de ressources humaines, cas du CDD) ? Un contrat sans écrit est réputé
-   CDI ; un simple retard de remise ne requalifie pas, mais coûte au plus un mois de salaire.
-2. **Mentions.** Motif précis, nom et qualification du remplacé si c'est un remplacement, terme
-   ou durée minimale, clause de renouvellement, essai, poste, convention collective, rémunération,
-   caisse de retraite et prévoyance : `situation_verifier` (bloc `contrat`).
-3. **Recours.** Le motif décrit-il une tâche précise et temporaire, dans un des cas listés ? Un
-   « pic d'activité » ou un « renfort » n'est pas un motif en soi. Un poste permanent couvert par
-   des CDD successifs est le signal typique.
-4. **Durée et renouvellements.** Total renouvellements compris sous la durée maximale du cas ;
-   pas plus de renouvellements que permis ; avenant de renouvellement signé avant le terme initial.
-5. **Enchaînement.** Un CDD précédent sur le même poste ? Carence respectée, exception écartée ?
-6. **Décision.** Point conforme : fin ou renouvellement normal. Point douteux : lire le texte
-   (`article_texte`) ou la convention ; litige, demande de requalification ou salarié protégé :
-   avocat, sans rédiger d'acte.
-
-Exemple : un CDD de « surcroît d'activité » de 6 mois, renouvelé deux fois à des dates
-successives, sur un poste occupé la veille par un autre CDD : contrôler d'abord la durée totale et
-la carence, puis le motif. Approche concurrente : la **revue annuelle des CDD** par le cabinet
-d'expertise comptable, plus légère et calendaire, sans contrôle des mentions ni du motif.
-
-### Annexe : methode-fin-de-cdd
-
-# Méthode : fin de CDD en quatre questions
-
-La structure est la nôtre ; les règles et leurs dates viennent des outils et de la fiche
-« règles datées ». Aucune promesse de résultat : la méthode réduit les oublis, elle ne remplace
-ni le contrat, ni la convention, ni un juriste.
-
-1. **Où en est le terme ?** Lire le contrat : date de terme précise, ou durée minimale et
-   événement de fin (retour du remplacé, fin de la saison, objet réalisé). Noter la date de fin
-   réelle et le nombre de renouvellements déjà faits. Pour savoir combien de renouvellements
-   restent, jusqu'à quand le contrat peut aller et avant quand soumettre l'avenant :
-   `delais_rh_calculer` (`cdd_terme_renouvellement`).
-2. **Que devient la relation ?** Trois voies : elle s'arrête ; le CDD est renouvelé (avenant ou
-   clause, avant le terme initial, dans le nombre et la durée maximale) ; elle se poursuit en CDI.
-   Si la personne hésite, dérouler chaque voie avec ses conséquences plutôt que d'attendre sa
-   décision.
-3. **Que payer et remettre ?** Indemnité de fin de contrat avec le calcul des indemnités
-   de rupture (cas de la fin de CDD), en confirmant les deux points qui la font varier : un cas d'exclusion joue-t-il,
-   un accord prévoit-il un taux réduit ? Puis dernier bulletin (indemnité mentionnée), certificat
-   de travail, attestation pour France Travail. Le calcul des délais (cas du dossier de fin de CDD) réunit
-   la fin du contrat, la prime et ces pièces ; leurs délais de remise ne sont pas relevés, le dire.
-4. **Un nouveau CDD est-il prévu sur ce poste ?** Si oui, carence avec le calcul des délais
-   (cas du CDD), après avoir confirmé qu'aucune exception ni accord de branche ne joue ; sinon, ne
-   rien calculer. Pour la date de reprise au plus tôt, le calcul des délais
-   (cas de la reprise après carence) avec les jours d'ouverture de l'établissement.
-
-Exemple : CDD de 30 jours, 3 600 € bruts versés, fin le 30 du mois, aucun accord ni exclusion,
-aucun CDI proposé. Indemnité : 360 €. Si un nouveau CDD sur le même poste est envisagé, la
-carence supplétive est de 10 jours d'ouverture (un tiers de 30), sous réserve d'une exception
-ou d'un accord de branche.
-
-Approche concurrente : le **tableau de suivi des CDD** tenu par la paie (date de fin, alerte à
-30 jours). Il évite les oublis d'échéance, mais ne pose ni la question du renouvellement, ni celle
-de la carence, ni celle des exclusions de l'indemnité.
-
-### Annexe : regles-terme-renouvellement
-
-# Règles datées : cas de recours, terme, durée maximale, renouvellement
-
-Textes du Code du travail relevés sur Légifrance. La colonne « Texte relevé le » est la date à
-citer quand on donne la règle : **règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si
-l'enjeu est important**. Un accord de branche peut prévoir autre chose : lire la convention.
-
-| Règle | Article | En vigueur depuis | Texte relevé le | Lien |
-| --- | --- | --- | --- | --- |
-| Cas de recours : tâche précise et temporaire, remplacement d'un salarié, accroissement temporaire d'activité, emploi saisonnier ou d'usage, remplacement d'un chef d'entreprise ou d'exploitation, objet défini (ingénieurs et cadres, sur accord) | L1242-2 | 12/08/2018 | 07/10/2026 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037312980 |
-| Terme : fixé avec précision dès la conclusion ; durée minimale admise pour le remplacement d'un absent ou d'un salarié suspendu, l'attente d'un CDI, le saisonnier ou l'usage, le remplacement d'un chef d'entreprise ou d'exploitation, l'objet défini ; fin avec l'absence ou l'objet | L1242-7 | 10/08/2016 | 07/10/2026 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033024651 |
-| Durée totale maximale, renouvellements compris, à défaut d'accord de branche : 18 mois ; 9 mois (attente d'un salarié recruté en CDI, travaux urgents de sécurité) ; 24 mois (exécution à l'étranger, départ définitif précédant la suppression du poste, commande exceptionnelle à l'exportation, durée initiale d'au moins 6 mois et CSE consulté) | L1242-8-1 | 24/09/2017 | 07/10/2026 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643961 |
-| CDD à objet défini : 18 mois au minimum, 36 mois au maximum, non renouvelable | L1242-8-2 | 24/09/2017 | 07/10/2026 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639344 |
-| Renouvellement : deux fois, à défaut d'accord de branche, dans la limite de la durée maximale ; conditions dans le contrat ou dans un avenant soumis au salarié avant le terme initial | L1243-13-1 | 24/09/2017 | 07/10/2026 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639380 |
-| Indemnité de fin de CDD limitée à 6 % par accord, avec contreparties de formation | L1243-9 | 01/01/2019 | 07/10/2026 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037387744 |
-| Retard de transmission du CDD : pas de requalification, indemnité plafonnée à un mois de salaire | L1245-1 | 22/12/2017 | 07/10/2026 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036262152 |
-
-Précisions du texte :
-
-- La durée maximale de 18, 9 ou 24 mois **ne s'applique pas** au CDD conclu au titre de L1242-3
-  (recours propres, à qualifier à part) ni au CDD à objet défini.
-- Le renouvellement en deux fois **ne s'applique pas** au CDD conclu au titre de L1242-3.
-- L1242-2 : la version relevée date du 12/08/2018. La fin du CDD multi-remplacement (13/04/2025)
-  est signalée par la recherche du 27/09/2026 sans relecture du texte en vigueur : le relire
-  (`article_texte`) avant de conclure sur un remplacement de plusieurs salariés.
-- L1245-1 : seul le point sur le retard de transmission est relevé. Les autres cas de
-  requalification et leurs conséquences ne le sont pas.
-
-Exemple : un CDD de remplacement conclu pour 6 mois peut être renouvelé deux fois ; contrat
-initial et renouvellements ensemble ne dépassent pas 18 mois, sauf si la branche prévoit
-autrement. Un CDD conclu dans l'attente de l'arrivée d'un salarié en CDI plafonne à 9 mois.
+- [Glossaire](references/glossaire.md)
+- [Ressources : fin de CDD](references/liens-ressources.md)
+- [Méthode : contrôle de régularité d'un CDD avant l'échéance](references/methode-controle-regularite.md)
+- [Méthode : fin de CDD en quatre questions](references/methode-fin-de-cdd.md)
+- [Règles datées : cas de recours, terme, durée maximale, renouvellement](references/regles-terme-renouvellement.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Lire un article de votre convention collective** (outil `orizon_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
-- **Retrouver la convention collective d'une entreprise** (outil `orizon_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
-- **Calculer les délais d'une procédure de ressources humaines** (outil `orizon_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
-- **Calculer les indemnités légales de rupture** (outil `orizon_indemnites_calculer`) : Calcule au centime les montants légaux minimums d'une rupture de contrat : indemnité de licenciement, de fin de CDD, de préavis.
-- **Contrôler un contrat ou une situation de rupture** (outil `orizon_situation_verifier`) : Contrôle un contrat de travail ou une rupture côté employeur, et signale les situations où il faut un avocat (salarié protégé, grossesse, accident du travail…).
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
+- **Trouver les arrêts de la Cour de cassation sur une question** (outil `originskill_jurisprudence_cassation`) : Cherche, au moment de la question, les décisions de la Cour de cassation qui portent sur votre situation, avec leur date, leur numéro, leur résumé officiel et le lien vers la décision.
+- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
+- **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
+- **Calculer les indemnités légales de rupture** (outil `originskill_indemnites_calculer`) : Calcule au centime les montants légaux minimums d'une rupture de contrat : indemnité de licenciement, de fin de CDD, de préavis.
+- **Contrôler un contrat ou une situation de rupture** (outil `originskill_situation_verifier`) : Contrôle un contrat de travail ou une rupture côté employeur, et signale les situations où il faut un avocat (salarié protégé, grossesse, accident du travail…).
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

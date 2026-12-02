@@ -1,15 +1,16 @@
 ---
 name: acheter-ou-louer-fr
-description: "Acheter, financer ou louer un équipement. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un dirigeant va équiper l'entreprise (machine, ordinateurs, véhicule utilitaire, matériel de cuisine) et hésite entre payer comptant, emprunter, prendre un crédit-bail ou louer ; Un dirigeant a des devis de crédit-bail et de location longue durée et veut les comparer à un achat ; Un dirigeant veut savoir ce que l'impôt change : loyers déductibles, amortissement, impôt sur la revente."
+description: "Acheter, financer ou louer un équipement. Méthode professionnelle, avec ses pièges et ses questions à poser. À utiliser quand : Un dirigeant va équiper l'entreprise (machine, ordinateurs, véhicule utilitaire, matériel de cuisine) et hésite entre payer comptant, emprunter, prendre un crédit-bail ou louer ; Un dirigeant a des devis de crédit-bail et de location longue durée et veut les comparer à un achat ; Un dirigeant veut savoir ce que l'impôt change : loyers déductibles, amortissement, impôt sur la revente."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 07/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 07/10/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Acheter, financer ou louer un équipement
 
 Une seule tâche : savoir ce que coûte vraiment chaque façon d'avoir un équipement, pour choisir en connaissance de cause. Le loyer le plus bas n'est pas le coût le plus bas : il faut compter l'argent sorti, l'impôt économisé, les intérêts, ce que vaut le bien à la fin
 et la durée pendant laquelle on s'en sert. Les montants se calculent exactement mois par mois ; ce qui dépend d'un fait que la personne n'a pas donné (durée d'usage, valeur de revente, durée d'amortissement) donne une question, jamais un chiffre supposé.
-Fiche relue le 07/10/2026 ; les articles cités ont été lus sur Légifrance à cette date.
+Fiche mise à jour le 29/11/2026. Dans une réponse, citer le lien officiel et la date de version, jamais « lu le ».
 
 ## Quand l'utiliser
 
@@ -20,6 +21,8 @@ Fiche relue le 07/10/2026 ; les articles cités ont été lus sur Légifrance à
 
 Quand **ne pas** l'utiliser : le plan d'amortissement détaillé d'un achat, charge ou immobilisation (fiche `amortir-un-achat-fr`) ; la trésorerie mois par mois (fiche `tresorerie-12-mois-fr`) ; le dossier de prêt bancaire (pas encore de fiche) ;
 un entrepreneur individuel ou une société à l'impôt sur le revenu (coûts avant impôt seulement) ; l'immobilier (crédit-bail immobilier, bail commercial).
+
+Pour le besoin de trésorerie de l'activité, préférer `bfr-besoin-fonds-roulement-fr`. Pour un véhicule plafonné (tourisme et certains utilitaires), voir les limites dans la fiche.
 
 ## Les faits du calcul
 
@@ -34,11 +37,13 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 | **La valeur de revente à la fin de l'usage** | Elle réduit le coût de l'achat ; sans elle le bien est supposé sans valeur et l'achat paraît plus cher. |
 | **L'impôt de l'entreprise et la durée d'amortissement usuelle du bien** | Sans eux, les coûts sont donnés avant impôt. L'économie d'impôt dépend des loyers, des intérêts et de l'amortissement. |
 | **La TVA est-elle récupérable ?** | Sinon elle devient un coût et tous les montants se comptent toutes taxes comprises. |
-| **Est-ce une voiture particulière ?** | Les loyers et les amortissements sont plafonnés (article 39-4 du CGI) : l'effet fiscal n'est pas chiffré. |
+| **Quel véhicule exactement ?** | Ne jamais présumer : demander le genre et la catégorie inscrits sur la carte grise et, pour une voiture, son taux d'émission de dioxyde de carbone. Voiture particulière, mais aussi certains utilitaires : loyers et amortissements plafonnés (voir « Véhicule »). Sans cette réponse, traiter les deux cas, chiffrés, sans en choisir un. |
+| **Que comprend le loyer d'une location ?** | Entretien, assurance, pneus, véhicule de remplacement : sans cette réponse, ne pas conclure que l'achat est moins cher, car le loyer paie aussi des services. |
+| **Le bénéfice de l'entreprise, avant et après la charge étudiée** | Le taux d'impôt économisé dépend de la tranche où tombe le bénéfice (voir « Calculer l'impôt économisé »). |
 
 ## Connaissances du métier
 
-**La réponse courte.** Entre professionnels, les loyers d'un crédit-bail sont normalement déductibles en totalité du résultat, et si l'option d'achat est levée le bien devient celui du locataire, inscrit à son actif et amorti (BOFiP, doctrine sur le crédit-bail mobilier, lue le 07/10/2026).
+**La réponse courte.** Entre professionnels, les loyers d'un crédit-bail sont normalement déductibles en totalité du résultat, et si l'option d'achat est levée le bien devient celui du locataire, inscrit à son actif et amorti ([BOFiP BOI-BIC-BASE-60-20](https://bofip.impots.gouv.fr/bofip/800-PGP.html/identifiant=BOI-BIC-BASE-60-20-20120912), version du 12/09/2012).
 Un achat se déduit par l'amortissement réellement effectué dans la limite des usages (article 39 du CGI). L'impôt sur les sociétés est de 25 %, ou 15 % dans la limite de 42 500 euros de bénéfice pour les petites sociétés qui remplissent les conditions (article 219 du CGI).
 **Valables à la date de cette fiche** ; l'article 39 garde les mêmes règles à compter du 01/01/2027 (seul change le renvoi aux conséquences de la TVA sur l'amortissement) ; ensuite, la version applicable est dans le service ou sur la source officielle.
 
@@ -55,6 +60,48 @@ et l'on peut majorer les premiers loyers pour déduire davantage au début. Bpif
 qui demandent surtout un premier loyer et non un apport d'environ 20 %. Les pages de banques relevées par recherche (non ouvertes) présentent la location longue durée avec ses services (entretien, assistance) compris. Le calcul ne tranche pas entre ces points de vue : il chiffre le coût, et la décision garde sa part de souplesse, de risque de revente et de goût pour la propriété.
 Un avantage fiscal du crédit-bail est surtout un décalage dans le temps : sans taux d'actualisation, l'outil le compte comme neutre ; donner un taux le fait apparaître.
 
+## Règles à lire avant de calculer
+
+**Calculer l'impôt économisé.** L'impôt se calcule sur le bénéfice, tranche par tranche : 15 % sur les premiers 42 500 euros, 25 % au-delà, si les trois conditions de l'article 219, I b du CGI sont réunies (chiffre d'affaires de 10 millions d'euros au plus, capital entièrement libéré, capital détenu pour 75 % au moins par des personnes physiques ; [article 219 du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542939), version du 21/02/2026). Un bénéfice « avant ces charges » ne donne donc pas un taux unique : calculer l'impôt sans la charge, l'impôt avec la charge, et prendre la différence.
+Exemple, calculé à la main hors de l'outil : bénéfice de 50 000 euros, charge nouvelle de 10 000 euros. Impôt avant : 42 500 x 15 % + 7 500 x 25 % = 8 250 euros. Impôt après, sur 40 000 euros : 6 000 euros. Économie : 2 250 euros, soit 22,5 % de la charge, ni 15 % ni 25 %. Si tout le bénéfice reste sous 42 500 euros avant et après, l'économie est de 15 %. Les trois conditions se demandent (notamment la libération complète du capital) ; ne pas les présumer remplies.
+L'outil applique un taux unique à toute la charge : pour un bénéfice proche de 42 500 euros, refaire le calcul de l'économie à la main avec les deux tranches et le dire. Un plafond de 42 500 euros relevé par un projet de loi non voté n'est pas le droit en vigueur : ne pas l'utiliser.
+
+**Crédit-bail, côté locataire** ([BOFiP BOI-BIC-BASE-60-20](https://bofip.impots.gouv.fr/bofip/800-PGP.html/identifiant=BOI-BIC-BASE-60-20-20120912), version du 12/09/2012). Les loyers sont une charge déductible ; le bien n'est pas inscrit à l'actif du locataire pendant le contrat : il reste à l'actif du bailleur. Il n'entre à l'actif du locataire, pour s'amortir, qu'à la levée de l'option. Ne jamais justifier la déduction des loyers par « le bien est à l'actif ».
+Une condition de la déduction : le loyer doit appauvrir l'entreprise. Si l'option se lève à un prix anormalement bas au regard de la durée normale d'utilisation et de la période de location écoulée, une fraction des loyers est présumée acquitter un gain d'actif et n'est pas déductible (même document, n° 1). Quand le prix d'option est faible par rapport au prix du bien, le dire et renvoyer à l'expert-comptable ; ne pas affirmer que les loyers déduits « ne sont jamais remis en cause ».
+
+**Location longue durée sans option.** Les loyers sont une charge déductible. Un loyer qui comprend des services (entretien, assurance, remplacement) n'est pas un loyer de financement : n'en tirer aucun « taux implicite » sans retirer ces services, et ne pas désigner une option avant d'avoir leur valeur.
+
+**Véhicule : qui est plafonné.** Les plafonds de l'article 39-4 visent les « véhicules de tourisme » ([article 39, 4 du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542680), version du 21/02/2026 ; mêmes plafonds dans la [version à compter du 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053154402)), définis par l'[article L421-2 du code des impositions sur les biens et services](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051214938) :
+
+- les véhicules M1, sauf ceux destinés à un usage professionnel ou d'habitation ;
+- **certains utilitaires N1** ([article D421-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052040020), version jusqu'au 31/12/2026, reprise au [01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055155805)) : « camion pick-up » d'au moins cinq places assises, « camion » hors route d'au moins cinq places assises, « camionnette » qui a, ou peut recevoir par une manipulation aisée, au moins trois rangs de places assises (exclusion réservée aux remontées mécaniques et domaines skiables, sur attestation) ;
+- les autres utilitaires ne sont pas plafonnés. Ne jamais écrire « utilitaire, donc aucun plafond » sans avoir vérifié la carrosserie et le nombre de places ou de rangs.
+
+| Plafond (prix toutes taxes comprises) | Véhicule immatriculé selon la méthode WLTP : CO2 en g/km | Autre véhicule : CO2 en g/km |
+| --- | --- | --- |
+| 30 000 € | moins de 20 | moins de 20 |
+| 20 300 € | de 20 à moins de 50 | de 20 à moins de 60 |
+| 18 300 € | de 50 à 160 (165 si acquis avant le 01/01/2021) | de 60 à 130 (acquis depuis le 01/01/2021) |
+| 9 900 € | plus de 160 (165 si acquis avant le 01/01/2021) | plus de 130 (depuis le 01/01/2021 ; seuils plus hauts de 2017 à 2020, lire l'article) |
+
+La méthode WLTP vaut, pour un véhicule M1 ou N1 complet courant, à partir d'une première immatriculation en France au 01/03/2020 ; d'autres dates pour les véhicules spéciaux, importés ou complétés ([article L421-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048637690)).
+
+**Quand la limite ne joue pas.** L'article 39, 4 réserve les justifications (« sauf justifications »). La limite ne joue pas pour les entreprises dont le véhicule est strictement nécessaire à l'activité en raison même de son objet (transport de personnes comme les taxis, auto-écoles, loueurs de véhicules) ([BOFiP BOI-BIC-AMT-20-40-50](https://bofip.impots.gouv.fr/bofip/4582-PGP.html/identifiant=BOI-BIC-AMT-20-40-50-20191218), § 50 et 260). Un métier qui a seulement besoin de se déplacer n'en fait pas partie.
+
+**Achat d'un véhicule plafonné.** Chaque année, la part de l'amortissement à réintégrer est : dotation x (prix TTC - plafond) / prix TTC. Elle compte quand même pour calculer la plus ou moins-value à la revente (article 39, 4). Carburant, entretien et réparations restent déductibles dans les conditions générales.
+
+**Location de plus de trois mois ou crédit-bail d'un véhicule plafonné** ([BOFiP BOI-BIC-AMT-20-40-50](https://bofip.impots.gouv.fr/bofip/4582-PGP.html/identifiant=BOI-BIC-AMT-20-40-50-20191218), version du 18/12/2019, § 230 à 290). La part de loyer non déductible correspond à l'amortissement pratiqué par le bailleur sur la fraction du prix au-dessus du plafond ; le locataire réintègre autant qu'un propriétaire qui aurait acheté au même prix. Calcul : annuité d'amortissement du bailleur x (prix TTC payé par le bailleur - plafond) / ce prix, le tout augmenté de la TVA, au prorata de la durée de location ; la date d'acquisition retenue est celle du bailleur. Le bailleur doit indiquer ce montant annuel dans le contrat : le demander, il prime sur toute estimation.
+
+**Avant d'avoir ce montant, donner un ordre de grandeur, dit comme estimation**, plutôt que de ne rien chiffrer. Hypothèses à écrire : le bailleur a payé le prix demandé à l'achat et amortit sur n années (en essayer deux, par exemple 4 et 5). Estimation par an = (prix TTC - plafond) / n. **La TVA y est déjà comprise** : le § 280 augmente de la TVA une fraction calculée sur l'amortissement du bailleur, et sous l'hypothèse d'un amortissement égal au prix hors taxes divisé par n, on retombe sur ce résultat ; ne rien ajouter. C'est une part du loyer : elle ne peut pas dépasser le loyer de la période. Exemple : véhicule à 36 000 € TTC, plafond de 18 300 €, 5 ans : 3 540 € par an, soit 295 € par mois (4 ans : 4 425 €, soit 368,75 € par mois). Comparer au loyer toutes taxes comprises quand la TVA n'est pas récupérable. Le vrai chiffre peut s'en écarter (remise obtenue par le loueur, durée, valeur résiduelle). Si le taux de CO2 est inconnu, chiffrer au moins 18 300 € et 30 000 €. **Ne jamais appliquer le rapport (prix - plafond) / prix à tout le loyer** : le loyer paie aussi les intérêts, la marge et les services.
+
+**TVA d'un véhicule.** Non récupérable pour les véhicules conçus pour transporter des personnes ou à usages mixtes, avec des exceptions (location, revente à l'état neuf, enseignement de la conduite...) : [annexe II du CGI, article 206](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049904359), version du 08/07/2024 ; [BOFiP BOI-RES-TVA-000161](https://bofip.impots.gouv.fr/bofip/14347-PGP.html/identifiant=BOI-RES-TVA-000161-20250430), version du 30/04/2025. Ce n'est pas la même définition que « véhicule de tourisme » : ne pas déduire l'une de l'autre. D'autres coûts (taxes annuelles sur les véhicules, avantage en nature si un salarié s'en sert en privé) se vérifient sur impots.gouv.fr et urssaf.fr, sans chiffre de mémoire.
+
+**Véhicule neuf à énergie propre** ([article 39 decies A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051217636), version du 16/02/2025 ; [BOFiP BOI-BIC-BASE-100-20](https://bofip.impots.gouv.fr/bofip/10079-PGP.html/identifiant=BOI-BIC-BASE-100-20-20250730), version du 30/07/2025). Déduction supplémentaire, hors amortissement : pour un véhicule électrique ou à hydrogène acquis neuf depuis le 1er janvier 2025 jusqu'au 31 décembre 2030, elle porte sur le surcoût par rapport au même véhicule à une autre énergie (devis du modèle équivalent comme preuve) : 115 % de 3,5 à 16 tonnes, 75 % au-delà de 16 tonnes, 40 % de 2,6 à moins de 3,5 tonnes (poids total autorisé en charge, lu sur la carte grise). Elle est répartie linéairement sur la durée normale d'utilisation, elle ne se déduit pas d'un coup ; l'économie d'impôt est le taux marginal de l'entreprise appliqué à la déduction ; elle est plafonnée à 30 % du coût de l'investissement éligible (règlement européen 651/2014, article 36 ter). Le crédit-preneur ou le locataire en location avec option d'achat peut la pratiquer, avec une durée de contrat d'au moins 12 mois ; en location longue durée sans option, c'est le bailleur propriétaire qui y a droit, pas le locataire : le dire et conseiller de demander au bailleur s'il répercute l'avantage dans le loyer. D'autres énergies et d'autres tonnages ont d'autres taux : lire l'article.
+
+**TVA.** Quand elle est récupérable, elle se déduit sur la déclaration de la période de son exigibilité (mensuelle ou trimestrielle selon le régime), donc à une échéance proche, pas étalée sur la durée du crédit ([Service-Public Entreprendre, « Déduction de la TVA sur les achats professionnels », vérifié le 24/09/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23569)) : l'avance de trésorerie dure quelques semaines.
+
+**Rien de mémoire.** Une règle, un taux, un plafond, un seuil ou un calendrier que cette fiche ne donne pas ne s'avance pas de mémoire ni d'après un site de cabinet : le lire sur Légifrance, le BOFiP, impots.gouv.fr ou service-public.gouv.fr, citer l'adresse et la date de lecture, ou dire « non vérifié, à lire sur… ».
+
 ## Pièges fréquents
 
 - **Comparer des loyers à un prix d'achat.** Un loyer plus bas n'est pas un coût plus bas : il faut compter la durée, la revente, l'impôt économisé et ce qui est inclus (entretien, assurance).
@@ -63,39 +110,44 @@ Un avantage fiscal du crédit-bail est surtout un décalage dans le temps : sans
 - **Ne compter ni l'entretien ni l'assurance.** Une location qui les inclut est comparable à un achat avec ces frais ajoutés.
 - **Croire que le crédit-bail évite l'impôt.** Il déduit les loyers sur la durée du contrat ; un achat déduit l'amortissement sur sa durée d'usage : le total déduit est proche, c'est le calendrier qui change.
 - **Oublier l'impôt sur la plus-value de revente.** Un bien amorti et revendu génère une plus-value imposée au taux de l'impôt sur les sociétés.
-- **Appliquer ces règles à une voiture particulière.** Loyers et amortissements sont plafonnés : à faire valider par l'expert-comptable.
+- **Traiter un véhicule sans en connaître la nature.** Catégorie, carrosserie, places et taux de CO2 changent tout (plafonds, TVA) : demander la carte grise, et en attendant chiffrer les deux cas.
+- **Croire qu'un utilitaire échappe toujours au plafond**, ou **répondre « le bailleur vous le dira » sans donner d'estimation** de la part non déductible.
+- **Trancher avant de savoir ce que la location comprend.** Titre, conseil et conclusion attendent la réponse à cette question ; avant elle, donner le point d'équilibre (loyer d'équivalence) plutôt qu'un gagnant.
+- **Un taux d'impôt unique par réflexe.** Un bénéfice proche de 42 500 euros se calcule en deux tranches.
+- **Oublier un cas de sortie de contrat.** Une location rendue à la fin, ou un crédit-bail dont l'option n'est pas levée, n'a ni amortissement ni revente : le chiffrer à part.
 - **Oublier la TVA non récupérable.** Pour une entreprise qui ne la récupère pas (franchise en base, activité exonérée), tous les montants sont toutes taxes comprises.
 
 ## Méthodes proposées (jamais imposées)
 
-1. **Comparer au coût réel** : durée d'usage, valeur de revente, options, coût avant impôt, impôt économisé, coût par mois d'usage, sortie d'argent du premier jour. Détails : `methode-comparer-au-cout-reel`.
-2. **Peser ce que le calcul ne dit pas** : souplesse, risque de revente, entretien, trésorerie disponible, relation avec la banque. Détails : `methode-peser-ce-que-le-calcul-ne-dit-pas`.
+1. **Comparer au coût réel** : durée d'usage, valeur de revente, options, coût avant impôt, impôt économisé, coût par mois d'usage, sortie d'argent du premier jour. Détails : [Méthode : comparer au coût réel](references/methode-comparer-au-cout-reel.md).
+2. **Peser ce que le calcul ne dit pas** : souplesse, risque de revente, entretien, trésorerie disponible, relation avec la banque. Détails : [Méthode : peser ce que le calcul ne dit pas](references/methode-peser-ce-que-le-calcul-ne-dit-pas.md).
 
-La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : `questions-a-poser`. Vocabulaire : `glossaire`.
+La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
 
-## Contrat de réponse (3 règles fixes)
+## Contrat de réponse (4 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les règles viennent du calcul avec leur source et leur date de lecture ; ce qui n'est pas relu le dit (« texte non relu en ligne à ce jour »), jamais une mention de vérification.
+1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, jamais une date de lecture (« consultée le ») (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) ni un nom de circulaire sans lien. N'écrire « j'ai lu » ou « vérifié » que pour une page réellement ouverte pendant la conversation ; sinon le lien vient de la fiche et se dit ainsi. Ce qui n'est pas relu en ligne le dit (« source à vérifier ; à reconfirmer avant d'agir »), et une réponse ne se contredit jamais sur ce qu'elle a consulté.
 2. **Ne jamais inventer** : un fait manquant donne une question et aucun chiffre ; dire l'hypothèse retenue (TVA récupérable, impôt à 25 %, aucune revente, option levée) et ce qui n'est pas calculé (voiture particulière, entrepreneur individuel, amortissement dégressif, sortie anticipée d'un contrat).
-3. **Prévenir** quand une règle vient de changer ou va changer (champ `prudence`) : mêmes règles de l'article 39 à compter du 01/01/2027, taux de 15 % sous conditions.
+3. **Dire d'où vient chaque règle et ne rien avancer de mémoire** : voir « Rien de mémoire ».
+4. **Prévenir** quand une règle vient de changer ou va changer (champ `prudence`) : mêmes règles de l'article 39 à compter du 01/01/2027, taux de 15 % sous conditions.
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur financement-equipement.
+L'exécution exacte est servie par le connecteur, avec le service de calcul du financement d’équipement.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `acheter_ou_louer_comparer` (nom servi : `orizon_acheter_ou_louer_comparer`) | Comparer l'achat comptant, le crédit, le crédit-bail et la location longue durée : sortie d'argent du premier jour, coût net avant et après impôt, coût actualisé, coût par mois d'usage, classement | Dès que deux options chiffrées sont données |
+| `acheter_ou_louer_comparer` (nom servi : `originskill_acheter_ou_louer_comparer`) | Comparer l'achat comptant, le crédit, le crédit-bail et la location longue durée : sortie d'argent du premier jour, coût net avant et après impôt, coût actualisé, coût par mois d'usage, classement | Dès que deux options chiffrées sont données |
 
 Entrées de `acheter_ou_louer_comparer` : `prix_bien_ht_eur`, `duree_utilisation_mois`, `tva_recuperable`, `taux_tva_pct`, `valeur_revente_ht_eur`, `entretien_annuel_ht_eur`, `duree_amortissement_ans`, `impot`, `taux_is_pct`, `taux_actualisation_annuel_pct`, `credit_taux_annuel_pct`, `credit_duree_mois`, `apport_eur`,
 `credit_frais_dossier_eur`, `credit_assurance_mensuelle_eur`, `cb_loyer_mensuel_ht_eur`, `cb_duree_mois`, `cb_premier_loyer_ht_eur`, `cb_option_achat_ht_eur`, `cb_frais_dossier_eur`, `cb_lever_l_option`, `lld_loyer_mensuel_ht_eur`, `lld_duree_mois`, `lld_inclut_entretien`, `vehicule_de_tourisme`, `date_reference`.
@@ -120,10 +172,10 @@ Rien n'est écrit dans la mémoire sans validation humaine.
 | Suivre une méthode (« guide-moi pour choisir ») | Proposer l'une des méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« vaut-il mieux louer ? ») | Conversation libre, faits justes, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Le calcul et les règles servies ne sont pas garantis : le dire, et indiquer `garanti: non`.
-La mémoire d'entreprise est réservée aux abonnés.
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
 
 ## Documents
 
@@ -132,114 +184,33 @@ il ne prétend jamais avoir créé un fichier. Un document aidé reste un **proj
 
 ## Ce qui n'est pas relevé
 
-L'effet fiscal d'une voiture particulière (plafonds de l'article 39-4 du CGI, signalés seulement) ; l'entrepreneur individuel et les sociétés à l'impôt sur le revenu ; l'amortissement dégressif ; la sortie anticipée d'un contrat ; le calendrier réel de paiement de l'impôt sur les sociétés ;
-les conséquences d'un prix d'option très bas ; la CVAE ; les garanties exigées par la banque. Pour chacun, le dire et orienter vers l'expert-comptable quand l'enjeu le justifie.
+L'effet fiscal d'un véhicule plafonné n'est pas calculé par l'outil (règle et estimation à la main données plus haut ; en location, le montant du contrat prime) ; l'entrepreneur individuel et les sociétés à l'impôt sur le revenu ; l'amortissement dégressif ; la sortie anticipée d'un contrat ; le calendrier réel de paiement de l'impôt sur les sociétés ;
+le montant de la réintégration en cas de prix d'option très bas (règle donnée, chiffre à valider par l'expert-comptable) ; la CVAE ; les garanties exigées par la banque. Pour chacun, le dire et orienter vers l'expert-comptable quand l'enjeu le justifie.
 
-### Annexe : exemples-calcules
+## Annexes
 
-# Exemples chiffrés (rejoués par les cas de référence du moteur)
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-**Exemple 1. Achat comptant.** Bien de 30 000 euros hors taxes gardé 60 mois et revendu 8 000 euros : sortie de 30 000 euros le premier jour, coût net de 22 000 euros, soit 366,67 euros par mois d'usage, avant impôt.
-
-**Exemple 2. L'impôt sur un achat.** Même bien sans revente, amorti sur 5 ans, impôt sur les sociétés à 25 % : 7 500 euros d'impôt économisé, coût de 22 500 euros après impôt, soit 375 euros par mois d'usage. Revendu 10 000 euros alors qu'il est entièrement amorti : coût avant impôt de 20 000 euros ; 5 000 euros d'économie d'impôt nette (7 500 euros d'amortissement moins 2 500 euros d'impôt sur la plus-value) ; coût après impôt de 15 000 euros.
-
-**Exemple 3. Revente avant la fin de l'amortissement.** Bien de 30 000 euros amorti sur 5 ans, revendu 15 000 euros après 36 mois : valeur nette de 12 000 euros, plus-value de 3 000 euros imposée ; 3 750 euros d'économie nette, coût de 11 250 euros après impôt.
-
-**Exemple 4. Un crédit.** Bien de 24 000 euros, apport de 4 000 euros, 20 000 euros empruntés à 6 % sur 36 mois : échéance constante de 608,44 euros, 1 903,79 euros d'intérêts payés, 4 000 euros à sortir le premier jour, 24 000 euros plus les intérêts de coût net avant impôt si le bien n'est pas revendu. Un crédit à 0 % sur 24 mois pour un bien de 24 000 euros n'ajoute aucune charge d'intérêt (1 000 euros par mois d'usage).
-
-**Exemple 5. Un crédit-bail avec levée d'option.** 36 loyers de 500 euros, option d'achat de 2 000 euros levée à la fin, bien gardé 48 mois et revendu 3 000 euros, amorti sur 4 ans : coût net de 17 000 euros avant impôt, 4 250 euros d'impôt économisé (4 500 euros sur les loyers, 500 euros d'amortissement de l'option, moins 750 euros d'impôt sur la plus-value de revente), 12 750 euros après impôt, aucune sortie d'argent le premier jour.
-
-**Exemple 6. Un premier loyer majoré.** Premier loyer de 3 600 euros payé le premier jour, déduit sur 36 mois, loyers de 400 euros : 18 000 euros de coût avant impôt, 4 500 euros d'impôt économisé, 13 500 euros après impôt ; 3 600 euros sortent le premier jour.
-
-**Exemple 7. Une location longue durée.** 48 loyers de 600 euros : 28 800 euros avant impôt, 21 600 euros après impôt à 25 %, 450 euros par mois d'usage.
-
-**Exemple 8. Le classement.** Achat comptant de 30 000 euros revendu 8 000 euros après 60 mois (366,67 euros par mois d'usage) contre une location de 500 euros par mois pendant 48 mois (500 euros par mois d'usage) : l'achat est moins cher au mois d'usage, la location laisse plus de trésorerie au départ.
-
-**Exemple 9. La TVA non récupérable.** Bien de 10 000 euros hors taxes à 20 % de TVA : 12 000 euros sortent le premier jour ; revendu 5 000 euros, il coûte 7 000 euros.
-
-**Exemple 10. Une voiture particulière.** La limite de l'article 39-4 du CGI est citée, l'effet fiscal n'est pas chiffré : seuls les coûts avant impôt sont donnés (30 000 euros revendus 12 000 euros après 48 mois : 18 000 euros).
-
-### Annexe : glossaire
-
-# Glossaire
-
-| Terme | Définition courte |
-| --- | --- |
-| Achat comptant | Le bien est payé en totalité le premier jour. |
-| Achat à crédit | Le bien est payé avec un emprunt à échéances constantes, plus éventuellement un apport. |
-| Crédit-bail (leasing, LOA) | Location d'un bien pour une durée irrévocable, avec une option d'achat à la fin à un prix fixé au départ. |
-| Location longue durée (LLD) | Location sans option d'achat, souvent avec l'entretien compris. |
-| Option d'achat (valeur résiduelle) | Prix auquel le locataire peut acheter le bien à la fin d'un crédit-bail. |
-| Premier loyer majoré | Premier loyer plus élevé que les suivants : il sort le premier jour et se déduit au fil du contrat. |
-| Amortissement linéaire | Répartition du prix d'achat à parts égales sur la durée d'usage. |
-| Valeur nette comptable | Prix d'achat moins les amortissements déjà pratiqués. |
-| Plus-value de revente | Prix de revente moins valeur nette comptable : elle est imposée. |
-| Coût par mois d'usage | Coût net de l'option divisé par le nombre de mois pendant lesquels on se sert du bien. |
-| Actualisation | Façon de compter un euro plus tard pour moins qu'un euro aujourd'hui, avec un taux donné. |
-| Voiture particulière (véhicule de tourisme) | Véhicule dont les loyers et amortissements déductibles sont plafonnés (article 39-4 du CGI). |
-
-### Annexe : methode-comparer-au-cout-reel
-
-# Méthode : comparer au coût réel
-
-Une méthode possible, au choix de la personne. Elle met toutes les options sur la même base : ce que chacune coûte, par mois d'usage.
-
-1. **La durée d'usage.** Combien de mois l'équipement servira-t-il avant d'être revendu ou rendu ? C'est le fait qui décide de tout : appeler `acheter_ou_louer_comparer` avec `duree_utilisation_mois`.
-2. **Les options.** Donner pour chacune ses chiffres : prix d'achat, taux et durée du crédit (apport, frais, assurance), loyer et durée du crédit-bail (premier loyer majoré, prix de l'option d'achat), loyer et durée de la location (entretien inclus ou non).
-3. **Ce que le bien vaut à la fin.** Une valeur de revente prudente, hors taxes. Sans elle, le bien est supposé sans valeur.
-4. **L'impôt.** Pour une société à l'impôt sur les sociétés : `impot` = is, la durée d'amortissement usuelle du bien et, si le bénéfice est faible, le taux de 15 % sous conditions. L'outil rend alors le coût après impôt.
-5. **Le temps.** Donner un taux d'actualisation (ce que rapporterait l'argent placé) fait apparaître l'avantage de payer plus tard ou de déduire plus tôt.
-6. **Lire le classement.** Le coût net par mois d'usage, l'argent sorti le premier jour, les intérêts payés, l'impôt économisé.
-
-Ce que la personne décide : l'option qu'elle retient, la durée d'usage, la valeur de revente. Ce que l'outil ne fait pas : valider le traitement fiscal d'une voiture particulière ni négocier le contrat.
-
-### Annexe : methode-peser-ce-que-le-calcul-ne-dit-pas
-
-# Méthode : peser ce que le calcul ne dit pas
-
-Une méthode possible, au choix de la personne. Le coût réel est une partie de la décision ; cette méthode regarde le reste, après le calcul.
-
-1. **La trésorerie disponible.** L'achat comptant sort tout le premier jour ; le crédit-bail ou la location n'en sortent rien. Si la trésorerie est tendue, voir la fiche `tresorerie-12-mois-fr` avant de choisir.
-2. **La propriété.** Posséder le bien compte-t-il (revente, usage prolongé, valeur d'actif pour la banque) ? Si oui, l'achat ou le crédit-bail avec levée d'option ; sinon la location.
-3. **Le risque de revente.** La valeur de revente donnée est une hypothèse : refaire le calcul avec une valeur plus basse pour voir ce que l'erreur coûte.
-4. **L'entretien et les services.** Une location qui inclut l'entretien déplace un risque ; comparer à un achat avec l'entretien compté.
-5. **La souplesse.** Changer de matériel à la fin du contrat, rendre le bien, renouveler : la location et le crédit-bail le permettent, l'achat engage.
-6. **La banque.** Un crédit s'inscrit à l'endettement et peut demander des garanties ; le crédit-bail finance souvent sans apport. Comparer les offres de plusieurs établissements.
-
-Ce que la personne décide : le poids qu'elle donne à chaque point. Ce que l'outil ne fait pas : chiffrer la souplesse ni le risque de revente.
-
-### Annexe : questions-a-poser
-
-# Questions à poser
-
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil).
-
-| Fait manquant | Question | Ce que la réponse change |
-| --- | --- | --- |
-| Options | Quelles options voulez-vous comparer : achat comptant, achat à crédit (taux, durée), crédit-bail (loyer, durée, option d'achat) ou location longue durée (loyer, durée) ? | Ce qui est calculé. |
-| Prix | Quel est le prix d'achat de l'équipement, hors taxes ? | L'achat et le crédit. |
-| Durée d'usage | Combien de mois comptez-vous utiliser l'équipement avant de le revendre ou de le rendre ? | L'amortissement, la revente et le coût par mois d'usage. |
-| Revente | Combien vaudra l'équipement à la fin de l'usage, hors taxes ? | Le coût de l'achat. |
-| Amortissement | Sur combien d'années ce type d'équipement s'amortit-il habituellement dans votre activité ? | L'économie d'impôt d'un achat. |
-| Impôt | Votre société est-elle à l'impôt sur les sociétés, et votre bénéfice est-il sous 42 500 euros avec les conditions du taux de 15 % ? | Le taux d'impôt économisé. |
-| Entretien | L'entretien est-il compris dans le loyer de la location ? Combien coûte-t-il par an si vous êtes propriétaire ? | La comparaison des options. |
-| TVA | La TVA est-elle récupérable pour votre entreprise ? | Tous les montants (hors taxes ou toutes taxes comprises). |
-| Véhicule | S'agit-il d'une voiture particulière ? | Le plafond des loyers et amortissements, non chiffré. |
+- [Exemples chiffrés](references/exemples-calcules.md)
+- [Glossaire](references/glossaire.md)
+- [Méthode : comparer au coût réel](references/methode-comparer-au-cout-reel.md)
+- [Méthode : peser ce que le calcul ne dit pas](references/methode-peser-ce-que-le-calcul-ne-dit-pas.md)
+- [Questions à poser](references/questions-a-poser.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Acheter, financer ou louer : le coût réel de chaque option** (outil `orizon_acheter_ou_louer_comparer`) : Compare l'achat comptant, le crédit, le crédit-bail et la location : argent sorti le premier jour, coût net avec l'impôt économisé et coût par mois d'usage.
+- **Acheter, financer ou louer : le coût réel de chaque option** (outil `originskill_acheter_ou_louer_comparer`) : Compare l'achat comptant, le crédit, le crédit-bail et la location : argent sorti le premier jour, coût net avec l'impôt économisé et coût par mois d'usage.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

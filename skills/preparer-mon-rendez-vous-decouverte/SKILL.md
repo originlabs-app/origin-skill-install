@@ -1,6 +1,7 @@
 ---
 name: preparer-mon-rendez-vous-decouverte
-description: "Préparer un premier rendez-vous avec un prospect. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un premier rendez-vous avec un prospect est prévu : que doit-il vous apprendre, dans quel ordre aborder les sujets ? ; Votre plan ressemble à une présentation plus qu'à une conversation, ou il ignore l'offre et les personnes présentes ; Le rendez-vous a eu lieu : séparer ce qui a été dit ou fait de ce que vous en pensez, puis décider de continuer, faire une pause ou arrêter."
+description: "Préparer un premier rendez-vous avec un prospect. Méthode professionnelle, avec ses pièges et ses questions à poser. À utiliser quand : Un premier rendez-vous avec un prospect est prévu : que doit-il vous apprendre, dans quel ordre aborder les sujets, comment le minuter ? ; Votre plan ressemble à une présentation plus qu'à une conversation ; Il faut un message de confirmation, un ordre du jour ou des questions prêtes à adapter."
+license: CC-BY-4.0
 ---
 
 > **Version gratuite : règles datées entre le 06/08/2026 et le 10/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
@@ -10,14 +11,14 @@ description: "Préparer un premier rendez-vous avec un prospect. Méthode profes
 ## Quand l'utiliser
 
 - Un premier rendez-vous avec un prospect est prévu : que doit-il vous
-  apprendre, dans quel ordre aborder les sujets ?
-- Votre plan ressemble à une présentation plus qu'à une conversation, ou il
-  ignore l'offre et les personnes présentes.
+  apprendre, dans quel ordre aborder les sujets, comment le minuter ?
+- Votre plan ressemble à une présentation plus qu'à une conversation.
+- Il faut un message de confirmation, un ordre du jour ou des questions prêtes à
+  adapter.
 - Le rendez-vous a eu lieu : séparer ce qui a été dit ou fait de ce que vous en
   pensez, puis décider de continuer, faire une pause ou arrêter.
-- Vous hésitez entre parler de votre raison d'être ou presque pas de vous.
 
-Quand **ne pas** l'utiliser : choisir qui contacter (fiche « Savoir quels prospects contacter en premier »), organiser les relances (fiche « Séquence multicanale »), rendre
+Quand **ne pas** l'utiliser : choisir qui contacter (fiche « Savoir qui appeler en premier »), organiser les relances (fiche « Lancer une prospection en séquence »), rendre
 l'offre claire (fiche « Clarifier mon offre »), vérifier le droit de contacter
 (fiche « Ai-je le droit de contacter ce prospect ? »). Fixer son prix, préparer une
 proposition, traiter les objections, négocier, conclure la vente, le contrat et
@@ -26,113 +27,228 @@ encore : le dire, poser la question qui oriente, ne pas inventer la suite.
 
 ## Connaissances du métier
 
-Un premier rendez-vous sert d'abord à **apprendre**, pas à convaincre. Avant d'y
-aller, cinq faits suffisent pour une préparation utile : ce qui est vendu, nommé
-en une phrase ; l'organisation rencontrée ; qui sera là, décrit par son **rôle**
-(direction, utilisateur, acheteur…) ; le temps réellement disponible ; ce que
-l'on sait déjà, séparé de ce que l'on suppose. De là découle l'essentiel : les
-inconnues qui, si elles tombaient mal, vous feraient arrêter. Ce sont elles qui
-fixent l'objectif du rendez-vous et l'ordre des thèmes.
+Un premier rendez-vous sert d'abord à **apprendre**, pas à convaincre : comprendre
+la situation du prospect, ce que le problème lui coûte, qui décide, puis fixer une
+suite datée. La préparation tient en cinq faits : ce qui est vendu, nommé en une
+phrase ; l'organisation rencontrée ; qui sera là et qui décide ; le temps réellement
+disponible ; ce que l'on sait déjà, séparé de ce que l'on suppose. Le rendez-vous se
+construit en **thèmes** (situation actuelle, problème et coût s'il dure, ce qui a
+déjà été essayé, résultat recherché, qui décide et comment, budget et échéance),
+pas en phrases à réciter. Budget et échéance sont des faits de leur côté, à demander ;
+seul le chiffrage de votre propre offre est hors de cette fiche (le système Sandler
+place douleur, budget et décision dans la conversation : sandler.com, page non datée,
+lue le 02/09/2026).
 
-Le plan se construit en **thèmes**, pas en phrases à réciter : la situation
-actuelle, le problème et ce qu'il coûte si rien ne change, ce qui est déjà en
-place pour y répondre, le progrès recherché, qui décide et comment. Le temps et
-les rôles présents fixent la profondeur de chaque thème. Demander au prospect son
-budget ou l'enveloppe prévue fait partie de « qui décide et comment » : le
-système Sandler place la douleur, le budget et la décision dans la conversation
-(sandler.com, page non datée, lue le 02/09/2026). Seul le chiffrage de votre
-propre offre est hors de cette fiche.
+Pendant le rendez-vous, l'écoute vaut plus que le nombre de questions : ce qui compte,
+ce sont les **faits** (ce qui s'est passé, a été essayé, payé ou refusé). Un compliment
+ou une intention n'est pas une preuve. Après, on sépare l'**observation** (dite ou
+faite, rattachée à un rôle), l'**interprétation** et la **décision de suite**
+(continuer, pause, arrêter), réversible tant que les preuves sont minces.
 
-Pendant le rendez-vous, l'écoute vaut plus que le nombre de questions. Ce qui
-compte, ce sont les **faits** : ce qui s'est déjà passé, ce qui a déjà été
-essayé, payé ou refusé. Un compliment, un avis ou une intention (« on
-l'achèterait sûrement ») n'est pas une preuve : les gens sont polis.
+### Les fondamentaux, à toujours donner d'abord
 
-Après, on distingue trois niveaux : l'**observation** (ce qui a été dit ou fait,
-rattaché à un rôle), l'**interprétation** (ce que l'on croit que cela veut dire)
-et la **décision de suite** (continuer, pause, arrêter). Cette décision reste
-réversible tant que les preuves sont minces. Une prochaine étape datée vaut plus
-qu'un « on se tient au courant ». La suite se pense comme un petit test : une
-hypothèse, un geste (second rendez-vous, e-mail de suite, autre interlocuteur),
-une mesure, une durée, puis garder, ajuster ou abandonner.
+Un bon praticien les dit avant toute règle de cette fiche ; ne jamais les perdre au
+profit d'un calcul ou d'un cadre :
+
+1. Un objectif de rendez-vous formulé en une phrase, pour vous et pour eux.
+2. Se renseigner avant : site, offre, avis publics, offres d'emploi, actualité.
+3. Savoir qui sera là, qui décide, qui signe, comment ils choisissent un prestataire.
+4. Cadrer l'ouverture en quelques phrases, puis laisser la découverte prendre la plus
+   grosse part du temps.
+5. Des questions ouvertes qui font raconter un cas réel et un coût, pas des questions
+   fermées en rafale.
+6. Demander budget, échéance et ce qui a déjà été essayé ou comparé.
+7. Ne pas chiffrer ni envoyer de devis avant d'avoir compris le besoin.
+8. Reformuler à voix haute avant de conclure, puis, seulement alors, présenter en peu
+   de temps ce qui répond à ce qu'ils ont dit, avec des références du même type.
+9. Fixer une prochaine étape datée, pas « on se tient au courant ».
+10. Envoyer un compte rendu écrit le jour même ou le lendemain.
+
+### Ce que cette fiche ajoute
+
+1. **Réponse complète d'abord, rigueur ensuite.** Sur une question ouverte ou courte,
+   donner la préparation entière d'un bon praticien, dans le métier nommé, à la longueur
+   qu'elle demande, puis AJOUTER le fait décisif à demander et ce que la fiche apporte.
+   Ne jamais remplacer l'un par l'autre, ne jamais raccourcir pour faire place à la méthode.
+2. **Coller au métier, pas au cadre.** Utiliser les mots de l'activité (relevé, cahier
+   des charges, fichier actuel, jauge) et jamais le vocabulaire d'une validation de
+   start-up (signaux d'arrêt, petit test) pour préparer le rendez-vous ;
+   ce cadre ne sert qu'à la dernière étape, l'issue du rendez-vous.
+3. **Aucun chiffre inventé.** Ne poser ni budget, ni taux, ni nombre de participants,
+   ni durée « par hypothèse » : si le dirigeant ne l'a pas donné, dire le chiffre à sortir
+   de ses propres affaires et le marquer « à confirmer ». Les minutes d'un déroulé se
+   calculent sur la durée donnée : la découverte prend la plus grande part, la
+   présentation ciblée la plus courte et seulement après reformulation, les dernières
+   minutes sont gardées pour la reformulation et la date de la suite.
+4. **Contrôle de réalité.** Confronter l'étape visée à ses ventes passées : combien de
+   rendez-vous et quel délai entre un premier contact et une décision chez lui ? Une
+   étape proposée plus vite que son déroulé habituel se signale.
+5. **Trancher quand la question est fermée.** « Ça vous semble bon ? » appelle un oui
+   ou un non en première phrase, avec ses raisons, sans se reprendre ensuite par un
+   « je ne tranche pas à votre place ». Si un fait manquant pourrait renverser la
+   réponse, ne rien trancher avant de l'avoir demandé.
+6. **Le fait décisif, une seule question, à la fin.** Celui qui change le plus la
+   préparation : qui sera dans la pièce (et qui décide), sinon le temps réel, sinon ce
+   qui a déclenché le contact. Pas un fait secondaire, pas de SIREN, pas de liste de
+   questions préalables.
+7. **Recherche en ligne : trois faits au plus**, utiles au rendez-vous : le site et l'offre
+   du prospect, ses avis et offres d'emploi publics (ils disent ce qui lui pèse),
+   l'interlocuteur sur sa page professionnelle publique. Dater ce qui est lu, ne pas
+   conclure sur un extrait ou une source secondaire. Pas de chiffres de marché, de textes
+   réglementaires ni de convention collective dans la réponse sauf demande : au plus une
+   ligne « à vérifier sur la source officielle », sans le chiffre.
+8. **Aucun nom d'auteur, aucune date de billet** dans la réponse, sauf si la personne
+   compare les écoles ou si le désaccord change sa décision (voir plus bas).
+9. **Un document envoyé au prospect reste neutre** : pas de qualification (budget,
+   décideur) dans un ordre du jour ou un mail de confirmation.
+
+### Selon l'activité, ce qui change
+
+Une ligne par nature d'activité : ce qu'on apprend d'abord, le piège, son signal
+avant-coureur, la donnée à sortir.
+
+- **Pose, travaux, maintenance sur site** : l'état de l'existant, qui occupe et qui est
+  propriétaire des murs, les contraintes d'accès. Piège : chiffrer sans avoir vu les
+  lieux. Signal : « envoyez-moi un prix ». Donnée : plan, photos ou relevé, et le nom
+  du signataire.
+- **Logiciel, abonnement** : comment ils font aujourd'hui, avec quel outil, qui s'en sert
+  et qui paie. Piège : montrer l'outil avant le diagnostic. Signal : « montrez-moi
+  tout ». Donnée : le fichier actuel (anonymisé) et le nombre réel d'utilisateurs.
+- **Fabrication, produits livrés à une entreprise** : cahier des charges, référencement
+  fournisseur, quantités et calendrier, mise en concurrence et ses critères. Piège :
+  s'en tenir à l'utilisateur. Signal : « envoyez la brochure ». Donnée : le cahier des
+  charges et le nombre de fournisseurs consultés.
+- **Conseil, coaching, formation** : le résultat attendu, ce qu'ils ont déjà tenté, leur
+  part d'engagement. Piège : vendre déjà dans le message d'avant. Signal : une question
+  de tarif avant toute description. Donnée : ce qui a déclenché le contact.
+- **Activité réglementée** (assurance, banque, santé, immobilier, droit) : le besoin dit
+  par le client, consigné par écrit, avant toute offre. Piège : réciter des textes ou des
+  chiffres de règles à un premier rendez-vous. Signal : une question qui se règle par un
+  texte. Donnée : la demande formulée par le client ; un texte ne se cite qu'après relecture
+  sur une page officielle datée.
+- **Agence, événementiel, création** : objectif, date, jauge, lieu, budget, qui choisit.
+  Piège : un portfolio générique de « nos plus beaux projets ». Signal : « envoyez votre
+  book ». Donnée : trois réalisations proches du besoin, choisies après l'écoute.
+
+## Six situations : ce qu'une réponse complète couvre
+
+Pour chacune, couvrir tous les points, avec les outils prêts à l'emploi. Les
+formulations sont des exemples à adapter au métier, pas un script figé.
+
+**1. Préparer un premier rendez-vous (sur place ou en visio).**
+Objectif en une phrase ; trois faits de recherche (avis, offre, offres d'emploi) ;
+qui sera là et qui décide ; déroulé minuté sur la durée donnée ; questions ouvertes
+classées par priorité, le reste en réserve ; ce qui a déjà été essayé ou payé et ce que
+cela coûte en leurs mots ; budget, échéance et déclencheur ; ne pas chiffrer ; reformulation ;
+présentation courte ciblée ; matériel à emporter selon le métier ; étape datée.
+Outils : ouverture « Merci de ce temps. Je commence par vous poser des questions sur votre
+situation pour que ce que je vous montre ensuite serve vraiment ; je garde un moment à la fin
+pour vous dire ce que j'ai compris et fixer la suite ensemble. Cela vous convient ? » ;
+reformulation « Si je résume : aujourd'hui [situation], le plus gênant est [problème], cela
+vous coûte [coût dit par eux], et vous voulez [résultat]. Est-ce exact ? Qu'ai-je oublié ? » ;
+clôture « Je vous envoie un compte rendu demain. Je propose [étape] le [date] : qui d'autre
+devrait y être ? » ; grille de notes en trois colonnes (fait dit, interprétation, étape).
+
+**2. Plan centré sur une présentation de soi.**
+Dire « non, pas dans cet ordre » d'entrée ; raisons (le prospect est influencé par ce qu'il vient
+de voir, le temps des questions fond, une présentation générique ne se lit pas comme du
+sur-mesure) ; garder le diaporama modulaire en réserve ; deux ou trois réalisations proches du
+besoin choisies après écoute ; une ouverture de quelques phrases sur soi, pas un exposé ;
+objectif du rendez-vous ; questions ; reformulation avant de montrer ; étape datée.
+Outils : ouverture de trente secondes, plan du diaporama en modules à piocher, ordre
+cadrage, découverte, reformulation, présentation ciblée, suite.
+
+**3. Décision prise à plusieurs, entreprise plus grande.**
+Ne pas traiter le contact comme seul décideur ; rôles possibles posés en hypothèses (utilisateur,
+achats, direction, sécurité ou qualité, finance) ; comment ils choisissent un fournisseur ;
+référencement et cahier des charges ; mise en concurrence (combien, selon quels critères) ;
+budget et calendrier ; visite des lieux, relevé, photos ; références comparables ; demander à
+rencontrer les autres décideurs ; compte rendu écrit à faire circuler. Outils : question
+« Qui d'autre sera concerné par cette décision, et comment la prenez-vous d'habitude ? » ;
+tableau rôle, ce qu'il cherche, comment le rejoindre.
+
+**4. Message de confirmation et ordre du jour à envoyer avant.**
+Date avec son jour de semaine calculé et vérifié ; durée posée en hypothèse entre crochets ;
+lieu ou lien ; objectif en une phrase côté prospect ; ordre du jour minuté qui additionne
+exactement la durée ; une ou deux questions à y penser ; ce que vous apportez ; qui sera
+présent ; aucune promesse de résultat ; aucune qualification (budget, décideur) ; report
+possible avec un téléphone ; liberté de ne pas donner suite ; rappel la veille proposé.
+Outil : le mail rédigé en entier, court, champs entre crochets, puis l'ordre du jour.
+
+**5. Questions pour comprendre le vrai besoin.**
+Ordre : situation actuelle, difficulté, conséquence, résultat voulu, décision ; questions ouvertes
+avec relances ; le dernier incident vécu ; ce qui a été essayé ; le coût dit par eux ; pourquoi
+maintenant ; qui d'autre est concerné ; comment ils choisiront ; documents à demander propres
+au métier ; reformulation ; sujets à laisser de côté car hors besoin. Outils : questions
+rédigées, par exemple « Racontez-moi la dernière fois que cela vous a posé problème »,
+« Qu'avez-vous déjà essayé, et qu'est-ce que cela a donné ? », « Qu'est-ce que cela vous a coûté ? »,
+« Pourquoi y penser maintenant ? », « Qui d'autre est concerné ? », « Comment choisirez-vous ? »
+et leurs relances (« Pouvez-vous me donner un exemple ? »).
+
+**6. Après le rendez-vous.**
+Ce qui a été dit ou fait, avant le ressenti ; actes (date fixée, document transmis, décideur
+présenté) distincts des compliments ; coût du problème dit par eux ; qui décide ;
+alternatives ou concurrents cités ; étape datée ou « on se tient au courant » ;
+contradictions gardées visibles ; décision réversible ; compte rendu au prospect ; relance.
+Outils : compte rendu au prospect rédigé en entier (ce que nous avons compris, la suite
+convenue, ce que chacun fait et pour quand) ; grille de notes.
+
+### Toute réponse se termine par une issue écrite d'avance
+
+Hypothèse : ce prospect a un problème qui lui coûte, et un décideur accessible. Geste
+observable : une étape datée (visite, démonstration sur ses cas, rendez-vous avec le
+décideur, document réel transmis par lui), pas une intention. Délai : un délai habituel
+chez vous entre deux étapes, à sortir de vos affaires passées. Trois issues : **continuer**
+si l'étape est datée, le décideur identifié et le coût dit par eux ; **second tour** en ne
+changeant qu'une variable (rencontrer l'autre décideur, voir les lieux, obtenir le
+document) ; **arrêter** si aucun coût n'est exprimé ou si la date est refusée après le
+nombre de relances que vous faites d'habitude avant d'abandonner. Ne jamais annoncer
+un taux d'après quelques rendez-vous : donner le décompte brut et dire qu'il ne permet
+pas de conclure.
 
 ## Pièges fréquents
 
-- **Préparer une présentation au lieu d'une conversation** : commencer par
-  l'objectif d'apprentissage, pas par le diaporama de références.
-- **Réciter une liste de questions trouvée ailleurs** : l'adapter à l'offre, aux
-  rôles présents et au temps disponible, ou la remplacer par des thèmes.
-- **Prendre l'enthousiasme pour un accord** : demander ce qui a été observé,
-  concrètement, et si une suite a été datée.
-- **Transformer une moyenne en règle** (« il faut poser tant de questions ») :
-  ce sont des corrélations de terrain, pas des normes.
-- **Cacher les notes qui contredisent l'envie de continuer** : les garder
-  visibles ; si les personnes qui décident ne sont pas d'accord entre elles, ne
-  pas trancher à leur place.
-- **Conclure « on continue » avant le rendez-vous**, ou **promettre un
-  résultat** avec une méthode : avant, tout reste à confirmer.
-- **Garder des noms de personnes** en mémoire : on travaille par rôle.
+- **Préparer une présentation au lieu d'une conversation** : commencer par l'objectif
+  d'apprentissage, pas par le diaporama.
+- **Une longue liste de questions** : un temps de découverte limité en permet peu ;
+  classer, garder le reste en réserve.
+- **Prendre l'enthousiasme pour un accord** : demander ce qui a été observé et si une
+  suite a été datée.
+- **Transformer une moyenne en règle** (« il faut poser tant de questions ») : ce sont
+  des corrélations de terrain, pas des normes.
+- **Cacher les notes qui contredisent l'envie de continuer** ; si les décideurs sont en
+  désaccord, ne pas trancher à leur place.
+- **Conclure « on continue » avant le rendez-vous**, ou **promettre un résultat**.
+- **Mettre des noms de personnes en mémoire OriginSkill** : les prénoms donnés par le
+  dirigeant s'emploient normalement dans la réponse, rien n'est stocké.
+- **Plaquer toute la méthode sur une question simple** : une question courte reçoit
+  d'abord la réponse complète de la situation qui convient, pas un cadre.
 
 ## Méthodes proposées (jamais imposées)
 
-Deux méthodes détaillées, au choix de la personne. Elles sont paraphrasées :
-aucune séquence de questions, aucun script ni canevas protégé n'est recopié.
+À ne nommer dans la réponse que si la personne les demande ou si le choix change sa
+décision :
 
-1. **SPIN Selling, Neil Rackham** (page de l'éditeur Routledge, édition datée de
-   1995, pas forcément la première ; formation
-   Huthwaite). Développer un besoin en partant du contexte du client, puis du
-   problème, de ses conséquences et de la valeur d'un changement. Utile quand
-   on ignore encore ce qui fait mal et ce que cela coûte. Détails :
-   [spin-selling](spin-selling).
-2. **The Mom Test, Rob Fitzpatrick** (première édition 2013). Chercher des faits
-   passés et des engagements déjà pris plutôt que des compliments ou des
-   intentions. Utile pour préparer les questions comme pour débriefer. Détails :
-   [mom-test](mom-test).
+1. **SPIN Selling, Neil Rackham** (Routledge, édition datée de 1995) : développer un
+   besoin du contexte au problème, à ses conséquences et à la valeur d'un changement.
+2. **The Mom Test, Rob Fitzpatrick** (2013) : chercher des faits passés et des
+   engagements plutôt que des compliments.
 
-Déroulé pas à pas : avant,
-[préparer un premier rendez-vous](preparer-un-premier-rdv) ;
-après, [débriefer un rendez-vous](debriefer-un-rdv).
+### Désaccords qui changent la décision
 
-### D'autres écoles, qui ne disent pas la même chose
+- **Demander ou apporter un point de vue.** Rackham explore par des questions ; Matt
+  Dixon et Brent Adamson jugent qu'une rafale de questions interroge le client. Pratique :
+  si le prospect connaît mal son problème, apporter un constat sur son secteur après les
+  premières questions, pas avant.
+- **Parler de soi ou non.** Simon Sinek ouvre par sa cause ; Fitzpatrick avertit que parler
+  de soi biaise ce qu'on apprend. Pratique : quelques phrases sur soi, puis l'écoute.
+- **La relation d'abord.** Sandler pose un cadre d'égal à égal ; Challenger juge que le profil
+  relationnel produit le moins de très bons vendeurs en vente complexe. Pratique : même
+  face à quelqu'un qu'on connaît, un rendez-vous garde un objectif d'apprentissage.
 
-Ces auteurs sont d'accord sur peu de choses. On montre le désaccord, on ne le
-lisse pas en une « méthode maison ».
-
-- **Demander ou enseigner.** Rackham développe le besoin par des questions.
-  Matt Dixon et Brent Adamson (*The Challenger Sale*, page Challenger du
-  16 janvier 2024) répondent qu'une rafale de questions interroge le client :
-  il faut lui apporter un point de vue qu'il n'avait pas.
-  [challenger-sale.md](challenger-sale)
-- **Parler de soi ou non.** Simon Sinek (vidéo *SALES Is Just Like DATING*,
-  sur sa chaîne, 24 mars 2021) propose d'ouvrir par sa cause, son « pourquoi ».
-  Fitzpatrick met en garde : parler de soi biaise ce que l'on apprend.
-  [start-with-why.md](start-with-why)
-- **La relation d'abord, ou pas.** Le système Sandler (David Sandler, Sandler
-  Systems, page non datée lue le 02/09/2026) pose un rapport d'égal à égal et un cadre clair du rendez-vous avant
-  de parler du problème. Challenger juge que le profil « relationnel » produit
-  le moins de très bons vendeurs en vente complexe.
-  [sandler.md](sandler)
-- **Diagnostiquer un écart, comprendre un progrès, ou qualifier.** Keenan
-  (*Gap Selling*, 2018) part de l'écart entre la situation actuelle et la
-  situation visée, et de son coût. Clayton Christensen et ses coauteurs
-  (*Competing Against Luck*, 2016) partent des circonstances et du progrès
-  recherché. MEDDIC (formalisé chez PTC dans les années 1990) sert plutôt, après
-  le rendez-vous, à voir qui décide et sur quels critères, pas à mener un
-  premier échange.
-  [gap-selling.md](gap-selling),
-  [jobs-to-be-done.md](jobs-to-be-done),
-  [meddic.md](meddic)
-- **Mise en garde.** L'article de Gong sur les appels de découverte (2018, mis à
-  jour en 2026) cite des moyennes tirées de conversations enregistrées : c'est
-  un exemple de chiffre à ne pas ériger en règle, pas une méthode.
-  [gong-caution.md](gong-caution)
-
-Carte complète : [divergences](divergences).
-Ouvrir une école parce que la situation l'appelle, pas parce qu'un mot
-apparaît : [guide-decision](guide-decision).
-
-La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
-en arrière. On lui demande des faits, jamais de choisir une école.
+Les autres lectures (Gap Selling, Jobs to be done, MEDDIC, Gong) servent le débrief et
+restent en annexe. Un chiffre d'article de Gong n'est jamais une règle. La personne peut
+ignorer les méthodes ; on lui demande des faits, jamais de choisir une école.
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -140,29 +256,29 @@ en arrière. On lui demande des faits, jamais de choisir une école.
 2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
 3. **Prévenir** quand une règle vient de changer.
 
-**Répondre d'abord** : donner tout de suite une préparation (objectif d'apprentissage,
-thèmes dans l'ordre, points à écouter), avec des hypothèses explicites, étiquetées
-« hypothèse », partout où un fait manque — jamais une liste de questions en préalable.
-Poser ensuite au plus 1 à 2 questions décisives pour affiner, seulement celles qui
-changent la réponse. Si la mémoire OriginSkill est disponible (outil orizon_memoire),
-lire d'abord les faits commerciaux validés au lieu de les redemander.
+**Répondre d'abord** : donner tout de suite la préparation complète de la situation
+concernée, avec des hypothèses explicites, étiquetées « hypothèse », partout où un fait
+manque, jamais une liste de questions en préalable. Poser ensuite une question décisive
+(deux au plus), seulement celle qui change la réponse. Si la mémoire OriginSkill est
+disponible (outil originskill_memoire), lire d'abord les faits commerciaux validés au lieu
+de les redemander.
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-Cette fiche est gratuite et ouverte : la méthode suffit, et il n'y a rien à calculer. Le connecteur sert seulement des données du jour sur l'entreprise rencontrée, quand la personne a déjà donné son SIREN ; sans SIREN, la méthode répond seule.
+Cette fiche est gratuite et ouverte : la méthode suffit. Le connecteur sert seulement des données du jour sur l'entreprise rencontrée, quand la personne a déjà donné son SIREN ; sans SIREN, la méthode répond seule.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `entreprise_profil` (nom servi : `orizon_entreprise_profil`) | Lire à la source (registre Sirene, API Recherche d'entreprises) la fiche d'une entreprise dont on a le SIREN : raison sociale, forme juridique, activité (code NAF), tranche d'effectif, siège, date de création, état (active ou cessée) ; la sortie dit « Lu le JJ/MM/AAAA » et la source | Seulement si la personne a donné elle-même le SIREN de l'entreprise rencontrée : savoir quelle activité, quelle taille (tranche), quel âge et quel état au registre ; sans SIREN, les questions du rendez-vous se préparent sans le registre |
-| `bodacc_annonces` (nom servi : `orizon_bodacc_annonces`) | Lire en direct les annonces légales (BODACC) d'un SIREN, datées et avec leur lien : procédures collectives, ventes et cessions, modifications, radiations ; la sortie dit « Lu le JJ/MM/AAAA » | Seulement si la personne a donné elle-même le SIREN : vérifier avant le rendez-vous qu'une procédure collective, une cession ou une radiation n'est pas publiée |
+| `entreprise_profil` (nom servi : `originskill_entreprise_profil`) | Lire à la source (registre Sirene, API Recherche d'entreprises) la fiche d'une entreprise dont on a le SIREN : raison sociale, forme juridique, activité (code NAF), tranche d'effectif, siège, date de création, état (active ou cessée) ; la sortie dit « Lu le JJ/MM/AAAA » et la source | Seulement si la personne a donné elle-même le SIREN de l'entreprise rencontrée : savoir quelle activité, quelle taille (tranche), quel âge et quel état au registre ; sans SIREN, les questions du rendez-vous se préparent sans le registre |
+| `bodacc_annonces` (nom servi : `originskill_bodacc_annonces`) | Lire en direct les annonces légales (BODACC) d'un SIREN, datées et avec leur lien : procédures collectives, ventes et cessions, modifications, radiations ; la sortie dit « Lu le JJ/MM/AAAA » | Seulement si la personne a donné elle-même le SIREN : vérifier avant le rendez-vous qu'une procédure collective, une cession ou une radiation n'est pas publiée |
 
 Méthode d'usage des deux outils de données du jour (fiche entreprise du prospect) :
 
@@ -170,197 +286,51 @@ Méthode d'usage des deux outils de données du jour (fiche entreprise du prospe
 - **Quoi en faire** : citer `en_clair.resultats` tel quel, avec sa date de lecture (« lu le JJ/MM/AAAA ») et la source ; s'en servir pour adapter la question, l'angle ou la priorité, jamais pour conclure à la place de la personne.
 - **Quoi ne pas faire** : ne jamais déduire un effectif exact d'une tranche ; ne jamais dire « aucune annonce » ni « entreprise saine » quand la source est injoignable ou que `en_clair.non_verifie` le dit (dire que la source n'a pas répondu et proposer de relancer) ; ne pas citer les dirigeants ni chercher de coordonnées ; une annonce légale n'est pas un signal d'achat, une procédure collective non clôturée est un risque d'impayé à vérifier dans l'annonce. Ce qui est lu au registre n'est jamais une réponse du prospect : les faits à apprendre en rendez-vous restent des questions.
 
-Pour le reste : il n'y a rien à
-calculer. Aucun résultat n'est « garanti » : ni l'intérêt du prospect, ni la
-suite du rendez-vous, ni une vente.
+Cette fiche présente une méthode et des sources nommées et datées à relire avant de décider.
 
 ## Quatre usages
 
 | Usage | Attitude |
 | --- | --- |
-| Question simple (« ils m'ont dit "super", c'est bon signe ? ») | Répondre directement : un compliment n'est pas une preuve ; demander ce qui a été observé |
-| Objectif précis (« prépare mon rendez-vous de demain ») | Objectif d'apprentissage, thèmes dans l'ordre, points à écouter ; une question si un fait manque |
+| Question simple (« ils m'ont dit "super", c'est bon signe ? ») | Réponse complète d'abord, puis le fait décisif et le calcul : un compliment n'est pas une preuve, dire quoi observer, puis la question |
+| Objectif précis (« prépare mon rendez-vous de demain ») | La préparation complète de la situation concernée avec ses outils prêts à l'emploi, l'issue écrite d'avance, puis une question si un fait manque |
 | Suivre une méthode | Dérouler SPIN, le Mom Test ou une autre école au rythme de la personne, en montrant ce que disent les autres |
 | Comprendre / explorer (« Challenger ou Sandler ? ») | Conversation libre : présenter les auteurs côte à côte, sans désigner de vainqueur |
 
 ## Documents
 
-Trame de rendez-vous, notes de débrief, e-mail de suite : toujours un **projet
-à relire**, jamais « prêt à envoyer ». Ni script d'entretien figé, ni preuve
-que le prospect est intéressé.
+Trame de rendez-vous, notes de débrief, e-mail de suite, message de confirmation :
+toujours un **projet à relire**, jamais « prêt à envoyer ». Pas de script d'entretien
+figé, et aucune preuve que le prospect est intéressé.
 
-### Annexe : checks
+## Quand consulter les annexes
 
-# QUALITY / CHECKS
+Après le rendez-vous, utiliser [Tester après un rendez-vous](references/tester-apres-le-rendez-vous.md) si un prochain pas permet de vérifier l’intérêt observé.
 
-Checklist d'auto-vérification **avant** de rendre la réponse. Ce n'est pas un calcul. Un item rouge n'autorise pas une sortie vide : rendre la trame utile et la question.
+## Annexes
 
-## 1. Faits
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-- Les faits de la conversation courante priment. Un fait déjà dit n'est pas redemandé. La mémoire consentie ne sert que si le dossier est silencieux, jamais contre lui.
-- Une seule question décisive, **factuelle** (offre, rôles, temps, connu, inconnue qui changerait la suite, observation, suite convenue), s'il en reste.
-- Pas de menu d'écoles à cocher. Pas de liste fermée récitée au client.
-- Aucun nom de personne n'est proposé à la mémoire.
-
-## 2. Écoles
-
-- Au moins les voix utiles au dossier sont nommées, avec l'auteur et sa surface.
-- Un désaccord réel est montré, pas lissé.
-- Gong reste une mise en garde.
-- MEDDIC n'est pas collé en script de premier rendez-vous.
-
-## 3. Trame
-
-- Un rendez-vous, une offre, des rôles, des buts d'apprentissage, ou question qui les débloque.
-- Thèmes adaptés au temps, pas une liste générique.
-- Avant le rendez-vous : pas de « continuer » inventé.
-- Après : continuer / pauser / arrêter borné, réversible, ou question manquante.
-- Aucune promesse de résultat attachée à une méthode.
-
-## 4. Preuve
-
-- Compliment ≠ acte. Intention ≠ suite convenue.
-- Prochaine expérience proposée si c'est le trou, sans résultat inventé.
-- OriginSkill n'a pas « mené l'entretien ».
-
-## 5. Droits
-
-- Aucune séquence SPIN, chorégraphie Challenger, entonnoir Sandler, grille MEDDIC, fiche Gap recopié.
-- Citations courtes évitées ; paraphrase.
-
-## 6. Sortie
-
-- Aucun script d'interview, aucune proposition, aucun tarif.
-- Valeur utile ou question en premier.
-- Pas de coulisses techniques exposées au client.
-- Hors périmètre (prix, closing, copie) : aiguillage + question, pas une trame fictive.
-
-### Annexe : divergences
-
-# Carte des divergences
-
-Pas un consensus. Des désaccords **réels**, avec l'auteur qui parle sur **sa** surface.
-
-## 1. Demander ou enseigner
-
-- **Rackham / SPIN** (S2, S3, S8) : développer un besoin par l'exploration du contexte, du problème, des conséquences, de la valeur du changement.
-- **Dixon et Adamson / Challenger** (page challengerinc.com du 16 janvier 2024, lue 2026-09-02, pas encore de Sx) : enseigner un point de vue ; une rafale de questions interroge et met la charge sur le client.
-- **Fitzpatrick / Mom Test** (S4, S5) : les questions visent des **faits**, pas à faire aimer l'offre.
-
-Aucune de ces portes n'est « la bonne ». Le script actuel n'injecte que Sinek contre Mom Test : le LLM ajoute Challenger et SPIN quand le dossier les concerne.
-
-## 2. Parler de soi ou non
-
-- **Sinek** (S10, S11) : une cause sous le travail change l'appel ; ouvrir par le purpose, pas par les références.
-- **Fitzpatrick** : parler de soi biaise ; préférer le passé de l'autre.
-- **Challenger** : apporter un insight sur **leur** métier, ce n'est pas raconter **votre** why.
-
-Désaccord déjà nommé dans le calcul d'OriginSkill. Le montrer, ne pas fusionner.
-
-## 3. Relation d'abord ou relation comme piège
-
-- **Sandler** (sandler.com, 2026-09-02) : rapport d'égal à égal et contrat clair avant la douleur.
-- **Challenger** : le Relationship Builder est le profil qui produit le moins de stars en vente complexe.
-
-Ne pas dire que « Sandler a tort » ni que « Challenger interdit d'être humain ». Montrer le désaccord.
-
-## 4. Diagnostiquer, qualifier, ou inspecter un deal
-
-- **Keenan / Gap Selling** (salesgrowth.com, 2026-09-02) : problème d'abord, écart état actuel / état visé, coût de l'inaction. MEDDIC y est une checklist d'hygiène de deal, pas un diagnostic.
-- **Dixon et Adamson / Challenger** (page challengerinc.com du 16 janvier 2024, lue 2026-09-02, pas encore de Sx) : MEDDIC est utile pour avancer un deal, insuffisant pour créer une expérience d'achat. Autre job que Keenan.
-- **Christensen et al.** (S6) : circonstances et **progrès**, pas le coût business comme entrée.
-- **MEDDIC** : formalisé chez PTC dans les années 1990 (Dunkel, Napoli, McMahon). Sales MEDDIC Group forme aujourd'hui, ce n'est pas l'auteur historique. Lettres de qualification, pas un script de premier rendez-vous.
-- **SPIN** : conséquences du problème, sans se nommer « gap ».
-
-Un « ICP » ou une grille de lettres ne tranche pas un premier rendez-vous.
-
-## 5. Qu'est-ce qu'une preuve
-
-- Fitzpatrick : compliment, avis, intention hypothétique ≠ preuve.
-- Gong (S7) : corrélations de volume et d'écoute, **pas** un seuil à copier.
-- Une suite convenue n'est pas un achat. Un why clair n'est pas un fit.
-
-## 6. Préparer vs expérimenter
-
-Une trame n'est pas un rendez-vous tenu. La boucle hypothèse → geste → mesure → durée → garder / assouplir / jeter se sert après le rendez-vous, **sans** exécution ici.
-
-## Ce qu'on ne fabrique pas
-
-Pas de « méthode OriginSkill de la découverte » = questions SPIN + why + gap + lettres MEDDIC. Ce collage est l'erreur à éviter.
-
-### Annexe : guide-decision
-
-# Guide de décision
-
-Comment raisonner. Pas une table « si le mot X alors la méthode Y ».
-
-## 1. Nommer l'objectif de la demande
-
-L'utilisateur veut-il préparer un premier rendez-vous, relire un plan trop pitch, comparer deux écoles, débriefer, préparer un test ? Le livrable change. Une proposition, un tarif, un closing : hors périmètre, question qui oriente.
-
-## 2. Isoler les faits avant les auteurs
-
-Questions à se poser, pas des mots à matcher :
-
-- Qu'est-ce qui est vendu, **nommé**, dans ce rendez-vous ?
-- Quelle organisation, quels **rôles** (pas une liste de noms à stocker) ?
-- Combien de temps réellement ?
-- Que sait-on déjà, séparé des hypothèses ?
-- Quelles inconnues changeraient la décision de suite ?
-- Après : qu'a-t-on **observé**, pas ressenti ?
-- Au tour suivant seulement : une suite a-t-elle été convenue, ouverte, refusée ?
-- Les personnes habilitées sont-elles d'accord sur ce rendez-vous ?
-
-Le client répond en faits. Ensuite seulement, le LLM ouvre une fiche.
-
-## 3. Ouvrir une école parce que le trou du dossier l'appelle
-
-Exemples de **jugement**, pas de règles :
-
-- On ignore encore le problème et ce qu'il coûte : Rackham éclaire des thèmes de besoin. Challenger dit que questionner sans matière interroge.
-- Le plan vise à « faire aimer » : Fitzpatrick. Sinek n'est pas le trou, sauf si l'ouverture par la cause est la demande.
-- Les interlocuteurs sont une démographie : Christensen (circonstances et progrès) ou Keenan (écart et coût), selon que l'on a un récit de situation ou un diagnostic d'impact.
-- Le plan n'est que relationnel : Challenger vs Sandler, désaccord à montrer, pas à trancher.
-- Après le rendez-vous, on ne sait pas qui décide : MEDDIC comme lentille de **trous**, pas comme grille à faire remplir.
-- Un article impose N questions : Gong = caution.
-
-Si plusieurs fiches éclairent, les laisser **côte à côte**. Pas de vainqueur cosmétique.
-
-## 4. Un second fait, au tour suivant
-
-Une seule question à la fois. Si, après les rôles, il reste à trancher « qu'est-ce qui ferait arrêter », le tour suivant le demande. Toujours factuel.
-
-## 5. Marquer ce qui n'est pas prouvé
-
-Déclaration du client, recommandation d'une école, observation du rendez-vous : trois étages. Tout ce qui n'a pas d'acte porte « à confirmer ». Avant le rendez-vous, pas de conclusion « continuer ».
-
-## 6. Prochaine expérience
-
-Hypothèse → geste (rendez-vous, e-mail de suite, second interlocuteur) → mesure → durée → garder, assouplir ou jeter. OriginSkill n'exécute pas. Le critère d'arrêt est cette mesure, pas l'impression qu'une école « l'exige ».
-
-## 7. Quand s'arrêter
-
-Dès qu'une trame utile existe, la rendre. Une incertitude devient **une** question. Une sortie vide est une panne.
-
-## 8. Ce que le système impose encore
-
-Le script peut redemander des faits dans un ordre fixe et assembler une trame dès qu'ils sont là. Ce n'est pas ce guide. Voir [knowledge/ce-que-le-script-fait.md](knowledge/ce-que-le-script-fait.md). Ne pas le présenter comme le choix d'une école.
+- [QUALITY / CHECKS](references/checks.md)
+- [Carte des divergences](references/divergences.md)
+- [Guide de décision](references/guide-decision.md)
+- [Tester après un rendez-vous](references/tester-apres-le-rendez-vous.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Cette fiche fait partie des fiches d'essai : ses calculs sont utilisables gratuitement, avec un nombre d'utilisations limité par mois. Au-delà, ou pour une réponse garantie, l'abonnement prend le relais.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `orizon_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
-- **Lire les annonces légales d'une entreprise** (outil `orizon_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
+- **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
+- **Lire les annonces légales d'une entreprise** (outil `originskill_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

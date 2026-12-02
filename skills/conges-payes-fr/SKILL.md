@@ -1,17 +1,18 @@
 ---
 name: conges-payes-fr
 description: "Calculer les congés payés d'un salarié. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un employeur veut savoir combien de jours de congé son salarié a acquis, pris et il lui reste, à une date donnée ou en fin de période ; Un salarié a été absent (maladie, accident du travail, congé maternité, congé sans solde) et l'employeur se demande ce que cela change ; Un salarié revient d'un arrêt maladie : ses congés sont-ils perdus, jusqu'à quelle date peut-il les prendre, que doit écrire l'employeur ?."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 03/10/2026 et le 07/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées du 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Calculer les congés payés d'un salarié
 
 Une seule tâche : savoir combien de jours de congé un salarié a acquis, combien il lui en reste, jusqu'à quand il peut les prendre,
 ce que vaut un jour de congé en euros et ce qui lui est dû s'il part. Le calcul est long et plein de pièges (mois incomplets, arrêts
 maladie depuis 2024, samedis, jours fériés, deux méthodes d'indemnité) : il se fait par le calcul exact, sur les chiffres de la
-personne, et la fiche donne les règles pour le lire. Règles relevées le 30/09/2026 par résultat de recherche, textes officiels pas encore
-relus en ligne ; à reconfirmer avant d'agir.
+personne, et la fiche donne les règles pour le lire. Règles relevées le 30/09/2026, textes officiels relus les 18 et 29/11/2026 ; les diviseurs de
+26 et 21,67 jours restent une convention de paie, pas une règle lue.
 
 ## Quand l'utiliser
 
@@ -99,8 +100,8 @@ comme l'indemnité de congé, dixième ou maintien, la plus favorable (L3141-28)
 QPC du 2 mars 2016). Elle se calcule par période (les jours de la période en cours d'acquisition et, s'il en reste, ceux de la période précédente, à condition qu'ils n'aient pas expiré), le préavis
 étant compté comme du temps de contrat. C'est un montant brut, soumis aux cotisations comme un salaire.
 
-**Les arrêts d'avant 2024.** La loi de 2024 a été appliquée aux arrêts depuis le 1er décembre 2009, avec une action ouverte jusqu'au 24 avril 2026 selon des commentaires d'avocats, non relevée
-sur le texte de la loi : cette date est passée au 30/09/2026 ; toute demande de ce genre relève d'un avocat ou d'un juriste en droit du travail.
+**Les arrêts d'avant 2024.** La loi de 2024 a été appliquée aux arrêts depuis le 1er décembre 2009, avec une action ouverte pendant deux ans à compter de l'entrée en vigueur de la loi (article 37, II, lu le 29/11/2026), soit jusqu'au 24 avril 2026
+(date déduite de l'entrée en vigueur au lendemain de la publication au JORF du 23/04/2024) : cette date est passée au 30/09/2026 ; toute demande de ce genre relève d'un avocat ou d'un juriste en droit du travail.
 
 ## Pièges fréquents
 
@@ -120,12 +121,12 @@ sur le texte de la loi : cette date est passée au 30/09/2026 ; toute demande de
 ## Méthodes proposées (jamais imposées)
 
 1. **Le calcul en quatre temps** : poser les dates, la période et les absences avec leur nature ; faire calculer les jours acquis (à ce jour et en fin de période) et le solde après les congés
-   pris ; dater l'expiration ou le report ; chiffrer l'indemnité avec les deux méthodes. Détails : `methode-calcul-en-quatre-temps`.
+   pris ; dater l'expiration ou le report ; chiffrer l'indemnité avec les deux méthodes. Détails : [Méthode proposée : le calcul en quatre temps](references/methode-calcul-en-quatre-temps.md).
 2. **Le point de sortie** : à la fin d'un contrat, lister les périodes où des jours restent, vérifier qu'ils n'ont pas expiré, chiffrer l'indemnité compensatrice par période, rappeler le préavis et les
-   cotisations. Détails : `methode-point-de-sortie`.
+   cotisations. Détails : [Méthode proposée : le point de sortie](references/methode-point-de-sortie.md).
 
 La première convient à toute question sur un salarié en poste ; la seconde, au départ d'un salarié. La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
-Exemples chiffrés : `exemples-calcules`. Questions à poser : `questions-a-poser`. Vocabulaire : `glossaire`.
+Exemples chiffrés : [Exemples calculés](references/exemples-calcules.md). Questions à poser : [Questions à poser, dans l'ordre](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -137,20 +138,20 @@ Exemples chiffrés : `exemples-calcules`. Questions à poser : `questions-a-pose
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur RH.
+L'exécution exacte est servie par le connecteur, avec le service de calcul pour les ressources humaines.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `conges_payes_calculer` (nom servi : `orizon_conges_payes_calculer`) | Les jours acquis mois par mois, à ce jour et en fin de période ; le décompte des congés pris ; le solde ; la fin de période, l'expiration ou le report de quinze mois ; l'indemnité de congé par le dixième et le maintien de salaire ; l'indemnité compensatrice à la sortie, par période | Dès qu'il y a une date d'embauche, un arrêt, un congé à décompter ou un montant à chiffrer |
-| `article_texte` (nom servi : `orizon_article_texte`) | Lire le texte officiel d'un article cité (par exemple L3141-19-1 ou L3141-24) sur Légifrance | Quand la personne veut vérifier une règle, surtout celles qui sont « non relu en ligne à ce jour » |
+| `conges_payes_calculer` (nom servi : `originskill_conges_payes_calculer`) | Les jours acquis mois par mois, à ce jour et en fin de période ; le décompte des congés pris ; le solde ; la fin de période, l'expiration ou le report de quinze mois ; l'indemnité de congé par le dixième et le maintien de salaire ; l'indemnité compensatrice à la sortie, par période | Dès qu'il y a une date d'embauche, un arrêt, un congé à décompter ou un montant à chiffrer |
+| `article_texte` (nom servi : `originskill_article_texte`) | Lire le texte officiel d'un article cité (par exemple L3141-19-1 ou L3141-24) sur Légifrance | Quand la personne veut vérifier une règle, surtout celles qui sont « non relu en ligne à ce jour » |
 
 Entrées principales : `date_embauche` (nécessaire pour les jours acquis, le solde et la sortie ; l'outil ne la réclame pas pour décompter un congé, chiffrer l'indemnité d'une période complète ou dater le report et l'information après un arrêt), `date_sortie`, `date_reference`, `debut_periode_reference` (MM-JJ) ou `periode_reference_debut` (AAAA-MM-JJ), `decompte` (ouvrables ou ouvres), `zone`,
 `absences` (liste de `nature`, `date_debut`, `date_fin`), `conges_pris` (liste de `date_debut`, `date_fin`, `date_reprise`), `remuneration_brute_periode`, `salaire_mensuel_brut_habituel`,
@@ -185,9 +186,9 @@ conversation prime sur la mémoire ; un fait lu dans la mémoire n'est plus vrai
 | Suivre une méthode (« guide-moi pour solder ses congés à son départ ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« dixième ou maintien, lequel est le plus avantageux ? ») | Conversation libre, exemples chiffrés côte à côte, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Le calcul exact et les règles servies ne sont pas garantis : le dire, et indiquer « non garanti ». La mémoire d'entreprise est réservée aux abonnés.
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
 
 ## Documents
 
@@ -200,159 +201,31 @@ La décision exacte de la Cour de cassation du 16/09/2026 et la jurisprudence su
 les jours supplémentaires et la période de référence de chaque convention collective ; le temps partiel, le forfait en jours, le compte épargne-temps, les apprentis et les salariés de moins de 21 ans ; les cotisations sur l'indemnité ; l'indemnité de fin de CDD ;
 le texte de la loi du 22 avril 2024 et la réclamation des congés d'avant 2024. Pour chacun, le dire et orienter vers la convention collective, un avocat ou un juriste en droit du travail.
 
-### Annexe : exemples-calcules
+## Annexes
 
-# Exemples calculés
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-Six cas chiffrés, à la date du 30/09/2026, en jours ouvrables, métropole, sans convention collective. Chaque exemple est calculé à la main et rejoué par le calcul exact ; les règles sont relevées le 30/09/2026 par résultat de recherche, textes officiels pas encore relus en ligne : à reconfirmer avant d'agir.
-
-## 1. Embauche en cours de mois : le prorata de 24 jours
-
-Salarié embauché le jeudi 15 janvier 2026, période du 1er juin 2025 au 31 mai 2026. En janvier 2026 il travaille 15 jours lundi-samedi (du jeudi 15 au samedi 31) : 15 sur 24, soit 0,625 mois. Février à mai : 4 mois pleins. Total 4,625 mois, soit 4,625 × 2,5 = 11,5625 jours ouvrables, arrondi à l'entier supérieur : **12 jours** (L3141-3, L3141-4, L3141-7).
-
-## 2. Décompter deux congés
-
-Deux semaines du lundi 3 au vendredi 14 août 2026 : lundi 3 au samedi 8 août = 6 jours, lundi 10 au vendredi 14 = 5 jours, samedi 15 août est férié (Assomption), les dimanches ne comptent pas : **11 jours ouvrables**, reprise le lundi 17. Pour un salarié dont l'année complète donne 30 jours, le solde est 30 − 11 = 19.
-
-Un seul vendredi, le 4 septembre 2026, pour un salarié qui reprend le lundi : vendredi et samedi sont décomptés, **2 jours ouvrables** ; en jours ouvrés, **1 jour**. Du lundi 21 au samedi 26 décembre 2026, le vendredi 25 (Noël) n'est pas décompté : **5 jours ouvrables**.
-
-## 3. Arrêt maladie et indemnité
-
-Embauche le 2 septembre 2024, arrêt maladie non professionnel du lundi 5 janvier au 31 mars 2026, salaire mensuel de 2 400 €, 28 000 € de brut versé sur la période 2025-2026, 12 jours de congé à indemniser.
-
-- Janvier 2026 : 3 jours travaillés (1er au 3) sur 24 = 0,125 mois de travail ; 24 jours de maladie = 0,875 mois de maladie. Février et mars : 1 mois de maladie chacun. Travail 9,125 mois × 2,5 = 22,8125 ; maladie 2,875 mois × 2 = 5,75 ; total 28,5625, arrondi à **29 jours**.
-- Base du dixième : 28 000 € + 80 % × 2 400 € × (24/27 + 1 + 1) = 28 000 + 1 706,67 + 1 920 + 1 920 = **33 546,67 €** ; un dixième, 3 354,67 € ; pour 29 jours, 115,68 € le jour ; 12 jours = **1 388,14 €**.
-- Maintien : 2 400 € ÷ 26 = 92,31 € le jour ; 12 jours = **1 107,69 €**.
-- Le dixième est plus favorable : 1 388,14 €.
-
-## 4. Quand le maintien l'emporte
-
-Salaire mensuel de 2 400 €, 24 000 € de brut sur la période complète (30 jours acquis), 10 jours de congé : dixième = 2 400 ÷ 30 × 10 = 800,00 € ; maintien = 2 400 ÷ 26 × 10 = **923,08 €**. Avec 30 000 € de brut, le dixième (1 000,00 €) l'emporte. Le même salarié peut donc changer de méthode d'une année à l'autre.
-
-## 5. Départ le 30 septembre 2026 : l'indemnité compensatrice
-
-Embauche le 17 mars 2025, sortie le 30 septembre 2026, salaire mensuel de 2 450 €, 9 800 € de brut depuis le 1er juin 2026 ; il reste 4 jours sur les 24 acquis de la période précédente (22 000 € de brut).
-
-- Période en cours (juin à septembre 2026) : 4 mois × 2,5 = **10 jours**. Dixième : 9 800 ÷ 10 = 980,00 € pour 10 jours ; maintien : 2 450 ÷ 26 × 10 = 942,31 € ; le dixième l'emporte : **980,00 €**.
-- Période précédente : 4 jours sur 24. Dixième : 22 000 ÷ 10 ÷ 24 × 4 = 366,67 € ; maintien : 2 450 ÷ 26 × 4 = 376,92 € ; le maintien l'emporte : **376,92 €**.
-- Indemnité compensatrice : 980,00 + 376,92 = **1 356,92 € brut**, si les 4 jours de la période précédente n'ont pas expiré.
-
-## 6. Reprise après un arrêt d'un an : le report suspendu
-
-Arrêt maladie non professionnel du 1er mars 2025 au 30 juin 2026, reprise le 1er juillet 2026, information écrite reçue le 15 juillet 2026. Le contrat est suspendu depuis plus d'un an au 31 mai 2026 : les **24 jours** de la période 2025-2026 (12 mois × 2) se reportent quinze mois depuis la fin de la période de référence, donc jusqu'au 31 août 2027. À la reprise, il reste 426 jours de report (du 1er juillet 2026 au 31 août 2027), suspendus jusqu'à la réception de l'information ; reçue le 15 juillet, elle relance le décompte : **expiration le 14 septembre 2027** (lecture de « suspendue », dite). L'employeur devait informer avant le 1er août 2026 (un samedi : aucun report n'est relevé, viser le vendredi 31 juillet).
-
-### Annexe : glossaire
-
-# Glossaire
-
-- **Jours ouvrables** : tous les jours de la semaine sauf le jour de repos hebdomadaire (en principe le dimanche) et les jours fériés chômés ; une semaine de congé compte 6 jours ouvrables, samedi compris.
-- **Jours ouvrés** : les jours où l'entreprise travaille, en général du lundi au vendredi ; une année complète donne 25 jours ouvrés, pour 30 jours ouvrables.
-- **Période de référence** : la période pendant laquelle les congés s'acquièrent, du 1er juin au 31 mai à défaut de convention ou d'accord.
-- **Période de prise** : la période pendant laquelle les congés se prennent ; elle comprend dans tous les cas le 1er mai au 31 octobre, l'employeur en fixe les bornes.
-- **Mois de travail effectif** : quatre semaines ou 24 jours de travail ; un mois incomplet compte au prorata.
-- **Période assimilée** : une absence traitée comme du travail effectif pour l'acquisition (congé payé, maternité, accident du travail, et, à 2 jours par mois, maladie non professionnelle).
-- **Méthode du dixième** : indemnité égale au dixième de la rémunération brute de la période de référence, rapportée aux jours acquis.
-- **Maintien de salaire** : indemnité égale à la rémunération que le salarié aurait perçue s'il avait travaillé ; ici, le salaire mensuel divisé par 26 (jours ouvrables) ou 21,67 (jours ouvrés), convention de paie courante.
-- **Indemnité compensatrice de congés payés** : somme versée à la rupture du contrat pour les jours non pris.
-- **Report de quinze mois** : délai supplémentaire pour prendre ses congés après un arrêt maladie ou un accident, à compter de la réception de l'information de l'employeur.
-- **Période en cours d'acquisition** : la période de référence qui n'est pas terminée ; ses jours s'ajoutent à ceux de la dernière période terminée.
-
-### Annexe : methode-calcul-en-quatre-temps
-
-# Méthode proposée : le calcul en quatre temps
-
-Une méthode proposée, jamais imposée, pour répondre à toute question sur les congés d'un salarié en poste. La personne peut sauter un temps ou revenir en arrière.
-
-## Temps 1 : poser les faits
-
-- Date d'embauche, et sortie si le salarié part.
-- Période de référence : du 1er juin au 31 mai sauf convention ou accord. La demander seulement si la convention collective est connue pour en prévoir une autre.
-- Les absences de la période : dates et **nature exacte**. « Arrêt maladie » ne suffit pas : maladie non professionnelle (2 jours par mois) ou accident du travail (2,5 jours) ? Un congé sans solde ne donne rien.
-- Les congés pris : premier jour, dernier jour, jour de reprise.
-- Les montants, seulement si l'indemnité est demandée : brut de la période, salaire mensuel habituel.
-
-Dire l'hypothèse retenue pour chaque fait absent (période 1er juin-31 mai, jours ouvrables, aucune absence, métropole), et ne poser qu'une question, la plus discriminante.
-
-## Temps 2 : faire calculer l'acquisition et le solde
-
-Le calcul range chaque mois de la période : travail, absence assimilée, maladie, absence non assimilée. Un mois vaut 24 jours lundi-samedi ; 2,5 jours ouvrables par mois de travail, 2 par mois de maladie (24 au plus), 30 au plus, arrondi à l'entier supérieur. Il rend les jours acquis à ce jour et, si la période n'est pas finie, en fin de période, puis le solde après les congés pris décomptés sur le calendrier.
-
-## Temps 3 : dater
-
-- Fin de la période de référence.
-- Fin de la période de prise : donnée par l'employeur, sinon le 30 avril suivant (hypothèse dite).
-- Après un arrêt : dernier jour pour informer le salarié après la reprise (un mois), début et fin du report de quinze mois ; un arrêt d'un an ou plus fait partir le report de la fin de la période de référence.
-- Toute date qui tombe un samedi, un dimanche ou un jour férié est signalée ; aucun report n'est relevé pour ces délais.
-
-## Temps 4 : chiffrer l'indemnité
-
-Les deux méthodes côte à côte, ligne par ligne : dixième de la rémunération brute de la période (absences assimilées valorisées, maladie à 80 %), maintien de salaire (salaire mensuel ÷ 26 jours ouvrables ou ÷ 21,67 jours ouvrés, convention de paie dite telle). La plus favorable est due. Donner le détail de chaque montant pour que la personne puisse le vérifier sur le bulletin.
-
-## Ce que la méthode ne fait pas
-
-Elle ne tranche pas un litige, ne réclame pas de congés d'avant 2024 et ne remplace pas la lecture de la convention collective.
-
-### Annexe : methode-point-de-sortie
-
-# Méthode proposée : le point de sortie
-
-Une méthode proposée, jamais imposée, pour solder les congés d'un salarié qui quitte l'entreprise (démission, licenciement, rupture conventionnelle, fin de CDD).
-
-## 1. Fixer la date de sortie
-
-La date de sortie est le dernier jour du contrat, préavis compris : les congés continuent d'être acquis pendant le préavis, même si l'employeur en dispense le salarié.
-
-## 2. Lister les périodes où il reste des jours
-
-- La période en cours d'acquisition, jusqu'à la sortie.
-- La période précédente, s'il reste des jours : vérifier qu'ils n'ont pas expiré (fin de la période de prise) et que le salarié n'a pas été empêché par un arrêt, auquel cas le report de quinze mois peut s'appliquer et l'employeur devait l'informer.
-
-## 3. Chiffrer période par période
-
-Pour chaque période : jours restants, dixième de la rémunération brute de la période rapporté aux jours acquis, maintien de salaire, la plus favorable. L'indemnité compensatrice est la somme des montants retenus, arrondis au centime ligne par ligne. Elle est due quelle que soit la cause de la rupture, faute lourde comprise.
-
-## 4. Ce que le solde de tout compte comprend en plus
-
-Le montant est brut et soumis aux cotisations comme un salaire. Il s'ajoute au dernier salaire et, selon le cas, aux indemnités de rupture (fiches `rupture-conventionnelle-fr` et `licenciement-employeur-fr`) ou à l'indemnité de fin de CDD (fiche `cdd-fr`), qui ne sont pas calculées ici.
-
-## 5. Les points à reconfirmer
-
-Le préavis et la date exacte de fin de contrat ; la convention collective (jours supplémentaires, période de référence) ; les jours pris sur la période précédente déjà déduits du solde ; les règles relevées le 30/09/2026 par résultat de recherche, textes officiels pas encore relus en ligne.
-
-### Annexe : questions-a-poser
-
-# Questions à poser, dans l'ordre
-
-Donner d'abord le résultat avec les hypothèses retenues, puis poser une seule question, la plus discriminante, en fin de réponse. Ne poser une question que si la réponse change le résultat.
-
-| Ordre | Question | Pourquoi elle change le résultat |
-| --- | --- | --- |
-| 1 | Quelle est la rémunération brute totale versée sur la période de référence (primes et heures supplémentaires comprises) ? | Sans elle, pas de méthode du dixième : seul le maintien est chiffré, et la plus favorable ne peut pas être choisie. |
-| 2 | Quel est le salaire mensuel brut habituel, primes régulières comprises ? | Sans lui, pas de maintien de salaire et pas de valeur des mois d'absence dans la base du dixième. |
-| 3 | Le salarié a-t-il eu des arrêts maladie, un accident du travail, un congé maternité ou d'autres absences (dates et nature) ? | Un arrêt maladie non professionnel donne 2 jours par mois, un accident du travail 2,5, une absence non assimilée rien. |
-| 4 | Quelle est la convention collective ? | Elle peut fixer une autre période de référence, des jours supplémentaires, une indemnité plus favorable. |
-| 5 | Jusqu'à quelle date l'employeur a-t-il fixé la prise des congés ? | Elle donne la date d'expiration des jours non pris ; sans elle, le 30 avril suivant est retenu. |
-| 6 | Après un arrêt : quelle est la date de reprise et le salarié a-t-il reçu l'information écrite sur ses jours et leur date limite ? | Le report de quinze mois part de la réception de cette information. |
-| 7 | En jours ouvrables (lundi au samedi) ou en jours ouvrés (lundi au vendredi) ? | Change le nombre de jours, pas le droit. |
-| 8 | Où se trouve le lieu de travail ? | L'Alsace-Moselle, les Antilles, la Guyane, La Réunion et Mayotte ont des jours fériés propres, qui changent le décompte des congés pris. |
-
-Pour un départ : la date de sortie et les jours restants de la période précédente passent avant les questions 3 à 8.
+- [Exemples calculés](references/exemples-calcules.md)
+- [Glossaire](references/glossaire.md)
+- [Méthode proposée : le calcul en quatre temps](references/methode-calcul-en-quatre-temps.md)
+- [Méthode proposée : le point de sortie](references/methode-point-de-sortie.md)
+- [Questions à poser, dans l'ordre](references/questions-a-poser.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Calculer les congés payés d'un salarié** (outil `orizon_conges_payes_calculer`) : Rend ligne par ligne les jours acquis, le solde, le report, l'indemnité de congés et l'indemnité compensatrice à la sortie.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Calculer les congés payés d'un salarié** (outil `originskill_conges_payes_calculer`) : Rend ligne par ligne les jours acquis, le solde, le report, l'indemnité de congés et l'indemnité compensatrice à la sortie.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

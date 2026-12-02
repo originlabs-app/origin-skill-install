@@ -1,14 +1,17 @@
 ---
 name: augmenter-chiffre-affaires-fr
-description: "Augmenter mon chiffre d'affaires. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Choisir : « je veux faire plus de chiffre d'affaires, par quoi commencer ? » ; Chiffrer un levier précis : 10 % de clients en plus, un panier plus haut de 15 €, un achat de plus par an, 5 points de rétention en plus, 5 % de hausse de prix ; Savoir ce qu'une hausse ou une baisse de prix coûte ou rapporte en marge, et combien de clients on peut perdre avant de perdre de l'argent."
+description: "Augmenter mon chiffre d'affaires. Méthode professionnelle, avec ses pièges et ses questions à poser. À utiliser quand : Choisir : « je veux faire plus de chiffre d'affaires, par quoi commencer ? » ; Chiffrer un levier précis : 10 % de clients en plus, un panier plus haut de 15 €, un achat de plus par an, 5 points de rétention en plus, 5 % de hausse de prix ; Savoir ce qu'une hausse ou une baisse de prix coûte ou rapporte en marge, et combien de clients on peut perdre avant de perdre de l'argent."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 03/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées du 03/10/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Augmenter mon chiffre d'affaires
 
 Une seule tâche : dire à un dirigeant quels leviers font monter son chiffre d'affaires et sa marge, de combien sur ses propres chiffres, et lequel rapporte le plus à variation égale. Le calcul est exact ;
 le jugement (quel levier est réaliste, ce qu'il demande d'effort, de temps, de risque) reste celui de la personne, avec les voix d'experts côte à côte.
+
+Pour recalculer et annoncer une hausse de tarifs, consulter la fiche `augmenter-ses-prix`.
 
 ## Quand l'utiliser
 
@@ -74,12 +77,12 @@ des achats plus fréquents) et insiste sur leur combinaison : un seul levier agi
 ## Méthodes proposées (jamais imposées)
 
 1. **Les trois façons de croître (Abraham)** : écrire sa base (clients, achats par client, panier), choisir une variation réaliste pour chacun des trois facteurs, faire calculer l'effet seul et combiné, puis décider lesquels travailler.
-   Détails : `methode-trois-leviers`.
+   Détails : [Méthode : les trois façons de croître](references/methode-trois-leviers.md).
 2. **Le test à variation égale** : comparer tous les leviers à +10 % (ou une autre variation commune) pour voir où un point d'effort rapporte le plus de marge, puis ajouter l'effort, le délai et le risque estimés avec la personne et choisir un levier à essayer.
-   Détails : `methode-variation-egale`.
+   Détails : [Méthode : comparer les leviers à variation égale](references/methode-variation-egale.md).
 
-La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Exemples chiffrés : `exemples-calcules`. Questions à poser : `questions-a-poser`. Vocabulaire : `glossaire`.
-Désaccords des auteurs : `divergences-des-sources`. Fiches voisines : `voir-aussi`.
+La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Exemples chiffrés : [Exemples chiffrés](references/exemples-calcules.md). Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
+Désaccords des auteurs : [Désaccords des auteurs et des sources](references/divergences-des-sources.md). Fiches voisines : [Fiches voisines](references/voir-aussi.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -93,19 +96,19 @@ Désaccords des auteurs : `divergences-des-sources`. Fiches voisines : `voir-aus
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur marketing.
+L'exécution exacte est servie par le connecteur, avec le service de calcul pour le marketing.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `leviers_ca_simuler` (nom servi : `orizon_leviers_ca_simuler`) | Chiffre d'affaires, marge et résultat après chaque levier (clients, conversion, rétention, fréquence, panier, prix) ; effet combiné et effet de composition ; variation de volume qui garde la même marge quand le prix change ; classement des leviers par gain de marge à variation égale | Dès qu'une question chiffre un levier ou un prix (« si je monte mes prix de 5 % », « 10 % de clients en plus »), même sans la base complète : l'outil rend ce qu'il peut (la perte de volume qu'une hausse supporte selon la marge) et dit ce qui manque. Une question chiffrée ne se calcule pas à la main |
+| `leviers_ca_simuler` (nom servi : `originskill_leviers_ca_simuler`) | Chiffre d'affaires, marge et résultat après chaque levier (clients, conversion, rétention, fréquence, panier, prix) ; effet combiné et effet de composition ; variation de volume qui garde la même marge quand le prix change ; classement des leviers par gain de marge à variation égale | Dès qu'une question chiffre un levier ou un prix (« si je monte mes prix de 5 % », « 10 % de clients en plus »), même sans la base complète : l'outil rend ce qu'il peut (la perte de volume qu'une hausse supporte selon la marge) et dit ce qui manque. Une question chiffrée ne se calcule pas à la main |
 
 Entrées : `clients`, `panier_moyen_ht`, `achats_par_client` (ou `chiffre_affaires_ht` avec deux des trois) ; `taux_marge_pct` ou `cout_variable_par_achat_ht` ; `charges_fixes_ht` ; `prospects`, `clients_nouveaux` ; `clients_debut_periode`, `taux_retention_pct` ;
 `leviers` (`clients_plus_pct` ou `clients_plus`, `conversion_plus_points`, `retention_plus_points`, `frequence_plus_pct` ou `frequence_plus`, `panier_plus_pct` ou `panier_plus_ht`, `prix_plus_pct`, `perte_volume_prix_pct`) ; `variation_test_pct`.
@@ -117,7 +120,7 @@ L'outil calcule ; il ne prévoit pas, ne mesure pas l'effort et ne choisit pas �
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les chiffres de la période. Pour un abonné dont la mémoire est active, l'outil complète ce qui n'est pas donné avec les faits validés de la liste fermée (panier moyen hors taxes, taux de marge brute sur le prix hors taxes, clients actifs sur 12 mois, achats par client et par an) et le dit en tête de sa réponse avec la date de la valeur. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
+Le calcul se fait sans mémoire : on lui donne les chiffres de la période. À l’ouverture de la mémoire aux clients, l'outil complétera ce qui n'est pas donné avec les faits validés de la liste fermée (panier moyen hors taxes, taux de marge brute sur le prix hors taxes, clients actifs sur 12 mois, achats par client et par an) et le signalera en tête de sa réponse avec la date de la valeur. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
 Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. N'écrire dans la mémoire que si elle le demande, toujours proposé, jamais validé sans son accord explicite.
 
 ## Quatre usages
@@ -129,9 +132,9 @@ Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré
 | Suivre une méthode (« guide-moi pour choisir mes leviers ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« vaut-il mieux fidéliser ou chercher de nouveaux clients ? ») | Conversation libre, voix des experts côte à côte, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Le calcul et les règles servies ne sont pas garantis : le dire, et indiquer `garanti: non`. La mémoire d'entreprise est réservée aux abonnés.
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
 
 ## Documents
 
@@ -143,149 +146,33 @@ il ne prétend jamais avoir créé un fichier.
 Les ouvrages et articles eux-mêmes (Abraham, Reichheld et Sasser, Sharp, Hormozi) ; la page de McKinsey (non ouverte) ; l'élasticité réelle du prix de la personne et la perte de clients qu'une hausse provoquera ; l'effort, le délai et le risque de chaque levier ;
 la saisonnalité et la tendance ; la valeur d'un client actualisée ; l'effet des promotions sur la marge ; les parts de marché et les prix des concurrents (voir `analyse-concurrence-fr`). Pour chacun, le dire et orienter.
 
-### Annexe : divergences-des-sources
+## Annexes
 
-# Désaccords des auteurs et des sources
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-Corpus non réglementé : plusieurs voix, divergences montrées, aucune tranchée à la place de la personne. Chaque position est attribuée à son auteur. Pages relevées quand elles se sont ouvertes ; les ouvrages et articles eux-mêmes n'ont pas été relus.
-
-| Sujet | Voix 1 | Voix 2 | Ce que fait le calcul |
-| --- | --- | --- | --- |
-| Par où commencer | Abraham (LinkedIn, 2018) : trois façons de croître (clients, valeur de la transaction, fréquence), à combiner | Reichheld et Sasser (Harvard Business Review, 1990 ; page de Bain & Company) : réduire la perte de clients fait fortement monter les profits | Chiffre chaque levier sur les chiffres de la personne et leur combinaison ; ne dit pas par lequel commencer |
-| Clients nouveaux ou clients fidèles | Sharp (How Brands Grow ; page de l'Institut Ehrenberg-Bass) : la croissance vient surtout de la pénétration, des acheteurs en plus | Reichheld et Sasser : retenir les clients (cas de services). La page de l'Institut ne cite pas Reichheld : l'opposition est celle de la fiche | Simule les deux (clients en plus, rétention) à variation égale et rend les gains |
-| Prix : monter ou ne pas brader | Hormozi (résumé de tiers, 2025) : relever les prix augmente la valeur perçue ; primes plutôt que remises | Marn, Roegner et Zawada (McKinsey, 2003, page non ouverte) : un point de prix pèse plus qu'un point de volume ou de coût | Chiffre le prix (gain de marge) et la perte de volume qu'il supporte ; la perte réelle ne se connaît qu'en testant |
-| Ordre de grandeur des gains | Reichheld et Sasser : presque doubler les profits en retenant 5 % de clients de plus (cas de services, 1990) | Abraham : gains qui se multiplient, sans chiffre universel | Aucun ordre de grandeur n'est supposé : tout vient des chiffres de la personne |
-| Effort | Aucun auteur lu ne mesure l'effort d'un levier pour une petite entreprise : non relevé | Aucun | Ne calcule jamais l'effort, le délai ni le risque : à apprécier avec la personne |
-
-Limites communes : les pages lues sont des présentations, des profils et un résumé de tiers, pas les ouvrages ; les chiffres de Reichheld et Sasser viennent de quelques cas de services de 1990 ; celui de McKinsey n'a pas été relu et n'est pas repris comme un fait.
-
-### Annexe : exemples-calcules
-
-# Exemples chiffrés
-
-Chiffres de démonstration, calculés à la main puis rejoués par le calcul de la fiche. Aucun n'est une moyenne de marché. Base commune : 200 clients, 4 achats par client, panier de 150 € hors taxes, 40 % de marge, 30 000 € de charges fixes.
-
-**La base.** 200 x 4 x 150 = 120 000 € de chiffre d'affaires. Coûts variables : 60 % de 120 000 = 72 000 €. Marge : 48 000 €. Résultat avant impôt : 48 000 - 30 000 = 18 000 €.
-
-**1. Chaque levier de 10 %.** Plus de clients (220) : 132 000 € de chiffre d'affaires, marge 52 800 € (+4 800 €). Plus d'achats (4,4) : mêmes chiffres. Panier à 165 € : mêmes chiffres. Prix à 165 € sans changer les coûts : chiffre d'affaires 132 000 €, coûts 72 000 €, marge 60 000 € (+12 000 €).
-
-**2. Ce que le prix supporte.** Hausse de 5 % : la marge unitaire passe de 40 % du prix à 40 % + 5 % = 45 % du prix de départ. La marge reste la même tant que le volume ne baisse pas de 0,05 / (0,40 + 0,05) = 11,11 %. Baisse de 10 % : 0,10 / (0,40 - 0,10) = 33,33 % de volume en plus pour garder la même marge.
-Contrôle : 5 % de prix en plus et 5 % de clients perdus (190 clients) : chiffre d'affaires 190 x 4 x 150 x 1,05 = 119 700 €, coûts 60 % de 114 000 = 68 400 €, marge 51 300 €, au-dessus de 48 000 €. Avec 10 % de hausse et 5 % de clients perdus : 57 000 € de marge (+9 000 €).
-
-**3. Les leviers ensemble.** +10 % de clients (220), +10 % d'achats (4,4), +5 % de prix : chiffre d'affaires 220 x 4,4 x 150 x 1,05 = 152 460 €, coûts 60 % de 145 200 = 87 120 €, marge 65 340 € (+17 340 €). La somme des gains pris un à un est de 12 000 + 12 000 + 6 000 = 30 000 € de chiffre d'affaires ;
-l'effet combiné est de 32 460 € : 2 460 € de plus, l'effet de composition. Même constat sur la marge : 17 340 € contre 15 600 €.
-
-**4. La conversion.** 400 prospects, 60 clients nouveaux (15 %). Cinq points de conversion de plus : 400 x 5 / 100 = 20 clients de plus, chacun apportant 4 x 150 = 600 € : +12 000 € de chiffre d'affaires, +4 800 € de marge.
-
-**5. La rétention.** 180 clients au début de la période, 70 % ont racheté. Dix points de plus : 180 x 10 / 100 = 18 clients de plus, 10 800 € de chiffre d'affaires, 4 320 € de marge. À variation égale de 10 % (70 % devient 77 %) : 12,6 clients de plus, 7 560 € et 3 024 € de marge.
-
-**6. Sans taux de marge.** Les chiffres d'affaires sont donnés, pas les marges ; le calcul demande le taux de marge au lieu de l'inventer.
-
-### Annexe : glossaire
-
-# Glossaire
-
-| Terme | Définition courte |
-| --- | --- |
-| Levier | Un facteur sur lequel on agit pour faire monter le chiffre d'affaires : nombre de clients, conversion, rétention, fréquence d'achat, panier moyen, prix. |
-| Panier moyen | Ce qu'un client dépense en un achat, hors taxes. |
-| Fréquence d'achat | Nombre d'achats d'un client sur la période. |
-| Conversion | Part des prospects qui deviennent clients : clients nouveaux divisés par prospects. |
-| Rétention | Part des clients du début de période qui ont racheté. |
-| Marge | Le prix de vente moins les coûts qui varient avec la vente. Le taux de marge est la marge divisée par le prix hors taxes. |
-| Marge sur coûts variables | Chiffre d'affaires moins coûts variables ; elle sert à payer les charges fixes. |
-| Effet de composition | Écart entre l'effet de tous les leviers ensemble et la somme de leurs effets pris un à un : les gains se multiplient. |
-| Variation de volume neutre | Variation du nombre de ventes qui garde exactement la même marge après un changement de prix. |
-| Variation égale | La même variation relative (10 % par défaut) appliquée à chaque levier, pour les comparer entre eux ; pas une prévision. |
-
-### Annexe : methode-trois-leviers
-
-# Méthode : les trois façons de croître
-
-Principe d'après Jay Abraham (page « Jay Abraham's Philosophy », LinkedIn, 13/09/2018) ; ses ouvrages n'ont pas été relus. Reformulé ici, avec des approches concurrentes à la fin.
-
-1. **Écrire sa base.** Sur une période (les douze derniers mois, par exemple) : combien de clients ont acheté, combien d'achats chacun a fait en moyenne, quel panier moyen hors taxes. Le chiffre d'affaires est le produit des trois. Ajouter le taux de marge, et les charges fixes si l'on veut voir le résultat.
-2. **Choisir une variation réaliste par facteur.** Pour chacun des trois : de combien peut-il bouger sur les douze prochains mois, et par quel moyen concret (une action, un produit, un prix, un rappel) ? Si la personne ne sait pas, partir de +10 % et le dire.
-3. **Faire calculer.** Chaque levier seul (chiffre d'affaires, marge, résultat après), puis tous ensemble : selon Abraham, les gains se multiplient, et le calcul le montre (l'effet combiné dépasse la somme des effets).
-4. **Ajouter la conversion, la rétention et le prix.** Ils se lisent comme des détails des trois facteurs : la conversion et la rétention changent le nombre de clients, le prix change le panier sans changer les coûts. Les faire calculer à part si la personne a les chiffres (prospects, clients nouveaux, clients du début de période, taux de rétention).
-5. **Choisir ce qu'on essaie.** Le calcul ne dit pas lequel est le plus facile : demander à la personne ce que chaque levier lui demanderait en temps, en argent et en risque, puis choisir un ou deux leviers à essayer à petite échelle.
-
-Ce que fait le calcul : il chiffre les étapes 1 à 4. Ce que la personne décide : les variations, les moyens, l'ordre.
-
-**Approches concurrentes.** Reichheld et Sasser (Harvard Business Review, 1990 ; page de Bain & Company lue) mettent la perte de clients en premier. Byron Sharp (How Brands Grow ; page de l'Institut Ehrenberg-Bass lue) met en premier le nombre d'acheteurs gagnés.
-Alex Hormozi (résumé d'un tiers, Belt Course, 2025) met en avant la valeur de l'offre et des prix qui ne bradent pas. Aucune de ces approches n'a été comparée à une autre sur votre cas : le calcul chiffre, la personne choisit.
-
-Une méthode n'est pas une promesse : aucun gain n'est garanti.
-
-### Annexe : methode-variation-egale
-
-# Méthode : comparer les leviers à variation égale
-
-Méthode de la fiche, qui s'appuie sur les trois facteurs du chiffre d'affaires d'Abraham et sur la mécanique de la marge (un prix qui monte passe en entier dans la marge si les coûts ne bougent pas, un volume qui monte ne passe que par la marge de chaque vente). Ce n'est pas une méthode d'auteur.
-L'article de McKinsey sur le poids du prix (Marn, Roegner et Zawada, 2003) n'a pas pu être ouvert : son chiffre n'est pas repris comme un fait.
-
-1. **Base et marge.** Donner clients, achats par client, panier, taux de marge.
-2. **Une variation commune.** Choisir la même variation relative pour chaque levier (10 % par défaut, modifiable). Le but n'est pas de prévoir mais de voir où un point de variation rapporte le plus de marge.
-3. **Faire calculer le classement.** Il donne, pour chaque levier, le gain de chiffre d'affaires et de marge et le rang. Sans perte de clients, le prix arrive presque toujours en tête, parce que ses coûts ne bougent pas.
-4. **Regarder ce que le prix supporte.** Pour la hausse envisagée, le calcul donne la perte de volume au-delà de laquelle la marge baisse (par exemple 11,11 % pour 5 % de hausse à 40 % de marge). Se demander honnêtement si on risque de perdre plus.
-5. **Ajouter l'effort, le délai et le risque.** Pour chaque levier : combien de temps, combien d'argent, quel risque, sur quels clients. C'est un jugement de la personne, aidé de l'assistant, pas un calcul.
-6. **Choisir un levier à essayer, petit et mesurable.** Par exemple tester une hausse de prix sur les nouveaux clients, ou proposer un achat complémentaire à une partie des clients, puis refaire le calcul avec le résultat observé.
-
-Ce que fait le calcul : les étapes 1 à 4. Ce que la personne décide : les étapes 5 et 6.
-
-**Approche concurrente.** Reichheld et Sasser conseillent de commencer par ne pas perdre les clients qu'on a (retenir d'abord) ; Sharp, par en gagner de nouveaux (pénétration d'abord). Le classement à variation égale ne tranche pas entre eux : il suppose les volumes atteignables.
-
-Une méthode n'est pas une promesse : aucun gain n'est garanti.
-
-### Annexe : questions-a-poser
-
-# Questions à poser
-
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive du calcul).
-
-| Fait manquant | Question | Ce que la réponse change |
-| --- | --- | --- |
-| Nombre de clients | Combien de clients ont acheté chez vous sur la période (par exemple les 12 derniers mois) ? | La base : aucun levier ne se chiffre sans elle. |
-| Panier moyen | Quel est le panier moyen hors taxes d'un achat ? | La base. |
-| Achats par client | Combien d'achats un client fait-il en moyenne chez vous sur la période ? | La base. |
-| Taux de marge | Quelle part du prix de vente hors taxes reste après les coûts qui varient avec la vente (achats, sous-traitance, commissions) ? | Les marges, la comparaison entre prix et volumes, ce que le prix supporte. |
-| Variation de chaque levier | De combien pensez-vous réalistement faire bouger chaque levier sur les 12 prochains mois, et lequel vous demanderait le moins d'effort ? | Les leviers simulés (sinon, comparaison à +10 %). |
-| Prospects et clients nouveaux | Combien de prospects avez-vous eus sur la période, et combien sont devenus clients ? | La conversion. |
-| Clients du début et rétention | Combien aviez-vous de clients au début de la période, et quelle part a racheté ? | La rétention. |
-| Charges fixes | Quel est le total de vos charges fixes sur la même période ? | Le résultat avant et après chaque levier. |
-| Perte de clients après une hausse | Si vous augmentiez vos prix, quelle part de clients pensez-vous perdre ? | La marge après une hausse de prix (sinon, la perte supportée seulement). |
-
-### Annexe : voir-aussi
-
-# Fiches voisines
-
-| Besoin | Fiche |
-| --- | --- |
-| Trouver de nouveaux clients, choisir des canaux, chiffrer ce que coûte un client | plan-acquisition-clients-fr |
-| Lancer une publicité payante rentable et conforme | publicite-en-ligne-fr |
-| Fixer ou revoir un prix à partir des coûts, taux de marge, seuil de rentabilité | prix-et-marge |
-| Savoir quel produit, client ou projet rapporte le plus | marge-par-produit-fr |
-| Se situer face à ses concurrents avant de bouger son prix | analyse-concurrence-fr |
-| Clarifier ce que l'on vend et à qui | clarifier-mon-offre |
-| Relancer un devis resté sans réponse | relance-devis-fr |
-| Savoir à qui vendre en premier, relancer ses prospects | prospects-prioritaires, sequence-multicanale |
-| Prévoir sa trésorerie sur 12 mois | tresorerie-12-mois-fr |
+- [Désaccords des auteurs et des sources](references/divergences-des-sources.md)
+- [Exemples chiffrés](references/exemples-calcules.md)
+- [Glossaire](references/glossaire.md)
+- [Méthode : les trois façons de croître](references/methode-trois-leviers.md)
+- [Méthode : comparer les leviers à variation égale](references/methode-variation-egale.md)
+- [Questions à poser](references/questions-a-poser.md)
+- [Fiches voisines](references/voir-aussi.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Voir ce que chaque levier ferait gagner en chiffre d'affaires et en marge** (outil `orizon_leviers_ca_simuler`) : Sur vos chiffres, simule plus de clients, une meilleure conversion, un meilleur taux de rachat, des achats plus fréquents, un panier plus haut et un prix différent, seuls et ensemble, et dit lequel rapporte le plus de marge à variation égale.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Voir ce que chaque levier ferait gagner en chiffre d'affaires et en marge** (outil `originskill_leviers_ca_simuler`) : Sur vos chiffres, simule plus de clients, une meilleure conversion, un meilleur taux de rachat, des achats plus fréquents, un panier plus haut et un prix différent, seuls et ensemble, et dit lequel rapporte le plus de marge à variation égale.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

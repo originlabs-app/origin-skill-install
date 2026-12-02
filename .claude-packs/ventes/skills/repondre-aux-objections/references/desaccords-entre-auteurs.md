@@ -1,0 +1,27 @@
+# Désaccords entre auteurs
+
+Annexe de lecture : aucun de ces noms ni de ces dates ne va dans la réponse au dirigeant.
+
+Chaque idée est attribuée à celui qui l'écrit, sur sa propre publication. Aucune n'est un consensus. Trois des cinq sources sont des cabinets de formation ou un éditeur de logiciel qui vendent la méthode qu'ils décrivent : leurs chiffres ne sont pas des mesures indépendantes.
+
+## Prévenir l'objection ou la traiter sur l'instant
+
+- **Huthwaite International, livre blanc « The Science behind SPIN Selling »** (cabinet de formation où Neil Rackham a mené ses recherches ; publication non datée, fichier de septembre 2025) : « les études Huthwaite montrent que la façon la plus simple de créer des objections et des inquiétudes de prix est de proposer au client des caractéristiques et des avantages imaginés qui ont peu ou pas de valeur pour lui » ; « les clients n'objectent pas quand on leur offre ce qu'ils viennent de demander » ; dans les ventes autres que les petits achats, l'usage répété des techniques de conclusion réduit fortement les chances, et les meilleurs vendeurs proposent l'engagement le plus élevé que le client peut donner. Ce que le document établit vraiment : il affirme ces résultats et annonce 35 000 observations d'entretiens de vente, sans publier de chiffre ni de méthode sur les objections. Les données sont dans le livre « SPIN Selling » (1988), non lu.
+- **Gong Labs (Armand Farrokh, 31/07/2024), plus de 300 millions d'appels à froid** : Gong vend un logiciel d'enregistrement d'appels ; l'article accompagne la sortie du livre « Cold Calling Sucks » et ne décrit pas sa méthode de classement. Trois familles d'objections : refus de principe 49,5 % (« pas intéressé », « envoyez-moi des informations », « rappelez dans six mois », qui « ne sont pas de vraies objections »), situation 42,6 % (« trop cher », « pas de budget », « pas le temps »), solution existante 7,9 %. Méthode : accepter l'objection, car elle est souvent une réaction à l'interruption plutôt qu'à la présentation ; faire parler ; proposer l'étape suivante plutôt que le produit. Valable pour l'appel à froid, pas pour une affaire avancée ; l'auteur note que les objections les plus fréquentes varient beaucoup d'une entreprise à l'autre.
+- **Conséquence pour le dirigeant** : regarder où l'objection tombe. Juste après une présentation d'avantages non demandés, c'est la présentation qu'il faut revoir. Dès l'ouverture d'un appel inconnu, l'offre n'est pas en cause : on répond sur l'instant.
+
+## Se mettre en retrait ou recommander
+
+- **Eric Warner, formateur d'un centre Sandler (Praxis), « Motivating Buyers with Negative Reverse Selling », 03/06/2025** : se placer un cran derrière l'intérêt du prospect (enthousiaste : rester neutre ; neutre : un peu en retrait ; négatif : un peu plus négatif), poser des questions dont la réponse naturelle est « non » (« je ne suis pas sûr que nous soyons ce qu'il vous faut », « vous ne seriez probablement pas intéressé, n'est-ce pas ? ») pour qu'il défende lui-même son besoin. À utiliser face à une objection, avant de se défendre, et face à « envoyez-moi une proposition ».
+- **Matthew Dixon, co-auteur avec Ted McKenna de « The Jolt Effect » (2022), entretien avec Adrian Swinscoe publié sur CustomerThink le 12/10/2022** (notes de l'intervieweur, pas un texte de Dixon) : environ 2,5 millions de conversations de vente enregistrées chez plusieurs dizaines d'entreprises, des ventes simples aux ventes complexes entre entreprises ; 40 à 60 % des affaires perdues parce que le client ne fait rien ; la préférence pour l'existant explique moins de la moitié de ces pertes, le reste est la peur de faire une erreur ; jouer sur la peur de rater l'occasion rend le client plus indécis (« 84 % de probabilité » selon lui) ; taux de signature moyen 26 %, près de 60 % pour les meilleurs vendeurs. Remèdes : juger le niveau d'indécision, faire une recommandation personnelle, limiter l'exploration, réduire le risque.
+- **Conséquence** : le même silence peut être un doute sur le besoin ou une peur de se tromper. Demander ce qui le retient. Doute sur le besoin : le retrait de Warner ; s'il ne défend pas son besoin, on clôt. Peur de se tromper : une recommandation nette et un risque réduit, chiffrés comme une concession. Les pourcentages sont ceux de l'échantillon de Dixon.
+
+## Sur la remise, les sources convergent
+
+- **Chris Voss (Black Swan, newsletter du 18/02/2025)** : face à une exigence, demander calmement « comment suis-je censé faire cela ? ». La réponse fait souvent revoir l'exigence, ouvre une autre solution ou apporte une information. Si l'autre explique calmement comment faire (« vous sortez votre carte et vous payez »), le point ne bougera pas : accepter ou dire « désolé, cela ne me convient pas », et le penser. Il avance un taux de huit sur dix ; non vérifiable, ne pas le citer comme repère.
+- **Gong** : « trop cher » et « pas de budget » sont des objections de situation ; on retire la pression de l'achat en vendant l'étape suivante, sans parler de prix.
+- **Conséquence** : la remise reste un calcul (règle 3), jamais le premier geste ; la question sur ce que le client compare vient avant.
+
+## Non lus
+
+Livres « SPIN Selling » (Rackham), « The Jolt Effect » (Dixon et McKenna), « Never Split the Difference » (Voss), « Cold Calling Sucks » (30 Minutes to President's Club), « Objections » (Jeb Blount, page bloquée) : rien de leur contenu n'est affirmé ici.

@@ -1,0 +1,17 @@
+# Méthode : la fiche d'établissement en ordre
+
+Principe, en nos mots : quatre gestes, dans cet ordre, sur chaque plateforme où les clients cherchent. L'ordre et le découpage sont les nôtres ; les règles citées sont celles que Google publie pour ses propres services (« Guidelines for representing your business on Google », https://support.google.com/business/answer/3038177?hl=en, et « Tips to improve your local ranking on Google », https://support.google.com/business/answer/7091?hl=en, pages sans date affichée). Les autres plateformes ont leurs propres règles, à lire chez elles.
+
+0. **Registres officiels d'abord** quand l'adresse, le nom ou l'enseigne a changé : déclarer la modification sur le guichet des formalités des entreprises (https://formalites.entreprises.gouv.fr/) avant de toucher aux fiches, parce que beaucoup d'annuaires recopient les registres publics ; l'Insee met ensuite Sirene à jour. Détail et sources : `regles-detaillees.md`, section 7.
+1. **Recenser.** Chercher le nom de l'entreprise, son téléphone et son adresse sur les moteurs de recherche, les cartes, les annuaires et les sites d'avis du métier. Noter chaque fiche trouvée, qui la gère, et ce qui y est faux. Des fiches existent souvent sans que le dirigeant les ait créées.
+2. **Revendiquer et faire vérifier.** Prendre la main sur chaque fiche par la procédure de la plateforme. Une fiche en double se signale ou se fusionne ; on n'en crée pas une de plus. La règle change d'une plateforme à l'autre (pour un déménagement, Google dit de modifier la fiche existante, le guide Apple pour partenaires de fermer l'ancien lieu et d'en créer un) : lire l'aide de chacune. Sur un annuaire où l'on n'a pas la main : demande écrite de rectification ou d'opposition à l'éditeur, puis plainte à la CNIL sans réponse un mois après la demande (personnes physiques ; `regles-detaillees.md`, section 7). Si un ancien salarié ou un prestataire détient l'accès, lui demander le transfert de propriété.
+3. **Remplir et harmoniser.** Une feuille de référence, écrite une fois : nom exact de l'enseigne (sans mots-clés ni ville ajoutés), adresse réelle ou zone desservie, téléphone, site, horaires habituels et exceptionnels, catégorie la plus précise, services, photos récentes. La recopier à l'identique partout, site et mentions légales compris.
+4. **Entretenir.** Après un déménagement, refaire le tour des fiches trois ou quatre semaines plus tard (repère), certains annuaires se recopiant entre eux. Un rendez-vous fixe (cible à ajuster : une fois par mois, et avant chaque fermeture ou changement d'horaires) : horaires, photos, réponses aux avis, questions des clients.
+
+Ce que la personne décide : sur quelles plateformes être présente, qui a les accès, qui répond aux avis.
+
+Quand s'en écarter : l'entreprise ne reçoit pas de clients et ne se déplace pas chez eux (vente en ligne seule) : la fiche locale n'est pas faite pour elle, voir `seo-contenu` ; le professionnel tenu au secret veut au contraire ne pas être noté : voir la section 6 de la fiche.
+
+Approche concurrente : confier la diffusion des informations à un service payant qui les pousse vers de nombreux annuaires. Plus rapide quand il y a plusieurs établissements ; pour un seul établissement, le faire à la main sur les quelques plateformes qui comptent pour le métier suffit souvent. La fiche ne recommande aucun prestataire.
+
+Aucun classement n'est garanti : la plateforme lue dit qu'on ne peut ni demander ni payer un meilleur classement local, et ne publie pas le détail de son calcul.

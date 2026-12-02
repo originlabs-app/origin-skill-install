@@ -1,9 +1,10 @@
 ---
 name: pv-decisions-associes-fr
 description: "Faire voter les associés et préparer le procès-verbal. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Nommer ou révoquer un président ou un gérant : qui décide, à quelle majorité, quel PV ; Transférer le siège, changer la dénomination ou l'objet, augmenter le capital de façon simple ; Vérifier si un vote est acquis : « 600 voix pour sur 1 000, les statuts disent deux tiers, est-ce bon ? » ; calculer les voix qu'il faudrait."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 10/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 18/07/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Faire voter les associés et préparer le procès-verbal
 
@@ -29,6 +30,35 @@ mobilières complexes, opérations sur pacte ou clause d'agrément ; société e
 associés ou contestation d'une décision déjà prise : orienter vers un avocat ou un expert-comptable.
 Si les statuts sont ambigus ou muets sur un point décisif, le dire et faire qualifier le point.
 
+## Rendre la réponse (à lire en premier)
+
+- **Dater par rapport au jour de la question.** Toute échéance est située : passée, du jour,
+  ou dans N jours. Avant de dire un délai dépassé, le recompter (date de l'acte moins le
+  délai, comparée au jour de la question) ; s'il ne l'est pas, ne pas le dire.
+- **Un délai « au moins N jours avant »** : donner la date limite (date de l'acte moins N
+  jours) et conseiller d'agir un ou deux jours plus tôt, ce qui couvre aussi le décompte en
+  jours francs.
+- **Seconde convocation ou seconde consultation** : seulement quand la première n'a pas
+  réuni le quorum (ou, en SARL pour les décisions ordinaires, la majorité de plus de la
+  moitié des parts). Quorum atteint et majorité manquée : la résolution est rejetée ; pour
+  revoter, convoquer une nouvelle assemblée dans les formes de la première.
+- **Conclure.** Donner la réponse, ses chiffres et ses dates, puis ce qui la changerait.
+  « À confirmer » ne s'écrit que sur un point non relevé, avec la lecture la plus probable.
+- **Ne parler ni de la fiche ni d'un outil** dans la réponse : dire la règle et sa source
+  (article, date de relevé).
+
+Repères clés en SARL (détail plus bas ; majorités à confirmer sur l'article, non relu ici) :
+
+- Décisions ordinaires (nommer, révoquer un gérant) : plus de la moitié de toutes les parts,
+  puis majorité des votes émis en seconde consultation ; des statuts plus exigeants
+  s'appliquent ; le gérant associé vote.
+- Modifier les statuts, SARL créée après le 03/08/2005 : deux tiers des parts des associés
+  présents ou représentés ; quorum d'un quart des parts sur première convocation, d'un
+  cinquième sur seconde. SARL d'avant et restée à l'ancien régime : trois quarts de toutes
+  les parts, sans quorum. Incorporation de réserves : au moins la moitié des parts.
+- Convocation : au moins 15 jours avant, par lettre recommandée, ou par courriel accepté par
+  écrit au moins 20 jours avant. En SAS, tout cela vient des statuts : les lire.
+
 ## Connaissances du métier
 
 **L'associé unique décide seul.** En SASU comme en EURL, il n'y a ni quorum ni majorité : la décision
@@ -48,6 +78,34 @@ votes émis, sauf clause statutaire contraire. Ce que la fiche n'a **pas** relev
 relève de cette majorité et lesquelles exigent une majorité renforcée. L'outil ne devine pas : il rend
 la règle ordinaire en référence, tous les cas, et calcule exactement dès qu'on lui donne la majorité lue
 dans l'article de ce type de décision ou dans les statuts.
+
+**SARL : la lecture courante par type de décision, à confirmer.** Faute de relevé, ne pas
+laisser le dirigeant sans repère : donner la lecture courante avec ses chiffres, dite « à
+confirmer sur l'article, non relu ici », calculer le vote dessus et conclure. Quand un fait de
+la question désigne le régime (date de création de la société, clause des statuts citée),
+trancher sur ce régime au lieu de laisser deux lectures ouvertes.
+
+| Décision en SARL | Lecture courante (à confirmer) | Article à lire |
+| --- | --- | --- |
+| Nommer un gérant | conditions des décisions ordinaires (L223-29) : plus de la moitié de toutes les parts, puis majorité des votes émis en seconde consultation, sauf clause contraire | C. com. L223-18 |
+| Révoquer un gérant | mêmes conditions, sauf statuts qui exigent une majorité plus forte (la clause plus forte s'applique) ; le gérant associé vote ; sans juste motif, il peut obtenir des dommages-intérêts ; tout associé peut aussi demander au tribunal sa révocation pour cause légitime | C. com. L223-25 |
+| Modifier les statuts (objet, dénomination, siège, capital en numéraire), SARL créée après le 03/08/2005 | deux tiers des parts détenues par les associés présents ou représentés ; quorum : un quart des parts sur première convocation, un cinquième sur seconde ; les statuts peuvent relever ces seuils, sans exiger l'unanimité | C. com. L223-30 |
+| Modifier les statuts, SARL créée avant le 03/08/2005 et restée à l'ancien régime | trois quarts de toutes les parts (présents ou non), sans quorum ; le nouveau régime ne s'applique que si les associés l'ont adopté dans les conditions de l'article | C. com. L223-30 |
+| Augmenter le capital par incorporation de réserves ou de bénéfices | au moins la moitié des parts sociales (égalité exacte suffisante), par dérogation aux modifications ordinaires | C. com. L223-30 |
+| Augmenter les engagements des associés, changer la nationalité | unanimité | C. com. L223-30 |
+| Transférer le siège en France | le gérant peut le décider sur tout le territoire, sous réserve de ratification par les associés aux conditions de L223-29 ; sinon, modification des statuts votée par les associés | C. com. L223-18 |
+
+Quand un gérant désigné dans les statuts est remplacé, sa nomination modifie aussi les
+statuts : le dire, et calculer sur les deux lectures (ordinaire et renforcée).
+
+**Seconde consultation en SARL.** Si la première n'atteint pas plus de la moitié de toutes
+les parts, la seconde est une nouvelle réunion, convoquée dans les mêmes formes : au moins
+quinze jours avant, par lettre recommandée (R223-20 vise chaque réunion). Donner la date
+au plus tôt et le seuil sur les votes émis attendus.
+
+**Une décision non adoptée.** Ne jamais écrire « adoptée » ; dire combien de voix manquent et
+ce qui la ferait passer (un absent qui vote, un mandat, une seconde consultation en SARL, une
+nouvelle réunion en SAS selon les statuts).
 
 **Trois façons de décider, mais pas trois règles relevées.** Assemblée (en SARL : convocation de chaque
 associé au moins quinze jours avant, par lettre recommandée ; courriel seulement si l'associé y a donné
@@ -87,9 +145,9 @@ vote, signature) sont d'usage et à confirmer sur le texte.
 ## Méthodes proposées (jamais imposées)
 
 1. **Décision en cinq questions** : qui décide et sous quelle forme, comment (mode), à quelle majorité
-   (lue où), quel vote et quel PV, quelles suites. Détails : `methode-decision-en-cinq-questions`.
+   (lue où), quel vote et quel PV, quelles suites. Détails : [Méthode : une décision d'associés en cinq questions](references/methode-decision-en-cinq-questions.md).
 2. **Relecture d'un procès-verbal de décision** : contrôler un PV déjà écrit contre les faits et le calcul.
-   Détails : `methode-relecture-pv`.
+   Détails : [Méthode : relire un procès-verbal de décision](references/methode-relecture-pv.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
 
@@ -100,26 +158,43 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
    chaque type de décision en SARL, les statuts en SAS et les formalités de publicité.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` de l'outil).
 
+En pratique, pour un dirigeant sans conseil :
+
+- **Affirmer ce qui est relevé, sans « à vérifier »** ; réserver « à confirmer » aux points
+  non relevés, et même alors donner la lecture la plus probable, son calcul et la conclusion
+  qui en découle, puis ce qui la changerait.
+- **Donner le projet rédigé**, pas seulement la liste des mentions, dès que la personne
+  demande comment faire : décision de l'associé unique ou procès-verbal court, à relire
+  (trame : [Trame : procès-verbal ou décision de l'associé unique](references/trame-pv-et-decision.md)).
+- **Donner les dates concrètes** : date limite de convocation, date au plus tôt d'une seconde
+  consultation, écart à la date du jour.
+- **Formalités** : dire où elles se font en principe (le guichet unique des formalités
+  d'entreprises, formalites.entreprises.gouv.fr, pour les modifications d'une société : à
+  confirmer pour le type de décision) et ce qui reste à vérifier (annonce légale, pièces,
+  délai), sans liste inventée.
+- **Parler au dirigeant, pas de la documentation** : citer l'article et sa date de relevé,
+  jamais « la fiche » ; ce qui n'est pas relevé se dit en une ligne.
+
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes
 quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur « vie de la société ».
+L'exécution exacte est servie par le connecteur, avec le service de calcul pour la vie de la société.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `decision_associes` (nom servi : `orizon_decision_associes`) | Majorité requise et atteinte d'après les voix (entiers exacts, les trois bases), modes de décision, mentions du PV, formalités relevées, projet de PV rempli, augmentation de capital chiffrée (capital après, titres nouveaux) ; entrées : forme, type de décision, société, associés avec parts et vote, `majorite_lue`, faits du type | La personne décide, veut savoir si un vote est acquis, ou veut le projet de PV |
-| `article_texte` (nom servi : `orizon_article_texte`) | Lire à la demande le texte officiel d'un article sur Légifrance, à une date donnée | La majorité d'un type de décision en SARL n'est pas relevée : lire l'article puis donner `majorite_lue` à l'outil ; ou un texte vient de changer |
-| `entreprise_profil` (nom servi : `orizon_entreprise_profil`) | Forme juridique, siège, dirigeants publiés d'après le SIREN | Pré-remplir la société ou vérifier le dirigeant actuel |
+| `decision_associes` (nom servi : `originskill_decision_associes`) | Majorité requise et atteinte d'après les voix (entiers exacts, les trois bases), modes de décision, mentions du PV, formalités relevées, projet de PV rempli, augmentation de capital chiffrée (capital après, titres nouveaux) ; entrées : forme, type de décision, société, associés avec parts et vote, `majorite_lue`, faits du type | La personne décide, veut savoir si un vote est acquis, ou veut le projet de PV |
+| `article_texte` (nom servi : `originskill_article_texte`) | Lire à la demande le texte officiel d'un article sur Légifrance, à une date donnée | La majorité d'un type de décision en SARL n'est pas relevée : lire l'article puis donner `majorite_lue` à l'outil ; ou un texte vient de changer |
+| `entreprise_profil` (nom servi : `originskill_entreprise_profil`) | Forme juridique, siège, dirigeants publiés d'après le SIREN | Pré-remplir la société ou vérifier le dirigeant actuel |
 
 L'outil rend toujours la forme `resultat` / `regles` / `manquant` / `prudence` / `garanti`. Une entrée mal
 nommée est dite, jamais ignorée en silence. Sans la clause de majorité, l'outil rend un tableau de tous les cas
@@ -135,10 +210,9 @@ n'est tranchée que si tous les cas concordent.
 | Suivre une méthode (« guide-moi ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi une majorité renforcée ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Les règles datées, les calculs exacts et les
-cas de référence du moteur ne sont pas garantis : le dire, et indiquer `garanti: non`.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 
 ## Documents
 
@@ -161,173 +235,33 @@ unique des formalités d'entreprises est relevé, comme guichet officiel du dép
 réglementées liées à la décision. Pour chacun, lire le texte (`article_texte`) ou les statuts avant de
 conclure, et le dire au client.
 
-### Annexe : glossaire
+## Annexes
 
-# Glossaire
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-| Terme | Définition courte |
-| --- | --- |
-| Décision collective | Décision prise par les associés d'une SAS ou d'une SARL, dans la forme que les statuts ou la loi prévoient. |
-| Décision de l'associé unique | Décision écrite de l'associé d'une SASU ou d'une EURL, répertoriée au registre des décisions. |
-| Procès-verbal (PV) | Écrit qui constate une décision collective : société, date, associés, résolution, vote, signature. |
-| Registre des décisions | Registre où sont inscrits les procès-verbaux et les décisions de l'associé unique. |
-| Assemblée | Réunion des associés ; en SARL, convocation quinze jours avant par lettre recommandée. |
-| Consultation écrite | Décision prise par échange d'écrits sans réunion, si la loi ou les statuts l'admettent. |
-| Acte unanime | Acte signé par tous les associés, sans réunion, quand il est admis. |
-| Voix exprimées | Voix « pour » et « contre » ; les abstentions n'y comptent pas. |
-| Voix présentes ou représentées | Voix des associés présents ou représentés, abstentions comprises. |
-| Voix totales | Toutes les voix de la société, absents et abstentions comptés. |
-| Majorité | Seuil de voix « pour » nécessaire, sur une base donnée ; « plus de » est strict, « au moins » ne l'est pas. |
-| Première et seconde consultation (SARL) | Si la majorité ordinaire n'est pas atteinte à la première, la seconde statue à la majorité des votes émis, sauf clause contraire. |
-| Majorité lue | Majorité que la personne a lue dans les statuts ou dans l'article de loi, donnée à l'outil. |
-| Augmentation de capital simple | Ici : hausse du capital d'un montant fixé, en titres de valeur nominale connue, sans opération complexe. |
-
-### Annexe : liens-ressources
-
-# Ressources : décisions d'associés et procès-verbal
-
-Pays : France, SAS, SASU, SARL, EURL. Les règles datées sont celles de « vie de la société » d'OriginSkill : chaque
-calcul cite l'article, son lien et la date du dernier relevé. Cette page donne les liens utiles et les
-pièces à demander ; elle ne remplace pas la règle citée par l'outil.
-
-## Pièces à demander au client
-
-- Les statuts à jour (forme des décisions collectives, quorum, majorité, modes de décision, article sur le
-  siège, la dénomination, l'objet et le capital).
-- Le registre des mouvements de titres ou la liste des associés, avec parts ou actions et voix.
-- Un extrait d'immatriculation récent (dénomination, forme, capital, siège, dirigeants).
-- Le dernier procès-verbal ou la dernière décision, et le registre des décisions.
-- Le projet précis : qui est nommé ou révoqué, le nouveau siège, la nouvelle dénomination ou le nouvel objet,
-  le montant et la valeur nominale de l'augmentation.
-- Le pacte d'associés éventuel (clauses de décision, d'agrément ou de préemption).
-
-## Textes relevés
-
-- SAS et SASU : Code de commerce L227-9 (décisions collectives selon les statuts ; associé unique de SASU).
-- SARL et EURL : L223-29 (majorité ordinaire), L223-31 (associé unique), L223-27 (modalités de consultation),
-  R223-20 (convocation), R223-20-1 (télécommunication), R223-24 (procès-verbal), R223-26 (registre).
-- Service-Public, décisions en SARL et EURL (F36714), en SASU (F39283) ; procès-verbal de SAS (F36625).
-- Légifrance : https://www.legifrance.gouv.fr
-- Guichet unique des formalités d'entreprises : https://formalites.entreprises.gouv.fr (relevé comme guichet
-  officiel du dépôt des comptes ; usage pour les modifications non relevé).
-
-## Cas particuliers
-
-Dissolution, fusion, cession de titres, réduction du capital, opération sur valeurs mobilières, société en
-difficulté, litige entre associés : hors de cette fiche ; orienter vers un avocat ou un expert-comptable.
-
-### Annexe : methode-decision-en-cinq-questions
-
-# Méthode : une décision d'associés en cinq questions
-
-La structure est la nôtre ; les règles et leurs dates viennent de l'outil et de la fiche « règles datées ».
-Aucune promesse de résultat : la méthode réduit les oublis, elle ne remplace ni les statuts, ni le texte
-de l'article du type de décision, ni un juriste.
-
-1. **Qui décide, sous quelle forme ?** SASU ou EURL : l'associé unique, par décision écrite répertoriée au
-   registre, sans vote. SAS ou SARL : les associés, collectivement. Noter la forme exacte et le nombre
-   d'associés ; un « associé unique » avec plusieurs associés dans la liste est une erreur de forme.
-2. **Comment (mode) ?** Assemblée, consultation écrite ou acte unanime. En SARL, l'assemblée est relevée
-   (convocation quinze jours avant, lettre recommandée) ; les autres modalités sont ouvertes mais leurs
-   conditions ne sont pas relevées : lire L223-27 dans le texte de la loi. En SAS, lire les modes de décision prévus par
-   les statuts.
-3. **À quelle majorité, lue où ?** SAS : la clause des statuts (règle, base, source). SARL : lire l'article
-   du type de décision (ou la clause renforcée des statuts) et la donner à l'outil ; sans elle, l'outil
-   rend la règle ordinaire en référence et tous les cas. Toujours dire la **base** (voix exprimées,
-   présentes ou totales).
-4. **Quel vote, quel procès-verbal ?** Associés, parts, voix et sens du vote de chacun ; l'outil calcule les
-   voix requises et l'atteinte, puis remplit le projet de PV. Relire les mentions marquées « à compléter »
-   et confirmer les mentions d'usage sur le texte (R.223-24 en SARL, statuts en SAS).
-5. **Quelles suites ?** Signature, inscription au registre des décisions (relevé), puis les formalités de
-   publicité et de greffe de ce type de décision : **non relevées** ici, à lire avant d'agir.
-
-Exemple : SAS, trois associés (600, 300 et 100 actions), statuts « deux tiers des voix exprimées »,
-nomination d'un président. Vote : 600 pour, 300 contre, 100 abstentions. Voix exprimées : 900 ; deux tiers de
-900 = 600 : la majorité est atteinte à l'égalité exacte. Sur toutes les voix (1 000), il en aurait fallu 667 :
-la base compte autant que le seuil.
-
-Approche concurrente : le **modèle de PV en ligne** rempli par formulaire. Il aligne les mentions d'un type
-de décision, mais ne lit ni les statuts, ni la base de calcul de la majorité, et ne dit pas ce qui reste à
-faire au greffe.
-
-### Annexe : methode-relecture-pv
-
-# Méthode : relire un procès-verbal de décision
-
-À utiliser quand un PV ou une décision de l'associé unique existe déjà et qu'on veut savoir s'il tient.
-Contrôle de cohérence, pas garantie de validité : un juriste tranche les cas douteux.
-
-1. **Identifier la société et la forme** : dénomination, forme, capital, siège, immatriculation ; comparer
-   avec les faits connus (`entreprise_profil`). Un PV recopié garde souvent l'ancien siège ou l'ancien capital.
-2. **Vérifier qui a décidé** : associé unique (décision écrite, pas de vote) ou associés (liste, parts,
-   voix). Le total des voix du PV doit redonner le capital réparti entre les associés.
-3. **Refaire le calcul** avec `decision_associes` : mêmes voix, même clause de majorité, même base. Si le PV
-   dit « adoptée » et que le calcul dit l'inverse, c'est le premier point à corriger.
-4. **Contrôler le mode et la forme** : assemblée (convocation en SARL quinze jours avant), consultation
-   écrite ou acte unanime ; en SAS, le mode est-il prévu par les statuts ? Un acte « unanime » avec un
-   associé contre ou absent n'en est pas un.
-5. **Contrôler la résolution** : le texte dit-il exactement ce qui est décidé (qui, quoi, à compter de
-   quand) et cite-t-il l'article des statuts modifié quand la décision les modifie ?
-6. **Contrôler les mentions et le registre** : signature ; inscription au registre des décisions (relevée) ;
-   mentions d'usage confirmées sur R.223-24 (SARL) ou les statuts (SAS).
-7. **Lister ce qui reste** : formalités de publicité et de greffe du type de décision, non relevées ici.
-
-Exemple : un PV de SARL nomme un gérant à « la majorité » avec 45 parts pour sur 100 et 30 contre, 25 absents.
-Si la décision relève de la majorité ordinaire (à confirmer sur l'article du type de décision, non relevé),
-la règle relevée (première consultation) exige plus de la moitié de toutes les parts, soit 51 : non atteinte ; une seconde consultation à la majorité des votes émis (75 votes émis, 38 requis) aurait pu
-la passer, sauf clause contraire des statuts. Le PV ne doit pas dire « adoptée » sans cela.
-
-### Annexe : regles-majorite-et-pv
-
-# Règles datées : majorité, mode de décision, procès-verbal
-
-Textes relevés sur Légifrance (ou fiche Service-Public) et repris ici sans texte nouveau. La colonne
-« Relevé le » est la date à citer quand on donne la règle : **règle vérifiée le JJ/MM/AAAA ; à reconfirmer
-avant d'agir si l'enjeu est important**. Pour un texte suivi par la veille, la date est celle du dernier
-relevé Légifrance ; pour les autres, celle de la consultation d'origine. Les règles marquées « à recouper »
-n'ont pas deux sources indépendantes : le dire.
-
-| Identifiant | Règle | Article | En vigueur depuis | Relevé le | Statut | Lien |
-| --- | --- | --- | --- | --- | --- | --- |
-| `majorite-sarl-ago` | SARL, décisions ordinaires : sans quorum, plus de la moitié de toutes les parts en première consultation ; à défaut, seconde consultation à la majorité des votes émis, sauf clause statutaire contraire | L223-29 | 21/07/2019 | 07/10/2026 | recoupée | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038799356 |
-| `convocation-sarl` | SARL, assemblée : chaque associé convoqué au moins 15 jours avant, par lettre recommandée ; courriel si l'associé y a donné son accord écrit au plus tard 20 jours avant l'assemblée, la convocation restant à 15 jours | R223-20 | 01/04/2018 | 07/10/2026 | recoupée | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036665390 |
-| `sas-decisions-collectives-statuts` | SAS : forme, quorum et majorité des décisions collectives fixés par les statuts ; plancher de la majorité des voix exprimées (Cass., ass. plén., 15/11/2024, n° 23-16.670, arrêt non relu) | L227-9 | 01/10/2025 | 07/10/2026 | à recouper | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322706 |
-| `associe-unique-decision-registre` | EURL et SASU : l'associé unique décide seul, par décision écrite répertoriée au registre des décisions | L223-31 (EURL), L227-9 (SASU) | 06/08/2008 | 07/10/2026 | recoupée | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019291719 |
-| `sarl-pv-registre` | SARL et EURL : procès-verbal établi et signé (R.223-24), inscrit au registre des décisions, coté et paraphé ou électronique avec signature avancée et horodatage (R.223-26) ; liste des mentions non relevée | R223-24, R223-26 | 28/02/2009 | 07/10/2026 | recoupée | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020316738 |
-| `sas-pv-statuts` | SAS : procès-verbal conforme aux statuts, décisions, votes et incidents pertinents ; R.225-106 (SA) non applicable directement ; registre à confirmer | F36625 (Service-Public, vérifiée le 08/10/2025) | inconnue | 29/07/2026 | à recouper | https://entreprendre.service-public.gouv.fr/vosdroits/F36625 |
-| `sarl-modalites-consultation` | SARL : autres modalités de consultation que l'assemblée ouvertes par la loi, conditions non relevées ; télécommunication : identification, voix, retransmission continue et simultanée | L223-27, R223-20-1 | 14/09/2024 | 07/10/2026 | à recouper | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049720548 |
-
-Précisions :
-
-- **Base et seuil.** « Plus de la moitié » est strict ; « deux tiers », « trois quarts », « unanimité » se
-  comptent « au moins ». L'outil calcule en entiers exacts, sur trois bases (voix exprimées, présentes,
-  totales), jamais en flottant.
-- **SARL.** Seule la règle ordinaire est relevée. Le rattachement d'un type de décision à cette règle (ou à
-  une majorité renforcée) ne l'est pas : lire l'article du type de décision.
-- **SAS.** Sans statuts, aucune majorité, aucun quorum, aucun mode de consultation ne se déterminent ;
-  ne pas importer la règle de la SA ou de la SARL.
-- **Source de la SAS et du PV de SAS.** L'identifiant de l'arrêt et la fiche F36625 viennent du corpus des
-  assemblées gelé le 29/07/2026 ; l'arrêt et la fiche n'ont pas été relus pour cette fiche.
-
-Exemple : SARL, 60 parts pour et 40 contre sur 100. Première consultation ordinaire : plus de la moitié de 100,
-soit 51 : atteinte. Avec une majorité renforcée lue à trois quarts (75), non atteinte.
+- [Glossaire](references/glossaire.md)
+- [Ressources : décisions d'associés et procès-verbal](references/liens-ressources.md)
+- [Méthode : une décision d'associés en cinq questions](references/methode-decision-en-cinq-questions.md)
+- [Méthode : relire un procès-verbal de décision](references/methode-relecture-pv.md)
+- [Règles datées : majorité, mode de décision, procès-verbal](references/regles-majorite-et-pv.md)
+- [Trame : procès-verbal ou décision de l'associé unique](references/trame-pv-et-decision.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `orizon_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
-- **Prendre une décision d'associés hors approbation des comptes** (outil `orizon_decision_associes`) : Pour une décision comme la nomination d'un dirigeant, un transfert de siège ou une augmentation de capital : majorité, formalités et délais selon la forme de la société.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
+- **Prendre une décision d'associés hors approbation des comptes** (outil `originskill_decision_associes`) : Pour une décision comme la nomination d'un dirigeant, un transfert de siège ou une augmentation de capital : majorité, formalités et délais selon la forme de la société.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

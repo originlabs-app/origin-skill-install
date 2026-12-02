@@ -1,14 +1,15 @@
 ---
 name: vendre-transmettre-entreprise-fr
 description: "Vendre ou transmettre son entreprise. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un dirigeant veut des repères pour fixer ou discuter le prix de son entreprise ; Un dirigeant vend les titres de sa société et veut savoir l'impôt sur la plus-value, et si l'abattement de 500 000 € du départ à la retraite lui est ouvert ; Un dirigeant veut transmettre son entreprise à un enfant ou petit-enfant et comparer les droits avec et sans pacte Dutreil."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 07/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vendre ou transmettre son entreprise
 
 Une seule tâche : préparer la vente ou la transmission de son entreprise avec des chiffres exacts sur ce qui est calculable (impôt, droits, délais) et des repères honnêtes sur ce qui ne l'est pas (la valeur). Quatre volets, qu'on peut prendre un par un : la valeur, la plus-value de cession de titres,
-la donation à un enfant, les formalités de la vente. Ce qui dépend d'un fait que la personne n'a pas donné (prix d'acquisition, conditions du départ à la retraite, âge du donateur) donne une question, jamais un chiffre supposé. Fiche relue le 04/10/2026 ; les articles cités ont été lus sur Légifrance à cette date.
+la donation à un enfant, les formalités de la vente. Ce qui dépend d'un fait que la personne n'a pas donné (prix d'acquisition, conditions du départ à la retraite, âge du donateur) donne une question, jamais un chiffre supposé. Fiche mise à jour le 29/11/2026. Dans une réponse, citer le lien officiel et la date de version, jamais « lu le ».
 
 ## Quand l'utiliser
 
@@ -16,83 +17,126 @@ la donation à un enfant, les formalités de la vente. Ce qui dépend d'un fait 
 - Un dirigeant vend les titres de sa société et veut savoir l'impôt sur la plus-value, et si l'abattement de 500 000 € du départ à la retraite lui est ouvert.
 - Un dirigeant veut transmettre son entreprise à un enfant ou petit-enfant et comparer les droits avec et sans pacte Dutreil.
 - Un dirigeant se demande s'il doit informer ses salariés avant de vendre, et quels droits d'enregistrement sont dus.
+- Un artisan, commerçant ou dirigeant vend son fonds de commerce (ou son entreprise individuelle) et veut les droits du repreneur, l'abattement de 500 000 € du repreneur salarié ou proche, et l'exonération de plus-value.
 
-Quand **ne pas** l'utiliser : créer une holding ou réinvestir après un apport-cession (fiche `holding-fr`) ; choisir entre salaire et dividendes (fiche `remuneration-dirigeant-fr`) ; la vente d'un fonds de commerce, le démembrement, les donations à un conjoint, un frère, une sœur, un neveu ou un tiers (non relevés).
+Quand **ne pas** l'utiliser : créer une holding ou réinvestir après un apport-cession (fiche `holding-fr`) ; choisir entre salaire et dividendes (fiche `remuneration-dirigeant-fr`) ; le démembrement, les donations à un conjoint, un frère, une sœur, un neveu ou un tiers (non relevés).
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord. Sans aucun chiffre, demander d'abord s'il s'agit d'une vente ou d'une transmission.
+Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord. Sans aucun chiffre, demander d'abord s'il s'agit d'une vente ou d'une transmission. Ne pas prêter à la personne un projet qu'elle n'a pas évoqué (départ à la retraite, donation) : dire en une ligne ce qui en dépendrait, sans le supposer.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
+| **Ce qui est vendu (titres d'une société ou fonds de commerce d'une entreprise individuelle), la forme juridique et qui achète (salarié, proche, tiers)** | Régime de plus-value, droits d'enregistrement, abattement du repreneur. À demander dès le début, mais chiffrer les deux cas en attendant la réponse. |
 | **Le prix de cession, le prix d'acquisition et les frais** | Ils donnent le gain net, base de l'impôt. |
 | **Les conditions du départ à la retraite** (neuf conditions) | Une seule fausse fait perdre l'abattement fixe de 500 000 € ; une inconnue le laisse « à vérifier ». |
-| **Les dates d'acquisition et de cession** | Durée de détention (un an pour l'abattement fixe ; deux et huit ans pour l'abattement du barème sur titres acquis avant 2018), date limite d'information des salariés. |
-| **Le taux marginal et le taux de prélèvements sociaux** | Donnés par la personne : l'outil ne les suppose pas. |
+| **Les dates d'acquisition et de cession, et la date prévue du départ à la retraite** | Durée de détention (un an pour l'abattement fixe ; un, deux, quatre et huit ans pour les abattements du barème sur titres acquis avant 2018), date limite d'information des salariés, délai de deux ans autour de la cession pour la retraite. |
+| **Le taux marginal d'impôt** | Donné par la personne. Pour les prélèvements sociaux, passer 18,6 % à l'outil (voir plus bas). |
 | **L'EBE et le multiple, l'actif net réévalué, le résultat normatif et le taux de rendement** | Les trois méthodes de valeur, avec les hypothèses de la personne. |
 | **La valeur donnée, le lien avec le donataire, l'âge du donateur, les donations de moins de quinze ans** | Abattement, barème, réduction de 50 %. |
-| **L'effectif, la part vendue, la forme juridique, le nombre de parts** | Information des salariés, droit d'enregistrement. |
+| **L'effectif, la part vendue, le nombre de parts** | Information des salariés, droit d'enregistrement. |
 
 ## Connaissances du métier
 
-**La réponse courte.** La plus-value de cession de titres est imposée à 12,8 % d'impôt sur le revenu (prélèvement forfaitaire), sans abattement pour durée de détention, plus les prélèvements sociaux. Un dirigeant qui cède son entreprise pour partir à la retraite peut déduire 500 000 € du gain s'il remplit toutes les conditions de l'article 150-0 D ter
-(direction de la société cinq ans, 25 % des droits cinq ans, départ à la retraite dans les deux ans, société petite ou moyenne entreprise éligible à l'impôt sur les sociétés, titres détenus un an). Une donation de titres avec pacte Dutreil est exonérée de droits à hauteur de 75 % contre un engagement collectif de deux ans puis un engagement individuel de six ans.
+**Règle de méthode.** Ne jamais avancer de mémoire une règle, un taux, un seuil, une durée ou un calendrier que cette fiche ne donne pas : le lire sur la source officielle (Légifrance, impots.gouv.fr, service-public.gouv.fr, BOFiP) ou dire « à vérifier sur la source », sans chiffre.
+
+**La réponse courte.** La plus-value de cession de titres est imposée à 12,8 % d'impôt sur le revenu (prélèvement forfaitaire) plus 18,6 % de prélèvements sociaux, soit 31,4 % au total pour une cession en 2026 ([article 200 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546896), version du 21/02/2026 ; [article L136-8 du code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623), version du 27/06/2026). Les 18,6 % comprennent la CSG à 10,6 %, la CRDS et le prélèvement de solidarité : ne rien ajouter par-dessus, et ne pas proposer de variante à 17,2 %, taux d'avant 2026. Pour une cession après 2026, appliquer 18,6 % et dire en une phrase que le taux de l'année de cession se confirme à la date de la vente. Aucun abattement pour durée de détention au prélèvement forfaitaire.
+
+Un dirigeant qui cède son entreprise pour partir à la retraite peut déduire 500 000 € du gain, **pour l'impôt sur le revenu seulement** : les prélèvements sociaux restent dus sur le gain avant abattement (impots.gouv.fr, abattement de 500 000 €). Les conditions de l'[article 150-0 D ter](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542877) (version du 21/02/2026) :
+
+1. La cession porte sur **tous les titres** du cédant ou sur **plus de 50 % des droits de vote**.
+2. Le cédant a exercé **de manière continue pendant les cinq années précédentes** une fonction de direction (gérant de SARL, président ou directeur général de société par actions, associé en nom, membre du directoire), normalement rémunérée et représentant plus de la moitié de ses revenus professionnels ; il a détenu **au moins 25 %** des droits de vote ou des bénéfices de manière continue pendant cinq ans (titres détenus par le conjoint, le partenaire de Pacs, les ascendants, descendants, frères et sœurs compris). **Chaque cédant est apprécié seul** : un conjoint associé sans fonction de direction n'a pas l'abattement, même si l'autre en bénéficie.
+3. Le cédant **cesse toute fonction et fait valoir ses droits à la retraite dans les deux ans avant ou après la cession**. Aucun âge n'est fixé par le texte : la retraite est la date d'entrée en jouissance de la pension du régime de base (BOFiP, 150-0 D ter), qui peut être anticipée. Ne jamais déduire un « âge légal » d'une date de naissance pour conclure que l'abattement est perdu ou acquis : demander la date de départ prévue, dans la réponse.
+4. La société est une PME au sens de l'annexe I du règlement (UE) 651/2014, **soumise à l'impôt sur les sociétés**, exerce depuis cinq ans de manière continue une activité commerciale, industrielle, artisanale, libérale, agricole ou financière (pas la simple gestion de son patrimoine).
+5. Les titres sont détenus depuis **au moins un an**, et le cédant ne détient pas de droits dans l'entreprise qui achète (remise en cause pendant trois ans).
+
+Le dispositif s'applique aux cessions jusqu'au **31 décembre 2031** ([impots.gouv.fr, page modifiée le 03/09/2026](https://www.impots.gouv.fr/particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value-que-je)). Il se demande avec le formulaire 2074-DIR. L'abattement est unique par société ; le reliquat du gain n'ouvre pas droit aux abattements pour durée de détention. Si une condition tombe plus tard, la plus-value est refaite avec l'abattement de durée de détention éventuel (article 150-0 D ter, IV).
+
+Une donation de titres avec pacte Dutreil est exonérée de droits à hauteur de 75 % contre un engagement collectif de conservation de **deux ans** (qui peut être pris par une personne seule), puis un engagement individuel de chaque donataire de **six ans** à compter de la fin du collectif ([article 787 B](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542700), version du 21/02/2026). La **réduction de 50 % des droits, si le donateur a moins de 70 ans et donne en pleine propriété, n'existe que pour une donation qui remplit les conditions du pacte** ([article 790](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024430025), I) : sans pacte, aucune réduction, les droits sont ceux du barème après l'abattement de 100 000 € par enfant.
 
 **Ce que le calcul apporte que le texte seul ne donne pas.**
 
 - *L'abattement, condition par condition.* L'outil dit laquelle manque, et chiffre à part l'impôt si les conditions inconnues étaient remplies : sur 800 000 € de gain, 102 400 € d'impôt sans l'abattement, 38 400 € avec (64 000 € de moins).
 - *Le barème.* Pour 400 000 € de gain sur des titres acquis en 2012, le barème à 11 % de taux marginal coûte 15 400 € (abattement de 65 %) contre 51 200 € au prélèvement forfaitaire ; pour des titres acquis après 2017, il n'y a aucun abattement.
 - *La donation.* Abattement de 100 000 € par enfant (31 865 € par petit-enfant), diminué des donations de moins de quinze ans. 1 000 000 € de titres donnés à un enfant par un donateur de 62 ans : 212 961,95 € de droits sans pacte, 14 097,18 € avec pacte et réduction de 50 % ; 28 194,35 € si le donateur a 70 ans ou plus.
-- *Les formalités.* Vente de plus de 50 % des titres d'une société de moins de cinquante salariés : information des salariés au plus tard un mois avant (pour une vente le 01/12/2026, le 01/11/2026). Droit d'enregistrement : 0,1 % du prix pour des actions, 3 % pour des parts de SARL après un abattement de 23 000 € réparti sur les parts.
+- *Les formalités.* Voir la section suivante.
 - *La valeur.* Trois méthodes (multiple d'EBE, patrimoniale, rendement) donnent une fourchette, pas une valeur : l'outil ne propose jamais de multiple ni de taux.
 
-**Ce qui change et prête à confusion.** Deux durées se confondent facilement. L'engagement individuel de conservation du pacte Dutreil est de **six ans** à compter de la fin de l'engagement collectif de deux ans (article 787 B, c), soit huit ans au total ; la durée de quatre ans souvent citée ne se lit pas dans le texte lu le 04/10/2026. L'information des salariés
-(article L. 23-10-1 du Code de commerce, version en vigueur depuis le 28/05/2026) est due **un mois** avant la vente, dans les sociétés qui n'ont pas à avoir un comité social et économique de cinquante salariés ou plus ; le délai de deux mois et le seuil de 250 salariés ne se lisent pas dans cette version. Si un texte plus récent a changé ces chiffres, la nouvelle valeur est dans le service ou sur la source officielle.
-Les prélèvements sociaux sur les revenus du patrimoine ont aussi changé en 2026 (CSG de 10,6 %) : ils ne sont chiffrés que si la personne donne son taux.
+## Les formalités de la vente
+
+**Information des salariés** ([article L23-10-1 du Code de commerce](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140991) pour les titres, [article L141-23](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140994) pour un fonds de commerce, versions du 28/05/2026) :
+
+- Elle est due par les sociétés et entreprises **qui n'ont pas à mettre en place un comité social et économique doté des attributions des entreprises d'au moins cinquante salariés**, quand le propriétaire vend **plus de 50 % des parts** d'une SARL ou des actions donnant la majorité du capital, ou un fonds de commerce.
+- Les salariés sont informés **au plus tard un mois avant la vente**, pour qu'ils puissent présenter une offre. La date limite est celle de la signature moins un mois (signature le 15/12/2026, information au plus tard le 15/11/2026). Si le propriétaire n'est pas le chef d'entreprise, la notification passe par lui et le délai court à compter d'elle.
+- La vente peut intervenir plus tôt dès que **chaque salarié a fait connaître sa décision de ne pas présenter d'offre** : le texte n'impose pas l'écrit, le recueillir par écrit est notre conseil de preuve.
+- **Date limite dépassée** : rien n'est perdu, informer tout de suite puis signer au plus tôt un mois après le point de départ du délai (la notification au chef d'entreprise s'il n'est pas le vendeur ; sinon la notification aux salariés, en retenant par prudence la réception la plus tardive), ou plus tôt si chaque salarié a fait connaître sa décision. Donner les deux voies avec la date calculée.
+- **Comment informer** : tout moyen qui rend certaine la date de réception (réunion avec registre signé, affichage avec registre signé, courriel à réception certifiée, remise contre récépissé, lettre recommandée, acte extrajudiciaire : [article D23-10-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031794676)). En recommandé, la date de réception est celle de la première présentation ([article L23-10-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140985)).
+- **Contenu et suites** : dire la volonté de vendre et la possibilité de présenter une offre. Les salariés sont tenus à la discrétion (L23-10-3) et peuvent se faire assister ([article L23-10-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029315926)). Les articles L23-10-1 à L23-10-6 ne donnent aux salariés aucune priorité sur un autre acheteur (notre lecture). La vente doit intervenir dans les deux ans après l'expiration du délai, sinon recommencer ([article L23-10-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031012681)).
+- **Cas écartés** ([article L23-10-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140977)) : vente au conjoint, à un ascendant ou à un descendant ; société en conciliation, sauvegarde, sauvegarde accélérée, redressement ou liquidation ; information déjà faite dans les douze mois au titre de la loi du 31/07/2014.
+- **Absence de comité** : à partir de onze salariés pendant douze mois consécutifs, un comité social et économique est obligatoire ([article L2311-2 du Code du travail](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035609353)) ; s'il n'a pas été mis en place, vérifier qu'un procès-verbal de carence a été établi ([article L2314-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035651143)) : un acquéreur le contrôlera.
+- Ce délai d'un mois vient de la loi du 26 mai 2026 et vaut pour les ventes conclues **après le 27 juillet 2026** ([Service-Public, publié le 23/07/2026](https://entreprendre.service-public.gouv.fr/actualites/A18893)). Avant, le délai était de deux mois. Ne pas dire que le texte est « en vigueur depuis le 28 mai » : la date compte pour la date de la vente.
+- Sanction : le texte ne prévoit pas la nullité de la vente. Si une action en responsabilité est engagée, le juge peut, à la demande du ministère public, prononcer **une amende civile d'au plus 0,5 % du montant de la vente** (7 500 € pour 1 500 000 €). Dire « amende civile » et « action en responsabilité », pas l'un sans l'autre.
+- Si le calendrier de l'utilisateur est bon, le dire d'abord et clairement (« votre calendrier est bon »), avant les nuances.
+
+**Droits d'enregistrement : à la charge de l'acheteur, sauf clause contraire** dans l'acte ([article 1712 du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006313656) ; [article 1593 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006441351)). Si la personne n'a pas dit ce que prévoit l'acte, donner le net du vendeur dans les deux cas. Taux ([article 726](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048845731) pour les titres, version du 01/01/2024 ; [article 719](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019291809) pour les fonds, qui ne porte que la part de l'État : les taxes locales des articles [1584](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044073354), [1595](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006312235) et [1595 bis](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037100546) s'y ajoutent pour donner les totaux ci-dessous ; tableau sur impots.gouv.fr, « Coût de l'enregistrement ») :
+
+- Actions (SAS, SA) non cotées : **0,1 %** du prix.
+- Parts de SARL : **3 %** après un abattement de 23 000 € réparti sur les parts (proportionnel à la part vendue).
+- Fonds de commerce : **0 % jusqu'à 23 000 €, 3 % de 23 000 à 200 000 €, 5 % au-delà** (250 000 € donnent 7 810 €).
+- **Abattement de 500 000 € du repreneur** ([article 732 ter](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806597), version du 01/01/2024, valable pour les fonds, clientèles et pour la fraction de la valeur des titres qui représente le fonds) : la vente est faite à un **salarié en CDI depuis au moins deux ans à temps plein** (ou en apprentissage), au conjoint, au partenaire de Pacs, aux ascendants, descendants, frères et sœurs du cédant ; l'entreprise a une activité industrielle, commerciale, artisanale, agricole ou libérale (pas la gestion de patrimoine) ; si le vendeur a lui-même acheté le fonds ou les titres, il les a gardés plus de deux ans ; les acquéreurs poursuivent l'activité **cinq ans** à titre professionnel unique et l'un d'eux assure la direction effective. Il joue une seule fois entre un même cédant et un même acquéreur. **Dès qu'un salarié ou un proche reprend, calculer les droits avec et sans cet abattement** : un prix de 250 000 € donne alors des droits nuls au lieu de 7 810 €, sous réserve des conditions. L'outil chiffre les droits avant cet abattement : le dire.
+
+**Vente d'un fonds de commerce ou d'une entreprise individuelle : plus-value du vendeur** ([article 238 quindecies](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051216496), version du 16/02/2025) : exonération **totale** si le prix est de 500 000 € au plus, **partielle** de 500 000 € à 1 000 000 € (taux exonéré = (1 000 000 − prix) / 500 000), aucune au-delà. Conditions : activité exercée depuis cinq ans ; vendeur à l'impôt sur le revenu, ou société à l'impôt sur les sociétés de moins de 250 salariés (chiffre d'affaires sous 50 M€ ou bilan sous 43 M€, capital non détenu à 25 % ou plus par des entreprises plus grandes, règles européennes des aides de minimis) ; le vendeur ne dirige pas l'entreprise qui achète et ne la détient pas à plus de 50 %, et cela doit tenir encore trois ans : sinon l'exonération est remise en cause (IV). Pas de condition d'âge ni de retraite. Les immeubles sont exclus. Pour les prélèvements sociaux sur la part exonérée, ne pas affirmer qu'ils sont dus ou exonérés : les sources ne sont pas assez claires, dire « à vérifier sur impots.gouv.fr ». L'outil ne calcule pas cette plus-value : dire que le chiffre est à faire avec un expert-comptable.
+
+**Contribution sur les hauts revenus.** Une grosse plus-value fait monter le revenu fiscal de référence. La contribution exceptionnelle sur les hauts revenus ([Service-Public, vérifié le 15/04/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F31130)) est de 3 % de 250 000 à 500 000 € puis 4 % au-delà pour une personne seule, 3 % de 500 000 à 1 000 000 € puis 4 % au-delà pour un couple ; une **contribution différentielle** s'y ajoute pour les revenus 2025 et 2026 et, selon la même page, jusqu'à l'année où le déficit public repassera sous 3 % du PIB ([article 224 du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053561826), version du 21/02/2026). Elle vise un revenu, tel que ce texte le définit, supérieur à 250 000 € (personne seule) ou 500 000 € (couple) : elle égale, si elle est positive, la différence entre **20 % de tout ce revenu** (et non de la seule part au-dessus du seuil) et la somme de l'impôt sur le revenu, de la contribution exceptionnelle et des prélèvements libératoires, majorée de 1 500 € par personne à charge et de 12 500 € pour un couple (I et III). Décote : jusqu'à 330 000 € (couple : 660 000 €), le montant de 20 % est plafonné à 82,5 % de la part du revenu qui dépasse 250 000 € (500 000 €) (V). Pour la contribution différentielle seulement, et non pour la contribution exceptionnelle, un revenu qui par nature n'est pas annuel et dépasse la moyenne des trois dernières années n'est retenu que pour le quart, comme l'impôt qui s'y rapporte (II et IV) : qualification d'une vente à confirmer. L'outil ne les calcule pas : les citer, en donner une estimation si les revenus sont connus, sinon dire qu'elles sont à ajouter.
+
+**Ce qui change et prête à confusion.** Deux durées se confondent facilement. L'engagement individuel de conservation du pacte Dutreil est de **six ans** à compter de la fin de l'engagement collectif de deux ans (article 787 B, c), soit huit ans au total ; la durée de quatre ans souvent citée ne figure pas dans la version du 21/02/2026. Les actifs qui ne comptent pas pour l'exonération de 75 % sont ceux de la liste de l'article 787 B (chasse, pêche, véhicules de tourisme, yachts et aéronefs, bijoux, métaux précieux et objets d'art, chevaux de course, vins et alcools, logements et résidences) quand ils ne sont pas affectés à l'activité ; les liquidités ne figurent pas dans cette liste. Si un texte plus récent a changé ces chiffres, la nouvelle valeur est sur la source officielle.
 
 ## Pièges fréquents
 
-- **Croire que l'abattement de 500 000 € est automatique.** Il faut toutes les conditions : une seule fausse suffit à le perdre, et il se remet en cause si le cédant détient des droits dans l'entreprise qui achète.
+- **Croire que l'abattement de 500 000 € est automatique.** Il faut toutes les conditions : une seule fausse suffit à le perdre, et il se remet en cause si le cédant détient des droits dans l'entreprise qui achète. Sans date de retraite, le calcul est donné dans les deux cas et la date est demandée dans la réponse.
 - **Partir à la retraite trop tard ou trop tôt.** Le départ doit intervenir dans les deux ans avant ou après la cession.
-- **Chercher l'abattement pour durée de détention au prélèvement forfaitaire.** Il n'existe que sur option pour le barème, pour les titres acquis avant 2018.
-- **Oublier l'option globale.** L'option pour le barème vaut pour tous les revenus de capitaux de l'année ; l'estimation au taux marginal ne mesure pas cet effet.
-- **Négliger les conditions du pacte Dutreil.** Engagement collectif, engagement individuel de six ans, fonction de direction pendant l'engagement collectif et trois ans après la donation, activité éligible, attestation de la société, et actifs exclus (logements, véhicules, liquidités non affectées).
+- **Appliquer l'abattement de 500 000 € aux prélèvements sociaux.** Il ne joue que pour l'impôt sur le revenu.
+- **Ajouter la CRDS ou le prélèvement de solidarité aux 18,6 %.** Ils y sont déjà.
+- **Chercher l'abattement pour durée de détention au prélèvement forfaitaire.** Il n'existe que sur option pour le barème, pour les titres acquis avant 2018, et ne s'applique pas aux prélèvements sociaux. Deux régimes : l'abattement général (50 % de deux à huit ans, 65 % à partir de huit ans, article 150-0 D 1 ter) et l'abattement renforcé du 1 quater (50 % de un à quatre ans, 65 % de quatre à huit ans, **85 % à partir de huit ans**), pour les titres de PME créées depuis moins de dix ans à la date d'acquisition, sans reprise d'activité préexistante, sans garantie en capital, à l'impôt sur les bénéfices, exerçant une activité commerciale, industrielle, artisanale, libérale ou agricole, ces conditions étant tenues depuis la création. Pour des titres souscrits à la création d'une société d'avant 2018, **tester le régime renforcé** : l'outil applique le taux général, refaire le calcul à 85 % à la main si les conditions sont réunies, et ne pas conclure que l'option est « peu probable » sans avoir fait ce test.
+- **Oublier l'option globale.** L'option pour le barème vaut pour tous les revenus de capitaux de l'année du foyer (elle peut être abandonnée à partir des revenus 2026 si elle devient défavorable) ; l'estimation au taux marginal ne mesure pas cet effet.
+- **Donner une réduction de 50 % sans pacte.** Elle n'existe qu'avec un pacte Dutreil et un donateur de moins de 70 ans en pleine propriété.
+- **Négliger les conditions du pacte Dutreil.** Engagement collectif, engagement individuel de six ans, fonction de direction pendant l'engagement collectif et trois ans après la donation, activité éligible, attestation de la société, et actifs exclus (liste de l'article 787 B ci-dessus).
 - **Oublier le rappel de quinze ans.** Les donations antérieures consomment l'abattement.
-- **Ne pas informer les salariés.** Une action en responsabilité peut valoir une amende civile jusqu'à 0,5 % du montant de la vente.
+- **Oublier ce qui touche la donation du côté du donateur.** Si les titres sont des biens communs, l'autre époux doit consentir à la donation (Code civil, article 1422). Le donateur peut payer lui-même les droits de donation sans que cela compte comme une donation de plus (impots.gouv.fr, FAQ sur le paiement des droits par le donateur).
+- **Ne pas informer les salariés.** Voir la section « Les formalités de la vente ».
 - **Prendre un multiple pour une règle.** Un multiple d'EBE est un usage de marché qui varie selon le secteur et la taille : il vient de la personne ou de son conseil.
 
 ## Méthodes proposées (jamais imposées)
 
-1. **Valoriser et vendre** : repères de valeur, plus-value, abattement, barème, formalités, net. Détails : `methode-valoriser-et-vendre`.
-2. **Transmettre à un enfant** : valeur donnée, abattements, avec et sans pacte, âge du donateur, engagements. Détails : `methode-transmettre-a-un-enfant`.
+1. **Valoriser et vendre** : repères de valeur, plus-value, abattement, barème, formalités, net (méthode « Valoriser et vendre » des Références).
+2. **Transmettre à un enfant** : valeur donnée, abattements, avec et sans pacte, âge du donateur, engagements, ordre des démarches (méthode « Transmettre à un enfant » des Références).
 
-La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : `questions-a-poser`. Vocabulaire : `glossaire`.
+La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser et vocabulaire : voir les Références.
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les règles viennent du calcul avec leur source et leur date de lecture ; ce qui n'est pas relu le dit
-   (« texte non relu en ligne à ce jour »), jamais une mention de vérification.
-2. **Ne jamais inventer** : un fait manquant donne une question et aucun chiffre ; dire l'hypothèse retenue (frais non déduits, pleine propriété, aucune donation antérieure) et ce qui n'est pas calculé (CRDS, prélèvement de solidarité, contribution exceptionnelle sur les hauts revenus).
-3. **Prévenir** quand une règle diffère de ce qu'on lit couramment (champ `prudence`) : engagement de six ans, information d'un mois, prélèvements sociaux.
+1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, jamais une date de lecture (« consultée le ») (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) ni un nom de circulaire sans lien. N'écrire « j'ai lu » ou « vérifié » que pour une page réellement ouverte pendant la conversation ; sinon le lien vient de la fiche et se dit ainsi. Ce qui n'est pas relu en ligne le dit (« source à vérifier ; à reconfirmer avant d'agir »), et une réponse ne se contredit jamais sur ce qu'elle a consulté.
+2. **Ne jamais inventer, ne jamais citer de mémoire** : un fait manquant donne une question et aucun chiffre ; dire l'hypothèse retenue (frais non déduits, pleine propriété, aucune donation antérieure) et ce qui n'est pas calculé (contribution sur les hauts revenus, plus-value d'un fonds). Une règle, un taux ou un calendrier que cette fiche ne donne pas se lit sur la source officielle ou se dit « à vérifier ».
+3. **Prévenir** quand une règle diffère de ce qu'on lit couramment (champ `prudence`) : engagement de six ans, information d'un mois, prélèvements sociaux à 18,6 %. Ouvrir la réponse par la conclusion nette (le chiffre, ou « votre calendrier est bon »), sans phrase qui se contredit.
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur dirigeant.
+L'exécution exacte est servie par le connecteur, avec le service de calcul pour les dirigeants.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `cession_entreprise_calculer` (nom servi : `orizon_cession_entreprise_calculer`) | Chiffrer les repères de valeur, la plus-value et l'abattement du départ à la retraite, l'option pour le barème, la donation avec ou sans pacte Dutreil, l'information des salariés et le droit d'enregistrement | Dès qu'un prix, un EBE, une valeur donnée ou un effectif sont donnés |
-| `article_texte` (nom servi : `orizon_article_texte`) | Lire un article du Code général des impôts ou d'un autre code avec sa version | Pour vérifier un texte cité |
+| `cession_entreprise_calculer` (nom servi : `originskill_cession_entreprise_calculer`) | Chiffrer les repères de valeur, la plus-value et l'abattement du départ à la retraite, l'option pour le barème, la donation avec ou sans pacte Dutreil, l'information des salariés et le droit d'enregistrement | Dès qu'un prix, un EBE, une valeur donnée ou un effectif sont donnés |
+| `article_texte` (nom servi : `originskill_article_texte`) | Lire un article du Code général des impôts ou d'un autre code avec sa version | Pour vérifier un texte cité |
 
 Entrées de `cession_entreprise_calculer` : `forme_juridique`, `impot`, `effectif`, `ebe_eur`, `multiple_ebe`, `dette_nette_eur`, `actif_net_reevalue_eur`, `resultat_normatif_eur`, `taux_rendement_pct`, `prix_cession_eur`, `frais_cession_eur`, `prix_acquisition_eur`, `date_acquisition`, `date_cession`,
 `retraite_dirigeant` (neuf conditions oui ou non), `taux_prelevements_sociaux_pct`, `taux_marginal_ir_pct`, `valeur_donnee_eur`, `lien_donataire` (enfant ou petit_enfant), `age_donateur`, `pacte_dutreil`, `pleine_propriete`, `abattement_deja_utilise_eur`, `pourcentage_titres_cedes`, `nombre_parts_cedees`, `nombre_parts_total`, `date_reference`.
@@ -105,7 +149,7 @@ L'outil calcule ; il ne rédige aucun acte, ne dépose aucune déclaration et ne
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les faits. Pour un abonné, la forme juridique, l'impôt (IS ou IR) et l'effectif de l'entreprise validés dans la mémoire sont lus par l'outil et dits dans la réponse (« D'après votre mémoire »). Une valeur donnée dans la conversation prime toujours.
+Le calcul se fait sans mémoire : on lui donne les faits. À l’ouverture de la mémoire aux clients, la forme juridique, l'impôt (IS ou IR) et l'effectif de l'entreprise validés dans la mémoire pourront être lus par l'outil et cités dans la réponse (« D'après votre mémoire »). Une valeur donnée dans la conversation prime toujours.
 Rien n'est écrit dans la mémoire sans validation humaine.
 
 ## Quatre usages
@@ -117,10 +161,10 @@ Rien n'est écrit dans la mémoire sans validation humaine.
 | Suivre une méthode (« guide-moi pour transmettre à ma fille ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« que vaut mon entreprise ? ») | Conversation libre, repères sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Le calcul et les règles servies ne sont pas garantis : le dire, et indiquer `garanti: non`.
-La mémoire d'entreprise est réservée aux abonnés.
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
 
 ## Documents
 
@@ -129,109 +173,34 @@ il ne prétend jamais avoir créé un fichier.
 
 ## Ce qui n'est pas relevé
 
-Le BOFiP (ordre d'imputation de l'exonération Dutreil et des abattements, conditions détaillées de l'abattement fixe) ; la CRDS et le prélèvement de solidarité ; la contribution exceptionnelle sur les hauts revenus ; la vente d'un fonds de commerce ; le démembrement ; le remploi du produit ; les donations hors ligne directe ;
-l'abattement porté à 600 000 € (cession à un jeune agriculteur) et les cessions échelonnées ; le régime renforcé des petites sociétés jeunes (abattements de 50 %, 65 % et 85 %) ; le calcul de l'effectif pour le comité social et économique ; les sociétés à prépondérance immobilière. Pour chacun, le dire et orienter vers un expert-comptable, un avocat fiscaliste ou un notaire quand l'enjeu le justifie.
+Le BOFiP (ordre d'imputation de l'exonération Dutreil et des abattements, conditions détaillées de l'abattement fixe) ; le calcul chiffré de la contribution sur les hauts revenus ; la plus-value du vendeur d'un fonds de commerce et ses prélèvements sociaux ; le démembrement ; le remploi du produit ; les donations hors ligne directe ;
+l'abattement porté à 600 000 € (cession à un jeune agriculteur) et les cessions échelonnées ; le calcul de l'abattement renforcé de 85 % par l'outil (à faire à la main, voir les pièges) ; le calcul de l'effectif pour le comité social et économique ; les sociétés à prépondérance immobilière. Pour chacun, le dire et orienter vers un expert-comptable, un avocat fiscaliste ou un notaire quand l'enjeu le justifie.
 
-### Annexe : exemples-calcules
+## Annexes
 
-# Exemples chiffrés (rejoués par les cas de référence du moteur)
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-**Exemple 1. Cession à 1 500 000 euros, conditions du départ à la retraite remplies.** Prix 1 500 000 euros, frais 10 000 euros, prix d'acquisition 100 000 euros : gain net de 1 390 000 euros. Abattement fixe de 500 000 euros : 890 000 euros imposables, soit 113 920 euros d'impôt à 12,8 %. Avec des prélèvements sociaux à 18,6 % donnés par la personne : 258 540 euros, soit 372 460 euros au total.
-
-**Exemple 2. Conditions du départ à la retraite non données.** Prix 1 000 000 euros, acquisition 200 000 euros : gain de 800 000 euros, 102 400 euros d'impôt. Si l'abattement s'appliquait : 38 400 euros, soit 64 000 euros de moins.
-
-**Exemple 3. Option pour le barème.** Gain de 400 000 euros sur des titres acquis en 2012 et cédés fin 2026 : 51 200 euros au prélèvement forfaitaire. Sur option pour le barème, abattement de 65 % pour durée de détention : 140 000 euros de base, 15 400 euros d'impôt à un taux marginal de 11 %. Pour des titres acquis en 2020, aucun abattement : 120 000 euros à 30 %.
-
-**Exemple 4. Trois méthodes de valeur.** EBE de 300 000 euros × 5 = 1 500 000 euros de valeur d'entreprise ; moins 200 000 euros de dette nette : 1 300 000 euros pour les titres. Actif net réévalué donné : 1 100 000 euros. Rendement : 150 000 euros / 12 % = 1 250 000 euros. Fourchette : de 1 100 000 euros à 1 300 000 euros.
-
-**Exemple 5. Donation à un enfant.** 1 000 000 euros de titres donnés par un donateur de 62 ans : sans pacte, abattement de 100 000 euros, 212 961,95 euros de droits. Avec un pacte Dutreil respecté : 75 % exonérés, 250 000 euros taxables, 150 000 euros après l'abattement, 28 194,35 euros de droits, réduits de moitié (moins de 70 ans, pleine propriété) : 14 097,18 euros, soit 198 864,78 euros d'économie. À 72 ans, 28 194,35 euros.
-
-**Exemple 6. Donation à un petit-enfant.** 300 000 euros, donateur de 60 ans : abattement de 31 865 euros, 51 821,35 euros sans pacte, 3 410,68 euros avec pacte.
-
-**Exemple 7. Formalités.** Vente de 100 % des titres d'une SAS de 8 salariés le 1er décembre 2026 : information des salariés au plus tard le 1er novembre 2026. Droit d'enregistrement de 0,1 % sur 1 500 000 euros : 1 500 euros. Cession de 500 parts sur 1 000 d'une SARL pour 1 300 000 euros : abattement de 11 500 euros, 3 % de 1 288 500 euros, soit 38 655 euros.
-
-### Annexe : glossaire
-
-# Glossaire
-
-| Terme | Définition courte |
-| --- | --- |
-| Plus-value de cession | Différence entre le prix de cession des titres, net des frais et taxes acquittés par le cédant, et leur prix d'acquisition. |
-| Prélèvement forfaitaire | Imposition de la plus-value de cession de titres à l'impôt sur le revenu au taux de 12,8 %, sans abattement pour durée de détention. |
-| Abattement fixe de départ à la retraite | Réduction de 500 000 € du gain net quand le dirigeant qui part à la retraite cède son entreprise en remplissant les conditions de l'article 150-0 D ter. |
-| Option pour le barème | Choix d'imposer les revenus de capitaux de l'année au barème progressif plutôt qu'au prélèvement forfaitaire ; elle ouvre l'abattement pour durée de détention des titres acquis avant 2018. |
-| EBE | Excédent brut d'exploitation : le résultat de l'activité avant amortissements, intérêts et impôt ; base du multiple. |
-| Valeur d'entreprise | Valeur de l'activité, dettes comprises ; moins la dette financière nette, elle donne la valeur des titres. |
-| Actif net réévalué | Capitaux propres corrigés de la valeur réelle des actifs et des dettes ; base de la méthode patrimoniale. |
-| Pacte Dutreil | Engagements de conservation des titres (deux ans collectifs, six ans individuels) qui exonèrent 75 % de leur valeur des droits de donation ou de succession. |
-| Part nette taxable | Part reçue par un héritier ou un donataire après exonérations et abattements, sur laquelle s'applique le barème des droits. |
-| Rappel fiscal de quinze ans | Les donations du même donateur de moins de quinze ans sont ajoutées pour calculer les droits et les abattements. |
-| Droit d'enregistrement | Droit dû sur l'acte de cession des titres : 0,1 % pour les actions, 3 % pour les parts sociales après abattement. |
-
-### Annexe : methode-transmettre-a-un-enfant
-
-# Méthode : transmettre à un enfant
-
-1. **La valeur donnée.** La valeur des titres reçus par chaque donataire (les repères de la méthode de valeur peuvent servir de départ, la valeur retenue reste celle de la personne et de son notaire).
-2. **Les abattements.** 100 000 € par enfant, 31 865 € par petit-enfant, moins ce qui a été utilisé par des donations de moins de quinze ans.
-3. **Sans pacte, puis avec.** Appeler l'outil : lire les droits dans les deux cas et l'économie du pacte Dutreil (75 % exonérés).
-4. **L'âge du donateur.** Avant 70 ans, en pleine propriété, la réduction de 50 % des droits s'ajoute au pacte.
-5. **Les engagements.** Engagement collectif de deux ans au moins, puis engagement de chaque donataire de six ans à compter de la fin du collectif, fonction de direction pendant l'engagement collectif et trois ans après la donation : à lire un par un avant de signer.
-6. **Le notaire.** L'ordre d'imputation de l'exonération et des abattements, la liste des actifs exclus (logements, véhicules, liquidités non affectées) et les attestations de la société sont à faire valider par un notaire.
-
-Ce que la personne décide : donner ou non, à qui, quand, avec ou sans pacte. Ce que l'outil ne fait pas : rédiger l'engagement ou l'acte de donation, calculer une donation à un tiers, à un conjoint, à un frère ou une sœur, ni un démembrement.
-
-### Annexe : methode-valoriser-et-vendre
-
-# Méthode : valoriser et vendre
-
-Une méthode possible, au choix de la personne. Elle va de ce qu'on peut vendre à ce qu'on garde après impôt.
-
-1. **Les repères de valeur.** Donner l'EBE et le multiple retenu (par la personne ou par son conseil, jamais par l'outil), la dette nette, l'actif net réévalué, le résultat normatif et le taux de rendement exigé : appeler `cession_entreprise_calculer` et lire chaque méthode puis la fourchette. Un écart important entre méthodes est une question à discuter avec un évaluateur, pas une erreur.
-2. **Le prix et la plus-value.** Prix de cession, prix d'acquisition, frais : lire le gain net et l'impôt au prélèvement forfaitaire de 12,8 %.
-3. **L'abattement du départ à la retraite.** Passer les neuf conditions une à une : lire celles qui manquent. Un seul « non » fait perdre l'abattement de 500 000 €.
-4. **Le barème.** Donner le taux marginal : lire si l'option pour le barème coûte moins, avec l'abattement de durée pour les titres acquis avant 2018.
-5. **Les formalités.** Information des salariés un mois avant (société de moins de cinquante salariés, plus de 50 % des titres), droit d'enregistrement de l'acte.
-6. **Le net.** Prix moins impôt, prélèvements sociaux au taux de la personne et frais : ce qu'il reste.
-
-Ce que la personne décide : le prix, la méthode, la date. Ce que l'outil ne fait pas : choisir un multiple, juger la valeur « juste », rédiger la lettre d'intention ou l'acte de cession.
-
-### Annexe : questions-a-poser
-
-# Questions à poser
-
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil).
-
-| Fait manquant | Question | Ce que la réponse change |
-| --- | --- | --- |
-| Projet (le premier à poser quand rien n'est précisé) | Voulez-vous vendre l'entreprise ou la transmettre à un enfant, et quels chiffres avez-vous (EBE, prix, valeur des titres) ? | Le volet à chiffrer. |
-| Multiple d'EBE | Quel multiple d'EBE retenez-vous pour votre secteur ? | La valeur d'entreprise. Aucun multiple n'est proposé par l'outil. |
-| Dette nette | Quelle est la dette financière nette de l'entreprise ? | Le passage de la valeur d'entreprise à la valeur des titres. |
-| Prix d'acquisition | Quel est le prix d'acquisition ou de souscription de vos titres ? | La plus-value. |
-| Départ à la retraite | Cessez-vous toute fonction et partez-vous à la retraite dans les deux ans de la cession ? | L'abattement fixe de 500 000 €. |
-| Autres conditions de l'abattement | Dirigeant depuis cinq ans, 25 % des droits détenus cinq ans, cession de tous les titres ou de plus de 50 % des droits de vote, société petite ou moyenne, activité éligible ? | L'abattement fixe de 500 000 €. |
-| Dates | Quand avez-vous acquis les titres, quand les vendez-vous ? | La durée de détention (un an pour l'abattement fixe) et la date d'information des salariés. |
-| Taux marginal et prélèvements sociaux | Quel est votre taux marginal d'imposition, et quel taux de prélèvements sociaux appliquez-vous ? | La comparaison avec l'option pour le barème ; le total d'impôt et de prélèvements. |
-| Donation : valeur, lien, âge | Quelle valeur de titres donnez-vous à chaque donataire, à un enfant ou petit-enfant, et quel âge a le donateur ? | L'abattement, le barème, la réduction de 50 % avant 70 ans. |
-| Donations antérieures | Avez-vous déjà fait une donation à ce donataire depuis moins de quinze ans ? | L'abattement encore disponible. |
-| Effectif et part vendue | Combien de salariés compte l'entreprise, quelle part des titres vendez-vous ? | L'obligation d'informer les salariés un mois avant. |
-| Parts sociales | Combien de parts sociales cédez-vous, sur combien au total ? | L'abattement du droit d'enregistrement d'une SARL. |
+- [Exemples chiffrés](references/exemples-calcules.md)
+- [Glossaire](references/glossaire.md)
+- [Méthode : transmettre à un enfant](references/methode-transmettre-a-un-enfant.md)
+- [Méthode : valoriser et vendre](references/methode-valoriser-et-vendre.md)
+- [Questions à poser](references/questions-a-poser.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Vendre ou transmettre son entreprise : valeur, impôt, donation** (outil `orizon_cession_entreprise_calculer`) : Chiffre la valeur de l'entreprise avec vos hypothèses, l'impôt sur la plus-value de cession (abattement de départ à la retraite compris), la donation avec ou sans pacte Dutreil et les formalités de la vente.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Vendre ou transmettre son entreprise : valeur, impôt, donation** (outil `originskill_cession_entreprise_calculer`) : Chiffre la valeur de l'entreprise avec vos hypothèses, l'impôt sur la plus-value de cession (abattement de départ à la retraite compris), la donation avec ou sans pacte Dutreil et les formalités de la vente.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

@@ -1,9 +1,10 @@
 ---
 name: liasse-2033-fr
 description: "Remplir et relire la déclaration de résultats 2033. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Savoir si l'entreprise est au régime réel simplifié pour une année, et doit donc remplir la 2033 ; Connaître la date limite de dépôt de la liasse pour une date de clôture ; Relire une liasse remplie (par un logiciel, un collaborateur, soi-même) avant de la télétransmettre."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 09/07/2026 et le 10/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 09/07/2026 et le 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Remplir et relire la déclaration de résultats 2033
 
@@ -101,10 +102,10 @@ cette fiche, puis du comptable qui signe. Le calcul ne tranche jamais ces points
 
 1. **Contrôle de cohérence avant télétransmission** : régime et date d'abord, puis les
    contrôles mécaniques de l'outil, puis seulement les points de jugement. Détails :
-   `methode-controle-avant-depot`.
+   [Méthode : contrôle de cohérence d'une liasse 2033 avant télétransmission](references/methode-controle-avant-depot.md).
 2. **Passage du résultat comptable au résultat fiscal** : partir de la balance, lister les
    charges et produits à retraiter avec leur pièce, puis faire vérifier les sommes. Détails :
-   `methode-resultat-fiscal`.
+   [Méthode : du résultat comptable au résultat fiscal (2033-B)](references/methode-resultat-fiscal.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
 
@@ -121,20 +122,20 @@ bonnes habitudes quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur déclarations fiscales (TVA, liasse).
+L'exécution exacte est servie par le connecteur, avec le service de calcul des déclarations fiscales (TVA, liasse).
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
 | `liasse_2033` | Dire le régime de l'année (simplifié, simplifié maintenu, réel normal, micro possible), les tableaux à joindre, la date limite de dépôt (légale et en télétransmission), et contrôler une liasse : sommes du bilan, actif = passif, résultat identique au 2033-A et au 2033-B, passage au résultat fiscal, plafond des déficits (IS), report au 2033-D, immobilisations du 2033-A et du 2033-C | Une question de régime ou de date, ou une liasse (même partielle) à relire |
-| `echeances_diverses` (nom servi : `orizon_echeances_diverses`) | Dater le solde de CFE (15 décembre) et les quatre acomptes d'IS (clôture au 31 décembre seulement) ; une date qui dépend de l'année précédente sort dans `manquant`, jamais devinée | La question porte sur la CFE ou les acomptes d'IS, pas sur la liasse |
+| `echeances_diverses` (nom servi : `originskill_echeances_diverses`) | Dater le solde de CFE (15 décembre) et les quatre acomptes d'IS (clôture au 31 décembre seulement) ; une date qui dépend de l'année précédente sort dans `manquant`, jamais devinée | La question porte sur la CFE ou les acomptes d'IS, pas sur la liasse |
 
 On ne passe que ce qu'on sait, par blocs : `entreprise` (forme, impôt, activité, chiffre
 d'affaires HT de N-1 et N-2 ramené à douze mois, part des services si mixte, chiffre
@@ -157,11 +158,9 @@ ce qu'il ne contrôle pas (`non_controle`).
 | Suivre une méthode (« aide-moi à préparer ma liasse ») | Proposer une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi mon bilan ne tombe pas juste ? ») | Conversation libre, faits justes et sourcés | outil seulement s'il aide |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Les seuils datés, les calculs
-exacts et les cas de référence du moteur ne sont pas garantis : le dire, et indiquer
-`garanti: non`.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 
 ## Documents
 
@@ -170,136 +169,31 @@ jamais « prêt à déposer ». Chaque montant corrigé dit d'où il vient ; le 
 `liasse_2033` ; la télétransmission (EDI-TDFC ou EFI), la signature et le dépôt restent à
 l'entreprise ou à son expert-comptable.
 
-### Annexe : glossaire
+## Annexes
 
-# Glossaire
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-| Terme | Définition courte |
-| --- | --- |
-| Liasse 2033 | Ensemble des tableaux 2033-A à 2033-G joints à la déclaration de résultat au régime réel simplifié. |
-| Régime réel simplifié (RSI) | Régime d'imposition au bénéfice réel avec des obligations allégées, sous des seuils de chiffre d'affaires. |
-| Réel normal | Régime au-delà des seuils ; sa liasse est la 2050, pas la 2033. |
-| Micro-BIC | Régime forfaitaire des petites entreprises individuelles ; pas de liasse 2033 sauf option pour le réel. |
-| N-1, N-2 | Les deux années (ou exercices) qui précèdent celle dont on cherche le régime. |
-| Premier dépassement | Chiffre d'affaires au-dessus du seuil en N-1 mais pas en N-2 : le régime simplifié reste en place pour N. |
-| Activité mixte | Vente et services à la fois : deux seuils à respecter, le global et la part des services. |
-| Résultat comptable | Produits moins charges ; il figure au passif du bilan. |
-| Réintégration | Charge comptabilisée mais non déductible, ajoutée pour passer au résultat fiscal. |
-| Déduction | Produit comptabilisé mais non imposable (ou déduction admise), retiré pour passer au résultat fiscal. |
-| Résultat fiscal | Résultat comptable + réintégrations − déductions, puis − déficits imputés (IS). |
-| Déficit reportable | Perte fiscale d'une société à l'IS imputable sur les bénéfices suivants, dans une limite annuelle. |
-| 2065 / 2031 | Déclaration de résultat de la société à l'IS / de l'entreprise à l'IR, que la liasse accompagne. |
-| EDI-TDFC, EFI | Les deux voies de télétransmission de la liasse (par un partenaire EDI ou dans l'espace professionnel). |
-
-### Annexe : liens-ressources
-
-# Liens et verification en ligne - Liasse 2033 France
-
-Consultation initiale: 2026-07-08.
-
-## Sources officielles
-
-- Formulaire 2033-SD: https://www.impots.gouv.fr/formulaire/2033-sd/liasse-bicsi-regime-rsi-tableaux-ndeg-2033-sd-2033-g-sd
-- PDF formulaire 2026: https://www.impots.gouv.fr/sites/default/files/formulaires/2033-sd/2026/2033-sd_5394.pdf
-- PDF notice 2026: https://www.impots.gouv.fr/sites/default/files/formulaires/2033-sd/2026/2033-sd_5395.pdf
-- Service-Public Entreprendre: https://entreprendre.service-public.gouv.fr/vosdroits/R42991
-- BOFiP: https://bofip.impots.gouv.fr
-- Legifrance: https://www.legifrance.gouv.fr
-- CGI art. 39 sur Legifrance: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046872552
-- BOFiP penalites et amendes: https://bofip.impots.gouv.fr/bofip/1683-PGP.html/identifiant=BOI-BIC-CHG-60-20-20-20120912
-- CGI article 209, plafond d'imputation des deficits: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048847486
-- BOFiP rescrit sanctions pecuniaires: https://bofip.impots.gouv.fr/bofip/13358-PGP.html/identifiant=BOI-RES-BIC-000021-20241127
-
-## A verifier avant chaque usage
-
-- Millesime applicable du formulaire et de la notice.
-- Seuils RSI applicables a l'exercice et a l'activite.
-- Composition exacte des tableaux 2033-A a 2033-G.
-- Cas ou les tableaux F et G ne sont pas a servir.
-- Distinction entre 2033 RSI, 2050 reel normal, 2035 BNC et micro-BIC.
-- Regles de depot, teletransmission et annexes liees au formulaire principal.
-- Deductibilite des amendes, penalites et sanctions pecuniaires avant de repondre
-  ou de reintegrer une charge.
-
-### Annexe : methode-controle-avant-depot
-
-# Méthode : contrôle de cohérence d'une liasse 2033 avant télétransmission
-
-Source de la structure : la notice 2033-NOT-SD (millésime 2026) et le BOFiP
-(BOI-BIC-DECLA-30-20-10, § 90 et 230 ; BOI-BIC-DECLA-10-10-10, § 102 et 103), qui fixent
-les tableaux, le régime et la date de dépôt. La méthode est la nôtre : elle fait passer
-ce qui se calcule avant ce qui se juge, pour que les questions posées soient les seules
-qui restent.
-
-1. **Situer l'exercice.** Dates de début et de clôture, IS ou IR, société ou entreprise
-   individuelle. Ce qu'on ignore reste inconnu : l'outil le dira.
-2. **Vérifier le régime et la date.** Chiffre d'affaires HT de N-1 (et de N-2 s'il y a eu
-   dépassement), activité, changement d'activité. Si l'outil répond « réel normal » ou
-   « micro-BIC », s'arrêter : la 2033 n'est pas la bonne déclaration.
-3. **Faire passer `liasse_2033` sur les tableaux remplis.** Il rend les écarts : total d'un
-   côté du bilan, actif ≠ passif, résultat différent entre 2033-A et 2033-B, résultat fiscal
-   mal calculé, déficits au-delà du plafond, 2033-D qui ne boucle pas, immobilisations du
-   2033-A différentes du 2033-C.
-4. **Corriger d'abord les écarts mécaniques.** Un écart d'équilibre vient souvent du
-   résultat (fiscal porté à la place du comptable) ou d'un poste oublié.
-5. **Juger ensuite, sur pièces** : classement des comptes, charges non déductibles
-   (amendes et pénalités, par exemple), provisions, retraitements. C'est là que la
-   relecture d'un expert-comptable apporte le plus.
-6. **Repasser l'outil** après correction, puis garder la date de télétransmission en tête.
-
-Approche concurrente : les **contrôles intégrés du logiciel de liasse** (logiciels
-comptables, partenaires EDI), qui bloquent certaines incohérences au moment de l'envoi.
-Ils arrivent tard et ne disent pas pourquoi le régime ou la date seraient faux ; les deux
-se complètent.
-
-Aucune promesse de résultat : la méthode réduit les rejets et les oublis, elle ne remplace
-ni la responsabilité de l'entreprise ni la signature du professionnel qui établit la liasse.
-
-### Annexe : methode-resultat-fiscal
-
-# Méthode : du résultat comptable au résultat fiscal (2033-B)
-
-Source de la structure : le cadre du passage au résultat fiscal du tableau 2033-B (notice
-2033-NOT-SD 2026) et, pour les déficits d'une société à l'IS, le BOFiP BOI-IS-DEF-10-30
-(plafond de 1 000 000 EUR majoré de 50 % du bénéfice au-delà). L'ordre des étapes est le
-nôtre.
-
-1. **Arrêter le résultat comptable** : produits moins charges, le même que celui porté au
-   passif du 2033-A. Tant qu'il n'est pas stable, rien ne sert d'aller plus loin.
-2. **Lister les réintégrations, chacune avec sa pièce** : charges non déductibles
-   (amendes, pénalités, part non déductible de certaines charges), provisions non
-   admises, etc. Une ligne sans pièce reste une question, pas un montant.
-3. **Lister les déductions**, de la même façon.
-4. **Faire calculer** résultat comptable + réintégrations − déductions par `liasse_2033`.
-5. **Déficits antérieurs (société à l'IS)** : partir du stock du 2033-D, imputer au plus
-   le bénéfice et le plafond annuel ; l'outil signale un dépassement et vérifie le total
-   restant à reporter. Pour une entreprise à l'IR, le déficit suit la déclaration de revenus.
-6. **Relire les points de jugement** avec la personne ou son expert-comptable : c'est le
-   modèle qui explique, jamais l'outil qui tranche.
-
-Approche concurrente : partir du **tableau des écarts fiscaux tenu toute l'année** (suivi
-des charges non déductibles au fil de l'eau, courant en cabinet). Il évite la chasse aux
-pièces en fin d'exercice mais demande une discipline de saisie ; la méthode ci-dessus sert
-quand ce suivi n'existe pas.
-
-Aucune promesse de résultat : la qualification d'une charge reste une appréciation.
+- [Glossaire](references/glossaire.md)
+- [Liens et vérification en ligne - Liasse 2033 France](references/liens-ressources.md)
+- [Méthode : contrôle de cohérence d'une liasse 2033 avant télétransmission](references/methode-controle-avant-depot.md)
+- [Méthode : du résultat comptable au résultat fiscal (2033-B)](references/methode-resultat-fiscal.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Contrôler une liasse fiscale simplifiée** (outil `orizon_liasse_2033`) : Dit si l'entreprise relève du régime simplifié, quels tableaux joindre, à quelle date déposer, et contrôle la cohérence d'une liasse remplie.
-- **Dates de la CFE, des acomptes d'impôt sur les sociétés et des cotisations mensuelles** (outil `orizon_echeances_diverses`) : Donne les dates et montants de trois échéances régulières : solde de la cotisation foncière, acomptes d'impôt sur les sociétés, cotisations sociales mensuelles.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Contrôler une liasse fiscale simplifiée** (outil `originskill_liasse_2033`) : Dit si l'entreprise relève du régime simplifié, quels tableaux joindre, à quelle date déposer, et contrôle la cohérence d'une liasse remplie.
+- **Dates de la CFE, des acomptes d'impôt sur les sociétés et des cotisations mensuelles** (outil `originskill_echeances_diverses`) : Donne les dates et montants de trois échéances régulières : solde de la cotisation foncière, acomptes d'impôt sur les sociétés, cotisations sociales mensuelles.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

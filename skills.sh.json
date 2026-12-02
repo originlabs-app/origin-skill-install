@@ -1,0 +1,164 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Dépenser moins et mieux",
+      "description": "9 compétences",
+      "skills": [
+        "reduire-ses-depenses",
+        "aides-entreprise-existante-fr",
+        "aides-creation-entreprise-fr",
+        "remuneration-dirigeant-fr",
+        "notes-de-frais-ik-fr",
+        "amortir-un-achat-fr",
+        "opco-financement-fr",
+        "marge-par-produit-fr",
+        "acheter-ou-louer-fr"
+      ]
+    },
+    {
+      "title": "Trouver plus de clients",
+      "description": "10 compétences",
+      "skills": [
+        "prospects-prioritaires",
+        "appel-offres-public-fr",
+        "dume-dc1-dc2-fr",
+        "memoire-technique-marche-public-fr",
+        "augmenter-chiffre-affaires-fr",
+        "plan-acquisition-clients-fr",
+        "publicite-en-ligne-fr",
+        "tester-une-idee",
+        "taille-de-marche",
+        "lancement-90-jours"
+      ]
+    },
+    {
+      "title": "Soigner mon image de marque",
+      "description": "4 compétences",
+      "skills": [
+        "clarifier-mon-offre",
+        "analyse-concurrence-fr",
+        "plateforme-de-marque",
+        "depot-marque-fr"
+      ]
+    },
+    {
+      "title": "Faire un marketing qui rapporte",
+      "description": "6 compétences",
+      "skills": [
+        "avis-clients-visibilite-locale",
+        "sequence-multicanale",
+        "droit-de-contacter-fr",
+        "reseaux-sociaux-fr",
+        "idees-creatives-campagne-fr",
+        "seo-contenu"
+      ]
+    },
+    {
+      "title": "Vendre plus et mieux",
+      "description": "16 compétences",
+      "skills": [
+        "augmenter-ses-prix",
+        "preparer-mon-rendez-vous-decouverte",
+        "relance-devis-fr",
+        "prix-et-marge",
+        "relances-impayes-fr",
+        "tva-intracom-client-fr",
+        "devis-conforme-fr",
+        "tarif-journalier-freelance-fr",
+        "onboarding-client",
+        "fideliser-reduire-attrition",
+        "negocier-un-contrat",
+        "repondre-aux-objections",
+        "proposition-commerciale",
+        "remuneration-variable-commerciaux",
+        "previsions-ventes-pipeline",
+        "prix-abonnement"
+      ]
+    },
+    {
+      "title": "Gérer mes RH",
+      "description": "21 compétences",
+      "skills": [
+        "mutuelle-prevoyance-salaries-fr",
+        "premiere-embauche-fr",
+        "contrat-travail-fr",
+        "cdd-fr",
+        "rupture-periode-essai-fr",
+        "rupture-conventionnelle-fr",
+        "licenciement-employeur-fr",
+        "conges-payes-fr",
+        "controle-fiche-de-paie-fr",
+        "apprentissage-stagiaire-fr",
+        "arret-maladie-salarie-fr",
+        "heures-supplementaires-fr",
+        "smic-minimum-conventionnel-fr",
+        "ppv-interessement-fr",
+        "obligations-rh-periodiques-fr",
+        "seuils-effectif-11-50-fr",
+        "entretien-annuel-feedback",
+        "recruter-bon-profil",
+        "retraite-dirigeant-fr",
+        "chomage-dirigeant-fr",
+        "prevoyance-patrimoine-dirigeant-fr"
+      ]
+    },
+    {
+      "title": "Tenir ma comptabilité",
+      "description": "12 compétences",
+      "skills": [
+        "tresorerie-12-mois-fr",
+        "facture-conforme-fr",
+        "facturation-electronique-2026",
+        "diagnostic-facture-electronique",
+        "depot-comptes-annuels-fr",
+        "calendrier-obligations-fr",
+        "delais-jours-feries-fr",
+        "bfr-besoin-fonds-roulement-fr",
+        "cloture-annuelle-fr",
+        "controle-urssaf-fr",
+        "business-plan-previsionnel",
+        "tableau-de-bord-mensuel"
+      ]
+    },
+    {
+      "title": "Maîtriser ma fiscalité",
+      "description": "11 compétences",
+      "skills": [
+        "tva-franchise-ou-reel-fr",
+        "tva-ca3-fr",
+        "cfe-premiere-annee-fr",
+        "liasse-2033-fr",
+        "is-acomptes-solde-fr",
+        "tva-autoliquidation-encaissements-fr",
+        "tva-ecommerce-europe-oss-fr",
+        "holding-fr",
+        "controle-fiscal-fr",
+        "cir-cii-jei-fr",
+        "vendre-transmettre-entreprise-fr"
+      ]
+    },
+    {
+      "title": "Faire en interne",
+      "description": "15 compétences",
+      "skills": [
+        "statut-juridique-choisir-fr",
+        "cgv-conformes-fr",
+        "ag-annuelle-fr",
+        "pv-decisions-associes-fr",
+        "affectation-resultat-dividendes-fr",
+        "mentions-legales-site-fr",
+        "rgpd-registre-traitements-fr",
+        "qualiopi-audit-fr",
+        "bilan-pedagogique-financier-fr",
+        "formalites-modification-societe-fr",
+        "cession-parts-sociales-fr",
+        "bail-commercial-fr",
+        "prioriser-feuille-de-route",
+        "piloter-projet-delais-budget",
+        "difficultes-entreprise-fr"
+      ]
+    }
+  ]
+}

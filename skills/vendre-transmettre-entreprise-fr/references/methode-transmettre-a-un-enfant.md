@@ -1,0 +1,12 @@
+# Méthode : transmettre à un enfant
+
+1. **La valeur donnée.** La valeur des titres reçus par chaque donataire (les repères de la méthode de valeur peuvent servir de départ, la valeur retenue reste celle de la personne et de son notaire).
+2. **Les abattements.** 100 000 € par enfant, 31 865 € par petit-enfant, moins ce qui a été utilisé par des donations de moins de quinze ans.
+3. **Sans pacte, puis avec.** Appeler l'outil : lire les droits dans les deux cas et l'économie du pacte Dutreil (75 % exonérés).
+4. **L'âge du donateur.** Avant 70 ans, en pleine propriété, la réduction de 50 % des droits s'ajoute au pacte. Elle n'existe jamais sans pacte : sans engagement Dutreil, les droits sont ceux du barème après l'abattement.
+5. **Les engagements.** Engagement collectif de deux ans au moins, puis engagement de chaque donataire de six ans à compter de la fin du collectif, fonction de direction pendant l'engagement collectif et trois ans après la donation : à lire un par un avant de signer.
+6. **Le notaire.** L'ordre d'imputation de l'exonération et des abattements, la liste des actifs exclus de l'exonération quand ils ne sont pas affectés à l'activité (chasse, pêche, véhicules de tourisme, yachts, aéronefs, bijoux, métaux précieux, objets d'art, chevaux de course, vins et alcools, logements et résidences ; les liquidités n'y figurent pas) et les attestations de la société sont à faire valider par un notaire.
+
+Ce que la personne décide : donner ou non, à qui, quand, avec ou sans pacte. Ce que l'outil ne fait pas : rédiger l'engagement ou l'acte de donation, calculer une donation à un tiers, à un conjoint, à un frère ou une sœur, ni un démembrement.
+7. **Le régime matrimonial et le paiement des droits.** Si les titres sont des biens communs, l'autre époux consent à la donation. Le donateur peut payer lui-même les droits de donation sans que ce paiement soit une donation de plus.
+8. **L'ordre des démarches.** Valeur des titres et bilan de l'activité (actifs exclus) ; engagement collectif de deux ans signé et enregistré (une personne seule peut le prendre pour elle et ses ayants cause, avec les seuils de droits financiers et de droits de vote de l'article 787 B) ; donation par acte notarié avec l'engagement individuel de six ans de chaque donataire ; attestation de la société jointe à l'acte ; fonction de direction exercée par l'un des donataires pendant l'engagement collectif et trois ans après ; attestations de la société sur demande puis à la fin des six ans.

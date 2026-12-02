@@ -1,0 +1,24 @@
+# Liens ressources officiels
+
+- Code de la commande publique: https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019/
+- L2141-1 à L2141-11 motifs d'exclusion: https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000037701019/LEGISCTA000037703577/
+- L2141-1 condamnations pénales: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047293161
+- L2141-3 procédure collective: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042657224
+- L2141-11 influence ou information privilegiee: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047292973
+- R2143-3 déclaration sur l'honneur: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730619
+- R2143-4 DUME: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730617
+- R2144-4 justificatifs du seul candidat retenu: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730567
+- R2144-5 nombre de candidats limite: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730565
+- R2143-12 capacités d'autres opérateurs: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730593
+- DAJ DUME: https://www.economie.gouv.fr/daj/document-unique-de-marche-europeen-dume
+- DAJ formulaires candidat: https://www.economie.gouv.fr/daj/les-formulaires-de-declaration-du-candidat
+- Service-Public examiner le DCE: https://entreprendre.service-public.gouv.fr/vosdroits/F32130
+- Service-Public DC1: https://entreprendre.service-public.gouv.fr/vosdroits/R65918
+- Service-Public DC2: https://entreprendre.service-public.gouv.fr/vosdroits/R65921
+- Service-Public groupement et sous-traitance: https://entreprendre.service-public.gouv.fr/vosdroits/F32137
+- Service DUME Chorus Pro: https://dume.chorus-pro.gouv.fr/
+- Service-Public F32144 préparer le dossier de candidature : https://entreprendre.service-public.gouv.fr/vosdroits/F32144
+- Service-Public F32106 remettre la réponse et échanger avec l'acheteur public : https://entreprendre.service-public.gouv.fr/vosdroits/F32106
+- R2142-7 chiffre d'affaires exigé : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053218157
+- R2193-4 acceptation de la sous-traitance : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729621
+- R2144-3 vérifications avant l'attribution : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730569

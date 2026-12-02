@@ -1,0 +1,63 @@
+# Liens et ressources
+
+- L1234-9 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644154
+- R1234-2 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692
+- R1234-4 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695
+- L1234-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901112
+- L1234-4 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901117
+- L1234-5 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901118
+- L3141-28 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020681
+- L1226-14 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900981
+- L1226-20 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033024877
+- L1226-4-2 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024024756
+- L1226-4-3 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024024758
+- L1332-3 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901449
+- Cass. soc. 30 mars 2005, n° 03-42.667 : https://www.legifrance.gouv.fr/juri/id/JURITEXT000007048830
+- Cass. soc. 25 octobre 2023, n° 21-24.521 : https://www.courdecassation.fr/decision/export/6538b1cd7ffc2c8318edfd9f/1
+- Cass. soc. 7 décembre 1989, n° 89-45.625 : https://www.legifrance.gouv.fr/juri/id/JURITEXT000007023856
+- Cass. soc. 17 avril 2019, n° 18-11.656 : https://www.legifrance.gouv.fr/juri/id/JURITEXT000038440455
+- Cass. soc. 7 décembre 2022, n° 21-16.000 : https://www.legifrance.gouv.fr/juri/id/JURITEXT000046727212
+- Cass. soc. 30 octobre 2013, n° 12-22.962 : https://www.legifrance.gouv.fr/juri/id/JURITEXT000028147591
+- Cass. soc. 23 novembre 2022, n° 21-12.125 : https://www.legifrance.gouv.fr/juri/id/JURITEXT000046651949
+- L1234-20 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071122
+- Service-Public F1137 : https://www.service-public.gouv.fr/particuliers/vosdroits/F1137
+- Service-Public F987 : https://www.service-public.gouv.fr/particuliers/vosdroits/F987
+- L1332-4 prescription de deux mois : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901450
+- L1232-2 convocation à l'entretien préalable : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901000
+- L1232-6 notification du licenciement : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762096
+- L1332-2 sanction disciplinaire : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560074
+- Service-Public F2839 procédure de licenciement pour motif personnel : https://www.service-public.gouv.fr/particuliers/vosdroits/F2839
+- Service-Public F2234 sanctions disciplinaires : https://www.service-public.gouv.fr/particuliers/vosdroits/F2234
+- Service-Public F31209 abandon de poste : https://www.service-public.gouv.fr/particuliers/vosdroits/F31209
+- Service-Public F133 licenciement d'un salarié en arrêt maladie : https://www.service-public.gouv.fr/particuliers/vosdroits/F133
+- Code du travail : https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/
+- Service-Public Entreprendre F24648 licenciement économique, obligations de l'employeur : https://entreprendre.service-public.gouv.fr/vosdroits/F24648
+- Code du travail, D1233-3 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022348560
+- Code du travail, D1234-6 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029544357
+- Code du travail, L1132-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045391841
+- Code du travail, L1226-13 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900980
+- Code du travail, L1226-4 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560071
+- Code du travail, L1226-9 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900975
+- Code du travail, L1232-4 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901002
+- Code du travail, L1233-11 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901023
+- Code du travail, L1233-15 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032344944
+- Code du travail, L1233-16 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762077
+- Code du travail, L1233-3 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762081
+- Code du travail, L1233-4 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261863
+- Code du travail, L1233-45 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029144908
+- Code du travail, L1233-61 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261733
+- Code du travail, L1233-69 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038952034
+- Code du travail, L1235-2 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036261950
+- Code du travail, L1235-3 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762052
+- Code du travail, L1237-1-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046773104
+- Code du travail, L1471-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762126
+- Code du travail, L3123-5 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020084
+- Code du travail, L3133-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020901
+- Code du travail, R1231-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537730
+- Code du travail, R1232-13 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036212577
+- Code du travail, R1234-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687
+- Code du travail, R1234-9 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816309
+- Code du travail, R1237-13 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047456645
+- Code de la sécurité sociale, L242-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401
+
+Toutes les valeurs doivent être revérifiées en direct avant usage client.

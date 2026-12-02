@@ -1,0 +1,15 @@
+# Désaccords des auteurs et des sources
+
+Deux familles dites séparément. **Le droit** (Code de la consommation) : texte officiel, rien à départager, des cas limites à confier à un professionnel. **Les méthodes** : sujet non réglementé, plusieurs voix, divergences montrées, aucune tranchée à la place de la personne.
+Chaque position est attribuée à son auteur dans cette annexe ; la réponse au dirigeant ne nomme un auteur que si le désaccord change sa décision. Pages relevées quand elles se sont ouvertes ; les rapports et ouvrages eux-mêmes n'ont pas été relus.
+
+| Sujet | Voix 1 | Voix 2 | Ce que fait le calcul |
+| --- | --- | --- | --- |
+| Quel indicateur | Google Ads (aide officielle) : le ROAS, valeur de conversion divisée par le coût ; enchères au ROAS ou au CPA cible | Kaushik (Occam's Razor) : le ROAS est trompeur ; juger sur le profit net incrémental, après le coût des produits, les dépenses et ce qui se serait vendu sans la publicité | Donne le seuil en marge (profit sur la première vente et sur la relation) et, séparément, le ROAS dans l'écriture de Google ; ne mesure pas l'incrémentalité |
+| Se fier à l'enchère automatique | Google : fixer une cible et laisser l'enchère opérer, avec au moins 15 conversions sur 30 jours (ROAS cible) ou 30 recommandées (CPA cible) ; un CPA trop bas fait renoncer à des clics qui auraient converti | LinkedIn : diffusion maximale automatique, plafond de coût ou enchère manuelle, au choix de l'annonceur | Dit combien de conversions l'objectif donne et le budget par jour correspondant ; ne choisit pas le mode d'enchère |
+| Activation ou marque | Les guides des régies : mesurer les conversions directes | Binet et Field (textes de tiers lus : Alison Hoad pour l'IPA, 2023 ; résumé d'Alex Murrell) : environ 60 % du budget pour la marque, 40 % pour l'activation, sur des campagnes primées par l'IPA de 1980 à 2010 | Chiffre l'activation (ventes, coût par vente) ; ne dit rien de l'effet de marque. Les rapports de Binet et Field ne portent pas sur de petits budgets |
+| Budget minimal | Meta : page non relue (budgets quotidien ou total selon un résultat de recherche) | LinkedIn : aucune somme minimale sur les pages lues | Ne donne aucun budget minimal de plateforme : non relevé |
+| Comparer son prix à celui d'un concurrent | Droit (L122-1) : licite sous trois conditions, dont des caractéristiques vérifiables ; preuve à fournir (L122-5) | Droit (L122-2) : jamais de dénigrement, de confusion ni de profit indu de la notoriété du concurrent. Ce sont deux articles qui se cumulent, pas deux avis | Rappelle les articles ; l'analyse des concurrents est dans la fiche analyse-concurrence-fr |
+| Prix barré | Droit (L112-1-1) : le prix antérieur est le plus bas des 30 derniers jours | Aucun auteur ni guide lu ne traite du prix barré : non relevé | Calcule la réduction affichée et la réduction sur le prix le plus bas, et l'écart ; ne juge pas la licéité |
+
+Limites communes : les pages des régies décrivent leurs propres outils et ne parlent pas pour toutes les régies ; les rapports de Binet et Field ne sont lus que par des textes de tiers ; la page de Meta n'a pas pu être lue.

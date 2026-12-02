@@ -1,9 +1,10 @@
 ---
 name: rupture-conventionnelle-fr
 description: "Se séparer d'un salarié d'un commun accord (rupture conventionnelle). Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Employeur et salarié envisagent de se séparer d'un commun accord ; Calculer l'indemnité minimale, vérifier un montant convenu, estimer le coût ; Tenir le calendrier : entretien, signature, rétractation, homologation, départ."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 10/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Se séparer d'un salarié d'un commun accord (rupture conventionnelle)
 
@@ -114,9 +115,9 @@ pas le délai général de L1471-1.
 
 1. **Calendrier à rebours** : partir de la date de départ souhaitée et remonter jusqu'à
    l'entretien, en gardant les délais légaux et une marge. Détails :
-   `methode-calendrier-rc`.
+   [Méthode : calendrier de rupture conventionnelle à rebours](references/methode-calendrier-rc.md).
 2. **Chiffrer avant de négocier** : minimum légal, minimum conventionnel, coût employeur,
-   puis la marge de discussion. Détails : `methode-chiffrage-rc`.
+   puis la marge de discussion. Détails : [Méthode : chiffrer avant de négocier](references/methode-chiffrage-rc.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
 
@@ -131,15 +132,15 @@ bonnes habitudes quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur RH partagé avec les
+L'exécution exacte est servie par le connecteur, avec le service de calcul pour les ressources humaines, commun aux
 fiches `contrat-travail-fr`, `rupture-periode-essai-fr` et `licenciement-employeur-fr`.
 
 | Outil | Sert à | Appeler quand |
@@ -147,9 +148,9 @@ fiches `contrat-travail-fr`, `rupture-periode-essai-fr` et `licenciement-employe
 | `situation_verifier` (bloc `risques`, `procedure: rupture_conventionnelle`) | Repérer ce qui interdit ou fragilise la rupture conventionnelle : essai en cours, salarié protégé, rupture collective, litige, grossesse, accident du travail | Au début |
 | `delais_rh_calculer` (`rupture_conventionnelle`) | Fin de la rétractation, dépôt au plus tôt, fin de l'instruction, date de rupture au plus tôt | Une date de signature est prévue ou connue |
 | `indemnites_calculer` (`indemnite_legale`, `motif: rupture_conventionnelle`) | Ancienneté, salaire de référence, indemnité minimale, contrôle du montant convenu, contribution patronale sur la part exonérée fournie | Les salaires sont connus |
-| `convention_collective` (nom servi : `orizon_convention_collective`) | Retrouver la convention collective de l'employeur (IDCC) et lire le texte daté de la clause d'indemnité (`theme: rupture_conventionnelle`), l'indemnité conventionnelle pouvant dépasser le minimum légal. IDCC lu en direct (DSN, en retard de plusieurs mois) ou fourni par le client ; intitulé et texte ne sortent qu'une fois vérifiés par la veille sur KALI, sinon IDCC, lien KALI et manquant, jamais devinés | Une clause conventionnelle s'applique ou peut s'appliquer, ou le client ne sait pas quelle convention le lie |
-| `convention_article` (nom servi : `orizon_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `orizon_fiche` ; sinon, renvoyer vers le texte de la convention sur Légifrance (liste des IDCC) sans citer d'article de mémoire.** |
-| `parametres_sociaux` (nom servi : `orizon_parametres_sociaux`) | Lire le PASS de l'année de la rupture et chiffrer 2 PASS (exonération de cotisations) et 10 PASS (assujettissement total) sur l'indemnité (`multiples_pass`). Seule une valeur vérifiée sort un chiffre (SMIC 2026 et PASS 2026, vérifiés le 29/09/2026) ; une valeur non vérifiée sort en manquant avec le lien officiel, sans chiffre ; ne rend ni taux de cotisation ni coût employeur | Un seuil ou un plancher exprimé en SMIC ou en PASS doit être chiffré |
+| `convention_collective` (nom servi : `originskill_convention_collective`) | Retrouver la convention collective de l'employeur (IDCC) et lire le texte daté de la clause d'indemnité (`theme: rupture_conventionnelle`), l'indemnité conventionnelle pouvant dépasser le minimum légal. IDCC lu en direct (DSN, en retard de plusieurs mois) ou fourni par le client ; intitulé et texte ne sortent qu'une fois vérifiés par la veille sur KALI, sinon IDCC, lien KALI et manquant, jamais devinés | Une clause conventionnelle s'applique ou peut s'appliquer, ou le client ne sait pas quelle convention le lie |
+| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, renvoyer vers le texte de la convention sur Légifrance (liste des IDCC) sans citer d'article de mémoire.** |
+| `parametres_sociaux` (nom servi : `originskill_parametres_sociaux`) | Lire le PASS de l'année de la rupture et chiffrer 2 PASS (exonération de cotisations) et 10 PASS (assujettissement total) sur l'indemnité (`multiples_pass`). Seule une valeur vérifiée sort un chiffre (SMIC 2026 et PASS 2026, vérifiés le 29/09/2026) ; une valeur non vérifiée sort en manquant avec le lien officiel, sans chiffre ; ne rend ni taux de cotisation ni coût employeur | Un seuil ou un plancher exprimé en SMIC ou en PASS doit être chiffré |
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /
 `garanti`. Le coût donné est « indemnité + contribution patronale », pas le coût complet
@@ -164,11 +165,9 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 | Suivre une méthode (« organise la rupture ») | Proposer le calendrier à rebours puis le chiffrage | selon l'étape |
 | Explorer (« le salarié aura-t-il le chômage ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Les règles datées, les
-contrôles exacts et les cas de référence du moteur ne sont pas garantis : le dire, et
-indiquer `garanti: non`.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 
 ## Documents
 
@@ -176,163 +175,36 @@ Convention et récapitulatif de calendrier : toujours un **projet à relire** pa
 parties, recopié par l'employeur dans TéléRC. La fiche ne signe, ne dépose et n'envoie
 rien, et ne chiffre ni la CSG, ni l'impôt, ni le solde de tout compte.
 
-### Annexe : glossaire
+## Annexes
 
-# Glossaire
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-- **Rupture conventionnelle** : fin d'un CDI d'un commun accord, homologuée par l'administration.
-- **Entretien** : rencontre préalable où chacun peut se faire assister.
-- **Convention** : document signé qui fixe l'indemnité et la date de rupture.
-- **Rétractation** : droit de revenir sur la signature pendant 15 jours calendaires (Code du travail, art. L1237-13, relevé le 07/10/2026).
-- **Homologation** : validation par l'administration (DREETS), en 15 jours ouvrables ; son silence vaut accord (art. L1237-14).
-- **TéléRC** : service en ligne de dépôt de la demande d'homologation.
-- **Indemnité spécifique** : somme versée au salarié, au moins égale à l'indemnité légale de licenciement.
-- **Salaire de référence** : base de calcul, la plus favorable entre deux moyennes.
-- **Contribution patronale** : 40 % de la part exonérée de l'indemnité, à la charge de l'employeur (Code de la sécurité sociale, art. L137-12, depuis le 01/01/2026).
-- **PASS** : plafond annuel de la sécurité sociale, qui borne les exonérations : 48 060 € en 2026 (arrêté du 22/12/2025), valable jusqu'au 31/12/2026 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle.
-
-### Annexe : liens-ressources
-
-# Ressources rupture conventionnelle individuelle (CDI, France) - how-to + liens
-
-Pays : **France** (Code du travail, art. L.1237-11 a L.1237-13). Langue: **francais**.
-Consultation: 2026-07-08. Sources OFFICIELLES primaires; re-verifier en LIVE cas par cas
-(la regle et les baremes bougent).
-
-## Documents a lire (document-driven)
-
-Contrat de travail (forme CDI, anciennete), bulletins de paie des 12 derniers mois (salaire
-de reference), convention collective applicable (IDCC, indemnite eventuellement majoree),
-justificatifs d'anciennete, Cerfa n°14598*01 (convention de rupture).
-
-## Procedure type (4 temps)
-
-1. Au moins un **ENTRETIEN** (le salarie peut se faire assister; l'employeur aussi s'il l'est).
-2. **SIGNATURE** de la convention (Cerfa n°14598*01), un exemplaire par partie.
-3. Delai de **RETRACTATION** de **15 jours calendaires** a compter du lendemain de la
-   signature (report au 1er jour ouvrable si le dernier jour est chome).
-4. Demande d'**HOMOLOGATION** sur **TeleRC** (apres la retractation); la DREETS dispose de
-   **15 jours ouvrables**; le **silence vaut homologation tacite**. L'homologation est une
-   condition de VALIDITE.
-
-## Calcul de l'indemnite specifique
-
-- Plancher d'ordre public: au moins l'**indemnite legale de licenciement** (L.1237-13).
-- Bareme legal (R.1234-2): **1/4** de mois de salaire par annee jusqu'a 10 ans, puis **1/3**
-  par annee au-dela; annees incompletes au prorata.
-- Salaire de reference: la formule **la plus favorable** entre la moyenne des 12 derniers
-  mois et la moyenne des 3 derniers mois (R.1234-4).
-- Si la **convention collective** prevoit une indemnite superieure, c'est ce plancher
-  **majore** qui s'applique. Au-dela: indemnite supra-legale negociable.
-- Contribution patronale specifique 2026: **40 %** sur la part de l'indemnite exoneree de
-  cotisations sociales (Code de la securite sociale L.137-12). Plafonds 2026 (arrete du
-  22/12/2025) : PASS 48 060 EUR, 2 PASS 96 120 EUR, 10 PASS 480 600 EUR, valables jusqu'au
-  31/12/2026 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle.
-
-## Sources officielles (primaires)
-
-- Code du travail numerique - procedure et delais:
-  https://code.travail.gouv.fr/information/rupture-conventionnelle-individuelle-la-procedure-en-details
-- Service-Public - calcul des delais (retractation / homologation):
-  https://www.service-public.gouv.fr/particuliers/vosdroits/R42522
-- Service-Public - calcul de l'indemnite specifique:
-  https://www.service-public.gouv.fr/particuliers/vosdroits/F31539
-- TeleRC - depot et homologation (dematerialisation obligatoire depuis le 01/04/2022):
-  https://www.telerc.travail.gouv.fr
-- Legifrance - Code de la securite sociale L.137-12 (contribution patronale specifique):
-  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282399
-- Legifrance - Code de la securite sociale L.242-1 (assiette sociale):
-  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038836902
-- economie.gouv - changements entreprises 2026 (PASS, contribution 40 %):
-  https://www.economie.gouv.fr/entreprises/entreprises-ce-qui-change-au-1er-janvier-2026-0
-- Ministere du Travail: https://travail-emploi.gouv.fr
-- DREETS (region competente): https://dreets.gouv.fr
-- Legifrance - Code du travail L.1237-11 a L.1237-13, R.1234-1 et s.:
-  https://www.legifrance.gouv.fr
-
-## Cas particuliers / hors perimetre (routage)
-
-- **Salarie protege** (representant du personnel): procedure d'**AUTORISATION** de
-  l'inspection du travail, PAS d'homologation -> hors perimetre, orienter vers un juriste.
-- **Periode protegee** (conge maternite, AT/MP): jurisprudence specifique -> escalade.
-- **CDD, demission, licenciement, rupture conventionnelle COLLECTIVE**: hors perimetre ->
-  routage vers le skill/processus dedie.
-
-## Regle d'usage
-
-Une affirmation du skill = une source officielle citee et datee. Les faits perissables
-(bareme, prorata, delais, depot TeleRC, majoration IDCC) sont re-verifies en ligne avant
-toute reponse. Le taux de contribution patronale et les plafonds 2026
-sont aussi des faits perissables.
-
-### Annexe : methode-calendrier-rc
-
-# Méthode : calendrier de rupture conventionnelle à rebours
-
-Proposée, jamais imposée. Reprend les étapes de la fiche Service-Public F19030 et du
-simulateur officiel R42522 (Code du travail L1237-13 et L1237-14, relevés le 07/10/2026).
-
-1. **Date de départ souhaitée** : c'est le point d'arrivée.
-2. **Homologation** : l'administration dispose de 15 jours ouvrables (dimanches et jours
-   fériés exclus) à compter du lendemain de la réception de la demande ; la rupture a lieu au
-   plus tôt le lendemain de la fin de ce délai.
-3. **Dépôt TéléRC** : au plus tôt le lendemain de la fin du délai de rétractation.
-4. **Rétractation** : 15 jours calendaires à compter du lendemain de la signature, prorogé
-   au premier jour ouvrable s'il se termine un samedi, un dimanche ou un jour férié (R1231-1).
-5. **Signature** : après au moins un entretien ; un exemplaire signé est remis au salarié.
-6. **Entretien(s)** : avec information sur la possibilité d'être assisté.
-
-Exemple : départ souhaité au plus tôt le mardi 06/10/2026 ; instruction close le lundi 05/10
-si la demande est reçue le jeudi 17/09 ; rétractation close le mercredi 16/09 ; signature le
-mardi 01/09/2026 au plus tard. Garder de la marge (courrier, jour férié, absence) : une date de
-départ antérieure au lendemain de la fin de l'instruction n'est pas possible. Le contrat se poursuit normalement
-jusqu'à la rupture : congés et arrêts ne repoussent pas la date.
-
-### Annexe : methode-chiffrage-rc
-
-# Méthode : chiffrer avant de négocier
-
-Proposée, jamais imposée. Pratique des services RH et des cabinets : connaître le
-plancher et le coût avant d'ouvrir la discussion.
-
-1. **Minimum légal** : indemnité légale de licenciement (L1237-13), 1/4 de mois de salaire par
-   année jusqu'à 10 ans, 1/3 à partir de 10 ans (R1234-2), sur le plus favorable de la moyenne
-   des 12 derniers salaires bruts et du tiers des 3 derniers, primes au prorata (R1234-4) ;
-   due même sous 8 mois d'ancienneté, au prorata. Exemple : 10 ans et 6 mois à 3 000 € = 8 000 €.
-2. **Minimum conventionnel** : lire la convention collective ; si elle prévoit plus, ce
-   montant devient le plancher (à calculer sur le texte de la convention).
-3. **Coût pour l'employeur** : indemnité convenue plus contribution patronale de 40 % sur la
-   part exonérée (L137-12, depuis le 01/01/2026), part que la paie fournit et qu'on ne devine
-   jamais. Repères 2026 : exonération dans la limite de 2 PASS (96 120 €), assujettissement
-   total au-delà de 10 PASS (480 600 €) (L242-1 ; PASS 48 060 €, valable jusqu'au 31/12/2026 ;
-   ensuite, la nouvelle valeur est dans le service ou sur la source officielle). Exemple : 300 €
-   exonérés, contribution 120 €, coût 420 €.
-4. **Marge de discussion** : écart entre le plancher et ce que l'employeur accepte, sans
-   pression sur le salarié (sinon le consentement est contestable).
-
-À signaler sans chiffrer : CSG, CRDS, impôt sur le revenu, solde de tout compte (salaire
-du dernier mois, congés payés).
+- [Glossaire](references/glossaire.md)
+- [Ressources rupture conventionnelle individuelle (CDI, France) - guide pratique et liens](references/liens-ressources.md)
+- [Méthode : calendrier de rupture conventionnelle à rebours](references/methode-calendrier-rc.md)
+- [Méthode : chiffrer avant de négocier](references/methode-chiffrage-rc.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Lire un article de votre convention collective** (outil `orizon_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
-- **Retrouver la convention collective d'une entreprise** (outil `orizon_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
-- **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `orizon_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
-- **Calculer les délais d'une procédure de ressources humaines** (outil `orizon_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
-- **Calculer les indemnités légales de rupture** (outil `orizon_indemnites_calculer`) : Calcule au centime les montants légaux minimums d'une rupture de contrat : indemnité de licenciement, de fin de CDD, de préavis.
-- **Contrôler un contrat ou une situation de rupture** (outil `orizon_situation_verifier`) : Contrôle un contrat de travail ou une rupture côté employeur, et signale les situations où il faut un avocat (salarié protégé, grossesse, accident du travail…).
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
+- **Trouver les arrêts de la Cour de cassation sur une question** (outil `originskill_jurisprudence_cassation`) : Cherche, au moment de la question, les décisions de la Cour de cassation qui portent sur votre situation, avec leur date, leur numéro, leur résumé officiel et le lien vers la décision.
+- **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
+- **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
+- **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
+- **Calculer les indemnités légales de rupture** (outil `originskill_indemnites_calculer`) : Calcule au centime les montants légaux minimums d'une rupture de contrat : indemnité de licenciement, de fin de CDD, de préavis.
+- **Contrôler un contrat ou une situation de rupture** (outil `originskill_situation_verifier`) : Contrôle un contrat de travail ou une rupture côté employeur, et signale les situations où il faut un avocat (salarié protégé, grossesse, accident du travail…).
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

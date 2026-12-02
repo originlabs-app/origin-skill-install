@@ -1,0 +1,8 @@
+# Méthode : suivre le contingent et choisir entre paiement et repos
+
+1. **Fixer le contingent.** Demander s'il existe un accord qui fixe un contingent annuel ; sinon il est de 220 heures par salarié (article D3121-24 du Code du travail, lu le 03/10/2026).
+2. **Tenir le cumul.** À chaque période, donner à l'outil `heures_supp_deja_faites_annee` : il rend le cumul, le reste disponible et les heures qui dépassent.
+3. **Anticiper le dépassement.** Au-delà du contingent, les heures restent payées avec leur majoration et ouvrent **en plus** droit à une contrepartie obligatoire en repos (L3121-30 ; au moins 50 % de ces heures pour vingt salariés au plus, 100 % au-delà, L3121-38, ou taux de l'accord, L3121-33) ; elles supposent l'avis du comité social et économique. Les modalités de prise du repos (seuil, délai, information du salarié) viennent de l'accord, à défaut d'un décret non relevé ici : à faire confirmer.
+4. **Choisir paiement ou repos.** Un repos équivalent à l'heure majorée (1,25 ou 1,50 heure de repos par heure) peut remplacer le paiement si un accord collectif le prévoit, ou à défaut sur décision de l'employeur sans délégué syndical et sans opposition du comité social et économique (L3121-37) ; l'accord du seul salarié ne suffit pas. Les heures intégralement compensées par ce repos ne s'imputent pas sur le contingent (L3121-30) ; les heures payées au-delà du contingent gardent leur contrepartie obligatoire en repos. Comparer le coût de trésorerie du paiement et l'absence du salarié.
+
+Ce que la personne décide : le mode de compensation, la planification des repos. L'outil donne le cumul et les heures de repos ; il ne gère pas les compteurs de repos.

@@ -1,9 +1,10 @@
 ---
 name: prix-et-marge
-description: "Fixer le bon prix et connaître ma marge. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Fixer le prix d'un nouveau produit ou d'une nouvelle prestation ; Revoir un prix existant (coûts qui montent, nouvelle concurrence, nouvelle gamme) ; Comprendre pourquoi le taux annoncé par un logiciel ou un confrère ne correspond pas à ce qu'on croit gagner : confusion fréquente entre taux de marge et taux de marque."
+description: "Fixer le bon prix et connaître ma marge. Méthode professionnelle, avec ses pièges et ses questions à poser. À utiliser quand : Fixer le prix d'un nouveau produit ou d'une nouvelle prestation ; Revoir un prix existant (coûts qui montent, nouvelle concurrence, nouvelle gamme) ; Comprendre pourquoi le taux annoncé par un logiciel ou un confrère ne correspond pas à ce qu'on croit gagner : confusion fréquente entre taux de marge et taux de marque."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 28/09/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées du 28/09/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Fixer le bon prix et connaître ma marge
 
@@ -40,6 +41,29 @@ rentable si ses charges fixes sont trop lourdes pour le volume vendu.
 
 Une remise se raisonne toujours **hors taxes** et contre un **plancher fixé avant la
 négociation** (taux de marge ou taux de marque minimal), jamais à l'improvisation face au client.
+Elle retire x % du prix mais **bien plus de x % de la marge** : le coût, lui, ne baisse pas. Le
+prix plancher s'arrondit au **centime supérieur** (au centime le plus proche, il peut tomber juste
+sous le plancher) et la remise maximale au centième **inférieur**. Une remise accordée à tous fait
+aussi **monter le seuil de rentabilité**, puisque le taux de marque baisse. En échange d'une remise,
+la pratique courante demande une contrepartie : volume ou durée d'engagement, paiement plus rapide,
+périmètre réduit.
+
+**Ce qui se lit mal.**
+
+- Un **taux de marque de 40 %** n'est pas un coefficient de 1,40 : 1,40 appliqué au coût donne un
+  taux de marque de 28,57 % ; pour 40 % de marque, le coefficient est 1 / (1 - 0,40) = 1,667.
+- Un taux de marque **tiré des comptes annuels** (marge commerciale rapportée aux ventes) est une
+  **moyenne** sur toutes les ventes de l'exercice : certains produits sont au-dessus, d'autres en
+  dessous ; il ne dit pas la marge d'un produit.
+- Le **seuil de rentabilité** divise les charges fixes par le taux de marge sur coûts variables ; ce
+  taux égale le taux de marque **seulement si tout le coût des ventes est variable**. Une part fixe
+  dans ce coût (main-d'œuvre salariée, par exemple) se retire du coût variable et rejoint les
+  charges fixes.
+- Les charges fixes comptent les **intérêts** d'un emprunt, pas le **remboursement du capital**, qui
+  n'est pas une charge : un seuil « de trésorerie » l'ajoute, et retire alors les amortissements,
+  qui ne sortent pas en argent.
+- **Seuil de rentabilité** (un montant de chiffre d'affaires) et **point mort** (un moment : nombre
+  de jours ou date) ne se confondent pas.
 
 ## Pièges fréquents
 
@@ -57,24 +81,46 @@ négociation** (taux de marge ou taux de marque minimal), jamais à l'improvisat
   légaux reconnus par l'outil ; un autre chiffre sort dans les points à confirmer plutôt que
   d'être calculé à tort.
 
+## Exemples chiffrés (à refaire à la main)
+
+Exemples de la fiche, à annoncer comme exemples quand les chiffres du dirigeant manquent, jamais
+comme ses chiffres. Dès que le dirigeant donne un chiffre (son taux, son prix, sa remise), le calcul
+se refait avec **son** chiffre (l'outil le fait) : jamais le taux ou le prix d'un exemple à la place
+du sien. Un prix donné sans précision se lit hors taxes, et la réponse dit qu'elle le suppose.
+
+- **Taux.** Coût 80 EUR HT, prix 120 EUR HT : marge 40 EUR, taux de marque 40 / 120 = 33,33 %, taux
+  de marge 40 / 80 = 50 %, coefficient 1,5.
+- **Seuil et point mort.** Charges fixes 60 000 EUR, taux de marque 30 %, tout le coût des ventes
+  variable : seuil 60 000 / 0,30 = 200 000 EUR HT (3,33 fois les charges fixes). Pour 320 000 EUR
+  prévus sur 225 jours ouvrés : point mort 200 000 / 320 000 x 225 = 140,6 jours ouvrés, franchi
+  pendant le 141e.
+- **Remise et plancher.** Coût 41 EUR, prix 72 EUR (marge 31 EUR). Remise de 10 % : prix 64,80 EUR,
+  marge 23,80 EUR, soit **-23,2 %** de marge pour -10 % de prix ; il faut vendre 31 / 23,80 - 1 =
+  30,25 % d'unités en plus pour garder la même marge totale (100 ventes deviennent 131, arrondi à
+  l'unité supérieure). Plancher de 30 % de marque : 41 / 0,70 = 58,571... soit **58,58 EUR** (à
+  58,57 EUR le taux de marque serait 29,998 %) ; remise maximale 1 - 58,5714 / 72 = 18,65 %.
+- **Remise sans coût connu.** Prix 1 250 EUR, remise de 8 % : 1 150 EUR, 100 EUR de marge en moins
+  par vente. Elle garde un plancher de 30 % de marque seulement si le coût ne dépasse pas 1 150 x
+  0,70 = 805 EUR : c'est la règle de décision à donner, avec la question du coût.
+
 ## Méthodes proposées (jamais imposées)
 
-1. **Tarification par la valeur perçue** (Hermann Simon, *Confessions of the Pricing Man*, 2015) —
+1. **Tarification par la valeur perçue** (Hermann Simon, *Confessions of the Pricing Man*, 2015) :
    partir de ce que le client est prêt à payer, pas du seul coût. Détails :
-   `methode-valeur-percue`.
+   [Méthode : tarification par la valeur perçue](references/methode-valeur-percue.md).
 2. **Monétiser dès la conception de l'offre** (Madhavan Ramanujam et Georg Tacke, *Monetizing
-   Innovation*, 2016) — décider prix et contenu de l'offre ensemble, avant de la figer. Détails :
-   `methode-monetiser-linnovation`.
-3. **Coût de revient majoré (cost-plus)** — la pratique la plus répandue chez les TPE : rapide,
+   Innovation*, 2016) : décider prix et contenu de l'offre ensemble, avant de la figer. Détails :
+   [Méthode : monétiser dès la conception de l'offre](references/methode-monetiser-linnovation.md).
+3. **Coût de revient majoré (cost-plus)** : la pratique la plus répandue chez les TPE : rapide,
    défendable devant un client, mais qui ignore la disposition à payer. Détails :
-   `methode-cout-majore`.
+   [Méthode : coût de revient majoré (cost-plus)](references/methode-cout-majore.md).
 
 Simon et Ramanujam-Tacke rejettent tous deux le cost-plus comme point de départ unique, mais pour
 des raisons différentes : Simon insiste sur la segmentation par la disposition à payer une fois
 l'offre existante, Ramanujam et Tacke sur le moment où le prix se décide, avant que l'offre soit
 figée. Les trois méthodes se rejoignent sur un point : quel que soit le prix visé, il se vérifie
 toujours contre le coût réel et une marge plancher avant d'être proposé. La personne peut choisir
-l'une, les combiner, ou s'en tenir au coût majoré et vérifier seulement le plancher — c'est un choix
+l'une, les combiner, ou s'en tenir au coût majoré et vérifier seulement le plancher. C'est un choix
 d'affaires, jamais imposé par cette fiche.
 
 ## Contrat de réponse (3 règles fixes)
@@ -84,20 +130,28 @@ d'affaires, jamais imposé par cette fiche.
 2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` de l'outil).
 
+Un fait connu que cette page ne date pas (un seuil, un taux, une échéance, une pratique) se
+donne quand même, marqué « à confirmer », plutôt que tu : ne rien inventer n'est pas se taire.
+
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes
 habitudes quand la personne veut agir, pas des obligations.
 
+Un calcul (marge, seuil, remise) se montre avec ses étapes ; il n'a pas de source à citer et la
+réponse ne commente pas l'absence de source. Quand un chiffre du dirigeant manque (coût, charges
+fixes), donner la formule, puis un exemple chiffré de la section « Exemples chiffrés » annoncé comme
+exemple, puis la question qui débloque.
+
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur gestion dédié.
+L'exécution exacte est servie par le connecteur, avec le service de calcul dédié à la gestion de l’entreprise.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
@@ -110,6 +164,14 @@ vendeur, un devis ou un tableau de bord annonce), `table_de_conversion` (vrai), 
 prix actuel. Un coefficient donné avec `taux_tva` sort avec ses deux lectures (prix HT ou TTC) :
 préciser toujours laquelle quand on annonce un coefficient. Le volume de compensation suppose le
 même coût unitaire et une demande qui peut suivre : le calcul le dit, il ne le garantit pas.
+`remise.volume_actuel` (nombre de ventes sur la période) rend le nombre exact de ventes à atteindre
+pour garder la même marge totale, arrondi à l'unité supérieure, et la marge totale si le volume ne
+bouge pas ; une remise demandée sur un coût et un prix connus se calcule même sans plancher. Le prix
+plancher sort arrondi au centime supérieur, la remise maximale au centième inférieur ; avec des
+charges fixes, le seuil de rentabilité au prix plancher sort aussi. Sans coût ni plancher, une
+remise demandée rend la règle de décision (coût maximal pour quelques planchers d'exemple). Sans
+charges fixes, un taux rend la formule du seuil et des exemples de charges, dits comme exemples.
+Les phrases de `en_clair.resultats` donnent d'abord la réponse : les reprendre telles quelles.
 
 Chaque bloc de `prix_marge_calculer` (`cible`, `rentabilite`, `point_mort`, `remise`, `annonces`) est
 indépendant : il n'est calculé que si ses données sont fournies. Un fait qui manque (coût,
@@ -135,11 +197,9 @@ Chaque appel répond sous la forme unique `resultat` / `regles` / `manquant` / `
 | Suivre une méthode (« aide-moi à fixer le prix de ma nouvelle offre ») | Proposer une des trois méthodes selon l'offre (différenciée ou standard, nouvelle ou existante) ; la personne choisit le rythme | selon l'étape, puis `prix_marge_calculer` pour vérifier |
 | Explorer (« pourquoi mon coefficient x3 ne fait pas 300 % de marge ? ») | Conversation libre, avec les faits déjà connus de l'entreprise (offre, clientèle, panier moyen) pour ancrer l'exemple | outil seulement si un chiffre précis aide |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Le calcul exact, le taux de TVA
-sourcé et daté et les cas de référence du moteur ne sont pas garantis : le dire, et indiquer
-`garanti: non`.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 
 ## Documents
 
@@ -147,147 +207,29 @@ Cette fiche n'aide pas à composer un document juridique. Elle aide à justifier
 dans un devis ou une grille tarifaire : reprendre le détail du calcul (coût, marge, taux, seuil de
 rentabilité si pertinent) comme argumentaire, jamais comme un prix imposé au client à sa place.
 
-### Annexe : glossaire
+## Annexes
 
-# Glossaire
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-- **Marge (marge unitaire)** : prix de vente HT moins coût unitaire HT. Un montant en euros, pas un pourcentage.
-- **Taux de marge** : marge divisée par le **coût** (marge / coût x 100). Répond à « combien je gagne par rapport à ce que ça me coûte ? ».
-- **Taux de marque** : marge divisée par le **prix de vente** (marge / prix de vente x 100). Répond à « quelle part du prix payé par le client est ma marge ? ». Toujours inférieur au taux de marge sur le même prix (sauf coût nul) : les deux se confondent facilement, ils ne mesurent pas la même chose.
-- **Coefficient multiplicateur** : prix de vente HT divisé par le coût unitaire HT (ex. coefficient 3 = prix de vente au triple du coût). Un coefficient x3 correspond à un taux de marque de 66,67 % et un taux de marge de 200 %, jamais à « 300 % de marge ».
-- **Charges fixes** : charges qui ne varient pas avec le volume vendu sur la période (loyer, salaires fixes, assurances, abonnements).
-- **Charges (coûts) variables** : charges qui varient avec le volume vendu (matière, sous-traitance, commissions).
-- **Seuil de rentabilité** : chiffre d'affaires HT à partir duquel l'activité couvre ses charges fixes et ses charges variables, sans faire ni perte ni bénéfice. Formule : charges fixes / taux de marge sur coûts variables.
-- **Taux de marge sur coûts variables** : (chiffre d'affaires - coûts variables) / chiffre d'affaires. Dans un modèle à un seul coût variable par unité vendue, c'est le même nombre que le taux de marque de cette unité.
-- **Point mort** : date (ou nombre de jours d'activité) à laquelle le chiffre d'affaires cumulé atteint le seuil de rentabilité.
-- **Marge plancher** : taux de marge (ou de marque) minimal en dessous duquel une remise ne doit pas faire descendre le prix.
-- **Tarification par la valeur perçue** : fixer le prix d'après ce que le client est prêt à payer, pas d'après le seul coût de revient (Hermann Simon).
-- **Coût de revient majoré (cost-plus)** : fixer le prix en ajoutant une marge cible au coût de revient, sans regarder la disposition à payer du client.
-
-### Annexe : methode-cout-majore
-
-# Méthode : coût de revient majoré (cost-plus)
-
-La méthode la plus répandue chez les TPE et artisans français : additionner le coût de revient
-(achat, matière, temps passé valorisé) et une marge cible, exprimée en taux de marge, en taux de
-marque ou en coefficient. C'est une pratique de gestion courante, pas la méthode d'un auteur en
-particulier — elle sert ici de point de comparaison assumé face aux deux méthodes ci-dessus.
-
-## Principe
-
-1. Calculer le coût de revient unitaire complet (achat ou matière, main-d'œuvre, quote-part de
-   charges fixes si elle est incluse dans le coût de revient retenu).
-2. Choisir une cible : taux de marge, taux de marque ou coefficient (`prix_marge_calculer` calcule
-   le prix de vente HT et TTC depuis n'importe laquelle des trois, sans jamais confondre taux de
-   marge et taux de marque).
-3. Vérifier avec le seuil de rentabilité que le volume prévisible couvre les charges fixes à ce
-   prix.
-
-## Avantage et limite
-
-Rapide, défendable devant un client qui demande à voir les coûts, adapté à une offre standard ou
-à une prestation facturée au temps passé. Limite assumée par Simon et par Ramanujam et Tacke : la
-méthode ignore ce que le client est prêt à payer. Sur une offre différenciée ou un nouveau
-produit, elle peut laisser de la marge sur la table (le client aurait payé plus) ou, à l'inverse,
-fixer un prix hors marché si le coût est mal maîtrisé.
-
-## Ce qui les rapproche
-
-Les trois méthodes se retrouvent sur un point : quel que soit le prix visé, il doit être vérifié
-contre le coût réel et une marge plancher avant d'être proposé — c'est ce que fait
-`prix_marge_calculer` dans tous les cas, indépendamment de la méthode choisie pour viser le prix.
-
-### Annexe : methode-monetiser-linnovation
-
-# Méthode : monétiser dès la conception de l'offre
-
-Approche décrite par **Madhavan Ramanujam** et **Georg Tacke** (cabinet Simon-Kucher & Partners)
-dans *Monetizing Innovation: How Smart Companies Design the Product Around the Price* (2016).
-Paraphrasée ici.
-
-## Principe
-
-Le prix et le choix de ce qu'on inclut dans l'offre se décident **ensemble**, avant de finaliser
-l'offre — pas après coup, une fois le produit ou la prestation déjà figés. Ramanujam et Tacke
-appellent « surengineering » l'erreur qui consiste à ajouter des options ou des garanties que le
-client ne valorise pas (donc ne paie pas plus cher), et « sous-tarification » celle de ne pas
-faire payer ce qu'il valorise vraiment. Comme Simon, ils rejettent le prix fixé au seul coût de
-revient majoré, mais avec un accent différent : eux insistent sur **le moment** où le prix doit
-être pensé (dès la conception de l'offre), Simon insiste surtout sur **la segmentation** par la
-disposition à payer une fois l'offre existante.
-
-## Étapes (paraphrasées, adaptées à une TPE)
-
-1. **Tester le prix avant de finaliser l'offre** : présenter 2-3 versions (options, garanties,
-   délais différents) à quelques clients ou prospects et observer ce qu'ils sont prêts à payer
-   pour chaque version, plutôt que de composer l'offre puis de chercher un prix après coup.
-2. **Retirer ce qui n'est pas payé** : une option très coûteuse à produire mais peu valorisée par
-   le client alourdit le coût sans faire monter le prix acceptable — l'enlever ou la facturer à
-   part.
-3. **Vérifier la rentabilité de chaque version** avec `prix_marge_calculer` (coût, cible, seuil de
-   rentabilité) avant de la proposer : une version qui plaît mais ne couvre pas le coût n'est pas
-   une offre, c'est une perte programmée.
-
-## Divergence avec la tarification par la valeur perçue
-
-Simon et Ramanujam partagent le même rejet du coût de revient majoré comme point de départ
-unique. Ils divergent sur l'angle pratique : Simon part d'une offre déjà là et segmente les
-clients selon leur disposition à payer ; Ramanujam et Tacke partent de l'offre elle-même et la
-façonnent avec le prix, avant qu'elle n'existe. Pour une TPE qui vend déjà une offre stable,
-l'angle de Simon (`methode-valeur-percue`) est souvent le plus direct à appliquer ; pour une
-nouvelle offre ou un nouveau produit, celui de Ramanujam et Tacke.
-
-### Annexe : methode-valeur-percue
-
-# Méthode : tarification par la valeur perçue
-
-Approche décrite par **Hermann Simon**, économiste et cofondateur du cabinet Simon-Kucher &
-Partners, dans *Confessions of the Pricing Man* (2015) et *Price Management* (avec Martin Fassnacht,
-2019). Paraphrasée ici ; le détail argumenté est dans ses livres, pas recopié.
-
-## Principe
-
-Le prix se fixe d'après ce que le client est prêt à payer pour la valeur qu'il perçoit, pas
-d'après le seul coût de revient. Simon appelle « myopie du coût » (« cost myopia ») l'habitude de
-partir du coût et d'ajouter une marge : elle ignore que deux clients peuvent avoir une disposition
-à payer très différente pour la même offre, et qu'un prix fixé sur le coût laisse souvent de la
-valeur sur la table (le client aurait payé plus) ou, à l'inverse, écarte des clients pour qui le
-prix dépasse la valeur perçue.
-
-## Étapes (paraphrasées)
-
-1. **Identifier la valeur perçue par segment de clients** : ce que résout l'offre pour ce client
-   précis (gain de temps, économie, statut, tranquillité), pas seulement ses caractéristiques
-   techniques.
-2. **Mesurer la disposition à payer** avant de fixer le prix, par l'échange direct avec des clients
-   ou des devis tests, plutôt que de la déduire du coût.
-3. **Segmenter** : des clients différents peuvent payer des prix différents pour une valeur perçue
-   différente (offres, options, versions).
-4. **Vérifier avec `prix_marge_calculer`** que le prix envisagé couvre au moins le coût et la marge
-   plancher : la valeur perçue fixe un plafond défendable, l'outil vérifie le plancher.
-
-## Limite assumée
-
-Fonctionne bien quand l'offre est différenciée et le client identifiable (mesurer sa valeur perçue
-est possible). Pour une offre standard, peu différenciée, face à une concurrence sur catalogue,
-la disposition à payer converge vers le prix du marché : la méthode du coût de revient majoré
-(`methode-cout-majore`) reste alors un point de départ plus rapide, complété par un contrôle de
-marge plancher.
+- [Glossaire](references/glossaire.md)
+- [Méthode : coût de revient majoré (cost-plus)](references/methode-cout-majore.md)
+- [Méthode : monétiser dès la conception de l'offre](references/methode-monetiser-linnovation.md)
+- [Méthode : tarification par la valeur perçue](references/methode-valeur-percue.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Calculer un prix, une marge ou une remise maximale** (outil `orizon_prix_marge_calculer`) : Calcule la marge, le taux de marge, le taux de marque et le prix de vente (HT et TTC), le seuil de rentabilité et la remise maximale avant de passer sous une marge plancher.
+- **Calculer un prix, une marge ou une remise maximale** (outil `originskill_prix_marge_calculer`) : Calcule la marge, le taux de marge, le taux de marque et le prix de vente (HT et TTC), le seuil de rentabilité et la remise maximale avant de passer sous une marge plancher.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

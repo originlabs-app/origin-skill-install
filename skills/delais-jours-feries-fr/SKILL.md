@@ -1,9 +1,10 @@
 ---
 name: delais-jours-feries-fr
 description: "Calculer une date limite et connaître les jours fériés. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Calculer la fin d'un délai : rétractation d'une rupture conventionnelle, convocation à un entretien préalable, délai de contestation, délai d'appel, préavis, délai contractuel ; Connaître les jours fériés d'une année pour une zone (planning, paie, congés, échéancier) ; Savoir si une échéance qui tombe un samedi, un dimanche ou un jour férié est reportée."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 07/10/2026 et le 10/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 19/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Calculer une date limite et connaître les jours fériés
 
@@ -89,8 +90,9 @@ exceptions, avant de connaître la zone ou la nature.
 | Jours fériés légaux | Onze jours (liste ci-dessus) | Sans objet | C. trav. L3133-1, relevé le 07/10/2026 |
 
 Ces durées sont établies : les donner telles quelles, sans les mettre en doute. Ce qui reste à
-confirmer est dit à part : les fériés d'outre-mer, dont le texte n'a pas été relu en ligne à ce
-jour, et la convention ou l'accord qui peut allonger un délai.
+confirmer est dit à part : la convention ou l'accord qui peut allonger un délai. Les fériés
+d'outre-mer ont été relus le 19/11/2026 sur le calendrier officiel des jours fériés (années 2026
+et 2027).
 
 **Rupture conventionnelle : ce qui suit la date** (Service-Public F19030, vérifiée le 26/06/2026,
 lue le 10/10/2026). La partie qui se rétracte informe l'autre par lettre recommandée avec accusé de
@@ -145,10 +147,10 @@ jamais le 3.
 ## Méthodes proposées (jamais imposées)
 
 1. **Décompte pas à pas** : point de départ, façon de compter, jours écartés un par un, dernier jour,
-   puis report éventuel. Détails : `methode-decompte-delai`.
+   puis report éventuel. Détails : [Méthode : décompter un délai pas à pas](references/methode-decompte-delai.md).
 2. **Échéancier d'une procédure** : enchaîner les délais d'une procédure (convocation, entretien,
    lettre, rétractation, homologation) en repartant chaque fois de la date obtenue. Détails :
-   `methode-echeancier-procedure`.
+   [Méthode : échéancier d'une procédure](references/methode-echeancier-procedure.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
 
@@ -171,9 +173,9 @@ Pour ce type de question :
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
@@ -183,10 +185,10 @@ L'exécution exacte est servie par le connecteur.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `orizon_calendrier_delais` | Jours fériés d'une année par zone ; date exacte d'un délai en jours calendaires, ouvrables ou ouvrés depuis une date de départ qui ne compte pas ; dernier jour du délai et date après report selon la nature | Toute question de date limite ou de jour férié |
-| `orizon_delais_rh_calculer` | Dates d'une procédure de droit du travail côté employeur : essai, rupture conventionnelle, entretien et lettre de licenciement, préavis, contestation, CDD, embauche | Le délai relève d'une de ces procédures et la personne veut l'enchaînement complet |
+| `originskill_calendrier_delais` | Jours fériés d'une année par zone ; date exacte d'un délai en jours calendaires, ouvrables ou ouvrés depuis une date de départ qui ne compte pas ; dernier jour du délai et date après report selon la nature | Toute question de date limite ou de jour férié |
+| `originskill_delais_rh_calculer` | Dates d'une procédure de droit du travail côté employeur : essai, rupture conventionnelle, entretien et lettre de licenciement, préavis, contestation, CDD, embauche | Le délai relève d'une de ces procédures et la personne veut l'enchaînement complet |
 
-Entrées de `orizon_calendrier_delais` (seul `type` est obligatoire ; dates au format AAAA-MM-JJ) :
+Entrées de `originskill_calendrier_delais` (seul `type` est obligatoire ; dates au format AAAA-MM-JJ) :
 
 - `type` : `jours_feries` (avec `annee`) ou `delai` (avec `date_depart` et `nombre_jours`).
 - `zone` : `metropole`, `alsace-moselle`, `guadeloupe`, `martinique`, `guyane`, `la-reunion`,
@@ -194,7 +196,7 @@ Entrées de `orizon_calendrier_delais` (seul `type` est obligatoire ; dates au f
 - `type_jours` : `calendaires`, `ouvrables` ou `ouvres`. Sans type, les trois décomptes.
 - `nature_delai` : `procedure`, `rupture_cdi` ou `autre`. Sans nature, la date avec et sans report.
 
-Entrées de `orizon_delais_rh_calculer` : `calcul` (`essai`, `rupture_conventionnelle`,
+Entrées de `originskill_delais_rh_calculer` : `calcul` (`essai`, `rupture_conventionnelle`,
 `licenciement`, `cdd`, `embauche`), les dates de la procédure choisie, et `zone` facultative :
 sans zone, la date métropole est rendue et une prudence dit quelle zone la changerait.
 
@@ -206,15 +208,14 @@ forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« jusqu'à quand pour se rétracter ? ») | Répondre par la date, avec son décompte et sa source | `orizon_calendrier_delais` |
-| Objectif précis (« calcule toutes les dates de mon licenciement ») | Enchaîner les délais de la procédure, zone comprise | `orizon_delais_rh_calculer`, puis `orizon_calendrier_delais` |
+| Question simple (« jusqu'à quand pour se rétracter ? ») | Répondre par la date, avec son décompte et sa source | `originskill_calendrier_delais` |
+| Objectif précis (« calcule toutes les dates de mon licenciement ») | Enchaîner les délais de la procédure, zone comprise | `originskill_delais_rh_calculer`, puis `originskill_calendrier_delais` |
 | Suivre une méthode (« guide-moi jour par jour ») | Proposer une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi le report ne joue pas ici ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Les règles datées, les calculs exacts
-et les cas de référence des moteurs ne sont pas garantis : le dire.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 
 ## Exemple concret
 
@@ -224,109 +225,30 @@ jeudi 14 mai 2026, jour de l'Ascension. Le délai de la rupture du CDI est repor
 ouvrable suivant : la rétractation reste possible jusqu'au **vendredi 15 mai 2026**. La date est la
 même dans toutes les zones.
 
-### Annexe : glossaire
+## Annexes
 
-# Glossaire
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-- **Jour calendaire** : tout jour du calendrier, week-ends et fériés compris.
-- **Jour ouvrable** : du lundi au samedi, jours fériés exclus (règle du calendrier des jours fériés d'OriginSkill).
-- **Jour ouvré** : du lundi au vendredi, jours fériés exclus (règle du calendrier des jours fériés d'OriginSkill).
-- **Jour férié légal** : l'un des onze jours listés à l'article L3133-1 du code du travail
-  (relevé du 27/09/2026).
-- **Jour chômé** : jour où l'on ne travaille pas ; un jour férié n'est pas forcément chômé
-  (texte non relu en ligne à ce jour).
-- **Jour de départ** : jour de l'acte qui fait courir le délai ; il ne compte pas.
-- **Délai franc** : délai dont ni le jour de départ ni le jour d'arrivée ne comptent (pratique
-  constante, texte non relu en ligne à ce jour).
-- **Report (prorogation)** : passage de l'échéance au premier jour ouvrable suivant quand elle
-  tombe un samedi, un dimanche ou un jour férié ; il joue pour un délai de procédure (article 642
-  du code de procédure civile) et un délai de rupture du CDI (R1231-1), pas pour les autres.
-- **Zone** : métropole, Alsace-Moselle, ou un territoire d'outre-mer (Guadeloupe, Martinique,
-  Guyane, La Réunion, Mayotte) ; elle fixe la liste des jours fériés.
-- **Pont** : jour ouvré entre un férié et un week-end, souvent accordé par l'entreprise ; ce n'est
-  pas un jour férié légal.
-- **Journée de solidarité** : journée que l'entreprise retient et fait travailler ; le lundi de
-  Pentecôte est souvent choisi, il reste un jour férié légal et reste retiré du décompte.
-
-### Annexe : liens-ressources
-
-# Liens officiels
-
-Adresses reprises des règles du dépôt, avec la date de relevé qui y figure. Une source « non relue
-en ligne à ce jour » n'a pas été ouverte : la confirmer avant d'agir si l'enjeu est important.
-
-| Sujet | Adresse | État |
-| --- | --- | --- |
-| Jours fériés légaux, article L3133-1 du code du travail | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020901 | relevé du 27/09/2026 |
-| Alsace-Moselle, article L3134-13 (Vendredi saint, 26 décembre) | https://code.travail.gouv.fr/code-du-travail/l3134-13 | texte non relu en ligne à ce jour |
-| Jours fériés d'outre-mer (calendrier des jours fériés) | https://calendrier.api.gouv.fr/jours-feries/ | texte non relu en ligne à ce jour |
-| Délai de la rupture du CDI qui expire un samedi, un dimanche ou un jour férié, R1231-1 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537730 | relevé du 27/09/2026 |
-| Computation et report des délais de procédure, articles 641 et 642 du code de procédure civile | https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070716 | texte non relu en ligne à ce jour |
-| Entretien préalable, article L1232-2 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901000 | relevé du 27/09/2026 |
-
-### Annexe : methode-decompte-delai
-
-# Méthode : décompter un délai pas à pas
-
-Une façon de procéder, pas une obligation. La personne peut sauter une étape.
-
-1. **Fixer le point de départ.** L'acte qui fait courir le délai : remise en main propre,
-   première présentation de la lettre, signature, notification. Ce jour ne compte pas.
-2. **Fixer la durée et la façon de compter.** Durée : celle du texte applicable, jamais devinée.
-   Façon de compter : calendaires, ouvrables (lundi à samedi) ou ouvrés (lundi à vendredi).
-3. **Fixer la zone.** Métropole, Alsace-Moselle, outre-mer. Zone inconnue : faire le décompte pour
-   la métropole et l'Alsace-Moselle, et pour toute zone où la date diffère.
-4. **Écarter les jours qui ne comptent pas**, un par un : les dimanches (et les samedis en jours
-   ouvrés), les jours fériés de la zone. Écrire chaque jour écarté et pourquoi.
-5. **Lire le dernier jour du délai.**
-6. **Appliquer le report selon la nature.** Délai de procédure ou de rupture du CDI : si le dernier
-   jour est un samedi, un dimanche ou un férié, la date passe au premier jour ouvrable suivant.
-   Autre délai : aucun report automatique.
-7. **Dire ce qui reste à confirmer** : zone, nature, durée, accord ou convention plus favorable.
-
-Exemple : cinq jours ouvrables à partir du lundi 4 mai 2026, en métropole. Le 4 mai ne compte pas.
-Comptent le mardi 5, le mercredi 6, le jeudi 7, le samedi 9 et le lundi 11 mai. Ne comptent pas :
-le vendredi 8 mai (jour férié, Victoire de 1945) et le dimanche 10. Le délai finit le **lundi 11 mai
-2026**. En jours ouvrés, le même délai finit le mardi 12 mai 2026.
-
-### Annexe : methode-echeancier-procedure
-
-# Méthode : échéancier d'une procédure
-
-Une façon de procéder, pas une obligation.
-
-1. **Lister les étapes** de la procédure et, pour chacune, le délai qui la sépare de la suivante
-   (durées lues dans le texte applicable, jamais devinées).
-2. **Partir de la date réelle** de la première étape (remise de la lettre, signature).
-3. **Calculer l'étape suivante à partir de la date obtenue**, en tenant compte de la zone et de la
-   nature de chaque délai : les reports ne sont pas les mêmes d'une étape à l'autre.
-4. **Ne pas attendre le dernier jour** pour les délais sans report automatique.
-5. **Écrire l'échéancier en clair** : étape, date, jour de la semaine, jours écartés.
-6. **Le refaire si une date bouge** : le retard d'une étape décale toutes les suivantes.
-
-Pour les procédures de droit du travail côté employeur (essai, rupture conventionnelle,
-licenciement, CDD), l'enchaînement complet se calcule d'un coup avec `orizon_delais_rh_calculer`,
-zone comprise.
-
-Exemple : rétractation d'une rupture conventionnelle signée le 29 avril 2026. Quinze jours
-calendaires : dernier jour le jeudi 14 mai (Ascension), report au vendredi 15 mai. L'étape suivante
-se calcule à partir de cette date reportée, pas du 14 mai.
+- [Glossaire](references/glossaire.md)
+- [Liens officiels](references/liens-ressources.md)
+- [Méthode : décompter un délai pas à pas](references/methode-decompte-delai.md)
+- [Méthode : échéancier d'une procédure](references/methode-echeancier-procedure.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Calculer les délais d'une procédure de ressources humaines** (outil `orizon_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
-- **Connaître les jours fériés et la date exacte d'un délai** (outil `orizon_calendrier_delais`) : Donne les jours fériés légaux d'une année selon la zone (métropole, Alsace-Moselle, outre-mer) et la date exacte où un délai en jours se termine.
+- **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
+- **Connaître les jours fériés et la date exacte d'un délai** (outil `originskill_calendrier_delais`) : Donne les jours fériés légaux d'une année selon la zone (métropole, Alsace-Moselle, outre-mer) et la date exacte où un délai en jours se termine.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

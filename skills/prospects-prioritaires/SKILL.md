@@ -1,6 +1,7 @@
 ---
 name: prospects-prioritaires
-description: "Savoir quels prospects contacter en premier. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : L'offre existe, mais la liste de prospects est « tout le monde », ou rangée par taille, par récence, ou parce qu'« on les connaît » ; On veut savoir quels types d'organisations viser, et qui joindre à l'intérieur ; On se demande quels signaux d'achat surveiller et comment les vérifier."
+description: "Savoir quels prospects contacter en premier. Méthode professionnelle, avec ses pièges et ses questions à poser. À utiliser quand : L'offre existe, mais la liste de prospects est « tout le monde », ou rangée par taille, par récence, ou parce qu'« on les connaît » ; On veut savoir quels types d'organisations viser, et qui joindre à l'intérieur ; On se demande quels signaux d'achat surveiller et comment les vérifier."
+license: CC-BY-4.0
 ---
 
 > **Version gratuite : règles datées entre le 09/08/2026 et le 10/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
@@ -20,7 +21,7 @@ Quand **ne pas** l'utiliser :
 
 - l'offre elle-même est floue, ou l'on se demande à qui elle s'adresse et dans quelle
   situation on l'achète : commencer par la fiche « Clarifier mon offre » ;
-- écrire les messages ou organiser les relances : fiche « Séquence multicanale » ;
+- écrire les messages ou organiser les relances : fiche « Lancer une prospection en séquence » ;
 - préparer un premier rendez-vous déjà obtenu : fiche « Préparer un premier rendez-vous avec un prospect » ;
 - savoir si l'on a le droit d'écrire ou d'appeler quelqu'un : fiche « Ai-je le droit de contacter ce prospect ? » ;
 - trouver une personne nommée, une coordonnée, acheter un fichier, remplir un logiciel de
@@ -28,354 +29,268 @@ Quand **ne pas** l'utiliser :
 
 ## Connaissances du métier
 
-**Trois choses à ne pas mélanger.** Les critères d'**organisation** (activité, taille,
-zone, contraintes, urgence), les **types de rôles** à convaincre (qui paie, qui utilise,
-qui fait bouger le groupe) et les **événements** qui rendent le moment favorable. Un
-intitulé de poste comme « DAF » ou « directeur commercial » n'est aucun des trois à lui seul.
+Trois choses à ne pas mélanger : les critères d'**organisation** (activité, taille, zone,
+urgence), les **rôles** à convaincre (qui paie, qui utilise, qui fait bouger le groupe) et
+les **événements** qui rendent le moment favorable. Un filtre sélectionne une population, il
+ne dit pas qui appeler en premier ; un signal ne compte que daté et sourcé.
 
-**Deux questions voisines.** « À qui s'adresse mon offre ? » décrit une situation : qui
-bute sur quel problème, et quand (fiche « Clarifier mon offre »). « Quels comptes viser en
-premier ? », ici, part de ce public pour le traduire en critères vérifiables. Les deux ne
-se contredisent pas : un code d'activité ou une zone **filtre** une population, il ne dit
-pas pourquoi quelqu'un achète.
+### Réponse complète d'abord
 
-**D'où vient le profil.** S'il existe déjà des clients qui restent et se développent, on
-peut partir de ce qu'ils ont en commun. Sinon, le profil est une hypothèse, bornée dans le
-temps, à retester à une date fixée. Les deux se disent, aucun ne s'invente.
+Sur une question ouverte, courte ou vague, **donner d'abord la réponse complète qu'un bon
+praticien du métier nommé donnerait**, à sa longueur normale, avec des outils prêts à
+l'emploi (trame, tableau, phrase d'appel, premier pas daté). Puis **ajouter** ce que cette
+fiche apporte : le fait décisif manquant, le calcul sur les chiffres de la personne, le test.
+Ne jamais remplacer l'un par l'autre, ne jamais raccourcir pour « faire méthode ».
 
-**Un critère utile se vérifie deux fois de la même façon.** « PME » ou « digitalisée » ne
-se vérifie pas ; un code d'activité, une zone, un événement publié, oui. Une exclusion
-sort le compte de la liste : elle ne le classe pas plus bas.
+Les fondamentaux, à dire sans les noyer :
 
-**Un signal d'achat ne compte que s'il est daté.** Une source publique, une date de
-publication, une fenêtre encore ouverte. Sans cela, c'est une hypothèse : elle peut rester
-notée, elle ne justifie pas de faire monter un compte. En France, les annonces légales
-publiées (changement de dirigeant, augmentation de capital, cession, dépôt des comptes) et
-les avis de marchés publics sont des faits datés. Une procédure collective publiée est
-aussi un fait daté, mais c'est d'abord un **risque d'impayé** : souvent un motif
-d'exclusion, pas un signal d'achat. Les codes NAF et la base Sirene de l'INSEE
-**filtrent** une population, ils ne disent pas qui appeler en premier ; et un filtre
-secteur doit dire quelle révision NAF il utilise (INSEE, page du 30/07/2025 relue le 04/10/2026 ; décret n° 2025-736 du 31/07/2025, art. 2 : entrée en vigueur le 01/01/2027 ; NAF rev.2
-jusqu'à fin 2026, NAF 2025 à partir de janvier 2027 ; le changement approche).
+- **Un échange réel passe devant un compte froid.** Contact pris au salon, demande de démo,
+  devis envoyé, ancien client : toujours en tête, avant tout critère de profil.
+- **L'adéquation départage, l'intention classe.** À intention égale, on prend le meilleur
+  profil ; un bon profil sans signe d'intérêt vaut un traitement léger (courrier, message).
+- **Trois lots, trois traitements.** A : appel ou visite. B : message personnalisé puis appel
+  si réponse. C : séquence automatique ou rien. On dit quel canal et quelle cadence de relance
+  (par exemple 3 touches espacées d'une à deux semaines) pour chaque lot.
+- **Un propriétaire par compte**, un seul fichier, un point de revue hebdomadaire.
+- **On note la raison de chaque issue** (gagné, perdu, pas maintenant) : c'est la matière
+  du critère suivant.
+- **Aucune règle sans échéance de révision.**
 
-**Une note n'est pas un jugement.** Un total de points, ou une note « d'intention d'achat »
-achetée à un fournisseur de données (tirée de comportements observés), reprend les
-hypothèses de son concepteur. Sans historique d'affaires gagnées et perdues pour
-fonder ce chiffre, c'est de l'intuition chiffrée.
+#### Situations types : ce qu'une réponse complète couvre
 
-**Chercher les coordonnées, c'est une autre étape.** Si la personne veut les trouver
-elle-même : registres officiels d'abord, puis pages de l'entreprise, puis communiqués
-datés, et les profils professionnels en dernier, consultés à la main. Une adresse devinée
-(prénom.nom@domaine) reste une hypothèse ; un standard n'est pas une ligne directe.
-Détail : [la méthode de recherche](recherche-coordonnees).
+**1. Gros fichier à froid, peu de temps d'appel.** Couvrir : le décompte (comptes divisés par
+capacité hebdomadaire = semaines de travail, à dire franchement) ; retrait des exclusions
+(radiés, procédure collective publiée, concurrents, clients actuels) ; contacts déjà
+échangés d'abord ; lots A/B/C avec canal par lot ; une demi-journée pour trier plutôt que
+noter 800 lignes ; 2 ou 3 critères vérifiables propres au métier ; cadence de relance ;
+créneaux d'appel fixes ; point au bout d'un premier lot pour réviser les critères. Outil :
+tableau de tri à 3 colonnes (exclusion, signal daté, lot), phrase d'accroche qui cite
+l'échange passé ou le signal.
+
+**2. Flux entrant (demandes de démo, guides, webinaires, formulaires).** Couvrir : ordre par
+intention déclarée (demande de contact ou de démo, puis présent au webinaire, puis
+téléchargement) et non par ordre d'arrivée ; délai de rappel par catégorie, le plus court
+pour les demandes explicites ; lire le message d'un formulaire avant de classer ; ce qui
+fait basculer un contact froid vers l'appel (retour sur la page tarifs, réponse à un
+message, seconde demande) ; séquence pour le reste ; départager par adéquation (taille,
+outil actuel) ; 2 ou 3 questions à ajouter au formulaire ; noter la raison de la demande en
+fin d'appel ; mesure par source. Ne jamais retarder volontairement une demande chaude pour
+faire un groupe témoin.
+
+**3. Affaires ou devis en attente.** Couvrir : classer par engagement du client et
+échéance (visite, comparaison en cours, date de décision connue), pas par montant ; une
+action et un jour par affaire ; une date limite réelle (capacité, validité du devis) comme
+levier, jamais une pression inventée ; question fermée de clôture pour les silences ;
+affaires liées à une date de décision (assemblée, budget, réouverture) : rappel calé sur
+cette date ; ce que l'on ignore (capacité, délais) dit tel quel ; suivi de ce qui bloque
+d'une affaire à l'autre.
+
+**4. « Intention d'achat » sans outil payant.** Couvrir : définition (un besoin probable
+maintenant ou bientôt, déduit de faits observables, jamais une certitude) ; signaux
+propres au métier du client (embauche, départ d'un responsable, croissance de l'effectif,
+réorganisation, ouverture, appel d'offres, avis publics) ; où les trouver gratuitement
+(annonces légales, registre officiel, alertes sur les noms, presse locale, réseaux
+professionnels, ses propres clients passés) ; un signal daté et sourcé ; une accroche qui
+cite le signal ; demander aux clients passés ce qui a déclenché leur appel ; mesurer quels
+signaux mènent à une conversation.
+
+**5. Règles communes à une équipe commerciale.** Couvrir : base unique avec un référent par
+compte ; règle de non-appel hors de son portefeuille ; attribution (zone, secteur ou
+volume, jamais au tirage) ; grille A/B/C à 4 critères au plus, tirés du métier ; comptes
+clés avec un responsable et une fréquence minimale ; point hebdomadaire de redistribution ;
+conflits d'attribution et rémunération variable (qui touche quoi quand deux personnes ont
+touché le compte) ; revue trimestrielle ; mise en place sur quelques semaines avec les
+commerciaux.
+
+**6. Délai court ou saison.** Couvrir : ce qui est perdu (grands comptes à budget voté)
+et ce qui reste possible (petits décideurs, annulations, formats rapides) ; anciens clients
+d'abord ; partenaires qui reçoivent des demandes de dernière minute ; offre calibrée au
+délai et à la capacité restante ; report vers la période suivante comme second lot ; un
+rappel daté pour l'an prochain.
 
 ## Pièges fréquents
 
-- **Ranger par taille** parce que c'est lisible → demander quel événement ou quel besoin
-  justifie le haut de liste.
-- **Prendre un titre de poste pour un profil** → nommer d'abord le type d'organisation.
-- **Traiter une note d'intention achetée comme un fait** → elle peut ordonner, elle ne
-  qualifie pas, et elle vieillit vite.
-- **Copier une liste de 30 déclencheurs trouvée en ligne** → partir de ses propres affaires
-  gagnées, et garder peu de familles.
-- **Recopier BANT (budget, autorité, besoin, calendrier), MEDDIC (grille de lecture d'une
-  affaire en cours) ou un modèle de profil comme questionnaire**, ou demander de
-  choisir une école → partir des faits de la personne, puis montrer les lectures utiles.
-- **Oublier le droit de contacter parce que le signal est fort** → c'est une question
-  séparée, avec la fiche « Ai-je le droit de les contacter ? » ;
-- **Inventer des « meilleurs clients » ou des taux de conversion** absents de la
-  conversation → dire ce qui manque.
+- **Poser un chiffre que la personne n'a pas donné** (taux de conversion, poids de critères,
+  part du fichier à écarter, durée par compte) : donner la formule et dire quel chiffre
+  sortir de ses propres données ; au plus, montrer dans quel sens le résultat varie.
+- **Nommer des auteurs ou des dates de billets** dans la réponse : aucun nom, sauf si un
+  désaccord change la décision (voir plus bas). Les auteurs servent la fiche, pas la réponse.
+- **Plaquer toute la méthode** (registre, annonces légales, révision de nomenclature, test
+  contrôlé) sur une question simple : un flux entrant, une liste de cinq devis ou une équipe
+  n'ont besoin ni de signaux de registre ni de code d'activité.
+- **Mettre un échange réel derrière un critère de profil.**
+- **Ranger par taille** parce que c'est lisible : un gros montant sans échéance reste après un
+  petit montant avec une date.
+- **Prendre un titre de poste pour un profil** : nommer d'abord le type d'organisation.
+- **Traiter une note d'intention achetée comme un fait** : elle ordonne, elle ne qualifie pas.
+- **Demander un fait secondaire** (SIREN, nom d'outil) à la place du fait décisif.
+
+## Calculs et réalité avant la méthode
+
+1. **Contrôle de réalité.** Comptes à traiter divisés par la capacité réelle donnent le
+   nombre de semaines ; si c'est plus d'un trimestre, le tri n'est pas facultatif. Ne
+   jamais ouvrir par un résultat flatteur présenté comme attendu.
+2. **Une moyenne peut cacher deux segments.** Sur 100 contacts à 10 % de conclusion, 20
+   contacts chauds à 30 % et 80 froids à 5 % donnent la même moyenne : le taux global ne
+   dit pas où mettre le temps ; toujours séparer chauds et froids.
+3. **Petits lots : dire l'incertitude.** Taux observé de 20 % (intervalle de Wilson à 95 %) :
+   3 sur 15 = de 7 à 45 % ; 6 sur 30 = de 10 à 37 % ; 12 sur 60 = de 12 à 32 %. Zéro sur n :
+   le vrai taux est au plus 3/n à 95 % (zéro sur 15 : jusqu'à 20 %). Ne conclure ni sur
+   moins de 30 essais ni sur un écart plus petit que ces marges.
+
+## Fait décisif manquant
+
+Une seule question, à la fin, et rien de tranché avant : l'ordre se donne « à confirmer ».
+Le fait décisif est celui qui change l'ordre : qui sont les clients qui restent et ce
+qu'ils ont en commun, quelle échéance ou quelle capacité contraint, quel échange a déjà
+eu lieu. Si la personne a des clients, elle les décrit ; sinon le profil est une hypothèse
+bornée dans le temps. Un profil tiré des clients qui restent ne voit pas ceux qui n'ont
+jamais signé : le dire.
+
+## Test écrit d'avance
+
+Tout conseil se termine par un test : hypothèse (« mes lots A donnent plus de rendez-vous
+que mon rythme habituel »), geste observable (rendez-vous pris, devis demandé, paiement ;
+jamais « intéressé »), mesure (rendez-vous par appel, comparés à son propre historique),
+durée (le temps de passer le nombre d'essais de la table ci-dessus). Trois issues écrites
+avant de commencer : continuer si le lot dépasse nettement l'historique ; arrêter si, au
+nombre d'essais voulu, il ne le dépasse pas ; second tour qui ne change qu'une variable
+sinon. Comparer à l'historique ou à un lot tiré au sort quand le volume le permet, jamais
+en retardant des demandes déjà chaudes.
+
+## Chercher en ligne
+
+Au plus trois faits valent une recherche : le prix public d'une alternative nommée par la
+personne, une donnée officielle datée, la règle de démarchage ci-dessous. Les prendre à la
+source (site de l'éditeur, registre, administration), les dater, et ne jamais conclure sur un
+extrait de recherche ou une source secondaire. Une affirmation de calendrier ou de marché
+sans source se dit « hypothèse ».
+
+## Démarcher des professionnels (relu le 18/11/2026 sur cnil.fr)
+
+Entre professionnels, le message ou l'appel peut reposer sur l'intérêt légitime si l'objet
+est en rapport avec la profession de la personne contactée ; elle doit être informée (qui
+vous êtes, d'où vient son contact) et pouvoir s'opposer simplement et gratuitement, et
+l'opposition se respecte (liste d'exclusion). Pour un particulier, l'accord préalable est
+requis pour le courriel et le SMS. Source : cnil.fr, pages « la prospection commerciale par
+courrier électronique » et « par téléphone ». À reconfirmer avant d'agir ; cette fiche ne
+tranche pas un cas précis.
+
+## Désaccords qui changent la décision (sans nom dans la réponse)
+
+- **Profil tiré des clients qui restent, ou hypothèse tournée vers l'avant.** Avec des clients
+  fidèles : partir d'eux ; sans : hypothèse datée, à retester.
+- **Notes à points, ou pas de note.** Des points ne valent que fondés sur un historique
+  gagné/perdu ; sans historique, un ordre argumenté et testé vaut mieux.
+- **Intention achetée ou événement daté.** L'intention ordonne, elle ne qualifie pas ; un
+  événement daté et public justifie de monter un compte.
+
+Les auteurs et leurs publications se lisent dans la carte des divergences, pas dans la réponse.
 
 ## Méthodes proposées (jamais imposées)
 
-1. **Borner un profil** : l'offre servie, le marché, d'où vient le profil (clients existants
-   ou hypothèse), des critères vérifiables, des exclusions claires, puis les types de rôles.
-   Détails : [borner un profil](borner-un-profil).
-2. **Challenger une liste rangée à l'intuition** : dire ce que la liste suppose, ce qu'elle
-   ne prouve pas, poser une question, proposer un ordre argumenté « à confirmer ». Pour une
-   longue liste, un chemin possible : retirer les exclusions, garder les comptes qui passent
-   les critères vérifiables, faire monter ceux qui ont un signal daté, puis tester sur un
-   petit lot. Détails :
-   [challenger une liste](challenger-une-file-au-feeling). Pour
-   passer à l'essai : [préparer un test de ciblage](preparer-un-test-de-profil).
+1. **Borner un profil** : offre, marché, clients qui restent ou hypothèse, critères
+   vérifiables, exclusions, types de rôles (qui paie, qui utilise, qui fait bouger le groupe).
+2. **Challenger une liste rangée à l'intuition** : exclusions, critères vérifiables, signaux
+   datés, petit lot de test.
 
-La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
-
-### Des écoles qui ne disent pas la même chose
-
-Marketing et vente n'ont pas d'autorité unique. Montrer les désaccords, ne pas les lisser
-en « méthode moderne » ; attribuer chaque idée à son auteur, sur sa propre publication.
-
-- **D'où part le profil.** Lincoln Murphy (Sixteen Ventures, 2014) : une hypothèse tournée
-  vers l'avant, bornée dans le temps, en nommant aussi le client moins qu'idéal
-  ([fiche](lincoln-murphy-icp)). James Eudy (blog Predictable
-  Revenue Inc., 2024) : repartir des comptes déjà loyaux
-  ([fiche](james-eudy-icp)). Hugo Estrella (même blog, 29 janvier
-  2026, lu le 02/09/2026, pas encore inscrit dans les sources datées de la fiche) : trois
-  hypothèses à tester sur un cycle court ([fiche](predictable-revenue-icp-v0)).
-- **Ce qui fait un bon compte.** Kiran Shahid (HubSpot, 2025) sépare le profil d'organisation
-  et la personne à convaincre ([fiche](kiran-shahid-icp)). Bob Moesta
-  (Business of Software, date non affichée) répond que ces descripteurs ne sont que
-  corrélés : ce qui compte, c'est le moment où
-  l'acheteur bute sur son problème et bascule ([fiche](bob-moesta)).
-- **Points, paliers ou pas de notation.** Kyle Poyar (Growth Unhinged, 2024) rapporte un cas de
-  paliers vérifiés sur l'historique gagné/perdu et révisés tous les 6 à 12 mois
-  ([fiche](kyle-poyar-scoring)). Lindsay Kolowich Cox (HubSpot, 2025)
-  fonde les points sur les taux de conclusion ([fiche](hubspot-lead-scoring)).
-  Phil Vallender (Blend B2B, 2022) refuse les points fondés sur des comportements qui
-  corrèlent mal avec le besoin d'achat ([fiche](phil-vallender-anti-score)).
-- **Intention ou événement.** Brett Kahnke (Forrester, 2023) : l'intention ordonne, elle ne
-  qualifie pas, et elle décroît ([fiche](brett-kahnke-intent)). Jill
-  Konrath (2014) classe les événements déclencheurs en internes et externes
-  ([fiche](jill-konrath-triggers)). Craig Elias (2008) pèse les
-  déclencheurs à partir de ses propres affaires gagnées
-  ([fiche](craig-elias-triggers)).
-- **Qui joindre en premier.** MEDDIC (et sa variante MEDDICC) lit une affaire en cours
-  (soutien interne, décideur économique), ce n'est pas une notation de liste froide
-  ([fiche](meddic)). Mark Roberge (Stage 2 Capital, page non datée)
-  parle d'un indicateur de rétention binaire avant de grandir ; s'en servir
-  pour tester un critère est une analogie, pas sa méthode
-  ([fiche](mark-roberge-critere)).
-
-BANT, ANUM, Aaron Ross, Jason Lemkin, Gong et Outreach sont cités mais leurs publications
-n'ont pas encore été relues : les nommer, sans leur prêter de principe
-([carte complète des divergences](divergences)).
+La personne peut ignorer les méthodes, en changer ou sauter une étape.
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée**.
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée**, sinon « hypothèse » ou
+   « à confirmer ».
+2. **Ne jamais inventer** : ni chiffre, ni client, ni date ; dire ce qui manque.
 3. **Prévenir** quand une règle vient de changer.
 
-**Répondre d'abord** : donner tout de suite un ordre argumenté ou une trame de critères,
-hypothèses étiquetées « hypothèse » partout où un fait manque, jamais une liste de
-questions en préalable. Poser ensuite au plus 1 à 2 questions décisives qui changent la
-réponse. Si la mémoire OriginSkill est disponible (outil orizon_memoire), lire d'abord les
-faits commerciaux validés au lieu de les redemander.
+Si la mémoire OriginSkill est disponible (outil originskill_memoire), lire d'abord les faits
+commerciaux validés au lieu de les redemander. Le filtre par code d'activité ne se mentionne
+que si la liste vient d'un code d'activité ; il dit alors la révision de nomenclature utilisée
+(l'outil donne la date de bascule).
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-Un outil exact, servi par le connecteur, s'ajoute à la méthode gratuite ; il ne note ni
-n'ordonne rien (l'ordre reste « à confirmer »). Sans SIREN, la méthode seule répond.
+Des outils exacts, servis par le connecteur, s'ajoutent à la méthode gratuite. `prospects_trier`
+applique la méthode pas à pas et calcule ; les trois outils de registre lisent les faits d'un SIREN.
+Aucun ne note un compte : l'ordre reste une hypothèse à tester. Sans SIREN, `prospects_trier`
+sert quand même.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `entreprise_signaux` (nom servi : `orizon_entreprise_signaux`) | Enrichir 1 à 50 SIREN connus de faits datés et sourcés (activité, effectif, création, état, dirigeants publiés, aucune coordonnée) et de trois signaux : création récente, changement de dirigeant récent, cessation (risque d'impayé, jamais un signal d'achat) | La personne a une liste de SIREN à vérifier ou à dater |
-| `bodacc_annonces` (nom servi : `orizon_bodacc_annonces`) | Lire en direct les annonces BODACC d'un SIREN, datées et avec leur lien : procédures collectives (jugement tel que publié), ventes et cessions, modifications, radiations ; un signal de risque si une procédure collective n'est pas clôturée | La personne a un ou plusieurs SIREN dont il faut savoir s'ils sont en procédure collective, radiés ou en cession |
-| `entreprise_profil` (nom servi : `orizon_entreprise_profil`) | Lire à la source (registre Sirene, API Recherche d'entreprises) la fiche d'une entreprise dont on a le SIREN : raison sociale, forme juridique, activité (code NAF), tranche d'effectif, siège, date de création, état (active ou cessée) ; la sortie dit « Lu le JJ/MM/AAAA » et la source | La personne a un SIREN et veut savoir à quoi ressemble l'entreprise (activité, taille en tranche, âge, état) avant de la garder dans la liste |
+| `prospects_trier` (nom servi : `originskill_prospects_trier`) | Compter les comptes qui restent après les retraits (sans recoupement, et au plus si les retraits se recoupent) ; dire la révision NAF à l'extraction et au lancement (NAF rév. 2 jusqu'au 31/12/2026, NAF 2025 ensuite) et les jours de BODACC à relire ; ranger 1 à 50 comptes (exclus, hors profil, à vérifier, prioritaires par signal daté et sourcé le plus récent, à suivre ; la note ne fait que départager) ; un lot de test et un témoin ; la lecture de la note et du profil, auteurs qui divergent compris | Dès qu'il y a une liste, un décompte, une date d'extraction ou de lancement, des comptes décrits, une note de logiciel ; sans rien de cela, il rend le chemin en quatre étapes |
+| `entreprise_signaux` (nom servi : `originskill_entreprise_signaux`) | Enrichir 1 à 50 SIREN connus de faits datés et sourcés (activité, effectif, création, état, dirigeants publiés, aucune coordonnée) et de trois signaux : création récente, changement de dirigeant récent, cessation (risque d'impayé, jamais un signal d'achat) | La personne a une liste de SIREN à vérifier ou à dater |
+| `bodacc_annonces` (nom servi : `originskill_bodacc_annonces`) | Lire en direct les annonces BODACC d'un SIREN, datées et avec leur lien : procédures collectives (jugement tel que publié), ventes et cessions, modifications, radiations ; un signal de risque si une procédure collective n'est pas clôturée | La personne a un ou plusieurs SIREN dont il faut savoir s'ils sont en procédure collective, radiés ou en cession |
+| `entreprise_profil` (nom servi : `originskill_entreprise_profil`) | Lire à la source (registre Sirene, API Recherche d'entreprises) la fiche d'une entreprise dont on a le SIREN : raison sociale, forme juridique, activité (code NAF), tranche d'effectif, siège, date de création, état (active ou cessée) ; la sortie dit « Lu le JJ/MM/AAAA » et la source | La personne a un SIREN et veut savoir à quoi ressemble l'entreprise (activité, taille en tranche, âge, état) avant de la garder dans la liste |
 
-Méthode d'usage des deux outils de données du jour (fiche entreprise du prospect) :
+Usage de `prospects_trier` : décrire ce que la personne a donné (un syndic « en sauvegarde » va
+dans `exclusion`, un critère inconnu vaut `null`, un signal sans date se passe sans date) ; ne
+jamais inventer une date, une source ou un nombre. Une question sur la note d'un logiciel passe
+`note_logiciel` (`historique_gagne_perdu` à `null` si la personne ne le dit pas) : la réponse se
+donne alors par cas, sans supposer que la note n'est pas vérifiée. Un signal se dit public et daté
+(annonce, avis de marché, page datée) ; un appel entrant ou une conversation n'en est pas un.
+Pas de saison ni de calendrier d'achat affirmés sans source : les dire « hypothèse à tester ». Reprendre les phrases de `en_clair.resultats`
+telles quelles, puis donner la réponse complète du métier de la personne (section « Réponse complète d'abord »).
+
+Méthode d'usage des outils de données du jour (fiche entreprise du prospect) :
 
 - **Quand les appeler** : pour un SIREN précis, lire sa fiche (`entreprise_profil`) avant de la retenir ou de l'écarter, et la liste complète d'abord avec `entreprise_signaux`. Lire ses annonces légales (`bodacc_annonces`) avant d'en faire une cible prioritaire. Sans SIREN, ne pas en inventer un et ne pas appeler : répondre avec la méthode seule. Le SIREN n'est jamais la question finale ni une condition du classement : l'ordre se fonde d'abord sur l'offre et les critères du dirigeant, et la seule question posée reste celle qui change la réponse pour lui (son offre, sa cible, ses clients qui restent, le fait décisif du dossier). Si la personne demande elle-même de vérifier ou enrichir sa liste, ses SIREN se demandent ; sinon, la lecture du registre se propose au plus en une phrase, hors de la question finale.
 - **Quoi en faire** : citer `en_clair.resultats` tel quel, avec sa date de lecture (« lu le JJ/MM/AAAA ») et la source ; s'en servir pour adapter la question, l'angle ou la priorité, jamais pour conclure à la place de la personne.
 - **Quoi ne pas faire** : ne jamais déduire un effectif exact d'une tranche ; ne jamais dire « aucune annonce » ni « entreprise saine » quand la source est injoignable ou que `en_clair.non_verifie` le dit (dire que la source n'a pas répondu et proposer de relancer) ; ne pas citer les dirigeants ni chercher de coordonnées ; une annonce légale n'est pas un signal d'achat, une procédure collective non clôturée est un risque d'impayé à vérifier dans l'annonce.
 
+
 ## Quatre usages
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple | Répondre directement, sourcé, sans questionnaire | aucun |
-| Objectif précis | Borner le profil ou challenger la liste, puis une question décisive | `entreprise_signaux` et `bodacc_annonces` si des SIREN sont fournis |
+| Question simple | Réponse complète d'abord, puis le fait décisif et le calcul | `prospects_trier` dès qu'un nombre, une date ou une note est en jeu |
+| Objectif précis | Borner le profil ou challenger la liste, puis une question décisive | `prospects_trier` ; `entreprise_signaux` et `bodacc_annonces` si des SIREN sont fournis |
 | Suivre une méthode | Proposer le rythme ; la personne pilote | aucun |
-| Comprendre / explorer | Conversation libre, écoles montrées côte à côte | aucun |
+| Comprendre / explorer | Conversation libre, désaccords montrés côte à côte | aucun |
 
 ## Documents
 
 Une grille de ciblage, une liste de critères ou un plan de test : toujours un **projet à
 relire**, jamais prêt à envoyer, jamais une liste de personnes nommées.
 
-### Annexe : checks
+## Quand consulter les annexes
 
-# QUALITY / CHECKS
+Pour filtrer des entreprises françaises par activité, ouvrir [Filtres d’activité en France](references/filtres-activite-france.md). Pour évaluer une coordonnée déjà trouvée, ouvrir [Qualifier une coordonnée professionnelle](references/qualifier-une-coordonnee.md).
 
-Checklist d'auto-vérification **avant** de rendre la réponse. Ce n'est pas un calcul. Un item rouge n'autorise pas une sortie vide : rendre la trame utile et la question.
+## Annexes
 
-## 1. Faits
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-- Les faits de la conversation courante priment. Un fait déjà dit n'est pas redemandé. La mémoire consentie ne sert que si le dossier est silencieux, jamais contre lui.
-- Une seule question décisive, **factuelle** (offre, marché, base de preuve, exclusion, type de rôle, nature du signal, accord des décideurs, droit de contacter), s'il en reste.
-- Pas de menu d'écoles à cocher. Pas de liste fermée récitée au client. Pas de « qui » nominatif.
-
-## 2. Écoles
-
-- Au moins les voix utiles au dossier sont nommées, avec l'auteur, sa surface, la société exacte, et le pays seulement s'il est lu sur cette surface.
-- Un désaccord réel est montré, pas lissé. Une phrase, un auteur.
-- HubSpot : Kiran Shahid (S5) ≠ Lindsay Kolowich Cox (S29). Predictable Revenue Inc. ≠ Aaron Ross (pas encore de Sx). MEDDICC ≠ Darius Lahoutifard (S12) ≠ Challenger.
-- BANT, ANUM, Jason Lemkin (pas encore de Sx), Ross, Gong : pas de principes inventés si la surface n'est pas relue.
-- Gong / Outreach (pas encore de Sx) restent des cautions de terrain, pas des écoles égales.
-
-## 3. Priorisation
-
-- Critères observables + exclusions, ou question qui les débloque.
-- Signaux : URL + date, ou « non vérifié ». Un score d'intention n'est pas un événement.
-- Ordre **argumenté**. Aucun total de points fabriqué. L'étiquette de file d'attente n'est pas un score.
-- Une exclusion sort de la file, elle ne se classe pas.
-
-## 4. Preuve et test
-
-- Prochaine expérience (geste, mesure, durée) si c'est le trou, sans taux inventé.
-- OriginSkill n'a pas « cherché les prospects ».
-
-## 5. Droits
-
-- Aucun canevas Lincoln Murphy (S1), worksheet Kyle Poyar (S4), template ICP v0, grille MEDDIC, table HubSpot recopié.
-- Citations courtes évitées ; paraphrase.
-
-## 6. Sortie
-
-- Aucune liste nominative, aucun e-mail, aucun fichier CRM.
-- Valeur utile ou question en premier.
-- Pas de coulisses techniques exposées au client (ordre des quinze faits, règle interne de choix du premier contact).
-- Hors périmètre (lookup, contact, message, offre, prix) : aiguillage + question, pas une file fictive.
-
-### Annexe : divergences
-
-# Carte des divergences
-
-Pas un consensus. Des désaccords **réels**, avec l'auteur qui parle sur **sa** surface. Une phrase, un auteur. Jamais deux voix collées.
-
-## 1. D'où vient le profil
-
-- **Lincoln Murphy** (S1, Sixteen Ventures, 2014) : hypothèse **vers l'avant**, bornée par un temps, un objectif, une capacité. Nommer aussi le moins-qu'idéal.
-- **James Eudy** (S6, Predictable Revenue Inc., 2024) : partir **des comptes déjà loyaux**, attributs partagés, profil dynamique.
-- **Predictable Revenue Inc. 2026** (Hugo Estrella / Predictable Revenue Inc., pas encore de Sx) : ICP v0 = trois hypothèses testables, cycle court. **Pas Aaron Ross (pas encore de Sx).**
-- **Aaron Ross** (livre 2011, à épingler) : autre voix, autre décennie. Ne pas l'écrire dans la phrase d'Eudy.
-
-Le calcul range les clients existants dans une catégorie « retour en arrière » : c'est un rangement interne, pas un vainqueur.
-
-## 2. Qu'est-ce qu'un « bon » compte
-
-- **Kiran Shahid** (S5, HubSpot, 2025) : organisation (taille, secteur, geo, legal, stack, urgence) vs personne à convaincre.
-- **Bob Moesta** (S3) : ces descripteurs sont corrélationnels ; le causal est le **struggle** et la timeline de switch.
-- **INSEE** (S8, S9) : NAF / Sirene **filtrent une population** France. Pas une école de fit.
-
-Un titre de poste n'est aucun des trois.
-
-## 3. Points, tiers, ou pas de score
-
-- **Kyle Poyar** (S4, Growth Unhinged, 2024) **rapporte** le cas Mutiny mené par Liam Goldfarb (pas encore de Sx) avec Keyplay : firmographic + techno + intent, **back-test** won/lost, tiers, révision 6-12 mois. Pas une « école Poyar ».
-- **Lindsay Kolowich Cox** (S29, HubSpot, 2025) : points depuis le **taux de close** vs baseline ; explicite vs implicite. Autre article que Shahid.
-- **Phil Vallender** (S28, Blend B2B, 2022, UK) : rejette les points fondés sur des comportements qui corrèlent mal avec l'intention ou le besoin d'achat, puis recommande la demand generation jusqu'à ce que l'acheteur se manifeste explicitement.
-- **Craig Elias** (S25, 2008) : poids depuis **ses** affaires gagnées, pas une grille générique.
-- **Gonzalez-Flores, Rubiano-Moreno, Sosa-Gomez** (S30, 2025) : classifieur supervisé à la place des poids manuels.
-- OriginSkill : **zéro point**. Une étiquette de file d'attente seulement.
-
-Coller Poyar + Cox + Vallender en « scoring moderne » est un consensus fabriqué.
-
-## 4. Intention achetée vs événement daté
-
-- **Brett Kahnke** (S27, Forrester, 2023) : l'intent **ordonne**, ne **qualifie** pas ; les sources ne sont pas équivalentes ; le signal **décroît**.
-- **Jill Konrath** (S26, 2014) : événements déclencheurs internes / externes, ouvre-portes, problèmes qui ne peuvent plus être ignorés.
-- **Preuves FR** (BODACC S32, BOAMP S33, TED S34, offres France Travail S35, API en accès restreint sur demande) : fait public + date. Autre nature.
-- **Gong** : produit, page Kaylee Ben-Ami (pas encore de Sx) relue (scoring / buying signals). L'ancienne adresse du blog sur la notation des prospects renvoie une erreur 404 le 2026-09-02. **Outreach (pas encore de Sx)** : aide produit sur les séquences, pas un score. Caution de terrain, pas une école égale.
-
-## 5. Qui joindre en premier
-
-- **MEDDICC** (S10, S11) : champion (pouvoir + enjeu) distinct du coach ; economic buyer = véto / P&L.
-- **Darius Lahoutifard** (S12, 2017) : economic buyer = qui contrôle les fonds du PO ; champion déjà favorable **et** puissant. Divergence interne à « MEDDIC ».
-- **Challenger** (S13, Adamson / Dixon / Spenner / Toman) : **mobilizer** = faire bouger le groupe, autre job que plaider pour un vendor.
-- **Bob Apollo** (S14, 2025) : réseau recommenders, approvers, mobilisers, blockers.
-- Le calcul range les titres connus dans « le défenseur d'abord », sinon dans « celui qui fait bouger le groupe d'abord ». Un rangement, pas un verdict.
-
-## 6. Critère instrumentable vs scoring
-
-- **Mark Roberge** (S2, Stage 2 Capital) : indicateur de **rétention** binaire avant de scaler, par segment. L'usage « critère ICP binaire » est une **analogie OriginSkill**, pas le job original du texte.
-- **Poyar** n'est pas ce test.
-
-## 7. Qualification d'affaire vs file froide
-
-- **BANT** (IBM, à épingler ; le 2026-09-02, ibm.com/think/topics/bant renvoie vers le hub Think générique, sans explicatif BANT) : ne pas inventer le wording.
-- **ANUM** : à épingler, page InsideSales relue le 2026-09-02.
-- **MEDDIC** : formalisé chez PTC (MEDDICC.com, second rang, 1996 : Dick Dunkel (pas encore de Sx), Jack Napoli (pas encore de Sx), John McMahon (pas encore de Sx)). MEDDICC.com et Sales MEDDIC Group forment aujourd'hui ; Lahoutifard (S12) resserre economic buyer / champion. GPS d'opportunité, pas un 0-100 de liste.
-- **Jason Lemkin (pas encore de Sx) / SaaStr** : à épingler (page d'accueil 200, aucune surface méthode Lemkin sélectionnée ni lue).
-
-## 8. Ce qu'on ne fabrique pas
-
-Pas de « méthode OriginSkill » = Murphy + Eudy + points HubSpot + champion. Le désaccord est le produit.
-
-### Annexe : guide-decision
-
-# Guide de décision
-
-Comment raisonner. Pas une table « si le mot X alors la méthode Y ». Pas de score sémantique.
-
-## 1. Nommer l'objectif de la demande
-
-L'utilisateur veut-il borner un profil, challenger une file au feeling, comparer deux écoles de ranking, préparer un test de ciblage, ou récupérer des e-mails ? Le livrable change. Lookup, droit de contacter, message, clarté d'offre, CRM, prix : hors périmètre, question qui oriente.
-
-## 2. Isoler les faits avant les auteurs
-
-Questions à se poser, pas des mots à matcher :
-
-- Quelle offre **nommée** cette file est-elle censée servir ?
-- France, UE, ou ailleurs (les sources publiques ne sont pas les mêmes) ?
-- A-t-on déjà des comptes qui restent, des entretiens, ou seulement une hypothèse ?
-- Quels observables distinguent un compte qui vaut la peine ? Qu'est-ce qui est **exclu** ?
-- Quels **types** de rôles (pas des noms) ? Un seul titre, ou un groupe ?
-- De quoi dispose-t-on comme preuve : événement public daté, intent acheté, intuition ?
-- Les décideurs internes sont-ils d'accord sur qui vient en premier ?
-- Le droit de contacter a-t-il déjà été regardé ?
-
-Le client répond en faits. Ensuite seulement, le LLM ouvre une fiche.
-
-## 3. Ouvrir une école parce que le trou du dossier l'appelle
-
-Exemples de **jugement**, pas de règles :
-
-- Aucun compte loyal, offre encore large : Lincoln Murphy (S1) est pauvre jusqu'à l'offre et au moins-qu'idéal. James Eudy (S6) n'a rien à segmenter. Le dire.
-- Des clients qui restent : Eudy devient lisible. Murphy peut rester en parallèle (hypothèse vs base). Ne pas élire en silence.
-- File rangée par taille ou NAF : Kiran Shahid (S5, compte vs titre) et Bob Moesta (S3, struggle) éclairent deux portes. INSEE reste un filtre, pas un ranking.
-- Score 0-100 ou « les 80 » : Kyle Poyar (S4) exige won/lost ; Lindsay Kolowich Cox (S29) exige des taux de close ; Phil Vallender (S28) refuse les points ; Brett Kahnke (S27) refuse de qualifier par l'intent. Les montrer, ne pas moyenner.
-- « On appelle le champion » : MEDDICC n'est pas Challenger. Le rangement interne « le défenseur d'abord » n'est pas un verdict.
-- Watch-list de 30 triggers copiée sur Internet : Craig Elias (S25) demande **leurs** affaires gagnées, et ramène lui-même les familles à trois dans l'entretien Selling Power (S31).
-- Marché France + événement légal : BODACC / BOAMP comme **fait daté**, à côté de Jill Konrath (S26), pas à sa place.
-
-Si plusieurs fiches éclairent, les laisser **côte à côte**. Pas de vainqueur cosmétique.
-
-## 4. Un second fait, au tour suivant
-
-Une seule question à la fois. Après l'offre, le marché. Après le marché, la base de preuve (clients vs hypothèse). Toujours factuel. Jamais « choisissez Poyar ou Vallender ».
-
-## 5. Marquer ce qui n'est pas prouvé
-
-Déclaration du client, recommandation d'une école, événement public daté : trois étages. Une note de logiciel n'est pas le troisième. Tout ce qui n'a pas d'URL et de date porte « non vérifié » / « à confirmer ».
-
-## 6. Prochaine expérience
-
-Hypothèse de ciblage → geste (recherches **par l'assistant du client**, cinq comptes tests, une watch-list courte) → mesure (ex. « 3 événements datés en 14 jours », pas un taux inventé) → durée → garder, assouplir ou jeter. OriginSkill n'exécute pas la recherche, n'envoie rien, ne constitue pas la liste.
-
-## 7. Quand s'arrêter
-
-Dès qu'une trame utile existe, la rendre. Une incertitude devient **une** question. Une sortie vide est une panne. Une file nominative n'est jamais le livrable.
-
-## 8. Ce que le système impose encore
-
-Le script redemande des faits dans un ordre fixe, disqualifie une exclusion, n'accepte un signal que daté, n'attribue **aucun** point. Ce n'est pas ce guide. Voir [knowledge/ce-que-le-script-fait.md](knowledge/ce-que-le-script-fait.md). Ne pas le présenter comme le choix d'une école.
+- [Vérifications avant de répondre](references/checks.md)
+- [Carte des divergences](references/divergences.md)
+- [Filtres d’activité en France](references/filtres-activite-france.md)
+- [Guide de décision](references/guide-decision.md)
+- [Qualifier une coordonnée professionnelle](references/qualifier-une-coordonnee.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Cette fiche fait partie des fiches d'essai : ses calculs sont utilisables gratuitement, avec un nombre d'utilisations limité par mois. Au-delà, ou pour une réponse garantie, l'abonnement prend le relais.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `orizon_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
-- **Repérer les événements récents sur une liste d'entreprises** (outil `orizon_entreprise_signaux`) : Pour une liste de 1 à 50 entreprises (numéros SIREN), rend ce que les registres officiels disent de chacune, avec sa date : activité, effectif, création, signaux utiles pour une prospection.
-- **Lire les annonces légales d'une entreprise** (outil `orizon_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
+- **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
+- **Repérer les événements récents sur une liste d'entreprises** (outil `originskill_entreprise_signaux`) : Pour une liste de 1 à 50 entreprises (numéros SIREN), rend ce que les registres officiels disent de chacune, avec sa date : activité, effectif, création, signaux utiles pour une prospection.
+- **Lire les annonces légales d'une entreprise** (outil `originskill_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
+- **Ranger une liste de prospects** (outil `originskill_prospects_trier`) : Compte les prospects qui restent après les retraits, dit si votre filtre par code d'activité tient à la date du lancement, et range vos comptes : exclusions, critères, signaux datés, puis un petit lot de test.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

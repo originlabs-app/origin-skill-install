@@ -1,9 +1,10 @@
 ---
 name: statut-juridique-choisir-fr
 description: "Quel statut choisir pour créer mon entreprise. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un créateur ou une créatrice hésite entre la micro-entreprise, une entreprise individuelle au réel, une EURL ou une SARL, une SASU ou une SAS ; Savoir combien il reste net, après cotisations et impôt sur le revenu, selon chaque statut, sur ses propres chiffres ; Savoir si l'on dépasse le plafond de la micro-entreprise, ce qui se passe alors, et quand passer en société."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite sans date de référence des règles.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées du 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Quel statut choisir pour créer mon entreprise
 
@@ -28,6 +29,8 @@ Quand **ne pas** l'utiliser : se verser salaire ou dividendes dans une société
 capital de l'ARCE et maintien de l'allocation chômage (fiche `aides-creation-entreprise-fr`) ; une SA, une SCI, une
 société à l'impôt sur le revenu, une société d'exercice libéral ; une activité mixte vente et services (non calculée) ;
 le conseil patrimonial. Orienter en le disant.
+
+Pour la trésorerie des douze premiers mois, préférer `tresorerie-12-mois-fr`.
 
 ## Les faits qui décident
 
@@ -101,15 +104,15 @@ dividendes ne verse aucune cotisation de retraite (les droits sont à vérifier,
 « rien de social » : les dividendes supportent les prélèvements sociaux, qui n'ouvrent aucun droit, les honoraires de comptable ne sont pas comptés, et la micro plafonne à
 83 600 € : un exemple n'est pas une règle, les chiffres changent avec le chiffre d'affaires, les charges et le foyer.
 
-**Repères datés** (photo au 30/09/2026 ; valeurs « relevées le 30/09/2026, texte officiel pas encore relu ; à reconfirmer
-avant d'agir », par recherche en ligne restreinte aux sites officiels, pages non rouvertes) :
+**Repères datés** (photo au 30/09/2026, par recherche en ligne restreinte aux sites officiels ; pages officielles rouvertes et lues le
+29/11/2026 ; le seuil de revenu du versement libératoire, 29 315 € par part pour une application en 2026, passe à 29 579 € à compter du 1er janvier 2027, revenu de 2025 : une option demandée aujourd'hui, hors création, vise 2027 (Urssaf, L'essentiel du statut, lu le 29/11/2026)) :
 
 | Repère | Valeur | Source |
 | --- | --- | --- |
 | Plafonds de la micro-entreprise | à compter du 01/07/2026 : 203 100 € (vente, logement) ; 83 600 € (prestations de services BIC, BNC, libéral) ; jusqu'au 30/06/2026 : 188 700 € et 77 700 € ; l'outil prend la version de la date de référence ; régime perdu au 1er janvier suivant si dépassé deux années civiles consécutives ; plafond proratisé l'année de création | BOFiP BOI-BAREME-000044 ; Service-Public Entreprendre F32353 |
-| Taux de cotisations de la micro, 2026 | 12,3 % (vente) ; 21,2 % (prestations BIC) ; 25,6 % (BNC) ; 23,2 % (Cipav) du chiffre d'affaires encaissé | Urssaf, taux des auto-entrepreneurs ; le taux BNC de 25,6 % est à reconfirmer (une étape à 26,1 % était annoncée) |
+| Taux de cotisations de la micro, 2026 | 12,3 % (vente) ; 21,2 % (prestations BIC) ; 25,6 % (BNC) ; 23,2 % (Cipav) du chiffre d'affaires encaissé | Urssaf, taux des auto-entrepreneurs ; Service-Public Entreprendre F36232 (lus le 29/11/2026 : 25,6 % en BNC à partir du 01/01/2026) |
 | Abattement forfaitaire de la micro | 71 % (vente) ; 50 % (services BIC) ; 34 % (BNC) ; minimum 305 € | Service-Public Entreprendre F23267 |
-| Versement libératoire | 1 % (vente) ; 1,7 % (services BIC) ; 2,2 % (BNC, libéral) du chiffre d'affaires ; revenu fiscal de référence de 2024 au plus égal à 29 315 € par part pour 2026 | impots.gouv.fr, le versement libératoire |
+| Versement libératoire | 1 % (vente) ; 1,7 % (services BIC) ; 2,2 % (BNC, libéral) du chiffre d'affaires ; revenu fiscal de référence de 2024 au plus égal à 29 315 € par part pour 2026, de 2025 au plus égal à 29 579 € pour 2027 (le calcul prend le seuil de l'année d'application ; pour une entreprise déjà en activité, il dit aussi l'année où s'appliquerait une option demandée maintenant : le 1er janvier suivant si la demande est faite au plus tard le 30 septembre, sinon un an plus tard) | impots.gouv.fr, le versement libératoire (taux) ; Urssaf, L'essentiel du statut et Modalités d'adhésion au versement libératoire en 2026 (seuil) ; Service-Public Entreprendre F23267 (29 579 €, seuil de 2027 d'après l'Urssaf) |
 | Franchise de TVA | 85 000 € (vente) et 37 500 € (services) ; plafonds majorés 93 500 € et 41 250 € ; distincte du plafond de la micro | règles de comptabilité d'OriginSkill (fiche `tva-franchise-ou-reel-fr`) |
 | Acre depuis le 01/01/2026 | réservée à certaines situations, à demander dans les 60 jours ; micro : 75 % des taux habituels pour un début à partir du 01/07/2026 ; indépendant et dirigeant : 25 % au plus | règles des aides à la création d'OriginSkill (fiche `aides-creation-entreprise-fr`) |
 | Coûts de formalités | micro gratuit ; entreprise individuelle commerciale 21,74 € ; société commerciale 33,83 € ; annonce légale 2026 en métropole : 124 € (EURL), 142 € (SASU), à confirmer | Service-Public Entreprendre F37688, F23282, A18724 |
@@ -143,16 +146,16 @@ ni plafonnement du quotient familial.
 ## Méthodes proposées (jamais imposées)
 
 1. **Du revenu voulu au statut** : partir de ce que la personne veut gagner par mois, poser le chiffre d'affaires et les charges,
-   puis regarder quels statuts le donnent et à quel prix. Détails : `methode-du-revenu-voulu`.
+   puis regarder quels statuts le donnent et à quel prix. Détails : [Méthode : du revenu voulu au statut](references/methode-du-revenu-voulu.md).
 2. **Les statuts côte à côte** : comparer les statuts sur les mêmes chiffres, lire le tableau ligne par ligne, tester un
    chiffre d'affaires plus bas et plus haut, puis passer en revue ce qui n'est pas dans le chiffre. Détails :
-   `methode-statuts-cote-a-cote`.
+   [Méthode : les statuts côte à côte](references/methode-statuts-cote-a-cote.md).
 
 Elles ne se valent pas toujours : la première convient à une personne qui part d'un besoin de revenu et n'a pas encore de
 chiffre d'affaires sûr ; la seconde à une personne qui a déjà des chiffres et hésite entre deux statuts. La personne peut
 ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Les cas types sont dans
-`cas-types-et-arbitrages`, le plafond et la sortie de la micro dans `plafond-et-sortie-de-la-micro`,
-le vocabulaire dans `glossaire`.
+[Cas types et arbitrages](references/cas-types-et-arbitrages.md), le plafond et la sortie de la micro dans [Le plafond de la micro-entreprise et la sortie](references/plafond-et-sortie-de-la-micro.md),
+le vocabulaire dans [Glossaire](references/glossaire.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -169,22 +172,21 @@ agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur « dirigeant ». Cet outil ne recopie aucun calcul : il appelle
-ceux de l'outil de rémunération du dirigeant (sociétés), de l'outil des aides à la création (Acre) et lit les plafonds de TVA
-du moteur comptabilité.
+L'exécution exacte est servie par le connecteur, avec le service de calcul pour les dirigeants. Cet outil ne recopie aucun calcul : il appelle
+ceux de l'outil de rémunération du dirigeant (sociétés), de l'outil des aides à la création (Acre) et lit les plafonds de TVA dans les règles comptables.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `statut_juridique_comparer` (nom servi : `orizon_statut_juridique_comparer`) | Pour un chiffre d'affaires et des charges : micro (plafond, prorata de la première année, cotisations, abattement, barème ou versement libératoire), entreprise individuelle au réel, sociétés (salaire, dividendes, mixte, balayage, salaire net voulu), net après impôt, tableau ligne par ligne, classement indicatif, franchise de TVA, coûts de création, protection sociale, Acre, hypothèses et ce qui n'est pas calculé | Dès que l'activité et le chiffre d'affaires sont connus |
-| `nom_disponible` (nom servi : `orizon_nom_disponible`) | Lire en direct ce qui est déjà pris pour un nom envisagé (société, marque, site) : nom de domaine .fr et .com (RDAP), marques françaises de l'INPI, dénominations d'entreprises de l'annuaire des entreprises ; ce qui est pris, où, depuis quand, ce qui n'a pas pu être consulté, source et date de consultation ; **jamais « libre »** : ce n'est pas une recherche d'antériorité complète (classes de produits et services, ressemblances phonétiques, marques européennes et internationales non couvertes) | Le créateur demande « mon nom est-il pris ? » avant d'immatriculer ou de déposer. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `orizon_fiche` ; sinon, renvoyer vers la base des marques de l'INPI, l'annuaire des entreprises et le registre des domaines sans affirmer qu'un nom est libre.** |
+| `statut_juridique_comparer` (nom servi : `originskill_statut_juridique_comparer`) | Pour un chiffre d'affaires et des charges : micro (plafond, prorata de la première année, cotisations, abattement, barème ou versement libératoire), entreprise individuelle au réel, sociétés (salaire, dividendes, mixte, balayage, salaire net voulu), net après impôt, tableau ligne par ligne, classement indicatif, franchise de TVA, coûts de création, protection sociale, Acre, hypothèses et ce qui n'est pas calculé | Dès que l'activité et le chiffre d'affaires sont connus |
+| `nom_disponible` (nom servi : `originskill_nom_disponible`) | Lire en direct ce qui est déjà pris pour un nom envisagé (société, marque, site) : nom de domaine .fr et .com (RDAP), marques françaises de l'INPI, dénominations d'entreprises de l'annuaire des entreprises ; ce qui est pris, où, depuis quand, ce qui n'a pas pu être consulté, source et date de consultation ; **jamais « libre »** : ce n'est pas une recherche d'antériorité complète (classes de produits et services, ressemblances phonétiques, marques européennes et internationales non couvertes) | Le créateur demande « mon nom est-il pris ? » avant d'immatriculer ou de déposer. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, renvoyer vers la base des marques de l'INPI, l'annuaire des entreprises et le registre des domaines sans affirmer qu'un nom est libre.** |
 
 Entrées : `activite` et un chiffre d'affaires (`ca_annuel_ht_eur`, ou `ca_annuel_ttc_eur` avec `taux_tva_pct`) sont
 indispensables. Facultatives : `charges_annuelles_eur`, `honoraires_comptable_annuels_eur`, `remuneration_nette_voulue_eur`,
@@ -219,10 +221,9 @@ L'outil calcule ; il ne rédige rien, n'envoie rien et ne recommande rien. Le ch
 | Suivre une méthode (« guide-moi pour choisir ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« et si je dépasse le plafond ? ») | Conversation libre, faits justes, sans chiffre inventé | outil seulement si des chiffres sont donnés |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les cas types restent utiles. Le calcul exact, le tableau ligne par ligne, les
-règles servies et l'Acre ne sont pas garantis : le dire, et indiquer `garanti: non`.
+Les connaissances, les pièges, les méthodes et les cas types restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 
 ## Documents
 
@@ -240,240 +241,32 @@ l'activité ; la décote et le plafonnement du quotient familial ; le barème de
 libératoire. Pour chacun, le dire et orienter vers l'Urssaf, son simulateur, la caisse, les statuts ou un professionnel pour un
 enjeu important.
 
-### Annexe : cas-types-et-arbitrages
+## Annexes
 
-# Cas types et arbitrages
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-Les montants viennent de l'outil `statut_juridique_comparer`, taux de 2026, barème de l'impôt sur le revenu des revenus de 2025,
-règles « relevées le 30/09/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir ». Un cas n'est pas une règle : les chiffres
-changent avec le foyer, les charges et le chiffre d'affaires. Quand un taux de cotisations de l'indépendant figure, il est une **hypothèse
-d'exemple** (45 % de la rémunération nette), non officielle, jamais un taux relevé.
-
-## Cas 1 : conseil en BNC à 60 000 €
-
-60 000 € de chiffre d'affaires hors taxes, 8 000 € de charges, foyer d'une part sans autre revenu, capital de 1 000 €, hypothèse
-d'exemple de 45 % de cotisations pour l'indépendant. Micro au barème : 15 360 € de cotisations (25,6 %), abattement de 20 400 €, impôt de
-4 983,99 €, net de 31 656,01 €. Si le revenu fiscal de référence de l'avant-dernière année est sous 29 315 €, le versement libératoire
-(2,2 % du chiffre d'affaires, 1 320 €) porte le net à 35 320 €. Entreprise au réel : 31 999,46 €. EURL tout en salaire : 33 075,32 € ;
-SASU tout en dividendes : 33 874,96 € (8 750 € d'impôt sur les sociétés, 0 € de cotisations mais 8 025,90 € de prélèvements sociaux sur les dividendes). Arbitrage : la micro avec versement libératoire gagne ici tant
-que le chiffre d'affaires reste sous 83 600 € et que le revenu fiscal le permet ; la société ne vaut que si le chiffre d'affaires monte ou
-si l'on veut laisser du bénéfice dedans. Protection et retraite ne sont pas dans le chiffre.
-
-## Cas 2 : vente avec peu de marge (150 000 € de chiffre d'affaires, 115 000 € de charges)
-
-Micro : 18 450 € de cotisations (12,3 % du chiffre d'affaires, charges ou pas), impôt de 6 153,99 €, net de 10 396,01 €. Entreprise
-individuelle au réel, hypothèse d'exemple de 45 % : cotisations de 10 862,07 € sur le bénéfice de 35 000 €, impôt de 1 379,17 €, net de
-22 758,76 €. Arbitrage : quand les charges sont élevées, le micro paie sur un chiffre d'affaires qui n'est pas du revenu ; le réel, même
-avec des honoraires de comptable à ajouter, peut laisser plus du double. Toute la décision est dans le rapport charges sur chiffre d'affaires.
-
-## Cas 3 : versement libératoire ouvert (services BIC à 40 000 €)
-
-40 000 € de chiffre d'affaires, 5 000 € de charges, autres revenus du foyer de 15 000 €, revenu fiscal de référence de 20 000 € pour une
-part. Versement libératoire de 1,7 % : 680 €, contre 3 229,99 € au barème ; cotisations de 8 480 € ; net de 25 840 €. Arbitrage : avec un
-revenu fiscal de référence de 30 000 €, l'option serait fermée (seuil de 29 315 € pour une part) ; avec deux parts le seuil est de 58 630 €.
-Le revenu fiscal de référence compte, pas le revenu du jour.
-
-## Cas 4 : le plafond est dépassé (services BIC à 90 000 €)
-
-Le plafond de 83 600 € est dépassé de 6 400 €. La micro est perdue au 1er janvier suivant si le plafond est dépassé deux années civiles
-consécutives. Chiffres micro de l'année, à titre indicatif : 19 080 € de cotisations, impôt de 6 603,99 €, net de 44 316,01 €
-(charges de 20 000 €). Arbitrage : comparer avec l'entreprise individuelle au réel et une société avant la deuxième année de dépassement,
-pas après. Première année : commencer le 01/07/2026 en BNC donne un plafond de 42 143,56 € pour 184 jours ; 60 000 € sur douze mois font
-30 246,58 € cette année-là, sous le plafond proratisé.
-
-## Cas 5 : l'Acre d'un micro-entrepreneur
-
-BNC à 60 000 €, début d'activité le 01/10/2026, bénéficiaire du RSA ou de l'ASS, pas d'Acre dans les trois ans. Micro : cotisations à
-75 % du taux habituel jusqu'au 30/09/2027, soit 11 520 € au lieu de 15 360 € (économie de 3 840 €) ; demande à l'Urssaf au plus tard le
-30/11/2026 (un lundi). Si la date limite tombe un samedi, un dimanche ou un jour férié, l'outil le dit et garde la date brute (début le
-06/10/2026 : limite le samedi 05/12/2026). Arbitrage : l'Acre change peu l'ordre des statuts la première année ; elle ne se demande pas
-toute seule.
-
-## Cas 6 : SARL, le gérant est-il majoritaire ?
-
-Sans réponse, l'outil ne chiffre pas la SARL et pose la question : gérant majoritaire (plus de la moitié des parts avec son foyer), il
-est indépendant, avec le taux de cotisations à fournir et les dividendes au-delà de 10 % du capital soumis à cotisations ; minoritaire ou
-égalitaire, il est assimilé salarié comme un président de SAS. Donner les deux cas en une phrase chacun plutôt que refuser de répondre.
-
-## Cas 7 : le revenu voulu en SASU
-
-100 000 € de bénéfice avant rémunération, capital de 1 000 €, revenu voulu de 30 000 € nets par an avant impôt : l'outil cherche le
-salaire qui donne exactement 30 000 € nets, l'impôt sur les sociétés est de 7 929,09 € sur le reste, et le reste distribué porte le net
-après impôt à 56 110,57 €. Arbitrage : le salaire minimum dicte la retraite et la protection, pas le net ; le reste peut aussi ne pas être
-distribué (il reste alors dans la société et n'est pas dans le net).
-
-## Arbitrages à poser à la personne
-
-- Préférez-vous la simplicité (micro, pas de comptable) ou l'optimisation (société, plus de gestion) ?
-- Voulez-vous laisser de l'argent dans la société, ou tout prélever ?
-- Quelle place pour la retraite, la protection et le chômage dans votre choix ? (non chiffrés ici)
-- Avez-vous des associés, des clients qui exigent une société, une cession en vue ?
-
-### Annexe : glossaire
-
-# Glossaire
-
-| Terme | Définition courte |
-| --- | --- |
-| Micro-entreprise | Entreprise individuelle sous un régime simplifié : cotisations et impôt calculés sur le chiffre d'affaires, dans la limite d'un plafond. |
-| Entreprise individuelle au réel | Entreprise individuelle sans micro : impôt et cotisations calculés sur le bénéfice réel (chiffre d'affaires moins charges), comptabilité complète. |
-| EURL, SARL | Sociétés à responsabilité limitée (un associé ou plusieurs) ; à l'impôt sur les sociétés dans l'outil. Le gérant majoritaire est travailleur indépendant. |
-| SASU, SAS | Sociétés par actions simplifiées (un associé ou plusieurs) ; le président est assimilé salarié. |
-| Chiffre d'affaires | Ce que l'activité facture (encaisse), hors taxes : ce n'est pas un revenu. |
-| Bénéfice | Chiffre d'affaires moins charges : ce qui reste avant cotisations et impôt. |
-| Charges | Dépenses de l'activité (achats, loyers, abonnements, déplacements), hors rémunération du dirigeant. |
-| Plafond de la micro | Chiffre d'affaires annuel au-delà duquel on risque de perdre la micro : 203 100 € (vente) ou 83 600 € (services), 2026 à 2028. |
-| Abattement forfaitaire | En micro, part du chiffre d'affaires retirée pour calculer l'impôt : 71 %, 50 % ou 34 % selon l'activité, minimum 305 €. Les vraies charges ne comptent pas. |
-| Versement libératoire | Option de la micro : l'impôt sur le revenu se paie en même temps que les cotisations, à 1 %, 1,7 % ou 2,2 % du chiffre d'affaires, si le revenu fiscal de référence le permet. |
-| Revenu fiscal de référence | Revenu de référence de l'avant-dernière année, sur l'avis d'impôt : condition du versement libératoire. |
-| Parts fiscales | Nombre de parts du quotient familial du foyer (1 pour une personne seule). |
-| Assimilé salarié | Président de SAS ou de SASU : régime général de la Sécurité sociale, sans assurance chômage à ce titre. |
-| Travailleur indépendant | Micro-entrepreneur, entrepreneur individuel, gérant majoritaire de SARL ou d'EURL : cotisations propres aux indépendants. |
-| Cotisations sociales | Sommes versées à l'Urssaf pour la maladie, la retraite, la famille : en micro, un pourcentage du chiffre d'affaires. |
-| Impôt sur les sociétés (IS) | Impôt sur le bénéfice d'une société : 15 % jusqu'à 42 500 € sous conditions, 25 % au-delà. |
-| Dividende | Part du bénéfice distribuée aux associés après impôt sur les sociétés ; jamais déductible. |
-| Flat tax | Prélèvement forfaitaire sur les dividendes : 31,4 % en 2026 ; option possible pour le barème. |
-| Franchise en base de TVA | Dispense de facturer la TVA sous un plafond de chiffre d'affaires : 37 500 € en services, 85 000 € en vente (plafonds de base). |
-| Acre | Aide à la création : exonération partielle de cotisations la première année, depuis 2026 sous conditions de situation, à demander dans les 60 jours. |
-| ARE | Allocation de retour à l'emploi : revenu imposable du foyer, à mettre dans les autres revenus ; cumul avec l'activité voir `aides-creation-entreprise-fr`. |
-| Net avant, net après impôt | Net avant impôt : ce qui reste après cotisations. Net après impôt : après l'impôt sur le revenu estimé. |
-| Classement indicatif | Ordre des nets d'une année, sans la retraite ni la protection : ce n'est pas une recommandation. |
-
-### Annexe : methode-du-revenu-voulu
-
-# Méthode : du revenu voulu au statut
-
-Méthode proposée, jamais imposée. Elle convient à une personne qui part d'un besoin (« il me faut 2 500 € nets par mois ») et qui n'a
-pas encore de chiffre d'affaires sûr : on cherche quels statuts peuvent le donner, et à quel prix, plutôt que de comparer des noms.
-
-## Les étapes
-
-1. **Dire le besoin en net par an.** Ce qu'il faut pour vivre, avant impôt sur le revenu : 2 500 € par mois font 30 000 € par an.
-   Ajouter ce que le foyer gagne déjà (conjoint, allocation chômage, pension) : cela compte dans l'impôt, pas dans le besoin.
-2. **Poser le chiffre d'affaires et les charges.** Hors taxes. Le chiffre d'affaires est une hypothèse : en donner deux ou trois (prudent,
-   attendu, optimiste) plutôt qu'un seul. Les charges sont celles de l'activité, pas le salaire de la personne.
-3. **Appeler la comparaison avec le revenu net voulu.** Pour une société, l'outil trouve le salaire
-   dont le net avant impôt est exactement ce revenu, distribue le reste du bénéfice après impôt sur les sociétés, et dit si le
-   revenu voulu n'est pas atteignable (avec le maximum). En micro et en entreprise individuelle, le revenu n'est pas réglable : il est
-   ce que l'activité laisse, comparé au besoin.
-4. **Lire dans l'ordre.** D'abord : le revenu voulu est-il atteint ? Ensuite le net après impôt sur le revenu de chaque statut, puis
-   le plafond de la micro, puis ce qui reste dans la société.
-5. **Regarder l'écart au besoin.** Un statut qui laisse moins que le besoin est hors jeu, sauf à changer le chiffre d'affaires. Un
-   statut qui laisse beaucoup plus que le besoin peut laisser de l'argent dans la société : c'est une option, pas un gain (le dire).
-6. **Passer en revue ce qui n'est pas dans le chiffre.** Retraite, protection, chômage, honoraires de comptable, trésorerie des
-   premiers mois, image auprès des clients, associés.
-7. **Conclure avec les hypothèses et le statut de la source.** Dire que les taux de 2026 sont appliqués, que le barème de l'impôt
-   sur le revenu est celui des revenus de 2025, que les règles relevées n'ont pas toutes été relues sur les pages officielles (mention
-   de non-garantie), et que le taux de cotisations de l'indépendant vient de la personne.
-
-## Questions à poser, au maximum deux à la fois
-
-- Quelle est la nature exacte de l'activité (vente, services commerciaux ou artisanaux, conseil ou prestation libérale, profession
-  réglementée) ? C'est la question décisive : elle fixe tous les taux de la micro.
-- Combien voulez-vous gagner net par mois, et que gagne déjà le foyer ?
-
-## Limites
-
-Un exercice de douze mois ; le chiffre d'affaires est celui de l'année complète, pas de la première année partielle (le plafond de la
-première année est proratisé et dit). Pour se verser salaire ou dividendes dans une société, la fiche `remuneration-dirigeant-fr` va plus loin.
-
-### Annexe : methode-statuts-cote-a-cote
-
-# Méthode : les statuts côte à côte
-
-Méthode proposée, jamais imposée. Elle convient à une personne qui a déjà des chiffres (chiffre d'affaires, charges) et qui hésite
-entre deux ou trois statuts.
-
-## Les étapes
-
-1. **Fixer les faits.** Nature de l'activité, chiffre d'affaires annuel hors taxes, charges, foyer (parts, autres revenus,
-   revenu fiscal de référence de l'avant-dernière année), statut du gérant d'une SARL. Poser en début de réponse les hypothèses prises
-   faute d'information.
-2. **Appeler la comparaison.** Les statuts par défaut sont la micro-entreprise, l'entreprise individuelle au réel, l'EURL à l'impôt sur
-   les sociétés et la SASU ; ajouter la SARL ou la SAS si la personne a des associés. Pour l'entreprise au réel et le gérant majoritaire,
-   donner le taux de cotisations de l'indépendant (en pourcentage du net) s'il est connu.
-3. **Lire le tableau ligne par ligne, de haut en bas.** Chiffre d'affaires, charges, cotisations sociales, impôt sur les sociétés,
-   dividendes, impôt sur le revenu, net avant impôt, net après impôt, reste dans la société. C'est l'écart sur une ligne qui explique
-   l'écart du net.
-4. **Vérifier les plafonds et la TVA.** Le chiffre d'affaires est-il sous le plafond de la micro ? Sous la franchise de TVA ? Le
-   premier plafond est celui du statut, le second celui de la TVA : ils sont distincts.
-5. **Tester la sensibilité.** Rappeler la comparaison avec un chiffre d'affaires de 20 % plus bas, puis 20 % plus haut, et avec des
-   charges différentes : le statut qui gagne change-t-il ? S'il ne change pas, le choix est robuste ; s'il change, dire à partir de quel
-   chiffre d'affaires environ (le lire sur les deux appels, sans l'inventer).
-6. **Ajouter l'Acre si la personne y a droit.** Donner la situation et la date de début d'activité : l'outil dit les conditions, la date
-   limite de la demande (60 jours, avec le jour de la semaine) et l'économie de la première année.
-7. **Passer en revue ce qui n'est pas dans le chiffre.** Protection sociale ouverte par chaque statut (le niveau n'est pas relevé),
-   chômage, retraite, honoraires, image, responsabilité, associés, vente future de l'activité.
-8. **Ne pas prendre le classement pour une recommandation.** Il ordonne des nets d'une année ; il ne dit pas quel statut choisir.
-
-## Ce que le tableau fait voir
-
-- Le micro paie sur le chiffre d'affaires : la ligne « cotisations sociales » ne baisse pas quand les charges montent.
-- L'entreprise individuelle au réel paie sur le bénéfice : avec des charges élevées, la ligne « cotisations » est bien plus basse qu'en micro.
-- Une société paie de l'impôt sur les sociétés ; la ligne « reste dans la société » montre ce qui n'est pas dans le net.
-- En SASU, la ligne « cotisations sociales » est nulle sur les dividendes ; en EURL, les dividendes au-delà de 10 % du capital en supportent.
-
-## Limites
-
-Activité mixte, plusieurs activités, TVA sur les achats, changement de statut en cours d'année : non traités. Honoraires de comptable
-et taux de cotisations de l'indépendant : à fournir, sinon dits manquants.
-
-### Annexe : plafond-et-sortie-de-la-micro
-
-# Le plafond de la micro-entreprise et la sortie
-
-Repères relevés le 30/09/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir (BOFiP BOI-BAREME-000044, Service-Public
-Entreprendre F32353 et F23267).
-
-## Les plafonds
-
-Chiffre d'affaires annuel hors taxes, 2026 à 2028 : 203 100 € pour la vente de marchandises et la fourniture de logement ; 83 600 € pour
-les prestations de services (BIC et BNC) et les professions libérales. Le chiffre d'affaires est celui de l'année civile. Égal au plafond,
-on reste dans la micro ; un euro de plus le dépasse (comparaison stricte).
-
-## Dépassement
-
-- Le régime de la micro-entreprise est perdu au 1er janvier de l'année suivante **si le plafond est dépassé deux années civiles
-  consécutives**. Un dépassement isolé ne fait pas sortir.
-- L'année de création, le plafond est proratisé au nombre de jours d'activité sur 365 : commencer le 01/07/2026 en BNC donne 184 jours
-  dans l'année et un plafond de 42 143,56 €.
-- Le dépassement du plafond majoré et le cas d'une première année très au-dessus du plafond ne sont pas relevés en détail : vérifier la
-  page officielle avant d'agir.
-
-## Ce qui change quand on sort
-
-La personne relève alors d'un régime réel (entreprise individuelle au réel) ou crée une société. L'outil compare ces statuts sur les
-mêmes chiffres. Ce qu'il ne fait pas : le calendrier exact de la bascule, les formalités de changement et la fiscalité d'un passage en
-société (non relevés).
-
-## TVA : un plafond distinct
-
-La franchise de TVA a ses propres plafonds (85 000 € en vente, 37 500 € en services, majorés de 93 500 € et 41 250 €). Dépasser la
-franchise de TVA ne fait pas sortir de la micro-entreprise ; dépasser le plafond de la micro n'oblige pas à sortir de la franchise de TVA
-si le chiffre d'affaires reste sous ses plafonds (en pratique, en services, le plafond de TVA est le premier atteint). La date de bascule
-de la TVA se calcule avec la fiche `tva-franchise-ou-reel-fr`.
-
-## À dire à la personne
-
-Un plafond est une limite de chiffre d'affaires, pas de bénéfice. Elle doit suivre son chiffre d'affaires en cours d'année ; le
-plafond de la micro se regarde au 31 décembre, celui de la TVA se regarde opération par opération.
+- [Cas types et arbitrages](references/cas-types-et-arbitrages.md)
+- [Glossaire](references/glossaire.md)
+- [Méthode : du revenu voulu au statut](references/methode-du-revenu-voulu.md)
+- [Méthode : les statuts côte à côte](references/methode-statuts-cote-a-cote.md)
+- [Le plafond de la micro-entreprise et la sortie](references/plafond-et-sortie-de-la-micro.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Savoir si un nom est déjà pris** (outil `orizon_nom_disponible`) : Vérifie si un nom envisagé est déjà utilisé : nom de domaine .fr et .com, marques déposées à l'INPI, entreprises déjà immatriculées.
-- **Choisir son statut : micro-entreprise, entreprise individuelle, société** (outil `orizon_statut_juridique_comparer`) : Compare ce que vous garderiez dans chaque statut (micro-entreprise, entreprise individuelle, EURL, SARL, SASU, SAS) à partir de votre chiffre d'affaires et de vos charges.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Savoir si un nom est déjà pris** (outil `originskill_nom_disponible`) : Vérifie si un nom envisagé est déjà utilisé : nom de domaine .fr et .com, marques déposées à l'INPI, entreprises déjà immatriculées.
+- **Choisir son statut : micro-entreprise, entreprise individuelle, société** (outil `originskill_statut_juridique_comparer`) : Compare ce que vous garderiez dans chaque statut (micro-entreprise, entreprise individuelle, EURL, SARL, SASU, SAS) à partir de votre chiffre d'affaires et de vos charges.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 

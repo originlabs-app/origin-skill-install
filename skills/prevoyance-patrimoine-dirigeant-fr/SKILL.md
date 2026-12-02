@@ -1,9 +1,10 @@
 ---
 name: prevoyance-patrimoine-dirigeant-fr
 description: "Prévoyance, santé et patrimoine du dirigeant : ce qui est couvert, ce qui est à risque. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un indépendant (gérant majoritaire, artisan, commerçant) veut savoir ce qu'il touche en cas d'arrêt maladie et à partir de quel jour ; Un entrepreneur individuel se demande si ses créanciers peuvent saisir sa résidence principale ou un autre bien ; Un dirigeant à qui la banque demande une caution personnelle veut savoir ce que cela engage, pour combien de temps et dans quelles conditions elle est valable."
+license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 04/10/2026 et le 07/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 04/10/2026 et le 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Prévoyance, santé et patrimoine du dirigeant : ce qui est couvert, ce qui est à risque
 
@@ -35,7 +36,7 @@ Donner la conclusion avec ce que l'on sait, dire l'hypothèse retenue pour chaqu
 
 ## Connaissances du métier
 
-**La réponse courte.** Un artisan ou un commerçant ne touche rien pendant les trois premiers jours d'arrêt, puis un 730e de son revenu annuel moyen (dans la limite du plafond de la Sécurité sociale), soit 65,84 € par jour au plus en 2026, après douze mois d'affiliation (Service-Public, page vérifiée le 8 janvier 2026).
+**La réponse courte.** Un artisan ou un commerçant ne touche rien pendant les trois premiers jours d'arrêt, puis un 730e de son revenu annuel moyen (dans la limite du plafond de la Sécurité sociale), soit 65,84 € par jour au plus en 2026 et 66,99 € pour un arrêt constaté en 2027 (plafond de 48 900 €, arrêté du 18/11/2026, Journal officiel du 28/11/2026 ; plafond en vigueur à la date du constat médical, code de la sécurité sociale, art. D622-7, lu le 29/11/2026), après douze mois d'affiliation (Service-Public, page vérifiée le 8 janvier 2026).
 La résidence principale d'un entrepreneur individuel est insaisissable de droit par ses créanciers professionnels (article L526-1 du Code de commerce) ; pour un autre bien foncier non professionnel, il faut une déclaration reçue par notaire et publiée. Une caution est nulle sans la mention manuscrite de l'article 2297 du Code civil,
 et réduite si elle était manifestement disproportionnée aux revenus et au patrimoine de la caution lors de sa signature (article 2300). Valable jusqu'à un changement de la loi ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle.
 
@@ -62,10 +63,10 @@ sauf sûretés conventionnelles ou renonciation (article L526-22, version du 28 
 
 ## Méthodes proposées (jamais imposées)
 
-1. **Passer en revue ses risques** : arrêt maladie, dettes professionnelles, cautions, déduction de la prévoyance ; chiffrer chacun avec l'outil. Détails : `methode-revue-des-risques`.
-2. **Négocier ou refuser une caution** : montant, durée, mention, comparaison à la capacité de la caution, alternatives (garantie, renonciation limitée). Détails : `methode-caution`.
+1. **Passer en revue ses risques** : arrêt maladie, dettes professionnelles, cautions, déduction de la prévoyance ; chiffrer chacun avec l'outil. Détails : [Méthode : passer en revue les risques du dirigeant](references/methode-revue-des-risques.md).
+2. **Négocier ou refuser une caution** : montant, durée, mention, comparaison à la capacité de la caution, alternatives (garantie, renonciation limitée). Détails : [Méthode : face à une demande de caution personnelle](references/methode-caution.md).
 
-La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : `questions-a-poser`. Vocabulaire : `glossaire`.
+La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -78,20 +79,20 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 **Restitution au dirigeant.**
 
-1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre d'exemple inventé. Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
+1. Répondre d'abord, exactement, à la question posée et à rien d'autre : la règle ou le chiffre en une ou deux phrases, puis ce qui sert à cette question. Pas de tableau complet, pas de volet non demandé, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
 2. Si un fait manque et change la réponse, donner la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`) ; ne jamais recopier le mot « garanti » ni « non garanti ». Traduire : « il me manque la date d'embauche pour calculer… », « règle relevée sur Légifrance le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important » pour une règle dont la source porte un relevé Légifrance daté, sans y ajouter que le texte n'a pas été relu (relevé veut dire lu ce jour-là) ; « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir » seulement pour une règle que sa source dit non relue en ligne ou relevée par une recherche. Écrire « vérifiée » seulement pour une règle marquée vérifiée (« règle vérifiée le JJ/MM/AAAA ; à reconfirmer avant d'agir si l'enjeu est important ») : une source citée n'est pas une vérification. Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
+3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres, sans règle de droit à vérifier. ». Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
 4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
 5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, sur le moteur dirigeant.
+L'exécution exacte est servie par le connecteur, avec le service de calcul pour les dirigeants.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `protection_dirigeant_verifier` (nom servi : `orizon_protection_dirigeant_verifier`) | Chiffrer les indemnités maladie, conclure sur l'insaisissabilité d'un bien, situer une caution, calculer les plafonds de déduction Madelin | Dès qu'un revenu, un bien, une caution ou un bénéfice est donné |
-| `arret_maladie_calculer` (nom servi : `orizon_arret_maladie_calculer`) | Calculer en détail l'indemnité du régime général d'un dirigeant assimilé salarié | Pour le détail des jours et des plafonds |
+| `protection_dirigeant_verifier` (nom servi : `originskill_protection_dirigeant_verifier`) | Chiffrer les indemnités maladie, conclure sur l'insaisissabilité d'un bien, situer une caution, calculer les plafonds de déduction Madelin | Dès qu'un revenu, un bien, une caution ou un bénéfice est donné |
+| `arret_maladie_calculer` (nom servi : `originskill_arret_maladie_calculer`) | Calculer en détail l'indemnité du régime général d'un dirigeant assimilé salarié | Pour le détail des jours et des plafonds |
 
 Entrées de `protection_dirigeant_verifier` : `forme_juridique`, `gerant_majoritaire` (ou `statut`), `date_debut_arret`, `duree_arret_jours`, `remuneration_mensuelle_brute_eur`, `revenu_annuel_moyen_3_ans_eur`, `anciennete_affiliation_mois`, `type_bien`, `creancier`,
 `renonciation_notariee`, `declaration_publiee_le`, `date_creance`, `fraude_ou_manquement_fiscal`, `caution_montant_eur`, `caution_duree_mois`, `caution_duree_indeterminee`, `caution_solidaire`, `patrimoine_net_eur`, `revenus_annuels_nets_eur`, `mention_manuscrite_complete`,
@@ -105,7 +106,7 @@ L'outil calcule ; il n'envoie aucune déclaration, ne rédige aucun acte notari�
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les faits. Pour un abonné, la forme juridique de l'entreprise validée dans la mémoire est lue par l'outil et dite dans la réponse (« D'après votre mémoire »). Une valeur donnée dans la conversation prime toujours.
+Le calcul se fait sans mémoire : on lui donne les faits. À l’ouverture de la mémoire aux clients, la forme juridique de l'entreprise validée dans la mémoire pourra être lue par l'outil et citée dans la réponse (« D'après votre mémoire »). Une valeur donnée dans la conversation prime toujours.
 Rien n'est écrit dans la mémoire sans validation humaine.
 
 ## Quatre usages
@@ -117,10 +118,10 @@ Rien n'est écrit dans la mémoire sans validation humaine.
 | Suivre une méthode (« guide-moi pour revoir mes cautions ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« ma banque veut une caution : que risque-je ? ») | Conversation libre, faits justes, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
-## Sans abonnement (« non garanti »)
+## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Le calcul et les règles servies ne sont pas garantis : le dire, et indiquer `garanti: non`.
-La mémoire d'entreprise est réservée aux abonnés.
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
 
 ## Documents
 
@@ -132,99 +133,32 @@ il ne prétend jamais avoir créé un fichier.
 La durée maximale des indemnités d'un indépendant, l'invalidité et le décès ; les garanties et tarifs des contrats de prévoyance et de santé ; la jurisprudence sur la caution et sur l'insaisissabilité ; la qualification de l'insaisissabilité pour le dirigeant d'une société ;
 les réductions des plafonds Madelin par les sommes versées par l'entreprise ; le régime des professions libérales. Pour chacun, le dire et orienter vers la Sécurité sociale des indépendants, un notaire, un avocat ou un courtier en assurance quand l'enjeu le justifie.
 
-### Annexe : exemples-calcules
+## Annexes
 
-# Exemples chiffrés (rejoués par les cas de référence du moteur)
+À ouvrir seulement si la question le demande (exemples, vocabulaire, méthodes, questions) :
 
-**Exemple 1. Gérant majoritaire d'EURL, revenu moyen de 38 000 euros, arrêt de 45 jours.** 38 000 / 730 = 52,05 euros par jour ; trois jours de carence, 42 jours indemnisés : 2 186,10 euros bruts. À 60 000 euros de revenu moyen, le plafond de 48 060 euros limite l'indemnité à 65,84 euros par jour (27 jours sur 30 : 1 777,68 euros).
-
-**Exemple 2. Président de SASU payé 2 000 euros bruts par mois, arrêt de 30 jours à partir du 5 octobre 2026.** Indemnité du régime général de 32,88 euros par jour, 27 jours indemnisés : 887,76 euros.
-
-**Exemple 3. Entrepreneur individuel.** Résidence principale : insaisissable de droit par les créanciers professionnels. Renonciation notariée au profit de la banque : saisissable par elle. Autre bien foncier : saisissable sans déclaration publiée ; avec une déclaration publiée le 1er mars 2025, protégé pour une dette née le 10 janvier 2026, pas pour une dette née le 1er juin 2024.
-
-**Exemple 4. Caution de 100 000 euros, patrimoine net de 200 000 euros et revenus de 50 000 euros.** 100 000 / 250 000 = 40,0 % : un repère, pas un seuil légal.
-
-**Exemple 5. Déduction Madelin pour 80 000 euros de bénéfice en 2026 (plafond de 48 060 euros).** Prévoyance : 7 % x 48 060 + 3,75 % x 80 000 = 6 364,20 euros. Perte d'emploi : 1,875 % x 80 000 = 1 500 euros. Retraite : 10 % x 80 000 + 15 % x (80 000 - 48 060) = 12 791 euros. Avec 2 000 euros versés pour la perte d'emploi, 1 500 euros sont déductibles et 500 euros ne le sont pas.
-
-### Annexe : glossaire
-
-# Glossaire
-
-| Terme | Définition courte |
-| --- | --- |
-| Indemnités journalières | Somme versée chaque jour d'arrêt maladie à partir du quatrième jour (trois jours de carence). |
-| Revenu d'activité annuel moyen | Moyenne des revenus d'activité des trois dernières années civiles d'un indépendant, base de son indemnité (1/730). |
-| Plafond annuel de la Sécurité sociale | Montant fixé chaque année (48 060 euros en 2026) qui limite les revenus pris en compte et sert de base aux plafonds Madelin. |
-| Insaisissabilité | Protection d'un bien contre les créanciers : de droit pour la résidence principale de l'entrepreneur individuel face à ses créanciers professionnels. |
-| Déclaration d'insaisissabilité | Acte notarié publié qui protège un autre bien foncier non professionnel, pour les dettes professionnelles nées après sa publication. |
-| Renonciation | Acte notarié par lequel l'entrepreneur renonce à l'insaisissabilité au profit d'un créancier. |
-| Patrimoine professionnel | Biens, droits et obligations utiles à l'activité d'un entrepreneur individuel, gage de ses créanciers professionnels. |
-| Caution personnelle | Engagement d'une personne physique de payer la dette d'une société ou d'un tiers s'il ne la paie pas. |
-| Mention manuscrite | Phrase que la caution écrit elle-même, avec le montant en toutes lettres et en chiffres, à peine de nullité. |
-| Loi Madelin (article 154 bis du CGI) | Déduction du bénéfice des cotisations de prévoyance, de perte d'emploi et de retraite d'un indépendant, dans des limites annuelles. |
-
-### Annexe : methode-caution
-
-# Méthode : face à une demande de caution personnelle
-
-1. **Lire le montant et la durée.** Montant maximal en principal et accessoires, durée limitée ou indéterminée (résiliable à tout moment pour les dettes futures).
-2. **Vérifier les formalités.** Mention manuscrite écrite par la caution avec le montant en toutes lettres et en chiffres (nullité sinon) ; information annuelle de la caution avant le 31 mars.
-3. **Situer l'engagement.** Appeler l'outil avec le patrimoine net et les revenus annuels à la signature : lire le repère en pourcentage de la capacité ; la loi ne fixe aucun seuil, le juge apprécie une disproportion manifeste.
-4. **Négocier.** Plafonner le montant, limiter la durée, demander une garantie réelle ou une garantie publique à la place, éviter la solidarité quand c'est possible.
-5. **Garder la preuve** de la situation patrimoniale et des revenus à la date de signature.
-
-Ce que la personne décide : signer, refuser, négocier. Ce que l'outil ne fait pas : juger à la place du tribunal si l'engagement est manifestement disproportionné ni rédiger la mention manuscrite.
-
-### Annexe : methode-revue-des-risques
-
-# Méthode : passer en revue les risques du dirigeant
-
-Une méthode possible, au choix de la personne. Elle commence par le risque qui inquiète, puis suit l'ordre des conséquences.
-
-1. **Le statut.** Forme de société, gérant majoritaire ou non : indépendant ou assimilé salarié.
-2. **L'arrêt maladie.** Appeler `protection_dirigeant_verifier` avec le revenu moyen (ou la rémunération), la durée et l'ancienneté d'affiliation : lire l'indemnité du jour, les jours indemnisés, ce qui manque par rapport à son revenu.
-3. **Les dettes de l'entreprise.** Entrepreneur individuel : résidence principale, autres biens, renonciation signée à une banque. Société : cautions données.
-4. **La prévoyance.** Calculer les plafonds de déduction de l'article 154 bis avec le bénéfice de l'année et comparer à ce qui est versé.
-5. **La suite.** Si un manque apparaît, regarder un contrat de prévoyance (devis à lire, jamais deviné) ou la déclaration d'insaisissabilité chez un notaire.
-
-Ce que la personne décide : souscrire un contrat, déclarer un bien insaisissable, signer ou non une renonciation. Ce que l'outil ne fait pas : rédiger un acte ni comparer les contrats du marché.
-
-Signer ou non la renonciation que demande une banque est une décision personnelle : le texte dit seulement qu'elle laisse saisir le bien à son profit.
-
-### Annexe : questions-a-poser
-
-# Questions à poser
-
-Une question n'est posée que si la réponse change le résultat, jamais en tête de réponse, une seule d'abord (la question décisive de l'outil).
-
-| Fait manquant | Question | Ce que la réponse change |
-| --- | --- | --- |
-| Statut et risque (le premier à poser quand rien n'est précisé) | Quel est votre statut et quel risque vous préoccupe : arrêt maladie, saisie de biens, caution, déduction Madelin ? | Le volet à traiter. |
-| Revenu | Quel est votre revenu d'activité annuel moyen des trois dernières années ? | L'indemnité journalière d'un indépendant. |
-| Rémunération et dates | Quelle rémunération brute, quelle date de début et quelle durée d'arrêt ? | Les indemnités du régime général d'un dirigeant assimilé salarié. |
-| Forme | Exercez-vous en entreprise individuelle, ou à la tête d'une société ? | L'application de l'article L526-1. |
-| Créancier | Le créancier est-il professionnel (dette née de l'activité) ou une dette personnelle ? | La protection de la résidence principale. |
-| Dates de déclaration et de dette | Quand la déclaration a-t-elle été publiée, quand la dette est-elle née ? | La protection d'un autre bien. |
-| Durée de la caution | La caution est-elle limitée dans le temps, ou à durée indéterminée ? | La possibilité de résilier. |
-| Patrimoine et revenus à la signature | Quel patrimoine net et quels revenus annuels aviez-vous à la signature ? | Le repère de proportionnalité. |
-| Bénéfice | Quel est votre bénéfice imposable de l'année ? | Les plafonds de déduction Madelin. |
+- [Exemples chiffrés](references/exemples-calcules.md)
+- [Glossaire](references/glossaire.md)
+- [Méthode : face à une demande de caution personnelle](references/methode-caution.md)
+- [Méthode : passer en revue les risques du dirigeant](references/methode-revue-des-risques.md)
+- [Questions à poser](references/questions-a-poser.md)
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date), la mémoire de votre entreprise et le droit à jour.
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
 
 ### Les calculs de cette fiche
 
-Ces calculs sont inclus dans l'abonnement. OriginSkill les fait pour vous, avec des règles à jour et sourcées, et la réponse est garantie.
+Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Lire le texte officiel d'un article de loi** (outil `orizon_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
-- **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `orizon_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
-- **Protection du dirigeant : arrêt maladie, biens, caution, Madelin** (outil `orizon_protection_dirigeant_verifier`) : Dit ce que vous verse la Sécurité sociale en arrêt maladie, quels biens sont protégés des créanciers, ce que vous engage une caution et jusqu'où vos cotisations de prévoyance sont déductibles.
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
+- **Protection du dirigeant : arrêt maladie, biens, caution, Madelin** (outil `originskill_protection_dirigeant_verifier`) : Dit ce que vous verse la Sécurité sociale en arrêt maladie, quels biens sont protégés des créanciers, ce que vous engage une caution et jusqu'où vos cotisations de prévoyance sont déductibles.
 
 ### Avec l'abonnement, en plus
 
-- **La mémoire de votre entreprise** : vos informations et vos dossiers sont retenus d'une conversation à l'autre, et rien n'y est écrit sans votre validation.
-- **Le droit à jour** : chaque règle porte sa source et sa date, et OriginSkill vous prévient quand une règle a changé.
+- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
 
