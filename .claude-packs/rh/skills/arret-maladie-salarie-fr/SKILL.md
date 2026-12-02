@@ -4,7 +4,7 @@ description: "Gérer l'arrêt maladie d'un salarié. Méthode professionnelle fr
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 03/10/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 03/10/2026 et le 02/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Gérer l'arrêt maladie d'un salarié
 
@@ -95,6 +95,7 @@ Une convention collective ou un accord prévoit souvent mieux que le minimum lé
 - **Recompter les paliers à chaque arrêt.** Sur douze mois glissants, la durée totale d'indemnisation ne dépasse pas celle du barème.
 - **Ignorer la convention collective.** Elle peut supprimer la carence, relever les taux ou allonger les durées.
 - **Croire que la subrogation change le montant dû au salarié.** Elle change qui avance l'argent et qui touche les indemnités, pas ce que le salarié perçoit.
+- **Mélanger deux bases de salaire journalier dans un même calcul** (remesure du 02/12/2026). L'indemnité de la caisse se calcule sur 1/91,25 des trois dernières paies (R323-4, version du 22/02/2025, lue sur Légifrance le 02/12/2026) ; le complément de l'employeur, sur « la rémunération brute que le salarié aurait perçue s'il avait continué à travailler » (D1226-1, lu le 02/12/2026), sans diviseur fixé par le texte. Ne jamais appliquer le 91,25 au complément ni passer d'une base à l'autre au milieu d'un calcul : si l'énoncé donne un salaire journalier ou une règle de calcul (brut mensuel / 30, jours réels du mois), la garder du début à la fin et la nommer ; sinon dire laquelle on prend.
 
 ## Méthodes proposées (jamais imposées)
 

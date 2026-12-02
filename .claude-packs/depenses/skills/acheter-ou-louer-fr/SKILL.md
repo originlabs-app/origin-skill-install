@@ -4,7 +4,7 @@ description: "Acheter, financer ou louer un équipement. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 07/10/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 07/10/2026 et le 02/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Acheter, financer ou louer un équipement
 
@@ -116,6 +116,7 @@ La méthode WLTP vaut, pour un véhicule M1 ou N1 complet courant, à partir d'u
 - **Un taux d'impôt unique par réflexe.** Un bénéfice proche de 42 500 euros se calcule en deux tranches.
 - **Oublier un cas de sortie de contrat.** Une location rendue à la fin, ou un crédit-bail dont l'option n'est pas levée, n'a ni amortissement ni revente : le chiffrer à part.
 - **Oublier la TVA non récupérable.** Pour une entreprise qui ne la récupère pas (franchise en base, activité exonérée), tous les montants sont toutes taxes comprises.
+- **Prestataire de maintenance ou de service en liquidation, matériel en crédit-bail ou en location financière : conclure sans savoir où en est le contrat de prestation** (remesure du 02/12/2026). Demander d'abord si le contrat de maintenance ou de prestation est déjà résilié (par le liquidateur ou par le client), et à quelle date. Les contrats concomitants ou successifs d'une même opération incluant une location financière sont interdépendants, et les clauses de divisibilité ou d'indépendance sont réputées non écrites (Cass. ch. mixte, 17/05/2013, n° 11-22.768 et 11-22.927, lus sur Légifrance le 02/12/2026) ; la disparition de l'un rend les autres caducs (C. civ. 1186, en vigueur depuis le 01/10/2016, si le bailleur connaissait l'opération d'ensemble ; Cass. com., 10/01/2024, n° 22-20.466). La date d'effet de la caducité n'est pas fixée par ces textes : ne pas l'affirmer, la faire établir à partir de la résiliation du contrat de prestation avec un avocat.
 
 ## Méthodes proposées (jamais imposées)
 

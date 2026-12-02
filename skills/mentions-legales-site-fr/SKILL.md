@@ -4,7 +4,7 @@ description: "Vérifier les mentions légales de mon site. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 03/10/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 03/10/2026 et le 02/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vérifier les mentions légales de mon site
 
@@ -142,6 +142,7 @@ le dirigeant qui demande l'une oublie souvent sa voisine.
 | Mentions d'identification du site (éditeur, directeur de la publication, hébergeur) | 75 000 € et un an d'emprisonnement pour la personne physique ou le dirigeant ; 375 000 € pour une société | LCEN art. 1-2 (lu sur Légifrance le 18/11/2026) ; page « Mentions obligatoires sur le site internet d'une entreprise » (13/10/2026) |
 | Médiateur de la consommation non communiqué | amende administrative de 3 000 € pour une personne physique, 15 000 € pour une société | C. conso. L641-1 (18/11/2026) ; page « Médiation des litiges de la consommation » (16/10/2026) |
 | Refus de communiquer les CGV à un acheteur professionnel | amende administrative de 15 000 € pour une personne physique, 75 000 € pour une société | C. com. L441-1, IV (18/11/2026) |
+| Mentions d'immatriculation absentes du site (numéro RCS ou répertoire des métiers, ville du greffe, forme et capital selon le cas) | contravention de 4e classe : 750 € au plus pour une personne physique, 3 750 € pour une société (quintuple) ; le texte punit « toute contravention » à l'article sans dire qu'elle se compte mention par mention | C. com. R123-237, dernier alinéa (version du 15/05/2022), C. pén. 131-13 et 131-41 (lus sur Légifrance le 02/12/2026) |
 | Information sur les données personnelles absente | 1 500 € d'amende | page « Mentions obligatoires sur le site internet d'une entreprise » (13/10/2026), articles R625-10 à R625-13 du Code pénal |
 | Non-respect de l'accessibilité d'un service de commerce électronique | contravention de 5e classe, cumulée par service et par obligation : 1 500 € (personne physique) ou 7 500 € (société) ; 3 000 € ou 15 000 € en cas de récidive | France Num, fiche du 15/12/2025 mise à jour le 17/12/2025, lue le 19/11/2026 |
 
@@ -187,6 +188,7 @@ Donner le montant d'une sanction du tableau tel quel, sans le déclarer « à co
 - **Croire qu'un site vitrine échappe au médiateur** : il vaut pour tout professionnel qui vend aux
   consommateurs.
 - **Recopier une page de concurrent** : le SIREN, le capital et la forme juridique sont ceux d'une autre société.
+- **Donner 1 500 € ou 7 500 € pour des mentions d'immatriculation manquantes** (remesure du 02/12/2026). La sanction est dans le dernier alinéa de R123-237 lui-même (pas R123-238) : contravention de **4e classe**, donc 750 € au plus pour une personne physique et 3 750 € pour une société (C. pén. 131-13 et 131-41, lus le 02/12/2026). 1 500 € et 7 500 € sont les plafonds de la 5e classe, celle de l'accessibilité : ne pas les mélanger. Ne pas affirmer que l'amende se multiplie par mention : le texte ne le dit pas. Les mentions d'identification de la LCEN (éditeur, hébergeur, directeur de la publication) relèvent d'un autre texte, avec un an et 75 000 € : les deux peuvent se cumuler.
 
 ## Méthodes proposées (jamais imposées)
 

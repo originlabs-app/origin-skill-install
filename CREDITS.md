@@ -16,6 +16,10 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - CIBS, art. D421-2 (utilitaires exclus), version en vigueur depuis le 01/01/2025 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049803878>, relevée le 29/11/2026
 - CIBS, art. L421-2 (véhicules de tourisme), version en vigueur depuis le 01/03/2025 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051214938>, relevée le 29/11/2026
 - CIBS, art. L421-7 (dates d'application de la méthode WLTP), version en vigueur depuis le 01/01/2024 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048637690>, relevée le 29/11/2026
+- Cass. ch. mixte, 17/05/2013, n° 11-22.768 (même solution, clause d'indépendance du bail écartée) <https://www.legifrance.gouv.fr/juri/id/JURITEXT000027424507>, relevée le 02/12/2026
+- Cass. ch. mixte, 17/05/2013, n° 11-22.927 (interdépendance des contrats d'une opération incluant une location financière, clauses contraires réputées non écrites, caducité) <https://www.legifrance.gouv.fr/juri/id/JURITEXT000027424518>, relevée le 02/12/2026
+- Cass. com., 10/01/2024, n° 22-20.466 (financement de matériel et maintenance : lorsque l'un des contrats disparaît, les autres sont caducs) <https://www.legifrance.gouv.fr/juri/id/JURITEXT000048949965>, relevée le 02/12/2026
+- Code civil, art. 1186 (caducité des contrats d'une même opération ; en vigueur depuis le 01/10/2016) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006436645>, relevée le 02/12/2026
 - Code général des impôts, annexe II, art. 206 (exclusions du droit à déduction de la TVA), version en vigueur depuis le 08/07/2024 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049904359>, relevée le 29/11/2026
 - Code général des impôts, art. 219, version applicable à compter du 21/02/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542939>, relevée le 29/11/2026
 - Code général des impôts, art. 219, version du 01/01/2023 au 20/02/2026 (taux normal de l'impôt sur les sociétés de 25 %, taux de 15 % dans la limite de 42 500 € de bénéfice) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046868562>, relevée le 07/10/2026
@@ -116,6 +120,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Quelles aides pour créer mon entreprise ? (`aides-creation-entreprise-fr`)
 
+- CGI, art. 44 quindecies A (exonération d'impôt sur les bénéfices en ZFRR et ZFRR+ ; version en vigueur depuis le 21/02/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053564785>, relevée le 02/12/2026
 - Code de la sécurité sociale, article D131-6-1 (durée, montant et demande de l'exonération Acre) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053451315>, relevée le 19/11/2026
 - Code de la sécurité sociale, article D131-6-3 (taux des micro-entrepreneurs avec l'Acre) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053451326>, relevée le 19/11/2026
 - Code de la sécurité sociale, article D131-6-4 (contrôle effectif de la société : renvoi aux conditions des 1° à 3° de l'article R5141-2 du code du travail) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038027006>, relevée le 18/11/2026
@@ -129,6 +134,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Entreprendre Service Public, Cotisation foncière des entreprises (CFE), F23547 <https://entreprendre.service-public.gouv.fr/vosdroits/F23547>, relevée le 19/11/2026
 - Entreprendre Service Public, Cotisations sociales d'un micro-entrepreneur, F36232 <https://entreprendre.service-public.gouv.fr/vosdroits/F36232>, relevée le 19/11/2026
 - Entreprendre Service Public, Régime fiscal de la micro-entreprise, F23267 <https://entreprendre.service-public.gouv.fr/vosdroits/F23267>, relevée le 19/11/2026
+- Entreprendre.service-public.gouv.fr, R69377 « Vérifier si une commune est située en zone ZFRR, bénéficiaire du zonage ou en ZFRR+ » (vérifiée le 15/07/2025) <https://entreprendre.service-public.gouv.fr/vosdroits/R69377>, relevée le 02/12/2026
+- Entreprendre.service-public.gouv.fr, fiche F31139 « Zone France ruralités revitalisation (ZFRR) » (vérifiée le 21/02/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F31139>, relevée le 02/12/2026
 - Règlement général d'assurance chômage annexé à la convention du 15/11/2024, texte consolidé (avenants du 07/07/2025 et du 10/04/2026), art. 19, 24 et 35 <https://www.unedic.org/la-reglementation/conventions-d-assurance-chomage/texte-consolide-du-reglement-general-annexe-a-la-convention-du-15-novembre-2024-4>, relevée le 29/11/2026
 - Service-Public, Aide à la reprise ou à la création d'entreprise (Arce), F15252 <https://www.service-public.gouv.fr/particuliers/vosdroits/F15252>, relevée le 29/11/2026
 - Unédic, Aide à la reprise ou à la création d'entreprise (ARCE) <https://www.unedic.org/la-reglementation/fiches-thematiques/aide-la-reprise-ou-la-creation-dentreprise-arce>, relevée le 29/11/2026
@@ -270,11 +277,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code de la sécurité sociale, art. R313-3 (conditions d'ouverture du droit : 150 heures sur trois mois ou cotisations équivalant à 1 015 fois le SMIC horaire ; au-delà de six mois, 600 heures sur douze mois ou 2 030 fois le SMIC horaire) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047983348>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. R323-1 (délai de carence de trois jours, durée maximale, 360 indemnités journalières sur trois ans ; version du décret n° 2026-866 du 16 septembre 2026, applicable aux arrêts prescrits à compter du 15 octobre 2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054856818>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. R323-11 (subrogation de l'employeur qui maintient le salaire) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043356691>, relevée le 18/11/2026
+- Code de la sécurité sociale, art. R323-4 (revenu d'activité antérieur : 1/91,25 des trois dernières paies ; version en vigueur depuis le 22/02/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029396172>, relevée le 02/12/2026
 - Code de la sécurité sociale, art. R323-4 (revenu d'activité antérieur : 1/91,25 des trois dernières paies, plafond de 1,4 fois le SMIC du dernier jour du mois précédant l'arrêt) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051226486>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. R323-5 (l'indemnité journalière est égale à la moitié du revenu d'activité antérieur) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043356746>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. R441-3 (déclaration de l'accident par l'employeur sous quarante-huit heures, dimanches et jours fériés non compris) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038423383>, relevée le 19/11/2026
 - Code du travail numérique, Indemnisation en cas d'arrêt maladie : ce qui change au 15 octobre 2026 (décret n° 2026-866 du 16 septembre 2026) <https://code.travail.gouv.fr/actualite/indemnisation-arret-maladie-ce-qui-change-au-15-octobre-2026>, relevée le 03/10/2026
-- Code du travail, art. D1226-1 (90 % de la rémunération brute pendant trente jours, puis deux tiers pendant trente jours) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537770>, relevée le 18/11/2026
+- Code du travail, art. D1226-1 (90 % de la rémunération brute pendant trente jours, puis deux tiers pendant trente jours) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537770>, relevée le 02/12/2026
 - Code du travail, art. D1226-2 (dix jours de plus par période entière de cinq ans d'ancienneté au-delà d'un an, sans dépasser quatre-vingt-dix jours) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019225871>, relevée le 18/11/2026
 - Code du travail, art. D1226-3 (délai de carence de sept jours en cas de maladie, aucun en cas d'accident du travail ou de maladie professionnelle hors accident de trajet) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019225874>, relevée le 18/11/2026
 - Code du travail, art. D1226-4 (indemnités déjà perçues durant les douze mois antérieurs) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537764>, relevée le 18/11/2026
@@ -1210,9 +1218,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP, BOI-IS-DEF-20 (déficits : report en arrière, article 220 quinquies du CGI, version du 24/02/2021) <https://bofip.impots.gouv.fr/bofip/5641-PGP.html/identifiant=BOI-IS-DEF-20-20210224>, relevée le 29/11/2026
 - BOFiP, BOI-IS-DEF-20-20 (détermination, utilisation et contrôle de la créance née du report en arrière du déficit, version du 02/02/2022) <https://bofip.impots.gouv.fr/bofip/5647-PGP.html/identifiant=BOI-IS-DEF-20-20-20220202>, relevée le 29/11/2026
 - BOFiP, BOI-IS-LIQ-20 (taux réduit applicable au bénéfice des petites et moyennes entreprises, version du 03/03/2021) <https://bofip.impots.gouv.fr/bofip/2063-PGP.html/identifiant=BOI-IS-LIQ-20-20210303>, relevée le 29/11/2026
+- CGI, art. 213 (l'impôt sur les sociétés n'est pas une charge déductible ; version en vigueur depuis le 01/07/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373444>, relevée le 02/12/2026
+- CGI, art. 39, 2 (sanctions pécuniaires et pénalités non déductibles ; article en vigueur depuis le 21/02/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046872552>, relevée le 02/12/2026
 - Code général des impôts, annexe III, article 359 (version en vigueur depuis le 01/01/2007) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006299811>, relevée le 29/11/2026
 - Code général des impôts, annexe III, article 360 bis (version en vigueur depuis le 01/01/2005) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006299585>, relevée le 29/11/2026
-- Code général des impôts, article 1668 (acomptes et solde de l'impôt sur les sociétés ; version en vigueur depuis le 01/01/2020) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033836779>, relevée le 29/11/2026
+- Code général des impôts, article 1668 (acomptes et solde de l'impôt sur les sociétés ; version en vigueur depuis le 01/01/2020) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033836779>, relevée le 02/12/2026
 - Code général des impôts, article 209, I (déficits reportables : imputation sur les bénéfices suivants, plafond d'un million d'euros majoré de 50 % de l'excédent) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048847486>, relevée le 29/11/2026
 - Code général des impôts, article 219 (taux de l'impôt sur les sociétés, taux réduit de 15 % des petites et moyennes entreprises ; version en vigueur depuis le 21/02/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542939>, relevée le 29/11/2026
 - impots.gouv, Imposition des résultats (solde de l'impôt sur les sociétés, relevé 2572 : exercice clos le 31 décembre, paiement au plus tard le 15 mai) <https://www.impots.gouv.fr/professionnel/imposition-des-resultats>, relevée le 29/11/2026
@@ -1344,12 +1354,15 @@ Aucune source datée n'est rattachée à cette compétence.
 - CNIL - Cookies : solutions pour les outils de mesure d'audience <https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience>, relevée le 10/10/2026
 - CNIL, délibération n° 2020-091 du 17 septembre 2020 (lignes directrices cookies et autres traceurs) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042388179>, relevée le 18/11/2026
 - CNIL, délibération n° 2020-092 du 17 septembre 2020 (recommandation cookies et autres traceurs) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042388197>, relevée le 03/10/2026
+- Code de commerce, art. R123-237 (mentions d'immatriculation sur les factures, correspondances et sites internet ; dernier alinéa : contravention de 4e classe ; version en vigueur depuis le 15/05/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045710304>, relevée le 02/12/2026
 - Code de commerce, article L441-1 (conditions générales de vente) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414469>, relevée le 19/11/2026
 - Code de la consommation, article L216-1 <https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565/>, relevée le 19/11/2026
 - Code de la consommation, article L221-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053310511>, relevée le 18/11/2026
 - Code de la consommation, article L412-13 (accessibilité des produits et services) et article D412-57 <https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565/>, relevée le 19/11/2026
 - Code de la consommation, article L641-1 (sanction de l'information sur le médiateur) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032227352>, relevée le 19/11/2026
 - Code de la consommation, article R616-1 (obligation posée par L616-1) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032808378>, relevée le 18/11/2026
+- Code pénal, art. 131-13 (montant des amendes contraventionnelles : 750 € au plus pour la 4e classe, 1 500 € pour la 5e) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417259>, relevée le 02/12/2026
+- Code pénal, art. 131-41 (amende des personnes morales : le quintuple de celle des personnes physiques), sous-section lue sur Légifrance <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070719/LEGISCTA000006181735/>, relevée le 02/12/2026
 - Entreprendre Service-Public - « Numéro de TVA intracommunautaire » (F23570), vérifié le 03/03/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F23570>, relevée le 10/10/2026
 - Entreprendre Service-Public, « Mentions obligatoires sur le site internet d'une entreprise » (F37351), vérifié le 13/10/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F37351>, relevée le 19/11/2026
 - Entreprendre Service-Public, « Médiation des litiges de la consommation » (F33338), vérifié le 16/10/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F33338>, relevée le 19/11/2026
@@ -1402,9 +1415,11 @@ Aucune source datée n'est rattachée à cette compétence.
 - BOFiP, BOI-RSA-CHAMP-20-50-10-20 (allocations forfaitaires pour frais : cas des dirigeants de sociétés et assimilés, § 180, CGI art. 80 ter) <https://bofip.impots.gouv.fr/doctrine/pgp/5616-PGP>, relevée le 29/11/2026
 - BOFiP, BOI-TVA-DECLA-40-10-20 : franchise en base, conséquences (01/07/2026) <https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701>, relevée le 19/11/2026
 - BOFiP, BOI-TVA-DED-30-30-10 (exclusions du droit à déduction : dépenses de logement des dirigeants et du personnel, CGI annexe II art. 206, IV-2-2°) <https://bofip.impots.gouv.fr/bofip/1190-PGP>, relevée le 29/11/2026
+- Code de la sécurité sociale, art. L243-16 (documents servant au calcul et au contrôle des cotisations conservés au moins six ans ; version en vigueur depuis le 23/12/2018) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037853712>, relevée le 02/12/2026
 - Code de la sécurité sociale, article R243-6 : dates limites de paiement des cotisations et de dépôt de la DSN <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 29/11/2026
 - Entreprendre Service Public, Indemnité de frais de repas : relèvement des seuils d'exonération <https://entreprendre.service-public.gouv.fr/actualites/A17991>, relevée le 18/11/2026
 - L'Expert-Comptable.com : Indemnités kilométriques ou frais réels ? <https://www.l-expert-comptable.com/a/52884-indemnites-kilometriques-ou-frais-reels.html>, relevée le 29/11/2026
+- Livre des procédures fiscales, art. L102 B (conservation des pièces : six ans ; dix ans pour les pièces dont le délai de conservation expire après le 01/01/2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041471233>, relevée le 02/12/2026
 - Propulse by CA : Remboursement des frais professionnels, guide complet <https://propulsebyca.fr/comptabilite/remboursement-frais-professionnels>, relevée le 29/11/2026
 - Service Public, Frais professionnels : les barèmes kilométriques 2026 sont disponibles <https://www.service-public.gouv.fr/particuliers/actualites/A14686>, relevée le 18/11/2026
 - Service Public, Une majoration temporaire des indemnités kilométriques pour les agents publics <https://www.service-public.gouv.fr/particuliers/actualites/A18943>, relevée le 18/11/2026
@@ -2242,6 +2257,7 @@ Aucune source datée n'est rattachée à cette compétence.
 ## Remplir ma déclaration de TVA mensuelle ou trimestrielle (`tva-ca3-fr`)
 
 - BOFiP - États récapitulatifs des clients et déclaration européenne de services (BOI-TVA-DECLA-20-20-40) <https://bofip.impots.gouv.fr/bofip/979-PGP.html/identifiant=BOI-TVA-DECLA-20-20-40-20220216>, relevée le 19/11/2026
+- CGI, art. 269, 2, c (exigibilité des prestations de services à l'encaissement, ou d'après les débits sur option ; version en vigueur depuis le 01/01/2023, abrogation au 01/01/2027 par l'ordonnance 2025-1247 avec maintien de l'alinéa jusqu'à sa reprise réglementaire) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042914678>, relevée le 02/12/2026
 - Code général des impôts, annexe II, article 242-0 C <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030066036>, relevée le 18/11/2026
 - Code général des impôts, article 269 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053545646>, relevée le 19/11/2026
 - Code général des impôts, article 271 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053545646>, relevée le 18/11/2026
@@ -2312,6 +2328,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code de commerce, art. D23-10-2 (modalités d'information), en vigueur depuis le 01/01/2016 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031794676>, relevée le 29/11/2026
 - Code de commerce, art. L. 23-10-1 (information des salariés au plus tard un mois avant la vente de plus de 50 % des titres, société sans obligation de comité social et économique de cinquante salariés ou plus ; version en vigueur depuis le 28/05/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140991>, relevée le 18/11/2026
 - Code de commerce, art. L141-23 (information des salariés, fonds de commerce), en vigueur depuis le 28/05/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140994>, relevée le 29/11/2026
+- Code de commerce, art. L141-28 (cession du fonds : le CSE est informé et consulté ; sans CSE constaté par PV de carence, information des salariés de L141-23 à L141-27 ; version en vigueur depuis le 28/05/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033138244>, relevée le 02/12/2026
 - Code de commerce, art. L23-10-2 (assistance des salariés), en vigueur depuis le 02/08/2014 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029315926>, relevée le 29/11/2026
 - Code de commerce, art. L23-10-3 (moyens et date de réception de l'information, discrétion), en vigueur depuis le 28/05/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140985>, relevée le 29/11/2026
 - Code de commerce, art. L23-10-5 (vente dans les deux ans), en vigueur depuis le 01/01/2016 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031012681>, relevée le 29/11/2026
@@ -2338,6 +2355,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code général des impôts, art. 787 B (pacte Dutreil : exonération de 75 % de la valeur des titres transmis, engagement collectif de deux ans, engagement individuel de six ans, fonction de direction) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542700>, relevée le 18/11/2026
 - Code général des impôts, art. 790 (réduction de 50 % des droits sur les donations en pleine propriété de titres remplissant les conditions de l'article 787 B, donateur de moins de soixante-dix ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024430025>, relevée le 18/11/2026
 - Code général des impôts, art. 790 B (abattement de 31 865 euros sur les donations aux petits-enfants) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026292596>, relevée le 18/11/2026
+- Entreprendre.service-public.gouv.fr, fiche F37195 « Information des salariés en cas de vente de l'entreprise » (vérifiée le 22/07/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F37195>, relevée le 02/12/2026
 - Service-Public Entreprendre, A18893, Vente de fonds de commerce : la procédure de la loi Hamon évolue (publié le 23/07/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18893>, relevée le 02/12/2026
 - Service-Public, F31130, contribution sur les hauts revenus (vérifié le 15/04/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31130>, relevée le 02/12/2026
 - impots.gouv.fr, Dirigeant de PME partant à la retraite, comment sera imposée la plus-value (modifié le 03/09/2026) <https://www.impots.gouv.fr/particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value-que-je>, relevée le 29/11/2026

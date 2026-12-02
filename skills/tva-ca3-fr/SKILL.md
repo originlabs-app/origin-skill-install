@@ -4,7 +4,7 @@ description: "Remplir ma déclaration de TVA mensuelle ou trimestrielle. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 09/07/2026 et le 19/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 09/07/2026 et le 02/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Remplir ma déclaration de TVA mensuelle ou trimestrielle
 
@@ -158,6 +158,7 @@ de mémoire : ces repères viennent de pages officielles lues le 19/11/2026.
   majoré des acquisitions taxables dépasse 1 000 000 EUR l'année précédente ou 1 100 000 EUR
   l'année en cours (mensuelle dès le premier jour du mois du dépassement).
 - **Arrondir au centime** : la CA3 se remplit à l'euro le plus proche.
+- **Répondre oui ou non sur le mois de déclaration d'une prestation de services sans connaître l'option pour les débits** (remesure du 02/12/2026). La TVA d'un service est exigible à l'encaissement, sauf si l'entreprise a opté pour les débits : elle l'est alors à la facturation (CGI 269, 2, c, version du 01/01/2023, lu sur Légifrance le 02/12/2026). Ouvrir la réponse sur cette question (« avez-vous opté pour la TVA sur les débits ? ») avant de dire dans quelle CA3 la porter ; donner le mois dans les deux cas si la réponse manque. Les acomptes encaissés restent exigibles à l'encaissement. Le même texte est abrogé au 01/01/2027 par l'ordonnance 2025-1247, l'alinéa étant maintenu jusqu'à sa reprise par décret : à relire pour une opération de 2027.
 
 ## Méthodes proposées (jamais imposées)
 

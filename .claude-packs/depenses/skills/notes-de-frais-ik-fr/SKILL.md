@@ -4,7 +4,7 @@ description: "Rembourser des notes de frais et des kilomètres. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 09/10/2026 et le 29/11/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 09/10/2026 et le 02/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Rembourser des notes de frais et des kilomètres
 
@@ -176,6 +176,7 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
 - **Appliquer les limites des salariés à un dirigeant non salarié.**
 - **Utiliser le barème d'une autre année.** Les valeurs de la fiche sont celles de 2026 (repas, nuits) et du barème des dépenses de 2025.
 - **Prendre la revalorisation de 3,2 % des agents de l'État pour une règle générale** : elle ne vise pas les salariés du privé.
+- **Croire que le barème forfaitaire dispense de prouver les déplacements, ou jeter les justificatifs trop tôt** (remesure du 02/12/2026). Le forfait dispense de justifier la dépense réelle, pas le déplacement : la réalité du trajet professionnel et les kilomètres se prouvent (règle de réponse 4 ci-dessus), sinon l'indemnité est réintégrée. Conserver le relevé des trajets et les pièces au moins six ans : pour l'Urssaf, à compter de leur établissement (CSS L243-16, version du 23/12/2018) ; pour le fisc, six ans à compter de la dernière opération (LPF L102 B, version en vigueur au 02/12/2026), porté à **dix ans** pour les pièces dont le délai expire après le 01/01/2027 (version à venir du même article, lue sur Légifrance le 02/12/2026). Conseiller de garder dix ans.
 
 ## Méthodes proposées (jamais imposées)
 

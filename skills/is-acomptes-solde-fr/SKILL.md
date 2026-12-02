@@ -4,7 +4,7 @@ description: "Payer le juste impôt sur les sociétés. Méthode professionnelle
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 19/11/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 19/11/2026 et le 02/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Payer le juste impôt sur les sociétés
 
@@ -102,6 +102,7 @@ quand les montants sont importants. La fiche calcule et montre les voies, elle n
 - **Croire que les acomptes versés sont perdus en cas de déficit.** Ils s'imputent ou se restituent, et les acomptes à venir peuvent être réduits (modulation, non calculée ici).
 - **Transposer les dates du 15 à une clôture qui n'est pas au 31 décembre.** Pour une autre clôture, les dates viennent de la table de l'annexe III au CGI (art. 360 bis), pas des quatre 15 du calendrier civil ; un exercice plus court ou plus long a un nombre d'acomptes différent, non calculé.
 - **Compter sur un report quand une échéance tombe un samedi, un dimanche ou un jour férié.** Aucun report n'est relevé dans les textes lus le 03/10/2026 (CGI art. 1668, annexe III art. 360 bis, BOFiP BOI-IS-DECLA-20-10 et 20-20, impots.gouv) : l'outil rend la date avec sa mention et la veille ouvrée.
+- **Calculer l'impôt de référence, ou un acompte, sur le chiffre d'affaires ou sur le résultat comptable** (remesure du 02/12/2026). La base est le résultat fiscal du dernier exercice clos (CGI 1668, 1, relu sur Légifrance le 02/12/2026) : résultat comptable plus les charges non déductibles, dont l'impôt sur les sociétés lui-même (CGI 213, version du 01/07/2026) et les amendes et pénalités (CGI 39, 2), moins les déductions. Le chiffre d'affaires ne sert qu'au seuil du taux réduit et aux seuils des grandes entreprises. Si l'énoncé ne donne que le résultat comptable, demander ces réintégrations ou les poser une à une avant de chiffrer.
 
 ## Méthodes proposées (jamais imposées)
 

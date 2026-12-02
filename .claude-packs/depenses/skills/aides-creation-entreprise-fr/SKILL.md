@@ -4,7 +4,7 @@ description: "Quelles aides pour créer mon entreprise ?. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 29/11/2026, sauf 20 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 18/11/2026 et le 02/12/2026, sauf 20 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Quelles aides pour créer mon entreprise ?
 
@@ -239,6 +239,7 @@ France Travail pour l'ARCE et le cumul ; dire la divergence plutôt que choisir 
   maintenue.
 - **Un seul chiffre sans dire d'où il vient.** Chaque taux et chaque date vient avec sa source (page officielle) et sa date.
 - **Avancer de mémoire** un taux, un seuil, un délai ou un calendrier que la fiche ne donne pas, ou le tirer d'un blog : dire qu'il n'est pas relevé et où le lire (voir règle 4 du contrat de réponse).
+- **Dire qu'un micro-entrepreneur a l'exonération d'impôt sur les bénéfices « en ZFRR » sans savoir laquelle** (remesure du 02/12/2026). En ZFRR « simple », il faut être au régime réel, de plein droit ou sur option (CGI 44 quindecies A, I, B) : le micro en est exclu. En ZFRR+, les régimes micro sont admis (I, A, qui renvoie aux articles 50-0 et 102 ter). Texte en vigueur depuis le 21/02/2026, lu sur Légifrance le 02/12/2026 ; même règle sur la fiche F31139 de service-public (page datée du 21/02/2026). Avant de trancher, demander la commune et lire son classement (ZFRR, bénéficiaire du zonage ou ZFRR+) sur l'outil officiel R69377 ; ne jamais répondre oui ou non sans ce classement.
 
 ## Méthodes proposées (jamais imposées)
 
