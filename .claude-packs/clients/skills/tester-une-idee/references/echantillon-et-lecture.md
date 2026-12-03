@@ -32,7 +32,7 @@ Un test à 200 personnes avec seuil de succès de 8 (4 %). Si le vrai taux est e
 
 ## Entretiens : un autre calcul
 
-Un entretien n'estime pas un taux. Il sert à trouver ce qui existe. Probabilité de ne jamais rencontrer un problème qui touche 30 % du public : 16,8 % avec 5 entretiens, 5,8 % avec 8, 2,8 % avec 10. Voir `entretiens-qui-ne-mentent-pas`.
+Un entretien n'estime pas un taux. Il sert à trouver ce qui existe. Probabilité de ne jamais rencontrer un problème qui touche 30 % du public : 16,8 % avec 5 entretiens, 5,8 % avec 8, 2,8 % avec 10. Ce calcul suppose des personnes tirées au hasard : avec des proches, il ne vaut plus. Voir `entretiens-qui-ne-mentent-pas`.
 
 ## Erreurs de lecture fréquentes
 

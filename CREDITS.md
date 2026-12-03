@@ -2230,9 +2230,11 @@ Aucune source datée n'est rattachée à cette compétence.
 - Eric Ries, billet de blog sur le produit minimum viable (startuplessonslearned.com, adresse de 2009/08) <https://www.startuplessonslearned.com/2009/08/minimum-viable-product-guide.html>, relevée le 11/10/2026
 - Eric Ries, billet sur les indicateurs flatteurs (startuplessonslearned.com, 2009-12) <https://www.startuplessonslearned.com/2009/12/why-vanity-metrics-are-dangerous.html>, relevée le 11/10/2026
 - Eric Ries, billet « What is Customer Development » (startuplessonslearned.com, 2008-11) <https://www.startuplessonslearned.com/2008/11/what-is-customer-development.html>, relevée le 11/10/2026
+- Greg Guest, Emily Namey, Mario Chen, A simple method to assess and report thematic saturation in qualitative research, PLOS ONE 15(5) : e0232076, 05/05/2020 <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076>, relevée le 03/12/2026
 - Jason Cohen, Make your MVP a SLC instead, A Smart Bear, 22/08/2017 <https://asmartbear.com/slc/slc.pdf>, relevée le 11/10/2026
 - LEANSpark, page du Lean Canvas <https://leanspark.ai/leancanvas>, relevée le 11/10/2026
-- Michael Lynch, compte rendu de lecture de The Mom Test (mtlynch.io) <https://mtlynch.io/book-reports/the-mom-test/>, relevée le 11/10/2026
+- Maria Rosala, How Many Participants for a UX Interview?, Nielsen Norman Group, 31/10/2021 <https://www.nngroup.com/articles/interview-sample-size/>, relevée le 03/12/2026
+- Michael Lynch, compte rendu de lecture de The Mom Test (mtlynch.io) <https://mtlynch.io/book-reports/the-mom-test/>, relevée le 03/12/2026
 - Pretotyping.org, présentation du prétotypage (Alberto Savoia) <https://www.pretotyping.org/>, relevée le 11/10/2026
 - Product Compass, How to Build the Right Product with Alberto Savoia (article, accès partiellement payant) <https://www.productcompass.pm/p/how-to-build-the-right-product-with>, relevée le 11/10/2026
 - Rob Fitzpatrick, The Mom Test (page du livre, momtestbook.com) <https://www.momtestbook.com/>, relevée le 11/10/2026
@@ -2240,7 +2242,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Steve Blank, pages de la rubrique développement client de son blog (steveblank.com) <https://steveblank.com/category/customer-development/>, relevée le 11/10/2026
 - Université de Waterloo, diapositives de cours sur l'entretien sur le problème (cours qui cite Running Lean, O'Reilly, 2012) <https://student.cs.uwaterloo.ca/~cs445/Winter2026/Week02/02e_ProblemInterview_slides.pdf>, relevée le 11/10/2026
 - Wikipédia (en anglais), Customer development <https://en.wikipedia.org/wiki/Customer_development>, relevée le 11/10/2026
-- Yevgeniy Brikman, compte rendu de lecture de The Mom Test (ybrikman.com), 29/03/2023 <https://www.ybrikman.com/blog/2023/03/29/the-mom-test/>, relevée le 11/10/2026
+- Yevgeniy Brikman, compte rendu de lecture de The Mom Test (ybrikman.com), 29/03/2023 <https://www.ybrikman.com/blog/2023/03/29/the-mom-test/>, relevée le 03/12/2026
 
 ## Écrire les textes de mon site qui font vendre (`textes-site-qui-vendent`)
 

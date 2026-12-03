@@ -4,7 +4,7 @@ description: "Tester une idée avant de la lancer. Méthode professionnelle, ave
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 03/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Tester une idée avant de la lancer
 
@@ -79,7 +79,7 @@ C'est l'ordre de la fiche, composé d'éléments que les auteurs ne partagent pa
 
 ## Méthodes proposées (jamais imposées)
 
-1. **Hypothèse, test, décision (en trois semaines)** : écrire l'hypothèse XYZ et les seuils, faire 8 à 12 entretiens sur le passé, lancer une pré-vente ou une page d'attente avec un bouton d'achat, lire le résultat avec la table, appliquer la règle de décision écrite. Détails : [Écrire l'hypothèse et le seuil avant le test](references/hypothese-et-seuil.md), [Entretiens qui ne mentent pas](references/entretiens-qui-ne-mentent-pas.md), [Tests de comportement](references/tests-de-comportement.md).
+1. **Hypothèse, test, décision (en trois semaines)** : écrire l'hypothèse XYZ et les seuils, faire des entretiens sur le passé, lancer une pré-vente ou une page d'attente avec un bouton d'achat, lire le résultat avec la table, appliquer la règle de décision écrite. Nombre d'entretiens, choix de ma méthode : par type de client, relire après 5 ou 6 entretiens (départ conseillé par Rosala, Nielsen Norman Group, 2021) ; ajouter 2 ou 3 entretiens tant qu'arrive du neuf qui pèse sur la décision ; viser une douzaine si la décision engage de l'argent, si un problème minoritaire compte ou si le public est varié. Détails : [Écrire l'hypothèse et le seuil avant le test](references/hypothese-et-seuil.md), [Entretiens qui ne mentent pas](references/entretiens-qui-ne-mentent-pas.md), [Tests de comportement](references/tests-de-comportement.md).
 2. **Service fait à la main d'abord** : quand le produit est compliqué à fabriquer, vendre le résultat à 3 à 5 clients et le rendre à la main, en comptant les heures, avant de construire. Détails : [Tests de comportement](references/tests-de-comportement.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Exemple chiffré complet (hypothèse, test, résultats, décision) : [Exemple chiffré complet : de l'hypothèse à la décision](references/exemple-chiffre.md). Décision et pièges : [Décider (continuer, pivoter, abandonner) et éviter les pièges](references/decision-et-pieges.md). Questions à poser : [Questions à poser](references/questions-a-poser.md). Désaccords des auteurs : [Désaccords des auteurs et des sources](references/divergences-des-sources.md). Vocabulaire : [Glossaire](references/glossaire.md).
