@@ -4,7 +4,7 @@ description: "Ai-je le droit de contacter ce prospect ?. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 19/09/2026 et le 19/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 19/09/2026 et le 03/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Ai-je le droit de contacter ce prospect ?
 
@@ -124,6 +124,7 @@ CNIL du 10/06/2026 (« communications par voie électronique ») et du 16/10/202
   à une lettre d'information.
 - **Traiter les cas sensibles comme les autres** : mineurs, données de santé, secteurs
   réglementés, personnes hors Union européenne demandent un avis humain.
+- **Ne pas chiffrer le risque, ou parler encore du délai de 60 jours après un refus** (remesure du 03/12/2026). Démarcher un particulier par téléphone sans son consentement préalable (L223-1, depuis le 11/08/2026 ; hors contrat en cours en rapport avec son objet et prospection pour la presse, L223-5) expose à une amende administrative de **75 000 €** au plus pour une personne physique et **375 000 €** pour une personne morale (C. conso. L242-16, version du 26/07/2020, lue sur Légifrance le 03/12/2026, pour les manquements aux articles L223-1 à L223-5), et le contrat conclu à la suite de cet appel est nul (L223-1). Donner ces montants dans toute réponse sur le démarchage téléphonique. Hors téléphone : la prospection par messagerie, courriel ou réseau social pour des travaux de rénovation énergétique, d'énergie renouvelable ou d'adaptation du logement, interdite hors contrat en cours (L223-8), expose au même plafond et à la nullité du contrat (L242-16-1, en vigueur depuis le 02/07/2025). Le délai de 60 jours avant de rappeler une personne qui a refusé n'est plus dans D223-9 depuis le 11/08/2026 (décret n° 2026-662) : si la personne s'oppose à la poursuite de l'appel, y mettre fin sans délai et ne plus la contacter (L221-16), sans évoquer de délai.
 
 ## Méthodes proposées (jamais imposées)
 

@@ -527,6 +527,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Code de commerce, article L441-10 (délais de paiement, pénalités de retard, indemnité forfaitaire) et article D441-5 (montant de l'indemnité : 40 €) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392>, relevée le 19/11/2026
 - Code de la consommation, L641-1 et L242-10 (amendes médiateur et information à distance) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563241/2026-06-19>, relevée le 18/11/2026
+- Code de la consommation, annexe à l'article D211-2 (modèle d'encadré pour les ventes de biens hors animaux domestiques ; en vigueur depuis le 01/10/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045981314>, relevée le 03/12/2026
+- Code de la consommation, art. D211-2 (encadré sur les garanties légales dans les conditions générales de vente ; version issue du décret n° 2022-946 du 29/06/2022, en vigueur depuis le 01/10/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045987267>, relevée le 03/12/2026
 - Code de la consommation, articles L217-3 à L217-13 (garantie légale de conformité, délai de 30 jours, prolongation de 6 mois après réparation) <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032221271/>, relevée le 18/11/2026
 - LegiFiscal, Taux d'intérêt légal pour le 2d semestre 2026 (arrêté du 26/06/2026, JO du 30/06/2026) <https://www.legifiscal.fr/actualites-fiscales/4555-taux-interet-legal-2d-semestre-2026.html>, relevée le 27/09/2026
 - Service-Public Pro, délais de paiement et pénalités entre professionnels (F23211, vérifiée le 07/08/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23211>, relevée le 18/11/2026
@@ -1007,7 +1009,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Ai-je le droit de contacter ce prospect ? (`droit-de-contacter-fr`)
 
-- Article D223-9 du code de la consommation, version en vigueur jusqu'au 10 août 2026 inclus <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046422695>, relevée le 18/11/2026
+- Article D223-9 du code de la consommation, version en vigueur jusqu'au 10 août 2026 inclus <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046422695>, relevée le 03/12/2026
 - Article L223-1 du code de la consommation, version en vigueur jusqu'au 11 août 2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155931>, relevée le 18/11/2026
 - CNIL, Communications par voie électronique aux prospects et clients : quelles règles respecter ? <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 19/11/2026
 - CNIL, Reconstitution d'adresses électroniques professionnelles : dans quel cadre est-ce autorisé ? <https://www.cnil.fr/fr/reconstitution-adresses-professionnelles-quel-cadre>, relevée le 19/11/2026
@@ -1021,6 +1023,10 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - CNIL, recommandations aux réutilisateurs de données publiées sur internet, document du 12 juin 2024 <https://www.cnil.fr/sites/default/files/2024-06/recommandations_reutilisateurs_donnees_publiees_sur_internet.pdf#page=47>, relevée le 19/09/2026
 - CNIL, utiliser une liste repoussoir pour respecter l'opposition <https://www.cnil.fr/fr/comment-utiliser-une-liste-repoussoir-pour-respecter-lopposition-la-prospection>, relevée le 19/09/2026
 - CNIL, vente de fichiers clients <https://www.cnil.fr/fr/vente-de-fichiers-clients-la-cnil-rappelle-les-regles>, relevée le 19/09/2026
+- Code de la consommation, art. D223-9, version en vigueur depuis le 11/08/2026 (décret n° 2026-662 du 23/07/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054491498>, relevée le 03/12/2026
+- Code de la consommation, art. L221-16, version en vigueur depuis le 11/08/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830288>, relevée le 03/12/2026
+- Code de la consommation, art. L242-16 (manquements aux articles L223-1 à L223-5 : amende administrative jusqu'à 75 000 € pour une personne physique, 375 000 € pour une personne morale ; version en vigueur depuis le 26/07/2020) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155954>, relevée le 03/12/2026
+- Code de la consommation, art. L242-16-1 (manquements à l'article L223-8 : même plafond d'amende ; contrat conclu en violation nul ; créé par la loi n° 2025-594, en vigueur depuis le 02/07/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051828392>, relevée le 03/12/2026
 - Code de la consommation, article L223-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830285>, relevée le 18/11/2026
 - Code de la consommation, article L223-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830279>, relevée le 18/11/2026
 - Code des postes et des communications électroniques, article L34-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155961>, relevée le 18/11/2026
@@ -1439,9 +1445,14 @@ Aucune source datée n'est rattachée à cette compétence.
 - BOFiP, BOI-RSA-CHAMP-20-50-10-20 (allocations forfaitaires pour frais : cas des dirigeants de sociétés et assimilés, § 180, CGI art. 80 ter) <https://bofip.impots.gouv.fr/doctrine/pgp/5616-PGP>, relevée le 29/11/2026
 - BOFiP, BOI-TVA-DECLA-40-10-20 : franchise en base, conséquences (01/07/2026) <https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701>, relevée le 19/11/2026
 - BOFiP, BOI-TVA-DED-30-30-10 (exclusions du droit à déduction : dépenses de logement des dirigeants et du personnel, CGI annexe II art. 206, IV-2-2°) <https://bofip.impots.gouv.fr/bofip/1190-PGP>, relevée le 29/11/2026
+- BOSS, communiqué du 30/10/2026 sur l'évolution du traitement social des frais de trajet domicile-travail <https://boss.gouv.fr/portail/accueil/actualites-boss-et-rescrits/actualites-boss/2026/octobre/evolution-du-traitement-social-1.html>, relevée le 03/12/2026
+- BOSS, frais professionnels, § 415 et § 820 (version au 01/01/2026) <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/frais-professionnels.html>, relevée le 03/12/2026
 - Code de la sécurité sociale, art. L243-16 (documents servant au calcul et au contrôle des cotisations conservés au moins six ans ; version en vigueur depuis le 23/12/2018) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037853712>, relevée le 02/12/2026
 - Code de la sécurité sociale, article R243-6 : dates limites de paiement des cotisations et de dépôt de la DSN <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 29/11/2026
+- Décret n° 2026-974 du 20/10/2026 (JO du 21/10/2026), plafonds d'exonération des frais de trajet domicile-travail <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055002925>, relevée le 03/12/2026
 - Entreprendre Service Public, Indemnité de frais de repas : relèvement des seuils d'exonération <https://entreprendre.service-public.gouv.fr/actualites/A17991>, relevée le 18/11/2026
+- Entreprendre.service-public.gouv.fr, actualité A18926 (plafonds de la prise en charge des frais de carburant ; publiée le 24/10/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18926>, relevée le 03/12/2026
+- Entreprendre.service-public.gouv.fr, fiche F38462 « Prise en charge des frais de carburant » (vérifiée le 02/11/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F38462>, relevée le 03/12/2026
 - L'Expert-Comptable.com : Indemnités kilométriques ou frais réels ? <https://www.l-expert-comptable.com/a/52884-indemnites-kilometriques-ou-frais-reels.html>, relevée le 29/11/2026
 - Livre des procédures fiscales, art. L102 B (conservation des pièces : six ans ; dix ans pour les pièces dont le délai de conservation expire après le 01/01/2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041471233>, relevée le 02/12/2026
 - Propulse by CA : Remboursement des frais professionnels, guide complet <https://propulsebyca.fr/comptabilite/remboursement-frais-professionnels>, relevée le 29/11/2026
@@ -1555,6 +1566,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code de la sécurité sociale, art. L137-15 (forfait social ; intéressement non assujetti sous 250 salariés) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047452686>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. L137-16 (taux de 20 % de la contribution de l'article L137-15) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044626637>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. L241-13 (réduction générale dégressive : la prime de partage de la valeur majore la rémunération prise en compte pour le coefficient) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280526>, relevée le 19/11/2026
+- Code de la sécurité sociale, art. L241-13 (réduction générale dégressive ; III : rémunération du coefficient majorée de la prime de partage de la valeur ; version en vigueur depuis le 01/01/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280526>, relevée le 03/12/2026
 - Code de la sécurité sociale, art. L242-1 II 1° (sont exclues de l'assiette des cotisations de Sécurité sociale les sommes allouées au salarié au titre de l'intéressement prévu à l'article L3312-4 du Code du travail) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401>, relevée le 18/11/2026
 - Code du travail, art. L3312-3 (entreprises de un à moins de deux cent cinquante salariés : les dirigeants et le conjoint collaborateur peuvent bénéficier de l'intéressement) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038610155>, relevée le 18/11/2026
 - Code du travail, art. L3312-4 (sommes d'intéressement exclues de l'assiette des cotisations de Sécurité sociale, sans substitution à un élément de rémunération sauf délai de douze mois) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037075048>, relevée le 18/11/2026

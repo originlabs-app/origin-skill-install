@@ -4,7 +4,7 @@ description: "Rembourser des notes de frais et des kilomètres. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 09/10/2026 et le 02/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 09/10/2026 et le 03/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Rembourser des notes de frais et des kilomètres
 
@@ -162,7 +162,7 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
 - **Appliquer le barème trajet par trajet.** Il se calcule sur la distance annuelle du véhicule : le premier trajet de janvier et celui de décembre ne valent pas la même somme.
 - **Payer un taux au kilomètre unique au-dessus du barème.** Un taux fixe de 0,60 € dépasse le barème d'un 5 CV au-delà d'environ 5 740 km sur l'année : la partie excédentaire est requalifiée.
 - **Rembourser le carburant en plus des indemnités kilométriques.** Le barème le couvre déjà ; seuls péages et stationnement s'ajoutent, sur justificatif.
-- **Verser des indemnités pour les trajets domicile-travail.** Hors du barème professionnel : autre régime (prime transport, forfait mobilités durables), à confirmer.
+- **Verser des indemnités kilométriques pour le trajet domicile-travail sans vérifier que le salarié est contraint d'utiliser son véhicule.** La simple convenance personnelle n'ouvre pas l'exonération (BOSS, frais professionnels, § 415 et § 820).
 - **Oublier la puissance fiscale** (ligne P.6 de la carte grise) ou confondre avec la puissance réelle : la ligne du barème en dépend.
 - **Oublier la majoration de 20 % d'un véhicule électrique**, ou l'appliquer à un hybride : elle vise les véhicules électriques.
 - **Rembourser un repas forfaitairement au-dessus de la limite sans justificatif**, et croire le tout exonéré.
@@ -177,6 +177,7 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
 - **Utiliser le barème d'une autre année.** Les valeurs de la fiche sont celles de 2026 (repas, nuits) et du barème des dépenses de 2025.
 - **Prendre la revalorisation de 3,2 % des agents de l'État pour une règle générale** : elle ne vise pas les salariés du privé.
 - **Croire que le barème forfaitaire dispense de prouver les déplacements, ou jeter les justificatifs trop tôt** (remesure du 02/12/2026). Le forfait dispense de justifier la dépense réelle, pas le déplacement : la réalité du trajet professionnel et les kilomètres se prouvent (règle de réponse 4 ci-dessus), sinon l'indemnité est réintégrée. Conserver le relevé des trajets et les pièces au moins six ans : pour l'Urssaf, à compter de leur établissement (CSS L243-16, version du 23/12/2018) ; pour le fisc, six ans à compter de la dernière opération (LPF L102 B, version en vigueur au 02/12/2026), porté à **dix ans** pour les pièces dont le délai expire après le 01/01/2027 (version à venir du même article, lue sur Légifrance le 02/12/2026). Conseiller de garder dix ans.
+- **Trancher le cas d'un salarié qui roule avec sa voiture sans savoir si le trajet est professionnel ou domicile-travail** (remesure du 03/12/2026). Demander d'abord la nature des trajets. Un déplacement professionnel ouvre les indemnités kilométriques au barème. Le trajet domicile-travail suit d'autres conditions : lorsque le salarié est contraint d'utiliser son véhicule, l'employeur peut lui verser soit une prime carburant ou recharge, soit des indemnités kilométriques (BOSS, frais professionnels, § 820, version au 01/01/2026, lu le 03/12/2026). La prime est facultative (C. trav. L3261-3), fixée par accord ou, à défaut, par décision de l'employeur (L3261-4), selon les mêmes modalités pour tous les salariés éligibles et en fonction de la distance (R3261-11). En droit commun, elle est réservée aux salariés remplissant les conditions de L3261-3 et ne se cumule pas avec la prise en charge de l'abonnement de transport public. **Pour les sommes versées jusqu'au 31/12/2026**, ces conditions d'éligibilité sont assouplies et ce non-cumul est suspendu, pour le carburant comme pour la recharge électrique (BOSS, communiqué du 30/10/2026 ; modalités à préciser par le projet de loi de finances pour 2027). Exonération de cotisations et contributions sociales en droit commun : 600 € par an et par salarié au total pour le carburant, la recharge électrique et le forfait mobilités durables, dont 300 € au plus pour le carburant ; 900 € (ou le montant de l'abonnement s'il est supérieur) en cas de cumul du forfait mobilités durables avec l'abonnement de transport public. Pour les sommes versées jusqu'au 31/12/2026, ces montants sont portés à **1 000 €** (décret n° 2026-974 du 20/10/2026, art. 2) ; le plafond est annuel, sans prorata, et les sommes déjà versées en 2026 comptent (BOSS, 30/10/2026). Pour l'impôt sur le revenu, le texte en vigueur au 03/12/2026 reste à 600 € dont 300 € pour le carburant (CGI art. 81, 19° ter b) : ne pas affirmer un relèvement à 1 000 €. Ne jamais dire qu'une somme domicile-travail est « impossible » sans avoir présenté ces deux voies.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -259,9 +260,8 @@ partir des résultats du calcul, avec les hypothèses en légende ; il ne préte
 
 ## Ce qui n'est pas relevé
 
-Le montant des cotisations et de la CSG-CRDS sur la part requalifiée ; l'impôt sur le revenu et l'option pour les frais réels d'un salarié ; les limites d'exonération des années autres que 2026 (un frais daté d'une autre année
-n'est pas calculé) ; le barème revalorisé des dépenses de 2026 ; les frais des indépendants (repas, forfaits) ; les forfaits et indemnités hors métropole ; l'indemnité kilométrique vélo, le forfait mobilités durables et les
-trajets domicile-travail ; les frais de représentation, cadeaux et avantages en nature (véhicule de société, carte carburant) ; les conditions propres à une convention collective. Pour chacun, le dire et orienter vers la page
+Le montant des cotisations et de la CSG-CRDS sur la part requalifiée ; le calcul de l'impôt sur le revenu et l'option pour les frais réels d'un salarié ; les limites d'exonération des années autres que 2026 (un frais daté d'une autre année
+n'est pas calculé) ; le barème revalorisé des dépenses de 2026 ; les frais des indépendants (repas, forfaits) ; les forfaits et indemnités hors métropole ; l'indemnité kilométrique vélo ; les conditions du forfait mobilités durables ; le calcul des trajets domicile-travail par l'outil (la fiche n'en donne que les voies, les conditions et les plafonds, dans ses pièges, remesure du 03/12/2026) ; les frais de représentation, cadeaux et avantages en nature (véhicule de société, carte carburant) ; les conditions propres à une convention collective. Pour chacun, le dire et orienter vers la page
 Urssaf, le texte officiel ou un professionnel.
 
 ## Annexes

@@ -4,7 +4,7 @@ description: "Vérifier mes conditions générales de vente. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/09/2026 et le 19/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/09/2026 et le 03/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vérifier mes conditions générales de vente
 
@@ -129,6 +129,7 @@ leurs dérogations, service-public.gouv.fr pour la garantie) et le relire avant 
 - **Juger « conforme » un texte incomplet** : dire ce qui n'a pas été contrôlé (la liste
   « ce qui n'est pas contrôlé ») et la rendre au client.
 - **Croire qu'un secteur réglementé suit le droit commun** des CGV : des règles propres s'ajoutent.
+- **Oublier l'encadré obligatoire sur les garanties légales dans des CGV de vente de biens à des consommateurs** (remesure du 03/12/2026). Les conditions générales doivent comporter un encadré qui informe le consommateur des modalités de mise en œuvre des garanties légales, rédigé selon le modèle annexé (C. conso. D211-2 et son annexe, issus du décret n° 2022-946 du 29/06/2022, en vigueur depuis le 01/10/2022, lus sur Légifrance le 03/12/2026). Le modèle rappelle les deux ans de la garantie légale de conformité à compter de la délivrance et la garantie des vices cachés. Le citer dans toute relecture de CGV de vente de biens à des consommateurs, à côté de la présomption (24 mois, 12 mois pour un bien d'occasion, L217-7) et de la durée de deux ans (L217-3).
 
 ## Méthodes proposées (jamais imposées)
 

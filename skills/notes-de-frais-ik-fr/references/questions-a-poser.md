@@ -20,7 +20,7 @@ si le statut est inconnu, c'est lui.
 | Facture au nom de l'entreprise | « Le ticket ou la facture est-il au nom de l'entreprise, avec la TVA ? » | Non, TVA non comptée | La TVA récupérable |
 | Régime de TVA | « L'entreprise est-elle en franchise en base de TVA ? » | Assujettie | Toute TVA récupérable |
 | Mois de paie et effectif | « Avec quelle paie versez-vous ces frais, et combien de salariés ? » | Non daté | La date des cotisations sur la part requalifiée |
-| Trajets domicile-travail | « Ces kilomètres sont-ils des trajets domicile-travail ? » | Professionnels | Ils sortent du barème professionnel |
+| Trajets domicile-travail | « Ces kilomètres sont-ils des trajets domicile-travail ? » | Professionnels | Autres conditions : indemnités kilométriques seulement si le salarié est contraint d'utiliser son véhicule, ou prime carburant ou recharge ; l'outil ne les chiffre pas |
 
 ## Questions qui ouvrent un débat et restent à la personne
 
