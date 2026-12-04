@@ -2348,6 +2348,7 @@ Aucune source datée n'est rattachée à cette compétence.
 ## Remplir ma déclaration de TVA mensuelle ou trimestrielle (`tva-ca3-fr`)
 
 - BOFiP - États récapitulatifs des clients et déclaration européenne de services (BOI-TVA-DECLA-20-20-40) <https://bofip.impots.gouv.fr/bofip/979-PGP.html/identifiant=BOI-TVA-DECLA-20-20-40-20220216>, relevée le 19/11/2026
+- CGI, annexe IV, article 28-00 A <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043644622>, relevée le 04/12/2026
 - CGI, art. 269, 2, c (exigibilité des prestations de services à l'encaissement, ou d'après les débits sur option ; version en vigueur depuis le 01/01/2023, abrogation au 01/01/2027 par l'ordonnance 2025-1247 avec maintien de l'alinéa jusqu'à sa reprise réglementaire) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042914678>, relevée le 02/12/2026
 - Code général des impôts, annexe II, article 242-0 C <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030066036>, relevée le 18/11/2026
 - Code général des impôts, article 269 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053545646>, relevée le 19/11/2026

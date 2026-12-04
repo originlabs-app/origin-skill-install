@@ -4,7 +4,7 @@ description: "Remplir ma déclaration de TVA mensuelle ou trimestrielle. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 09/07/2026 et le 02/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 09/07/2026 et le 04/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Remplir ma déclaration de TVA mensuelle ou trimestrielle
 
@@ -47,13 +47,19 @@ achats professionnels », vérifiée le 24/09/2026 ; impots.gouv.fr « Comment d
 achats », modifiée le 14/10/2026) : biens et services liés au logement fourni gratuitement aux
 dirigeants et au personnel, ce qui vise aussi une **nuit d'hôtel ou une location d'hébergement pour le
 dirigeant** (exemple donné par la page service-public, relue le 19/11/2026), et le transport de personnes
-(taxi, VTC) ; cadeaux dont la valeur unitaire TTC dépasse le seuil par objet, par an
-et par bénéficiaire (les deux pages officielles divergent : 65 EUR sur impots.gouv.fr, 73 EUR sur
-service-public.gouv.fr ; ne pas trancher de mémoire, renvoyer à BOI-TVA-DED-30-30-50) ; biens et
+(taxi, VTC) ; cadeaux dont la valeur unitaire dépasse **73 € TTC** par objet, par an et par
+bénéficiaire (annexe IV au CGI, art. 28-00 A, en vigueur depuis le 12/06/2021,
+lu le 04/12/2026). Au-delà du seuil, aucune TVA du cadeau n'est déductible ; biens et
 services utilisés à plus de 90 % pour des besoins étrangers à l'entreprise ; véhicules conçus pour
 le transport de personnes ou à usage mixte inscrits à l'actif (hors transport de voyageurs, location
 soumise à TVA, auto-écoles) ; carburant des véhicules de tourisme déductible à 80 %. **Avant de dire
 « oui, vous pouvez déduire », demander la nature de la dépense** et vérifier le taux appliqué.
+
+Pour les cadeaux, se référer à l'article 28-00 A. La page impots.gouv.fr affiche
+encore 65 € TTC et la fiche Service Public inverse le sens de l'exception.
+À partir du 01/01/2027, l'article L221-27 du code des impositions sur les biens et
+services renvoie à un arrêté ministériel pour le montant du seuil, dans la limite
+de 100 €. Le montant applicable reste à vérifier dans cet arrêté, non lu au 04/12/2026.
 
 **TVA déductible oubliée.** Elle se récupère sur une déclaration déposée au plus tard le 31 décembre
 de la deuxième année qui suit celle de l'omission (une facture de mars 2026 : jusqu'au 31/12/2028 ;
