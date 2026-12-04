@@ -12,7 +12,8 @@
   constante, texte non relu en ligne à ce jour).
 - **Report (prorogation)** : passage de l'échéance au premier jour ouvrable suivant quand elle
   tombe un samedi, un dimanche ou un jour férié ; il joue pour un délai de procédure (article 642
-  du code de procédure civile) et un délai de rupture du CDI (R1231-1), pas pour les autres.
+  du code de procédure civile), un délai de rupture du CDI (R1231-1) et le délai maximal d’un mois
+  de la sanction disciplinaire (R1332-3, qui vise aussi les jours chômés).
 - **Zone** : métropole, Alsace-Moselle, ou un territoire d'outre-mer (Guadeloupe, Martinique,
   Guyane, La Réunion, Mayotte) ; elle fixe la liste des jours fériés.
 - **Pont** : jour ouvré entre un férié et un week-end, souvent accordé par l'entreprise ; ce n'est

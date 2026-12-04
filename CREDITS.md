@@ -862,11 +862,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Code de procedure civile, articles 640, 641 et 642 (computation et report des delais de procedure) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006411002>, relevée le 18/11/2026
 - Code du travail, article L1232-2 (entretien prealable : au moins 5 jours ouvrables) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901000>, relevée le 18/11/2026
-- Code du travail, article L1332-2 (sanction disciplinaire : au moins 2 jours ouvrables et au plus un mois apres l'entretien) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560074>, relevée le 18/11/2026
+- Code du travail, article L1332-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560074>, relevée le 04/12/2026
 - Code du travail, article L3133-1 (jours feries legaux) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020901>, relevée le 18/11/2026
 - Code du travail, article L3133-3-1 (jours fériés chômés définis par accord) <https://code.travail.gouv.fr/code-du-travail/l3133-3-1>, relevée le 10/10/2026
 - Code du travail, article L3133-4 (1er mai férié et chômé) <https://code.travail.gouv.fr/code-du-travail/l3133-4>, relevée le 10/10/2026
 - Code du travail, article R1231-1 (delai de rupture du CDI qui expire un samedi, un dimanche ou un jour ferie) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537730>, relevée le 18/11/2026
+- Code du travail, article R1332-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536885>, relevée le 04/12/2026
 - Code du travail, articles L3134-13 et L3134-1 (Alsace-Moselle : jours fériés chômés, Vendredi saint et 26 decembre ; Moselle, Bas-Rhin, Haut-Rhin) <https://code.travail.gouv.fr/code-du-travail/l3134-13>, relevée le 10/10/2026
 - Etalab, API Jours feries (calendrier.api.gouv.fr), zones d'outre-mer <https://calendrier.api.gouv.fr/jours-feries/>, relevée le 19/11/2026
 - Service-Public, Rupture conventionnelle d'un salarié du secteur privé (F19030) <https://entreprendre.service-public.gouv.fr/vosdroits/F19030>, relevée le 10/10/2026
@@ -1334,6 +1335,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail R1234-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816309>, relevée le 19/11/2026
 - Code du travail R1237-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047456645>, relevée le 18/11/2026
 - Code du travail numérique - indemnité légale de licenciement <https://code.travail.gouv.fr/fiche-ministere-travail/lindemnite-legale-de-licenciement>, relevée le 10/10/2026
+- Code du travail, article L1332-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560074>, relevée le 04/12/2026
+- Code du travail, article R1332-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536885>, relevée le 04/12/2026
 - Cour de cassation, chambre sociale, 12 juillet 1999, n° 97-43.641 <https://www.courdecassation.fr/decision/6079b1a79ba5988459c52df2>, relevée le 08/08/2026
 - Cour de cassation, chambre sociale, 17 avril 2019, n° 18-11.656 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000038440455>, relevée le 09/08/2026
 - Cour de cassation, chambre sociale, 18 décembre 2024, n° 23-15.897 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000050868534>, relevée le 08/08/2026

@@ -13,7 +13,8 @@ Une façon de procéder, pas une obligation. La personne peut sauter une étape.
 5. **Lire le dernier jour du délai.**
 6. **Appliquer le report selon la nature.** Délai de procédure ou de rupture du CDI : si le dernier
    jour est un samedi, un dimanche ou un férié, la date passe au premier jour ouvrable suivant.
-   Autre délai : aucun report automatique.
+   Pour le délai maximal d’un mois de la sanction disciplinaire, appliquer R1332-3, qui vise aussi
+   les jours chômés. Pour les autres délais, vérifier le texte applicable.
 7. **Dire ce qui reste à confirmer** : zone, nature, durée, accord ou convention plus favorable.
 
 Exemple : cinq jours ouvrables à partir du lundi 4 mai 2026, en métropole. Le 4 mai ne compte pas.

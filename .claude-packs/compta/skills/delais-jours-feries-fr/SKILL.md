@@ -4,7 +4,7 @@ description: "Calculer une date limite et connaître les jours fériés. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 19/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 04/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Calculer une date limite et connaître les jours fériés
 
@@ -66,12 +66,11 @@ exceptions, avant de connaître la zone ou la nature.
 - **Outre-mer.** Chaque territoire ajoute le jour d'abolition de l'esclavage : 27 avril à
   Mayotte, 22 mai en Martinique, 27 mai en Guadeloupe, 10 juin en Guyane, 20 décembre à La
   Réunion.
-- **Le report.** Un délai de procédure judiciaire et un délai de la rupture du CDI qui expirent un
-  samedi, un dimanche ou un jour férié sont prorogés au premier jour ouvrable suivant. Le samedi
-  est nommé en toutes lettres par ces textes (R1231-1, article 642 du Code de procédure civile) :
-  bien qu'il soit un jour ouvrable dans un décompte, un délai qui expire un samedi est reporté au
-  lundi (au mardi si le lundi est férié). Ce n'est pas une contradiction et il n'y a pas de doute
-  à soulever. Pour un autre délai, il n'y a **aucun report automatique** : la date tombe le jour même.
+- **Le report.** Un délai de procédure judiciaire (article 642 du Code de procédure civile) ou de
+  rupture du CDI (R1231-1) qui expire un samedi, un dimanche ou un jour férié passe au premier
+  jour ouvrable suivant. Le délai maximal d’un mois après le jour fixé pour l’entretien disciplinaire
+  suit sa propre règle (R1332-3), qui couvre aussi les jours chômés. Par exemple, une échéance un
+  samedi est reportée au lundi si celui-ci est ouvrable. Pour les autres délais, vérifier le texte applicable.
 - **Un délai en jours ouvrés ne tombe jamais** un samedi, un dimanche ou un férié : la question du
   report ne se pose pas.
 
@@ -85,7 +84,7 @@ exceptions, avant de connaître la zone ou la nature.
 | Fin du contrat après une rupture conventionnelle | Au plus tôt le lendemain de l'homologation (salarié protégé : le lendemain de l'autorisation de l'inspecteur du travail) | Sans objet | Service-Public F19030, lue le 10/10/2026 |
 | Convocation à l'entretien préalable | Au moins 5 jours ouvrables entre la présentation de la lettre et l'entretien | Oui (R1231-1) | C. trav. L1232-2, relevé le 07/10/2026 |
 | Envoi de la lettre de licenciement | Au moins 2 jours ouvrables après l'entretien | Oui (R1231-1) | C. trav. L1232-6 (date de relevé non portée sur le disque : à relire) |
-| Sanction disciplinaire | Au moins 2 jours ouvrables et au plus un mois après l'entretien | **Non** : délai du livre III, pas de report | C. trav. L1332-2, relevé le 07/10/2026 |
+| Sanction disciplinaire | Au moins 2 jours ouvrables et au plus un mois après l'entretien | **Oui**, pour le délai maximal d’un mois : samedi, dimanche, jour férié ou chômé | C. trav. L1332-2 et R1332-3, lus le 04/12/2026 |
 | Délai de procédure judiciaire | Jour de départ exclu ; en mois, de quantième à quantième | Oui, au premier jour ouvrable suivant | C. proc. civ. 640 à 642, relevés le 07/10/2026 |
 | Jours fériés légaux | Onze jours (liste ci-dessus) | Sans objet | C. trav. L3133-1, relevé le 07/10/2026 |
 
@@ -118,8 +117,8 @@ jamais le 3.
 - **Oublier un férié en semaine.** Le 8 mai 2026 est un vendredi : cinq jours ouvrables à partir du
   lundi 4 mai finissent le lundi 11 mai, pas le samedi 9.
 - **Croire que le report est universel.** Il joue pour la procédure judiciaire et la rupture du CDI ;
-  un délai de sanction disciplinaire ou un délai contractuel n'est pas reporté : ne pas attendre le
-  dernier jour.
+  le délai maximal de sanction disciplinaire a son propre report (R1332-3). Pour un délai
+  contractuel, vérifier le texte applicable.
 - **Ignorer la zone.** À Strasbourg, le Vendredi saint et le lundi de Pâques sont deux jours
   fériés de suite : un délai de rétractation signé le 19 mars 2026 y finit le mardi 7 avril. En
   Guadeloupe, le 27 mai est férié : un délai de 15 jours calendaires à partir du 12 mai 2026 finit

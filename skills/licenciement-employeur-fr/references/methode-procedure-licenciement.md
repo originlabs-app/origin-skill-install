@@ -23,7 +23,9 @@ sauf le dimanche et les jours fériés, jour de départ non compté (L1232-4, L1
 5. **Délai de réflexion** puis **notification** par lettre recommandée, au moins 2 jours
    ouvrables après l'entretien (L1232-6), recommandée avec avis de réception, avec des motifs précis et
    vérifiables, que l'employeur peut préciser de lui-même dans les 15 jours (R1232-13) ; sanction
-   disciplinaire au plus tard un mois après l'entretien (L1332-2).
+   disciplinaire au plus tard un mois après le jour fixé pour l'entretien (L1332-2). Si le dernier
+   jour tombe un samedi, un dimanche ou un jour férié ou chômé, reporter au premier jour ouvrable
+   suivant (R1332-3).
 6. **Préavis** (un mois de 6 mois à 2 ans d'ancienneté, deux mois au-delà, L1234-1) et
    **documents de fin** : certificat de travail, attestation France Travail, reçu pour
    solde de tout compte (dénonçable 6 mois, L1234-20), après paiement des congés payés non pris, dus même en

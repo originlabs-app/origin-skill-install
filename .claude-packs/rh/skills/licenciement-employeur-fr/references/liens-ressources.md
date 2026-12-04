@@ -25,6 +25,7 @@
 - L1332-4 prescription de deux mois : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901450
 - L1232-2 convocation à l'entretien préalable : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901000
 - L1232-6 notification du licenciement : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762096
+- R1332-3 report du délai maximal de sanction disciplinaire (lu le 04/12/2026) : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536885
 - L1332-2 sanction disciplinaire : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560074
 - Service-Public F2839 procédure de licenciement pour motif personnel : https://www.service-public.gouv.fr/particuliers/vosdroits/F2839
 - Service-Public F2234 sanctions disciplinaires : https://www.service-public.gouv.fr/particuliers/vosdroits/F2234

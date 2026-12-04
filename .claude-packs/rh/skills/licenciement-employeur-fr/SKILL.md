@@ -4,7 +4,7 @@ description: "Licencier un salarié en CDI (côté employeur). Méthode professi
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/07/2026 et le 02/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/07/2026 et le 04/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Licencier un salarié en CDI (côté employeur)
 
@@ -88,7 +88,13 @@ fériés ; le jour de départ ne compte pas) :
    aussi demander des précisions dans ces 15 jours, l'employeur disposant alors de 15 jours pour répondre
    (L1235-2, R1232-13).
 4. En disciplinaire, la sanction intervient au moins **2 jours ouvrables** et au plus **un mois** après
-   l'entretien (L1332-2 ; la prorogation ne s'y applique pas, ne pas attendre le dernier jour). Aucun fait
+   le jour fixé pour l'entretien (L1332-2). Si le dernier jour du délai d'un mois tombe un samedi,
+   un dimanche ou un jour férié ou chômé, l'échéance est reportée au premier jour ouvrable suivant
+   (R1332-3). Donner la date limite légale et, si elle diffère, la date avant report. Conseiller d’envoyer
+   la notification au plus tard le dernier jour ouvré qui précède l’échéance calculée sans report. Passé le délai
+   légal, ces faits ne peuvent plus être sanctionnés. Si l’échéance tombe un vendredi férié, le calcul
+   donne le lundi suivant hors jour férié, alors qu’une lecture à la lettre pourrait retenir le samedi,
+   qui est ouvrable. Vérifier les jours chômés propres à l’entreprise. Aucun fait
    fautif ne peut donner lieu à lui seul à l'engagement de poursuites disciplinaires plus de **deux mois**
    après le jour où l'employeur en a eu connaissance, sauf poursuites pénales dans ce délai (L1332-4). Ce délai vise le disciplinaire ; une insuffisance professionnelle n'est pas une faute :
    choisir le terrain (insuffisance ou faute) avant d'écrire la convocation et la lettre, sans mélanger les
