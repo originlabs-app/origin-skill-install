@@ -4,7 +4,7 @@ description: "Dois-je facturer la TVA, et à partir de quand ?. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 04/10/2026 et le 02/12/2026, sauf 10 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 04/10/2026 et le 04/12/2026, sauf 10 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Dois-je facturer la TVA, et à partir de quand ?
 
@@ -40,6 +40,11 @@ Les connaître, sinon donner la réponse pour chaque cas et poser la question de
   d'activité, et de l'année suivante, où le chiffre d'affaires de l'année de création se ramène à douze mois.
 - **Ventes ou services** : ventes de biens, logement et consommation sur place d'un côté ; autres prestations de
   l'autre. C'est la personne (aidée du modèle) qui classe son activité ; le doute se dit, il ne se tranche pas.
+- **Travaux immobiliers : fournit-on aussi les matériaux ?** Pour un artisan du bâtiment, c'est ce fait qui dit si
+  tout son chiffre d'affaires suit le plafond des services ou s'il est regardé comme ayant une activité mixte
+  (voir « Travaux du bâtiment » plus bas). Le métier décrit dit s'il s'agit de travaux immobiliers : hors bâtiment
+  (conseil, informatique, coiffure, par exemple), la réponse est non et la question ne se pose pas à la personne.
+  Pour des travaux immobiliers, la fourniture des matériaux se demande, elle ne se devine pas.
 - Utiles ensuite : le régime actuel, une option déjà exercée, la clientèle (professionnels ou particuliers), les
   investissements prévus.
 
@@ -97,6 +102,21 @@ ventes, et la part de services sous le plafond des services (le tableau de l'[ar
 « chiffre d'affaires total » et une colonne pour les prestations de services : la règle se lit dans le texte, lu le
 29/11/2026). 40 000 € de ventes et 40 000 € de services font
 80 000 € au global (sous 85 000 €) mais 40 000 € de services (au-dessus de 37 500 €) : la franchise cesse.
+
+**Travaux du bâtiment : la fourniture des matériaux change le plafond.** Les travaux immobiliers sont des prestations
+de services et relèvent en principe du plafond des services. « Toutefois, il est admis que lorsque les assujettis qui
+réalisent des travaux immobiliers fournissent non seulement la main d'œuvre mais également les matériaux ou matières
+premières entrant à titre principal dans l'ouvrage qu'ils sont chargés d'exécuter, ils sont considérés pour
+l'appréciation du chiffre d'affaires limite comme exerçant une activité mixte » ; « tel est notamment le cas des
+entrepreneurs du bâtiment ainsi que des peintres en bâtiment lorsqu'ils fournissent les produits et matériaux
+nécessaires à la réalisation de leurs travaux » ([BOFiP BOI-TVA-DECLA-40-10-10, § 170](https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701), version du
+01/07/2026, lu le 04/12/2026). La franchise suppose alors un chiffre d'affaires global sous 85 000 € et un chiffre
+d'affaires « se rapportant aux services fournis » sous 37 500 €. Un peintre qui a facturé 50 000 € en 2025, dont
+20 000 € de peintures fournies et 30 000 € de main-d'œuvre, reste en franchise ; compté entièrement en services, il
+l'aurait perdue au plus tard le 1er janvier 2026. Demander d'abord s'il fournit les matériaux entrant à titre principal dans
+l'ouvrage, puis la part des matériaux et celle de la main-d'œuvre : l'outil prend les matériaux en ventes et la
+main-d'œuvre en services (entrée `travaux_immobiliers_materiaux`), et pose la question quand elle change la conclusion.
+Le texte ne dit pas comment ventiler une facture globale : la ventilation vient des devis et factures de la personne.
 
 **Les années passées : dater la sortie.** Pour « suis-je en règle ? » ou « depuis quand devais-je la TVA ? », juger
 chaque année depuis le début d'activité, la plus ancienne d'abord ; la première sortie trouvée fixe le point de départ.
@@ -251,6 +271,8 @@ se redonne. Le mini-réel (option du simplifié pour la TVA au réel normal) n'a
   sont ramenés aux jours d'activité : les dépasser fait payer la TVA dès l'opération qui les franchit. Un bon démarrage
   peut aussi faire perdre la franchise au 1er janvier, même sous le plafond brut.
 - **Tenir un seul plafond pour une activité mixte.** Il y en a deux, et le plus bas l'emporte en cas de doute.
+- **Compter en services tout le chiffre d'affaires d'un artisan du bâtiment qui fournit ses matériaux.** Il est
+  regardé comme ayant une activité mixte (BOFiP § 170) : seule la part des services se compare à 37 500 €.
 - **Laisser son prix TTC inchangé quand la TVA arrive.** À 20 %, un sixième du prix part en TVA : 1 200 € TTC font
   1 000 € hors taxes.
 - **Facturer de la TVA en franchise, ou oublier la mention.** En franchise, pas de TVA sur la facture et la mention
