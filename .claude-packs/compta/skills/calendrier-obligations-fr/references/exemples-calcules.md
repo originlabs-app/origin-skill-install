@@ -67,15 +67,15 @@ réel normal, trimestrielle, jour de CA3 non connu ; aucun salarié. Horizon : d
 
 | Date | Échéance |
 | --- | --- |
-| 19/10/2026 | CA3 du troisième trimestre 2026 |
-| 19/01/2027 | CA3 du quatrième trimestre 2026 |
+| 19/10/2026 | CA3 du troisième trimestre 2026 (première date possible) |
+| 19/01/2027 | CA3 du quatrième trimestre 2026 (première date possible) |
 | 15/03/2027 | Acompte d'IS |
-| 19/04/2027 | CA3 du premier trimestre 2027 |
+| 19/04/2027 | CA3 du premier trimestre 2027 (première date possible) |
 | 04/05/2027 | Liasse fiscale de l'exercice 2026 |
 | 19/05/2027 | Liasse, avec le délai de télétransmission |
 | 15/06/2027 | Acompte d'IS |
 | 30/06/2027 | Dépôt des comptes signés par l'associé unique, qui vaut approbation (six mois après la clôture) |
-| 19/07/2027 | CA3 du deuxième trimestre 2027 |
+| 19/07/2027 | CA3 du deuxième trimestre 2027 (première date possible) |
 | 01/09/2027 | Émission des factures électroniques (catégorie déduite de l'effectif, à confirmer) |
 | 15/09/2027 | Acompte d'IS |
 
