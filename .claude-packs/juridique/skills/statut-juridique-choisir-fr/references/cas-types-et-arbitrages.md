@@ -47,7 +47,7 @@ toute seule.
 
 ## Cas 6 : SARL, le gérant est-il majoritaire ?
 
-Sans réponse, l'outil ne chiffre pas la SARL et pose la question : gérant majoritaire (plus de la moitié des parts avec son foyer), il
+Sans réponse, l'outil ne chiffre pas la SARL et pose la question sur les parts de tous les gérants et celles de leurs conjoints, partenaires de PACS et enfants mineurs non émancipés. Deux cogérants qui détiennent 50 % chacun totalisent 100 %. Si la gérance détient ensemble plus de la moitié des parts, chaque gérant
 est indépendant, avec le taux de cotisations à fournir et les dividendes au-delà de 10 % du capital soumis à cotisations ; minoritaire ou
 égalitaire, il est assimilé salarié comme un président de SAS. Donner les deux cas en une phrase chacun plutôt que refuser de répondre.
 

@@ -4,7 +4,7 @@ description: "Combien me verser en salaire et en dividendes. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 13/07/2026 et le 29/11/2026, sauf 27 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 13/07/2026 et le 04/12/2026, sauf 27 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Combien me verser en salaire et en dividendes
 
@@ -43,7 +43,7 @@ hypothèses dites, et poser en fin de réponse la question de ce qui manque.
   salariés, « minoritaires ou égalitaires ») « à condition que lesdits gérants ne possèdent pas ensemble plus de la
   moitié du capital social » ; au-delà de la moitié, ils sont travailleurs indépendants (« majoritaires »), même si
   aucun ne dépasse la moitié à lui seul : deux cogérants à 50 % chacun ont ensemble 100 % et sont tous deux
-  travailleurs indépendants. Comptent comme parts d'un gérant celles que détiennent, en pleine propriété ou en
+  travailleurs indépendants. La règle vaut aussi pour un cogérant non associé dans une gérance majoritaire ([Cour de cassation, 31 mai 2018, n° 17-17.518](https://www.legifrance.gouv.fr/juri/id/JURITEXT000037042970), lu le 04/12/2026). Comptent comme parts d'un gérant celles que détiennent, en pleine propriété ou en
   usufruit, son conjoint, son partenaire de PACS et ses enfants mineurs non émancipés. Demander donc les parts de chaque
   gérant et de ce cercle ; l'entrée `gerant_majoritaire` de l'outil se renseigne avec ce total. Si la question ne dit pas si le gérant est
   majoritaire, **ne pas le supposer** : dire en tête de réponse que tout dépend de ce fait, chiffrer les deux cas (dividendes

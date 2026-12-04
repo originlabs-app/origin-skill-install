@@ -4,7 +4,7 @@ description: "Quel statut choisir pour créer mon entreprise. Méthode professio
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 04/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Quel statut choisir pour créer mon entreprise
 
@@ -46,7 +46,7 @@ poser en fin de réponse la question décisive.
   individuelle ne se le verse pas).
 - **Le foyer** : parts, autres revenus imposables (salaire du conjoint, allocation chômage, pension), revenu fiscal de référence
   de l'avant-dernière année.
-- **Le statut du gérant d'une SARL** : majoritaire (plus de la moitié des parts avec son foyer) ou non.
+- **Le statut du gérant d'une SARL** : les gérants de la société détiennent-ils ensemble plus de la moitié des parts, en comptant aussi, pour chaque gérant, les parts détenues en pleine propriété ou en usufruit par son conjoint, son partenaire de PACS et ses enfants mineurs non émancipés ? Voir le [Code de la sécurité sociale, art. L311-3, 11°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284232), lu le 04/12/2026, en vigueur jusqu’au 31/12/2026. La [version applicable au 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151645) reprend le même 11°.
 - **Le taux de cotisations de l'indépendant** (entreprise au réel, gérant majoritaire) : **non relevé** ici, à passer en entrée.
 - **La date de début d'activité et la situation pour l'Acre.**
 

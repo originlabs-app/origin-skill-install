@@ -1912,11 +1912,12 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code général des impôts, art. 219 (taux de l'impôt sur les sociétés) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542939>, relevée le 18/11/2026
 - Code général des impôts, art. 242 quater (demande de dispense) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042909872>, relevée le 18/11/2026
 - Code général des impôts, art. 39, 1-1° (déduction des rémunérations) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542680>, relevée le 19/11/2026
+- Cour de cassation, 2e chambre civile, 31 mai 2018, n° 17-17.518 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000037042970>, relevée le 04/12/2026
 - Cour de cassation, chambre commerciale, 12 février 2025, n° 23-11.410, publié au bulletin <https://www.legifrance.gouv.fr/juri/id/JURITEXT000051243647>, relevée le 29/11/2026
 - Déclaration de revenus 2026 des indépendants - notice <https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/formulaires-modeles/independant-notice-revenus-2026.pdf>, relevée le 13/07/2026
 - Décret n° 2025-1228 du 17 décembre 2025 (SMIC au 1er janvier 2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053042520>, relevée le 19/11/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
-- Les revenus mobiliers <https://www.impots.gouv.fr/particulier/les-revenus-mobiliers>, relevée le 18/11/2026
+- Les revenus mobiliers <https://www.impots.gouv.fr/particulier/les-revenus-mobiliers>, relevée le 04/12/2026
 - Service-Public Entreprendre, Compte courant d'associé (F32966) <https://entreprendre.service-public.gouv.fr/vosdroits/F32966>, relevée le 29/11/2026
 
 ## Commissions et primes des commerciaux (`remuneration-variable-commerciaux`)
@@ -2153,6 +2154,8 @@ Aucune source datée n'est rattachée à cette compétence.
 - BAREME - BA - BIC - BNC - Seuils des régimes d'imposition et seuil de la dispense de bilan (BOI-BAREME-000044, version du 19/08/2026) <https://bofip.impots.gouv.fr/bofip/14069-PGP.html/identifiant=BOI-BAREME-000044-20260819>, relevée le 29/11/2026
 - Charges auto-entrepreneur 2026 : les vrais taux URSSAF (25,6 % en BNC) <https://salaireclair.fr/blog/charges-auto-entrepreneur-2026>, relevée le 29/11/2026
 - Choisir votre statut juridique (Urssaf) <https://www.urssaf.fr/accueil/choisir-forme-juridique/creer-societe.html>, relevée le 29/11/2026
+- Code de la sécurité sociale, art. L311-3, 11° (applicable au 01/01/2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151645>, relevée le 04/12/2026
+- Code de la sécurité sociale, art. L311-3, 11° (en vigueur jusqu’au 31/12/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284232>, relevée le 04/12/2026
 - Cotisations sociales d'un micro-entrepreneur : ce qu'il faut savoir (F36232) <https://entreprendre.service-public.gouv.fr/vosdroits/F36232?profil=tout>, relevée le 29/11/2026
 - Cotisations sociales du micro-entrepreneur (F36232) <https://entreprendre.service-public.gouv.fr/vosdroits/F36232>, relevée le 29/11/2026
 - Coût de création d'entreprise : les frais à prévoir en 2026 <https://www.indy.fr/guide/creation-entreprise/cout/>, relevée le 29/11/2026
