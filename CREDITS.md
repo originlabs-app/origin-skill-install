@@ -773,11 +773,15 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Bulletin officiel de la sécurité sociale (Boss), Allègements généraux, Réduction générale dégressive unique (version en vigueur au 01/08/2026, §§ 10, 160, 210 et 670) et actualité du Boss du 01/12/2026 (revalorisation du SMIC) <https://boss.gouv.fr/portail/accueil/allegements-et-exonerations/allegements-generaux.html>, relevée le 04/12/2026
 - Code de la sécurité sociale, art. L242-1 (assiette des cotisations : rémunérations versées au salarié) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401>, relevée le 29/11/2026
 - Code du travail, art. L3231-2 (salaire minimum de croissance) et Service-Public, Salaire minimum de croissance (Smic) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2300>, relevée le 29/11/2026
-- Code du travail, art. R3243-1 (mentions obligatoires du bulletin de paie) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048841718>, relevée le 29/11/2026
+- Code du travail, art. R3243-1 (mentions obligatoires du bulletin de paie) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048841718>, relevée le 04/12/2026
+- Code du travail, art. R3243-4 (mentions interdites) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533800>, relevée le 04/12/2026
+- Code du travail, art. R3243-5 (invitation à conserver le bulletin) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533798>, relevée le 04/12/2026
+- Code du travail, art. R3243-6 (exception du salarié d’un particulier employeur à domicile) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533796>, relevée le 04/12/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance (12,51 € brut de l'heure et 1 897,35 € pour 35 heures par semaine à compter du 1er décembre 2026 ; minimum garanti de 4,39 €) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
 - Légifrance, Code du travail, article L2253-1 (LEGIARTI000036761771, version en vigueur depuis le 01/04/2018) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036761771>, relevée le 29/11/2026
 - Service-Public Entreprendre, Prélèvement à la source de l'impôt sur le revenu : obligations de l'employeur (F34732) <https://entreprendre.service-public.gouv.fr/vosdroits/F34732?profil=societe>, relevée le 29/11/2026
 - Service-Public Entreprendre, Réduction générale dégressive unique (RGDU) de cotisations patronales (F24542) <https://entreprendre.service-public.gouv.fr/vosdroits/F24542>, relevée le 04/12/2026
+- Service-Public, bulletin de paie (F559) <https://www.service-public.gouv.fr/particuliers/vosdroits/F559>, relevée le 04/12/2026
 - Urssaf, Assurance chômage et AGS <https://www.urssaf.fr/accueil/employeur/cotisations/liste-cotisations/assurance-chomage-ags.html>, relevée le 29/11/2026
 - Urssaf, La réduction générale dégressive unique (conditions : rémunération inférieure à 3 Smic applicable au 1er janvier 2026, soit 2,9293 Smic applicable au 1er juin 2026) <https://www.urssaf.fr/accueil/employeur/beneficier-exonerations/reduction-generale-cotisation.html>, relevée le 04/12/2026
 - Urssaf, Taux de cotisations du secteur privé 2026 <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html>, relevée le 29/11/2026
