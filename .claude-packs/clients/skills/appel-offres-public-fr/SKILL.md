@@ -4,7 +4,7 @@ description: "Répondre ou non à un appel d'offres public. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 10/10/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 10/10/2026 et le 04/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Répondre ou non à un appel d'offres public
 
@@ -63,7 +63,7 @@ qui dépasse le seuil formalisé peut, aux mêmes 20 %, être passé en procédu
 **Sous le seuil de dispense, l'acheteur garde des obligations** (R2122-8) : choisir une offre pertinente,
 bien utiliser les deniers publics, ne pas contracter systématiquement avec le même opérateur quand
 plusieurs offres peuvent répondre au besoin. Dispense ne veut pas dire pas de règle : à dire avant de
-conclure « pas de mise en concurrence ». Depuis le 21/08/2026, l'acheteur doit aussi prévoir une clause
+conclure « pas de mise en concurrence ». Depuis le 22/08/2026, l'acheteur doit aussi prévoir une clause
 environnementale dans ces marchés (Service-Public F32049, vérifiée le 21/08/2026, lue le 19/11/2026).
 
 **Publicité, à donner avec le seuil** (relevé sur Légifrance le 19/11/2026) :
@@ -89,18 +89,15 @@ protège le candidat ; la date qui compte est celle du RC.
 
 **Critère environnemental** : pour les consultations engagées ou les avis envoyés à la publication
 à partir du **21/08/2026**, au moins un critère
-d'attribution prend en compte les caractéristiques environnementales de l'offre (L2152-7) ; le prix seul
+d'attribution prend en compte les caractéristiques environnementales de l'offre (R2152-7, obligation reprise par L2152-7 à partir du 22/08/2026) ; le prix seul
 n'est plus admis comme critère unique. Le coût peut être le seul critère s'il est évalué selon une
 approche globale tenant compte de l'environnement, par exemple le coût du cycle de vie
-([R2152-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045739587/2026-08-25), lu le 29/11/2026).
-Avec plusieurs critères, le prix ou le coût en fait partie. En procédure adaptée et en procédure
-formalisée, l’acheteur doit prévoir une clause environnementale pour l’exécution et un critère
-environnemental pour la notation. Si la valeur estimée est égale ou supérieure aux seuils européens,
-l’acheteur doit aussi prévoir une clause sociale, sauf exceptions motivées
-(L2112-2, L2112-2-1 ; Service Public F32049, lue le 29/11/2026). La loi oblige l'acheteur à
-prévoir le critère ; c'est le RC qui dit quelle pièce le candidat fournit. En procédure formalisée, les
+([R2152-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045739587/2026-08-25), lu le 04/12/2026).
+Avec plusieurs critères, le prix ou le coût en fait partie. À partir du 22/08/2026, L2112-2 impose une condition d'exécution environnementale. Le critère relève de l'acheteur ; c'est le RC qui dit quelle pièce le candidat fournit. En procédure formalisée, les
 critères sont pondérés ; une simple hiérarchie n'est admise que si la pondération est impossible pour des
 raisons objectives, que l'acheteur doit pouvoir prouver (R2152-12, lu sur Légifrance le 19/11/2026 ; fiche DAJ « L'examen des offres » du 01/04/2019).
+
+**Clause sociale** (L2112-2-1, lu le 04/12/2026). Depuis le 22/08/2026, pour une consultation engagée ou un avis envoyé à la publication à compter de cette date, l'acheteur prévoit une condition d'exécution sociale ou liée à l'emploi si la valeur estimée atteint le seuil européen applicable. Il peut y déroger si une solution immédiatement disponible satisfait le besoin, si le lien avec l'objet est insuffisant, si la clause risque de restreindre la concurrence ou de rendre l'exécution techniquement ou économiquement difficile, ou pour des travaux de moins de six mois. Le pouvoir adjudicateur consigne les motifs dans les documents conservés au titre de L2184-1, l'entité adjudicatrice par tout moyen approprié. Le candidat vérifie la clause dans le cahier des charges et explique comment il l'exécutera.
 
 **Chiffre d'affaires minimal exigé** (R2142-6, R2142-7) : l'acheteur peut exiger un chiffre d'affaires annuel
 minimal, plafonné à **1,5 fois le montant estimé** du marché ou du lot, sauf justifications liées à l'objet
@@ -185,8 +182,7 @@ suppose pas, même « pour l'exemple » : appeler l'outil **sans** ce fait, puis
 date d'envoi de l'avis, `pieces_exigees` ne tranche pas le critère environnemental
 (obligatoire pour une consultation engagée ou un avis envoyé à la publication à compter du 21/08/2026) ; il rend `critere_environnemental`
 avec les deux branches, et la réponse dit lesquelles, puis pose la question. Une pièce
-« exigée » l'est par le règlement de la consultation : la loi oblige l'acheteur à prévoir le
-critère, elle n'impose pas au candidat une pièce à part ; ne pas écrire « exigée par la loi ».
+« exigée » l'est par le règlement de la consultation : R2152-7 impose à l'acheteur de prendre en compte l'environnement dans les critères dès le 21/08/2026. L2152-7 reprend cette obligation le 22/08/2026. Une pièce est exigée uniquement si le règlement de la consultation la demande. Ne pas écrire « exigée par la loi ».
 
 **Rien de mémoire.** Une règle, un taux, un seuil, un délai ou un calendrier que cette fiche ne donne pas
 ne s'avance pas de mémoire ni d'après un site secondaire : le lire le jour même sur Légifrance, Service-Public

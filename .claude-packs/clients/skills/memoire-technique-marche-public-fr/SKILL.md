@@ -4,7 +4,7 @@ description: "Rédiger le mémoire technique d'un marché public. Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 10/10/2026 et le 19/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 10/10/2026 et le 04/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Rédiger le mémoire technique d'un marché public
 
@@ -62,18 +62,18 @@ lue le 19/11/2026) : avant de dire « mon dossier est complet », lister les pi�
   10/10/2026 ; texte de l'article à confirmer sur Légifrance).
 - **Environnement** : pour une consultation dont l'avis est envoyé à partir du **21/08/2026**, l'offre la plus
   avantageuse est choisie sur des critères dont **au moins un** prend en compte les caractéristiques
-  environnementales de l'offre (L2152-7) ; le **prix seul** n'est plus admis comme critère unique, seul reste
-  un critère unique de coût global tenant compte de l'environnement (R2152-7) ; les conditions d'exécution
-  comportent **au moins une** considération environnementale (L2112-2). Le mémoire y répond avec des faits
-  mesurables, pas des intentions. Légifrance date l'entrée en vigueur de R2152-7 au 21/08/2026 et celle de L2152-7 au 22/08/2026 : pour un avis
-  envoyé le 21 ou le 22 août, le dire et poser la question à l'acheteur ; au-delà, aucun doute. La date qui compte
-  est celle de l'**envoi de l'avis**, pas celle du règlement ni de la remise de l'offre. Si le RC d'une consultation
+  environnementales de l'offre (R2152-7, repris par L2152-7 au 22/08/2026). Le prix seul est écarté.
+  Un critère de coût peut suffire s'il est évalué globalement et tient compte de l'environnement.
+  Depuis le 22/08/2026, les conditions d'exécution comportent une considération environnementale (L2112-2).
+  Le mémoire répond aux exigences par des faits mesurables. La date à retenir est celle de l'engagement de la
+  consultation ou de l'envoi de l'avis à la publication. Si le RC d'une consultation
   lancée depuis cette date ne montre aucun critère environnemental, interroger l'acheteur ; si le RC en comporte un,
   il est noté comme les autres, avec ses points : l'ignorer fait perdre ces points. Pour une consultation dont l'avis est parti **avant le 21/08/2026**,
   l'ancienne version de R2152-7 s'applique : l'acheteur pouvait attribuer sur le coût seul, sur le **prix seul**
   à condition que le marché ait pour seul objet l'achat de services ou de fournitures standardisés dont la
   qualité ne varie pas d'un opérateur à l'autre, ou sur plusieurs critères dont la valeur technique ; le critère
   environnemental restait facultatif (ancienne version relue sur Légifrance le 18/11/2026).
+- **Clause sociale** (L2112-2-1, lu le 04/12/2026). Depuis le 22/08/2026, pour une consultation engagée ou un avis envoyé à la publication à compter de cette date, l'acheteur prévoit une condition d'exécution sociale ou liée à l'emploi si la valeur estimée atteint le seuil européen applicable. Il peut y déroger si une solution immédiatement disponible satisfait le besoin, si le lien avec l'objet est insuffisant, si la clause risque de restreindre la concurrence ou de rendre l'exécution techniquement ou économiquement difficile, ou pour des travaux de moins de six mois. Le pouvoir adjudicateur consigne les motifs dans les documents conservés au titre de L2184-1, l'entité adjudicatrice par tout moyen approprié. Vérifier les conditions d'exécution dans le cahier des charges, puis expliquer dans le mémoire comment les engagements seront tenus.
 - **Variantes** : depuis le 28/05/2026, la loi les autorise **sauf mention contraire** des documents de la
   consultation (L2151-2) ; le règlement, lui, les **interdit sauf mention contraire** en procédure formalisée
   d'un pouvoir adjudicateur et les autorise sauf mention contraire ailleurs (R2151-8). Quand le DCE est muet
