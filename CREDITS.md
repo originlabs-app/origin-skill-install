@@ -1266,14 +1266,15 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Brad Feld, Term Sheet : Anti-Dilution (feld.com, 21/03/2005) <https://feld.com/category/term-sheet>, relevée le 29/11/2026
 - CCI Paris Île-de-France, Valorisation et levée de fonds <https://www.entreprises.cci-paris-idf.fr/web/financement/valorisation-levee-de-fonds>, relevée le 29/11/2026
 - Congrès des notaires de France, 118e Congrès (2022), Les BSA-AIR, un financement innovant <https://www.rapport-congresdesnotaires.fr/2022-rapport-du-118e-congres/les-bsa-air-un-financement-innovant>, relevée le 29/11/2026
+- Loi n° 2025-1403 du 30 décembre 2025, article 12 (JORFARTI000053226452, version consolidée LEGIARTI000053265270) <https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000053226452>, relevée le 04/12/2026
 - Légifrance, code de commerce, article L225-132 (version en vigueur depuis le 01/10/2016) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029329359>, relevée le 02/12/2026
 - Légifrance, code de commerce, article L225-136 (version en vigueur depuis le 15/06/2024) <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000049720353/2026-11-29>, relevée le 29/11/2026
 - Légifrance, code de commerce, article L225-138 (version en vigueur depuis le 01/01/2021) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042339701>, relevée le 02/12/2026
 - Légifrance, code de commerce, article L227-2 (version en vigueur depuis le 23/10/2019) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039260228>, relevée le 29/11/2026
 - Légifrance, code monétaire et financier, article L411-2 (version en vigueur depuis le 24/12/2021) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563789>, relevée le 02/12/2026
+- Service Public, prélèvements sociaux sur le patrimoine et les placements (F2329) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2329>, relevée le 04/12/2026
 - Service-Public Entreprendre, Augmenter le capital social de l'entreprise (vérifié le 01/01/2024) <https://entreprendre.service-public.gouv.fr/vosdroits/F36607>, relevée le 29/11/2026
 - Service-Public Entreprendre, Réduction d'impôt IR-PME pour souscription au capital (vérifié le 22/10/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F37091>, relevée le 02/12/2026
-- Service-Public, Prélèvements sociaux sur les revenus du patrimoine et de placement (F2329, vérifié le 30/06/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2329>, relevée le 29/11/2026
 - Venture Hacks (Nivi), The Option Pool Shuffle (10/04/2007) <https://venturehacks.com/option-pool-shuffle>, relevée le 29/11/2026
 - Y Combinator, SAFE documents (page courante) <https://www.ycombinator.com/documents>, relevée le 29/11/2026
 - impots.gouv, J'ai vendu des BSPCE : comment sont imposés les gains ? (modifiée le 17/07/2026) <https://www.impots.gouv.fr/particulier/questions/jai-vendu-des-bons-de-souscription-de-parts-de-createurs-dentreprise-ou-bspce>, relevée le 29/11/2026
@@ -2436,7 +2437,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code de commerce, art. L23-10-3 (moyens et date de réception de l'information, discrétion), en vigueur depuis le 28/05/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140985>, relevée le 29/11/2026
 - Code de commerce, art. L23-10-5 (vente dans les deux ans), en vigueur depuis le 01/01/2016 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031012681>, relevée le 29/11/2026
 - Code de commerce, art. L23-10-6 (cas écartés), en vigueur depuis le 28/05/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140977>, relevée le 29/11/2026
-- Code de la sécurité sociale, art. L. 136-8 (taux de la contribution sociale généralisée sur les revenus du patrimoine : 10,6 % ; dérogations) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623>, relevée le 18/11/2026
+- Code de la sécurité sociale, article L. 136-8, version du 27/06/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623>, relevée le 04/12/2026
 - Code du travail, art. L. 2312-1 (attributions du comité social et économique selon l'effectif : moins de cinquante salariés, cinquante salariés et plus) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036262407>, relevée le 18/11/2026
 - Code du travail, art. L2311-2 (comité social et économique à partir de onze salariés), en vigueur depuis le 01/01/2018 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035609353>, relevée le 29/11/2026
 - Code du travail, art. L2314-9 (procès-verbal de carence), en vigueur depuis le 01/01/2018 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035651143>, relevée le 29/11/2026
@@ -2459,6 +2460,8 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code général des impôts, art. 790 (réduction de 50 % des droits sur les donations en pleine propriété de titres remplissant les conditions de l'article 787 B, donateur de moins de soixante-dix ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024430025>, relevée le 18/11/2026
 - Code général des impôts, art. 790 B (abattement de 31 865 euros sur les donations aux petits-enfants) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026292596>, relevée le 18/11/2026
 - Entreprendre.service-public.gouv.fr, fiche F37195 « Information des salariés en cas de vente de l'entreprise » (vérifiée le 22/07/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F37195>, relevée le 02/12/2026
+- Impôts.gouv.fr, imposition de la plus-value du dirigeant partant à la retraite <https://www.impots.gouv.fr/particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value-que-je>, relevée le 04/12/2026
+- Loi n° 2025-1403 du 30 décembre 2025, article 12 (JORFARTI000053226452, version consolidée LEGIARTI000053265270) <https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000053226452>, relevée le 04/12/2026
 - Service-Public Entreprendre, A18893, Vente de fonds de commerce : la procédure de la loi Hamon évolue (publié le 23/07/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18893>, relevée le 02/12/2026
 - Service-Public, F31130, contribution sur les hauts revenus (vérifié le 15/04/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31130>, relevée le 02/12/2026
 - impots.gouv.fr, Dirigeant de PME partant à la retraite, comment sera imposée la plus-value (modifié le 03/09/2026) <https://www.impots.gouv.fr/particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value-que-je>, relevée le 29/11/2026

@@ -4,7 +4,7 @@ description: "Vendre ou transmettre son entreprise. Méthode professionnelle fra
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 02/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 04/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vendre ou transmettre son entreprise
 
@@ -31,7 +31,7 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 | **Le prix de cession, le prix d'acquisition et les frais** | Ils donnent le gain net, base de l'impôt. |
 | **Les conditions du départ à la retraite** (neuf conditions) | Une seule fausse fait perdre l'abattement fixe de 500 000 € ; une inconnue le laisse « à vérifier ». |
 | **Les dates d'acquisition et de cession, et la date prévue du départ à la retraite** | Durée de détention (un an pour l'abattement fixe ; un, deux, quatre et huit ans pour les abattements du barème sur titres acquis avant 2018), date limite d'information des salariés, délai de deux ans autour de la cession pour la retraite. |
-| **Le taux marginal d'impôt** | Donné par la personne. Pour les prélèvements sociaux, passer 18,6 % à l'outil (voir plus bas). |
+| **Le taux marginal d'impôt** | Donné par la personne. Pour les prélèvements sociaux, donner la date de cession à l’outil (voir plus bas). |
 | **L'EBE et le multiple, l'actif net réévalué, le résultat normatif et le taux de rendement** | Les trois méthodes de valeur, avec les hypothèses de la personne. |
 | **La valeur donnée, le lien avec le donataire, l'âge du donateur, les donations de moins de quinze ans** | Abattement, barème, réduction de 50 %. |
 | **L'effectif, la part vendue, le nombre de parts** | Information des salariés, droit d'enregistrement. |
@@ -40,7 +40,7 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 
 **Règle de méthode.** Ne jamais avancer de mémoire une règle, un taux, un seuil, une durée ou un calendrier que cette fiche ne donne pas : le lire sur la source officielle (Légifrance, impots.gouv.fr, service-public.gouv.fr, BOFiP) ou dire « à vérifier sur la source », sans chiffre.
 
-**La réponse courte.** La plus-value de cession de titres est imposée à 12,8 % d'impôt sur le revenu (prélèvement forfaitaire) plus 18,6 % de prélèvements sociaux, soit 31,4 % au total pour une cession en 2026 ([article 200 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546896), version du 21/02/2026 ; [article L136-8 du code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623), version du 27/06/2026). Les 18,6 % comprennent la CSG à 10,6 %, la CRDS et le prélèvement de solidarité : ne rien ajouter par-dessus, et ne pas proposer de variante à 17,2 %, taux d'avant 2026. Pour une cession après 2026, appliquer 18,6 % et dire en une phrase que le taux de l'année de cession se confirme à la date de la vente. Aucun abattement pour durée de détention au prélèvement forfaitaire.
+**La réponse courte.** Pour une cession de titres relevant du régime général depuis le 1er janvier 2025, l’imposition totale atteint 31,4 % avant abattement éventuel : 12,8 % d’impôt sur le revenu ([article 200 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546896), version du 21/02/2026) et 18,6 % de prélèvements sociaux. Les 18,6 % comprennent la CSG de 10,6 % ([article L136-8 du code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623), version du 27/06/2026), la CRDS et le prélèvement de solidarité. Pour les cessions de 2018 à 2024, les prélèvements sociaux sont de 17,2 %. Aucun abattement pour durée de détention au prélèvement forfaitaire. [impots.gouv.fr, page modifiée le 03/09/2026](https://www.impots.gouv.fr/particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value-que-je) ; [loi n° 2025-1403 du 30/12/2025, article 12](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000053226452). Les plus-values en report d’imposition suivent une règle de taux propre ([article 34 de la loi n° 2016-1918](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033782053)), à faire confirmer. L’outil ne les calcule pas.
 
 Un dirigeant qui cède son entreprise pour partir à la retraite peut déduire 500 000 € du gain, **pour l'impôt sur le revenu seulement** : les prélèvements sociaux restent dus sur le gain avant abattement (impots.gouv.fr, abattement de 500 000 €). Les conditions de l'[article 150-0 D ter](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542877) (version du 21/02/2026) :
 

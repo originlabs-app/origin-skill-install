@@ -11,7 +11,7 @@ Une question n'est posée que si la réponse change le résultat, jamais en têt
 | Départ à la retraite | À quelle date prévoyez-vous de cesser toute fonction et de faire valoir vos droits à la retraite (dans les deux ans avant ou après la cession) ? | L'abattement fixe de 500 000 €. Se pose dans la réponse, jamais déduit d'un âge. |
 | Autres conditions de l'abattement | Dirigeant depuis cinq ans, 25 % des droits détenus cinq ans, cession de tous les titres ou de plus de 50 % des droits de vote, société petite ou moyenne, activité éligible ? | L'abattement fixe de 500 000 €. |
 | Dates | Quand avez-vous acquis les titres, quand les vendez-vous ? | La durée de détention (un an pour l'abattement fixe) et la date d'information des salariés. |
-| Taux marginal et prélèvements sociaux | Quel est votre taux marginal d'imposition, et quel taux de prélèvements sociaux appliquez-vous ? | La comparaison avec l'option pour le barème ; le total d'impôt et de prélèvements. |
+| Taux marginal et prélèvements sociaux | À quelle date cédez-vous les titres ? Quel est votre taux marginal d'imposition ? Avez-vous un taux de prélèvements sociaux particulier à indiquer ? | La comparaison avec l'option pour le barème ; le total d'impôt et de prélèvements. |
 | Donation : valeur, lien, âge | Quelle valeur de titres donnez-vous à chaque donataire, à un enfant ou petit-enfant, et quel âge a le donateur ? | L'abattement, le barème, la réduction de 50 % avant 70 ans. |
 | Régime matrimonial | Les titres sont-ils des biens communs ? | Le consentement de l'autre époux à la donation. |
 | Donations antérieures | Avez-vous déjà fait une donation à ce donataire depuis moins de quinze ans ? | L'abattement encore disponible. |
