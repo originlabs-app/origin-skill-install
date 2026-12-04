@@ -271,6 +271,10 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
    que seuls les statuts peuvent dire.
 3. **Prévenir** quand une règle vient de changer ou va changer à une date connue.
 
+Avant d'envoyer : refaire chaque calcul (avec `ag_regles` et `affectation_resultat` quand ils
+s'appliquent) et relire que les chiffres, les dates et les affirmations de la réponse sont
+cohérents entre eux : aucune phrase ne dit l'inverse d'une autre, une seule date par échéance.
+
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
 bonnes habitudes quand la personne veut agir, pas des obligations.
 
