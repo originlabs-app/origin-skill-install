@@ -478,18 +478,18 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail L1226-4-3 et L1226-20 : inaptitude d'un salarié en CDD <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024024758>, relevée le 18/11/2026
 - Code du travail, article L1242-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901204>, relevée le 18/11/2026
 - Code du travail, article L1242-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901207>, relevée le 18/11/2026
-- Code du travail, article L1242-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037312980>, relevée le 18/11/2026
-- Code du travail, article L1242-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033024651>, relevée le 18/11/2026
+- Code du travail, article L1242-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037312980>, relevée le 29/11/2026
+- Code du travail, article L1242-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033024651>, relevée le 29/11/2026
 - Code du travail, article L1242-8-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035643961>, relevée le 18/11/2026
 - Code du travail, article L1243-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901221>, relevée le 18/11/2026
 - Code du travail, article L1243-13-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639380>, relevée le 18/11/2026
 - Code du travail, article L1243-8 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901219>, relevée le 18/11/2026
-- Code du travail, article L1244-3-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639421>, relevée le 18/11/2026
+- Code du travail, article L1244-3-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639421>, relevée le 29/11/2026
 - Legifrance - Code du travail D1234-6 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029544357>, relevée le 18/11/2026
 - Legifrance - Code du travail L1242-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901205>, relevée le 18/11/2026
 - Legifrance - Code du travail L1243-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901222>, relevée le 18/11/2026
 - Legifrance - Code du travail R1234-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816309>, relevée le 18/11/2026
-- Légifrance - Code du travail, article L1242-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901206>, relevée le 18/11/2026
+- Légifrance - Code du travail, article L1242-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901206>, relevée le 29/11/2026
 - Légifrance - Code du travail, article L1242-8-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639344>, relevée le 18/11/2026
 - Légifrance - Code du travail, article L1243-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037387744>, relevée le 18/11/2026
 - Légifrance - Code du travail, article L1245-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036262152>, relevée le 18/11/2026
@@ -2312,9 +2312,9 @@ Aucune source datée n'est rattachée à cette compétence.
 - Harriet Stevenson (Float) : 13-week cash flow forecast <https://www.floatapp.com/blog/13-week-cash-flow-forecast>, relevée le 10/10/2026
 - Samuel Hayot (Hayot Expertise) : Prévisionnel de trésorerie 13 semaines, le construire <https://hayot-expertise.fr/blog/previsionnel-tresorerie-13-semaines-construire>, relevée le 29/11/2026
 - impots.gouv, Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 (actualité) <https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027>, relevée le 04/10/2026
-- impots.gouv, Les régimes d'imposition à la TVA <https://www.impots.gouv.fr/professionnel/les-regimes-dimposition-la-tva>, relevée le 27/09/2026
+- impots.gouv, Les régimes d'imposition à la TVA <https://www.impots.gouv.fr/professionnel/les-regimes-dimposition-la-tva>, relevée le 03/12/2026
 - impots.gouv, Quels sont les taux de TVA en vigueur en France ? <https://www.impots.gouv.fr/particulier/questions/quels-sont-les-taux-de-tva-en-vigueur-en-france>, relevée le 28/09/2026
-- impots.gouv, TVA (espace professionnel, modifié le 21/05/2026) <https://www.impots.gouv.fr/professionnel/tva>, relevée le 27/09/2026
+- impots.gouv, TVA (espace professionnel, modifié le 21/05/2026) <https://www.impots.gouv.fr/professionnel/tva>, relevée le 03/12/2026
 
 ## Savoir quand et par qui la TVA est due (`tva-autoliquidation-encaissements-fr`)
 

@@ -67,18 +67,18 @@ réel normal, trimestrielle, jour de CA3 non connu ; aucun salarié. Horizon : d
 
 | Date | Échéance |
 | --- | --- |
-| 15/10/2026 | CA3 du troisième trimestre 2026 (début de la fenêtre du 15 au 24) |
-| 15/01/2027 | CA3 du quatrième trimestre 2026 (début de fenêtre) |
+| 19/10/2026 | CA3 du troisième trimestre 2026 |
+| 19/01/2027 | CA3 du quatrième trimestre 2026 |
 | 15/03/2027 | Acompte d'IS |
-| 15/04/2027 | CA3 du premier trimestre 2027 (début de fenêtre) |
+| 19/04/2027 | CA3 du premier trimestre 2027 |
 | 04/05/2027 | Liasse fiscale de l'exercice 2026 |
 | 19/05/2027 | Liasse, avec le délai de télétransmission |
 | 15/06/2027 | Acompte d'IS |
 | 30/06/2027 | Dépôt des comptes signés par l'associé unique, qui vaut approbation (six mois après la clôture) |
-| 15/07/2027 | CA3 du deuxième trimestre 2027 (début de fenêtre) |
+| 19/07/2027 | CA3 du deuxième trimestre 2027 |
 | 01/09/2027 | Émission des factures électroniques (catégorie déduite de l'effectif, à confirmer) |
 | 15/09/2027 | Acompte d'IS |
 
-Aucune date à vérifier : la date de clôture du premier exercice évite de supposer un exercice antérieur, et la date de début d'activité écarte la CFE et l'acompte d'IS du 15/12/2026 (année de création : ni l'un ni l'autre ; première CFE en 2027). Déjà obligatoire : réception des factures électroniques, depuis le 01/09/2026.
+Aucune échéance passée à vérifier : la date de clôture du premier exercice évite de supposer un exercice antérieur, et la date de début d'activité écarte la CFE et l'acompte d'IS du 15/12/2026 (année de création : ni l'un ni l'autre ; première CFE en 2027). Déjà obligatoire : réception des factures électroniques, depuis le 01/09/2026.
 Non calculé, et dit : le jour exact de dépôt de la CA3 (fait à lire dans l'espace professionnel) et la DSN (aucun
-salarié déclaré). Les dates de CA3 sont des débuts de fenêtre, jamais le jour limite.
+salarié déclaré). Le tableau officiel donne trois jours possibles pour chaque CA3 : le 19, le 20 ou le 21, selon le département du siège et le SIREN. Vérifier le jour exact dans l’espace professionnel.

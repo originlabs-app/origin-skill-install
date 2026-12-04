@@ -61,9 +61,9 @@ assemblée plus précoce avance la date. Avec la date réelle de l'assemblée, l
 **La TVA, période par période.** Au réel normal (ou au mini-réel), la CA3 se dépose le mois suivant la
 période, dans une fenêtre officielle du 15 au 24 ; le calendrier donne une ligne par période
 mensuelle ou trimestrielle de l'horizon. Le jour exact propre à l'entreprise dépend de sa forme
-juridique, de son département et de son SIREN : il se lit dans son espace professionnel. Sans lui,
-le calendrier donne le début de la fenêtre (la date la plus tôt à laquelle la CA3 peut être due) ;
-avec lui, la date limite exacte. Au réel simplifié, la TVA se déclare sur la CA12 avec deux acomptes :
+juridique et, selon le cas, du département du siège, du SIREN ou de la première lettre du nom de
+l’exploitant. Le calendrier indique la date exacte si elle est connue, la première date possible d’après le tableau
+officiel ou, faute d’information suffisante, le début de la fenêtre. L’espace professionnel fait foi. Au réel simplifié, la TVA se déclare sur la CA12 avec deux acomptes :
 ces dates ne sont pas relevées, le calendrier le dit et ne les invente pas.
 
 **Impôts.** La liasse fiscale : deuxième jour ouvré suivant le 1er mai pour une clôture au 31
@@ -122,7 +122,7 @@ obligatoire.
 - **Le dépôt « au plus tard ».** Prendre la date de dépôt calculée depuis le dernier jour du délai
   d'approbation pour la date réelle : si l'assemblée se tient plus tôt, le dépôt est dû plus tôt.
 - **La borne basse de la CA3.** Lire le 15 du mois comme le jour de dépôt : c'est le début de la fenêtre.
-  Ne pas attendre le 24 sans avoir lu son jour dans l'espace professionnel.
+  Le tableau peut donner une première date possible plus tardive. Confirmer le jour dans l’espace professionnel.
 - **La SAS sans statuts sous la main.** Sans le délai des statuts, ni l'assemblée ni le dépôt ne sont
   datés : c'est un fait à aller lire, pas un défaut du calendrier.
 - **Les faits qui vieillissent.** Un effectif, un régime de TVA ou une clôture qui ont changé depuis
@@ -180,7 +180,7 @@ sujets ; ceux-ci restent utilisables seuls pour le détail d'une échéance.
 **Les faits que prend `calendrier_obligations`** (mêmes noms que la mémoire d'entreprise, donc les faits
 d'un dossier collés tels quels donnent le même calendrier) : `forme_juridique`, `date_cloture_exercice`
 (jour et mois, `12-31`), `regime_tva`, `periodicite_tva`, `tva_ca3_jour_limite`, `effectif`,
-`organisme_formation`, `date_debut_activite` (AAAA-MM-JJ, sans elle ni CFE ni acompte d'IS ne sont datés). Pour affiner : `date_premiere_cloture` (premier exercice), `impot` (`is` ou
+`organisme_formation`, `date_debut_activite` (AAAA-MM-JJ, sans elle ni CFE ni acompte d'IS ne sont datés). Pour affiner : `siren` (9 chiffres), `departement_siege` (code du département), `premiere_lettre_nom` (de l’exploitant), `date_premiere_cloture` (premier exercice), `impot` (`is` ou
 `ir`), `regime_benefices` (`reel_normal` ou `reel_simplifie` : liasse 2050 ou 2033), `statuts_delai_approbation_mois`, `comptes_approuves_le`, `associe_unique_dirigeant`,
 `associe_unique_personne_physique`, `decalage_paie`, `taille`, `chiffre_affaires`, `total_bilan`,
 `etabli_en_france`, la liste `dossiers` (titre, calcul, faits du dossier), `horizon_mois` (de 3 à 12,

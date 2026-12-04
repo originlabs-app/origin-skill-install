@@ -2,7 +2,7 @@
 
 **Exemple 1. Gérant d'une SARL avec 60 % des parts.** Majoritaire : non affilié à l'assurance chômage, même avec un contrat de travail (tableau de l'Unédic). À 30 % : affilié s'il cumule un contrat de travail réel et son mandat.
 
-**Exemple 2. Gérant associé unique d'EURL, liquidation judiciaire, inscrit le 1er octobre 2026.** Soixante mois d'activité, 24 000 euros de revenus, 300 euros de ressources (sous 651,69 euros) : ATI due, 182 jours du 1er octobre 2026 au 31 mars 2027, 26,30 euros par jour au plus (4 786,60 euros), 19,73 euros par jour au moins (3 590,86 euros). Fin d'activité le 15 septembre 2026 : inscription au plus tard le 16 septembre 2027.
+**Exemple 2. Gérant associé unique d'EURL, liquidation judiciaire, inscrit le 1er octobre 2026.** Soixante mois d'activité, 24 000 euros de revenus, 300 euros de ressources (sous 651,69 euros). L'ATI reste à vérifier : avez-vous déjà touché l'ATI ? Si oui, à quelle date s'est-elle terminée ? Il faut cinq ans entre deux ATI. Si cette condition est remplie, l'allocation couvre 182 jours du 1er octobre 2026 au 31 mars 2027, 26,30 euros par jour au plus (4 786,60 euros), 19,73 euros par jour au moins (3 590,86 euros). Fin d'activité le 15 septembre 2026 : inscription au plus tard le 16 septembre 2027.
 
 **Exemple 3. Ressources de 651,69 euros.** Pas inférieures à 651,69 euros : condition non remplie. À 651,68 euros : remplie.
 
