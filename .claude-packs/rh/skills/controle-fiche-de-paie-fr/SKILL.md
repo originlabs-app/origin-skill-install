@@ -4,7 +4,7 @@ description: "Vérifier ma fiche de paie, ligne par ligne. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 04/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vérifier ma fiche de paie, ligne par ligne
 
@@ -63,7 +63,7 @@ Les taux de cotisations viennent de l'Urssaf (pages lues le 29/11/2026) et d'Agi
 - *Chaque écart est nommé* : ligne absente, ligne non due (une Apec pour un non-cadre), base fausse, taux faux, montant qui ne correspond pas à la base multipliée par le taux, total qui n'est pas la somme des lignes.
 
 **Ce qui a changé en 2026, et qui prête à confusion.** Depuis le 1er janvier 2026, les anciens taux réduits d'assurance maladie (7 %) et d'allocations familiales (3,45 %) sont remplacés, d'après plusieurs sites de paie et la fiche Service-Public F24542 (lue le 29/11/2026), par les taux pleins (13 % et 5,25 %),
-la réduction générale dégressive unique (RGDU) venant ensuite en déduction : elle plafonne le coût des salaires inférieurs à 3 SMIC (SMIC du 1er janvier 2026, soit 2,9293 SMIC du 1er juin au 30 novembre 2026, Urssaf lu le 29/11/2026). La fiche Service-Public F24542, lue le 29/11/2026, indique la suppression des taux réduits maladie et allocations familiales au 1er janvier 2026, mais un extrait de la page Urssaf les cite encore. L'outil ne déclare donc jamais une erreur sur un taux de 7 % ou de 3,45 % :
+la réduction générale dégressive unique (RGDU) venant ensuite en déduction : elle plafonne le coût des salaires inférieurs à 3 SMIC (SMIC du 1er janvier 2026, soit 2,9293 SMIC du 1er juin au 30 novembre 2026, Urssaf lu le 29/11/2026). Pour une paie de décembre 2026, le seuil reste 3 fois le SMIC du 1er janvier 2026, soit 65 629,08 € par an à temps plein (Boss, Allègements généraux, § 160, lu le 04/12/2026), proratisé à la durée du contrat pour un temps partiel (§ 670 : 32 814,54 € à 17 h 30 par semaine) ; son expression en SMIC du 1er décembre 2026 n'est publiée ni par l'Urssaf, ni par la fiche F24542, ni par le Boss au 04/12/2026 : l'outil le dit et ne reprend pas 2,9293. La fiche Service-Public F24542, lue le 29/11/2026, indique la suppression des taux réduits maladie et allocations familiales au 1er janvier 2026, mais un extrait de la page Urssaf les cite encore. L'outil ne déclare donc jamais une erreur sur un taux de 7 % ou de 3,45 % :
 il écrit « à confirmer ». Le taux de chômage patronal est de 4,00 % (4,05 % jusqu'au 30 avril 2025), relevé par recherche.
 
 **Les mentions obligatoires.** Le bulletin porte l'employeur (nom, adresse, SIRET, code d'activité, organisme et numéro de cotisant), la convention collective, le nom, l'emploi et la classification du salarié, la période et les heures,

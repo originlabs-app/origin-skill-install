@@ -63,7 +63,7 @@ La mémoire d’entreprise n’est pas encore ouverte.
 
 Nous n’avons pas démontré que nous faisons mieux que Paperasse.
 
-Les règles datées s’étendent du 26/06/2026 au 03/12/2026.
+Les règles datées s’étendent du 26/06/2026 au 04/12/2026.
 
 ## Les 106 compétences, par besoin
 
