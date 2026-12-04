@@ -15,6 +15,25 @@ présentation pas à pas est la nôtre.
    prélèvement à la source au plus tard le 15 du mois suivant le paiement, IFU au plus tard le
    15 février de l'année suivante.
 
+## Exemple avec un report bénéficiaire
+
+Une SAS reporte 10 000 € du bénéfice de 2025. Seule l’assemblée qui approuve
+les comptes 2026 peut en décider la distribution directe. Si une assemblée
+séparée vote ce dividende en septembre 2026, la décision encourt l’annulation.
+Le dividende voté reste dû tant qu'un juge n'a pas annulé la décision. Le dirigeant
+ne suspend pas le paiement de sa propre initiative. Il consulte un avocat sans
+attendre, avant la date de versement, et lui fait confirmer le risque de dividende
+fictif.
+Si aucun vote n’a eu lieu et que la SAS envisage un versement avant
+l’approbation des comptes 2026, elle vérifie les conditions propres à un
+acompte, notamment le bilan certifié.
+
+En 2027, l’assemblée qui approuve les comptes 2026 peut décider de verser
+12 000 € si le bénéfice 2026 après pertes et dotations obligatoires atteint
+5 000 €, que les 10 000 € sont toujours en report et que le plancher de capitaux
+propres est respecté. Sur les 15 000 € distribuables, la résolution attribue
+12 000 € aux associés et peut reporter les 3 000 € restants.
+
 Approche concurrente : partir du **dividende souhaité** et vérifier ensuite qu'il tient dans
 le distribuable. Plus naturel pour un dirigeant, mais on oublie facilement la réserve légale
 ou les pertes antérieures ; la cascade les impose dans l'ordre.

@@ -33,14 +33,19 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - BOFiP - Dispense de prélèvement forfaitaire non libératoire <https://bofip.impots.gouv.fr/bofip/3747-PGP.html/identifiant=BOI-RPPM-RCM-30-20-10-20210706>, relevée le 10/10/2026
 - Conseil national de l'ordre des experts-comptables <https://www.experts-comptables.fr/>, relevée le 10/10/2026
+- Cour de cassation, chambre commerciale, 12 février 2025, n° 23-11.410 <https://www.courdecassation.fr/decision/67ac552f91acc6fabdb2cf1b>, relevée le 04/12/2026
 - Legifrance - Code de commerce L223-21 (interdiction des emprunts et découverts des gérants et associés de SARL) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006223124>, relevée le 18/11/2026
 - Legifrance - Code de commerce L232-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322888>, relevée le 18/11/2026
-- Legifrance - Code de commerce L232-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229026/2026-05-11>, relevée le 18/11/2026
+- Legifrance - Code de commerce L232-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229026>, relevée le 04/12/2026
 - Legifrance - Code de commerce L232-12 (acomptes sur dividendes) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229031>, relevée le 18/11/2026
+- Légifrance - Code civil 1844-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322322/2026-10-01>, relevée le 04/12/2026
+- Légifrance - Code civil 1844-12-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051317310/2026-09-08>, relevée le 04/12/2026
+- Légifrance - Code de commerce L232-17 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229037/2026-06-18>, relevée le 04/12/2026
+- Légifrance - Code de commerce R232-17 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006264205>, relevée le 04/12/2026
 - PFNL au paiement, dispense et prelevements sociaux selon la date de paiement <https://www.impots.gouv.fr/particulier/les-revenus-mobiliers>, relevée le 10/10/2026
 - Qui sont les tiers déclarants ? Quels revenus et comment les déclarer ? (impots.gouv.fr) <https://www.impots.gouv.fr/qui-sont-les-tiers-declarants-quels-revenus-et-comment-les-declarer>, relevée le 10/10/2026
 - base TNS de 10% avec soldes moyens annuels et date de reference <https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/formulaires-modeles/independant-notice-revenus-2026.pdf>, relevée le 13/07/2026
-- decision de distribution et acompte distinct L232-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229031/2026-05-07>, relevée le 18/11/2026
+- decision de distribution et acompte distinct L232-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229031/2026-10-09>, relevée le 04/12/2026
 - declaration 2777-SD et telepaiement <https://www.impots.gouv.fr/formulaire/2777-sd/revenus-de-capitaux-mobiliers-prelevement-et-retenue-la-source>, relevée le 10/10/2026
 - mise en paiement des dividendes sous neuf mois sauf decision judiciaire L232-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229032>, relevée le 18/11/2026
 - modele officiel de dispense PFNL avec identite, adresse, date et signature <https://bofip.impots.gouv.fr/bofip/8729-PGP.html/identifiant=BOI-LETTRE-000214-20191220>, relevée le 10/10/2026

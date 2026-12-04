@@ -29,6 +29,17 @@
 - Code de commerce L232-11: bénéfice distribuable, réserves nommées et plancher de
   capitaux propres.
 - Code de commerce L232-12: décision de distribution et acompte distinct.
+- [Cour de cassation, chambre commerciale, financière et économique, formation
+  de section, 12 février 2025, n° 23-11.410, ECLI:FR:CCASS:2025:CO00072](https://www.courdecassation.fr/decision/67ac552f91acc6fabdb2cf1b),
+  publié au Bulletin, point 16, lu le 04/12/2026. « seule l’assemblée approuvant
+  les comptes de cet exercice pourra décider son affectation ».
+- [Code de commerce R232-17](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006264205),
+  lu le 04/12/2026. Organe compétent pour décider de l’acompte et fixer sa répartition.
+- [Code civil 1844-10, al. 3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322322/2026-10-01)
+  et [1844-12-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051317310/2026-09-08),
+  lus le 04/12/2026. Causes et conditions d’annulation d’une décision sociale.
+- [Code de commerce L232-17](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229037/2026-06-18),
+  lu le 04/12/2026. Conditions de restitution des dividendes versés.
 - Code de commerce L232-13: mise en paiement sous neuf mois, sauf prolongation accordée
   par décision de justice.
 - Impots.gouv, Les revenus mobiliers: PFNL au paiement, dispense, barème et pivot des

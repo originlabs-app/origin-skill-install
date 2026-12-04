@@ -4,7 +4,7 @@ description: "Affecter le résultat et distribuer des dividendes. Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 13/07/2026 et le 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 13/07/2026 et le 04/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Affecter le résultat et distribuer des dividendes
 
@@ -18,9 +18,10 @@ license: CC-BY-4.0
 - Estimer la part des dividendes d'un gérant majoritaire de SARL soumise aux cotisations.
 
 Quand **ne pas** l'utiliser : conseil de rémunération (arbitrage salaire et dividendes),
-acompte sur dividendes en cours d'exercice, distribution de réserves exceptionnelle
+distribution de réserves exceptionnelle
 complexe, SCI (pas de réserve légale : l'affectation suit les statuts). Orienter vers
-l'expert-comptable en le disant.
+l'expert-comptable en le disant. La fiche explique les conditions de l'acompte sur
+dividendes. Pour en calculer le montant, adressez-vous à l'expert-comptable.
 
 ## Rendre la réponse (à lire en premier)
 
@@ -63,6 +64,35 @@ Le résultat d'un exercice n'est pas distribuable tel quel. On retire d'abord le
 exercices antérieurs, puis la dotation obligatoire à la réserve légale tant qu'elle n'a pas
 atteint son plafond ; on ajoute le report bénéficiaire. Ce qui reste est le bénéfice
 distribuable, auquel l'assemblée peut ajouter des réserves libres en disant lesquelles.
+
+Un bénéfice laissé en **report à nouveau** entre dans le bénéfice distribuable de
+l'exercice suivant. Pour en verser tout ou partie en dividendes ordinaires, inscrivez
+le montant dans la résolution d'affectation soumise à l'assemblée qui approuve les
+comptes de cet exercice. En SASU ou en EURL, cette affectation relève de la décision
+de l'associé unique qui approuve les comptes. Une distribution directe de ce report
+décidée par toute autre assemblée encourt l'annulation
+(Cass. com., 12 février 2025, n° 23-11.410, point 16, lu le 04/12/2026).
+
+L'arrêt précède la réforme des nullités, applicable depuis le 1er octobre 2025.
+La violation d'une règle impérative du droit des sociétés reste une cause possible
+d'annulation. Le juge ne peut prononcer l'annulation que si la personne qui la
+demande justifie d'un grief lié à l'atteinte à l'intérêt protégé par la règle, si
+l'irrégularité a eu une influence sur le sens de la décision et si, au jour où le
+juge statue, les conséquences de l'annulation pour l'intérêt de la société ne sont
+pas excessives au regard de cette atteinte (C. civ. 1844-10, al. 3, et 1844-12-1,
+lus le 04/12/2026).
+
+- **Acompte sur dividendes**. Avant l'approbation des comptes, un bilan établi au cours
+  ou à la fin de l'exercice et certifié par un commissaire aux comptes doit faire
+  apparaître un bénéfice depuis la clôture précédente, après amortissements,
+  provisions, pertes antérieures et dotations obligatoires, en tenant compte du
+  report bénéficiaire. Ce bénéfice plafonne l'acompte. L'organe compétent selon la
+  forme sociale et les statuts fixe le montant et la date de répartition
+  (C. com. L232-12, al. 2, et R232-17, lus le 04/12/2026).
+- **Réserves disponibles**. Une assemblée peut décider un prélèvement sur les
+  réserves dont elle a la disposition, en nommant expressément les postes prélevés.
+  Respecter la priorité du bénéfice distribuable de l'exercice et le plancher des
+  capitaux propres (C. com. L232-11, lu le 04/12/2026).
 
 Une fois votés, les dividendes doivent être mis en paiement dans un délai légal à partir
 de la clôture. Pour des associés personnes physiques, la société prélève et déclare l'impôt
@@ -141,7 +171,7 @@ avec abattement de 40 %). Les prélèvements sociaux restent retenus, et la 2777
 déposer.
 
 **Distribuer trop.** Un dividende versé au-delà du bénéfice distribuable, ou un acompte sans
-bilan certifié, est un dividende fictif (L232-12, lu le 03/10/2026). Les conséquences
+bilan certifié, est un dividende fictif (L232-12, lu le 04/12/2026). Les conséquences
 (restitution par les associés, responsabilité pénale des dirigeants) relèvent d'articles non
 relevés ici : les nommer comme risque, à confirmer avant d'agir.
 
@@ -183,8 +213,17 @@ personnes physiques (régime mère-fille éventuel à vérifier) ; associé non-
 - **Parler d'acompte sur dividendes sans ses conditions.** Il suppose un bilan établi au cours ou
   à la fin de l'exercice, certifié par un commissaire aux comptes, qui fait apparaître un
   bénéfice, et il ne peut pas dépasser ce bénéfice (Code de commerce, art. L232-12, texte lu sur
-  Légifrance le 03/10/2026). Sans ce bilan certifié, on n'annonce pas d'acompte : on approuve les
+  Légifrance le 04/12/2026). Sans ce bilan certifié, on n'annonce pas d'acompte : on approuve les
   comptes (si le délai pour les approuver est dépassé, on régularise sans attendre) puis on vote.
+- **Traiter le report à nouveau comme une réserve disponible.** Vérifiez le poste
+  comptable et le dernier procès-verbal d'affectation avant d'indiquer quelle
+  décision prendre.
+- **Suspendre soi-même un dividende déjà voté.** Le dividende voté reste dû tant
+  qu'un juge n'a pas annulé la décision (Cass. com., 12 février 2025, n° 23-11.410,
+  points 13 et 18). Ne décidez pas seul de suspendre le paiement. Consultez un avocat
+  sans attendre, avant la date de versement, et faites-lui confirmer le risque de
+  dividende fictif (C. com. L232-12, al. 3) et, en cas de versement, les conditions
+  d'une éventuelle restitution (C. com. L232-17, lu le 04/12/2026).
 - **Prélever sur des réserves sans le dire** dans la résolution.
 - **Rater l'échéance du prélèvement à la source** : le 15 du mois qui suit la mise en
   paiement (2777).
