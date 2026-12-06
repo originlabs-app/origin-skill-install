@@ -42,8 +42,10 @@ Service-Public F19087, vérifié le 27/11/2025, lu le 10/10/2026 ; C. trav. L635
 lus sur le Code du travail numérique le 27/09/2026). Le détail du bilan : `bilan-pedagogique-financier-fr`.
 
 Le certificat vaut trois ans, avec un audit de surveillance au milieu du cycle. Une
-non-conformité majeure doit être corrigée dans un délai court ; une mineure appelle un plan
-d'action, et devient majeure si elle n'est pas levée à l'audit suivant.
+non-conformité majeure doit être corrigée sous trois mois à compter de sa notification par le
+certificateur ; une mineure appelle un plan d'action, adressé au certificateur dans le délai
+qu'il fixe puis mis en œuvre sous six mois, et devient majeure si elle n'est pas levée à
+l'audit suivant.
 
 Le référentiel passe à 33 indicateurs le 1er novembre 2026 (décret n° 2026-728 du 1er août
 2026) et les modalités d'audit ont été réécrites par l'arrêté du 28 octobre 2026 (JO du
@@ -97,7 +99,7 @@ certains organismes : voir la ligne « Régime transitoire » du tableau.
 | Durée d'audit | calculée selon le chiffre d'affaires lié aux actions de formation (moins de 150 000 € ; 150 000 € à moins de 750 000 € ; 750 000 € et plus), les catégories d'actions visées, le nombre de sites échantillonnés et le type d'audit (initial, surveillance, renouvellement) ; 1 jour = 7 heures ; le tableau des jours se lit à l'article 4 de l'arrêté ; surveillance : une journée de plus pour l'apprentissage ou un chiffre d'affaires d'au moins 750 000 €, une demi-journée de plus pour un nouvel entrant dans les autres cas. Sans le chiffre d'affaires, les catégories et les sites, ne donner aucun nombre de jours. Aucun prix officiel : devis des certificateurs accrédités | arrêté du 06/06/2019 modifié, art. 2 et 4 (Légifrance, 19/11/2026) |
 | Liste publique | les certificateurs transmettent eux-mêmes au ministre la liste des prestataires certifiés : l'organisme n'a aucune démarche à faire pour y figurer ; un prestataire se vérifie dans la liste publique (outil `qualiopi_organisme`) | C. trav. R6316-5 (19/11/2026) |
 | Exigibilité | s'apprécie à la date de la convention ou de l'accord de prise en charge (CPF : constat de la Caisse des dépôts) ; première formation par apprentissage : financement possible 6 mois sans certificat si le contrat avec un certificateur est transmis au financeur sous 2 mois | C. trav. R6316-8 et R6316-9 (19/11/2026) |
-| Non-conformités | majeure : actions correctives effectives sous 3 mois ; à l'audit initial, pas de certificat tant qu'elle n'est pas levée ; mineure : plan d'action mis en œuvre dans les 6 mois, requalifiée majeure si elle n'est pas levée à l'audit suivant ; cinq non-conformités mineures non levées à la décision valent une majeure ; faute de traitement, suspension ou retrait | même arrêté, art. 1 bis et 5 (19/11/2026) |
+| Non-conformités | délais comptés à partir de la notification des non-conformités à l'organisme (pas de la date de l'audit) ; majeure : actions correctives effectives sous 3 mois, vérifiées par le certificateur avant toute décision relative à la certification, au plus tard un mois après l'expiration de ces 3 mois ; à l'audit initial, pas de certificat tant qu'elle n'est pas levée ; faute de correction dans les 3 mois, certification refusée ou suspendue, puis retirée ou non renouvelée si rien n'est fait dans les 3 mois suivant la notification de la suspension ; mineure : plan d'action adressé au certificateur dans le délai qu'il fixe, mis en œuvre dans les 6 mois, vérifié à l'audit suivant, requalifiée majeure si elle n'est pas levée ; cinq non-conformités mineures non levées à la décision valent une majeure | même arrêté, art. 1 bis et 5 (version en vigueur depuis le 09/06/2023, lue le 19/11/2026) |
 | Nouvel entrant (première année d'activité ou nouvelle catégorie d'actions) | à l'audit initial, seule la formalisation du processus est vérifiée pour les indicateurs 2, 3, 11, 13, 14, 19, 24, 25, 26 (sous les conditions antérieures au 01/11/2026, aussi 22 et 32) ; à la surveillance, revue de tous les indicateurs applicables, durée majorée ; si la gouvernance ou les statuts changent substantiellement dans les 14 mois de la première certification, suspension jusqu'à un audit complémentaire sur site | arrêté du 06/06/2019 modifié, art. 1 bis IV et 2 (19/11/2026), art. 1 bis relu le 29/11/2026 |
 | Contrôle par les financeurs | depuis le 01/01/2024, un financeur peut signaler un manquement directement au certificateur ; conclusions communiquées avec un préavis de 7 jours ; refus de nouveaux financements en cas d'opposition au contrôle | C. trav. R6316-7-1 (décret n° 2023-1396), lu sur Légifrance le 27/09/2026 |
 | Sous-traitance d'une action CPF | depuis le 01/04/2024, le sous-traitant doit être certifié, sauf micro-entrepreneur sous le plafond de chiffre d'affaires (77 700 € cité, ancien seuil : à confirmer) | décret n° 2023-1350 du 28/12/2023, selon une seule source (27/09/2026) |
@@ -110,9 +112,13 @@ certains organismes : voir la ligne « Régime transitoire » du tableau.
   transitoire (organisme déjà certifié), à faire confirmer par écrit par le certificateur ; un audit à partir du 01/01/2027, sur 33 par déduction (la faculté de l'article 11 bis s'arrête au 31/12/2026 ; aucun texte lu ne la prolonge).
 - Certificat obtenu le 15/01/2025, audit prévu le 18/11/2026 : la fenêtre de surveillance
   se ferme le 15/11/2026 (22e mois) ; l'audit est trop tard, à avancer.
-- Audit du 20/05/2026 : non-conformité majeure sur l'indicateur 2 à lever au plus tard le
-  20/08/2026 (3 mois) ; mineure sur l'indicateur 11, plan d'action au plus tard le 20/11/2026
-  (6 mois).
+- Audit du 20/05/2026, non-conformités notifiées le 03/06/2026 : majeure sur l'indicateur 2,
+  actions correctives effectives au plus tard le 03/09/2026 (3 mois après la notification),
+  vérification par le certificateur au plus tard le 03/10/2026 ; mineure sur l'indicateur 1,
+  plan d'action envoyé dans le délai fixé par le certificateur, mis en œuvre au plus tard le
+  03/12/2026 (6 mois). Sans la date de notification, une date comptée depuis l'audit est une
+  estimation : au plus tôt cette date ; elle est la même ou plus tardive selon le jour de la
+  notification.
 - Organisme de formation qui n'est pas un CFA, audit le 10/11/2026 : référentiel à 33, dont
   au plus 28 indicateurs le concernent (14, 15, 20, 29 et 33 ne visent que l'apprentissage), sauf choix du régime transitoire.
 
@@ -138,6 +144,9 @@ certains organismes : voir la ligne « Régime transitoire » du tableau.
   renouvellement trop tard : un certificat échu (3 ans) coupe l'accès aux financements.
 - **Traiter une non-conformité mineure comme sans suite** : plan d'action sous 6 mois ; non
   levée à l'audit suivant, elle devient majeure (3 mois pour la corriger).
+- **Compter les délais depuis l'audit** : ils partent de la date à laquelle le certificateur a
+  notifié les non-conformités ; la demander (aide : elle figure en général sur le rapport ou le
+  courrier du certificateur).
 
 ## Méthodes proposées (jamais imposées)
 
@@ -182,7 +191,9 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul pour
 | `qualiopi_organisme` (nom servi : `originskill_qualiopi_organisme`) | Lire en direct la liste publique des organismes de formation (DGEFP) : le prestataire, à partir de son SIREN, est-il déclaré et certifié Qualiopi ? Date et source ; numéro de déclaration d'activité et certificateur non lus (dits en manquant) ; absent de la liste ne veut pas dire non déclaré | Il faut savoir si un prestataire ou un sous-traitant de formation est déclaré et certifié Qualiopi |
 
 Entrées utiles : `categories` (`action_de_formation`, `bilan_de_competences`, `vae`,
-`apprentissage`), `date_certification`, `date_audit`, `certifiantes`, `alternance`,
+`apprentissage`), `date_certification`, `date_audit`, `date_notification` (date à laquelle le
+certificateur a notifié les non-conformités, point de départ de leurs délais ; antérieure à
+l'audit, elle est refusée), `certifiantes`, `alternance`,
 `sous_traitance`, `formation_situation_travail`, `nouvel_entrant`, et `non_conformites`
 (liste de `{indicateur, gravite}` avec `gravite` `majeure` ou `mineure`). Formats : dates `AAAA-MM-JJ`, réponses oui/non en `true` ou `false`, montants en nombres. Une réponse
 inconnue ne retire aucun indicateur : il sort dans `selon_reponse`. Pour un CFA (`apprentissage`),
