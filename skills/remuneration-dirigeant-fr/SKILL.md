@@ -4,7 +4,7 @@ description: "Combien me verser en salaire et en dividendes. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 13/07/2026 et le 04/12/2026, sauf 27 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 13/07/2026 et le 04/12/2026, sauf 27 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Combien me verser en salaire et en dividendes
 

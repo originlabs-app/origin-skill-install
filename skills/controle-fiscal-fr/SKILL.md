@@ -4,7 +4,7 @@ description: "Préparer et traverser un contrôle fiscal. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Préparer et traverser un contrôle fiscal
 

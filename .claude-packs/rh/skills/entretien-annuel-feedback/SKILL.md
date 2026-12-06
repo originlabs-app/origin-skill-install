@@ -4,7 +4,7 @@ description: "Entretien annuel, objectifs et retours à un salarié. Méthode pr
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 29/11/2026, sauf 6 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 18/11/2026 et le 29/11/2026, sauf 6 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Entretien annuel, objectifs et retours à un salarié
 

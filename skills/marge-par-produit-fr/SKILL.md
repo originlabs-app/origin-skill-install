@@ -4,7 +4,7 @@ description: "Savoir quels produits ou clients me rapportent vraiment. Méthode 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite sans date de référence des règles.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite sans date de référence des règles.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Savoir quels produits ou clients me rapportent vraiment
 

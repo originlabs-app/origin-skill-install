@@ -4,7 +4,7 @@ description: "Mettre en place la mutuelle et la prévoyance de mes salariés. M�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées du 29/11/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées du 29/11/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Mettre en place la mutuelle et la prévoyance de mes salariés
 

@@ -4,7 +4,7 @@ description: "Signer, renouveler ou quitter un bail commercial. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées du 11/10/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées du 11/10/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Signer, renouveler ou quitter un bail commercial
 

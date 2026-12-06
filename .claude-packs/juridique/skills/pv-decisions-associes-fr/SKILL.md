@@ -4,7 +4,7 @@ description: "Faire voter les associés et préparer le procès-verbal. Méthode
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/07/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 18/07/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Faire voter les associés et préparer le procès-verbal
 

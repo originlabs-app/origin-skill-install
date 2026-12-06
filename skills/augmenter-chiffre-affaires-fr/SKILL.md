@@ -4,7 +4,7 @@ description: "Augmenter mon chiffre d'affaires. Méthode professionnelle, avec s
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées du 03/10/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées du 03/10/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Augmenter mon chiffre d'affaires
 

@@ -4,7 +4,7 @@ description: "Facturer un client professionnel d'un autre pays de l'Union europ�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 27/09/2026 et le 18/11/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec l'abonnement OriginSkill, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 27/09/2026 et le 18/11/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Facturer un client professionnel d'un autre pays de l'Union européenne
 
