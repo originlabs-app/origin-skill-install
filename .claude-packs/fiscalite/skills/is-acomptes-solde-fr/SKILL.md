@@ -42,7 +42,7 @@ Ces règles passent avant le tableau de l'outil et avant toute habitude : si l'o
 
 Quand **ne pas** l'utiliser : déclarer la TVA (fiches `tva-ca3-fr`, `tva-autoliquidation-encaissements-fr`) ; décider des dividendes (fiche `affectation-resultat-dividendes-fr`) ;
 choisir son salaire ou ses dividendes (fiche `remuneration-dirigeant-fr`) ; remplir la liasse fiscale (fiche `liasse-2033-fr`) ; une entreprise à l'impôt sur le revenu (micro-entreprise, entreprise
-individuelle) : pas d'impôt sur les sociétés ; un groupe de sociétés, une très grande entreprise ou un exercice en cours qui ne dure pas douze mois (nombre d'acomptes : expert-comptable).
+individuelle) : pas d'impôt sur les sociétés ; un groupe de sociétés ou une très grande entreprise.
 
 Pour un plan de trésorerie, préférer `tresorerie-12-mois-fr`. Pour la CFE, préférer `cfe-premiere-annee-fr`.
 
@@ -100,7 +100,7 @@ quand les montants sont importants. La fiche calcule et montre les voies, elle n
 - **Oublier que les dividendes distribués réduisent le report en arrière.** La part du bénéfice distribuée aux associés ne compte pas dans la base.
 - **Confondre report en arrière et report en avant.** Le premier donne une créance sur l'État (remboursée après cinq ans ou utilisée avant) ; le second réduit l'impôt des bénéfices futurs, s'il y en a.
 - **Croire que les acomptes versés sont perdus en cas de déficit.** Ils s'imputent ou se restituent, et les acomptes à venir peuvent être réduits (modulation, non calculée ici).
-- **Transposer les dates du 15 à une clôture qui n'est pas au 31 décembre.** Pour une autre clôture, les dates viennent de la table de l'annexe III au CGI (art. 360 bis), pas des quatre 15 du calendrier civil ; un exercice plus court ou plus long a un nombre d'acomptes différent, non calculé.
+- **Transposer les dates du 15 à une clôture qui n'est pas au 31 décembre.** Pour une autre clôture, les dates viennent de la table de l'annexe III au CGI (art. 360 bis), pas des quatre 15 du calendrier civil ; un exercice en cours plus court ou plus long a autant d'acomptes que d'échéances trimestrielles comprises dans sa durée (BOFiP BOI-IS-DECLA-20-10, § 60 et 70 : neuf mois du 1er mars au 30 novembre, trois acomptes les 15 juin, 15 septembre et 15 décembre). Donner la durée de l'exercice en cours (`exercice_en_cours.duree_mois`) : l'outil rend ce nombre et ces dates, ou pose la question quand les textes lus ne les fixent pas.
 - **Compter sur un report quand une échéance tombe un samedi, un dimanche ou un jour férié.** Aucun report n'est relevé dans les textes lus le 03/10/2026 (CGI art. 1668, annexe III art. 360 bis, BOFiP BOI-IS-DECLA-20-10 et 20-20, impots.gouv) : l'outil rend la date avec sa mention et la veille ouvrée.
 - **Calculer l'impôt de référence, ou un acompte, sur le chiffre d'affaires ou sur le résultat comptable** (remesure du 02/12/2026). La base est le résultat fiscal du dernier exercice clos (CGI 1668, 1, relu sur Légifrance le 02/12/2026) : résultat comptable plus les charges non déductibles, dont l'impôt sur les sociétés lui-même (CGI 213, version du 01/07/2026) et les amendes et pénalités (CGI 39, 2), moins les déductions. Le chiffre d'affaires ne sert qu'au seuil du taux réduit et aux seuils des grandes entreprises. Si l'énoncé ne donne que le résultat comptable, demander ces réintégrations ou les poser une à une avant de chiffrer.
 
@@ -178,7 +178,7 @@ et `solde` ; il ne prétend jamais avoir créé un fichier ni payé quoi que ce 
 ## Ce qui n'est pas relevé
 
 Les crédits et réductions d'impôt eux-mêmes (non déduits de l'impôt de référence, règle de base 6) ; le calcul chiffré d'une modulation (la règle est donnée en règle de base 7) ; les groupes de sociétés (intégration fiscale, appréciation du chiffre d'affaires du groupe) ; les contributions supplémentaires des grandes entreprises ;
-le nombre d'acomptes d'un exercice en cours qui ne dure pas douze mois (l'impôt de référence d'un dernier exercice de durée différente est, lui, ramené à douze mois) ; la perte des déficits après un changement d'activité ou un changement de contrôle ; les règles propres à une entreprise en difficulté ; les pénalités de retard autres que la majoration de 5 % de la règle de base 7.
+le nombre d'acomptes d'un exercice en cours qui ne dure pas douze mois quand le compte de ses échéances trimestrielles et la table des dates de l'annexe III ne donnent pas le même nombre, ou que sa durée en mois ne fixe pas assez sa date d'ouverture (la question est posée) ; l'imputation de l'acompte unique d'un exercice court calculé provisoirement sur l'avant-dernier exercice, dont la régularisation tombe hors de l'exercice (le solde est rendu comme montant conditionnel et le montant versé ou imputable est demandé) ; la perte des déficits après un changement d'activité ou un changement de contrôle ; les règles propres à une entreprise en difficulté ; les pénalités de retard autres que la majoration de 5 % de la règle de base 7.
 Pour chacun, le dire et orienter vers un expert-comptable quand l'enjeu le justifie.
 
 ## Annexes
