@@ -4,7 +4,7 @@
 > **Avec la [compétence sur les devis](https://originskill.ai/skills/devis-conforme-fr?ref=github&utm_source=github&utm_medium=depot-public)**, votre assistant relève les mentions à vérifier sur ce devis de dépannage, dont le détail des travaux, le taux horaire, les frais de déplacement et la durée de validité.  
 > Puis, si vous ne l’avez pas dit, il vous demande « Le devis est pour un particulier ou pour un professionnel ? »
 
-OriginSkill rassemble 106 compétences pour les dirigeants de petites entreprises et les indépendants en France, sur des sujets comme la TVA, la paie, la facturation et les appels d’offres.
+OriginSkill rassemble 107 compétences pour les dirigeants de petites entreprises et les indépendants en France, sur des sujets comme la TVA, la paie, la facturation et les appels d’offres.
 
 ## Installer une compétence
 
@@ -65,9 +65,9 @@ Nous n’avons pas démontré que nous faisons mieux que Paperasse.
 
 Les règles datées s’étendent du 26/06/2026 au 04/12/2026.
 
-## Les 106 compétences, par besoin
+## Les 107 compétences, par besoin
 
-Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [Trouver plus de clients](#trouver-plus-de-clients-10) (10) · [Soigner mon image de marque](#soigner-mon-image-de-marque-4) (4) · [Faire un marketing qui rapporte](#faire-un-marketing-qui-rapporte-7) (7) · [Vendre plus et mieux](#vendre-plus-et-mieux-16) (16) · [Gérer mes RH](#gérer-mes-rh-21) (21) · [Tenir ma comptabilité](#tenir-ma-comptabilité-12) (12) · [Maîtriser ma fiscalité](#maîtriser-ma-fiscalité-11) (11) · [Faire en interne](#faire-en-interne-15) (15)
+Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [Trouver plus de clients](#trouver-plus-de-clients-11) (11) · [Soigner mon image de marque](#soigner-mon-image-de-marque-4) (4) · [Faire un marketing qui rapporte](#faire-un-marketing-qui-rapporte-7) (7) · [Vendre plus et mieux](#vendre-plus-et-mieux-16) (16) · [Gérer mes RH](#gérer-mes-rh-21) (21) · [Tenir ma comptabilité](#tenir-ma-comptabilité-12) (12) · [Maîtriser ma fiscalité](#maîtriser-ma-fiscalité-11) (11) · [Faire en interne](#faire-en-interne-15) (15)
 
 ### Dépenser moins et mieux (10)
 
@@ -84,7 +84,7 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Savoir ce que chaque produit me rapporte | [`marge-par-produit-fr`](skills/marge-par-produit-fr/SKILL.md) | [voir](https://originskill.ai/skills/marge-par-produit-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Acheter ou louer un équipement | [`acheter-ou-louer-fr`](skills/acheter-ou-louer-fr/SKILL.md) | [voir](https://originskill.ai/skills/acheter-ou-louer-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Trouver plus de clients (10)
+### Trouver plus de clients (11)
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -96,6 +96,7 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Trouver des clients avec mon budget | [`plan-acquisition-clients-fr`](skills/plan-acquisition-clients-fr/SKILL.md) | [voir](https://originskill.ai/skills/plan-acquisition-clients-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Lancer une publicité en ligne rentable | [`publicite-en-ligne-fr`](skills/publicite-en-ligne-fr/SKILL.md) | [voir](https://originskill.ai/skills/publicite-en-ligne-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Tester une idée avant de la lancer | [`tester-une-idee`](skills/tester-une-idee/SKILL.md) | [voir](https://originskill.ai/skills/tester-une-idee?ref=github&utm_source=github&utm_medium=depot-public) |
+| Interroger ses clients avant de construire | [`entretiens-clients-decouverte`](skills/entretiens-clients-decouverte/SKILL.md) | [voir](https://originskill.ai/skills/entretiens-clients-decouverte?ref=github&utm_source=github&utm_medium=depot-public) |
 | Estimer la taille de mon marché | [`taille-de-marche`](skills/taille-de-marche/SKILL.md) | [voir](https://originskill.ai/skills/taille-de-marche?ref=github&utm_source=github&utm_medium=depot-public) |
 | Lancer une offre en 90 jours | [`lancement-90-jours`](skills/lancement-90-jours/SKILL.md) | [voir](https://originskill.ai/skills/lancement-90-jours?ref=github&utm_source=github&utm_medium=depot-public) |
 

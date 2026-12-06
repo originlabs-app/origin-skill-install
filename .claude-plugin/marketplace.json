@@ -1,6 +1,6 @@
 {
   "name": "originskill",
-  "description": "106 compétences métier françaises gratuites, rangées par besoin.",
+  "description": "107 compétences métier françaises gratuites, rangées par besoin.",
   "owner": {
     "name": "OriginSkill",
     "url": "https://originskill.ai"
@@ -11,7 +11,7 @@
       "source": "./",
       "strict": false,
       "version": "2026.12.4",
-      "description": "Les 106 compétences métier françaises (liste complète, longue à charger).",
+      "description": "Les 107 compétences métier françaises (liste complète, longue à charger).",
       "license": "CC-BY-4.0",
       "homepage": "https://originskill.ai",
       "category": "business",
@@ -56,6 +56,7 @@
         "./skills/droit-de-contacter-fr",
         "./skills/dume-dc1-dc2-fr",
         "./skills/entretien-annuel-feedback",
+        "./skills/entretiens-clients-decouverte",
         "./skills/facturation-electronique-2026",
         "./skills/facture-conforme-fr",
         "./skills/fideliser-reduire-attrition",
@@ -151,7 +152,7 @@
       "source": "./.claude-packs/clients",
       "strict": false,
       "version": "2026.12.4",
-      "description": "Trouver plus de clients : 10 compétences métier françaises, règles datées et sourcées.",
+      "description": "Trouver plus de clients : 11 compétences métier françaises, règles datées et sourcées.",
       "license": "CC-BY-4.0",
       "homepage": "https://originskill.ai",
       "category": "business",
@@ -164,6 +165,7 @@
         "./skills/plan-acquisition-clients-fr",
         "./skills/publicite-en-ligne-fr",
         "./skills/tester-une-idee",
+        "./skills/entretiens-clients-decouverte",
         "./skills/taille-de-marche",
         "./skills/lancement-90-jours"
       ]

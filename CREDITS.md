@@ -1087,6 +1087,46 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Cappelli et Tavis (2016), The Performance Management Revolution, Harvard Business Review <https://hbr.org/2016/10/the-performance-management-revolution>, relevée le 29/11/2026
 - Kluger et DeNisi (1996), The Effects of Feedback Interventions on Performance, Psychological Bulletin 119(2) <https://doi.org/10.1037/0033-2909.119.2.254>, relevée le 18/11/2026
 
+## Interroger ses clients avant de construire (`entretiens-clients-decouverte`)
+
+- Bpifrance Création, Mener des entretiens dans le cadre de son étude de marché (août 2025) <https://bpifrance-creation.fr/encyclopedie/letude-marche/etapes/mener-entretiens-cadre-son-etude-marche>, relevée le 03/12/2026
+- Bpifrance Création, Réaliser un questionnaire dans le cadre de votre étude de marché (août 2023) <https://bpifrance-creation.fr/encyclopedie/letude-marche/etapes/realiser-questionnaire-cadre-votre-etude-marche>, relevée le 03/12/2026
+- CNIL, L'enregistrement des conversations téléphoniques afin d'établir la preuve de la formation d'un contrat (25/04/2022) <https://cnil.fr/fr/lenregistrement-des-conversations-telephoniques-afin-detablir-la-preuve-de-la-formation-dun-contrat>, relevée le 03/12/2026
+- CNIL, Règlement européen sur la protection des données, chapitre II, articles 6 et 7 <https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2>, relevée le 03/12/2026
+- CNIL, Règlement européen sur la protection des données, chapitre III, articles 13 et 14 <https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3>, relevée le 03/12/2026
+- CNIL, Règlement européen sur la protection des données, chapitre IV, article 28 <https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4>, relevée le 03/12/2026
+- CNIL, À votre écoute : exploration des enjeux des assistants vocaux (livre blanc n°1, septembre 2020) <https://www.cnil.fr/sites/cnil/files/atoms/files/cnil_livre-blanc-assistants-vocaux.pdf>, relevée le 03/12/2026
+- Clayton Christensen, Taddy Hall, Karen Dillon, David Duncan, Know Your Customers' « Jobs to Be Done » (Harvard Business Review, septembre 2016) <https://hbr.org/2016/09/know-your-customers-jobs-to-be-done>, relevée le 02/12/2026
+- Department for Education (Royaume-Uni), User Research Manual, Using incentives : Value of monetary incentives you can offer <https://user-research.education.gov.uk/guidance/incentives-26/5>, relevée le 03/12/2026
+- Erika Hall, Interviewing Humans (extrait du chapitre 5 de Just Enough Research, A List Apart) <https://alistapart.com/article/interviewing-humans>, relevée le 03/12/2026
+- GOV.UK Service Manual, Finding participants for user research, rubrique « Giving incentives » <https://www.gov.uk/service-manual/user-research/find-user-research-participants>, relevée le 03/12/2026
+- Giff Constable, 11 Customer Development Anti-Patterns (giffconstable.com, 04/06/2013) <https://giffconstable.com/2013/06/11-customer-development-anti-patterns/>, relevée le 03/12/2026
+- Giff Constable, 12 Tips for Early Customer Development Interviews, Revision 3 (giffconstable.com, 06/12/2012) <https://giffconstable.com/2012/12/12-tips-for-early-customer-development-interviews-revision-3/>, relevée le 03/12/2026
+- Giff Constable, Interviews versus Experiments (giffconstable.com, 19/11/2018) <https://giffconstable.com/2018/11/interviews-versus-experiments/>, relevée le 03/12/2026
+- Giff Constable, Talking to Humans, page officielle du livre (talkingtohumans.com) <https://www.talkingtohumans.com/>, relevée le 03/12/2026
+- Greg Guest, Emily Namey, Mario Chen, A simple method to assess and report thematic saturation in qualitative research (PLOS ONE 15(5) : e0232076, 05/05/2020) <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076>, relevée le 03/12/2026
+- Incubateur HEC Paris, 0 customers, 120 interviews, and 1 brutal wake-up call (intervention de Gerald Vanderpuye, 18/06/2025) <https://incubateurhec.substack.com/p/0-customers-120-interviews-and-1>, relevée le 03/12/2026
+- Jakob Nielsen, First Rule of Usability ? Don't Listen to Users (Nielsen Norman Group, 04/08/2001) <https://www.nngroup.com/articles/first-rule-of-usability-dont-listen-to-users/>, relevée le 03/12/2026
+- Maddie Brown, Should You Run a Survey ? (Nielsen Norman Group, 23/02/2024) <https://www.nngroup.com/articles/should-you-run-a-survey/>, relevée le 03/12/2026
+- Maria Rosala, How Many Participants for a UX Interview ? (Nielsen Norman Group, 31/10/2021) <https://www.nngroup.com/articles/interview-sample-size/>, relevée le 03/12/2026
+- Michael Lynch, compte rendu de lecture de The Mom Test (mtlynch.io) <https://mtlynch.io/book-reports/the-mom-test/>, relevée le 03/12/2026
+- Ministère de l'Éducation nationale (Eduscol), documents sur l'entretien : extraits de Vermersch, Blanchet et Gotman, Ramos (août 2020) <https://eduscol.education.fr/document/15925/download>, relevée le 03/12/2026
+- Moesta et Spiek (Re-Wired Group), How to Run a Switch Interview (jobstobedone.org) <https://jobstobedone.org/switch-interview/>, relevée le 03/12/2026
+- Moesta et Spiek, The Four Forces of Progress (jobstobedone.org) <https://jobstobedone.org/the-four-forces/>, relevée le 03/12/2026
+- NIST/SEMATECH e-Handbook of Statistical Methods, chapter 7, Confidence intervals <https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm>, relevée le 03/12/2026
+- Penn State, STAT 506 Sampling Theory and Methods, leçon 2, Confidence Intervals and Sample Size <https://online.stat.psu.edu/stat506/Lesson02>, relevée le 03/12/2026
+- Product Talk, Story-Based Interviews (glossaire) <https://www.producttalk.org/glossary-discovery-story-based-interviews/>, relevée le 02/12/2026
+- Rob Fitzpatrick, Customer convos are the carpenter's hammer (robfitz.com, 20/10/2022) <https://robfitz.com/c/writing/customer-convos-are-the-carpenter-s-hammer-pick-the-right-tool-for-the-job-validation-quads-v0-9/>, relevée le 03/12/2026
+- Rob Fitzpatrick, The Mom Test, page officielle du livre (momtestbook.com) <https://www.momtestbook.com/>, relevée le 03/12/2026
+- Rob Fitzpatrick, The Mom Test, ressources pour enseignants (momtestbook.com) <https://www.momtestbook.com/teachers>, relevée le 03/12/2026
+- Steve Blank, Why Real Learning is Outside the Building, Not Demo Day (blog, 05/09/2013, récit d'une équipe d'étudiants) <https://steveblank.com/2013/09/05/why-real-learning-is-outside-the-building-not-demo-day/>, relevée le 03/12/2026
+- Strategyn, Jobs to be Done (page de la société d'Anthony Ulwick) <https://strategyn.com/jobs-to-be-done/>, relevée le 03/12/2026
+- Teresa Torres, Ask Teresa : What Are the Best Customer Interview Questions ? (Product Talk) <https://www.producttalk.org/best-customer-interview-questions/>, relevée le 03/12/2026
+- Teresa Torres, Customer Interviews: How to Recruit, What to Ask, and How to Synthesize What You Learn (Product Talk) <https://www.producttalk.org/customer-interviews/>, relevée le 03/12/2026
+- Teresa Torres, Story-Based Customer Interviews Uncover Much-Needed Context (Product Talk, 03/04/2024) <https://www.producttalk.org/story-based-customer-interviews/>, relevée le 03/12/2026
+- Unusual Ventures, Is your startup idea good? 5 takeaways from Rob Fitzpatrick's Mom Test (31/10/2024) <https://www.unusual.vc/rob-fitzpatricks-mom-test/>, relevée le 03/12/2026
+- Yevgeniy Brikman, compte rendu de lecture de The Mom Test (ybrikman.com, 29/03/2023) <https://www.ybrikman.com/blog/2023/03/29/the-mom-test/>, relevée le 03/12/2026
+
 ## Préparer mon entreprise à la facture électronique (`facturation-electronique-2026`)
 
 - AIFE - Facturation électronique interentreprises <https://aife.economie.gouv.fr/nos-applications/facturation-electronique-b2b/>, relevée le 10/10/2026
