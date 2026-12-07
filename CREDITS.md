@@ -1938,6 +1938,60 @@ Aucune source datée n'est rattachée à cette compétence.
 
 - impots.gouv.fr, Quels sont les taux de TVA en vigueur en France ? <https://www.impots.gouv.fr/particulier/questions/quels-sont-les-taux-de-tva-en-vigueur-en-france>, relevée le 28/09/2026
 
+## Annoncer une promotion, des soldes ou un jeu-concours en règle (`promotions-soldes-jeux-fr`)
+
+- Alison Hoad (Publicis Poke), The next chapter for The Long and the Short of It, IPA (13/09/2023), sur les travaux de Les Binet et Peter Field <https://ipa.co.uk/knowledge/ipa-blog/the-next-chapter-for-the-long-and-the-short-of-it>, relevée le 29/11/2026
+- Andrew Ehrenberg, Kathy Hammond, Gerald Goodhardt, The After-Effects of Price-Related Consumer Promotions, Journal of Advertising Research (1994), résumé WARC <https://www.warc.com/content/article/jar/the-after-effects-of-price-related-consumer-promotions/en-gb/6310>, relevée le 29/11/2026
+- Arrêté du 27 mai 2019, annexe consolidée <https://www.legifrance.gouv.fr/loda/id/JORFTEXT000038523234>, relevée le 29/11/2026
+- Article 125 de la loi n° 2020-1525 du 07/12/2020 (version en vigueur depuis le 15/04/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051467681>, relevée le 06/12/2026
+- CCI Paris Île-de-France, Encadrement du seuil de revente à perte et des promotions sur les denrées alimentaires (20/03/2019) <https://www.entreprises.cci-paris-idf.fr/actualites/encadrement-du-seuil-de-revente-perte-et-des-promotions-sur-les-denrees-alimentaires>, relevée le 29/11/2026
+- CCI Paris Île-de-France, fiche pratique Les soldes <https://entreprises.cci-paris-idf.fr/fiches-pratiques/les-soldes>, relevée le 29/11/2026
+- CMS Francis Lefebvre, Nouvelles lignes directrices sur l'encadrement des promotions (20/11/2024) <https://cms.law/fr/fra/news-information/nouvelles-lignes-directrices-sur-l-encadrement-des-promotions>, relevée le 29/11/2026
+- CMS Francis Lefebvre, SRP et encadrement des promotions : du nouveau (15/04/2025) <https://cms.law/en/fra/news-information/srp-et-encadrement-des-promotions-du-nouveau2>, relevée le 29/11/2026
+- CNIL, La prospection vers les particuliers : quelles règles pour transmettre des données à des partenaires ? (10/06/2026) <https://www.cnil.fr/fr/transmission-des-donnees-des-partenaires-des-fin-de-prospection-electronique-quels-sont-les>, relevée le 29/11/2026
+- CNIL, référentiel relatif aux traitements de données personnelles pour la gestion des activités commerciales <https://www.cnil.fr/sites/cnil/files/atoms/files/referentiel_traitements-donnees-caractere-personnel_gestion-activites-commerciales.pdf>, relevée le 02/12/2026
+- Code de commerce, article L310-2 (version en vigueur depuis le 28/05/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054139825>, relevée le 29/11/2026
+- Code de commerce, article L310-5 (version en vigueur depuis le 28/05/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054139832>, relevée le 29/11/2026
+- Code de commerce, section des autres pratiques prohibées, article L442-5 (version en vigueur depuis le 15/04/2025) <https://www.legifrance.gouv.fr/codes/id/LEGISCTA000038414289/2026-11-29>, relevée le 29/11/2026
+- Code de commerce, section des liquidations, ventes au déballage, soldes et magasins d'usine (L310-2 à L310-7), dont L310-3 en vigueur depuis le 01/11/2019 <https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006113740>, relevée le 29/11/2026
+- Code de la consommation, article L121-2 (version en vigueur depuis le 28/05/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563114>, relevée le 29/11/2026
+- Code de la consommation, article L121-20 (version en vigueur depuis le 01/07/2016) <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000032227240/2026-11-29>, relevée le 29/11/2026
+- Code de la consommation, article L132-2 (version en vigueur depuis le 12/05/2024) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532070>, relevée le 29/11/2026
+- Code de la consommation, article L521-1 (version en vigueur depuis le 02/07/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046194300>, relevée le 02/12/2026
+- Code de la consommation, article L522-6 (version en vigueur depuis le 02/07/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830374>, relevée le 02/12/2026
+- Code de la consommation, section Information sur les prix (L112-1 à L112-9), article L112-1-1 (version en vigueur depuis le 28/05/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044549592/2026-04-23>, relevée le 29/11/2026
+- Code de la sécurité intérieure, articles L320-1, L320-6 (7°) et L320-7 (versions en vigueur depuis le 01/01/2020) <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000039182525/2026-11-29>, relevée le 29/11/2026
+- Conseil d'État, décision n° 492836 du 20/05/2026 (Tagadamedia) <https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-05-20/492836>, relevée le 29/11/2026
+- Cour de justice de l'Union européenne, communiqué de presse n° 152/24, arrêt Aldi Süd, C-330/23 (26/09/2024) <https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240152fr.pdf>, relevée le 29/11/2026
+- Crédit Agricole Pro, Organiser une loterie ou un jeu-concours <https://pro.credit-agricole.fr/relation-commerciale/organisation-jeu-concours>, relevée le 29/11/2026
+- DGCCRF, Guide du vendeur en ligne 2024 (publié par la préfecture de la Loire) <https://www.loire.gouv.fr/contenu/telechargement/14620/108903/file/guide-vendeur-ecommerce-2024.pdf>, relevée le 29/11/2026
+- Deloitte Société d'Avocats, Le régime de la revente à perte : nouveautés et rappels en 2025 (04/12/2025, modifié le 17/06/2026) <https://blog.avocats.deloitte.fr/le-regime-de-la-revente-a-perte-nouveautes-et-rappels-en-2025/>, relevée le 29/11/2026
+- Décret n° 2026-1079, article 28 <https://www.legifrance.gouv.fr/loda/id/LEGITEXT000055138473>, relevée le 29/11/2026
+- Eric T. Anderson, Duncan I. Simester, Long-Run Effects of Promotion Depth on New versus Established Customers: Three Field Studies, Marketing Science 23(1), 2004 <https://www.kellogg.northwestern.edu/faculty/anderson_e/htm/personalpage_files/Papers/Long_Run_Effects_of_Promotion_Depth_on_New_versus_Established_Customers.pdf>, relevée le 29/11/2026
+- Journal officiel, loi n° 2025-337 <https://www.legifrance.gouv.fr/eli/loi/2025/4/14/2025-337/jo/texte>, relevée le 29/11/2026
+- Loi n° 2023-451 du 09/06/2023, article 5-2 (version en vigueur depuis le 08/11/2024) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050457275>, relevée le 29/11/2026
+- Loi n° 2023-451 du 09/06/2023, article 8 (version en vigueur depuis le 11/06/2023) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047665811>, relevée le 02/12/2026
+- Loi n° 2025-337 du 14/04/2025 visant à renforcer la stabilité économique et la compétitivité du secteur agroalimentaire (JO n° 90 du 15/04/2025), texte reproduit par AIDA (Ineris) <https://aida.ineris.fr/reglementation/loi-ndeg-2025-337-140425-visant-a-renforcer-stabilite-economique-competitivite>, relevée le 29/11/2026
+- Légifrance, arrêté du 27 mai 2019 fixant les dates et heures de début des soldes ainsi que leur durée <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038523234/>, relevée le 29/11/2026
+- Légifrance, article 131-38 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417334>, relevée le 29/11/2026
+- Légifrance, article 5 de la loi n° 2026-403 <https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000054131386>, relevée le 29/11/2026
+- Légifrance, article L121-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830271>, relevée le 29/11/2026
+- Légifrance, article L121-19 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032227244>, relevée le 29/11/2026
+- Légifrance, article L121-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563107>, relevée le 29/11/2026
+- Légifrance, article L442-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051467834>, relevée le 29/11/2026
+- MEDEF, FAQ Annonces de réduction de prix, établie en concertation avec la DGCCRF (31/05/2022) <https://www.medef.com/uploads/media/node/0019/100/14563-faq-annoncesreductionprix-medef-31052022.pdf>, relevée le 29/11/2026
+- Michael V. Marn, Robert L. Rosiello, Managing Price, Gaining Profit, Harvard Business Review, septembre-octobre 1992 <https://pages.charlotte.edu/wp-content/uploads/sites/868/2014/12/ManagingPrice.pdf>, relevée le 29/11/2026
+- Ministère de l'Économie (entreprises.gouv.fr), Les dates des soldes <https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-soldes>, relevée le 29/11/2026
+- Ordonnance n° 2019-1015 du 02/10/2019 réformant la régulation des jeux d'argent et de hasard, articles L320-1 à L320-8 du Code de la sécurité intérieure (version initiale) <https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000039167505>, relevée le 29/11/2026
+- Règlement (UE) n° 1308/2013 du 17/12/2013 portant organisation commune des marchés des produits agricoles, annexe I, parties IX et XI <https://eur-lex.europa.eu/eli/reg/2013/1308/oj/fra>, relevée le 06/12/2026
+- Service Public F37880, liquidation <https://entreprendre.service-public.gouv.fr/vosdroits/F37880>, relevée le 29/11/2026
+- Service-Public Entreprendre, Influence commerciale : contrat écrit obligatoire (décret n° 2025-1137 du 28/11/2025), publié le 03/12/2025 <https://entreprendre.service-public.gouv.fr/actualites/A18674>, relevée le 02/12/2026
+- Service-Public Entreprendre, Soldes : règles à respecter (vérifié le 21/01/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F24037>, relevée le 29/11/2026
+- Service-Public Entreprendre, Vente au déballage : règles à respecter (vérifié le 26/11/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F22397>, relevée le 02/12/2026
+- Service-Public Entreprendre, actualité Loi de simplification de la vie économique (10/06/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18948>, relevée le 29/11/2026
+- Service-Public, actualité Soldes d'été 2026 (publiée le 07/05/2026) <https://www.service-public.gouv.fr/particuliers/actualites/A15000>, relevée le 29/11/2026
+- Victoris avocats, Annonce de réduction de prix : la règle des 30 jours (page sans date relevée) <https://www.victorisavocat.com/blog/annonce-reduction-prix-regle-30-jours-prix-barre>, relevée le 29/11/2026
+
 ## Écrire une proposition commerciale qui se signe (`proposition-commerciale`)
 
 - Adrian Swinscoe, The problem of customer indecision and how to get over it, entretien avec Matt Dixon, CustomerThink, 12/10/2022 <https://customerthink.com/the-problem-of-customer-indecision-and-how-to-get-over-it-interview-with-matt-dixon/>, relevée le 18/11/2026

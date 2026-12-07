@@ -1,6 +1,6 @@
 {
   "name": "originskill",
-  "description": "113 compétences métier françaises gratuites, rangées par besoin.",
+  "description": "114 compétences métier françaises gratuites, rangées par besoin.",
   "owner": {
     "name": "OriginSkill",
     "url": "https://originskill.ai"
@@ -11,7 +11,7 @@
       "source": "./",
       "strict": false,
       "version": "2026.12.6",
-      "description": "Les 113 compétences métier françaises (liste complète, longue à charger).",
+      "description": "Les 114 compétences métier françaises (liste complète, longue à charger).",
       "license": "CC-BY-4.0",
       "homepage": "https://originskill.ai",
       "category": "business",
@@ -92,6 +92,7 @@
         "./skills/prioriser-feuille-de-route",
         "./skills/prix-abonnement",
         "./skills/prix-et-marge",
+        "./skills/promotions-soldes-jeux-fr",
         "./skills/proposition-commerciale",
         "./skills/prospects-prioritaires",
         "./skills/publicite-en-ligne-fr",
@@ -199,7 +200,7 @@
       "source": "./.claude-packs/marketing",
       "strict": false,
       "version": "2026.12.6",
-      "description": "Faire un marketing qui rapporte : 8 compétences métier françaises, règles datées et sourcées.",
+      "description": "Faire un marketing qui rapporte : 9 compétences métier françaises, règles datées et sourcées.",
       "license": "CC-BY-4.0",
       "homepage": "https://originskill.ai",
       "category": "business",
@@ -207,6 +208,7 @@
         "./skills/avis-clients-visibilite-locale",
         "./skills/textes-site-qui-vendent",
         "./skills/images-musiques-polices-droits-fr",
+        "./skills/promotions-soldes-jeux-fr",
         "./skills/sequence-multicanale",
         "./skills/droit-de-contacter-fr",
         "./skills/reseaux-sociaux-fr",
