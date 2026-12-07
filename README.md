@@ -4,7 +4,7 @@
 > **Avec la [compétence sur les devis](https://originskill.ai/skills/devis-conforme-fr?ref=github&utm_source=github&utm_medium=depot-public)**, votre assistant relève les mentions à vérifier sur ce devis de dépannage, dont le détail des travaux, le taux horaire, les frais de déplacement et la durée de validité.  
 > Puis, si vous ne l’avez pas dit, il vous demande « Le devis est pour un particulier ou pour un professionnel ? »
 
-OriginSkill rassemble 107 compétences pour les dirigeants de petites entreprises et les indépendants en France, sur des sujets comme la TVA, la paie, la facturation et les appels d’offres.
+OriginSkill rassemble 113 compétences pour les dirigeants de petites entreprises et les indépendants en France, sur des sujets comme la TVA, la paie, la facturation et les appels d’offres.
 
 ## Installer une compétence
 
@@ -63,11 +63,11 @@ La mémoire d’entreprise n’est pas encore ouverte.
 
 Nous n’avons pas démontré que nous faisons mieux que Paperasse.
 
-Les règles datées s’étendent du 26/06/2026 au 04/12/2026.
+Les règles datées s’étendent du 26/06/2026 au 06/12/2026.
 
-## Les 107 compétences, par besoin
+## Les 113 compétences, par besoin
 
-Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [Trouver plus de clients](#trouver-plus-de-clients-11) (11) · [Soigner mon image de marque](#soigner-mon-image-de-marque-4) (4) · [Faire un marketing qui rapporte](#faire-un-marketing-qui-rapporte-7) (7) · [Vendre plus et mieux](#vendre-plus-et-mieux-16) (16) · [Gérer mes RH](#gérer-mes-rh-21) (21) · [Tenir ma comptabilité](#tenir-ma-comptabilité-12) (12) · [Maîtriser ma fiscalité](#maîtriser-ma-fiscalité-11) (11) · [Faire en interne](#faire-en-interne-15) (15)
+Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [Trouver plus de clients](#trouver-plus-de-clients-13) (13) · [Soigner mon image de marque](#soigner-mon-image-de-marque-4) (4) · [Faire un marketing qui rapporte](#faire-un-marketing-qui-rapporte-8) (8) · [Vendre plus et mieux](#vendre-plus-et-mieux-17) (17) · [Gérer mes RH](#gérer-mes-rh-23) (23) · [Tenir ma comptabilité](#tenir-ma-comptabilité-12) (12) · [Maîtriser ma fiscalité](#maîtriser-ma-fiscalité-11) (11) · [Faire en interne](#faire-en-interne-15) (15)
 
 ### Dépenser moins et mieux (10)
 
@@ -84,11 +84,13 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Savoir ce que chaque produit me rapporte | [`marge-par-produit-fr`](skills/marge-par-produit-fr/SKILL.md) | [voir](https://originskill.ai/skills/marge-par-produit-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Acheter ou louer un équipement | [`acheter-ou-louer-fr`](skills/acheter-ou-louer-fr/SKILL.md) | [voir](https://originskill.ai/skills/acheter-ou-louer-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Trouver plus de clients (11)
+### Trouver plus de clients (13)
 
 | Je veux | Compétence | Page |
 |---|---|---|
 | Savoir qui appeler en premier | [`prospects-prioritaires`](skills/prospects-prioritaires/SKILL.md) | [voir](https://originskill.ai/skills/prospects-prioritaires?ref=github&utm_source=github&utm_medium=depot-public) |
+| Construire ma liste de prospects | [`liste-de-prospects-fr`](skills/liste-de-prospects-fr/SKILL.md) | [voir](https://originskill.ai/skills/liste-de-prospects-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Trouver les appels d’offres qui me correspondent | [`trouver-appels-offres-fr`](skills/trouver-appels-offres-fr/SKILL.md) | [voir](https://originskill.ai/skills/trouver-appels-offres-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Décider d’y aller sur un appel d’offres | [`appel-offres-public-fr`](skills/appel-offres-public-fr/SKILL.md) | [voir](https://originskill.ai/skills/appel-offres-public-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Monter ma candidature à un marché | [`dume-dc1-dc2-fr`](skills/dume-dc1-dc2-fr/SKILL.md) | [voir](https://originskill.ai/skills/dume-dc1-dc2-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Préparer mon mémoire technique | [`memoire-technique-marche-public-fr`](skills/memoire-technique-marche-public-fr/SKILL.md) | [voir](https://originskill.ai/skills/memoire-technique-marche-public-fr?ref=github&utm_source=github&utm_medium=depot-public) |
@@ -109,19 +111,20 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Positionner ma marque | [`plateforme-de-marque`](skills/plateforme-de-marque/SKILL.md) | [voir](https://originskill.ai/skills/plateforme-de-marque?ref=github&utm_source=github&utm_medium=depot-public) |
 | Protéger mon nom et mon logo | [`depot-marque-fr`](skills/depot-marque-fr/SKILL.md) | [voir](https://originskill.ai/skills/depot-marque-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Faire un marketing qui rapporte (7)
+### Faire un marketing qui rapporte (8)
 
 | Je veux | Compétence | Page |
 |---|---|---|
 | Avis clients et visibilité locale | [`avis-clients-visibilite-locale`](skills/avis-clients-visibilite-locale/SKILL.md) | [voir](https://originskill.ai/skills/avis-clients-visibilite-locale?ref=github&utm_source=github&utm_medium=depot-public) |
 | Écrire les textes de mon site qui font vendre | [`textes-site-qui-vendent`](skills/textes-site-qui-vendent/SKILL.md) | [voir](https://originskill.ai/skills/textes-site-qui-vendent?ref=github&utm_source=github&utm_medium=depot-public) |
+| Utiliser images, musiques et polices sans risque | [`images-musiques-polices-droits-fr`](skills/images-musiques-polices-droits-fr/SKILL.md) | [voir](https://originskill.ai/skills/images-musiques-polices-droits-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Lancer une prospection en séquence | [`sequence-multicanale`](skills/sequence-multicanale/SKILL.md) | [voir](https://originskill.ai/skills/sequence-multicanale?ref=github&utm_source=github&utm_medium=depot-public) |
 | Savoir si j’ai le droit de démarcher | [`droit-de-contacter-fr`](skills/droit-de-contacter-fr/SKILL.md) | [voir](https://originskill.ai/skills/droit-de-contacter-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Choisir mes réseaux sociaux | [`reseaux-sociaux-fr`](skills/reseaux-sociaux-fr/SKILL.md) | [voir](https://originskill.ai/skills/reseaux-sociaux-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Trouver une idée de campagne | [`idees-creatives-campagne-fr`](skills/idees-creatives-campagne-fr/SKILL.md) | [voir](https://originskill.ai/skills/idees-creatives-campagne-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Être trouvé sur Google | [`seo-contenu`](skills/seo-contenu/SKILL.md) | [voir](https://originskill.ai/skills/seo-contenu?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Vendre plus et mieux (16)
+### Vendre plus et mieux (17)
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -132,6 +135,7 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Me faire payer une facture en retard | [`relances-impayes-fr`](skills/relances-impayes-fr/SKILL.md) | [voir](https://originskill.ai/skills/relances-impayes-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Vendre à un client européen | [`tva-intracom-client-fr`](skills/tva-intracom-client-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-intracom-client-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Faire un devis avec les mentions obligatoires | [`devis-conforme-fr`](skills/devis-conforme-fr/SKILL.md) | [voir](https://originskill.ai/skills/devis-conforme-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Vérifier un client ou un fournisseur avant de signer | [`verifier-client-fournisseur-fr`](skills/verifier-client-fournisseur-fr/SKILL.md) | [voir](https://originskill.ai/skills/verifier-client-fournisseur-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Fixer mon tarif journalier | [`tarif-journalier-freelance-fr`](skills/tarif-journalier-freelance-fr/SKILL.md) | [voir](https://originskill.ai/skills/tarif-journalier-freelance-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Bien démarrer avec un nouveau client | [`onboarding-client`](skills/onboarding-client/SKILL.md) | [voir](https://originskill.ai/skills/onboarding-client?ref=github&utm_source=github&utm_medium=depot-public) |
 | Garder mes clients plus longtemps | [`fideliser-reduire-attrition`](skills/fideliser-reduire-attrition/SKILL.md) | [voir](https://originskill.ai/skills/fideliser-reduire-attrition?ref=github&utm_source=github&utm_medium=depot-public) |
@@ -142,7 +146,7 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Prévoir mes ventes des prochains mois | [`previsions-ventes-pipeline`](skills/previsions-ventes-pipeline/SKILL.md) | [voir](https://originskill.ai/skills/previsions-ventes-pipeline?ref=github&utm_source=github&utm_medium=depot-public) |
 | Fixer le prix d’un abonnement | [`prix-abonnement`](skills/prix-abonnement/SKILL.md) | [voir](https://originskill.ai/skills/prix-abonnement?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Gérer mes RH (21)
+### Gérer mes RH (23)
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -153,12 +157,14 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Rompre une période d’essai | [`rupture-periode-essai-fr`](skills/rupture-periode-essai-fr/SKILL.md) | [voir](https://originskill.ai/skills/rupture-periode-essai-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Préparer une rupture conventionnelle | [`rupture-conventionnelle-fr`](skills/rupture-conventionnelle-fr/SKILL.md) | [voir](https://originskill.ai/skills/rupture-conventionnelle-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Préparer un licenciement | [`licenciement-employeur-fr`](skills/licenciement-employeur-fr/SKILL.md) | [voir](https://originskill.ai/skills/licenciement-employeur-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Sanctionner un salarié, gérer une démission ou un abandon de poste | [`sanction-demission-abandon-fr`](skills/sanction-demission-abandon-fr/SKILL.md) | [voir](https://originskill.ai/skills/sanction-demission-abandon-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Compter les congés payés | [`conges-payes-fr`](skills/conges-payes-fr/SKILL.md) | [voir](https://originskill.ai/skills/conges-payes-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Vérifier ma fiche de paie | [`controle-fiche-de-paie-fr`](skills/controle-fiche-de-paie-fr/SKILL.md) | [voir](https://originskill.ai/skills/controle-fiche-de-paie-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Payer un apprenti ou un stagiaire | [`apprentissage-stagiaire-fr`](skills/apprentissage-stagiaire-fr/SKILL.md) | [voir](https://originskill.ai/skills/apprentissage-stagiaire-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Gérer l’arrêt maladie d’un salarié | [`arret-maladie-salarie-fr`](skills/arret-maladie-salarie-fr/SKILL.md) | [voir](https://originskill.ai/skills/arret-maladie-salarie-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Payer les heures supplémentaires | [`heures-supplementaires-fr`](skills/heures-supplementaires-fr/SKILL.md) | [voir](https://originskill.ai/skills/heures-supplementaires-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Vérifier le SMIC et ma convention | [`smic-minimum-conventionnel-fr`](skills/smic-minimum-conventionnel-fr/SKILL.md) | [voir](https://originskill.ai/skills/smic-minimum-conventionnel-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Appliquer ma convention collective | [`convention-collective-appliquer-fr`](skills/convention-collective-appliquer-fr/SKILL.md) | [voir](https://originskill.ai/skills/convention-collective-appliquer-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Verser une prime ou un intéressement | [`ppv-interessement-fr`](skills/ppv-interessement-fr/SKILL.md) | [voir](https://originskill.ai/skills/ppv-interessement-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Suivre mes obligations RH de l’année | [`obligations-rh-periodiques-fr`](skills/obligations-rh-periodiques-fr/SKILL.md) | [voir](https://originskill.ai/skills/obligations-rh-periodiques-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Franchir 11 puis 50 salariés | [`seuils-effectif-11-50-fr`](skills/seuils-effectif-11-50-fr/SKILL.md) | [voir](https://originskill.ai/skills/seuils-effectif-11-50-fr?ref=github&utm_source=github&utm_medium=depot-public) |

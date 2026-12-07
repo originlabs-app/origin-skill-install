@@ -868,6 +868,100 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Urssaf, « Le travail illégal » <https://www.urssaf.fr/accueil/travail-illegal.html>, relevée le 18/11/2026
 - Urssaf, « Plafonds de la Sécurité sociale » <https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/plafonds-securite-sociale.html>, relevée le 18/11/2026
 
+## Appliquer ma convention collective (`convention-collective-appliquer-fr`)
+
+- 1er mai travaillé <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020878/2026-06-17>, relevée le 29/11/2026
+- Assemblée nationale, dossier législatif du projet de loi sur le travail le 1er mai des boulangers-pâtissiers artisanaux et artisans fleuristes <https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54259>, relevée le 29/11/2026
+- Code du travail numérique, En cas d'arrêt maladie du salarié, l'employeur doit-il assurer le maintien de salaire ? <https://code.travail.gouv.fr/contribution/en-cas-darret-maladie-du-salarie-lemployeur-doit-il-assurer-le-maintien-de-salaire>, relevée le 29/11/2026
+- Code du travail numérique, outil « Trouver sa convention collective » <https://code.travail.gouv.fr/outils/convention-collective>, relevée le 29/11/2026
+- Code du travail, article D1226-1 <https://code.travail.gouv.fr/code-du-travail/d1226-1>, relevée le 29/11/2026
+- Code du travail, article D1226-3 <https://code.travail.gouv.fr/code-du-travail/d1226-3>, relevée le 29/11/2026
+- Code du travail, article L1226-1 (en vigueur depuis le 27/06/2026) <https://code.travail.gouv.fr/code-du-travail/l1226-1>, relevée le 29/11/2026
+- Code du travail, article L1233-67 (Code du travail numérique) <https://code.travail.gouv.fr/code-du-travail/l1233-67>, relevée le 02/12/2026
+- Code du travail, article L1234-1 <https://code.travail.gouv.fr/code-du-travail/l1234-1>, relevée le 29/11/2026
+- Code du travail, article L1234-5 (Code du travail numérique) <https://code.travail.gouv.fr/code-du-travail/l1234-5>, relevée le 02/12/2026
+- Code du travail, article L1234-9 <https://code.travail.gouv.fr/code-du-travail/l1234-9>, relevée le 29/11/2026
+- Code du travail, article L1237-1 <https://code.travail.gouv.fr/code-du-travail/l1237-1>, relevée le 29/11/2026
+- Code du travail, article L2232-21 <https://code.travail.gouv.fr/code-du-travail/l2232-21>, relevée le 29/11/2026
+- Code du travail, article L2232-22 <https://code.travail.gouv.fr/code-du-travail/l2232-22>, relevée le 29/11/2026
+- Code du travail, article L2253-1 <https://code.travail.gouv.fr/code-du-travail/l2253-1>, relevée le 29/11/2026
+- Code du travail, article L2253-2 <https://code.travail.gouv.fr/code-du-travail/l2253-2>, relevée le 29/11/2026
+- Code du travail, article L2253-3 <https://code.travail.gouv.fr/code-du-travail/l2253-3>, relevée le 29/11/2026
+- Code du travail, article L2254-1 <https://code.travail.gouv.fr/code-du-travail/l2254-1>, relevée le 29/11/2026
+- Code du travail, article L2261-1 <https://code.travail.gouv.fr/code-du-travail/l2261-1>, relevée le 29/11/2026
+- Code du travail, article L2261-10 <https://code.travail.gouv.fr/code-du-travail/l2261-10>, relevée le 29/11/2026
+- Code du travail, article L2261-14 <https://code.travail.gouv.fr/code-du-travail/l2261-14>, relevée le 29/11/2026
+- Code du travail, article L2261-15 <https://code.travail.gouv.fr/code-du-travail/l2261-15>, relevée le 29/11/2026
+- Code du travail, article L2261-9 <https://code.travail.gouv.fr/code-du-travail/l2261-9>, relevée le 29/11/2026
+- Code du travail, article L2262-1 <https://code.travail.gouv.fr/code-du-travail/l2262-1>, relevée le 29/11/2026
+- Code du travail, article L3133-3 <https://code.travail.gouv.fr/code-du-travail/l3133-3>, relevée le 29/11/2026
+- Code du travail, article L3133-3-1 <https://code.travail.gouv.fr/code-du-travail/l3133-3-1>, relevée le 29/11/2026
+- Code du travail, article L3133-5 <https://code.travail.gouv.fr/code-du-travail/l3133-5>, relevée le 29/11/2026
+- Code du travail, article L3133-6 <https://code.travail.gouv.fr/code-du-travail/l3133-6>, relevée le 29/11/2026
+- Code du travail, article L3245-1 (Code du travail numérique) <https://code.travail.gouv.fr/code-du-travail/l3245-1>, relevée le 02/12/2026
+- Code du travail, article L3312-4 (Code du travail numérique) <https://code.travail.gouv.fr/code-du-travail/l3312-4>, relevée le 02/12/2026
+- Code du travail, article R1221-35 <https://code.travail.gouv.fr/code-du-travail/r1221-35>, relevée le 29/11/2026
+- Code du travail, article R1234-1 <https://code.travail.gouv.fr/code-du-travail/r1234-1>, relevée le 29/11/2026
+- Code du travail, article R1234-2 <https://code.travail.gouv.fr/code-du-travail/r1234-2>, relevée le 29/11/2026
+- Code du travail, article R2262-1 <https://code.travail.gouv.fr/code-du-travail/r2262-1>, relevée le 29/11/2026
+- Code du travail, article R2262-3 <https://code.travail.gouv.fr/code-du-travail/r2262-3>, relevée le 29/11/2026
+- Conseil d'État, Salaires minima hiérarchiques : le Conseil d'État fixe les règles (décision n° 433053 du 07/10/2021) <https://conseil-etat.fr/site/actualites/salaires-minima-hierarchiques-smh-le-conseil-d-etat-fixe-les-regles>, relevée le 29/11/2026
+- Légifrance, Code du travail, article L1226-1, version en vigueur depuis le 27/06/2026 (modifié par la loi n° 2026-534 du 25/06/2026, art. 20) <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000054331868/2026-11-29>, relevée le 29/11/2026
+- Légifrance, article D1226-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537770>, relevée le 29/11/2026
+- Légifrance, article D1226-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019225871>, relevée le 29/11/2026
+- Légifrance, article D1226-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019225874>, relevée le 29/11/2026
+- Légifrance, article D1226-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537764>, relevée le 29/11/2026
+- Légifrance, article D1226-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537762>, relevée le 29/11/2026
+- Légifrance, article D3141-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020572124>, relevée le 29/11/2026
+- Légifrance, article D3231-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533878>, relevée le 29/11/2026
+- Légifrance, article D3231-6 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533876>, relevée le 29/11/2026
+- Légifrance, article JORF n°0276 du 26 novembre 2026 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
+- Légifrance, article L1221-19 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071113>, relevée le 29/11/2026
+- Légifrance, article L1221-20 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071111>, relevée le 29/11/2026
+- Légifrance, article L1221-21 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071109>, relevée le 29/11/2026
+- Légifrance, article L1221-22 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047293356>, relevée le 29/11/2026
+- Légifrance, article L1221-23 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071102>, relevée le 29/11/2026
+- Légifrance, article L1221-24 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029236224>, relevée le 29/11/2026
+- Légifrance, article L1221-25 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029144958>, relevée le 29/11/2026
+- Légifrance, article L1226-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054331868>, relevée le 29/11/2026
+- Légifrance, article L1234-15 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901131>, relevée le 29/11/2026
+- Légifrance, article L1234-16 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901132>, relevée le 29/11/2026
+- Légifrance, article L1234-17-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764638>, relevée le 29/11/2026
+- Légifrance, article L1237-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901174>, relevée le 29/11/2026
+- Légifrance, article L1243-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901222>, relevée le 29/11/2026
+- Légifrance, article L2232-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035652760>, relevée le 29/11/2026
+- Légifrance, article L2232-23 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036761858>, relevée le 29/11/2026
+- Légifrance, article L2253-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036761771>, relevée le 29/11/2026
+- Légifrance, article L2253-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036761762>, relevée le 29/11/2026
+- Légifrance, article L2261-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901779>, relevée le 29/11/2026
+- Légifrance, article L2261-14 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036762210>, relevée le 29/11/2026
+- Légifrance, article L2261-14-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033009603>, relevée le 29/11/2026
+- Légifrance, article L2261-14-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033009605>, relevée le 29/11/2026
+- Légifrance, article L2261-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901780>, relevée le 29/11/2026
+- Légifrance, article L2261-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901787>, relevée le 29/11/2026
+- Légifrance, article L2262-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901810>, relevée le 29/11/2026
+- Légifrance, article L3121-33 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038610166>, relevée le 29/11/2026
+- Légifrance, article L3121-36 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020341>, relevée le 29/11/2026
+- Légifrance, article L3133-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020898>, relevée le 29/11/2026
+- Légifrance, article L3133-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020893>, relevée le 29/11/2026
+- Légifrance, article L3133-3-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033008181>, relevée le 29/11/2026
+- Légifrance, article L3133-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020884>, relevée le 29/11/2026
+- Légifrance, article R1221-35 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048288640>, relevée le 29/11/2026
+- Légifrance, article R1234-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644692>, relevée le 29/11/2026
+- Légifrance, article R1234-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695>, relevée le 29/11/2026
+- Légifrance, article R2262-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048288541>, relevée le 29/11/2026
+- Légifrance, article R3243-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048841718>, relevée le 29/11/2026
+- Service-Public Entreprendre, Convention collective (vérifié le 30/10/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F78?profil=societe>, relevée le 29/11/2026
+- Service-Public Entreprendre, Salaire, primes et avantages (vérifié le 01/06/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F2301?language=fr>, relevée le 29/11/2026
+- Service-Public, Indemnité de licenciement du salarié en CDI (F987, vérifié le 20/11/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F987>, relevée le 02/12/2026
+- Service-Public, Période d'essai d'un salarié (F1643, vérifié le 12/08/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1643>, relevée le 02/12/2026
+- Source officielle du diagnostic du lot A <https://entreprendre.service-public.gouv.fr/vosdroits/F36056>, relevée le 29/11/2026
+- Source officielle du diagnostic du lot A <https://www.service-public.gouv.fr/particuliers/vosdroits/F2300>, relevée le 29/11/2026
+- Source officielle du diagnostic du lot A <https://www.service-public.gouv.fr/particuliers/vosdroits/F2883>, relevée le 29/11/2026
+- Sénat, projet de loi n° 718 (2025-2026), travail le 1er mai des boulangers-pâtissiers artisanaux et artisans fleuristes, texte de la commission déposé le 10/06/2026 <https://www.senat.fr/leg/pjl25-718.html>, relevée le 29/11/2026
+- Éditions Tissot, Convention collective : quand appliquer un accord de branche ? (29/12/2015, modifié le 11/07/2017) <https://www.editions-tissot.fr/actualite/droit-du-travail/convention-collective-quand-appliquer-un-accord-de-branche>, relevée le 29/11/2026
+- Éditions Tissot, Plusieurs activités dans une entreprise : quelle convention collective appliquer ? (M. Coste, 10/04/2017, modifié le 21/07/2017) <https://www.editions-tissot.fr/actualite/droit-du-travail/plusieurs-activites-dans-une-entreprise-quelle-convention-collective-appliquer>, relevée le 29/11/2026
+
 ## Calculer une date limite et connaître les jours fériés (`delais-jours-feries-fr`)
 
 - Code de procedure civile, articles 640, 641 et 642 (computation et report des delais de procedure) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006411002>, relevée le 18/11/2026
@@ -1269,6 +1363,56 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Rory Sutherland, Life lessons from an ad man, TED, filmé le 23/07/2009, publié le 14/10/2009 <https://www.ted.com/talks/rory_sutherland_life_lessons_from_an_ad_man>, relevée le 03/10/2026
 - Rory Sutherland, Perspective is everything, TED, filmé le 03/12/2011, publié le 04/05/2012 <https://www.ted.com/talks/rory_sutherland_perspective_is_everything>, relevée le 03/10/2026
 
+## Utiliser images, musiques et polices sans risque (`images-musiques-polices-droits-fr`)
+
+- Actu-Juridique, L'image du château de Chambord n'est pas le château de Chambord. Dire l'inappropriable (11/06/2018, auteur non affiché) <https://www.actu-juridique.fr/affaires/propriete-intellectuelle/limage-du-chateau-de-chambord-nest-pas-le-chateau-de-chambord-dire-linappropriable/>, relevée le 29/11/2026
+- Agent Liability EU, Digital Omnibus in force: what changed for AI Act deployers (17/08/2026, source secondaire) <https://agentliability.eu/articles/digital-omnibus-in-force-what-changed-for-deployers-2026>, relevée le 29/11/2026
+- Article 50 du règlement (UE) 2024/1689 sur l'intelligence artificielle, texte consolidé publié par artificialintelligenceact.eu (source non officielle) <https://artificialintelligenceact.eu/fr/article/50/>, relevée le 29/11/2026
+- Cass. 1re civ. 07/11/2006, n° 05-17.165 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000007055267>, relevée le 29/11/2026
+- Conseil d'État, 13/04/2018, n° 397047 (image commerciale du domaine national de Chambord) <https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2018-04-13/397047>, relevée le 29/11/2026
+- Conseil de l'Europe, copie des articles L335-2 et L335-3 du Code de la propriété intellectuelle (L335-2 modifié par la loi n° 2016-731 du 03/06/2016, art. 44 ; L335-3 modifié par la loi n° 2009-669) <https://rm.coe.int/cpintellartl335-2/16808e9364>, relevée le 29/11/2026
+- Creative Commons, About CC Licenses (page sans date affichée) <https://creativecommons.org/share-your-work/cclicenses/>, relevée le 29/11/2026
+- EUR-Lex, règlement (UE) 2026/1744 du 08/07/2026 modifiant le règlement (UE) 2024/1689 (omnibus numérique sur l'IA), JO L du 24/07/2026 <https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202601744>, relevée le 29/11/2026
+- INPI, Dessins et modèles : nouveauté et caractère propre (modifiée le 20/05/2025) <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/conditions-de-protection>, relevée le 02/12/2026
+- INPI, Qu'est-ce que le droit d'auteur ? (publiée le 09/12/2024, modifiée le 09/04/2025) <https://www.inpi.fr/ressources/propriete-intellectuelle/droit-dauteur>, relevée le 29/11/2026
+- Légifrance, Code de la propriété intellectuelle, article L121-1 (en vigueur depuis le 03/07/1992) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278891>, relevée le 02/12/2026
+- Légifrance, Code de la propriété intellectuelle, article L122-5 (version affichée au 29/11/2026, « en vigueur depuis le 01/01/2023 », loi n° 2021-1104) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048603495>, relevée le 29/11/2026
+- Légifrance, Code de la propriété intellectuelle, article L123-1 (version en vigueur depuis le 01/07/1995, loi n° 97-283 du 27/03/1997 ; page à la date du 01/01/2007) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278937>, relevée le 29/11/2026
+- Légifrance, Code de la propriété intellectuelle, article L123-6 (en vigueur depuis le 01/01/2007) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278947>, relevée le 02/12/2026
+- Légifrance, Code de la propriété intellectuelle, articles L111-1 (en vigueur depuis le 27/12/2020, loi n° 2020-1674) et L111-3 (depuis le 01/01/2020) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042814694>, relevée le 29/11/2026
+- Légifrance, Code de la propriété intellectuelle, articles L131-1 à L131-9 (L131-2 en vigueur depuis le 01/10/2016, L131-3 depuis le 03/07/1992, L131-4 depuis le 17/02/2024 ; L131-1 à L131-4 relus le 06/12/2026 dans les données ouvertes LEGI de la DILA du 08/11/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278958>, relevée le 06/12/2026
+- Légifrance, article 131-38 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417334>, relevée le 29/11/2026
+- Légifrance, article L111-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039279821>, relevée le 29/11/2026
+- Légifrance, article L112-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278875>, relevée le 29/11/2026
+- Légifrance, article L113-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278881>, relevée le 29/11/2026
+- Légifrance, article L113-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278882>, relevée le 29/11/2026
+- Légifrance, article L113-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278885>, relevée le 29/11/2026
+- Légifrance, article L113-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039279818>, relevée le 29/11/2026
+- Légifrance, article L122-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278911>, relevée le 29/11/2026
+- Légifrance, article L123-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278939>, relevée le 29/11/2026
+- Légifrance, article L123-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278941>, relevée le 29/11/2026
+- Légifrance, article L131-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278955>, relevée le 29/11/2026
+- Légifrance, article L131-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032042977>, relevée le 29/11/2026
+- Légifrance, article L131-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049579339>, relevée le 29/11/2026
+- Légifrance, article L132-31 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006279012>, relevée le 29/11/2026
+- Légifrance, article L211-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043499688>, relevée le 29/11/2026
+- Légifrance, article L212-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043499669>, relevée le 29/11/2026
+- Légifrance, article L213-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006279050>, relevée le 29/11/2026
+- Légifrance, article L214-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032859476>, relevée le 29/11/2026
+- Légifrance, article L331-1-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028716676>, relevée le 29/11/2026
+- Légifrance, article L335-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032655082>, relevée le 29/11/2026
+- Légifrance, article L335-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020740345>, relevée le 29/11/2026
+- Légifrance, article L335-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038835842>, relevée le 29/11/2026
+- Légifrance, article L335-8 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020631671>, relevée le 29/11/2026
+- Légifrance, article L621-42 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032857919>, relevée le 29/11/2026
+- Ministère de la Culture, CSPLA, Rapport de mission relatif au statut des productions de l'intelligence artificielle (A. Bensamoun, J. Groffe-Charrier ; présenté en séance plénière le 09/07/2026) <https://www.culture.gouv.fr/nous-connaitre/organisation-du-ministere/conseil-superieur-de-la-propriete-litteraire-et-artistique-cspla/travaux-et-publications-du-cspla/rapport-de-mission-sur-le-statut-des-productions-de-l-intelligence-artificielle2>, relevée le 29/11/2026
+- OMPI, Rights Clearance: A Guide for Independent Filmmakers, chapitre 3, Droits évalués lors du processus d'obtention des droits (guide de 2018 d'après la page) <https://www.wipo.int/web-publications/rights-clearance-a-guide-for-independent-filmmakers/fr/3-rights-assessed-during-clearance.html>, relevée le 29/11/2026
+- Règlement (UE) 2024/1689, articles 3 et 50 <https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32024R1689>, relevée le 29/11/2026
+- SIL, Open Font License (texte officiel OFL 1.1 du 26/02/2007 ; FAQ 1.1-update8) <https://openfontlicense.org/>, relevée le 29/11/2026
+- Service-Public Entreprendre, Diffuser de la musique dans un commerce (Sacem) (vérifié le 12/08/2025) <https://entreprendre.service-public.gouv.fr/vosdroits/F3094>, relevée le 02/12/2026
+- Service-Public, Droit à l'image et respect de la vie privée (vérifié le 06/05/2022) <https://www.service-public.gouv.fr/particuliers/vosdroits/F32103>, relevée le 29/11/2026
+- TikTok for Business, About the Commercial Music Library (mise à jour en juillet 2025) <https://ads.tiktok.com/help/article/commercial-music-library>, relevée le 29/11/2026
+
 ## Payer le juste impôt sur les sociétés (`is-acomptes-solde-fr`)
 
 - BOFiP, BOI-IS-DECLA-20-10 (IS, obligations de paiement, versement d'acomptes provisionnels, version en vigueur depuis le 10/06/2020 ) <https://bofip.impots.gouv.fr/bofip/3558-PGP.html/identifiant=BOI-IS-DECLA-20-10-20200610>, relevée le 19/11/2026
@@ -1409,6 +1553,43 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public F31209, Abandon de poste par un salarié dans le secteur privé, vérifié le 06/08/2026 <https://www.service-public.gouv.fr/particuliers/vosdroits/F31209>, relevée le 19/11/2026
 - Service-Public F31225 <https://www.service-public.gouv.fr/particuliers/vosdroits/F31225>, relevée le 10/10/2026
 - Service-Public F987, Indemnité de licenciement du salarié en CDI <https://www.service-public.gouv.fr/particuliers/vosdroits/F987>, relevée le 02/12/2026
+
+## Construire ma liste de prospects (`liste-de-prospects-fr`)
+
+- API Recherche d’entreprises, contrat public <https://recherche-entreprises.api.gouv.fr/openapi.json>, relevée le 29/11/2026
+- CNIL, Aspiration de données : sanction de 240 000 euros à l'encontre de la société KASPR (19/12/2024) <https://www.cnil.fr/fr/aspiration-de-donnees-sanction-de-240-000-euros-lencontre-de-la-societe-kaspr>, relevée le 02/12/2026
+- CNIL, La prospection commerciale par courrier électronique, SMS-MMS et automate d'appel (10/06/2026) <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 02/12/2026
+- CNIL, Pixels de suivi dans les courriers électroniques : la CNIL publie ses recommandations (14/04/2026) <https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels>, relevée le 06/12/2026
+- CNIL, Prospection commerciale par téléphone (hors automate d'appel) : quelles sont les règles ? (page datée du 10/06/2026) <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 02/12/2026
+- CNIL, Questions-réponses sur la recommandation relative aux pixels dans les courriers électroniques (22/07/2026) <https://www.cnil.fr/fr/faq-recommandation-pixels-courriers-electroniques>, relevée le 06/12/2026
+- CNIL, Questions-réponses sur les référentiels relatifs à la gestion des activités commerciales (28/01/2022) <https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des>, relevée le 29/11/2026
+- CNIL, Recommandation relative aux pixels de suivi dans les courriers électroniques (version adoptée le 12/03/2026) <https://www.cnil.fr/sites/default/files/2026-04/recommandation-pixels_de_suivi.pdf>, relevée le 06/12/2026
+- CNIL, reconstitution d’adresses professionnelles <https://www.cnil.fr/fr/reconstitution-adresses-professionnelles-quel-cadre>, relevée le 29/11/2026
+- Craig Elias, How to Find the Best Trigger Events For What You Sell (19/02/2008) <https://shiftselling.com/2008/02/19/how-to-find-the-trigger-events-for-what-you-sell/>, relevée le 29/11/2026
+- Insee, Consulter et télécharger la base Sirene Open data <https://www.insee.fr/fr/information/3591226>, relevée le 29/11/2026
+- Insee, Description des listes Sirene (version du 01/12/2018) <https://insee.fr/fr/statistiques/fichier/3711695/Description-liste-sirene-fr.pdf>, relevée le 29/11/2026
+- Insee, Définition : catégorie d'entreprise (page sans date) <https://www.insee.fr/fr/metadonnees/definition/c1057>, relevée le 29/11/2026
+- Insee, Nomenclature d'activités française <https://www.insee.fr/fr/information/2406147>, relevée le 29/11/2026
+- Insee, Nouveau code APE : les entreprises peuvent le consulter dès aujourd'hui sur sirene.gouv.fr (14/01/2026) <https://www.insee.fr/fr/information/8727948>, relevée le 29/11/2026
+- Insee, Vers une nouvelle nomenclature : la NAF 2025 <https://www.insee.fr/fr/information/8181066>, relevée le 02/12/2026
+- Légifrance, Code de commerce, article R123-320 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046073548>, relevée le 29/11/2026
+- Légifrance, Code de la consommation, article L223-1 (en vigueur depuis le 11/08/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830285>, relevée le 02/12/2026
+- Légifrance, Code de la consommation, article L242-16 (version en vigueur depuis le 26/07/2020) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155954>, relevée le 02/12/2026
+- Légifrance, Code des postes et des communications électroniques, article L34-5 (en vigueur depuis le 26/07/2020) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155961>, relevée le 29/11/2026
+- Légifrance, article A123-96 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045515238>, relevée le 29/11/2026
+- Légifrance, article L223-8 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051828335>, relevée le 29/11/2026
+- Légifrance, article R223-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054491464>, relevée le 29/11/2026
+- Légifrance, article R223-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054491459>, relevée le 29/11/2026
+- Légifrance, article R223-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054491448>, relevée le 02/12/2026
+- O'Reilly, extrait de Fanatical Prospecting (Jeb Blount, Wiley, 2015), chapitre 10 Leveraging the Prospecting Pyramid <https://oreilly.com/library/view/fanatical-prospecting-the/9781119144755/18_chapter10.html>, relevée le 29/11/2026
+- Predictable Revenue, The Dynamic Nature of Your ICP (James Eudy, 17/02/2024) <https://predictablerevenue.com/the-dynamic-nature-of-your-icp/>, relevée le 29/11/2026
+- ReadinGraphics, résumé de Fanatical Prospecting (Jeb Blount) <https://readingraphics.com/book-summary-fanatical-prospecting/208290>, relevée le 29/11/2026
+- Service-Public Entreprendre, À quoi correspond le code APE (code NAF) ? (vérifié le 21/01/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F33050>, relevée le 29/11/2026
+- Sixteen Ventures, Ideal Customer Profile (Lincoln Murphy, 25/06/2014, mis à jour au 3e trimestre 2017) <https://sixteenventures.com/ideal-customer-profile>, relevée le 29/11/2026
+- data.gouv.fr, API Recherche d'Entreprises (page sans date) <https://www.data.gouv.fr/dataservices/api-recherche-dentreprises>, relevée le 29/11/2026
+- data.gouv.fr, API Sirene dont unités à diffusion partielle (page sans date) <https://www.data.gouv.fr/dataservices/api-sirene-dont-unites-a-diffusion-partielle>, relevée le 29/11/2026
+- data.gouv.fr, BODACC <https://www.data.gouv.fr/datasets/bodacc>, relevée le 29/11/2026
+- data.gouv.fr, Base Sirene des entreprises et de leurs établissements <https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret>, relevée le 02/12/2026
 
 ## Savoir quels produits ou clients me rapportent vraiment (`marge-par-produit-fr`)
 
@@ -2096,6 +2277,85 @@ Aucune source datée n'est rattachée à cette compétence.
 - Service-Public - Période probatoire F13893 <https://www.service-public.fr/particuliers/vosdroits/F13893>, relevée le 10/10/2026
 - Éditions Tissot - Actualité du droit du travail <https://www.editions-tissot.fr/actualite/droit-du-travail>, relevée le 10/10/2026
 
+## Sanctionner un salarié, gérer une démission ou un abandon de poste (`sanction-demission-abandon-fr`)
+
+- CMS Francis Lefebvre, Discipline et licenciement : communication et procédure font mauvais ménage (2014) <https://cms.law/fr/fra/a-la-une/discipline-et-licenciement-communication-et-procedure-font-mauvais-menage>, relevée le 29/11/2026
+- CMS Francis Lefebvre, La nullité des sanctions disciplinaires notifiées en l'absence de règlement intérieur obligatoire (19/10/2016) <https://cms.law/fr/fra/a-la-une/la-nullite-des-sanctions-disciplinaires-notifiees-en-l-absence-de-reglement-interieur-obligatoire>, relevée le 29/11/2026
+- Cass. soc. 10/03/2004, n° 01-44.750, publié au Bulletin <https://www.legifrance.gouv.fr/juri/id/JURITEXT000007047498/>, relevée le 02/12/2026
+- Cass. soc. 14/04/2021, n° 19-12.180 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000043473480>, relevée le 29/11/2026
+- Code du travail numérique, Modèle de mise en demeure pour abandon de poste <https://code.travail.gouv.fr/modeles-de-courriers/modele-de-mise-en-demeure-pour-abandon-de-poste>, relevée le 29/11/2026
+- Code du travail numérique, fiche « Arrêt maladie pendant la période d'essai », 28/04/2026 <https://code.travail.gouv.fr/fiche-service-public/arret-maladie-pendant-la-periode-dessai-quelles-sont-les-regles>, relevée le 02/12/2026
+- Code du travail, article L1237-1 <https://code.travail.gouv.fr/code-du-travail/l1237-1>, relevée le 29/11/2026
+- Code du travail, article L1311-2 <https://code.travail.gouv.fr/code-du-travail/l1311-2>, relevée le 29/11/2026
+- Code du travail, article L1321-1 <https://code.travail.gouv.fr/code-du-travail/l1321-1>, relevée le 29/11/2026
+- Code du travail, article L1331-1 <https://code.travail.gouv.fr/code-du-travail/l1331-1>, relevée le 29/11/2026
+- Code du travail, article L1331-2 <https://code.travail.gouv.fr/code-du-travail/l1331-2>, relevée le 29/11/2026
+- Code du travail, article L1332-1 <https://code.travail.gouv.fr/code-du-travail/l1332-1>, relevée le 06/12/2026
+- Code du travail, article L1332-2 <https://code.travail.gouv.fr/code-du-travail/l1332-2>, relevée le 06/12/2026
+- Code du travail, article L1332-3 <https://code.travail.gouv.fr/code-du-travail/l1332-3>, relevée le 06/12/2026
+- Code du travail, article L1332-4 <https://code.travail.gouv.fr/code-du-travail/l1332-4>, relevée le 06/12/2026
+- Code du travail, article L1332-5 <https://code.travail.gouv.fr/code-du-travail/l1332-5>, relevée le 06/12/2026
+- Code du travail, article L1333-2 <https://code.travail.gouv.fr/code-du-travail/l1333-2>, relevée le 29/11/2026
+- Code du travail, article L1334-1 <https://code.travail.gouv.fr/code-du-travail/l1334-1>, relevée le 29/11/2026
+- Code du travail, article R1237-13 <https://code.travail.gouv.fr/code-du-travail/r1237-13>, relevée le 29/11/2026
+- Code du travail, article R1332-1 <https://code.travail.gouv.fr/code-du-travail/r1332-1>, relevée le 29/11/2026
+- Code du travail, article R1332-2 <https://code.travail.gouv.fr/code-du-travail/r1332-2>, relevée le 29/11/2026
+- Code du travail, article R1332-3 <https://code.travail.gouv.fr/code-du-travail/r1332-3>, relevée le 29/11/2026
+- Conseil d'État, décision n° 473640 et autres du 18/12/2024 (présomption de démission) <https://conseil-etat.fr/fr/arianeweb/CE/decision/2024-12-18/473640>, relevée le 29/11/2026
+- Cour de cassation, chambre sociale, 15/01/2013, n° 11-28.109, publié au Bulletin (Légifrance) <https://www.legifrance.gouv.fr/juri/id/JURITEXT000026959929/>, relevée le 29/11/2026
+- Cour de cassation, chambre sociale, 26/10/2010, n° 09-42.740, publié au Bulletin (Légifrance) <https://www.legifrance.gouv.fr/affichJuriJudi.do?idTexte=JURITEXT000022977598>, relevée le 29/11/2026
+- Cour de cassation, chambre sociale, 28/04/2011, n° 09-70.619, publié au Bulletin (Légifrance) <https://www.legifrance.gouv.fr/affichJuriJudi.do?idTexte=JURITEXT000023931691>, relevée le 29/11/2026
+- DREETS Normandie, Présomption de démission en cas d'abandon de poste volontaire du salarié (questions-réponses du ministère) <https://normandie.dreets.gouv.fr/Presomption-de-demission-en-cas-d-abandon-de-poste-volontaire-du-salarie>, relevée le 29/11/2026
+- Dalloz actualité, Cass. soc. 15/01/2013, n° 11-28.109 <https://www.dalloz-actualite.fr/document/soc-15-janv-2013-fs-pbr-n-11-28109>, relevée le 29/11/2026
+- Dalloz actualité, Cass. soc. 23/10/2024, n° 22-19.726 <https://www.dalloz-actualite.fr/document/soc-23-oct-2024-f-b-n-22-19726>, relevée le 29/11/2026
+- Lefebvre Dalloz, fiche thématique Démission (publiée le 28/12/2023, actualités jusqu'au 27/11/2026) <https://open.lefebvre-dalloz.fr/droit-social/rupture-contrat-travail/demission_t7232>, relevée le 29/11/2026
+- Lefebvre Dalloz, fiche thématique Mise à pied à titre conservatoire (date non affichée) <https://open.lefebvre-dalloz.fr/droit-social/contrat-travail/mise-pied-titre-conservatoire_t7181>, relevée le 29/11/2026
+- Légifrance, Code du travail, article L1237-1-1, version en vigueur depuis le 23/12/2022 <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000046773104/2026-11-29>, relevée le 29/11/2026
+- Légifrance, JURITEXT000034277987 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000034277987>, relevée le 29/11/2026
+- Légifrance, JURITEXT000047700789 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000047700789>, relevée le 29/11/2026
+- Légifrance, article L1225-34 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900916>, relevée le 29/11/2026
+- Légifrance, article L1234-15 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901131>, relevée le 29/11/2026
+- Légifrance, article L1234-16 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901132>, relevée le 29/11/2026
+- Légifrance, article L1234-17-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764638>, relevée le 29/11/2026
+- Légifrance, article L1237-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901174>, relevée le 29/11/2026
+- Légifrance, article L1237-1-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046773104>, relevée le 29/11/2026
+- Légifrance, article L1242-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901204>, relevée le 29/11/2026
+- Légifrance, article L1243-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029946319>, relevée le 29/11/2026
+- Légifrance, article L1243-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024026880>, relevée le 29/11/2026
+- Légifrance, article L1311-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038610176>, relevée le 29/11/2026
+- Légifrance, article L1321-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140230>, relevée le 29/11/2026
+- Légifrance, article L1331-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901445>, relevée le 29/11/2026
+- Légifrance, article L1331-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901446>, relevée le 29/11/2026
+- Légifrance, article L1332-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560074>, relevée le 29/11/2026
+- Légifrance, article L1332-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901450>, relevée le 29/11/2026
+- Légifrance, article L1332-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901451>, relevée le 29/11/2026
+- Légifrance, article L1333-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901453>, relevée le 29/11/2026
+- Légifrance, article R1237-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047456645>, relevée le 29/11/2026
+- Légifrance, article R1321-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536915>, relevée le 29/11/2026
+- Légifrance, article R1332-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536889>, relevée le 29/11/2026
+- Légifrance, article R1332-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536885>, relevée le 29/11/2026
+- Légifrance, article R1332-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536881>, relevée le 29/11/2026
+- MACSF, Petites entreprises : attention au règlement intérieur et au pouvoir disciplinaire (30/01/2025) <https://www.macsf.fr/exercice-liberal/local-professionnel/petites-entreprises-attention-reglement-interieur-pouvoir-disciplinaire>, relevée le 29/11/2026
+- Ministère du Travail, La sanction disciplinaire <https://code.travail.gouv.fr/fiche-ministere-travail/la-sanction-disciplinaire>, relevée le 06/12/2026
+- Service-Public Entreprendre, « Rédiger une offre ou une promesse de contrat de travail » (F39588), vérifié le 12/03/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F39588>, relevée le 02/12/2026
+- Service-Public, Abandon de poste par un salarié du secteur privé (vérifié le 06/08/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31209>, relevée le 29/11/2026
+- Service-Public, Démission d'un salarié (vérifié le 08/07/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2883>, relevée le 02/12/2026
+- Service-Public, Licenciement pour faute simple, grave ou lourde (vérifié le 21/11/2025) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1137>, relevée le 29/11/2026
+- Service-Public, Sanctions disciplinaires d'un salarié du secteur privé (vérifié le 20/11/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2234>, relevée le 29/11/2026
+- Service-Public, « Motifs du licenciement pour motif personnel » (F2835), vérifié le 16/10/2026 <https://www.service-public.gouv.fr/particuliers/vosdroits/F2835>, relevée le 02/12/2026
+- Service-Public, « Procédure de licenciement pour motif personnel » (F2839), vérifié le 11/05/2026 <https://www.service-public.gouv.fr/particuliers/vosdroits/F2839>, relevée le 02/12/2026
+- Service-Public, « Période d'essai » (F1643), vérifié le 12/08/2026 <https://www.service-public.gouv.fr/particuliers/vosdroits/F1643>, relevée le 02/12/2026
+- Source officielle du diagnostic du lot A <https://entreprendre.service-public.gouv.fr/actualites/A16525>, relevée le 29/11/2026
+- Source officielle du diagnostic du lot A <https://entreprendre.service-public.gouv.fr/actualites/A17395>, relevée le 29/11/2026
+- Source officielle du diagnostic du lot A <https://www.service-public.gouv.fr/particuliers/vosdroits/F2339>, relevée le 29/11/2026
+- Unédic, Démission : principales règles de l'indemnisation <https://www.unedic.org/indemnisation/fiches-thematiques/demission>, relevée le 29/11/2026
+- Village de la justice, X. Berjot, Présomption de démission : les premières décisions (03/04/2025) <https://www.village-justice.com/articles/presomption-demission-les-premieres-decisions,52932.html>, relevée le 29/11/2026
+- legisocial, Rétrogradation sans accord du salarié (15/06/2011) <https://www.legisocial.fr/jurisprudences-sociales/066-retrogradation-sans-accord-du-salarie.html>, relevée le 29/11/2026
+- Éditions Tissot, Abandon de poste : qu'est-ce que vous pouvez vraiment faire aujourd'hui ? (29/06/2023, modifié le 17/07/2023) <https://www.editions-tissot.fr/actualite/droit-du-travail/abandon-de-poste-quest-ce-que-vous-pouvez-vraiment-faire-aujourdhui>, relevée le 29/11/2026
+- Éditions Tissot, Comment qualifier une faute en l'absence de règlement intérieur ? (FAQ, non datée) <https://www.editions-tissot.fr/guide/faq/comment-qualifier-une-faute-en-l-absence-de-reglement-interieur>, relevée le 29/11/2026
+- Éditions Tissot, Licenciement pour faute grave : la gravité appelle à la réactivité (17/11/2023) <https://www.editions-tissot.fr/actualite/droit-du-travail/licenciement-pour-faute-grave-la-gravite-appelle-a-la-reactivite>, relevée le 29/11/2026
+- Éditions Tissot, Sanction disciplinaire refusée par un salarié : faut-il convoquer une nouvelle fois le salarié ? (15/06/2020) <https://www.editions-tissot.fr/actualite/droit-du-travail/sanction-disciplinaire-refusee-par-un-salarie-faut-il-convoquer-une-nouvelle-fois-le-salarie>, relevée le 29/11/2026
+
 ## Être trouvé sur Google : contenu et référencement (`seo-contenu`)
 
 - Ahrefs : Update: AI Overviews Reduce Clicks by 58% (Ryan Law) <https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/>, relevée le 18/11/2026
@@ -2374,6 +2634,45 @@ Aucune source datée n'est rattachée à cette compétence.
 - impots.gouv, Quels sont les taux de TVA en vigueur en France ? <https://www.impots.gouv.fr/particulier/questions/quels-sont-les-taux-de-tva-en-vigueur-en-france>, relevée le 28/09/2026
 - impots.gouv, TVA (espace professionnel, modifié le 21/05/2026) <https://www.impots.gouv.fr/professionnel/tva>, relevée le 03/12/2026
 
+## Trouver les appels d'offres qui me correspondent (`trouver-appels-offres-fr`)
+
+- Banque des Territoires, Loi de simplification de la vie économique : les apports en droit de la commande publique (30/06/2026) <https://www.banquedesterritoires.fr/loi-de-simplification-de-la-vie-economique-les-apports-en-droit-de-la-commande-publique>, relevée le 29/11/2026
+- Bpifrance Création, Accéder aux marchés publics (février 2026) <https://bpifrance-creation.fr/encyclopedie/developper-lactivite-son-entreprise/marches-publics/acceder-aux-marches-publics>, relevée le 29/11/2026
+- DAJ (ministère de l'Économie), Guide sur les aspects sociaux de la commande publique, fiche 8 Les marchés réservés <https://www.economie.gouv.fr/files/files/directions_services/daj/marches_publics/oecp/aspects-sociaux/Guide-aspects%20sociaux_fiche8.pdf>, relevée le 29/11/2026
+- Décret n° 2026-792 du 15 août 2026 créant un seuil de dispense de publicité et de mise en concurrence préalables temporaire pour les marchés de travaux d'installation de pompes à chaleur ou de raccordement au réseau de chaleur urbain (JORF n° 191 du 18/08/2026, en vigueur depuis le 19/08/2026), lu dans les données ouvertes LEGI de la DILA du 08/11/2026 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054695696>, relevée le 06/12/2026
+- Landot avocats, Commande publique : la loi de simplification de la vie économique est publiée (27/05/2026) <https://blog.landot-avocats.net/2026/05/27/commande-publique-la-loi-de-simplification-de-la-vie-economique-est-publiee/amp/>, relevée le 29/11/2026
+- Légifrance, Code de la commande publique, article R2111-1 (en vigueur depuis le 01/04/2019) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037731045>, relevée le 29/11/2026
+- Légifrance, Code de la commande publique, article R2122-8 (en vigueur depuis le 01/04/2026, décret n° 2025-1386) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053222294>, relevée le 06/12/2026
+- Légifrance, Code de la commande publique, article R2131-12 (version en vigueur depuis le 01/01/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037955801>, relevée le 29/11/2026
+- Légifrance, Code de la commande publique, article R2196-1 (en vigueur depuis le 01/01/2024, décret n° 2022-767) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045739606>, relevée le 29/11/2026
+- Légifrance, Loi n° 2026-403 du 26 mai 2026 de simplification de la vie économique, article 13 <https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000054131462>, relevée le 29/11/2026
+- Légifrance, article D2192-35 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729645>, relevée le 29/11/2026
+- Légifrance, article L2193-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703801>, relevée le 29/11/2026
+- Légifrance, article R2113-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046833356>, relevée le 29/11/2026
+- Légifrance, article R2132-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053222317>, relevée le 29/11/2026
+- Légifrance, article R2132-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730723>, relevée le 29/11/2026
+- Légifrance, article R2142-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053218157>, relevée le 29/11/2026
+- Légifrance, article R2191-22 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729847>, relevée le 29/11/2026
+- Légifrance, article R2191-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729899>, relevée le 29/11/2026
+- Légifrance, article R2191-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050930246>, relevée le 29/11/2026
+- Légifrance, article R2192-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729711>, relevée le 29/11/2026
+- Légifrance, article R2192-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729709>, relevée le 29/11/2026
+- Légifrance, article R2192-31 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729653>, relevée le 29/11/2026
+- Légifrance, article R2193-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729623>, relevée le 29/11/2026
+- Légifrance, article R2193-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729621>, relevée le 29/11/2026
+- Service-Public Entreprendre, Répondre en groupement ou en sous-traitance (F32137, vérifié le 01/01/2025) <https://entreprendre.service-public.gouv.fr/vosdroits/F32137>, relevée le 29/11/2026
+- Service-Public Entreprendre, Trouver les avis de marchés publics (F32089, vérifié le 24/11/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F32089>, relevée le 02/12/2026
+- Service-Public Entreprendre, actualité A18673 sur les seuils de la commande publique en 2026 <https://entreprendre.service-public.gouv.fr/actualites/A18673>, relevée le 02/12/2026
+- Service-Public Entreprendre, attestations de régularité fiscale et de vigilance dans un marché public (F23384, vérifié le 17/07/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23384>, relevée le 02/12/2026
+- Service-Public Entreprendre, demander le paiement et facturer un marché public (F23386) <https://entreprendre.service-public.gouv.fr/vosdroits/F23386>, relevée le 02/12/2026
+- Service-Public Entreprendre, remettre la réponse à un marché public et échanger avec l'acheteur (F32106, vérifié le 01/04/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F32106>, relevée le 02/12/2026
+- Shipley Associates, Bid Less. Win More. (billet non daté) <https://www.shipleywins.com/blogs/bid-less-win-more>, relevée le 29/11/2026
+- TED (Office des publications de l'Union européenne), What is the CPV? <https://ted.europa.eu/en/simap/cpv>, relevée le 29/11/2026
+- code-commande-publique.com, Article R2142-7 (modifié par le décret n° 2025-1383 du 29/12/2025) <https://www.code-commande-publique.com/article-r2142-7/>, relevée le 29/11/2026
+- code-commande-publique.com, Article R2196-1 (mise à jour du 02/04/2026) <https://www.code-commande-publique.com/article-r2196-1>, relevée le 29/11/2026
+- collectivites-locales.gouv.fr, Les seuils et taux applicables aux contrats de la commande publique <https://www.collectivites-locales.gouv.fr/commande-publique/seuils-et-taux-applicables-aux-contrats-de-la-commande-publique>, relevée le 29/11/2026
+- data.gouv.fr, Données essentielles de la commande publique consolidées (format tabulaire), éditeur Colmo <https://www.data.gouv.fr/datasets/608c055b35eb4e6ee20eb325>, relevée le 29/11/2026
+
 ## Savoir quand et par qui la TVA est due (`tva-autoliquidation-encaissements-fr`)
 
 - BOFiP, BOI-CF-INF-10-10-20 (calcul de l'intérêt de retard, CGI art. 1727, 02/10/2019) et BOI-CF-INF-10-20-10 (défaut ou retard de déclaration, CGI art. 1728, 08/03/2017) <https://bofip.impots.gouv.fr/bofip/1458-PGP.html/identifiant=BOI-CF-INF-10-10-20-20191002>, relevée le 27/09/2026
@@ -2511,3 +2810,43 @@ Aucune source datée n'est rattachée à cette compétence.
 - Service-Public Entreprendre, A18893, Vente de fonds de commerce : la procédure de la loi Hamon évolue (publié le 23/07/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18893>, relevée le 02/12/2026
 - Service-Public, F31130, contribution sur les hauts revenus (vérifié le 15/04/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31130>, relevée le 02/12/2026
 - impots.gouv.fr, Dirigeant de PME partant à la retraite, comment sera imposée la plus-value (modifié le 03/09/2026) <https://www.impots.gouv.fr/particulier/questions/dirigeant-de-pme-partant-la-retraite-comment-sera-imposee-la-plus-value-que-je>, relevée le 29/11/2026
+
+## Vérifier un client ou un fournisseur avant de signer (`verifier-client-fournisseur-fr`)
+
+- Banque de France / CNMP, Guide d'utilisation de la vérification du bénéficiaire d'un virement (septembre 2025) <https://www.banque-france.fr/system/files/2025-09/CNMP_Guide-d-utilisation-Verification-du-beneficiaire.pdf>, relevée le 29/11/2026
+- Banque de France, Comprendre la cotation et l'indicateur dirigeant (page sans date) <https://www.banque-france.fr/en/at-your-service/companies/understanding-rating-manager-indicator>, relevée le 29/11/2026
+- CMS Francis Lefebvre, Sous-traitance : les maîtres d'ouvrage appelés à renforcer leur vigilance (14/09/2026) <https://cms.law/en/fra/legal-updates/sous-traitance-les-maitres-d-ouvrage-appeles-a-renforcer-leur-vigilance>, relevée le 29/11/2026
+- Code du travail numérique, article D8254-2 <https://code.travail.gouv.fr/code-du-travail/d8254-2>, relevée le 29/11/2026
+- Code du travail numérique, article L8222-1 <https://code.travail.gouv.fr/code-du-travail/l8222-1>, relevée le 29/11/2026
+- Code du travail numérique, article L8224-1 (version du 01/05/2008 affichée) <https://code.travail.gouv.fr/code-du-travail/l8224-1>, relevée le 02/12/2026
+- Code du travail numérique, article L8254-1 <https://code.travail.gouv.fr/code-du-travail/l8254-1>, relevée le 29/11/2026
+- Code du travail numérique, article R8222-1 <https://code.travail.gouv.fr/code-du-travail/r8222-1>, relevée le 29/11/2026
+- FNTP, Loi relative à la lutte contre les fraudes sociales et fiscales : principales mesures en droit du travail (09/07/2026) <https://www.fntp.fr/loi-relative-a-la-lutte-contre-les-fraudes-sociales-et-fiscales-principales-mesures-en-droit-du-travail/>, relevée le 29/11/2026
+- INPI, Personnes pouvant accéder aux données des bénéficiaires effectifs (publiée le 16/01/2025) <https://www.inpi.fr/beneficiaires-effectifs>, relevée le 29/11/2026
+- Légifrance, Code civil, article 1799-1 (en vigueur depuis le 01/01/2014) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000027645885>, relevée le 02/12/2026
+- Légifrance, Code de commerce, article L232-25 (version en vigueur depuis le 24/05/2019) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038611013>, relevée le 29/11/2026
+- Légifrance, Code de commerce, article L441-10 (en vigueur depuis le 26/04/2019) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392>, relevée le 29/11/2026
+- Légifrance, Code de commerce, articles L624-9 à L624-18 (revendication, réserve de propriété) <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000005634379/LEGISCTA000006161365/>, relevée le 29/11/2026
+- Légifrance, Code du travail, article D8222-5 (en vigueur depuis le 01/01/2023) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046078939>, relevée le 29/11/2026
+- Légifrance, Code du travail, article L8222-1-1 (version à venir au 26/12/2026, créé par la loi n° 2026-534, art. 95) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335512>, relevée le 29/11/2026
+- Légifrance, Code du travail, article L8222-5 (en vigueur depuis le 12/07/2014) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029236559>, relevée le 02/12/2026
+- Légifrance, Loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales (JO du 26/06/2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429>, relevée le 29/11/2026
+- Légifrance, Loi n° 75-1334 du 31 décembre 1975, article 14-1 (en vigueur depuis le 01/01/2006) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006467159>, relevée le 29/11/2026
+- Légifrance, Loi n° 75-1334 du 31 décembre 1975, article 3 (en vigueur depuis le 03/01/1976) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006467140>, relevée le 29/11/2026
+- Légifrance, article D441-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043197457>, relevée le 29/11/2026
+- Légifrance, article L243-15 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044627403>, relevée le 02/12/2026
+- Légifrance, article L441-16 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043750778>, relevée le 29/11/2026
+- Légifrance, article L622-26 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044052612>, relevée le 29/11/2026
+- Légifrance, article L8222-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904824>, relevée le 29/11/2026
+- Légifrance, article L8222-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904825>, relevée le 29/11/2026
+- Légifrance, décret n° 99-658 du 30/07/1999, article 1 (en vigueur depuis le 06/11/2014) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029716750/2025-01-26>, relevée le 02/12/2026
+- Notaires du Grand Paris, Entrepreneurs : le fichier des interdits de gérer <https://paris.notaires.fr/fr/actualites/entrepreneurs-le-fichier-des-interdits-de-gerer>, relevée le 29/11/2026
+- Service Public F21000, justificatif d’immatriculation <https://entreprendre.service-public.gouv.fr/vosdroits/F21000>, relevée le 29/11/2026
+- Service Public F23570, numéro de TVA <https://entreprendre.service-public.gouv.fr/vosdroits/F23570>, relevée le 29/11/2026
+- Service-Public Entreprendre, Comment obtenir une attestation de vigilance ? (vérifié le 06/07/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F31422>, relevée le 02/12/2026
+- Service-Public Entreprendre, Comment savoir si une entreprise fait l'objet d'une procédure collective ? (vérifié le 22/10/2025) <https://entreprendre.service-public.gouv.fr/vosdroits/F31195>, relevée le 29/11/2026
+- Service-Public Entreprendre, Déclarer ses créances auprès d'un partenaire en procédure collective (vérifié le 08/10/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F22359>, relevée le 02/12/2026
+- Service-Public Entreprendre, Délais de paiement entre professionnels et pénalités (F23211, page anglaise) <https://entreprendre.service-public.gouv.fr/vosdroits/F23211>, relevée le 29/11/2026
+- Service-Public Entreprendre, Dépôt des comptes annuels d'une entreprise (F31214, vérifié le 11/06/2025) <https://entreprendre.service-public.gouv.fr/vosdroits/F31214>, relevée le 02/12/2026
+- cybermalveillance.gouv.fr, La fraude au virement bancaire (FOVI) (mise à jour du 14/10/2026) <https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/escroquerie-faux-ordres-virement-fovi>, relevée le 29/11/2026
+- cybermalveillance.gouv.fr, Que faire en cas de fraude au virement ou au « faux RIB » ? (mise à jour du 14/10/2026) <https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fraude-au-virement-ou-au-faux-rib>, relevée le 29/11/2026

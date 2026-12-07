@@ -20,9 +20,11 @@
     },
     {
       "title": "Trouver plus de clients",
-      "description": "11 compétences",
+      "description": "13 compétences",
       "skills": [
         "prospects-prioritaires",
+        "liste-de-prospects-fr",
+        "trouver-appels-offres-fr",
         "appel-offres-public-fr",
         "dume-dc1-dc2-fr",
         "memoire-technique-marche-public-fr",
@@ -47,10 +49,11 @@
     },
     {
       "title": "Faire un marketing qui rapporte",
-      "description": "7 compétences",
+      "description": "8 compétences",
       "skills": [
         "avis-clients-visibilite-locale",
         "textes-site-qui-vendent",
+        "images-musiques-polices-droits-fr",
         "sequence-multicanale",
         "droit-de-contacter-fr",
         "reseaux-sociaux-fr",
@@ -60,7 +63,7 @@
     },
     {
       "title": "Vendre plus et mieux",
-      "description": "16 compétences",
+      "description": "17 compétences",
       "skills": [
         "augmenter-ses-prix",
         "preparer-mon-rendez-vous-decouverte",
@@ -69,6 +72,7 @@
         "relances-impayes-fr",
         "tva-intracom-client-fr",
         "devis-conforme-fr",
+        "verifier-client-fournisseur-fr",
         "tarif-journalier-freelance-fr",
         "onboarding-client",
         "fideliser-reduire-attrition",
@@ -82,7 +86,7 @@
     },
     {
       "title": "Gérer mes RH",
-      "description": "21 compétences",
+      "description": "23 compétences",
       "skills": [
         "mutuelle-prevoyance-salaries-fr",
         "premiere-embauche-fr",
@@ -91,12 +95,14 @@
         "rupture-periode-essai-fr",
         "rupture-conventionnelle-fr",
         "licenciement-employeur-fr",
+        "sanction-demission-abandon-fr",
         "conges-payes-fr",
         "controle-fiche-de-paie-fr",
         "apprentissage-stagiaire-fr",
         "arret-maladie-salarie-fr",
         "heures-supplementaires-fr",
         "smic-minimum-conventionnel-fr",
+        "convention-collective-appliquer-fr",
         "ppv-interessement-fr",
         "obligations-rh-periodiques-fr",
         "seuils-effectif-11-50-fr",
