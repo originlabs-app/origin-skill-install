@@ -17,7 +17,7 @@ Je veux proposer à mes salariés la complémentaire santé et la prévoyance qu
 - « J'ai un cadre : qu'est-ce que la prévoyance à 1,50 % ? », « ma convention impose une prévoyance ».
 - « Je veux changer d'organisme », « mon salarié part : garde-t-il la mutuelle ? », « l'URSSAF conteste nos dispenses ».
 
-Quand **ne pas** l'utiliser : toutes les démarches de l'embauche (`premiere-embauche-fr`) ; la prévoyance, la retraite ou la mutuelle du dirigeant non salarié (`prevoyance-patrimoine-dirigeant-fr`) ; les assurances de l'entreprise (`assurances-entreprise-fr`) ; trouver et lire sa convention (`convention-collective-appliquer-fr`) ; vérifier la ligne de cotisation d'un bulletin (`controle-fiche-de-paie-fr`). Aucun organisme, courtier ou comparateur n'est nommé ni recommandé.
+Quand **ne pas** l'utiliser : toutes les démarches de l'embauche (`premiere-embauche-fr`) ; la prévoyance, la retraite ou la mutuelle du dirigeant non salarié (`prevoyance-patrimoine-dirigeant-fr`) ; les assurances de l'entreprise ; trouver et lire sa convention (`convention-collective-appliquer-fr`) ; vérifier la ligne de cotisation d'un bulletin (`controle-fiche-de-paie-fr`). Aucun organisme, courtier ou comparateur n'est nommé ni recommandé.
 
 ## Par situation : les points à ne pas oublier
 

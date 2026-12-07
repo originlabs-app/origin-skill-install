@@ -32,7 +32,7 @@ Faire les deux : les résultats ne se recouvrent pas entièrement. Pour chaque a
 | Former | L'OPCO de la branche | Fiche `opco-financement-fr` |
 | Recherche, innovation | Crédits d'impôt | Fiche `cir-cii-jei-fr` |
 | Numérique | Outil de France Num (https://www.francenum.gouv.fr/trouver-une-aide-financiere, adresse donnée par Service-Public, vérifié le 15/11/2023 ; site non ouvert) | Source à vérifier |
-| Emprunter | Banque, garantie | Fiche `obtenir-un-pret-bancaire-fr` ; offre de Bpifrance non lue |
+| Emprunter | Banque, garantie | Ce sujet n'est pas couvert ici ; offre de Bpifrance non lue |
 | Exporter | Non relevé : passer par le conseiller de la passe 4 | Source à vérifier |
 | Échéance impayée | Délais URSSAF et impôts | Fiche `difficultes-entreprise-fr` |
 

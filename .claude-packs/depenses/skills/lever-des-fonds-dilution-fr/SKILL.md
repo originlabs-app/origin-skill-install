@@ -16,7 +16,7 @@ Je prépare une levée : je veux savoir quel pourcentage je garde à chaque tour
 - « BSA AIR avec plafond et décote : combien d'actions ? », « liquidation préférentielle 1x », « anti-dilution », « bad leaver ».
 - « BSPCE : ma société y a droit ? pour qui ? », « réduction d'impôt des investisseurs ? », « lever auprès du public ? »
 
-Quand **ne pas** l'utiliser : choisir sa forme (`statut-juridique-choisir-fr`) ; emprunter (`obtenir-un-pret-bancaire-fr`) ; procès-verbal (`pv-decisions-associes-fr`) ; holding (`holding-fr`) ; vendre (`vendre-transmettre-entreprise-fr`). Pacte et statuts : avec un avocat ; aucun fonds, réseau ni plateforme n'est recommandé.
+Quand **ne pas** l'utiliser : choisir sa forme (`statut-juridique-choisir-fr`) ; emprunter ; procès-verbal (`pv-decisions-associes-fr`) ; holding (`holding-fr`) ; vendre (`vendre-transmettre-entreprise-fr`). Pacte et statuts : avec un avocat ; aucun fonds, réseau ni plateforme n'est recommandé.
 
 ## Par situation : les points à ne pas oublier
 

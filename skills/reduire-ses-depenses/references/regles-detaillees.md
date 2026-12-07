@@ -32,7 +32,7 @@ Exceptions : certains secteurs ont leurs propres délais (transport : 30 jours �
 
 ## 6. Ce qu'il ne faut pas couper sans y regarder à deux fois
 
-Méthode recoupée, pas règle : BDC prévient que couper la publicité peut faire baisser les ventes à terme et que supprimer des postes pèse sur le moral, et tient la formation pour un investissement ; Business Queensland ajoute l'entretien du matériel, à budgéter, et l'assurance, à revoir et à mettre en concurrence. Notre lecture y ajoute les assurances et contrôles imposés par la loi ou par un client, les sauvegardes et la sécurité informatique (`cybersecurite-petite-entreprise-fr`), la comptabilité. Avant de couper : que se passe-t-il dans six mois sans cette dépense ?
+Méthode recoupée, pas règle : BDC prévient que couper la publicité peut faire baisser les ventes à terme et que supprimer des postes pèse sur le moral, et tient la formation pour un investissement ; Business Queensland ajoute l'entretien du matériel, à budgéter, et l'assurance, à revoir et à mettre en concurrence. Notre lecture y ajoute les assurances et contrôles imposés par la loi ou par un client, les sauvegardes et la sécurité informatique, la comptabilité. Avant de couper : que se passe-t-il dans six mois sans cette dépense ?
 
 ## 7. Quand cela bloque : les médiateurs
 

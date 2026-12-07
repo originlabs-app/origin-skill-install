@@ -18,7 +18,7 @@ Quelles aides pour mon projet, et comment ne pas en perdre une pour avoir signé
 - « J'ai un accusé de réception, pas de réponse », « combien au solde ? », « puis-je changer le projet, revendre ? », « mairie et région se renvoient la balle ».
 - « Un cabinet me propose mes aides au pourcentage », « je ne peux pas payer l'URSSAF ».
 
-Quand **ne pas** l'utiliser : créateur ou repreneur (`aides-creation-entreprise-fr`) ; crédit d'impôt recherche ou innovation (`cir-cii-jei-fr`) ; formation (`opco-financement-fr`) ; paie d'un apprenti (`apprentissage-stagiaire-fr`) ; première embauche (`premiere-embauche-fr`) ; prêt (`obtenir-un-pret-bancaire-fr`) ; dettes impayables (`difficultes-entreprise-fr`).
+Quand **ne pas** l'utiliser : créateur ou repreneur (`aides-creation-entreprise-fr`) ; crédit d'impôt recherche ou innovation (`cir-cii-jei-fr`) ; formation (`opco-financement-fr`) ; paie d'un apprenti (`apprentissage-stagiaire-fr`) ; première embauche (`premiere-embauche-fr`) ; prêt bancaire ; dettes impayables (`difficultes-entreprise-fr`).
 
 ## Par situation : les points à ne pas oublier
 
@@ -40,7 +40,7 @@ Pour chaque situation, passer **toutes** les puces en revue et citer celles qui 
 **3. « Comment je finance en attendant ? »** Faits décisifs : coût total, apport, calendrier de versement écrit dans le règlement ou la convention.
 - Une subvention est en général **versée après la dépense, sur justificatifs** : l'entreprise avance tout. ADEME : versement en fin d'opération, ou avance (sur caution bancaire) puis solde ; paiement dans les 60 jours d'une demande complète (articles 12-1 et 12-2).
 - Elle est calculée sur les **dépenses réellement justifiées**, dans la limite du montant accordé : dépenser moins la réduit ; elle « ne constitue pas un droit » (ADEME, articles 6 et 11-3).
-- Le plan de financement doit donc **tenir sans l'aide** : apport + prêt couvrent 100 % des dépenses, TVA comprise, jusqu'au versement (notre conseil). Le chiffrer : dépenses, apport, prêt, date probable du solde, trou de trésorerie. Avance remboursable et prêt aidé sont des **dettes**. Suite : `obtenir-un-pret-bancaire-fr`, `tresorerie-12-mois-fr`.
+- Le plan de financement doit donc **tenir sans l'aide** : apport + prêt couvrent 100 % des dépenses, TVA comprise, jusqu'au versement (notre conseil). Le chiffrer : dépenses, apport, prêt, date probable du solde, trou de trésorerie. Avance remboursable et prêt aidé sont des **dettes**. Suite : `tresorerie-12-mois-fr`.
 
 **4. « Plafond de minimis : où j'en suis ? »** Faits décisifs : la liste des aides avec leur **date de décision**, les sociétés liées, la date prévue de la nouvelle aide.
 - Plafond : **300 000 €** par « entreprise unique », par État membre, sur trois ans, depuis le 01/01/2024 et jusqu'au 31/12/2030 (règlement, articles 3 et 8 ; [Service-Public, publié le 19/12/2025, mis à jour le 29/12/2025](https://entreprendre.service-public.gouv.fr/actualites/A17026)).
