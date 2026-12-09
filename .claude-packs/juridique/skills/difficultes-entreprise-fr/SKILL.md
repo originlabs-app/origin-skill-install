@@ -116,7 +116,7 @@ Détail de chacune, durées, coûts : [Procédures comparées et arbre de choix]
 - **Liquidation judiciaire simplifiée** : d'office si l'actif ne comprend aucun immeuble, si l'effectif sur les 6 derniers mois est de 5 salariés au plus et si le chiffre d'affaires hors taxes est de
   750 000 euros au plus (L641-2, D641-10) ; pour une personne physique, seule la condition « pas d'immeuble » compte, et la résidence principale insaisissable n'empêche pas la procédure (L641-2).
   Clôture au plus tard 6 mois après la décision qui l'applique, 1 an si l'entreprise a plus de 1 salarié et plus de 300 000 euros de chiffre d'affaires, plus 3 mois possibles (L644-5, D641-10).
-- **Rétablissement professionnel** (entrepreneur individuel seulement, pas les sociétés) : cessation des paiements, redressement manifestement impossible, aucun salarié depuis 6 mois, activité arrêtée
+- **Rétablissement professionnel** (entrepreneur individuel seulement, pas les sociétés) : cessation des paiements, redressement manifestement impossible, aucun salarié depuis 6 mois, activité encore exercée ou arrêtée
   depuis un an au plus, actif de moins de 15 000 euros tous patrimoines confondus, biens insaisissables de droit non comptés, pas d'instance prud'homale en cours, pas de liquidation pour insuffisance
   d'actif ni de rétablissement clôturé depuis moins de 5 ans (L645-1, L645-2, R645-1). Procédure de 4 mois sans prorogation, l'entrepreneur garde la gestion (L645-4, Service-Public F32095). À la
   clôture, effacement des dettes antérieures signalées au juge, sauf dettes envers les salariés, pensions alimentaires et quelques autres (L645-11).

@@ -22,7 +22,7 @@ Sources : Légifrance (Code de commerce, relu le 18/11/2026) et fiches Service-P
 5. Cessation de 45 jours au plus : conciliation encore possible ; sinon redressement ; si la conciliation échoue alors que la cessation dure, demande due sans délai (Cass. com., 20/11/2024, n° 23-12.297).
 6. Cessation, activité viable avec un plan : redressement.
 7. Cessation, redressement impossible : liquidation ; si 5 salariés au plus, 750 000 euros au plus et aucun immeuble : liquidation simplifiée.
-8. Entrepreneur individuel sans salarié depuis 6 mois, actif sous 15 000 euros, activité arrêtée depuis un an au plus : rétablissement professionnel.
+8. Entrepreneur individuel sans salarié depuis 6 mois, actif sous 15 000 euros, activité encore exercée ou arrêtée depuis un an au plus : rétablissement professionnel.
 
 ## Points d'attention
 
