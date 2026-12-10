@@ -1599,12 +1599,14 @@ Aucune source datée n'est rattachée à cette compétence.
 
 - Code de la commande publique L2112-2-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043963290>, relevée le 04/12/2026
 - Legifrance - Code de la commande publique L2112-2 (version au 22/08/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043975069>, relevée le 04/12/2026
-- Legifrance - Code de la commande publique L2151-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054136465>, relevée le 18/11/2026
+- Legifrance - Code de la commande publique L2151-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054136465>, relevée le 10/12/2026
 - Legifrance - Code de la commande publique L2152-7 (version au 22/08/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043975064>, relevée le 04/12/2026
 - Legifrance - Code de la commande publique R2122-8 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053222294>, relevée le 18/11/2026
 - Legifrance - Code de la commande publique R2123-5 <https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019/>, relevée le 18/11/2026
+- Legifrance - Code de la commande publique R2151-10 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730523>, relevée le 10/12/2026
 - Legifrance - Code de la commande publique R2151-6 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730533>, relevée le 18/11/2026
-- Legifrance - Code de la commande publique R2151-8 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730527>, relevée le 18/11/2026
+- Legifrance - Code de la commande publique R2151-8 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730527>, relevée le 10/12/2026
+- Legifrance - Code de la commande publique R2151-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730525>, relevée le 10/12/2026
 - Legifrance - Code de la commande publique R2152-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730503>, relevée le 18/11/2026
 - Legifrance - Code de la commande publique R2152-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730473>, relevée le 18/11/2026
 - Legifrance - Code de la commande publique R2152-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730471>, relevée le 18/11/2026
@@ -1615,6 +1617,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Remporte.fr - Guide de réponse à un appel d'offres <https://remporte.fr/blog/comment-repondre-appel-offre-guide-exemple/>, relevée le 10/10/2026
 - Service-Public Entreprendre - Preparer le dossier offre <https://entreprendre.service-public.gouv.fr/vosdroits/F32154>, relevée le 19/11/2026
 - Service-Public Entreprendre - Remettre la réponse à un marché public <https://entreprendre.service-public.gouv.fr/vosdroits/F32106>, relevée le 19/11/2026
+- Service-Public Entreprendre - Règlement de la consultation <https://entreprendre.service-public.gouv.fr/vosdroits/F32130>, relevée le 09/07/2026
 
 ## Vérifier les mentions légales de mon site (`mentions-legales-site-fr`)
 
