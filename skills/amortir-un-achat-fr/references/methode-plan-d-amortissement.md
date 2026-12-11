@@ -5,9 +5,12 @@ convention de calcul absente du texte lu : ce point est à reconfirmer avant d'a
 
 1. **Fixer la base amortissable.** Prix hors taxes si la TVA est récupérable (assujetti à un régime réel, hors véhicule de tourisme) ; prix toutes
    taxes comprises si elle ne l'est pas (franchise en base, véhicule de tourisme). Frais d'installation et de mise en route : à ajouter par la
-   personne si elle les a payés, l'outil n'en devine pas.
-2. **Fixer la durée et la mise en service.** La durée est celle que la personne estime pour ce bien ; aucune durée usuelle par catégorie n'est
-   relevée. La mise en service est le jour où le bien est prêt à servir, pas le jour de la facture.
+   personne si elle les a payés, l'outil n'en devine pas. Droits de mutation, honoraires, commissions et frais d'actes : au choix de
+   l'entreprise, dans le coût (méthode de référence) ou en charges, le même choix pour tous ses biens (plan comptable général, art. 213-8 et 213-22).
+2. **Fixer la durée et la mise en service.** La durée est celle que la personne retient pour ce bien ; une petite entreprise (code de commerce,
+   L123-16 : ne dépasse pas deux des trois seuils, catégorie changée seulement après deux exercices consécutifs) peut retenir dans ses
+   comptes la durée d'usage fiscale ; sortie de la catégorie, elle peut garder le plan des biens déjà au bilan, les biens nouveaux suivent
+   leur durée d'utilisation (plan comptable général, art. 214-13, 5e alinéa). La mise en service est le jour où le bien est prêt à servir, pas le jour de la facture.
 3. **Fixer la clôture.** La date de clôture de l'exercice (MM-JJ) ; 31/12 par défaut. Un premier exercice de plus de 12 mois se donne en
    AAAA-MM-JJ.
 4. **Faire calculer.** Linéaire : dotation = base × taux annuel × jours / 360, chaque exercice plein valant 360 jours, la dernière dotation étant
@@ -17,7 +20,9 @@ convention de calcul absente du texte lu : ce point est à reconfirmer avant d'a
    et ce cas n'est pas calculé).
 5. **Lire et décider.** Première dotation, dernière, nombre d'exercices, valeur nette à chaque clôture. Comparer le linéaire et le dégressif si
    les deux existent : le dégressif charge plus les premières années, le linéaire plus régulièrement ; le choix reste à la personne et au
-   comptable. Pour un véhicule de tourisme, lire la part à réintégrer de chaque exercice.
+   comptable. Si le dégressif est appliqué fiscalement et que le plan comptable reste linéaire sur la même durée, l'écart de chaque exercice
+   est un amortissement dérogatoire : dotation au débit du 68725 par le crédit du 145, reprise au débit du 145 par le crédit du 78725
+   (plan comptable général, art. 214-8, 1221-68 et 1222-78). Avec deux durées différentes, l'écart n'est pas celui de la comparaison. Pour un véhicule de tourisme, lire la part à réintégrer de chaque exercice.
 
 ## Comment se comptent les jours
 

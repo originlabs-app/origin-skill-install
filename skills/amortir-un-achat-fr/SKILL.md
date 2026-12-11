@@ -4,7 +4,7 @@ description: "Amortir un achat : sur combien d'années, et combien par an. Méth
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Amortir un achat : sur combien d'années, et combien par an
 
@@ -29,7 +29,7 @@ Quand **ne pas** l'utiliser : choisir le régime d'imposition, la forme juridiqu
 un professionnel, le plan en chiffre les conséquences) ; remplir ou contrôler la liasse fiscale (fiche `liasse-2033-fr`) ; déclarer
 ou récupérer la TVA (fiche `tva-ca3-fr`) ; les échéances de clôture et de dépôt (fiche `calendrier-obligations-fr`) ; la trésorerie
 (fiche `tresorerie-12-mois-fr`) ; les biens loués en crédit-bail ou en location longue durée, les immeubles, les fonds de commerce,
-l'amortissement dérogatoire, les subventions d'investissement (non relevés).
+l'amortissement dérogatoire né d'une durée fiscale plus courte, les subventions d'investissement (non relevés).
 
 ## Les faits d'un achat
 
@@ -72,13 +72,24 @@ comprises (plan comptable général, règlement ANC 2014-03, version du 1er janv
 « taxes non récupérables », lu le 29/11/2026). La TVA sur un véhicule de tourisme n'est pas déductible non plus (BOFiP, BOI-TVA-DED-30-30-20,
 version du 02/07/2025, lu le 29/11/2026) : sa base est le prix TTC.
 
+**Les frais autour de l'achat.** Ce qu'il faut payer pour mettre le bien en état de fonctionner (livraison, installation) entre dans son coût.
+Les droits de mutation, honoraires, commissions et frais d'actes liés à l'achat, et à part les frais externes de formation nécessaires à la
+mise en service, peuvent au choix entrer dans le coût (méthode de référence pour les premiers) ou passer en charges ; ces deux options se
+choisissent indépendamment l'une de l'autre ; le choix sur les frais d'acquisition ne se fait pas achat par achat, il est distinct pour les immobilisations corporelles et incorporelles d'une part, les titres immobilisés et de placement d'autre part (plan comptable général, art. 213-8 pour un bien corporel, 213-22 pour un logiciel, et avis du comité d'urgence 2005-J,
+recueil ANC 2026, p. 44 et 50, lu le 11/12/2026). C'est un choix comptable ; son traitement fiscal n'est pas relevé ici.
+
+**Les frais de création de la société.** Frais de constitution, de transformation et de premier établissement : les passer en charges est
+la méthode de référence ; ils peuvent aussi s'inscrire à l'actif en frais d'établissement, amortis en 5 ans au plus (plan comptable général,
+art. 212-9, recueil ANC 2026, p. 41). Choisir la charge est définitif : une méthode de référence adoptée ne se quitte plus (art. 121-5, p. 27,
+lu le 11/12/2026). Leur traitement fiscal n'est pas relevé ici.
+
 **Le prorata temporis, en jours sur 360.** L'amortissement linéaire part du jour de la mise en service ; la première annuité est
 réduite au prorata des jours, sur une année de 360 jours, soit douze mois de 30 jours (BOFiP, BOI-BIC-AMT-20-10, version du
 12/09/2012, lu le 29/11/2026 : le texte compte la première annuité en jours ; l'année de 360 jours ne s'y lit pas et reste relevée le 30/09/2026, à reconfirmer avant d'agir). Les jours se comptent de la mise en service à la
 clôture, début et fin compris, le 31 et le dernier jour de février valant 30 ; le 1er janvier au 31 décembre fait exactement 360.
 Première dotation = base × taux annuel × jours / 360. La dernière dotation est le reste à amortir : avec un départ en cours
 d'année, un amortissement sur n ans court sur n + 1 exercices. La durée d'un plan est celle que la personne estime pour ce bien
-(durée et mode d'amortissement propres à chaque actif, plan comptable général, art. 214-13, lu le 29/11/2026) : les taux usuels du BOFiP (BOI-BIC-AMT-10-40-30, lu le 03/10/2026, donnés à titre purement indicatif : matériel 10 à 15 %, outillage 10 à 20 %, matériel de bureau 10 à 20 %, matériel de transport automobile 20 à 25 %, mobilier 10 %, agencements et installations 5 à 10 %) ne servent que de repères.
+(durée et mode d'amortissement propres à chaque actif, plan comptable général, art. 214-13, lu le 29/11/2026). Le fisc admet une durée d'usage, dont les taux usuels du BOFiP donnent des repères (BOI-BIC-AMT-10-40-30, lu le 03/10/2026, donnés à titre purement indicatif : matériel 10 à 15 %, outillage 10 à 20 %, matériel de bureau 10 à 20 %, matériel de transport automobile 20 à 25 %, mobilier 10 %, agencements et installations 5 à 10 %). Dans les comptes, une petite entreprise peut retenir cette durée d'usage fiscale ; les autres amortissent sur la durée d'utilisation (plan comptable général, art. 214-13, 5e alinéa, recueil ANC 2026, p. 62, lu le 11/12/2026). Est petite l'entreprise qui, au dernier exercice clos, ne dépasse pas deux des trois seuils de 7 500 000 € de bilan, 15 000 000 € de chiffre d'affaires et 50 salariés ; elle ne change de catégorie que si le dépassement, ou son retour sous les seuils, se produit pendant deux exercices consécutifs (code de commerce, L123-16 et D123-200, lus sur Légifrance le 11/12/2026). Une entreprise qui sort de la catégorie peut garder le plan des biens déjà inscrits à son bilan ; les biens inscrits ensuite s'amortissent sur leur durée d'utilisation (art. 214-13, 5e alinéa).
 
 **Le dégressif.** Taux linéaire × coefficient : 1,25 de 3 à 4 ans, 1,75 de 5 à 6 ans, 2,25 au-delà de 6 ans (CGI, art. 39 A,
 lu le 29/11/2026). Il se calcule sur la valeur nette comptable, part du premier
@@ -105,7 +116,12 @@ plafond de 18 300 €, 42,8125 % de chaque annuité. Le plafond se lit sur le ta
 **Comptable et fiscal.** Le plan comptable général demande un plan d'amortissement fondé sur la durée d'utilité et le mode propres
 au bien, le linéaire à défaut de mode mieux adapté ; le fisc a ses règles (prorata, plafond des véhicules, dégressif). Quand les deux
 diffèrent (le plafond du véhicule, par exemple), la comptabilité garde l'amortissement complet et le résultat fiscal réintègre
-l'écart. Un amortissement dérogatoire n'est pas traité ici.
+l'écart. Le dégressif est une règle fiscale : s'il est appliqué fiscalement et que le plan comptable reste linéaire sur la même durée, l'écart de chaque
+exercice entre dégressif et linéaire (la comparaison de l'outil) est un amortissement dérogatoire, provision réglementée au passif (compte 145),
+en résultat exceptionnel : tant que le dégressif est plus fort, dotation au débit du compte 68725 par le crédit du 145 ; ensuite, reprise au débit
+du 145 par le crédit du 78725 (plan comptable général, art. 214-8 et 513-5, art. 1221-68 et 1222-78, recueil ANC 2026, p. 59-60, 190, 524, 526
+et 557-561, lu le 11/12/2026). Le dégressif fiscal peut entraîner un amortissement dérogatoire. Une durée fiscale plus courte que la durée comptable peut aussi en entraîner un, y compris si le plan fiscal est linéaire (note de présentation du règlement ANC 2015-06, recueil p. 60). Si la durée d'utilisation comptable diffère de la durée fiscale,
+l'écart se calcule entre deux plans de durées différentes : l'outil, qui ne prend qu'une durée, ne le chiffre pas. Le dérogatoire né d'une durée fiscale plus courte que la durée d'utilisation n'est pas calculé.
 
 ## Pièges fréquents
 
@@ -123,7 +139,7 @@ l'écart. Un amortissement dérogatoire n'est pas traité ici.
 - **Amortir un véhicule de tourisme en entier.** La part au-dessus du plafond n'est pas déductible : à réintégrer chaque année.
 - **Lire le plafond sur un autre critère que le CO2 WLTP de la carte grise.**
 - **Choisir la durée au hasard.** C'est la personne qui donne la durée d'utilité du bien ; une durée trop courte décale des charges,
-  trop longue étale un bien usé. Les taux usuels du BOFiP ne sont que des repères indicatifs.
+  trop longue étale un bien usé. Les taux usuels du BOFiP sont indicatifs ; une petite entreprise peut retenir la durée d'usage dans ses comptes.
 - **Amortir en micro-BIC.** L'abattement forfaitaire en tient déjà compte.
 - **Oublier les exercices déjà clos.** Pour un bien acheté il y a deux ans, le plan recalcule depuis l'origine ; les exercices passés
   se lisent dans les comptes déjà arrêtés.
@@ -147,7 +163,7 @@ changer, sauter une étape ou revenir en arrière. Exemples chiffrés : [Exemple
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les règles servies viennent du calcul avec leur source ;
    ce qui n'est pas relu en ligne le dit (« relevée le 30/09/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
 2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait (clôture, TVA, bien neuf, CO2) et ce qui n'est pas relevé (durées
-   d'usage de l'ordinateur, du logiciel et de la manutention, amortissement dérogatoire, crédit-bail).
+   d'usage de l'ordinateur, du logiciel et de la manutention, dérogatoire né d'une durée fiscale plus courte, crédit-bail).
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
 « Décision d'abord », « une seule question » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
@@ -219,7 +235,7 @@ avoir créé un fichier.
 
 ## Ce qui n'est pas relevé
 
-Les durées d'usage du matériel informatique, des logiciels, de la manutention et du petit équipement, que le BOFiP ne cite pas (la durée est donnée par la personne) ; l'amortissement dérogatoire ; les biens en crédit-bail ou en
+Les durées d'usage du matériel informatique, des logiciels, de la manutention et du petit équipement, que le BOFiP ne cite pas (la durée est donnée par la personne) ; le montant du dérogatoire né d'une durée fiscale plus courte que la durée d'utilisation ; les biens en crédit-bail ou en
 location longue durée (loyers du véhicule compris) ; la décomposition d'un bien en composants ; les immeubles et agencements de locaux loués ;
 les amortissements exceptionnels ; les véhicules acquis avant 2021 (barème non relevé) ; les véhicules utilitaires et leurs règles propres ;
 la liste complète de l'article 39 A (seule une liste d'éligibilité prudente est retenue) ; le traitement d'une cession ou d'une mise au rebut
