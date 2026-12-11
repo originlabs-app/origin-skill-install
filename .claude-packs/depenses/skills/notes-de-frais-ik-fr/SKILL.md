@@ -4,7 +4,7 @@ description: "Rembourser des notes de frais et des kilomètres. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 09/10/2026 et le 03/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 09/10/2026 et le 11/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Rembourser des notes de frais et des kilomètres
 
@@ -148,7 +148,11 @@ suivant (lu le 09/10/2026 : DSN d'octobre 2026 exigible le lundi 16 novembre) ; 
   des participants et l'objet du repas. Le taux de TVA se lit sur le justificatif.
 - *Carburant d'un véhicule de l'entreprise* : 80 % de la TVA déductible pour un véhicule de tourisme (essence ou gazole), 100 % pour un utilitaire ; la recharge électrique 100 %
   (BOFiP, BOI-TVA-DED-30-30-60, lu le 29/11/2026, pour le carburant ; la recharge électrique n'y est pas traitée : pages concordantes, à relire).
-- *Péages et stationnement* : TVA déductible sur justificatif au nom de l'entreprise.
+- *Péages* : TVA déductible quelle que soit la catégorie du véhicule (voiture de tourisme de l'entreprise, voiture de location, voiture personnelle du salarié
+  remboursée en plus des indemnités kilométriques, utilitaire), pour un déplacement utile à l'activité, sur un reçu portant l'identification complète de
+  l'entreprise, l'immatriculation du véhicule, son utilisateur et l'objet du déplacement (BOFiP, BOI-TVA-DED-40-40, § 330, lu le 11/12/2026). Aucune
+  exclusion ne vise le péage : celle des voitures de tourisme porte sur le véhicule et les services qui le concernent (location, réparation, entretien).
+- *Stationnement* : TVA déductible sur justificatif au nom de l'entreprise.
 - *Franchise en base de TVA* : aucune TVA déductible, donc aucune TVA récupérable (règle de TVA d'OriginSkill).
 
 **Le dirigeant non salarié.** Un entrepreneur individuel ou un gérant majoritaire n'est pas un salarié : les limites d'exonération ne lui sont pas applicables. Le barème sert à
