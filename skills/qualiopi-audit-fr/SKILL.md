@@ -4,7 +4,7 @@ description: "Préparer l'audit Qualiopi de mon organisme de formation. Méthode
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 30/08/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 30/08/2026 et le 11/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Préparer l'audit Qualiopi de mon organisme de formation
 

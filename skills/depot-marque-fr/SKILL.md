@@ -4,7 +4,7 @@ description: "Protéger mon nom et mon logo par une marque. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 11/10/2026 et le 18/11/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 11/10/2026 et le 11/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Protéger mon nom et mon logo par une marque
 

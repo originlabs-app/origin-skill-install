@@ -9,7 +9,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP-Impôts, BOI-BIC-BASE-60-20 n° 1 et 200 : loyers de crédit-bail déductibles sous condition (prix de levée d'option anormalement bas), bien inscrit à l'actif du locataire à la levée d'option <https://bofip.impots.gouv.fr/bofip/800-PGP.html/identifiant=BOI-BIC-BASE-60-20-20120912>, relevée le 18/11/2026
 - BOFiP-Impôts, BOI-BIC-BASE-60-20, Régime fiscal des opérations de crédit-bail mobilier (version en vigueur depuis le 12/09/2012) <https://bofip.impots.gouv.fr/bofip/800-PGP.html/identifiant=BOI-BIC-BASE-60-20-20120912>, relevée le 07/10/2026
 - BOFiP-Impôts, BOI-RES-TVA-000161 (version du 30/04/2025), TVA et véhicules mis à disposition <https://bofip.impots.gouv.fr/bofip/14347-PGP.html/identifiant=BOI-RES-TVA-000161-20250430>, relevée le 18/11/2026
-- Banque de France, Le référentiel des financements des entreprises, fiche 415 : Le crédit-bail et les autres techniques de financement apparentées (05/2021) <https://www.banque-france.fr/system/files/2024-04/823415%20Fiche-415.pdf>, relevée le 07/10/2026
+- Banque de France, Le référentiel des financements des entreprises, fiche 415 : Le crédit-bail et les autres techniques de financement apparentées (05/2021) <https://www.banque-france.fr/system/files/2024-04/823415%20Fiche-415.pdf>, relevée le 11/12/2026
 - Bpifrance Création, Crédit-bail (définition) <https://bpifrance-creation.fr/credit-bail>, relevée le 07/10/2026
 - CIBS, art. D421-1 (utilitaires N1 de tourisme), version du 01/01/2026 au 31/12/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052040020>, relevée le 29/11/2026
 - CIBS, art. D421-1, version à compter du 01/01/2027 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055155805>, relevée le 29/11/2026
@@ -31,7 +31,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Affecter le résultat et distribuer des dividendes (`affectation-resultat-dividendes-fr`)
 
-- BOFiP - Dispense de prélèvement forfaitaire non libératoire <https://bofip.impots.gouv.fr/bofip/3747-PGP.html/identifiant=BOI-RPPM-RCM-30-20-10-20210706>, relevée le 10/10/2026
+- BOFiP - Dispense de prélèvement forfaitaire non libératoire <https://bofip.impots.gouv.fr/bofip/3747-PGP.html/identifiant=BOI-RPPM-RCM-30-20-10-20210706>, relevée le 11/12/2026
 - Conseil national de l'ordre des experts-comptables <https://www.experts-comptables.fr/>, relevée le 10/10/2026
 - Cour de cassation, chambre commerciale, 12 février 2025, n° 23-11.410 <https://www.courdecassation.fr/decision/67ac552f91acc6fabdb2cf1b>, relevée le 04/12/2026
 - Legifrance - Code de commerce L223-21 (interdiction des emprunts et découverts des gérants et associés de SARL) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006223124>, relevée le 18/11/2026
@@ -42,20 +42,20 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance - Code civil 1844-12-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051317310/2026-09-08>, relevée le 04/12/2026
 - Légifrance - Code de commerce L232-17 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229037/2026-06-18>, relevée le 04/12/2026
 - Légifrance - Code de commerce R232-17 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006264205>, relevée le 04/12/2026
-- PFNL au paiement, dispense et prelevements sociaux selon la date de paiement <https://www.impots.gouv.fr/particulier/les-revenus-mobiliers>, relevée le 10/10/2026
-- Qui sont les tiers déclarants ? Quels revenus et comment les déclarer ? (impots.gouv.fr) <https://www.impots.gouv.fr/qui-sont-les-tiers-declarants-quels-revenus-et-comment-les-declarer>, relevée le 10/10/2026
+- PFNL au paiement, dispense et prelevements sociaux selon la date de paiement <https://www.impots.gouv.fr/particulier/les-revenus-mobiliers>, relevée le 11/12/2026
+- Qui sont les tiers déclarants ? Quels revenus et comment les déclarer ? (impots.gouv.fr) <https://www.impots.gouv.fr/qui-sont-les-tiers-declarants-quels-revenus-et-comment-les-declarer>, relevée le 11/12/2026
 - base TNS de 10% avec soldes moyens annuels et date de reference <https://www.urssaf.fr/files/live/sites/urssaffr/files/outils-documentation/formulaires-modeles/independant-notice-revenus-2026.pdf>, relevée le 13/07/2026
 - decision de distribution et acompte distinct L232-12 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229031/2026-10-09>, relevée le 04/12/2026
-- declaration 2777-SD et telepaiement <https://www.impots.gouv.fr/formulaire/2777-sd/revenus-de-capitaux-mobiliers-prelevement-et-retenue-la-source>, relevée le 10/10/2026
+- declaration 2777-SD et telepaiement <https://www.impots.gouv.fr/formulaire/2777-sd/revenus-de-capitaux-mobiliers-prelevement-et-retenue-la-source>, relevée le 11/12/2026
 - mise en paiement des dividendes sous neuf mois sauf decision judiciaire L232-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006229032>, relevée le 18/11/2026
-- modele officiel de dispense PFNL avec identite, adresse, date et signature <https://bofip.impots.gouv.fr/bofip/8729-PGP.html/identifiant=BOI-LETTRE-000214-20191220>, relevée le 10/10/2026
-- retenue des non-residents et absence de prelevements sociaux residents <https://www.impots.gouv.fr/international-particulier/mes-dividendes>, relevée le 10/10/2026
+- modele officiel de dispense PFNL avec identite, adresse, date et signature <https://bofip.impots.gouv.fr/bofip/8729-PGP.html/identifiant=BOI-LETTRE-000214-20191220>, relevée le 11/12/2026
+- retenue des non-residents et absence de prelevements sociaux residents <https://www.impots.gouv.fr/international-particulier/mes-dividendes>, relevée le 11/12/2026
 
 ## Approuver les comptes de l'année en assemblée (`ag-annuelle-fr`)
 
 - Cour de cassation, chambre criminelle, 27 mars 2002, n° 01-83.319 (inédit) <https://www.legifrance.gouv.fr/juri/id/JURITEXT000007602674>, relevée le 30/11/2026
 - Greffe du tribunal des activités économiques de Paris - Prorogation du délai d'approbation des comptes <https://www.greffe-tae-paris.fr/procedure/prorogation_delai_approbation_comptes>, relevée le 30/11/2026
-- Infogreffe, Transmission obligatoire au greffe des comptes annuels : sociétés concernées, délais, documents à produire, coût du dépôt <https://www.infogreffe.fr/guide-des-formalites/registre-du-commerce/actes--comptes-annuels/transmission-obligatoire-au-greffe-des-comptes-annuels/societes-concernees--delais--documents-a-produire--cout-du-depot>, relevée le 10/10/2026
+- Infogreffe, Transmission obligatoire au greffe des comptes annuels : sociétés concernées, délais, documents à produire, coût du dépôt <https://www.infogreffe.fr/guide-des-formalites/registre-du-commerce/actes--comptes-annuels/transmission-obligatoire-au-greffe-des-comptes-annuels/societes-concernees--delais--documents-a-produire--cout-du-depot>, relevée le 11/12/2026
 - Le Coin des Entrepreneurs - Guides de gestion <https://www.lecoindesentrepreneurs.fr/>, relevée le 10/10/2026
 - Legifrance - Assemblées d'actionnaires de SA <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000005634379/LEGISCTA000006161468/>, relevée le 14/07/2026
 - Legifrance - CGI art. 1668 (solde d'IS au plus tard le 15 du quatrième mois suivant la clôture) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033836779>, relevée le 18/11/2026
@@ -86,7 +86,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Legifrance - Code de commerce L223-42 (perte de la moitié du capital en SARL) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047292166>, relevée le 19/11/2026
 - Legifrance - Code de commerce L225-24 (vacance d'administrateurs ; version en vigueur jusqu'au 01/01/2027, remplacée à cette date) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023519831>, relevée le 19/11/2026
 - Legifrance - Code de commerce L225-248 (version du 11/03/2023) et R225-166-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047292156>, relevée le 19/11/2026
-- Legifrance - Code de commerce L232-21 (dépôt des comptes des SNC) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535225>, relevée le 30/11/2026
+- Legifrance - Code de commerce L232-21 (dépôt des comptes des SNC) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535225>, relevée le 11/12/2026
 - Legifrance - Code de commerce L232-22 (dépôt des comptes des SARL) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535223>, relevée le 30/11/2026
 - Legifrance - Code de commerce L232-23 (dépôt des comptes d'une société par actions, version du 03/05/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051559583>, relevée le 30/11/2026
 - Legifrance - Code de commerce L241-5 (amende de 9 000 € du gérant qui ne soumet pas les comptes à l'approbation) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025559695>, relevée le 19/11/2026
@@ -102,12 +102,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Legifrance - Code de commerce R225-71 (inscription de points ou de projets de résolution, version du 16/02/2026) et R225-72, R225-73, R225-74 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053489835>, relevée le 19/11/2026
 - Legifrance - Code de commerce R612-2 (approbation et prolongation, personnes morales de L612-1) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039345967>, relevée le 30/11/2026
 - Legifrance - Décret 78-704 du 3 juillet 1978, art. 39 à 44 <https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000696176>, relevée le 30/11/2026
-- Les seuils définissant la taille des sociétés et des groupes évoluent (Entreprendre Service-Public, actualité du 05/03/2024) <https://entreprendre.service-public.gouv.fr/actualites/A17100>, relevée le 10/10/2026
-- Prise de decisions en SASU (F39283) <https://entreprendre.service-public.gouv.fr/vosdroits/F39283>, relevée le 10/10/2026
-- Service-Public - Décisions en société anonyme <https://entreprendre.service-public.gouv.fr/vosdroits/F36715>, relevée le 10/10/2026
+- Les seuils définissant la taille des sociétés et des groupes évoluent (Entreprendre Service-Public, actualité du 05/03/2024) <https://entreprendre.service-public.gouv.fr/actualites/A17100>, relevée le 11/12/2026
+- Prise de decisions en SASU (F39283) <https://entreprendre.service-public.gouv.fr/vosdroits/F39283>, relevée le 11/12/2026
+- Service-Public - Décisions en société anonyme <https://entreprendre.service-public.gouv.fr/vosdroits/F36715>, relevée le 11/12/2026
 - Service-Public - Dépôt des comptes annuels (F31214) <https://entreprendre.service-public.gouv.fr/vosdroits/F31214>, relevée le 03/10/2026
 - Service-Public - Perte de la moitié des capitaux propres (F36700) <https://entreprendre.service-public.gouv.fr/vosdroits/F36700>, relevée le 19/11/2026
-- Service-Public - Prise de decisions SARL/EURL (F36714) <https://entreprendre.service-public.gouv.fr/vosdroits/F36714>, relevée le 10/10/2026
+- Service-Public - Prise de decisions SARL/EURL (F36714) <https://entreprendre.service-public.gouv.fr/vosdroits/F36714>, relevée le 11/12/2026
 - capital minimum de la SA 37 000 EUR <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020148425>, relevée le 29/11/2026
 - communications electroniques aux actionnaires nominatifs pour les assemblees convoquees a compter du 1er juillet 2026; o <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053486253/2026-02-16>, relevée le 18/11/2026
 - confidentialite L.232-25: l'exclusion groupe L.233-16 vise les regimes petite/moyenne des II/III, pas a elle seule le re <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038611013>, relevée le 18/11/2026
@@ -236,13 +236,13 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Legifrance - Code de la commande publique R2193-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038327396>, relevée le 18/11/2026
 - Légifrance - Code de la commande publique R2152-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045739587/2026-08-25>, relevée le 04/12/2026
 - Quelles sont les différentes procédures de marchés publics ? (Entreprendre Service-Public, vérifiée le 21/08/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F32049>, relevée le 29/11/2026
-- Remettre la réponse à un marché public et échanger avec l'acheteur public (Entreprendre Service-Public) <https://entreprendre.service-public.gouv.fr/vosdroits/F32106>, relevée le 10/10/2026
-- Remporte.fr - Guide de réponse à un appel d'offres <https://remporte.fr/blog/comment-repondre-appel-offre-guide-exemple/>, relevée le 10/10/2026
-- Répondre au marché : préparer le dossier de candidature (Entreprendre Service-Public) <https://entreprendre.service-public.gouv.fr/vosdroits/F32144>, relevée le 10/10/2026
+- Remettre la réponse à un marché public et échanger avec l'acheteur public (Entreprendre Service-Public) <https://entreprendre.service-public.gouv.fr/vosdroits/F32106>, relevée le 11/12/2026
+- Remporte.fr - Guide de réponse à un appel d'offres <https://remporte.fr/blog/comment-repondre-appel-offre-guide-exemple/>, relevée le 11/12/2026
+- Répondre au marché : préparer le dossier de candidature (Entreprendre Service-Public) <https://entreprendre.service-public.gouv.fr/vosdroits/F32144>, relevée le 11/12/2026
 - Répondre au marché : préparer le dossier de candidature (Entreprendre Service-Public, vérifiée le 01/04/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F32144>, relevée le 19/11/2026
-- Service-Public Entreprendre F32106 - Remettre la réponse et échanger avec l'acheteur public <https://entreprendre.service-public.gouv.fr/vosdroits/F32106>, relevée le 10/10/2026
-- Service-Public Entreprendre F32137 - Répondre en groupement ou en sous-traitance <https://entreprendre.service-public.gouv.fr/vosdroits/F32137>, relevée le 10/10/2026
-- Service-Public Entreprendre F32154 - Préparer le dossier offre <https://entreprendre.service-public.gouv.fr/vosdroits/F32154>, relevée le 10/10/2026
+- Service-Public Entreprendre F32106 - Remettre la réponse et échanger avec l'acheteur public <https://entreprendre.service-public.gouv.fr/vosdroits/F32106>, relevée le 11/12/2026
+- Service-Public Entreprendre F32137 - Répondre en groupement ou en sous-traitance <https://entreprendre.service-public.gouv.fr/vosdroits/F32137>, relevée le 11/12/2026
+- Service-Public Entreprendre F32154 - Préparer le dossier offre <https://entreprendre.service-public.gouv.fr/vosdroits/F32154>, relevée le 11/12/2026
 
 ## Calculer la rémunération d'un apprenti ou d'un stagiaire (`apprentissage-stagiaire-fr`)
 
@@ -307,9 +307,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Augmenter mon chiffre d'affaires (`augmenter-chiffre-affaires-fr`)
 
 - Frederick Reichheld et W. Earl Sasser, Zero Defections: Quality Comes to Services (Harvard Business Review, septembre 1990), page de présentation de Bain & Company <https://www.bain.com/insights/zero-defections-quality-comes-to-services-harvard-business-review-hbr/>, relevée le 03/10/2026
-- Institut Ehrenberg-Bass pour la science du marketing, How do you measure « How Brands Grow » (page sans date ni auteur) <https://marketingscience.info/news-and-insights/how-do-you-measure-how-brands-grow>, relevée le 03/10/2026
+- Institut Ehrenberg-Bass pour la science du marketing, How do you measure « How Brands Grow » (page sans date ni auteur) <https://marketingscience.info/news-and-insights/how-do-you-measure-how-brands-grow>, relevée le 11/12/2026
 - Jay Abraham, Jay Abraham's Philosophy (LinkedIn, 13/09/2018) : trois façons de faire croître une entreprise <https://www.linkedin.com/pulse/jay-abrahams-philosophy-jay-abraham>, relevée le 03/10/2026
-- Résumé de $100M Offers d'Alex Hormozi (Belt Course, 16/08/2025, auteur non indiqué) : équation de la valeur, prix, offre irrésistible <https://www.beltcourse.com/blog/summary-of-100m-offers-how-to-make-offers-so-good-people-feel-stupid-saying-no-by-alex-hormozi>, relevée le 03/10/2026
+- Résumé de $100M Offers d'Alex Hormozi (Belt Course, 16/08/2025, auteur non indiqué) : équation de la valeur, prix, offre irrésistible <https://www.beltcourse.com/blog/summary-of-100m-offers-how-to-make-offers-so-good-people-feel-stupid-saying-no-by-alex-hormozi>, relevée le 11/12/2026
 
 ## Augmenter ses prix (`augmenter-ses-prix`)
 
@@ -395,20 +395,20 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Signer, renouveler ou quitter un bail commercial (`bail-commercial-fr`)
 
-- Avocat, article sur l'article L145-9 du Code de commerce (12/11/2020) <https://consultation.avocat.fr/blog/virginie-heber-suffrin/article-37254-conge-bail-commercial-article-l145-9-du-code-de-commerce.html>, relevée le 11/10/2026
-- Cabinet d'avocats, Réforme des baux commerciaux 2026 : mensualisation, plafonnement des garanties et clause tunnel (16/05/2026) <https://kohenavocats.fr/2026/05/16/reforme-baux-commerciaux-2026-mensualisation-plafond-garanties-clause-tunnel/>, relevée le 11/10/2026
-- INSEE, Indice des loyers commerciaux, 2e trimestre 2026 (Informations rapides n° 227, publication du 23 septembre 2026) <https://www.insee.fr/fr/statistiques/9053531>, relevée le 11/10/2026
-- Service-Public Entreprendre, Bail dérogatoire ou de courte durée (F32304), vérifiée le 9 juin 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F32304>, relevée le 11/10/2026
-- Service-Public Entreprendre, Cession du bail commercial (F32781), vérifiée le 16 avril 2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F32781>, relevée le 11/10/2026
-- Service-Public Entreprendre, Charges et dépenses du locataire et du bailleur (F32336), vérifiée le 29 mai 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F32336>, relevée le 11/10/2026
-- Service-Public Entreprendre, Contrat de bail commercial (F23927), page indiquant « Vérifié le 28 mai 2025 » et mentionnant des règles du 28 mai 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23927>, relevée le 11/10/2026
-- Service-Public Entreprendre, Loyer du bail commercial (F31925), vérifiée le 28 mai 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F31925>, relevée le 11/10/2026
-- Service-Public Entreprendre, Refus de renouvellement du bail commercial par le propriétaire (F36537), 15 avril 2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F36537>, relevée le 11/10/2026
-- Service-Public Entreprendre, Renouvellement ou prolongation tacite du bail commercial (F22854), modifiée le 10 octobre 2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F22854>, relevée le 11/10/2026
-- Service-Public Entreprendre, Résilier un bail commercial (F31707), fiche du 28 mai 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F31707>, relevée le 11/10/2026
+- Avocat, article sur l'article L145-9 du Code de commerce (12/11/2020) <https://consultation.avocat.fr/blog/virginie-heber-suffrin/article-37254-conge-bail-commercial-article-l145-9-du-code-de-commerce.html>, relevée le 11/12/2026
+- Cabinet d'avocats, Réforme des baux commerciaux 2026 : mensualisation, plafonnement des garanties et clause tunnel (16/05/2026) <https://kohenavocats.fr/2026/05/16/reforme-baux-commerciaux-2026-mensualisation-plafond-garanties-clause-tunnel/>, relevée le 11/12/2026
+- INSEE, Indice des loyers commerciaux, 2e trimestre 2026 (Informations rapides n° 227, publication du 23 septembre 2026) <https://www.insee.fr/fr/statistiques/9053531>, relevée le 11/12/2026
+- Service-Public Entreprendre, Bail dérogatoire ou de courte durée (F32304), vérifiée le 9 juin 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F32304>, relevée le 11/12/2026
+- Service-Public Entreprendre, Cession du bail commercial (F32781), vérifiée le 16 avril 2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F32781>, relevée le 11/12/2026
+- Service-Public Entreprendre, Charges et dépenses du locataire et du bailleur (F32336), vérifiée le 29 mai 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F32336>, relevée le 11/12/2026
+- Service-Public Entreprendre, Contrat de bail commercial (F23927), page indiquant « Vérifié le 28 mai 2025 » et mentionnant des règles du 28 mai 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23927>, relevée le 11/12/2026
+- Service-Public Entreprendre, Loyer du bail commercial (F31925), vérifiée le 28 mai 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F31925>, relevée le 11/12/2026
+- Service-Public Entreprendre, Refus de renouvellement du bail commercial par le propriétaire (F36537), 15 avril 2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F36537>, relevée le 11/12/2026
+- Service-Public Entreprendre, Renouvellement ou prolongation tacite du bail commercial (F22854), modifiée le 10 octobre 2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F22854>, relevée le 11/12/2026
+- Service-Public Entreprendre, Résilier un bail commercial (F31707), fiche du 28 mai 2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F31707>, relevée le 11/12/2026
 - Service-Public Entreprendre, Évaluation de l'indemnité d'éviction (F32783), vérifiée le 16 avril 2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F32783>, relevée le 11/10/2026
-- Étude de notaires, Baux commerciaux : ce que change la loi de simplification 2026 <https://syage.notaires.fr/baux-commerciaux-ce-que-change-la-loi-de-simplification-2026/>, relevée le 11/10/2026
-- Étude de notaires, Loi baux commerciaux du 26 mai 2026 : ce qui change (article du 01/07/2026) <https://etudesmoreau.notaires.fr/2026/07/01/loi-simplification-baux-commerciaux-2026/>, relevée le 11/10/2026
+- Étude de notaires, Baux commerciaux : ce que change la loi de simplification 2026 <https://syage.notaires.fr/baux-commerciaux-ce-que-change-la-loi-de-simplification-2026/>, relevée le 11/12/2026
+- Étude de notaires, Loi baux commerciaux du 26 mai 2026 : ce qui change (article du 01/07/2026) <https://etudesmoreau.notaires.fr/2026/07/01/loi-simplification-baux-commerciaux-2026/>, relevée le 11/12/2026
 
 ## Calculer mon besoin en fonds de roulement (`bfr-besoin-fonds-roulement-fr`)
 
@@ -436,7 +436,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Toutes mes échéances d'entreprise des prochains mois (`calendrier-obligations-fr`)
 
-- BOFiP, BOI-BIC-DECLA-30-10-10-20 (delai de depot de la declaration de resultats, version du 17/02/2017), § 60 <https://bofip.impots.gouv.fr/bofip/3385-PGP.html/identifiant=BOI-BIC-DECLA-30-10-10-20-20170217>, relevée le 03/10/2026
+- BOFiP, BOI-BIC-DECLA-30-10-10-20 (delai de depot de la declaration de resultats, version du 17/02/2017), § 60 <https://bofip.impots.gouv.fr/bofip/3385-PGP.html/identifiant=BOI-BIC-DECLA-30-10-10-20-20170217>, relevée le 11/12/2026
 - BOFiP, BOI-BIC-DECLA-30-20-10 (obligations du regime simplifie, version du 17/02/2017), § 230 (CGI, art. 175 et 223 ; ann. III, art. 344 I-0 bis) <https://bofip.impots.gouv.fr/bofip/2833-PGP.html/identifiant=BOI-BIC-DECLA-30-20-10-20170217>, relevée le 27/09/2026
 - BOFiP, BOI-TVA-DECLA-40-10-20 (franchise en base, consequences, 01/07/2026) <https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701>, relevée le 19/11/2026
 - CGI art. 289 bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546660>, relevée le 18/11/2026
@@ -499,22 +499,22 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance - Code du travail, article L1242-8-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639344>, relevée le 18/11/2026
 - Légifrance - Code du travail, article L1243-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037387744>, relevée le 18/11/2026
 - Légifrance - Code du travail, article L1245-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036262152>, relevée le 18/11/2026
-- Service-Public - Conclusion d'un CDD (F36) <https://www.service-public.fr/particuliers/vosdroits/F36>, relevée le 10/10/2026
+- Service-Public - Conclusion d'un CDD (F36) <https://www.service-public.fr/particuliers/vosdroits/F36>, relevée le 11/12/2026
 
 ## Céder ou racheter des parts entre associés (`cession-parts-sociales-fr`)
 
-- BOFiP-Impôts, BOI-ENR-DMTOM-40-10-20 : cessions de droits sociaux, taux et assiette (version en vigueur à compter du 24/04/2024 ; version du 08/04/2013 aussi ouverte) <https://bofip.impots.gouv.fr/bofip/3262-PGP.html/identifiant=BOI-ENR-DMTOM-40-10-20-20240424>, relevée le 11/10/2026
-- CCI Paris Île-de-France, Comment céder des parts de SARL <https://www.entreprises.cci-paris-idf.fr/web/reglementation/developpement-entreprise/droit-affaires/comment-ceder-des-parts-de-sarl>, relevée le 11/10/2026
-- CG Legal, cession de parts sociales de SARL : procédure d'agrément L223-14 <https://www.cglegal.fr/actualites/cession-parts-sociales-sarl.html>, relevée le 11/10/2026
-- Entreprendre.service-public.gouv.fr, fiche F36015 : cession de parts sociales d'une SARL ou d'une EURL (vérifiée le 22/07/2026 selon la page) <https://entreprendre.service-public.gouv.fr/vosdroits/F36015>, relevée le 11/10/2026
-- Entreprendre.service-public.gouv.fr, fiche F36022 : cession d'actions d'une SAS ou d'une SASU (vérifiée le 22/07/2026 selon la page) <https://entreprendre.service-public.gouv.fr/vosdroits/F36022>, relevée le 11/10/2026
-- Impots.gouv.fr, Combien coûte l'enregistrement d'un acte ? <https://www.impots.gouv.fr/international-particulier/questions/combien-coute-lenregistrement-dun-acte>, relevée le 11/10/2026
-- Impots.gouv.fr, brochure pratique de l'impôt sur le revenu 2026 (revenus 2025), plus-values de cession de valeurs mobilières et droits sociaux <https://www.impots.gouv.fr/www2/fichiers/documentation/brochure/ir_2026/pdf_som/09-plus_values_137a156.pdf>, relevée le 11/10/2026
-- Juritravail, article 726 du CGI (version en vigueur depuis le 01/01/2024 selon la page, texte partiel) <https://www.juritravail.com/code/code-general-impots-cgi/article/726>, relevée le 11/10/2026
-- Le Monde du droit, Refus d'agrément de cession de parts sociales et délai d'achat (Cass. com., 2 novembre 2011, n° 10-15.887, CA Versailles 11 février 2010) <https://www.lemondedudroit.fr/affaires/273-societes/25473-refus-dagrement-de-cession-de-parts-sociales-et-delai-dachat.html>, relevée le 11/10/2026
-- LegalPlace, Ordre de mouvement de titres <https://www.legalplace.fr/guides/ordre-de-mouvement-de-titres>, relevée le 11/10/2026
-- Socic, Plus-values mobilières 2026 : flat tax à 31,4 % <https://www.socic.fr/ressources-comptabilite/articles/plus-values-mobilieres-2026-flat-tax-314-calcul-declaration>, relevée le 11/10/2026
-- Squire Patton Boggs, Prix de cession de droits sociaux : jurisprudence sur le champ de l'article 1843-4 (version antérieure à 2014 du texte citée) <https://larevue.squirepattonboggs.com/prix-de-cession-de-droits-sociaux-petit-tour-de-la-jurisprudence-recente-sur-le-champ-d-application-de-l-article-1843-4_a2055.html>, relevée le 11/10/2026
+- BOFiP-Impôts, BOI-ENR-DMTOM-40-10-20 : cessions de droits sociaux, taux et assiette (version en vigueur à compter du 24/04/2024 ; version du 08/04/2013 aussi ouverte) <https://bofip.impots.gouv.fr/bofip/3262-PGP.html/identifiant=BOI-ENR-DMTOM-40-10-20-20240424>, relevée le 11/12/2026
+- CCI Paris Île-de-France, Comment céder des parts de SARL <https://www.entreprises.cci-paris-idf.fr/web/reglementation/developpement-entreprise/droit-affaires/comment-ceder-des-parts-de-sarl>, relevée le 11/12/2026
+- CG Legal, cession de parts sociales de SARL : procédure d'agrément L223-14 <https://www.cglegal.fr/actualites/cession-parts-sociales-sarl.html>, relevée le 11/12/2026
+- Entreprendre.service-public.gouv.fr, fiche F36015 : cession de parts sociales d'une SARL ou d'une EURL (vérifiée le 22/07/2026 selon la page) <https://entreprendre.service-public.gouv.fr/vosdroits/F36015>, relevée le 11/12/2026
+- Entreprendre.service-public.gouv.fr, fiche F36022 : cession d'actions d'une SAS ou d'une SASU (vérifiée le 22/07/2026 selon la page) <https://entreprendre.service-public.gouv.fr/vosdroits/F36022>, relevée le 11/12/2026
+- Impots.gouv.fr, Combien coûte l'enregistrement d'un acte ? <https://www.impots.gouv.fr/international-particulier/questions/combien-coute-lenregistrement-dun-acte>, relevée le 11/12/2026
+- Impots.gouv.fr, brochure pratique de l'impôt sur le revenu 2026 (revenus 2025), plus-values de cession de valeurs mobilières et droits sociaux <https://www.impots.gouv.fr/www2/fichiers/documentation/brochure/ir_2026/pdf_som/09-plus_values_137a156.pdf>, relevée le 11/12/2026
+- Juritravail, article 726 du CGI (version en vigueur depuis le 01/01/2024 selon la page, texte partiel) <https://www.juritravail.com/code/code-general-impots-cgi/article/726>, relevée le 11/12/2026
+- Le Monde du droit, Refus d'agrément de cession de parts sociales et délai d'achat (Cass. com., 2 novembre 2011, n° 10-15.887, CA Versailles 11 février 2010) <https://www.lemondedudroit.fr/affaires/273-societes/25473-refus-dagrement-de-cession-de-parts-sociales-et-delai-dachat.html>, relevée le 11/12/2026
+- LegalPlace, Ordre de mouvement de titres <https://www.legalplace.fr/guides/ordre-de-mouvement-de-titres>, relevée le 11/12/2026
+- Socic, Plus-values mobilières 2026 : flat tax à 31,4 % <https://www.socic.fr/ressources-comptabilite/articles/plus-values-mobilieres-2026-flat-tax-314-calcul-declaration>, relevée le 11/12/2026
+- Squire Patton Boggs, Prix de cession de droits sociaux : jurisprudence sur le champ de l'article 1843-4 (version antérieure à 2014 du texte citée) <https://larevue.squirepattonboggs.com/prix-de-cession-de-droits-sociaux-petit-tour-de-la-jurisprudence-recente-sur-le-champ-d-application-de-l-article-1843-4_a2055.html>, relevée le 11/12/2026
 
 ## Quand et combien je paie de CFE après la création (`cfe-premiere-annee-fr`)
 
@@ -551,9 +551,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. R5424-71 (revenus antérieurs d'activité pris en compte, année civile retenue) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045455999>, relevée le 18/11/2026
 - Code du travail, art. R5424-73 (ouverture des droits : fin d'activité dans les 12 mois précédant l'inscription comme demandeur d'emploi) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038876694>, relevée le 18/11/2026
 - France Travail, L'allocation pour les travailleurs indépendants (ATI) (cumul avec l'ARE et les revenus d'activité, versement sans différé) <https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/aides-financieres-et-autres-allo/autres-allocations/lallocation-pour-les-travailleur.html>, relevée le 04/10/2026
-- France Travail, Vous êtes travailleur non salarié ? Renseignez-vous sur vos droits à l'ATI (délai de 5 ans entre deux demandes) <https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/a-chaque-situation-son-allocatio/qui-etait-mon-employeur/vous-etes-travailleur-non-salari.html>, relevée le 04/10/2026
-- Service-Public, RSA : demandeur de 25 ans et plus (montant pour une personne seule : 651,69 euros) <https://www.service-public.gouv.fr/particuliers/vosdroits/F19778>, relevée le 04/10/2026
-- Unédic, Je suis dirigeant(e) et salarié(e) de mon entreprise, ai-je droit aux allocations chômage ? (page du 21 juin 2022) <https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-statut-professionnel/je-suis-dirigeant-et-salarie-de-mon-entreprise-ai-je-droit-aux-allocations-chomage>, relevée le 04/10/2026
+- France Travail, Vous êtes travailleur non salarié ? Renseignez-vous sur vos droits à l'ATI (délai de 5 ans entre deux demandes) <https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/a-chaque-situation-son-allocatio/qui-etait-mon-employeur/vous-etes-travailleur-non-salari.html>, relevée le 11/12/2026
+- Service-Public, RSA : demandeur de 25 ans et plus (montant pour une personne seule : 651,69 euros) <https://www.service-public.gouv.fr/particuliers/vosdroits/F19778>, relevée le 11/12/2026
+- Unédic, Je suis dirigeant(e) et salarié(e) de mon entreprise, ai-je droit aux allocations chômage ? (page du 21 juin 2022) <https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-statut-professionnel/je-suis-dirigeant-et-salarie-de-mon-entreprise-ai-je-droit-aux-allocations-chomage>, relevée le 11/12/2026
 - Unédic, La situation des mandataires sociaux au regard de l'Assurance chômage (dossier de mai 2022 : conditions du cumul, rescrit, tableau d'affiliation par forme de société) <https://www.unedic.org/storage/uploads/2023/07/21/Mandataires20sociaux20et20assurance20chC3B4mage_uid_64baa620d2153.pdf>, relevée le 04/10/2026
 
 ## Crédit d'impôt recherche, crédit d'impôt innovation et statut de jeune entreprise innovante (`cir-cii-jei-fr`)
@@ -589,30 +589,30 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Clarifier mon offre (`clarifier-mon-offre`)
 
-- A Quickstart Guide to Positioning <https://www.aprildunford.com/post/a-quickstart-guide-to-positioning>, relevée le 10/10/2026
-- April Dunford positioning expertise <https://www.aprildunford.com/post/a-quickstart-guide-to-positioning>, relevée le 10/10/2026
+- A Quickstart Guide to Positioning <https://www.aprildunford.com/post/a-quickstart-guide-to-positioning>, relevée le 11/12/2026
+- April Dunford positioning expertise <https://www.aprildunford.com/post/a-quickstart-guide-to-positioning>, relevée le 11/12/2026
 - Competing Against Luck: The Story of Innovation and Customer Choice <https://www.christenseninstitute.org/book/competing-against-luck/>, relevée le 06/08/2026
 - Competition in a Positioning Exercise <https://www.youtube.com/watch?v=BDkpuQps4nk>, relevée le 19/09/2026
 - Customer Development Manifesto: The Path of Warriors and Winners (part 5) <https://steveblank.com/2009/09/17/the-path-of-warriors-and-winners/>, relevée le 10/10/2026
 - Customer Development is Not a Focus Group <https://steveblank.com/2009/11/30/customer-development-is-not-a-focus-group/>, relevée le 19/09/2026
 - Demand-Side Sales <https://www.demandsidesales.com/>, relevée le 02/09/2026
 - Demand-Side Sales 101 bibliographic record <https://openlibrary.org/books/OL30458968M/Demand-Side_Sales_101>, relevée le 10/10/2026
-- How to capture Customer Jobs, Pains, and Gains that are not subjective <https://www.strategyzer.com/library/how-to-capture-customer-jobs-pains-gains-that-arent-subjective>, relevée le 10/10/2026
-- Market research and competitive analysis <https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis>, relevée le 10/10/2026
-- Outcome-Driven Innovation <https://strategyn.com/outcome-driven-innovation/>, relevée le 10/10/2026
+- How to capture Customer Jobs, Pains, and Gains that are not subjective <https://www.strategyzer.com/library/how-to-capture-customer-jobs-pains-gains-that-arent-subjective>, relevée le 11/12/2026
+- Market research and competitive analysis <https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis>, relevée le 11/12/2026
+- Outcome-Driven Innovation <https://strategyn.com/outcome-driven-innovation/>, relevée le 11/12/2026
 - Simon Sinek start-with-why expertise <https://www.youtube.com/@SimonSinek>, relevée le 07/08/2026
 - Start with WHY in ALL Your Conversations <https://www.youtube.com/watch?v=h2YDOKBwiGg>, relevée le 07/08/2026
-- The Golden Circle <https://simonsinek.com/golden-circle>, relevée le 10/10/2026
+- The Golden Circle <https://simonsinek.com/golden-circle>, relevée le 11/12/2026
 - The Mom Test bibliographic record <https://openlibrary.org/books/OL31683609M/The_mom_test>, relevée le 19/09/2026
-- The Value Proposition Canvas <https://www.strategyzer.com/library/the-value-proposition-canvas>, relevée le 10/10/2026
+- The Value Proposition Canvas <https://www.strategyzer.com/library/the-value-proposition-canvas>, relevée le 11/12/2026
 - The minimum viable audience <https://seths.blog/2019/03/the-minimum-viable-audience-2/>, relevée le 10/10/2026
 - The smallest viable audience <https://seths.blog/2022/05/the-smallest-viable-audience/>, relevée le 10/10/2026
 - Value Proposition Design publisher record <https://www.wiley.com/en-us/Value+Proposition+Design%3A+How+to+Create+Products+and+Services+Customers+Want-p-9781118968055>, relevée le 03/09/2026
-- Ways to test your value proposition and business model <https://www.strategyzer.com/library/ways-to-test-your-value-proposition-and-business-model>, relevée le 10/10/2026
+- Ways to test your value proposition and business model <https://www.strategyzer.com/library/ways-to-test-your-value-proposition-and-business-model>, relevée le 11/12/2026
 - What Customers Want bibliographic record <https://openlibrary.org/books/OL7299544M/What_Customers_Want>, relevée le 10/10/2026
-- What great value propositions look like <https://www.strategyzer.com/library/great-value-propositions>, relevée le 10/10/2026
+- What great value propositions look like <https://www.strategyzer.com/library/great-value-propositions>, relevée le 11/12/2026
 - What to Do When You Can’t Choose Between Two Business Ideas <https://www.youtube.com/watch?v=UETM5U2-ZzU>, relevée le 07/08/2026
-- Why we created Value Proposition Design <https://www.strategyzer.com/library/value-proposition-design>, relevée le 10/10/2026
+- Why we created Value Proposition Design <https://www.strategyzer.com/library/value-proposition-design>, relevée le 11/12/2026
 - [The Mom Test] If your interviews feel irrelevant, your prep was weak <https://www.youtube.com/watch?v=JWKHXzNrLo8>, relevée le 19/09/2026
 
 ## Réussir sa clôture annuelle (`cloture-annuelle-fr`)
@@ -681,7 +681,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article L1243-13-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639380>, relevée le 18/11/2026
 - Code du travail, article L1243-8 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901219>, relevée le 18/11/2026
 - Code du travail, article L1244-3-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035639421>, relevée le 29/11/2026
-- Code du travail, article L1244-4-1 (cas où le délai de carence n'est pas applicable) <https://code.travail.gouv.fr/code-du-travail/l1244-4-1>, relevée le 10/10/2026
+- Code du travail, article L1244-4-1 (cas où le délai de carence n'est pas applicable) <https://code.travail.gouv.fr/code-du-travail/l1244-4-1>, relevée le 11/12/2026
 - Code du travail, article L1321-6 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901439>, relevée le 29/11/2026
 - Code du travail, article L3123-22 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019984>, relevée le 18/11/2026
 - Code du travail, article L3123-27 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033019953>, relevée le 29/11/2026
@@ -764,7 +764,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service Public F317, arrêt maladie pendant l’essai <https://www.service-public.gouv.fr/particuliers/vosdroits/F317>, relevée le 29/11/2026
 - Service-Public - Procédure et formalités pour embaucher un salarié du secteur privé (F23107) <https://entreprendre.service-public.gouv.fr/vosdroits/F23107>, relevée le 10/10/2026
 - Service-Public - Période d'essai du salarié en CDI ou en CDD (F1643) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1643>, relevée le 29/11/2026
-- Service-Public - Sanctions de l'employeur en cas de travail illégal (F31490) <https://entreprendre.service-public.gouv.fr/vosdroits/F31490>, relevée le 10/10/2026
+- Service-Public - Sanctions de l'employeur en cas de travail illégal (F31490) <https://entreprendre.service-public.gouv.fr/vosdroits/F31490>, relevée le 11/12/2026
 - Éditions Tissot - Actualité du droit du travail <https://www.editions-tissot.fr/actualite/droit-du-travail>, relevée le 10/10/2026
 
 ## Vérifier ma fiche de paie, ligne par ligne (`controle-fiche-de-paie-fr`)
@@ -964,21 +964,21 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Calculer une date limite et connaître les jours fériés (`delais-jours-feries-fr`)
 
-- Code de procedure civile, articles 640, 641 et 642 (computation et report des delais de procedure) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006411002>, relevée le 18/11/2026
+- Code de procedure civile, articles 640, 641 et 642 (computation et report des delais de procedure) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006411002>, relevée le 11/12/2026
 - Code du travail, article L1232-2 (entretien prealable : au moins 5 jours ouvrables) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901000>, relevée le 18/11/2026
 - Code du travail, article L1332-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560074>, relevée le 04/12/2026
 - Code du travail, article L3133-1 (jours feries legaux) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020901>, relevée le 18/11/2026
-- Code du travail, article L3133-3-1 (jours fériés chômés définis par accord) <https://code.travail.gouv.fr/code-du-travail/l3133-3-1>, relevée le 10/10/2026
-- Code du travail, article L3133-4 (1er mai férié et chômé) <https://code.travail.gouv.fr/code-du-travail/l3133-4>, relevée le 10/10/2026
+- Code du travail, article L3133-3-1 (jours fériés chômés définis par accord) <https://code.travail.gouv.fr/code-du-travail/l3133-3-1>, relevée le 11/12/2026
+- Code du travail, article L3133-4 (1er mai férié et chômé) <https://code.travail.gouv.fr/code-du-travail/l3133-4>, relevée le 11/12/2026
 - Code du travail, article R1231-1 (delai de rupture du CDI qui expire un samedi, un dimanche ou un jour ferie) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537730>, relevée le 18/11/2026
 - Code du travail, article R1332-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536885>, relevée le 04/12/2026
 - Code du travail, articles L3134-13 et L3134-1 (Alsace-Moselle : jours fériés chômés, Vendredi saint et 26 decembre ; Moselle, Bas-Rhin, Haut-Rhin) <https://code.travail.gouv.fr/code-du-travail/l3134-13>, relevée le 10/10/2026
 - Etalab, API Jours feries (calendrier.api.gouv.fr), zones d'outre-mer <https://calendrier.api.gouv.fr/jours-feries/>, relevée le 19/11/2026
-- Service-Public, Rupture conventionnelle d'un salarié du secteur privé (F19030) <https://entreprendre.service-public.gouv.fr/vosdroits/F19030>, relevée le 10/10/2026
+- Service-Public, Rupture conventionnelle d'un salarié du secteur privé (F19030) <https://entreprendre.service-public.gouv.fr/vosdroits/F19030>, relevée le 11/12/2026
 
 ## Déposer les comptes annuels au greffe (`depot-comptes-annuels-fr`)
 
-- INPI - Depot des comptes annuels au guichet unique <https://www.inpi.fr/realiser-demarches/formalites-dentreprises/depot-comptes-annuels>, relevée le 10/10/2026
+- INPI - Depot des comptes annuels au guichet unique <https://www.inpi.fr/realiser-demarches/formalites-dentreprises/depot-comptes-annuels>, relevée le 11/12/2026
 - Infogreffe - Tarifs des formalités <https://www.infogreffe.fr/tarifs-formalites>, relevée le 10/10/2026
 - Legifrance - CGI art. 1668 (solde d'IS au plus tard le 15 du quatrième mois suivant la clôture) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033836779>, relevée le 18/11/2026
 - Legifrance - Code de commerce D.123-200 (seuils micro/petite/moyenne) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216681>, relevée le 18/11/2026
@@ -989,40 +989,40 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Legifrance - Code de commerce L.232-25 (confidentialite des comptes) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038611013>, relevée le 18/11/2026
 - Legifrance - Code de commerce L.611-2 (injonction du president du tribunal) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044052535>, relevée le 18/11/2026
 - Legifrance - Code de commerce R.247-3 (contravention defaut de depot) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006265627>, relevée le 18/11/2026
-- Service-Public Entreprendre - Depot des comptes annuels d'une societe <https://entreprendre.service-public.gouv.fr/vosdroits/F31214>, relevée le 03/10/2026
+- Service-Public Entreprendre - Depot des comptes annuels d'une societe <https://entreprendre.service-public.gouv.fr/vosdroits/F31214>, relevée le 11/12/2026
 
 ## Protéger mon nom et mon logo par une marque (`depot-marque-fr`)
 
 - EUIPO, Examen (marque de l'Union européenne) <https://www.euipo.europa.eu/fr/trade-marks/after-applying/examination>, relevée le 11/10/2026
 - EUIPO, Opposition (marque de l'Union européenne) <https://www.euipo.europa.eu/fr/trade-marks/after-applying/opposition>, relevée le 11/10/2026
 - EUIPO, Taxes et paiements (marque de l'Union européenne) <https://www.euipo.europa.eu/fr/trade-marks/before-applying/fees-payments>, relevée le 11/10/2026
-- INPI, Directives Marques, La déclaration de renouvellement (juillet 2026) <https://www.inpi.fr/inpi-block/download-document?id=19984>, relevée le 11/10/2026
+- INPI, Directives Marques, La déclaration de renouvellement (juillet 2026) <https://www.inpi.fr/inpi-block/download-document?id=19984>, relevée le 11/12/2026
 - INPI, Directives Marques, La procédure d'opposition (juillet 2026) <https://www.inpi.fr/inpi-block/download-document?id=19983>, relevée le 11/10/2026
-- INPI, Déposer une demande d'extension d'une marque française à l'international <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposer-une-demande-dextension-dune-marque-francaise-linternational>, relevée le 11/10/2026
+- INPI, Déposer une demande d'extension d'une marque française à l'international <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposer-une-demande-dextension-dune-marque-francaise-linternational>, relevée le 11/12/2026
 - INPI, La marque après son dépôt <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/marque-apres-son-depot>, relevée le 11/10/2026
-- INPI, Le déposant et le coût d'une marque (page publiée le 05/12/2024, modifiée le 16/01/2026) <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposant-et-cout-dune-marque>, relevée le 11/10/2026
-- INPI, Les conditions de validité d'une marque <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/conditions-de-validite-dune-marque>, relevée le 11/10/2026
-- INPI, Les différents types de marque <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/differents-types-de-marque>, relevée le 11/10/2026
-- INPI, Les étapes clés du dépôt de marque <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/etapes-cles-du-depot-de-marque>, relevée le 11/10/2026
-- INPI, Protéger sa marque à l'étranger <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/proteger-sa-marque-letranger>, relevée le 11/10/2026
-- INPI, S'opposer à l'enregistrement d'une marque <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/sopposer-lenregistrement-dune-marque>, relevée le 11/10/2026
-- INPI, Tarifs des prestations applicables au 2 juillet 2026 (recherche de disponibilité, surveillance) <https://www.inpi.fr/inpi-block/download-document?id=20514>, relevée le 11/10/2026
-- INPI, Tarifs des procédures applicables au 2 juillet 2026 (document PDF servi par inpi.fr) <https://www.inpi.fr/inpi-block/download-document?id=20516>, relevée le 11/10/2026
+- INPI, Le déposant et le coût d'une marque (page publiée le 05/12/2024, modifiée le 16/01/2026) <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/deposant-et-cout-dune-marque>, relevée le 11/12/2026
+- INPI, Les conditions de validité d'une marque <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/conditions-de-validite-dune-marque>, relevée le 11/12/2026
+- INPI, Les différents types de marque <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/differents-types-de-marque>, relevée le 11/12/2026
+- INPI, Les étapes clés du dépôt de marque <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/etapes-cles-du-depot-de-marque>, relevée le 11/12/2026
+- INPI, Protéger sa marque à l'étranger <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/proteger-sa-marque-letranger>, relevée le 11/12/2026
+- INPI, S'opposer à l'enregistrement d'une marque <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/sopposer-lenregistrement-dune-marque>, relevée le 11/12/2026
+- INPI, Tarifs des prestations applicables au 2 juillet 2026 (recherche de disponibilité, surveillance) <https://www.inpi.fr/inpi-block/download-document?id=20514>, relevée le 11/12/2026
+- INPI, Tarifs des procédures applicables au 2 juillet 2026 (document PDF servi par inpi.fr) <https://www.inpi.fr/inpi-block/download-document?id=20516>, relevée le 11/12/2026
 - Légifrance, Code de la propriété intellectuelle, article L712-2 (dépôt et date de dépôt) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039381580>, relevée le 18/11/2026
 - Légifrance, Code de la propriété intellectuelle, article L712-9 (version 1992-2019, lue pour la règle du renouvellement) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006279697/2015-05-04>, relevée le 11/10/2026
-- Service-public.fr (Entreprendre), Nom commercial, marque, logo, enseigne, nom de domaine : quelles différences ? <https://entreprendre.service-public.gouv.fr/vosdroits/F35990>, relevée le 11/10/2026
+- Service-public.fr (Entreprendre), Nom commercial, marque, logo, enseigne, nom de domaine : quelles différences ? <https://entreprendre.service-public.gouv.fr/vosdroits/F35990>, relevée le 11/12/2026
 
 ## Faire un devis conforme et qui protège (`devis-conforme-fr`)
 
-- ANIL, « Paiement des travaux supplémentaires hors marché à forfait » (jurisprudence, Cass. 3e civ., 11/01/2011, n° 10-12265) <https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/jurisprudence/jurisprudence-2011/paiement-des-travaux-supplementaires-hors-marche-a-forfait/>, relevée le 11/10/2026
-- CAPEB, « La mention de l'assurance est obligatoire sur les devis et factures » (2017) <https://www.capeb.fr/actualites/la-mention-de-lassurance-est-obligatoire-sur-les-devis-et-facture>, relevée le 11/10/2026
+- ANIL, « Paiement des travaux supplémentaires hors marché à forfait » (jurisprudence, Cass. 3e civ., 11/01/2011, n° 10-12265) <https://www.anil.org/documentation-experte/analyses-juridiques-jurisprudence/jurisprudence/jurisprudence-2011/paiement-des-travaux-supplementaires-hors-marche-a-forfait/>, relevée le 11/12/2026
+- CAPEB, « La mention de l'assurance est obligatoire sur les devis et factures » (2017) <https://www.capeb.fr/actualites/la-mention-de-lassurance-est-obligatoire-sur-les-devis-et-facture>, relevée le 11/12/2026
 - DGCCRF, fiche pratique « Devis » <https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis>, relevée le 11/10/2026
 - DGCCRF, « Délais de réflexion ou de rétractation : comment s'appliquent-ils ? » <https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-delais-de-reflexion-ou-de-retractation>, relevée le 11/10/2026
 - DGCCRF, « FAQ : contrats conclus hors établissement et démarchage à domicile » <https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/faq-contrats-conclus-hors-etablissement-et-demarchage-domicile>, relevée le 11/10/2026
 - DGCCRF, « Petits professionnels : vous avez 14 jours pour vous rétracter en cas de contrat conclu hors établissement » <https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/petits-professionnels-vous-avez-14-jours-pour-vous-retracter-en-cas-de-contrat-conclu-hors-etablissement>, relevée le 11/10/2026
 - DGCCRF, « Travaux à domicile : comparez les documents précontractuels remis » <https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/travaux-domicile-comparez-les-documents-precontractuels-remis>, relevée le 11/10/2026
 - DGCCRF, « Vente hors établissement : soyez vigilant ! » <https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vente-hors-etablissement-soyez-vigilant>, relevée le 11/10/2026
-- INC (Institut national de la consommation), « Prestations de dépannage, de réparation et d'entretien : une meilleure information sur les prix » (arrêté du 24 janvier 2017) <https://www.inc-conso.fr/content/prestations-de-depannage-de-reparation-et-dentretien-une-meilleure-information-sur-les-prix>, relevée le 11/10/2026
+- INC (Institut national de la consommation), « Prestations de dépannage, de réparation et d'entretien : une meilleure information sur les prix » (arrêté du 24 janvier 2017) <https://www.inc-conso.fr/content/prestations-de-depannage-de-reparation-et-dentretien-une-meilleure-information-sur-les-prix>, relevée le 11/12/2026
 - Légifrance, Code civil, article 1103 (LEGIARTI000032040777, version en vigueur depuis le 01/10/2016) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040777>, relevée le 29/11/2026
 - Légifrance, Code civil, article 1114 (LEGIARTI000032040891, version en vigueur depuis le 01/10/2016) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040891>, relevée le 29/11/2026
 - Légifrance, Code civil, article 1115 (LEGIARTI000032040886, version en vigueur depuis le 01/10/2016) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040886>, relevée le 29/11/2026
@@ -1057,14 +1057,14 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, Code général des impôts, article 278-0 bis A (LEGIARTI000053545596, version en vigueur depuis le 21/02/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053545596>, relevée le 29/11/2026
 - Légifrance, Code général des impôts, article 279-0 bis (LEGIARTI000051215062, version en vigueur depuis le 01/03/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051215062>, relevée le 29/11/2026
 - Légifrance, Code général des impôts, article 293 B (LEGIARTI000052488142, version en vigueur depuis le 01/03/2025 (fin programmée au 01/01/2027)) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052488142>, relevée le 29/11/2026
-- Service-Public Entreprendre, actualité « Travaux de rénovation d'un logement : une simple mention suffit » (A18088, publiée le 03/03/2025) <https://entreprendre.service-public.gouv.fr/actualites/A18088>, relevée le 11/10/2026
+- Service-Public Entreprendre, actualité « Travaux de rénovation d'un logement : une simple mention suffit » (A18088, publiée le 03/03/2025) <https://entreprendre.service-public.gouv.fr/actualites/A18088>, relevée le 11/12/2026
 - Service-Public Entreprendre, « Devis obligatoire : activités concernées » (fiche F31144) <https://entreprendre.service-public.gouv.fr/vosdroits/F31144>, relevée le 11/10/2026
-- Service-Public Entreprendre, « Démarchage à domicile : règles à respecter » (F23224) <https://entreprendre.service-public.gouv.fr/vosdroits/F23224>, relevée le 11/10/2026
-- Service-Public Entreprendre, « Maçon : conditions d'accès et d'exercice » (F39037, vérifiée le 21/02/2026), partie assurance décennale <https://entreprendre.service-public.gouv.fr/vosdroits/F39037>, relevée le 11/10/2026
-- Service-Public, « Acompte, avance, arrhes, avoir : quelles différences ? » (F31187) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31187>, relevée le 11/10/2026
-- Service-Public, « Quel contrat conclure avec une entreprise pour des travaux dans le logement ? » (F2533) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2533>, relevée le 11/10/2026
+- Service-Public Entreprendre, « Démarchage à domicile : règles à respecter » (F23224) <https://entreprendre.service-public.gouv.fr/vosdroits/F23224>, relevée le 11/12/2026
+- Service-Public Entreprendre, « Maçon : conditions d'accès et d'exercice » (F39037, vérifiée le 21/02/2026), partie assurance décennale <https://entreprendre.service-public.gouv.fr/vosdroits/F39037>, relevée le 11/12/2026
+- Service-Public, « Acompte, avance, arrhes, avoir : quelles différences ? » (F31187) <https://www.service-public.gouv.fr/particuliers/vosdroits/F31187>, relevée le 11/12/2026
+- Service-Public, « Quel contrat conclure avec une entreprise pour des travaux dans le logement ? » (F2533) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2533>, relevée le 11/12/2026
 - gdroit.fr, « La preuve des actes juridiques : le montant des actes soumis à l'exigence d'écrit » (art. 1359 C. civ.) <https://gdroit.fr/droit-des-obligations/preuve-des-actes-juridiques-le-montant-des-actes-soumis-a-lexigence-decrit/>, relevée le 29/11/2026
-- impots.gouv.fr, « Quel taux de TVA appliquer pour les travaux réalisés dans les logements ? » (mise à jour du 05/03/2026) <https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements>, relevée le 11/10/2026
+- impots.gouv.fr, « Quel taux de TVA appliquer pour les travaux réalisés dans les logements ? » (mise à jour du 05/03/2026) <https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements>, relevée le 11/12/2026
 - Économie.gouv.fr, « Devis obligatoire : comment ça marche ? » <https://www.economie.gouv.fr/entreprises/gerer-sa-comptabilite-et-ses-demarches/devis-obligatoire-comment-ca-marche>, relevée le 11/10/2026
 - Économie.gouv.fr, « TVA à taux réduit : pour quels travaux ? » <https://www.economie.gouv.fr/particuliers/impots-et-fiscalite/gerer-mes-autres-impots-et-taxes/tva-taux-reduit-pour-quels-travaux>, relevée le 11/10/2026
 
@@ -1072,12 +1072,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - CGI, article 289 bis (réception des factures électroniques) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546660>, relevée le 03/10/2026
 - Décret n° 2008-1354, article 3 (catégories d'entreprises) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019970722>, relevée le 18/11/2026
-- Entreprendre Service-Public, Facturation électronique : les sanctions évoluent (20/02/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18802>, relevée le 29/09/2026
+- Entreprendre Service-Public, Facturation électronique : les sanctions évoluent (20/02/2026) <https://entreprendre.service-public.gouv.fr/actualites/A18802>, relevée le 11/12/2026
 - Loi n° 2023-1322 du 29 décembre 2023 (loi de finances pour 2024), article 91 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048727345>, relevée le 29/11/2026
 - impots.gouv, Foire aux questions « J'approfondis la facturation électronique » (version du 01/09/2026), question 1.1 <https://www.impots.gouv.fr/foire-aux-questions-japprofondis-la-facturation-electronique>, relevée le 10/10/2026
 - impots.gouv, Je consulte la liste des plateformes agréées <https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees>, relevée le 10/10/2026
 - impots.gouv, Je découvre la facturation électronique <https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique>, relevée le 10/10/2026
-- impots.gouv, La facturation électronique, qu'est-ce que ça change pour moi ? <https://www.impots.gouv.fr/facturation-electronique-qu-est-ce-que-ca-change-pour-moi>, relevée le 10/10/2026
+- impots.gouv, La facturation électronique, qu'est-ce que ça change pour moi ? <https://www.impots.gouv.fr/facturation-electronique-qu-est-ce-que-ca-change-pour-moi>, relevée le 11/12/2026
 
 ## Mon entreprise est en difficulté : que faire et dans quel ordre (`difficultes-entreprise-fr`)
 
@@ -1121,14 +1121,14 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - CNIL, Reconstitution d'adresses électroniques professionnelles : dans quel cadre est-ce autorisé ? <https://www.cnil.fr/fr/reconstitution-adresses-professionnelles-quel-cadre>, relevée le 19/11/2026
 - CNIL, délibération SAN-2022-021 du 24 novembre 2022 <https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046650733>, relevée le 19/09/2026
 - CNIL, délibération SAN-2024-020 du 5 décembre 2024 concernant KASPR <https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000050791828>, relevée le 19/09/2026
-- CNIL, informer les personnes <https://www.cnil.fr/fr/informer-les-personnes>, relevée le 19/09/2026
-- CNIL, prospection commerciale par courrier postal <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-postal>, relevée le 19/09/2026
-- CNIL, prospection commerciale par courrier électronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 19/09/2026
-- CNIL, prospection commerciale par téléphone hors automate d'appel <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 19/09/2026
-- CNIL, questions-réponses sur les référentiels de gestion commerciale <https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des>, relevée le 19/09/2026
-- CNIL, recommandations aux réutilisateurs de données publiées sur internet, document du 12 juin 2024 <https://www.cnil.fr/sites/default/files/2024-06/recommandations_reutilisateurs_donnees_publiees_sur_internet.pdf#page=47>, relevée le 19/09/2026
-- CNIL, utiliser une liste repoussoir pour respecter l'opposition <https://www.cnil.fr/fr/comment-utiliser-une-liste-repoussoir-pour-respecter-lopposition-la-prospection>, relevée le 19/09/2026
-- CNIL, vente de fichiers clients <https://www.cnil.fr/fr/vente-de-fichiers-clients-la-cnil-rappelle-les-regles>, relevée le 19/09/2026
+- CNIL, informer les personnes <https://www.cnil.fr/fr/informer-les-personnes>, relevée le 11/12/2026
+- CNIL, prospection commerciale par courrier postal <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-postal>, relevée le 11/12/2026
+- CNIL, prospection commerciale par courrier électronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 11/12/2026
+- CNIL, prospection commerciale par téléphone hors automate d'appel <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 11/12/2026
+- CNIL, questions-réponses sur les référentiels de gestion commerciale <https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des>, relevée le 11/12/2026
+- CNIL, recommandations aux réutilisateurs de données publiées sur internet, document du 12 juin 2024 <https://www.cnil.fr/sites/default/files/2024-06/recommandations_reutilisateurs_donnees_publiees_sur_internet.pdf#page=47>, relevée le 11/12/2026
+- CNIL, utiliser une liste repoussoir pour respecter l'opposition <https://www.cnil.fr/fr/comment-utiliser-une-liste-repoussoir-pour-respecter-lopposition-la-prospection>, relevée le 11/12/2026
+- CNIL, vente de fichiers clients <https://www.cnil.fr/fr/vente-de-fichiers-clients-la-cnil-rappelle-les-regles>, relevée le 11/12/2026
 - Code de la consommation, art. D223-9, version en vigueur depuis le 11/08/2026 (décret n° 2026-662 du 23/07/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054491498>, relevée le 03/12/2026
 - Code de la consommation, art. L221-16, version en vigueur depuis le 11/08/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830288>, relevée le 03/12/2026
 - Code de la consommation, art. L242-16 (manquements aux articles L223-1 à L223-5 : amende administrative jusqu'à 75 000 € pour une personne physique, 375 000 € pour une personne morale ; version en vigueur depuis le 26/07/2020) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155954>, relevée le 03/12/2026
@@ -1138,7 +1138,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code des postes et des communications électroniques, article L34-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155961>, relevée le 18/11/2026
 - Conseil constitutionnel, décision n° 2026-1210 QPC du 25 juin 2026 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054311753>, relevée le 18/11/2026
 - Décret n° 2026-662 du 23 juillet 2026, articles 1 à 4 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054483939>, relevée le 18/11/2026
-- Loi n° 2025-594 du 30 juin 2025, article 13 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051824277>, relevée le 03/10/2026
+- Loi n° 2025-594 du 30 juin 2025, article 13 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051824277>, relevée le 11/12/2026
 - Règlement (UE) 2016/679, considérants 38 et 47 et articles 5, 6, 9, 13, 14, 21 et 44 <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32016R0679>, relevée le 19/09/2026
 
 ## Remplir les formulaires de candidature d'un marché public (`dume-dc1-dc2-fr`)
@@ -1170,7 +1170,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Legifrance - Code de la commande publique R2193-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729621>, relevée le 19/11/2026
 - Legifrance - Decret n° 2025-1383 du 29 decembre 2025, article 4 (entree en vigueur) <https://www.legifrance.gouv.fr/eli/decret/2025/12/29/ECOM2523892D/jo/texte>, relevée le 19/11/2026
 - Legifrance - L2141-1 a L2141-11 motifs d'exclusion <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000037701019/LEGISCTA000037703577/>, relevée le 18/07/2026
-- Remporte.fr - Guide de réponse à un appel d'offres <https://remporte.fr/blog/comment-repondre-appel-offre-guide-exemple/>, relevée le 10/10/2026
+- Remporte.fr - Guide de réponse à un appel d'offres <https://remporte.fr/blog/comment-repondre-appel-offre-guide-exemple/>, relevée le 11/12/2026
 - Service-Public Entreprendre F32106 - Remettre la réponse à un marché public et échanger avec l'acheteur public <https://entreprendre.service-public.gouv.fr/vosdroits/F32106>, relevée le 30/11/2026
 - Service-Public Entreprendre F32137 - Répondre en groupement ou en sous-traitance <https://entreprendre.service-public.gouv.fr/vosdroits/F32137>, relevée le 19/11/2026
 - Service-Public Entreprendre F32137 - avance et paiement direct du sous-traitant <https://entreprendre.service-public.gouv.fr/vosdroits/F32137>, relevée le 19/11/2026
@@ -1180,6 +1180,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Cappelli et Tavis (2016), The Performance Management Revolution, Harvard Business Review <https://hbr.org/2016/10/the-performance-management-revolution>, relevée le 29/11/2026
 - Kluger et DeNisi (1996), The Effects of Feedback Interventions on Performance, Psychological Bulletin 119(2) <https://doi.org/10.1037/0033-2909.119.2.254>, relevée le 18/11/2026
+- Sorcher (2016), Getting Rid of Performance Ratings, Industrial and Organizational Psychology <https://doi.org/10.1017/iop.2016.27>, relevée le 11/12/2026
 
 ## Interroger ses clients avant de construire (`entretiens-clients-decouverte`)
 
@@ -1223,25 +1224,25 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Préparer mon entreprise à la facture électronique (`facturation-electronique-2026`)
 
-- AIFE - Facturation électronique interentreprises <https://aife.economie.gouv.fr/nos-applications/facturation-electronique-b2b/>, relevée le 10/10/2026
-- Entreprendre.Service-Public.fr - Sanctions de la facturation électronique <https://entreprendre.service-public.gouv.fr/actualites/A18802>, relevée le 10/10/2026
-- Ordre des experts-comptables - Comprendre la facturation électronique <https://www.experts-comptables.fr/comprendre-la-facturation-electronique>, relevée le 10/10/2026
-- impots.gouv - Calendrier de la réforme de la facturation électronique <https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation>, relevée le 04/10/2026
-- impots.gouv - Conséquences de la facturation électronique <https://www.impots.gouv.fr/facturation-electronique-qu-est-ce-que-ca-change-pour-moi>, relevée le 10/10/2026
-- impots.gouv - Foire aux questions facturation électronique <https://www.impots.gouv.fr/foire-aux-questions-je-decouvre-la-facturation-electronique>, relevée le 28/08/2026
-- impots.gouv - Je découvre la facturation électronique <https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique>, relevée le 10/10/2026
-- impots.gouv - Liste des plateformes agréées <https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees>, relevée le 10/10/2026
-- impots.gouv - Plateformes agréées et solutions compatibles <https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees>, relevée le 10/10/2026
-- impots.gouv - Spécifications externes et normes <https://www.impots.gouv.fr/specifications-externes-b2b>, relevée le 10/10/2026
+- AIFE - Facturation électronique interentreprises <https://aife.economie.gouv.fr/nos-applications/facturation-electronique-b2b/>, relevée le 11/12/2026
+- Entreprendre.Service-Public.fr - Sanctions de la facturation électronique <https://entreprendre.service-public.gouv.fr/actualites/A18802>, relevée le 11/12/2026
+- Ordre des experts-comptables - Comprendre la facturation électronique <https://www.experts-comptables.fr/comprendre-la-facturation-electronique>, relevée le 11/12/2026
+- impots.gouv - Calendrier de la réforme de la facturation électronique <https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation>, relevée le 11/12/2026
+- impots.gouv - Conséquences de la facturation électronique <https://www.impots.gouv.fr/facturation-electronique-qu-est-ce-que-ca-change-pour-moi>, relevée le 11/12/2026
+- impots.gouv - Foire aux questions facturation électronique <https://www.impots.gouv.fr/foire-aux-questions-je-decouvre-la-facturation-electronique>, relevée le 11/12/2026
+- impots.gouv - Je découvre la facturation électronique <https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique>, relevée le 11/12/2026
+- impots.gouv - Liste des plateformes agréées <https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees>, relevée le 11/12/2026
+- impots.gouv - Plateformes agréées et solutions compatibles <https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees>, relevée le 11/12/2026
+- impots.gouv - Spécifications externes et normes <https://www.impots.gouv.fr/specifications-externes-b2b>, relevée le 11/12/2026
 
 ## Vérifier qu'une facture est en règle (`facture-conforme-fr`)
 
-- BOFiP - Mentions obligatoires générales <https://bofip.impots.gouv.fr/bofip/140-PGP.html/identifiant%3DBOI-TVA-DECLA-30-20-20-10-20131018>, relevée le 10/10/2026
-- BOI-TVA-DECLA-30-20-20-20 - TVA - Régimes d'imposition et obligations déclaratives et comptables - Obligations d'ordre comptable et relatives à la facturation - Règles relatives à l'établissement des factures - Mentions à porter sur les factures - Mesures de simplification <https://bofip.impots.gouv.fr/bofip/142-PGP.html/identifiant%3DBOI-TVA-DECLA-30-20-20-20-20220119>, relevée le 10/10/2026
+- BOFiP - Mentions obligatoires générales <https://bofip.impots.gouv.fr/bofip/140-PGP.html/identifiant%3DBOI-TVA-DECLA-30-20-20-10-20131018>, relevée le 11/12/2026
+- BOI-TVA-DECLA-30-20-20-20 - TVA - Régimes d'imposition et obligations déclaratives et comptables - Obligations d'ordre comptable et relatives à la facturation - Règles relatives à l'établissement des factures - Mentions à porter sur les factures - Mesures de simplification <https://bofip.impots.gouv.fr/bofip/142-PGP.html/identifiant%3DBOI-TVA-DECLA-30-20-20-20-20220119>, relevée le 11/12/2026
 - Conseil national de l'ordre des experts-comptables <https://www.experts-comptables.fr/>, relevée le 18/07/2026
-- Entreprendre Service-Public - « Documents commerciaux d'une société » (F37371), vérifié le 08/12/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F37371>, relevée le 10/10/2026
-- Entreprendre Service-Public - « Délais de paiement entre professionnels et pénalités de retard » (F23211), vérifié le 07/08/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23211>, relevée le 10/10/2026
-- Entreprendre Service-Public - « Mentions obligatoires sur une facture » (F31808), vérifié le 11/08/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F31808>, relevée le 10/10/2026
+- Entreprendre Service-Public - « Documents commerciaux d'une société » (F37371), vérifié le 08/12/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F37371>, relevée le 11/12/2026
+- Entreprendre Service-Public - « Délais de paiement entre professionnels et pénalités de retard » (F23211), vérifié le 07/08/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23211>, relevée le 11/12/2026
+- Entreprendre Service-Public - « Mentions obligatoires sur une facture » (F31808), vérifié le 11/08/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F31808>, relevée le 11/12/2026
 - Legifrance - CGI annexe II art. 242 nonies A <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050811276>, relevée le 18/11/2026
 - Légifrance - Code de commerce article L123-22 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219327>, relevée le 18/11/2026
 - Légifrance - Code de commerce article L441-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414397>, relevée le 18/11/2026
@@ -1252,20 +1253,20 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Garder ses clients plus longtemps (`fideliser-reduire-attrition`)
 
 - Antoine Buteau, Lessons from Patrick Campbell (résumé tiers de propos de Patrick Campbell, fondateur de ProfitWell) <https://www.antoinebuteau.com/lessons-from-patrick-campbell/>, relevée le 11/10/2026
-- Article en ligne de Harvard Business Review, The Value of Keeping the Right Customers (auteur d'après une recherche : Amy Gallo ; année 2014 d'après l'adresse de la page) <https://hbr.org/2014/10/the-value-of-keeping-the-right-customers>, relevée le 11/10/2026
-- Baremetrics, Involuntary Churn: How to Reduce Payment-Failure Churn <https://baremetrics.com/blog/involuntary-churn>, relevée le 11/10/2026
+- Article en ligne de Harvard Business Review, The Value of Keeping the Right Customers (auteur d'après une recherche : Amy Gallo ; année 2014 d'après l'adresse de la page) <https://hbr.org/2014/10/the-value-of-keeping-the-right-customers>, relevée le 11/12/2026
+- Baremetrics, Involuntary Churn: How to Reduce Payment-Failure Churn <https://baremetrics.com/blog/involuntary-churn>, relevée le 11/12/2026
 - Byron Sharp, The Hole in the Leaky Bucket Theory (Ehrenberg-Bass Institute, d'abord paru sur le blog Elevate de l'American Marketing Association) <https://marketingscience.info/news-and-insights/the-hole-in-the-leaky-bucket-theory>, relevée le 29/11/2026
-- Chargebee, 23 Ways to Reduce Involuntary Churn (mise à jour juillet 2024) <https://blog.chargebee.com/blog/reduce-involuntary-churn-23-ways/>, relevée le 11/10/2026
-- Frederick Reichheld (Bain & Company), Prescription for cutting costs <https://media.bain.com/Images/BB_Prescription_cutting_costs.pdf>, relevée le 11/10/2026
+- Chargebee, 23 Ways to Reduce Involuntary Churn (mise à jour juillet 2024) <https://blog.chargebee.com/blog/reduce-involuntary-churn-23-ways/>, relevée le 11/12/2026
+- Frederick Reichheld (Bain & Company), Prescription for cutting costs <https://media.bain.com/Images/BB_Prescription_cutting_costs.pdf>, relevée le 11/12/2026
 - Frederick Reichheld et W. Earl Sasser Jr, Zero Defections: Quality Comes to Services, Harvard Business Review, septembre-octobre 1990 <https://hbr.org/1990/09/zero-defections-quality-comes-to-services>, relevée le 29/11/2026
 - Frederick Reichheld, The One Number You Need to Grow, Harvard Business Review, décembre 2003 <https://hbr.org/2003/12/the-one-number-you-need-to-grow>, relevée le 29/11/2026
 - Institut Ehrenberg-Bass, Customer acquisition is the only viable growth strategy in B2B, says Ehrenberg-Bass's Romaniuk (étude de Jenni Romaniuk, John Dawes et Sahar Faghidno pour le B2B Institute de LinkedIn, repris de Marketing Week) <https://marketingscience.info/news-and-insights/customer-acquisition-is-the-only-viable-growth-strategy-in-b2b-says-ehrenberg-basss-romaniuk>, relevée le 29/11/2026
-- Ipsos, Shattering the Myths of Customer Loyalty <https://www.ipsos.com/en-us/shattering-myths-customer-loyalty>, relevée le 11/10/2026
+- Ipsos, Shattering the Myths of Customer Loyalty <https://www.ipsos.com/en-us/shattering-myths-customer-loyalty>, relevée le 11/12/2026
 - Jenni Romaniuk (institut Ehrenberg-Bass), propos repris de Marketing Week : Are brands sacrificing customer loyalty in pursuit of over-acquisition? <https://marketingscience.info/news-and-insights/are-brands-sacrificing-customer-loyalty-in-pursuit-of-over-acquisition>, relevée le 29/11/2026
 - Keiningham, Cooil, Andreassen, Aksoy, A Longitudinal Examination of Net Promoter and Firm Revenue Growth, Journal of Marketing, 2007 (résumé Ipsos) <https://www.ipsos.com/en-us/node/125981>, relevée le 29/11/2026
-- Lincoln Murphy, The Only Two Reasons Customers Churn (Sixteen Ventures) <https://sixteenventures.com/churn-reasons/>, relevée le 11/10/2026
-- Lincoln Murphy, Understanding Your Customer's Desired Outcome (Sixteen Ventures) <https://sixteenventures.com/customer-success-desired-outcome-understanding>, relevée le 11/10/2026
-- LinkedIn B2B Institute, The Loyalty Lie <https://business.linkedin.com/advertise/resources/b2b-institute/b2b-research/trends/the-loyalty-lie>, relevée le 11/10/2026
+- Lincoln Murphy, The Only Two Reasons Customers Churn (Sixteen Ventures) <https://sixteenventures.com/churn-reasons/>, relevée le 11/12/2026
+- Lincoln Murphy, Understanding Your Customer's Desired Outcome (Sixteen Ventures) <https://sixteenventures.com/customer-success-desired-outcome-understanding>, relevée le 11/12/2026
+- LinkedIn B2B Institute, The Loyalty Lie <https://business.linkedin.com/advertise/resources/b2b-institute/b2b-research/trends/the-loyalty-lie>, relevée le 11/12/2026
 - Nick Mehta, Dan Steinman, Lincoln Murphy, Customer Success: How Innovative Companies Are Reducing Churn and Growing Recurring Revenue, Wiley, 2016 <https://www.wiley-vch.de/en/areas-interest/finance-economics-law/customer-success-978-1-119-16796-9>, relevée le 11/10/2026
 - Wikipédia (anglais), Loyalty business model <https://en.wikipedia.org/wiki/Loyalty_business_model>, relevée le 29/11/2026
 
@@ -1278,21 +1279,21 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code de commerce, L223-30 (reproduction du texte, baumann-avocats.com) et page de synthèse swim.legal <https://www.baumann-avocats.com/CCOM/article-l223-30-du-code-de-commerce.php>, relevée le 11/10/2026
 - Code de commerce, L225-144 (libération des actions de numéraire), L227-5 et L227-9 (SAS), reproductions du texte <https://www.baumann-avocats.com/CCOM/article-l225-144-du-code-de-commerce.php>, relevée le 11/10/2026
 - Code de commerce, L653-8 (interdiction de diriger, gérer, administrer ou contrôler), reproduction du texte <https://www.baumann-avocats.com/CCOM/article-l653-8-du-code-de-commerce.php>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, actualité A17884 : décision collective de SAS à la majorité des voix <https://entreprendre.service-public.gouv.fr/actualites/A17884?lang=en>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, « Augmenter le capital » (fiche F36607) <https://entreprendre.service-public.gouv.fr/vosdroits/F36607?lang=en>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, « Changer de dirigeant » (fiche F36173) <https://entreprendre.service-public.gouv.fr/vosdroits/F36173?lang=en>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, « Changer l'objet social » (fiche F36182, texte en français) <https://entreprendre.service-public.gouv.fr/vosdroits/F36182?lang=en>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, « Décisions dans une SAS » (fiche F36625) <https://entreprendre.service-public.gouv.fr/vosdroits/F36625?lang=en>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, « Décisions dans une SASU » (fiche F39283) <https://entreprendre.service-public.gouv.fr/vosdroits/F39283?lang=en>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, « Entreprise individuelle : modifier » (fiche F36250) <https://entreprendre.service-public.gouv.fr/vosdroits/F36250?lang=en>, relevée le 11/10/2026
+- Entreprendre.Service-Public.gouv.fr, actualité A17884 : décision collective de SAS à la majorité des voix <https://entreprendre.service-public.gouv.fr/actualites/A17884?lang=en>, relevée le 11/12/2026
+- Entreprendre.Service-Public.gouv.fr, « Augmenter le capital » (fiche F36607) <https://entreprendre.service-public.gouv.fr/vosdroits/F36607?lang=en>, relevée le 11/12/2026
+- Entreprendre.Service-Public.gouv.fr, « Changer de dirigeant » (fiche F36173) <https://entreprendre.service-public.gouv.fr/vosdroits/F36173?lang=en>, relevée le 11/12/2026
+- Entreprendre.Service-Public.gouv.fr, « Changer l'objet social » (fiche F36182, texte en français) <https://entreprendre.service-public.gouv.fr/vosdroits/F36182?lang=en>, relevée le 11/12/2026
+- Entreprendre.Service-Public.gouv.fr, « Décisions dans une SAS » (fiche F36625) <https://entreprendre.service-public.gouv.fr/vosdroits/F36625?lang=en>, relevée le 11/12/2026
+- Entreprendre.Service-Public.gouv.fr, « Décisions dans une SASU » (fiche F39283) <https://entreprendre.service-public.gouv.fr/vosdroits/F39283?lang=en>, relevée le 11/12/2026
+- Entreprendre.Service-Public.gouv.fr, « Entreprise individuelle : modifier » (fiche F36250) <https://entreprendre.service-public.gouv.fr/vosdroits/F36250?lang=en>, relevée le 11/12/2026
 - Entreprendre.Service-Public.gouv.fr, « Modifier les statuts de la société » (fiche F32234) <https://entreprendre.service-public.gouv.fr/vosdroits/F32234?lang=en>, relevée le 11/10/2026
 - Entreprendre.Service-Public.gouv.fr, « Publier une annonce légale » (fiche F31972) <https://entreprendre.service-public.gouv.fr/vosdroits/F31972?lang=en>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, « Réduire le capital » (fiche F36653, texte en français) <https://entreprendre.service-public.gouv.fr/vosdroits/F36653?lang=en>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, « Transférer le siège d'une SARL » (fiche F36267) <https://entreprendre.service-public.gouv.fr/vosdroits/F36267/1_1?lang=en&idFicheParent=F31479>, relevée le 11/10/2026
-- Entreprendre.Service-Public.gouv.fr, « Transférer le siège » (fiche F31479) <https://entreprendre.service-public.gouv.fr/vosdroits/F31479?lang=en>, relevée le 11/10/2026
-- INPI, « Modifier sa société » (inpi.fr) <https://www.inpi.fr/realiser-demarches/formalites-dentreprises/modifier-sa-societe>, relevée le 11/10/2026
+- Entreprendre.Service-Public.gouv.fr, « Réduire le capital » (fiche F36653, texte en français) <https://entreprendre.service-public.gouv.fr/vosdroits/F36653?lang=en>, relevée le 11/12/2026
+- Entreprendre.Service-Public.gouv.fr, « Transférer le siège d'une SARL » (fiche F36267) <https://entreprendre.service-public.gouv.fr/vosdroits/F36267/1_1?lang=en&idFicheParent=F31479>, relevée le 11/12/2026
+- Entreprendre.Service-Public.gouv.fr, « Transférer le siège » (fiche F31479) <https://entreprendre.service-public.gouv.fr/vosdroits/F31479?lang=en>, relevée le 11/12/2026
+- INPI, « Modifier sa société » (inpi.fr) <https://www.inpi.fr/realiser-demarches/formalites-dentreprises/modifier-sa-societe>, relevée le 11/12/2026
 - Infogreffe, tarifs des formalités des greffes des tribunaux de commerce (TTC) <https://www.infogreffe.fr/tarifs-formalites>, relevée le 29/11/2026
-- Justice.fr, « Changer le siège social d'une société » <https://www.justice.fr/fiche/changer-siege-social-societe>, relevée le 11/10/2026
+- Justice.fr, « Changer le siège social d'une société » <https://www.justice.fr/fiche/changer-siege-social-societe>, relevée le 11/12/2026
 - L-Expert-Comptable.com, « Quelles condamnations empêchent de créer ou gérer une entreprise » <https://l-expert-comptable.com/a/532743-quelles-condamnations-empechent-de-creer-ou-gerer-une-entreprise.html>, relevée le 29/11/2026
 - Légifrance, Code de commerce, article L123-9 (LEGIARTI000006219295, version en vigueur depuis le 21/09/2000) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219295>, relevée le 29/11/2026
 - Légifrance, Code de commerce, article L223-18 (LEGIARTI000031013015, version en vigueur depuis le 08/08/2015) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031013015>, relevée le 29/11/2026
@@ -1333,7 +1334,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - BOFiP BOI-IS-GPE-10-40 (option pour le régime de groupe : cinq exercices, reconduction tacite, notification) <https://bofip.impots.gouv.fr/bofip/4988-PGP.html/identifiant=BOI-IS-GPE-10-40-20170607>, relevée le 18/11/2026
 - BOFiP BOI-IS-LIQ-20-10 et BOI-IS-LIQ-20-20 (taux réduit des petites et moyennes entreprises) et actualité impots.gouv.fr sur la décision du Conseil d'État du 13/03/2025 (chiffre d'affaires du groupe) <https://www.impots.gouv.fr/actualite/taux-reduit-dimpot-sur-les-societes-le-critere-du-chiffre-daffaires-revu-pour-les>, relevée le 18/11/2026
 - BOFiP BOI-RPPM-PVBMI-30-10-60-20 (version en vigueur depuis le 27/08/2026) et BOI-RPPM-PVBMI-30-10-60-40 (obligations déclaratives : imprimé 2074-I, attestations) <https://bofip.impots.gouv.fr/bofip/12039-PGP.html/identifiant=BOI-RPPM-PVBMI-30-10-60-20-20260827>, relevée le 18/11/2026
-- BOFiP-Impôts, actualité du 10/08/2026 : aménagements de l'article 150-0 B ter par l'article 11 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 (application aux cessions réalisées à compter du 21 février 2026) <https://bofip.impots.gouv.fr/bofip/15099-PGP.html/ACTU-2026-00099>, relevée le 04/10/2026
+- BOFiP-Impôts, actualité du 10/08/2026 : aménagements de l'article 150-0 B ter par l'article 11 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 (application aux cessions réalisées à compter du 21 février 2026) <https://bofip.impots.gouv.fr/bofip/15099-PGP.html/ACTU-2026-00099>, relevée le 11/12/2026
 - Code civil, art. 1124 (promesse unilatérale) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040818>, relevée le 29/11/2026
 - Code civil, art. 1583 (vente parfaite dès l'accord sur la chose et le prix) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006441308>, relevée le 29/11/2026
 - Code civil, art. 1589 (la promesse de vente vaut vente) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006441324>, relevée le 29/11/2026
@@ -1353,11 +1354,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Avoir des idées créatives pour une campagne (`idees-creatives-campagne-fr`)
 
 - Alex Osborn, Your Creative Power: How to Use Imagination, Charles Scribner's Sons, New York, 1948 <https://archive.org/details/in.ernet.dli.2015.60231>, relevée le 29/11/2026
-- Bob Eberle, Developing Imagination Through SCAMPER, Journal of Creative Behavior 6 (3), 199-203, septembre 1972 <https://en.wikipedia.org/wiki/SCAMPER>, relevée le 03/10/2026
+- Bob Eberle, Developing Imagination Through SCAMPER, Journal of Creative Behavior 6 (3), 199-203, septembre 1972 <https://en.wikipedia.org/wiki/SCAMPER>, relevée le 11/12/2026
 - Code de la consommation, article L121-2, 1° (Légifrance, version du 28/05/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563114>, relevée le 18/11/2026
 - Code de la consommation, article L121-4, 13° (Légifrance, version du 28/05/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563107>, relevée le 18/11/2026
 - Code de la consommation, article L132-2 (Légifrance, version du 12/05/2024) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532070>, relevée le 18/11/2026
-- Institut Ehrenberg-Bass, page des livres : How Brands Grow (Byron Sharp, Oxford University Press, 2010), Building Distinctive Brand Assets (Jenni Romaniuk, mars 2018) ; page du 07/12/2025 <https://marketingscience.info/learn-with-us/books>, relevée le 03/10/2026
+- Institut Ehrenberg-Bass, page des livres : How Brands Grow (Byron Sharp, Oxford University Press, 2010), Building Distinctive Brand Assets (Jenni Romaniuk, mars 2018) ; page du 07/12/2025 <https://marketingscience.info/learn-with-us/books>, relevée le 11/12/2026
 - James Webb Young, A Technique for Producing Ideas (première édition dans les années 1940 ; édition McGraw-Hill 2003, avant-propos de William Bernbach et Keith Reinhard) <https://archive.org/details/techniqueforprod0000youn>, relevée le 03/10/2026
 - Jenni Romaniuk, Comparison is the thief of brand growth, institut Ehrenberg-Bass (marketingscience.info), 09/09/2026, aussi publié dans Marketing Week <https://marketingscience.info/news-and-insights/comparison-is-the-thief-of-brand-growth>, relevée le 29/11/2026
 - Rory Sutherland, Life lessons from an ad man, TED, filmé le 23/07/2009, publié le 14/10/2009 <https://www.ted.com/talks/rory_sutherland_life_lessons_from_an_ad_man>, relevée le 03/10/2026
@@ -1375,6 +1376,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - EUR-Lex, règlement (UE) 2026/1744 du 08/07/2026 modifiant le règlement (UE) 2024/1689 (omnibus numérique sur l'IA), JO L du 24/07/2026 <https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202601744>, relevée le 29/11/2026
 - INPI, Dessins et modèles : nouveauté et caractère propre (modifiée le 20/05/2025) <https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/conditions-de-protection>, relevée le 02/12/2026
 - INPI, Qu'est-ce que le droit d'auteur ? (publiée le 09/12/2024, modifiée le 09/04/2025) <https://www.inpi.fr/ressources/propriete-intellectuelle/droit-dauteur>, relevée le 29/11/2026
+- Légifrance, Code civil, article 9 (version du 19/07/1970) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006419288>, relevée le 11/12/2026
 - Légifrance, Code de la propriété intellectuelle, article L121-1 (en vigueur depuis le 03/07/1992) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278891>, relevée le 02/12/2026
 - Légifrance, Code de la propriété intellectuelle, article L122-5 (version affichée au 29/11/2026, « en vigueur depuis le 01/01/2023 », loi n° 2021-1104) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048603495>, relevée le 29/11/2026
 - Légifrance, Code de la propriété intellectuelle, article L123-1 (version en vigueur depuis le 01/07/1995, loi n° 97-283 du 27/03/1997 ; page à la date du 01/01/2007) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278937>, relevée le 29/11/2026
@@ -1470,24 +1472,24 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Remplir et relire la déclaration de résultats 2033 (`liasse-2033-fr`)
 
-- BIC - Obligations fiscales et comptables dans le cadre du régime du réel normal d'imposition - Forme et contenu de la déclaration spéciale de résultats <https://bofip.impots.gouv.fr/bofip/3385-PGP.html/identifiant=BOI-BIC-DECLA-30-10-10-20-20170217>, relevée le 03/10/2026
-- BOFiP - BIC - Frais et charges - Pénalités et amendes <https://bofip.impots.gouv.fr/bofip/1683-PGP.html/identifiant=BOI-BIC-CHG-60-20-20-20120912>, relevée le 10/10/2026
-- BOFiP - BIC - Provisions - Caractère précis de la perte ou de la charge <https://bofip.impots.gouv.fr/bofip/6409-PGP.html/identifiant=BOI-BIC-PROV-20-10-20-20131217>, relevée le 10/10/2026
-- BOFiP - BIC - Provisions - Conditions de constitution - Conditions de fond <https://bofip.impots.gouv.fr/bofip/6407-PGP.html/identifiant=BOI-BIC-PROV-20-10-20120912>, relevée le 10/10/2026
-- BOFiP - Non-déductibilité des sanctions pécuniaires <https://bofip.impots.gouv.fr/bofip/13358-PGP.html/identifiant=BOI-RES-BIC-000021-20241127>, relevée le 10/10/2026
-- L-Expert-Comptable.com - Liasse fiscale en 2026, Guillaume Delemarle, expert-comptable <https://www.l-expert-comptable.com/a/37946-qu-est-ce-qu-une-liasse-fiscale.html>, relevée le 10/10/2026
-- Légifrance - CIBS, article A162-7, issu de l'arrêté du 27 janvier 2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053410100>, relevée le 03/10/2026
+- BIC - Obligations fiscales et comptables dans le cadre du régime du réel normal d'imposition - Forme et contenu de la déclaration spéciale de résultats <https://bofip.impots.gouv.fr/bofip/3385-PGP.html/identifiant=BOI-BIC-DECLA-30-10-10-20-20170217>, relevée le 11/12/2026
+- BOFiP - BIC - Frais et charges - Pénalités et amendes <https://bofip.impots.gouv.fr/bofip/1683-PGP.html/identifiant=BOI-BIC-CHG-60-20-20-20120912>, relevée le 11/12/2026
+- BOFiP - BIC - Provisions - Caractère précis de la perte ou de la charge <https://bofip.impots.gouv.fr/bofip/6409-PGP.html/identifiant=BOI-BIC-PROV-20-10-20-20131217>, relevée le 11/12/2026
+- BOFiP - BIC - Provisions - Conditions de constitution - Conditions de fond <https://bofip.impots.gouv.fr/bofip/6407-PGP.html/identifiant=BOI-BIC-PROV-20-10-20120912>, relevée le 11/12/2026
+- BOFiP - Non-déductibilité des sanctions pécuniaires <https://bofip.impots.gouv.fr/bofip/13358-PGP.html/identifiant=BOI-RES-BIC-000021-20241127>, relevée le 11/12/2026
+- L-Expert-Comptable.com - Liasse fiscale en 2026, Guillaume Delemarle, expert-comptable <https://www.l-expert-comptable.com/a/37946-qu-est-ce-qu-une-liasse-fiscale.html>, relevée le 11/12/2026
+- Légifrance - CIBS, article A162-7, issu de l'arrêté du 27 janvier 2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053410100>, relevée le 11/12/2026
 - Légifrance - Code général des impôts, article 1649 quater B quater <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051764508>, relevée le 18/11/2026
 - Légifrance - Code général des impôts, article 175 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041471347>, relevée le 18/11/2026
 - Légifrance - Code général des impôts, article 209 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048847486>, relevée le 18/11/2026
 - Légifrance - Code général des impôts, article 223 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034387974>, relevée le 18/11/2026
-- Légifrance - Code général des impôts, article 302 septies A bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054374027>, relevée le 03/10/2026
+- Légifrance - Code général des impôts, article 302 septies A bis <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054374027>, relevée le 11/12/2026
 - Légifrance - Code général des impôts, article 39 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046872552>, relevée le 09/07/2026
-- Service-Public Entreprendre - Liasse fiscale du régime réel simplifié BIC/IS <https://entreprendre.service-public.gouv.fr/vosdroits/R42991>, relevée le 10/10/2026
-- impots.gouv - Calendrier fiscal des professionnels <https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-05>, relevée le 03/10/2026
-- impots.gouv - Formulaire 2033-SD <https://www.impots.gouv.fr/formulaire/2033-sd/liasse-bicsi-regime-rsi-tableaux-ndeg-2033-sd-2033-g-sd>, relevée le 10/10/2026
-- impots.gouv - Formulaire 2033-SD 2026 <https://www.impots.gouv.fr/sites/default/files/formulaires/2033-sd/2026/2033-sd_5394.pdf>, relevée le 10/10/2026
-- impots.gouv - Notice 2033-NOT-SD 2026 <https://www.impots.gouv.fr/sites/default/files/formulaires/2033-sd/2026/2033-sd_5395.pdf>, relevée le 10/10/2026
+- Service-Public Entreprendre - Liasse fiscale du régime réel simplifié BIC/IS <https://entreprendre.service-public.gouv.fr/vosdroits/R42991>, relevée le 11/12/2026
+- impots.gouv - Calendrier fiscal des professionnels <https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2026-05>, relevée le 11/12/2026
+- impots.gouv - Formulaire 2033-SD <https://www.impots.gouv.fr/formulaire/2033-sd/liasse-bicsi-regime-rsi-tableaux-ndeg-2033-sd-2033-g-sd>, relevée le 11/12/2026
+- impots.gouv - Formulaire 2033-SD 2026 <https://www.impots.gouv.fr/sites/default/files/formulaires/2033-sd/2026/2033-sd_5394.pdf>, relevée le 11/12/2026
+- impots.gouv - Notice 2033-NOT-SD 2026 <https://www.impots.gouv.fr/sites/default/files/formulaires/2033-sd/2026/2033-sd_5395.pdf>, relevée le 11/12/2026
 
 ## Licencier un salarié en CDI (côté employeur) (`licenciement-employeur-fr`)
 
@@ -1529,7 +1531,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail R1234-4 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644695>, relevée le 18/11/2026
 - Code du travail R1234-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816309>, relevée le 19/11/2026
 - Code du travail R1237-13 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047456645>, relevée le 18/11/2026
-- Code du travail numérique - indemnité légale de licenciement <https://code.travail.gouv.fr/fiche-ministere-travail/lindemnite-legale-de-licenciement>, relevée le 10/10/2026
+- Code du travail numérique - indemnité légale de licenciement <https://code.travail.gouv.fr/fiche-ministere-travail/lindemnite-legale-de-licenciement>, relevée le 11/12/2026
 - Code du travail, article L1332-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560074>, relevée le 04/12/2026
 - Code du travail, article R1332-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018536885>, relevée le 04/12/2026
 - Cour de cassation, chambre sociale, 12 juillet 1999, n° 97-43.641 <https://www.courdecassation.fr/decision/6079b1a79ba5988459c52df2>, relevée le 08/08/2026
@@ -1546,12 +1548,12 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Ministère du Travail - licenciement personnel <https://travail-emploi.gouv.fr/le-licenciement-pour-motif-personnel-les-causes-possibles-les-sanctions-applicables>, relevée le 27/07/2026
 - Service-Public - « Procédure de licenciement pour motif personnel » (F2839), vérifié le 11/05/2026 <https://www.service-public.gouv.fr/particuliers/vosdroits/F2839>, relevée le 18/11/2026
 - Service-Public Entreprendre F24648, Licenciement économique : obligations de l'employeur, vérifié le 03/04/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F24648>, relevée le 18/11/2026
-- Service-Public Entreprendre F2811 <https://entreprendre.service-public.gouv.fr/vosdroits/F2811>, relevée le 10/10/2026
-- Service-Public F1137 <https://www.service-public.gouv.fr/particuliers/vosdroits/F1137>, relevée le 10/10/2026
+- Service-Public Entreprendre F2811 <https://entreprendre.service-public.gouv.fr/vosdroits/F2811>, relevée le 11/12/2026
+- Service-Public F1137 <https://www.service-public.gouv.fr/particuliers/vosdroits/F1137>, relevée le 11/12/2026
 - Service-Public F133, Licenciement d'un salarié en arrêt maladie dans le secteur privé <https://www.service-public.gouv.fr/particuliers/vosdroits/F133>, relevée le 19/11/2026
 - Service-Public F13819 <https://www.service-public.gouv.fr/particuliers/vosdroits/F13819>, relevée le 18/11/2026
 - Service-Public F31209, Abandon de poste par un salarié dans le secteur privé, vérifié le 06/08/2026 <https://www.service-public.gouv.fr/particuliers/vosdroits/F31209>, relevée le 19/11/2026
-- Service-Public F31225 <https://www.service-public.gouv.fr/particuliers/vosdroits/F31225>, relevée le 10/10/2026
+- Service-Public F31225 <https://www.service-public.gouv.fr/particuliers/vosdroits/F31225>, relevée le 11/12/2026
 - Service-Public F987, Indemnité de licenciement du salarié en CDI <https://www.service-public.gouv.fr/particuliers/vosdroits/F987>, relevée le 02/12/2026
 
 ## Construire ma liste de prospects (`liste-de-prospects-fr`)
@@ -1614,16 +1616,16 @@ Aucune source datée n'est rattachée à cette compétence.
 - Legifrance - Code de la commande publique R2152-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730497>, relevée le 18/11/2026
 - Legifrance - Code de la commande publique R2152-7 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045739587>, relevée le 04/12/2026
 - Legifrance - Code de la commande publique R2152-7, version en vigueur du 01/04/2019 au 20/08/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730485>, relevée le 18/11/2026
-- Remporte.fr - Guide de réponse à un appel d'offres <https://remporte.fr/blog/comment-repondre-appel-offre-guide-exemple/>, relevée le 10/10/2026
+- Remporte.fr - Guide de réponse à un appel d'offres <https://remporte.fr/blog/comment-repondre-appel-offre-guide-exemple/>, relevée le 11/12/2026
 - Service-Public Entreprendre - Preparer le dossier offre <https://entreprendre.service-public.gouv.fr/vosdroits/F32154>, relevée le 19/11/2026
 - Service-Public Entreprendre - Remettre la réponse à un marché public <https://entreprendre.service-public.gouv.fr/vosdroits/F32106>, relevée le 19/11/2026
-- Service-Public Entreprendre - Règlement de la consultation <https://entreprendre.service-public.gouv.fr/vosdroits/F32130>, relevée le 09/07/2026
+- Service-Public Entreprendre - Règlement de la consultation <https://entreprendre.service-public.gouv.fr/vosdroits/F32130>, relevée le 11/12/2026
 
 ## Vérifier les mentions légales de mon site (`mentions-legales-site-fr`)
 
 - CNIL - Cookies : solutions pour les outils de mesure d'audience <https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies-solutions-pour-les-outils-de-mesure-daudience>, relevée le 10/10/2026
 - CNIL, délibération n° 2020-091 du 17 septembre 2020 (lignes directrices cookies et autres traceurs) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042388179>, relevée le 18/11/2026
-- CNIL, délibération n° 2020-092 du 17 septembre 2020 (recommandation cookies et autres traceurs) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042388197>, relevée le 03/10/2026
+- CNIL, délibération n° 2020-092 du 17 septembre 2020 (recommandation cookies et autres traceurs) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042388197>, relevée le 11/12/2026
 - Code de commerce, art. R123-237 (mentions d'immatriculation sur les factures, correspondances et sites internet ; dernier alinéa : contravention de 4e classe ; version en vigueur depuis le 15/05/2022) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045710304>, relevée le 02/12/2026
 - Code de commerce, article L441-1 (conditions générales de vente) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414469>, relevée le 19/11/2026
 - Code de la consommation, article L216-1 <https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565/>, relevée le 19/11/2026
@@ -1633,7 +1635,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code de la consommation, article R616-1 (obligation posée par L616-1) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032808378>, relevée le 18/11/2026
 - Code pénal, art. 131-13 (montant des amendes contraventionnelles : 750 € au plus pour la 4e classe, 1 500 € pour la 5e) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417259>, relevée le 02/12/2026
 - Code pénal, art. 131-41 (amende des personnes morales : le quintuple de celle des personnes physiques), sous-section lue sur Légifrance <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006070719/LEGISCTA000006181735/>, relevée le 02/12/2026
-- Entreprendre Service-Public - « Numéro de TVA intracommunautaire » (F23570), vérifié le 03/03/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F23570>, relevée le 10/10/2026
+- Entreprendre Service-Public - « Numéro de TVA intracommunautaire » (F23570), vérifié le 03/03/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F23570>, relevée le 11/12/2026
 - Entreprendre Service-Public, « Mentions obligatoires sur le site internet d'une entreprise » (F37351), vérifié le 13/10/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F37351>, relevée le 19/11/2026
 - Entreprendre Service-Public, « Médiation des litiges de la consommation » (F33338), vérifié le 16/10/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F33338>, relevée le 19/11/2026
 - France Num, « Accessibilité des sites de e-commerce : quelles obligations pour l'accès aux personnes handicapées ? » <https://www.francenum.gouv.fr/guides-et-conseils/developpement-commercial/site-e-commerce/accessibilite-des-sites-de-e-commerce>, relevée le 19/11/2026
@@ -1767,7 +1769,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code du travail - Article R6332-23-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048853847>, relevée le 18/11/2026
 - Code du travail - Article R6332-25 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051821081>, relevée le 18/11/2026
 - Code du travail - Article R6332-26 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053603252>, relevée le 18/11/2026
-- France competences - Trouver mon OPCO <https://www.francecompetences.fr/ameliorer/trouver-mon-opco/>, relevée le 10/10/2026
+- France competences - Trouver mon OPCO <https://www.francecompetences.fr/ameliorer/trouver-mon-opco/>, relevée le 11/12/2026
 - OPCO EP - Criteres de financement 2026, branche Librairie 184 <https://www.opcoep.fr/criteres-de-financement?branche=184>, relevée le 04/08/2026
 
 ## Tenir les délais et le budget d'un projet (`piloter-projet-delais-budget`)
@@ -1784,10 +1786,10 @@ Aucune source datée n'est rattachée à cette compétence.
 ## Trouver des clients (`plan-acquisition-clients-fr`)
 
 - Aaron Ross, entretien avec David Skok sur la spécialisation des équipes de vente (forEntrepreneurs.com, date non indiquée) <https://www.forentrepreneurs.com/predictable-revenue/>, relevée le 03/10/2026
-- Collin Stewart, 15-Minute Summary of Predictable Revenue (Predictable Revenue, 07/02/2022), résumé de l'ouvrage d'Aaron Ross et Marylou Tyler <https://predictablerevenue.com/blog/15-minute-summary-of-predictable-revenue/>, relevée le 03/10/2026
+- Collin Stewart, 15-Minute Summary of Predictable Revenue (Predictable Revenue, 07/02/2022), résumé de l'ouvrage d'Aaron Ross et Marylou Tyler <https://predictablerevenue.com/blog/15-minute-summary-of-predictable-revenue/>, relevée le 11/12/2026
 - David Skok, SaaS Metrics 2.0: a guide to measuring and improving what matters (forEntrepreneurs.com, vers 2012-2013, date non indiquée) <https://www.forentrepreneurs.com/saas-metrics-2/>, relevée le 29/11/2026
-- Institut Ehrenberg-Bass pour la science du marketing, How do you measure « How Brands Grow » (page sans date ni auteur) <https://marketingscience.info/news-and-insights/how-do-you-measure-how-brands-grow>, relevée le 03/10/2026
-- Jessica Cox, Hit Your Customer Bullseye With This Three-Step Framework (Tech.co, 02/01/2017), résumé du cadre Bullseye de Weinberg et Mares <https://tech.co/news/hit-customer-bullseye-three-step-framework-2017-01>, relevée le 03/10/2026
+- Institut Ehrenberg-Bass pour la science du marketing, How do you measure « How Brands Grow » (page sans date ni auteur) <https://marketingscience.info/news-and-insights/how-do-you-measure-how-brands-grow>, relevée le 11/12/2026
+- Jessica Cox, Hit Your Customer Bullseye With This Three-Step Framework (Tech.co, 02/01/2017), résumé du cadre Bullseye de Weinberg et Mares <https://tech.co/news/hit-customer-bullseye-three-step-framework-2017-01>, relevée le 11/12/2026
 - Oxford University Press, How Brands Grow: What Marketers Don't Know, Byron Sharp (2010), notice de l'éditeur <https://global.oup.com/academic/product/how-brands-grow-9780195573565>, relevée le 03/10/2026
 
 ## Positionner sa marque (`plateforme-de-marque`)
@@ -1851,38 +1853,38 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code du travail, art. R3243-1 (mentions du bulletin de paie dont l'intitulé de la convention collective) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048841718>, relevée le 18/11/2026
 - Code du travail, art. R4624-10 (visite d'information et de prévention) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033769085>, relevée le 18/11/2026
 - Décret n° 2026-1082, article 2 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
-- Service Public Entreprendre : Procédure et formalités d'embauche d'un salarié du secteur privé (F23107) <https://entreprendre.service-public.gouv.fr/vosdroits/F23107>, relevée le 10/10/2026
-- Service Public Entreprendre : Quelle obligation pour l'employeur en matière de complémentaire santé ? (F33754) <https://entreprendre.service-public.gouv.fr/vosdroits/F33754>, relevée le 10/10/2026
+- Service Public Entreprendre : Procédure et formalités d'embauche d'un salarié du secteur privé (F23107) <https://entreprendre.service-public.gouv.fr/vosdroits/F23107>, relevée le 11/12/2026
+- Service Public Entreprendre : Quelle obligation pour l'employeur en matière de complémentaire santé ? (F33754) <https://entreprendre.service-public.gouv.fr/vosdroits/F33754>, relevée le 11/12/2026
 
 ## Préparer un premier rendez-vous avec un prospect (`preparer-mon-rendez-vous-decouverte`)
 
 - Competing Against Luck: The Story of Innovation and Customer Choice <https://www.christenseninstitute.org/book/competing-against-luck/>, relevée le 06/08/2026
 - Customer Development is Not a Focus Group <https://steveblank.com/2009/11/30/customer-development-is-not-a-focus-group/>, relevée le 19/09/2026
-- Increase Your Sales Email Reply Rate: 4 Data-Backed Methods <https://www.gong.io/blog/4-data-backed-ways-to-increase-your-email-reply-rate-and-book-that-meeting>, relevée le 19/09/2026
-- Market research and competitive analysis <https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis>, relevée le 10/10/2026
+- Increase Your Sales Email Reply Rate: 4 Data-Backed Methods <https://www.gong.io/blog/4-data-backed-ways-to-increase-your-email-reply-rate-and-book-that-meeting>, relevée le 11/12/2026
+- Market research and competitive analysis <https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis>, relevée le 11/12/2026
 - SALES Is Just Like DATING | Simon Sinek <https://www.youtube.com/watch?v=ywwg-H1otaY>, relevée le 07/08/2026
-- SPIN Selling publisher page <https://www.routledge.com/SPIN--Selling/Rackham/p/book/9780566076893>, relevée le 10/10/2026
+- SPIN Selling publisher page <https://www.routledge.com/SPIN--Selling/Rackham/p/book/9780566076893>, relevée le 11/12/2026
 - Simon Sinek first-meeting expertise <https://www.youtube.com/@SimonSinek>, relevée le 07/08/2026
-- The Mom Test <https://www.momtestbook.com/>, relevée le 10/10/2026
+- The Mom Test <https://www.momtestbook.com/>, relevée le 11/12/2026
 - The Mom Test Open Library bibliographic record <https://openlibrary.org/books/OL31683609M/The_mom_test>, relevée le 19/09/2026
 - The Mom Test bibliographic record <https://www.harvard.com/book/9781492180746>, relevée le 10/10/2026
-- The SPIN Methodology <https://www.huthwaiteinternational.com/spin-methodology>, relevée le 10/10/2026
-- The origins of SPIN <https://www.huthwaiteinternational.com/blog/origins-of-spin-selling>, relevée le 10/10/2026
-- Things to consider before a discovery call <https://www.gong.io/blog/discovery-call>, relevée le 10/10/2026
+- The SPIN Methodology <https://www.huthwaiteinternational.com/spin-methodology>, relevée le 11/12/2026
+- The origins of SPIN <https://www.huthwaiteinternational.com/blog/origins-of-spin-selling>, relevée le 11/12/2026
+- Things to consider before a discovery call <https://www.gong.io/blog/discovery-call>, relevée le 11/12/2026
 
 ## Prévoir ses ventes à partir de son pipeline (`previsions-ventes-pipeline`)
 
-- Dave Kellogg, Target Pipeline Coverage is Not the Inverse of Win Rate, Kellblog <https://www.kellblog.com/target-pipeline-coverage-is-not-the-inverse-of-win-rate/>, relevée le 11/10/2026
+- Dave Kellogg, Target Pipeline Coverage is Not the Inverse of Win Rate, Kellblog <https://www.kellblog.com/target-pipeline-coverage-is-not-the-inverse-of-win-rate/>, relevée le 11/12/2026
 - Drew Yancey, Your 3x pipeline coverage isn't safety, it's camouflage, The Convert no 7 (Teleios Strategy) <https://theconvert.beehiiv.com/p/your-3x-pipeline-coverage-isn-t-safety-it-s-camouflage>, relevée le 29/11/2026
-- Jacco van der Kooij, Winning by Design, Bowtie Standard (PDF de 46 pages), page de présentation <https://winningbydesign.com/resources/research/bowtie-standard/>, relevée le 11/10/2026
+- Jacco van der Kooij, Winning by Design, Bowtie Standard (PDF de 46 pages), page de présentation <https://winningbydesign.com/resources/research/bowtie-standard/>, relevée le 11/12/2026
 - Jason Jordan et Michelle Vazzana, Cracking the Sales Management Code (McGraw-Hill), page de l'université Baylor (Keller Center) <https://kellercenter.hankamer.baylor.edu/news/story/2013/insider-cracking-sales-management-code>, relevée le 29/11/2026
-- Jason Jordan, article de blog Salesforce sur la couverture du pipeline (règle des 3 fois, formule avec taux de signature et cycle) <https://www.salesforce.com/blog/pipeline-coverage/>, relevée le 11/10/2026
+- Jason Jordan, article de blog Salesforce sur la couverture du pipeline (règle des 3 fois, formule avec taux de signature et cycle) <https://www.salesforce.com/blog/pipeline-coverage/>, relevée le 11/12/2026
 - Notes de lecture de Predictable Revenue (Aaron Ross, Marylou Tyler), Graham Mann <https://grahammann.net/book-notes/predictable-revenue-aaron-ross-marylou-tyler>, relevée le 29/11/2026
-- Outreach, Sales forecast categories explained for RevOps teams <https://www.outreach.ai/resources/blog/sales-forecast-categories>, relevée le 11/10/2026
+- Outreach, Sales forecast categories explained for RevOps teams <https://www.outreach.ai/resources/blog/sales-forecast-categories>, relevée le 11/12/2026
 - Résumé Freshworks du livre The Sales Acceleration Formula (Mark Roberge) <https://www.freshworks.com/crm/sales/resources/sales-acceleration-formula-summary-blog/>, relevée le 29/11/2026
-- Résumé Shortform de Cracking the Sales Management Code <https://www.shortform.com/pdf/cracking-the-sales-management-code-pbp18613-b-pdf-jason-jordan>, relevée le 11/10/2026
-- Résumé getAbstract de Cracking the Sales Management Code <https://www.getabstract.com/en/summary/cracking-the-sales-management-code/25545>, relevée le 11/10/2026
-- Salesforce, article sur la vélocité commerciale (sales velocity) <https://www.salesforce.com/blog/sales-velocity/>, relevée le 11/10/2026
+- Résumé Shortform de Cracking the Sales Management Code <https://www.shortform.com/pdf/cracking-the-sales-management-code-pbp18613-b-pdf-jason-jordan>, relevée le 11/12/2026
+- Résumé getAbstract de Cracking the Sales Management Code <https://www.getabstract.com/en/summary/cracking-the-sales-management-code/25545>, relevée le 11/12/2026
+- Salesforce, article sur la vélocité commerciale (sales velocity) <https://www.salesforce.com/blog/sales-velocity/>, relevée le 11/12/2026
 - SalesforceBen, Forecast categories in Salesforce <https://www.salesforceben.com/forecast-categories-in-salesforce-everything-you-need-to-know/>, relevée le 11/10/2026
 - Winning by Design, page de l'atelier sur le Bowtie Data Model (2023) <https://winningbydesign.com/?p=7342>, relevée le 11/10/2026
 - eChai Ventures, page sur le calcul des taux de conversion par étape (liens vers Winning by Design, First Round Review, Clari) <https://echai.ventures/gtm/gtm-forecasting-metrics/how-do-i-calculate-conversion-rates-by-stage-and-what-do-i-actually-do-once-i-have-them>, relevée le 29/11/2026
@@ -1900,43 +1902,43 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code de commerce, art. L526-22 (entrepreneur individuel : patrimoine professionnel et patrimoine personnel, gage des créanciers) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049048964>, relevée le 18/11/2026
 - Code de commerce, art. L526-3 (cession de la résidence principale et remploi, renonciation à l'insaisissabilité) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031012756>, relevée le 18/11/2026
 - Code général des impôts, art. 154 bis (déduction des cotisations de prévoyance, de perte d'emploi subie et de retraite des travailleurs indépendants, limites du II ; version en vigueur depuis le 11 mars 2023) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047288764>, relevée le 18/11/2026
-- Service-Public Entreprendre, Tout savoir sur la protection sociale de l'entrepreneur individuel (F36708, vérifié le 8 janvier 2026 : indemnités journalières maladie d'un artisan ou commerçant) <https://entreprendre.service-public.gouv.fr/vosdroits/F36708>, relevée le 04/10/2026
+- Service-Public Entreprendre, Tout savoir sur la protection sociale de l'entrepreneur individuel (F36708, vérifié le 8 janvier 2026 : indemnités journalières maladie d'un artisan ou commerçant) <https://entreprendre.service-public.gouv.fr/vosdroits/F36708>, relevée le 11/12/2026
 
 ## Savoir quoi construire en premier (`prioriser-feuille-de-route`)
 
-- Croct, ICE score : page de blog sur la priorisation <https://blog.croct.com/post/ice-score-priorization>, relevée le 11/10/2026
-- Emergn, Technique CD3 (coût du retard divisé par la durée) <https://www.emergn.com/wp-content/uploads/2025/03/Emergn-Technique-CD3.pdf>, relevée le 11/10/2026
-- Janna Bastow, Now-Next-Later roadmap, ProdPad <https://www.prodpad.com/blog/invented-now-next-later-roadmap/>, relevée le 11/10/2026
-- Learning Loop, Cost of Delay (glossaire) <https://learningloop.io/glossary/cost-of-delay>, relevée le 11/10/2026
-- Marty Cagan, Product Roadmaps, SVPG <https://www.svpg.com/product-roadmaps/>, relevée le 11/10/2026
-- Marty Cagan, Product vs Feature Teams, SVPG <https://www.svpg.com/product-vs-feature-teams/>, relevée le 11/10/2026
-- Marty Cagan, The Alternative to Roadmaps, SVPG <https://www.svpg.com/the-alternative-to-roadmaps/>, relevée le 11/10/2026
-- Marty Cagan, The Four Big Risks, SVPG <https://svpg.com/four-big-risks/>, relevée le 11/10/2026
-- Pendo, What Should You Work on Next? ICE Scoring for Feature Prioritization <https://www.pendo.io/pendo-blog/ice-scoring-feature-prioritization/>, relevée le 11/10/2026
-- ProductPlan, Kano model (glossaire) <https://www.productplan.com/glossary/kano-model/>, relevée le 11/10/2026
-- Scaled Agile, Weighted Shortest Job First (SAFe) <https://framework.scaledagile.com/wsjf>, relevée le 11/10/2026
-- Sean Ellis et ICE : page de Growth Method, ICE framework <https://growthmethod.com/ice-framework/>, relevée le 11/10/2026
-- Sean McBride, RICE: Simple prioritization for product managers, Intercom (blog) <https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/>, relevée le 11/10/2026
-- Teresa Torres, Opportunity Solution Trees, Product Talk <https://www.producttalk.org/2016/08/opportunity-solution-tree/>, relevée le 11/10/2026
+- Croct, ICE score : page de blog sur la priorisation <https://blog.croct.com/post/ice-score-priorization>, relevée le 11/12/2026
+- Emergn, Technique CD3 (coût du retard divisé par la durée) <https://www.emergn.com/wp-content/uploads/2025/03/Emergn-Technique-CD3.pdf>, relevée le 11/12/2026
+- Janna Bastow, Now-Next-Later roadmap, ProdPad <https://www.prodpad.com/blog/invented-now-next-later-roadmap/>, relevée le 11/12/2026
+- Learning Loop, Cost of Delay (glossaire) <https://learningloop.io/glossary/cost-of-delay>, relevée le 11/12/2026
+- Marty Cagan, Product Roadmaps, SVPG <https://www.svpg.com/product-roadmaps/>, relevée le 11/12/2026
+- Marty Cagan, Product vs Feature Teams, SVPG <https://www.svpg.com/product-vs-feature-teams/>, relevée le 11/12/2026
+- Marty Cagan, The Alternative to Roadmaps, SVPG <https://www.svpg.com/the-alternative-to-roadmaps/>, relevée le 11/12/2026
+- Marty Cagan, The Four Big Risks, SVPG <https://svpg.com/four-big-risks/>, relevée le 11/12/2026
+- Pendo, What Should You Work on Next? ICE Scoring for Feature Prioritization <https://www.pendo.io/pendo-blog/ice-scoring-feature-prioritization/>, relevée le 11/12/2026
+- ProductPlan, Kano model (glossaire) <https://www.productplan.com/glossary/kano-model/>, relevée le 11/12/2026
+- Scaled Agile, Weighted Shortest Job First (SAFe) <https://framework.scaledagile.com/wsjf>, relevée le 11/12/2026
+- Sean Ellis et ICE : page de Growth Method, ICE framework <https://growthmethod.com/ice-framework/>, relevée le 11/12/2026
+- Sean McBride, RICE: Simple prioritization for product managers, Intercom (blog) <https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/>, relevée le 11/12/2026
+- Teresa Torres, Opportunity Solution Trees, Product Talk <https://www.producttalk.org/2016/08/opportunity-solution-tree/>, relevée le 11/12/2026
 - Wikipédia, Kano model (référence de l'article de 1984) <https://en.wikipedia.org/wiki/Kano_model>, relevée le 11/10/2026
 
 ## Fixer le prix d'un abonnement (`prix-abonnement`)
 
-- David Skok, SaaS Metrics 2.0 (For Entrepreneurs) <https://www.forentrepreneurs.com/saas-metrics-2/>, relevée le 11/10/2026
-- David Skok, page sur la valeur vie client (For Entrepreneurs) <https://www.forentrepreneurs.com/ltv/>, relevée le 11/10/2026
-- Hermann Simon, Confessions of the Pricing Man (Springer, 2015) : description de l'éditeur <https://link.springer.com/book/10.1007/978-3-319-20400-0>, relevée le 11/10/2026
-- James Clear, résumé de Confessions of the Pricing Man <https://jamesclear.com/book-summaries/confessions-of-the-pricing-man>, relevée le 11/10/2026
-- Koji, Van Westendorp Price Sensitivity Meter <https://www.koji.so/docs/van-westendorp-price-sensitivity-meter>, relevée le 11/10/2026
+- David Skok, SaaS Metrics 2.0 (For Entrepreneurs) <https://www.forentrepreneurs.com/saas-metrics-2/>, relevée le 11/12/2026
+- David Skok, page sur la valeur vie client (For Entrepreneurs) <https://www.forentrepreneurs.com/ltv/>, relevée le 11/12/2026
+- Hermann Simon, Confessions of the Pricing Man (Springer, 2015) : description de l'éditeur <https://link.springer.com/book/10.1007/978-3-319-20400-0>, relevée le 11/12/2026
+- James Clear, résumé de Confessions of the Pricing Man <https://jamesclear.com/book-summaries/confessions-of-the-pricing-man>, relevée le 11/12/2026
+- Koji, Van Westendorp Price Sensitivity Meter <https://www.koji.so/docs/van-westendorp-price-sensitivity-meter>, relevée le 11/12/2026
 - Kyle Poyar, Your guide to reverse trials (Growth Unhinged) <https://www.growthunhinged.com/p/your-guide-to-reverse-trials>, relevée le 11/10/2026
-- Kyle Poyar, Your pricing is (probably) broken (Growth Unhinged) <https://kylepoyar.substack.com/p/your-pricing-is-broken>, relevée le 11/10/2026
-- Patrick Campbell, interview Peak XV : Setting the Right Price, Then Changing It, Is the Path to Revenue Growth <https://www.peakxv.com/article/setting-the-right-price-then-changing-it-is-the-path-to-revenue-growth>, relevée le 11/10/2026
-- Patrick Campbell, résumé d'épisode (Verblio) <https://www.verblio.com/blog/patrick-campbell-episode-summary>, relevée le 11/10/2026
+- Kyle Poyar, Your pricing is (probably) broken (Growth Unhinged) <https://kylepoyar.substack.com/p/your-pricing-is-broken>, relevée le 11/12/2026
+- Patrick Campbell, interview Peak XV : Setting the Right Price, Then Changing It, Is the Path to Revenue Growth <https://www.peakxv.com/article/setting-the-right-price-then-changing-it-is-the-path-to-revenue-growth>, relevée le 11/12/2026
+- Patrick Campbell, résumé d'épisode (Verblio) <https://www.verblio.com/blog/patrick-campbell-episode-summary>, relevée le 11/12/2026
 - Patrick Campbell, épisode de podcast (page pony.studio) <https://pony.studio/design-for-growth/pricing-optimization-patrick-campbell-profitwell>, relevée le 29/11/2026
 - Patrick Campbell, épisode du podcast Acquired <https://www.acquired.fm/acq2-episodes/pricing-everything-you-always-wanted-to-know-but-were-afraid-to-ask-with-profitwell-ceo-patrick-campbell>, relevée le 11/10/2026
-- Pennsylvania State University, Van Westendorp Meter (page de cours BA 850) <https://courses.ems.psu.edu/ba850/book/export/html/733>, relevée le 11/10/2026
-- Shortform, résumé de Confessions of the Pricing Man <https://www.shortform.com/summary/confessions-of-the-pricing-man-summary-hermann-simon>, relevée le 11/10/2026
-- Simon-Kucher, Positioning decoy pricing to shape how customers perceive value <https://www.simon-kucher.com/fr/node/7050>, relevée le 11/10/2026
-- TechCrunch, Why more SaaS companies are shifting to usage-based pricing (enquête OpenView, Kyle Poyar) <https://techcrunch.com/2021/11/04/more-saas-companies-are-shifting-to-usage-based-pricing/>, relevée le 11/10/2026
+- Pennsylvania State University, Van Westendorp Meter (page de cours BA 850) <https://courses.ems.psu.edu/ba850/book/export/html/733>, relevée le 11/12/2026
+- Shortform, résumé de Confessions of the Pricing Man <https://www.shortform.com/summary/confessions-of-the-pricing-man-summary-hermann-simon>, relevée le 11/12/2026
+- Simon-Kucher, Positioning decoy pricing to shape how customers perceive value <https://www.simon-kucher.com/fr/node/7050>, relevée le 11/12/2026
+- TechCrunch, Why more SaaS companies are shifting to usage-based pricing (enquête OpenView, Kyle Poyar) <https://techcrunch.com/2021/11/04/more-saas-companies-are-shifting-to-usage-based-pricing/>, relevée le 11/12/2026
 - Yevgeniy Brikman, Monetizing Innovation by Madhavan Ramanujam and Georg Tacke (fiche de lecture) <https://www.ybrikman.com/blog/2023/04/01/monetizing-innovation/>, relevée le 11/10/2026
 
 ## Fixer le bon prix et connaître ma marge (`prix-et-marge`)
@@ -2009,59 +2011,59 @@ Aucune source datée n'est rattachée à cette compétence.
 ## Savoir quels prospects contacter en premier (`prospects-prioritaires`)
 
 - 6sense Qualified Account (6QA) <https://6sense.com/glossary/6sense-qualified-account/>, relevée le 10/10/2026
-- API Offres d'emploi (accès restreint) <https://www.data.gouv.fr/dataservices/api-offres-demploi>, relevée le 10/10/2026
-- Annuaire des Entreprises - Sources de donnees <https://annuaire-entreprises.data.gouv.fr/donnees/sources>, relevée le 09/08/2026
+- API Offres d'emploi (accès restreint) <https://www.data.gouv.fr/dataservices/api-offres-demploi>, relevée le 11/12/2026
+- Annuaire des Entreprises - Sources de donnees <https://annuaire-entreprises.data.gouv.fr/donnees/sources>, relevée le 11/12/2026
 - BOAMP - Bulletin officiel des annonces des marches publics <https://www.boamp.fr/>, relevée le 25/08/2026
-- BODACC, jeu de donnees ouvert de l'Etat <https://www.data.gouv.fr/fr/datasets/bodacc/>, relevée le 10/10/2026
-- Base Sirene des entreprises et de leurs etablissements <https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret>, relevée le 10/10/2026
-- Bob Moesta: Demand-Side Sales 101 <https://businessofsoftware.org/talks/demand-side-sales-101-bob-moesta-online/>, relevée le 10/10/2026
-- Champion - MEDDPICC Explained <https://meddicc.com/what-is-meddpicc/champion>, relevée le 10/10/2026
-- Communications par voie electronique aux prospects et clients : quelles regles respecter ? <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 19/09/2026
+- BODACC, jeu de donnees ouvert de l'Etat <https://www.data.gouv.fr/fr/datasets/bodacc/>, relevée le 11/12/2026
+- Base Sirene des entreprises et de leurs etablissements <https://www.data.gouv.fr/datasets/base-sirene-des-entreprises-et-de-leurs-etablissements-siren-siret>, relevée le 11/12/2026
+- Bob Moesta: Demand-Side Sales 101 <https://businessofsoftware.org/talks/demand-side-sales-101-bob-moesta-online/>, relevée le 11/12/2026
+- Champion - MEDDPICC Explained <https://meddicc.com/what-is-meddpicc/champion>, relevée le 11/12/2026
+- Communications par voie electronique aux prospects et clients : quelles regles respecter ? <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 11/12/2026
 - Competition in a Positioning Exercise <https://www.youtube.com/watch?v=BDkpuQps4nk>, relevée le 19/09/2026
-- Cookies et autres traceurs : que dit la loi ? <https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi>, relevée le 10/10/2026
+- Cookies et autres traceurs : que dit la loi ? <https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi>, relevée le 11/12/2026
 - Customer Development is Not a Focus Group <https://steveblank.com/2009/11/30/customer-development-is-not-a-focus-group/>, relevée le 19/09/2026
-- Economic Buyer - MEDDPICC Explained <https://meddicc.com/what-is-meddpicc/economic-buyer>, relevée le 10/10/2026
-- How to Approach Your ABX Strategy <https://www.demandbase.com/blog/how-to-approach-your-abx-strategy/>, relevée le 10/10/2026
-- How to Find the Best Trigger Events For What You Sell <https://shiftselling.com/2008/02/19/how-to-find-the-trigger-events-for-what-you-sell/>, relevée le 10/10/2026
-- How to Leverage Trigger Events for Faster Sales <https://www.jillkonrath.com/sales-blog/how-to-leverage-trigger-events-for-faster-sales>, relevée le 10/10/2026
-- How to Score Your Leads So Sales Works the Hottest Prospects <https://blog.hubspot.com/marketing/lead-scoring-instructions>, relevée le 10/10/2026
-- How to Score and Prioritize B2B Accounts and Leads <https://bombora.com/core-concepts/how-to-score-prioritize-accounts-leads-b2b/>, relevée le 10/10/2026
-- ICP marketing done right <https://www.growthunhinged.com/p/icp-marketing-done-right>, relevée le 10/10/2026
-- Ideal Customer Profile Framework <https://sixteenventures.com/ideal-customer-profile>, relevée le 10/10/2026
-- Ideal customer profiles and buyer personas: How are they different? <https://blog.hubspot.com/customers/ideal-customer-profiles-and-buyer-personas-are-they-different>, relevée le 10/10/2026
-- La prospection commerciale par courrier electronique <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique>, relevée le 10/10/2026
-- La prospection commerciale par courrier electronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 19/09/2026
-- Le Registre National des Entreprises <https://www.inpi.fr/le-registre-national-des-entreprises>, relevée le 26/09/2026
+- Economic Buyer - MEDDPICC Explained <https://meddicc.com/what-is-meddpicc/economic-buyer>, relevée le 11/12/2026
+- How to Approach Your ABX Strategy <https://www.demandbase.com/blog/how-to-approach-your-abx-strategy/>, relevée le 11/12/2026
+- How to Find the Best Trigger Events For What You Sell <https://shiftselling.com/2008/02/19/how-to-find-the-trigger-events-for-what-you-sell/>, relevée le 11/12/2026
+- How to Leverage Trigger Events for Faster Sales <https://www.jillkonrath.com/sales-blog/how-to-leverage-trigger-events-for-faster-sales>, relevée le 11/12/2026
+- How to Score Your Leads So Sales Works the Hottest Prospects <https://blog.hubspot.com/marketing/lead-scoring-instructions>, relevée le 11/12/2026
+- How to Score and Prioritize B2B Accounts and Leads <https://bombora.com/core-concepts/how-to-score-prioritize-accounts-leads-b2b/>, relevée le 11/12/2026
+- ICP marketing done right <https://www.growthunhinged.com/p/icp-marketing-done-right>, relevée le 11/12/2026
+- Ideal Customer Profile Framework <https://sixteenventures.com/ideal-customer-profile>, relevée le 11/12/2026
+- Ideal customer profiles and buyer personas: How are they different? <https://blog.hubspot.com/customers/ideal-customer-profiles-and-buyer-personas-are-they-different>, relevée le 11/12/2026
+- La prospection commerciale par courrier electronique <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique>, relevée le 11/12/2026
+- La prospection commerciale par courrier electronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 11/12/2026
+- Le Registre National des Entreprises <https://www.inpi.fr/le-registre-national-des-entreprises>, relevée le 11/12/2026
 - Legifrance, le service public de la diffusion du droit <https://www.legifrance.gouv.fr/>, relevée le 09/08/2026
-- LinkedIn User Agreement <https://www.linkedin.com/legal/user-agreement>, relevée le 25/08/2026
-- MEDDIC Sales Methodology Checklist <https://meddic.academy/meddic-sales-methodology-checklist/>, relevée le 10/10/2026
+- LinkedIn User Agreement <https://www.linkedin.com/legal/user-agreement>, relevée le 11/12/2026
+- MEDDIC Sales Methodology Checklist <https://meddic.academy/meddic-sales-methodology-checklist/>, relevée le 11/12/2026
 - Mentions obligatoires sur le site internet d'un entrepreneur individuel <https://entreprendre.service-public.gouv.fr/vosdroits/F31228>, relevée le 19/09/2026
-- Nomenclature d'activites francaise <https://www.insee.fr/fr/information/2406147>, relevée le 04/10/2026
+- Nomenclature d'activites francaise <https://www.insee.fr/fr/information/2406147>, relevée le 11/12/2026
 - Preference Matters More Than In-Market Intent Alone In Modern B2B Buying <https://www.forrester.com/blogs/preference-matters-more-than-in-market-intent-alone-in-modern-b2b-buying/>, relevée le 10/10/2026
-- Prospection commerciale par telephone (hors automate d'appel) : quelles sont les regles ? <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 19/09/2026
-- RFC 5321 - Simple Mail Transfer Protocol <https://www.rfc-editor.org/rfc/rfc5321>, relevée le 10/10/2026
-- Reaching the Real Decision-Makers in Complex B2B Sales <https://www.inflexion-point.com/blog/reaching-the-real-decision-makers-in-complex-b2b-sales>, relevée le 10/10/2026
-- Refine Labs Study Confirms Measurement Gap in Software-Based Attribution & Releases Hybrid Attribution Framework <https://www.refinelabs.com/article/hybrid-attribution-framework>, relevée le 10/10/2026
+- Prospection commerciale par telephone (hors automate d'appel) : quelles sont les regles ? <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 11/12/2026
+- RFC 5321 - Simple Mail Transfer Protocol <https://www.rfc-editor.org/rfc/rfc5321>, relevée le 11/12/2026
+- Reaching the Real Decision-Makers in Complex B2B Sales <https://www.inflexion-point.com/blog/reaching-the-real-decision-makers-in-complex-b2b-sales>, relevée le 11/12/2026
+- Refine Labs Study Confirms Measurement Gap in Software-Based Attribution & Releases Hybrid Attribution Framework <https://www.refinelabs.com/article/hybrid-attribution-framework>, relevée le 11/12/2026
 - SHiFT! Harness the Trigger Events That Turn Prospects into Customers, first chapter <https://shiftselling.com/files/thebook/First_Chapter.pdf>, relevée le 10/10/2026
 - TED - Tenders Electronic Daily <https://ted.europa.eu/en/>, relevée le 25/08/2026
-- The 10 Biggest Intent Data Mistakes For B2B Marketing And Sales <https://www.forrester.com/blogs/the-10-biggest-intent-data-mistakes-for-b2b-marketing-and-sales/>, relevée le 10/10/2026
-- The 7 best email verification tools (and why devs choose Mailgun) <https://www.mailgun.com/blog/email/best-email-verification-tools/>, relevée le 10/10/2026
+- The 10 Biggest Intent Data Mistakes For B2B Marketing And Sales <https://www.forrester.com/blogs/the-10-biggest-intent-data-mistakes-for-b2b-marketing-and-sales/>, relevée le 11/12/2026
+- The 7 best email verification tools (and why devs choose Mailgun) <https://www.mailgun.com/blog/email/best-email-verification-tools/>, relevée le 11/12/2026
 - The Challenger Books <https://challengerinc.com/the-challenger-books/>, relevée le 10/10/2026
-- The Dynamic Nature of Your ICP <https://predictablerevenue.com/the-dynamic-nature-of-your-icp/>, relevée le 10/10/2026
-- The Key To Influencing The 4 Types of Buyer in a Complex B2B Sale <https://www.g2msolutions.com.au/blog/influencing-4-types-of-buyers-in-a-complex-b2b-sale>, relevée le 26/09/2026
+- The Dynamic Nature of Your ICP <https://predictablerevenue.com/the-dynamic-nature-of-your-icp/>, relevée le 11/12/2026
+- The Key To Influencing The 4 Types of Buyer in a Complex B2B Sale <https://www.g2msolutions.com.au/blog/influencing-4-types-of-buyers-in-a-complex-b2b-sale>, relevée le 11/12/2026
 - The Mom Test bibliographic record <https://openlibrary.org/books/OL31683609M/The_mom_test>, relevée le 19/09/2026
 - The New Sales Imperative <https://hbr.org/2017/03/the-new-sales-imperative>, relevée le 10/10/2026
 - The relevance of lead prioritization: a B2B lead scoring model <https://pmc.ncbi.nlm.nih.gov/articles/PMC11925937/>, relevée le 09/08/2026
-- Trigger Event Strategies That Lead to Top Performance <https://www.sellingpower.com/2010/08/06/9190/trigger-event-strategies-that-lead-to-top-performance/>, relevée le 26/09/2026
-- What's a good sample size for qualitative research? <https://wynter.com/post/a-good-sample-size-for-qualitative-research>, relevée le 10/10/2026
-- When and how fast to scale your business <https://www.stage2.capital/science-of-scaling>, relevée le 10/10/2026
-- Why B2B Sales Feels Harder Than Ever <https://challengerinc.com/blog/why-b2b-sales-feels-harder-than-ever/>, relevée le 10/10/2026
-- Why lead scoring doesn't work, and what to do instead <https://www.blendb2b.com/blog/why-lead-scoring-doesnt-work-and-what-to-do-instead>, relevée le 10/10/2026
+- Trigger Event Strategies That Lead to Top Performance <https://www.sellingpower.com/2010/08/06/9190/trigger-event-strategies-that-lead-to-top-performance/>, relevée le 11/12/2026
+- What's a good sample size for qualitative research? <https://wynter.com/post/a-good-sample-size-for-qualitative-research>, relevée le 11/12/2026
+- When and how fast to scale your business <https://www.stage2.capital/science-of-scaling>, relevée le 11/12/2026
+- Why B2B Sales Feels Harder Than Ever <https://challengerinc.com/blog/why-b2b-sales-feels-harder-than-ever/>, relevée le 11/12/2026
+- Why lead scoring doesn't work, and what to do instead <https://www.blendb2b.com/blog/why-lead-scoring-doesnt-work-and-what-to-do-instead>, relevée le 11/12/2026
 
 ## Lancer une publicité en ligne rentable et conforme (`publicite-en-ligne-fr`)
 
-- Alex Murrell, Les Binet and Peter Field, The Long and the Short of It (résumé, date non indiquée) <https://www.alexmurrell.co.uk/summaries/les-binet-and-peter-field-the-long-and-the-short-of-it>, relevée le 03/10/2026
-- Alison Hoad (Publicis Poke), The next chapter for The Long and the Short of It (IPA, 13/09/2023), sur les travaux de Les Binet et Peter Field <https://ipa.co.uk/knowledge/ipa-blog/the-next-chapter-for-the-long-and-the-short-of-it>, relevée le 03/10/2026
+- Alex Murrell, Les Binet and Peter Field, The Long and the Short of It (résumé, date non indiquée) <https://www.alexmurrell.co.uk/summaries/les-binet-and-peter-field-the-long-and-the-short-of-it>, relevée le 11/12/2026
+- Alison Hoad (Publicis Poke), The next chapter for The Long and the Short of It (IPA, 13/09/2023), sur les travaux de Les Binet et Peter Field <https://ipa.co.uk/knowledge/ipa-blog/the-next-chapter-for-the-long-and-the-short-of-it>, relevée le 11/12/2026
 - Avinash Kaushik, The Best Marketing ROI Formula: Incremental Net Profit ROI (Occam's Razor, date non relevée) <https://www.kaushik.net/avinash/measure-marketing-roi-incremental-net-profit-roi/>, relevée le 03/10/2026
 - CNIL, Cookies et traceurs : que dit la loi ? (page du 29/09/2020) <https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/que-dit-la-loi>, relevée le 18/11/2026
 - Code de la consommation, art. L112-1-1 (annonce de réduction de prix) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044549592>, relevée le 18/11/2026
@@ -2074,11 +2076,11 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code de la consommation, art. L122-5 (preuve de l'exactitude) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032227214>, relevée le 18/11/2026
 - Code de la consommation, art. L132-1 (délit constitué en France) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032227122>, relevée le 18/11/2026
 - Code de la consommation, art. L132-2 (peines) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532070>, relevée le 18/11/2026
-- Google Ads, aide : Return on investment (ROI) <https://support.google.com/google-ads/answer/14090?hl=en>, relevée le 03/10/2026
-- Google Ads, aide : À propos des enchères au CPA cible (About Target CPA bidding, page sans date) <https://support.google.com/google-ads/answer/6268632>, relevée le 03/10/2026
-- Google Ads, aide : À propos des enchères au ROAS cible (About Target ROAS bidding, page sans date) <https://support.google.com/google-ads/answer/6268637>, relevée le 03/10/2026
-- LinkedIn, aide Marketing Solutions : Campaign bidding strategies <https://www.linkedin.com/help/lms/answer/a421112/campaign-bidding-strategies-overview?lang=en>, relevée le 03/10/2026
-- LinkedIn, aide Marketing Solutions : LinkedIn's advertising cost and pricing <https://www.linkedin.com/help/lms/answer/a420561>, relevée le 03/10/2026
+- Google Ads, aide : Return on investment (ROI) <https://support.google.com/google-ads/answer/14090?hl=en>, relevée le 11/12/2026
+- Google Ads, aide : À propos des enchères au CPA cible (About Target CPA bidding, page sans date) <https://support.google.com/google-ads/answer/6268632>, relevée le 11/12/2026
+- Google Ads, aide : À propos des enchères au ROAS cible (About Target ROAS bidding, page sans date) <https://support.google.com/google-ads/answer/6268637>, relevée le 11/12/2026
+- LinkedIn, aide Marketing Solutions : Campaign bidding strategies <https://www.linkedin.com/help/lms/answer/a421112/campaign-bidding-strategies-overview?lang=en>, relevée le 11/12/2026
+- LinkedIn, aide Marketing Solutions : LinkedIn's advertising cost and pricing <https://www.linkedin.com/help/lms/answer/a420561>, relevée le 11/12/2026
 
 ## Faire voter les associés et préparer le procès-verbal (`pv-decisions-associes-fr`)
 
@@ -2097,8 +2099,8 @@ Aucune source datée n'est rattachée à cette compétence.
 ## Préparer l'audit Qualiopi de mon organisme de formation (`qualiopi-audit-fr`)
 
 - Certifopac - Analyse du guide Qualiopi <https://certifopac.fr/qualiopi/referentiel/version-9/>, relevée le 10/10/2026
-- Entreprendre Service-Public - « Déclaration d'activité des formateurs et organismes de formation » (F19087), vérifié le 27/11/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F19087>, relevée le 10/10/2026
-- Legifrance - decret 2019-565 du 6 juin 2019 RNQ <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038565259/>, relevée le 03/10/2026
+- Entreprendre Service-Public - « Déclaration d'activité des formateurs et organismes de formation » (F19087), vérifié le 27/11/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F19087>, relevée le 11/12/2026
+- Legifrance - decret 2019-565 du 6 juin 2019 RNQ <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000038565259/>, relevée le 11/12/2026
 - Légifrance - Annexe au référentiel national qualité, version applicable jusqu'au 31 octobre 2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038591641>, relevée le 29/11/2026
 - Légifrance - Annexe au référentiel national qualité, version en vigueur au 1er novembre 2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054612711>, relevée le 29/11/2026
 - Légifrance - Arrêté du 28 octobre 2026 relatif aux modalités d'audit et d'accréditation (NOR TRSD2609878A) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055041105>, relevée le 29/11/2026
@@ -2151,15 +2153,15 @@ Aucune source datée n'est rattachée à cette compétence.
 ## Relancer un devis resté sans réponse (`relance-devis-fr`)
 
 - 13 Real Alternatives to Cold Calling That Build Pipeline <https://salesgravy.com/4-alternatives-to-cold-calling/>, relevée le 10/10/2026
-- Four follow-up messages that are getting you ghosted. And three that won't. <https://www.linkedin.com/posts/josh-braun_four-follow-up-messages-that-are-getting-activity-6832629701937389568-etWc>, relevée le 19/09/2026
-- How Many Touches Does It Take to Make a Sale? <https://www.rainsalestraining.com/blog/how-many-touches-does-it-take-to-make-a-sale>, relevée le 10/10/2026
-- How to Follow Up Without Being a Pest <https://joshbraun.com/how-to-follow-up-without-being-a-pest/>, relevée le 10/10/2026
-- The Science of Scaling <https://www.stage2.capital/science-of-scaling>, relevée le 10/10/2026
+- Four follow-up messages that are getting you ghosted. And three that won't. <https://www.linkedin.com/posts/josh-braun_four-follow-up-messages-that-are-getting-activity-6832629701937389568-etWc>, relevée le 11/12/2026
+- How Many Touches Does It Take to Make a Sale? <https://www.rainsalestraining.com/blog/how-many-touches-does-it-take-to-make-a-sale>, relevée le 11/12/2026
+- How to Follow Up Without Being a Pest <https://joshbraun.com/how-to-follow-up-without-being-a-pest/>, relevée le 11/12/2026
+- The Science of Scaling <https://www.stage2.capital/science-of-scaling>, relevée le 11/12/2026
 
 ## Se faire payer une facture en retard (`relances-impayes-fr`)
 
-- Assistant-juridique.fr, Pénalités de retard de paiement : mode de calcul (base TTC, retard sur plusieurs semestres) <https://www.assistant-juridique.fr/penalites_retard.jsp>, relevée le 27/09/2026
-- Bpifrance Création, Taux des pénalités de retard (formule de calcul, indemnité de 40 EUR) <https://bpifrance-creation.fr/boiteaoutils/taux-penalites-retard>, relevée le 27/09/2026
+- Assistant-juridique.fr, Pénalités de retard de paiement : mode de calcul (base TTC, retard sur plusieurs semestres) <https://www.assistant-juridique.fr/penalites_retard.jsp>, relevée le 11/12/2026
+- Bpifrance Création, Taux des pénalités de retard (formule de calcul, indemnité de 40 EUR) <https://bpifrance-creation.fr/boiteaoutils/taux-penalites-retard>, relevée le 11/12/2026
 - Code civil, article 1231-6 (intérêts au taux légal à compter de la mise en demeure) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032010133>, relevée le 29/11/2026
 - Code de commerce, article L121-1 (définition du commerçant), version en vigueur depuis le 21/09/2000 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219167>, relevée le 29/11/2026
 - Code de commerce, article L210-1 (sociétés commerciales par leur forme), version en vigueur depuis le 21/09/2000 ; société à associé unique : articles L223-1 (SARL) et L227-1 (SAS) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006222344>, relevée le 19/11/2026
@@ -2172,7 +2174,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - DGCCRF - fiche pratique « Délais de prescription », écrite le 16/10/2023 <https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/delais-de-prescription>, relevée le 10/10/2026
 - Direct Recouvrement et Legalstart, prescription d'une facture impayée (C. com. L110-4, C. consom. L218-2) <https://www.legalstart.fr/fiches-pratiques/recouvrement/delai-prescription-facture/>, relevée le 27/09/2026
 - Décret n° 2026-96 du 16/02/2026 portant réforme de l'injonction de payer (applicable au 01/09/2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053493970>, relevée le 29/11/2026
-- FNTP, Taux BCE et taux de l'intérêt légal : ce qu'il faut savoir (01/07/2026, modifié le 16/09/2026) <https://www.fntp.fr/taux-bce-et-taux-de-linteret-legal-ce-quil-faut-savoir/>, relevée le 27/09/2026
+- FNTP, Taux BCE et taux de l'intérêt légal : ce qu'il faut savoir (01/07/2026, modifié le 16/09/2026) <https://www.fntp.fr/taux-bce-et-taux-de-linteret-legal-ce-quil-faut-savoir/>, relevée le 11/12/2026
 - LegiFiscal, Taux d'intérêt légal pour le 2d semestre 2026 (arrêté du 26/06/2026, JO du 30/06/2026) <https://www.legifiscal.fr/actualites-fiscales/4555-taux-interet-legal-2d-semestre-2026.html>, relevée le 27/09/2026
 - Légifrance, Code civil, article 2231 (LEGIARTI000019017290, version en vigueur depuis le 19/06/2008) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019017290>, relevée le 29/11/2026
 - Légifrance, Code civil, article 2240 (LEGIARTI000019017366, version en vigueur depuis le 19/06/2008) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019017366>, relevée le 29/11/2026
@@ -2233,8 +2235,8 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code de la consommation, article L132-2 (Légifrance, version du 12/05/2024) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532070>, relevée le 18/11/2026
 - Code de la sécurité intérieure, article L320-1 (Légifrance, version du 01/01/2020) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039182525>, relevée le 18/11/2026
 - Droit à l'image et respect de la vie privée (Service Public, fiche F32103, vérifiée le 06/05/2022) <https://www.service-public.fr/particuliers/vosdroits/F32103>, relevée le 18/11/2026
-- Gary Vaynerchuk, Document, Don't create: Creating Content that Builds Your Personal Brand, garyvaynerchuk.com, 01/12/2016 <https://garyvaynerchuk.com/creating-content-that-builds-your-personal-brand/>, relevée le 03/10/2026
-- Joe Pulizzi, 7 Steps to Build a Successful Long-Term Content Model, Content Marketing Institute, 24/05/2021 <https://contentmarketinginstitute.com/content-marketing-strategy/7-steps-to-build-a-successful-long-term-content-model>, relevée le 03/10/2026
+- Gary Vaynerchuk, Document, Don't create: Creating Content that Builds Your Personal Brand, garyvaynerchuk.com, 01/12/2016 <https://garyvaynerchuk.com/creating-content-that-builds-your-personal-brand/>, relevée le 11/12/2026
+- Joe Pulizzi, 7 Steps to Build a Successful Long-Term Content Model, Content Marketing Institute, 24/05/2021 <https://contentmarketinginstitute.com/content-marketing-strategy/7-steps-to-build-a-successful-long-term-content-model>, relevée le 11/12/2026
 - Loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, article 20 (Légifrance) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000018048180>, relevée le 18/11/2026
 - Loi n° 2023-451 du 9 juin 2023 visant à encadrer l'influence commerciale, article 1er (Légifrance, version du 08/11/2024) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050468930>, relevée le 18/11/2026
 - Loi n° 2023-451 du 9 juin 2023, article 4 (Légifrance, version du 01/07/2026 au 31/12/2026 ; version du 01/01/2027 : https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054402940) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051556880>, relevée le 03/10/2026
@@ -2242,15 +2244,15 @@ Aucune source datée n'est rattachée à cette compétence.
 - Loi n° 2023-451 du 9 juin 2023, article 5-2 (Légifrance, version du 08/11/2024) et Code de la consommation, article L121-3 (version du 28/05/2022) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050457275>, relevée le 18/11/2026
 - Loi n° 2023-451 du 9 juin 2023, article 8 (Légifrance, version du 11/06/2023) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047665811>, relevée le 18/11/2026
 - Rand Fishkin, Zero Clicks Does Not Mean Zero Sales, SparkToro, 20/05/2025 ; 4 Ways to Distribute Content on Social Media, SparkToro, 16/08/2023 <https://sparktoro.com/blog/zero-clicks-does-not-mean-zero-sales/>, relevée le 03/10/2026
-- Rochi Zalani, How Often to Post on Social Media in 2026: A Data-Backed Guide, Buffer, 13/01/2026 <https://buffer.com/resources/how-often-post-social-media/>, relevée le 03/10/2026
+- Rochi Zalani, How Often to Post on Social Media in 2026: A Data-Backed Guide, Buffer, 13/01/2026 <https://buffer.com/resources/how-often-post-social-media/>, relevée le 11/12/2026
 - Seth Godin, The minimum viable audience, Seth's Blog, 20/03/2019 <https://seths.blog/2019/03/the-minimum-viable-audience-2/>, relevée le 03/10/2026
 
 ## Ma retraite de dirigeant : trimestres, rachat, cumul (`retraite-dirigeant-fr`)
 
-- Assurance retraite, Cumuler un emploi et ma retraite (cumul intégral et cumul plafonné) <https://www.lassuranceretraite.fr/portail-info/home/actif/montant-retraite/cumuler-emploi-retraite.html>, relevée le 04/10/2026
-- Assurance retraite, Racheter des trimestres (conditions du versement pour la retraite et du rachat Madelin des travailleurs indépendants) <https://www.lassuranceretraite.fr/portail-info/home/actif/ma-carriere/rachat-trimestres-retraite.html>, relevée le 04/10/2026
-- Assurance retraite, circulaire Cnav 2025-33 du 23/12/2025 (Revalorisation du Smic au 1er janvier 2026 et incidences en matière de législation vieillesse : salaire à retenir par trimestre, cotisations des travailleurs indépendants, assiette minimale) <https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2025_33_23122025.pdf>, relevée le 04/10/2026
-- Assurance retraite, circulaire Cnav 2026-04 du 05/02/2026 (Versement pour la retraite : coût du versement, barème applicable aux demandes déposées en 2026) <https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2026_04_05022026.pdf>, relevée le 04/10/2026
+- Assurance retraite, Cumuler un emploi et ma retraite (cumul intégral et cumul plafonné) <https://www.lassuranceretraite.fr/portail-info/home/actif/montant-retraite/cumuler-emploi-retraite.html>, relevée le 11/12/2026
+- Assurance retraite, Racheter des trimestres (conditions du versement pour la retraite et du rachat Madelin des travailleurs indépendants) <https://www.lassuranceretraite.fr/portail-info/home/actif/ma-carriere/rachat-trimestres-retraite.html>, relevée le 11/12/2026
+- Assurance retraite, circulaire Cnav 2025-33 du 23/12/2025 (Revalorisation du Smic au 1er janvier 2026 et incidences en matière de législation vieillesse : salaire à retenir par trimestre, cotisations des travailleurs indépendants, assiette minimale) <https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2025_33_23122025.pdf>, relevée le 11/12/2026
+- Assurance retraite, circulaire Cnav 2026-04 du 05/02/2026 (Versement pour la retraite : coût du versement, barème applicable aux demandes déposées en 2026) <https://legislation.lassuranceretraite.fr/Pdf/circulaire_cnav_2026_04_05022026.pdf>, relevée le 11/12/2026
 - Code de la sécurité sociale, art. L161-17-2 (âge d'ouverture du droit à pension de retraite, version issue de la loi n° 2025-1403 du 30 décembre 2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280889>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. L161-17-3 (durée d'assurance nécessaire pour le taux plein, version issue de la loi n° 2025-1403 du 30 décembre 2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053280903>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. L351-14-1 (versement pour la retraite : études supérieures et années incomplètes, douze trimestres au plus) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047452730>, relevée le 18/11/2026
@@ -2260,15 +2262,15 @@ Aucune source datée n'est rattachée à cette compétence.
 
 ## Tenir le registre des données personnelles (RGPD) (`rgpd-registre-traitements-fr`)
 
-- CNIL - texte du RGPD, chapitre IV, article 30 (registre des activités de traitement) <https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4>, relevée le 10/10/2026
+- CNIL - texte du RGPD, chapitre IV, article 30 (registre des activités de traitement) <https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4>, relevée le 11/12/2026
 - CNIL, guide pratique des durées de conservation (version juillet 2020) <https://www.cnil.fr/sites/cnil/files/atoms/files/guide_durees_de_conservation.pdf>, relevée le 19/11/2026
 - CNIL, les durées de conservation des données <https://www.cnil.fr/fr/les-durees-de-conservation-des-donnees>, relevée le 19/11/2026
 - CNIL, nouveau modèle de registre simplifié <https://www.cnil.fr/fr/la-cnil-publie-un-nouveau-modele-de-registre-simplifie>, relevée le 27/09/2026
 - CNIL, prospection commerciale par courrier électronique, SMS-MMS et automate d'appel (10/06/2026) <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 19/11/2026
 - CNIL, prospection commerciale par téléphone (hors automate d'appel) : quelles sont les règles ? (10/06/2026) <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 19/11/2026
 - CNIL, référentiel des durées de conservation, gestion des ressources humaines (PDF, mise à jour des lignes au 29/01/2026) <https://www.cnil.fr/sites/default/files/2026-04/referentiel_durees_de_conservation_gestion_des_ressources_humaines.pdf>, relevée le 19/11/2026
-- Guide pratique de sensibilisation au RGPD pour les TPE et PME <https://www.cnil.fr/sites/default/files/atoms/files/bpi-cnil-rgpd_guide-tpe-pme.pdf>, relevée le 20/09/2026
-- Le registre des activites de traitement <https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement>, relevée le 20/09/2026
+- Guide pratique de sensibilisation au RGPD pour les TPE et PME <https://www.cnil.fr/sites/default/files/atoms/files/bpi-cnil-rgpd_guide-tpe-pme.pdf>, relevée le 11/12/2026
+- Le registre des activites de traitement <https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement>, relevée le 11/12/2026
 - Loi n° 2018-493 du 20 juin 2018 relative a la protection des donnees personnelles <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037085952/>, relevée le 18/11/2026
 - Loi n° 78-17 du 6 janvier 1978 relative a l'informatique, aux fichiers et aux libertes <https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000886460>, relevée le 20/09/2026
 - Légifrance, Code de la consommation, L223-1, L223-2, R223-1 à R223-3 (versions en vigueur au 11/08/2026) ; Code du travail D3243-8 et L1134-5 ; Code de commerce L123-22 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830285>, relevée le 19/11/2026
@@ -2295,20 +2297,20 @@ Aucune source datée n'est rattachée à cette compétence.
 - EUR-Lex - CJUE, arrêt C-19/03 <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62003CJ0019>, relevée le 03/08/2026
 - EUR-Lex - Règlement (CE) n° 1103/97, article 5 <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A31997R1103>, relevée le 03/08/2026
 - Légifrance - Accords de branche et conventions collectives (liste IDCC) <https://www.legifrance.gouv.fr/liste/idcc>, relevée le 26/08/2026
-- Ministère du Travail — fiche « La rupture conventionnelle du contrat de travail à durée indéterminée » (Code du travail numérique) <https://code.travail.gouv.fr/fiche-ministere-travail/la-rupture-conventionnelle-du-contrat-de-travail-a-duree-indeterminee>, relevée le 10/10/2026
-- Service-Public - Rupture conventionnelle d'un salarié du privé <https://www.service-public.gouv.fr/particuliers/vosdroits/F19030>, relevée le 10/10/2026
-- Service-Public, Rupture conventionnelle d'un salarié du privé (F19030, vérifié le 26 juin 2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F19030>, relevée le 10/10/2026
+- Ministère du Travail — fiche « La rupture conventionnelle du contrat de travail à durée indéterminée » (Code du travail numérique) <https://code.travail.gouv.fr/fiche-ministere-travail/la-rupture-conventionnelle-du-contrat-de-travail-a-duree-indeterminee>, relevée le 11/12/2026
+- Service-Public - Rupture conventionnelle d'un salarié du privé <https://www.service-public.gouv.fr/particuliers/vosdroits/F19030>, relevée le 11/12/2026
+- Service-Public, Rupture conventionnelle d'un salarié du privé (F19030, vérifié le 26 juin 2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F19030>, relevée le 11/12/2026
 - economie.gouv.fr - Ce qui change au 1er janvier 2026 (plafonds sociaux) <https://www.economie.gouv.fr/entreprises/entreprises-ce-qui-change-au-1er-janvier-2026-0>, relevée le 10/10/2026
-- Éditions Tissot, Rupture conventionnelle : les principales erreurs à éviter (23/12/2024) <https://www.editions-tissot.fr/actualite/droit-du-travail/rupture-conventionnelle-les-principales-erreurs-a-eviter>, relevée le 10/10/2026
+- Éditions Tissot, Rupture conventionnelle : les principales erreurs à éviter (23/12/2024) <https://www.editions-tissot.fr/actualite/droit-du-travail/rupture-conventionnelle-les-principales-erreurs-a-eviter>, relevée le 11/12/2026
 
 ## Mettre fin à une période d'essai (`rupture-periode-essai-fr`)
 
-- Code du travail numérique - Modèle de rupture de période d'essai par l'employeur <https://code.travail.gouv.fr/modeles-de-courriers/rupture-de-periode-dessai-par-lemployeur>, relevée le 10/10/2026
+- Code du travail numérique - Modèle de rupture de période d'essai par l'employeur <https://code.travail.gouv.fr/modeles-de-courriers/rupture-de-periode-dessai-par-lemployeur>, relevée le 11/12/2026
 - Cour de cassation - chambre sociale, 11 septembre 2019, pourvoi 17-21.976 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000039122832>, relevée le 09/08/2026
 - Cour de cassation - chambre sociale, 26 janvier 2011, pourvoi 09-42.492 <https://www.courdecassation.fr/decision/export/613727aecd5801467742d339/1>, relevée le 19/07/2026
 - EUR-Lex - CJUE, arrêt C-19/03 <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62003CJ0019>, relevée le 03/08/2026
 - EUR-Lex - Règlement (CE) n° 1103/97, article 5 <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A31997R1103>, relevée le 03/08/2026
-- Entreprendre Service-Public - « Période d'essai pour un salarié » (F1643), vérifié le 12/08/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F1643>, relevée le 10/10/2026
+- Entreprendre Service-Public - « Période d'essai pour un salarié » (F1643), vérifié le 12/08/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F1643>, relevée le 11/12/2026
 - Legifrance - Code du travail D1234-6 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029544357>, relevée le 18/11/2026
 - Legifrance - Code du travail L1121-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045389811>, relevée le 18/11/2026
 - Legifrance - Code du travail L1132-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045391841>, relevée le 18/11/2026
@@ -2332,8 +2334,8 @@ Aucune source datée n'est rattachée à cette compétence.
 - Legifrance - Code du travail L1332-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000025560074>, relevée le 18/11/2026
 - Legifrance - Code du travail L6222-18 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037386025>, relevée le 18/11/2026
 - Legifrance - Code du travail R1234-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816309>, relevée le 18/11/2026
-- Service-Public - Documents de fin de contrat <https://www.service-public.gouv.fr/particuliers/vosdroits/F21789>, relevée le 10/10/2026
-- Service-Public - Période probatoire F13893 <https://www.service-public.fr/particuliers/vosdroits/F13893>, relevée le 10/10/2026
+- Service-Public - Documents de fin de contrat <https://www.service-public.gouv.fr/particuliers/vosdroits/F21789>, relevée le 11/12/2026
+- Service-Public - Période probatoire F13893 <https://www.service-public.fr/particuliers/vosdroits/F13893>, relevée le 11/12/2026
 - Éditions Tissot - Actualité du droit du travail <https://www.editions-tissot.fr/actualite/droit-du-travail>, relevée le 10/10/2026
 
 ## Sanctionner un salarié, gérer une démission ou un abandon de poste (`sanction-demission-abandon-fr`)
@@ -2432,26 +2434,26 @@ Aucune source datée n'est rattachée à cette compétence.
 ## Concevoir une séquence multicanale (`sequence-multicanale`)
 
 - 13 Real Alternatives to Cold Calling That Build Pipeline <https://salesgravy.com/4-alternatives-to-cold-calling/>, relevée le 10/10/2026
-- Be Cheeky <https://joshbraun.com/be-cheeky/>, relevée le 10/10/2026
-- Communications par voie electronique aux prospects et clients : quelles regles respecter ? <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 19/09/2026
+- Be Cheeky <https://joshbraun.com/be-cheeky/>, relevée le 11/12/2026
+- Communications par voie electronique aux prospects et clients : quelles regles respecter ? <https://www.cnil.fr/fr/communication-electronique-quelles-regles>, relevée le 11/12/2026
 - Customer Development is Not a Focus Group <https://steveblank.com/2009/11/30/customer-development-is-not-a-focus-group/>, relevée le 19/09/2026
 - Flip the Script, personalization at scale <https://www.flipthescript.com/>, relevée le 10/10/2026
-- Four follow-up messages that are getting you ghosted. And three that won't. <https://www.linkedin.com/posts/josh-braun_four-follow-up-messages-that-are-getting-activity-6832629701937389568-etWc>, relevée le 19/09/2026
-- How Many Touches Does It Take to Make a Sale? <https://www.rainsalestraining.com/blog/how-many-touches-does-it-take-to-make-a-sale>, relevée le 10/10/2026
-- How to Follow Up Without Being a Pest <https://joshbraun.com/how-to-follow-up-without-being-a-pest/>, relevée le 10/10/2026
+- Four follow-up messages that are getting you ghosted. And three that won't. <https://www.linkedin.com/posts/josh-braun_four-follow-up-messages-that-are-getting-activity-6832629701937389568-etWc>, relevée le 11/12/2026
+- How Many Touches Does It Take to Make a Sale? <https://www.rainsalestraining.com/blog/how-many-touches-does-it-take-to-make-a-sale>, relevée le 11/12/2026
+- How to Follow Up Without Being a Pest <https://joshbraun.com/how-to-follow-up-without-being-a-pest/>, relevée le 11/12/2026
 - How to Prospect for New Clients and Keep Your Pipeline Full <https://salesgravy.com/three-steps-to-engaging-new-prospects/>, relevée le 10/10/2026
-- Increase Your Sales Email Reply Rate: 4 Data-Backed Methods <https://www.gong.io/blog/4-data-backed-ways-to-increase-your-email-reply-rate-and-book-that-meeting>, relevée le 19/09/2026
-- La prospection commerciale par courrier electronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 19/09/2026
-- La prospection commerciale par courrier electronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique>, relevée le 10/10/2026
-- Launching High-Performing Campaigns <https://predictablerevenue.com/blog/launching-high-performing-campaigns/>, relevée le 10/10/2026
-- LinkedIn User Agreement <https://www.linkedin.com/legal/user-agreement>, relevée le 09/08/2026
+- Increase Your Sales Email Reply Rate: 4 Data-Backed Methods <https://www.gong.io/blog/4-data-backed-ways-to-increase-your-email-reply-rate-and-book-that-meeting>, relevée le 11/12/2026
+- La prospection commerciale par courrier electronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique>, relevée le 11/12/2026
+- La prospection commerciale par courrier electronique, SMS-MMS et automate d'appel <https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel>, relevée le 11/12/2026
+- Launching High-Performing Campaigns <https://predictablerevenue.com/blog/launching-high-performing-campaigns/>, relevée le 11/12/2026
+- LinkedIn User Agreement <https://www.linkedin.com/legal/user-agreement>, relevée le 11/12/2026
 - Légifrance - Code de la consommation, art. L223-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830285>, relevée le 29/11/2026
 - Légifrance - Code des postes et des communications électroniques, art. L34-5 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155961>, relevée le 29/11/2026
-- Prospection commerciale par telephone (hors automate d'appel) : quelles sont les regles ? <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 19/09/2026
-- Sales Cadence <https://www.gong.io/blog/sales-cadence/>, relevée le 10/10/2026
-- The Predictable Revenue Methodology <https://predictablerevenue.com/methodology>, relevée le 10/10/2026
-- The Sales Development Playbook <https://www.amazon.com/dp/0692622039>, relevée le 30/08/2026
-- The Science of Scaling <https://www.stage2.capital/science-of-scaling>, relevée le 10/10/2026
+- Prospection commerciale par telephone (hors automate d'appel) : quelles sont les regles ? <https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles>, relevée le 11/12/2026
+- Sales Cadence <https://www.gong.io/blog/sales-cadence/>, relevée le 11/12/2026
+- The Predictable Revenue Methodology <https://predictablerevenue.com/methodology>, relevée le 11/12/2026
+- The Sales Development Playbook <https://www.amazon.com/dp/0692622039>, relevée le 11/12/2026
+- The Science of Scaling <https://www.stage2.capital/science-of-scaling>, relevée le 11/12/2026
 
 ## Franchir 11 et 50 salariés (`seuils-effectif-11-50-fr`)
 
@@ -2528,9 +2530,9 @@ Aucune source datée n'est rattachée à cette compétence.
 - Coût de la création d'une entreprise individuelle (F23282) <https://entreprendre.service-public.gouv.fr/vosdroits/F23282>, relevée le 29/11/2026
 - Coût des formalités de création d'entreprise (F37688) <https://entreprendre.service-public.gouv.fr/vosdroits/F37688>, relevée le 29/11/2026
 - Formalités : découvrez le tarif 2026 des annonces légales (A18724) <https://entreprendre.service-public.gouv.fr/actualites/A18724>, relevée le 29/11/2026
-- L'essentiel du statut (autoentrepreneur.urssaf.fr) <https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/lessentiel-du-statut.html>, relevée le 29/11/2026
+- L'essentiel du statut (autoentrepreneur.urssaf.fr) <https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/lessentiel-du-statut.html>, relevée le 11/12/2026
 - Le versement libératoire (impots.gouv.fr) <https://www.impots.gouv.fr/professionnel/le-versement-liberatoire>, relevée le 29/11/2026
-- Micro-entreprise : que se passe-t-il quand le seuil de chiffre d'affaires est dépassé ? et Conséquences d'un dépassement des seuils du micro-entrepreneur (F32353) <https://entreprendre.service-public.gouv.fr/vosdroits/F32353>, relevée le 29/11/2026
+- Micro-entreprise : que se passe-t-il quand le seuil de chiffre d'affaires est dépassé ? et Conséquences d'un dépassement des seuils du micro-entrepreneur (F32353) <https://entreprendre.service-public.gouv.fr/vosdroits/F32353>, relevée le 11/12/2026
 - Modalités d'adhésion au versement libératoire de l'impôt sur le revenu en 2026 <https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/toutes-les-actualites/modalites-dadhesion-au-verseme-2.html>, relevée le 29/11/2026
 - Plafond micro-entreprise 2026 : seuils, prorata, dépassement <https://lentreprisefacile.fr/blog/plafond-micro-entreprise-2026-seuils-prorata-depassement/>, relevée le 29/11/2026
 - Protection sociale du dirigeant (F38152) <https://entreprendre.service-public.gouv.fr/vosdroits/F38152>, relevée le 29/11/2026
@@ -2577,7 +2579,7 @@ Aucune source datée n'est rattachée à cette compétence.
 ## Fixer mon tarif journalier ou horaire (`tarif-journalier-freelance-fr`)
 
 - BOFiP-Impôts, BOI-TVA-DECLA-40-10-10 (version du 01/07/2026), franchise en base : limites et année de création <https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701>, relevée le 29/11/2026
-- Bpifrance Création, Comment fixer ses prix dans un projet de création d'entreprise ? <https://bpifrance-creation.fr/encyclopedie/letude-marche/determiner-sa-strategie/comment-fixer-ses-prix-projet-creation>, relevée le 07/10/2026
+- Bpifrance Création, Comment fixer ses prix dans un projet de création d'entreprise ? <https://bpifrance-creation.fr/encyclopedie/letude-marche/determiner-sa-strategie/comment-fixer-ses-prix-projet-creation>, relevée le 11/12/2026
 - Code de la sécurité sociale, art. D613-4, version applicable à compter du 01/01/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052218738>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. D613-4, version du 01/01/2025 au 31/12/2025 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049624097>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. D613-4, version du 01/07/2024 au 31/12/2024 (taux global de cotisations de la micro-entreprise) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049624068>, relevée le 18/11/2026
@@ -2594,31 +2596,31 @@ Aucune source datée n'est rattachée à cette compétence.
 - Service-Public Entreprendre, Aide à la création ou à la reprise d'une entreprise (Acre), F11677 (vérifié par l'éditeur le 01/07/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F11677>, relevée le 29/11/2026
 - Service-Public Entreprendre, Cotisation foncière des entreprises, F23547 (vérifié par l'éditeur le 02/04/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23547>, relevée le 29/11/2026
 - Service-Public Entreprendre, Franchise en base de TVA, F21746 (vérifié par l'éditeur le 01/01/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F21746>, relevée le 29/11/2026
-- Service-Public Entreprendre, Quelles conséquences pour un micro-entrepreneur qui dépasse les seuils de chiffre d'affaires ? (vérifié par l'éditeur le 21/02/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F32353>, relevée le 07/10/2026
+- Service-Public Entreprendre, Quelles conséquences pour un micro-entrepreneur qui dépasse les seuils de chiffre d'affaires ? (vérifié par l'éditeur le 21/02/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F32353>, relevée le 11/12/2026
 - Service-Public Entreprendre, Régime fiscal de la micro-entreprise, F23267 (vérifié par l'éditeur le 13/05/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23267>, relevée le 29/11/2026
 - Urssaf, autoentrepreneur.urssaf.fr, L'essentiel du statut <https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/lessentiel-du-statut.html>, relevée le 29/11/2026
 
 ## Tester une idée avant de la lancer (`tester-une-idee`)
 
-- Alberto Savoia, Pretotype Planning Canvas (fiche de planification, version de Chris Callaghan) sur albertosavoia.com <https://www.albertosavoia.com/uploads/1/4/0/9/14099067/pretotyping_planning_canvas_by_chris_callaghan.pdf>, relevée le 11/10/2026
-- Alberto Savoia, The Right It: Why So Many Ideas Fail and How to Make Sure Yours Succeed, HarperOne (extrait mis en ligne, avec glossaire), relevée le 11/10/2026
-- Ash Maurya, page personnelle (ashmaurya.com) <https://ashmaurya.com/>, relevée le 11/10/2026
+- Alberto Savoia, Pretotype Planning Canvas (fiche de planification, version de Chris Callaghan) sur albertosavoia.com <https://www.albertosavoia.com/uploads/1/4/0/9/14099067/pretotyping_planning_canvas_by_chris_callaghan.pdf>, relevée le 11/12/2026
+- Alberto Savoia, The Right It: Why So Many Ideas Fail and How to Make Sure Yours Succeed, HarperOne (extrait mis en ligne, avec glossaire), relevée le 11/12/2026
+- Ash Maurya, page personnelle (ashmaurya.com) <https://ashmaurya.com/>, relevée le 11/12/2026
 - Clayton Christensen et coauteurs, Know Your Customers' « Jobs to Be Done », Harvard Business Review, septembre 2016 <https://hbr.org/2016/09/know-your-customers-jobs-to-be-done>, relevée le 29/11/2026
-- Eric Ries, billet de blog sur le produit minimum viable (startuplessonslearned.com, adresse de 2009/03) <https://www.startuplessonslearned.com/2009/03/minimum-viable-product.html>, relevée le 11/10/2026
-- Eric Ries, billet de blog sur le produit minimum viable (startuplessonslearned.com, adresse de 2009/08) <https://www.startuplessonslearned.com/2009/08/minimum-viable-product-guide.html>, relevée le 11/10/2026
-- Eric Ries, billet sur les indicateurs flatteurs (startuplessonslearned.com, 2009-12) <https://www.startuplessonslearned.com/2009/12/why-vanity-metrics-are-dangerous.html>, relevée le 11/10/2026
-- Eric Ries, billet « What is Customer Development » (startuplessonslearned.com, 2008-11) <https://www.startuplessonslearned.com/2008/11/what-is-customer-development.html>, relevée le 11/10/2026
+- Eric Ries, billet de blog sur le produit minimum viable (startuplessonslearned.com, adresse de 2009/03) <https://www.startuplessonslearned.com/2009/03/minimum-viable-product.html>, relevée le 11/12/2026
+- Eric Ries, billet de blog sur le produit minimum viable (startuplessonslearned.com, adresse de 2009/08) <https://www.startuplessonslearned.com/2009/08/minimum-viable-product-guide.html>, relevée le 11/12/2026
+- Eric Ries, billet sur les indicateurs flatteurs (startuplessonslearned.com, 2009-12) <https://www.startuplessonslearned.com/2009/12/why-vanity-metrics-are-dangerous.html>, relevée le 11/12/2026
+- Eric Ries, billet « What is Customer Development » (startuplessonslearned.com, 2008-11) <https://www.startuplessonslearned.com/2008/11/what-is-customer-development.html>, relevée le 11/12/2026
 - Greg Guest, Emily Namey, Mario Chen, A simple method to assess and report thematic saturation in qualitative research, PLOS ONE 15(5) : e0232076, 05/05/2020 <https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0232076>, relevée le 03/12/2026
 - Jason Cohen, Make your MVP a SLC instead, A Smart Bear, 22/08/2017 <https://asmartbear.com/slc/slc.pdf>, relevée le 11/10/2026
 - LEANSpark, page du Lean Canvas <https://leanspark.ai/leancanvas>, relevée le 11/10/2026
 - Maria Rosala, How Many Participants for a UX Interview?, Nielsen Norman Group, 31/10/2021 <https://www.nngroup.com/articles/interview-sample-size/>, relevée le 03/12/2026
 - Michael Lynch, compte rendu de lecture de The Mom Test (mtlynch.io) <https://mtlynch.io/book-reports/the-mom-test/>, relevée le 03/12/2026
-- Pretotyping.org, présentation du prétotypage (Alberto Savoia) <https://www.pretotyping.org/>, relevée le 11/10/2026
-- Product Compass, How to Build the Right Product with Alberto Savoia (article, accès partiellement payant) <https://www.productcompass.pm/p/how-to-build-the-right-product-with>, relevée le 11/10/2026
-- Rob Fitzpatrick, The Mom Test (page du livre, momtestbook.com) <https://www.momtestbook.com/>, relevée le 11/10/2026
+- Pretotyping.org, présentation du prétotypage (Alberto Savoia) <https://www.pretotyping.org/>, relevée le 11/12/2026
+- Product Compass, How to Build the Right Product with Alberto Savoia (article, accès partiellement payant) <https://www.productcompass.pm/p/how-to-build-the-right-product-with>, relevée le 11/12/2026
+- Rob Fitzpatrick, The Mom Test (page du livre, momtestbook.com) <https://www.momtestbook.com/>, relevée le 11/12/2026
 - Steve Blank, What's a Startup? First Principles (steveblank.com), 25/01/2010 <https://steveblank.com/2010/01/25/whats-a-startup-first-principles/>, relevée le 11/10/2026
 - Steve Blank, pages de la rubrique développement client de son blog (steveblank.com) <https://steveblank.com/category/customer-development/>, relevée le 11/10/2026
-- Université de Waterloo, diapositives de cours sur l'entretien sur le problème (cours qui cite Running Lean, O'Reilly, 2012) <https://student.cs.uwaterloo.ca/~cs445/Winter2026/Week02/02e_ProblemInterview_slides.pdf>, relevée le 11/10/2026
+- Université de Waterloo, diapositives de cours sur l'entretien sur le problème (cours qui cite Running Lean, O'Reilly, 2012) <https://student.cs.uwaterloo.ca/~cs445/Winter2026/Week02/02e_ProblemInterview_slides.pdf>, relevée le 11/12/2026
 - Wikipédia (en anglais), Customer development <https://en.wikipedia.org/wiki/Customer_development>, relevée le 11/10/2026
 - Yevgeniy Brikman, compte rendu de lecture de The Mom Test (ybrikman.com), 29/03/2023 <https://www.ybrikman.com/blog/2023/03/29/the-mom-test/>, relevée le 03/12/2026
 
@@ -2686,9 +2688,9 @@ Aucune source datée n'est rattachée à cette compétence.
 - Code de la sécurité sociale, article R243-6 : dates limites de paiement des cotisations et de dépôt de la DSN <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 29/11/2026
 - Code general des impots, article 1668 (acomptes d'impot sur les societes) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033836779>, relevée le 29/11/2026
 - Code general des impots, article 1679 quinquies (cotisation fonciere des entreprises : acompte et solde) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033812199>, relevée le 29/11/2026
-- Harriet Stevenson (Float) : 13-week cash flow forecast <https://www.floatapp.com/blog/13-week-cash-flow-forecast>, relevée le 10/10/2026
+- Harriet Stevenson (Float) : 13-week cash flow forecast <https://www.floatapp.com/blog/13-week-cash-flow-forecast>, relevée le 11/12/2026
 - Samuel Hayot (Hayot Expertise) : Prévisionnel de trésorerie 13 semaines, le construire <https://hayot-expertise.fr/blog/previsionnel-tresorerie-13-semaines-construire>, relevée le 29/11/2026
-- impots.gouv, Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 (actualité) <https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027>, relevée le 04/10/2026
+- impots.gouv, Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 (actualité) <https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027>, relevée le 11/12/2026
 - impots.gouv, Les régimes d'imposition à la TVA <https://www.impots.gouv.fr/professionnel/les-regimes-dimposition-la-tva>, relevée le 03/12/2026
 - impots.gouv, Quels sont les taux de TVA en vigueur en France ? <https://www.impots.gouv.fr/particulier/questions/quels-sont-les-taux-de-tva-en-vigueur-en-france>, relevée le 28/09/2026
 - impots.gouv, TVA (espace professionnel, modifié le 21/05/2026) <https://www.impots.gouv.fr/professionnel/tva>, relevée le 03/12/2026
@@ -2783,7 +2785,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Entreprendre Service Public - Déduction de la TVA sur les achats professionnels (F23569, vérifiée le 24/09/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23569>, relevée le 19/11/2026
 - Notice pour remplir la déclaration n° 3310-CA3 et ses annexes (3310-NOT-CA3-SD, CERFA 50449#29, millésime 2026) <https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5426.pdf>, relevée le 18/11/2026
 - impots.gouv - Comment déduire la TVA sur mes achats (modifié le 14/10/2026) <https://www.impots.gouv.fr/professionnel/questions/comment-deduire-la-tva-sur-mes-achats>, relevée le 19/11/2026
-- impots.gouv - Formulaire 3310-CA3-SD <https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5377.pdf>, relevée le 10/10/2026
+- impots.gouv - Formulaire 3310-CA3-SD <https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5377.pdf>, relevée le 11/12/2026
 - impots.gouv - Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 (actualité du 22/09/2026) <https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027>, relevée le 19/11/2026
 
 ## Facturer la TVA de mes ventes en Europe et déclarer au guichet unique (`tva-ecommerce-europe-oss-fr`)
@@ -2814,7 +2816,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - Légifrance, CGI article 293 D, III (version en vigueur depuis le 01/03/2025) : ajustement des plafonds de la franchise l'année de création <https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577>, relevée le 19/11/2026
 - Légifrance, CGI article 293 F (option pour le paiement de la taxe) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304492>, relevée le 18/11/2026
 - Légifrance, loi n° 2025-127 du 14 février 2025 de finances pour 2025, article 38 (suppression du régime simplifié d'imposition à la TVA) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051173121/2025-02-16>, relevée le 18/11/2026
-- Légifrance, ordonnance n° 2026-671 du 27 juillet 2026 portant divers ajustements du code des impositions sur les biens et services <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054497160>, relevée le 04/10/2026
+- Légifrance, ordonnance n° 2026-671 du 27 juillet 2026 portant divers ajustements du code des impositions sur les biens et services <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054497160>, relevée le 11/12/2026
 - Service-Public Entreprendre, Déclarer et payer la TVA (F23566), vérifiée le 06/11/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23566>, relevée le 19/11/2026
 - impots.gouv.fr, actualité : Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 <https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027>, relevée le 29/11/2026
 
@@ -2827,7 +2829,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - CGI, article 290 (transmission des données de transaction) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546668>, relevée le 18/11/2026
 - Code de commerce, article L123-22 (conservation dix ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219327>, relevée le 18/11/2026
 - Code de commerce, article L441-9 (mentions B2B de paiement) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414397>, relevée le 04/10/2026
-- Livre des procédures fiscales, article L102 B (conservation six ans, dix ans à compter du 2027-01-01) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046869194>, relevée le 04/10/2026
+- Livre des procédures fiscales, article L102 B (conservation six ans, dix ans à compter du 2027-01-01) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046869194>, relevée le 11/12/2026
 
 ## Vendre ou transmettre son entreprise (`vendre-transmettre-entreprise-fr`)
 

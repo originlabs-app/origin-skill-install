@@ -4,7 +4,7 @@ description: "Relancer un devis resté sans réponse. Méthode professionnelle, 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 19/09/2026 et le 10/10/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Relancer un devis resté sans réponse
 
