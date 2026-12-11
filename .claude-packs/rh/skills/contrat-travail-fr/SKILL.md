@@ -137,7 +137,7 @@ moins **25 %** (L3123-22).
   ou le site de l'Urssaf pour une première embauche) ; en ligne obligatoire au-delà de 50 déclarations
   l'année civile précédente ; sinon le papier reste possible, par lettre recommandée avec accusé de réception
   envoyée au plus tard le dernier jour ouvrable avant l'embauche (Service-Public F23107, vérifiée le
-  01/06/2026, lue le 10/10/2026).
+  01/06/2026, lue le 11/12/2026).
 - **Sans DPAE** (même page) : rappel des cotisations ; pénalité administrative de 300 fois le minimum garanti par salarié (L1221-11), soit **1 305 €**
   du 01/06 au 30/11/2026 et **1 317 €** à compter du 01/12/2026 (décret n° 2026-1082, art. 2) ; amende de 1 500 €
   (contravention de 5e classe) ; si l'omission est volontaire, **délit de travail dissimulé** par dissimulation

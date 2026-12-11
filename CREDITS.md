@@ -284,13 +284,13 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code de la sécurité sociale, art. L411-2 (accident de trajet considéré comme accident du travail) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006743008>, relevée le 19/11/2026
 - Code de la sécurité sociale, art. L441-2 (déclaration de l'accident par la victime jusqu'à la fin de la deuxième année) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006743085>, relevée le 19/11/2026
 - Code de la sécurité sociale, art. R313-3 (conditions d'ouverture du droit : 150 heures sur trois mois ou cotisations équivalant à 1 015 fois le SMIC horaire ; au-delà de six mois, 600 heures sur douze mois ou 2 030 fois le SMIC horaire) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047983348>, relevée le 18/11/2026
-- Code de la sécurité sociale, art. R323-1 (délai de carence de trois jours, durée maximale, 360 indemnités journalières sur trois ans ; version du décret n° 2026-866 du 16 septembre 2026, applicable aux arrêts prescrits à compter du 15 octobre 2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054856818>, relevée le 18/11/2026
+- Code de la sécurité sociale, art. R323-1 (délai de carence de trois jours, durée maximale, 360 indemnités journalières sur trois ans ; version du décret n° 2026-866 du 16 septembre 2026, en vigueur depuis le 19/09/2026 ; version antérieure, du 01/01/2016 au 18/09/2026 : durée maximale de trois ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054856818>, relevée le 11/12/2026
 - Code de la sécurité sociale, art. R323-11 (subrogation de l'employeur qui maintient le salaire) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043356691>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. R323-4 (revenu d'activité antérieur : 1/91,25 des trois dernières paies ; version en vigueur depuis le 22/02/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029396172>, relevée le 02/12/2026
 - Code de la sécurité sociale, art. R323-4 (revenu d'activité antérieur : 1/91,25 des trois dernières paies, plafond de 1,4 fois le SMIC du dernier jour du mois précédant l'arrêt) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051226486>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. R323-5 (l'indemnité journalière est égale à la moitié du revenu d'activité antérieur) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043356746>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. R441-3 (déclaration de l'accident par l'employeur sous quarante-huit heures, dimanches et jours fériés non compris) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038423383>, relevée le 19/11/2026
-- Code du travail numérique, Indemnisation en cas d'arrêt maladie : ce qui change au 15 octobre 2026 (décret n° 2026-866 du 16 septembre 2026) <https://code.travail.gouv.fr/actualite/indemnisation-arret-maladie-ce-qui-change-au-15-octobre-2026>, relevée le 03/10/2026
+- Code du travail numérique, Indemnisation en cas d'arrêt maladie : ce qui change au 15 octobre 2026 (décret n° 2026-866 du 16 septembre 2026 ; publié le 18/09/2026) <https://code.travail.gouv.fr/actualite/indemnisation-arret-maladie-ce-qui-change-au-15-octobre-2026>, relevée le 11/12/2026
 - Code du travail, art. D1226-1 (90 % de la rémunération brute pendant trente jours, puis deux tiers pendant trente jours) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537770>, relevée le 02/12/2026
 - Code du travail, art. D1226-2 (dix jours de plus par période entière de cinq ans d'ancienneté au-delà d'un an, sans dépasser quatre-vingt-dix jours) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019225871>, relevée le 18/11/2026
 - Code du travail, art. D1226-3 (délai de carence de sept jours en cas de maladie, aucun en cas d'accident du travail ou de maladie professionnelle hors accident de trajet) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019225874>, relevée le 18/11/2026
@@ -302,6 +302,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. R4624-31 (visite de reprise et dispense ; version en vigueur depuis le 15/06/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054250639>, relevée le 29/11/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
 - Décret n° 2026-503 du 12 juin 2026 relatif aux modalités des visites de préreprise et de reprise <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054248175>, relevée le 29/11/2026
+- Décret n° 2026-866 du 16 septembre 2026 relatif à la durée maximale dérogatoire d'indemnisation pour arrêt de travail et à la sanction des abus (Journal officiel du 18/09/2026), article 3 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054855169>, relevée le 11/12/2026
 - Service-Public, Accident du travail : indemnités journalières pendant l'arrêt de travail (vérifié le 01/11/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F175>, relevée le 19/11/2026
 - Service-Public, Accidents du travail et maladies professionnelles : baisse du plafond servant au calcul des indemnités journalières (publié le 08/10/2026) <https://www.service-public.gouv.fr/particuliers/actualites/A19080>, relevée le 19/11/2026
 - Service-Public, Arrêt maladie : indemnités journalières versées au salarié (vérifié le 01/06/2026) <https://www.service-public.gouv.fr/particuliers/vosdroits/F3053>, relevée le 19/11/2026
@@ -674,7 +675,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Agirc-Arrco, affiliation à la retraite complémentaire <https://www.agirc-arrco.fr/entreprises/gerer-une-entreprise/embaucher-et-affilier-des-salaries/affiliation-des-salaries-a-la-retraite-complementaire/>, relevée le 29/11/2026
 - Cass. soc., 11 septembre 2019, n° 17-21.976 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000039122832/>, relevée le 29/11/2026
 - Code de la sécurité sociale L243-7-7 <https://www.legifrance.gouv.fr/codes/id/LEGIARTI000037064096>, relevée le 29/11/2026
-- Code du travail L1221-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900850>, relevée le 29/11/2026
+- Code du travail L1221-11 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900850>, relevée le 11/12/2026
 - Code du travail L8223-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029236635>, relevée le 29/11/2026
 - Code du travail, article L1132-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045391841>, relevée le 29/11/2026
 - Code du travail, article L1221-21 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071109>, relevée le 18/11/2026
@@ -707,7 +708,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article R5221-42 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043320792>, relevée le 18/11/2026
 - Cour de cassation, chambre sociale, 10 juillet 2002, n° 00-45.387 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000007046366/>, relevée le 29/11/2026
 - Cour de cassation, chambre sociale, 28 février 2024, pourvoi n° 22-24.497 <https://www.legifrance.gouv.fr/juri/id/JURITEXT000049385298>, relevée le 29/11/2026
-- Décret n° 2026-1082, article 2 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
+- Décret n° 2026-1082, article 2 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 11/12/2026
 - EUR-Lex - CJUE, C-19/03, limite de portée de l'article 5 sur les calculs intermédiaires <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62003CJ0019>, relevée le 10/10/2026
 - EUR-Lex - Règlement (CE) n° 1103/97, article 5, repère technique d'arrondi après conversion en euros <https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A31997R1103>, relevée le 10/10/2026
 - Légifrance - Code de la sécurité sociale, art. L921-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047452643>, relevée le 29/11/2026
@@ -771,7 +772,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service Public - Conclusion d’un contrat de travail à durée déterminée <https://www.service-public.gouv.fr/particuliers/vosdroits/F36>, relevée le 29/11/2026
 - Service Public F1910, non-concurrence <https://www.service-public.gouv.fr/particuliers/vosdroits/F1910>, relevée le 29/11/2026
 - Service Public F317, arrêt maladie pendant l’essai <https://www.service-public.gouv.fr/particuliers/vosdroits/F317>, relevée le 29/11/2026
-- Service-Public - Procédure et formalités pour embaucher un salarié du secteur privé (F23107) <https://entreprendre.service-public.gouv.fr/vosdroits/F23107>, relevée le 10/10/2026
+- Service-Public - Procédure et formalités pour embaucher un salarié du secteur privé (F23107) <https://entreprendre.service-public.gouv.fr/vosdroits/F23107>, relevée le 11/12/2026
 - Service-Public - Période d'essai du salarié en CDI ou en CDD (F1643) <https://www.service-public.gouv.fr/particuliers/vosdroits/F1643>, relevée le 29/11/2026
 - Service-Public - Sanctions de l'employeur en cas de travail illégal (F31490) <https://entreprendre.service-public.gouv.fr/vosdroits/F31490>, relevée le 11/12/2026
 - Éditions Tissot - Actualité du droit du travail <https://www.editions-tissot.fr/actualite/droit-du-travail>, relevée le 10/10/2026
