@@ -620,7 +620,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 ## Réussir sa clôture annuelle (`cloture-annuelle-fr`)
 
-- ANC, plan comptable général, règlement 2014-03, version consolidée au 1er janvier 2026 <https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/Recueils/PCG_janvier2026/PCG--1er-janvier-2026.pdf>, relevée le 18/11/2026
+- ANC, plan comptable général, règlement 2014-03, version consolidée au 1er janvier 2026, réédition mise en ligne le 21/04/2026 <https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/recueil/2026/PCG--1er-janvier-2026.pdf>, relevée le 11/12/2026
+- ANC, recueil des normes comptables françaises, entreprises industrielles et commerciales, version du 1er janvier 2026 (plan comptable général consolidé, articles du code de commerce et doctrine en commentaire, mis en ligne le 12/10/2026) <https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/recueil/2026/Recueil-PCG-Janvier-2026-2-.pdf>, relevée le 11/12/2026
 - ANC, règlement n° 2022-06 du 4 novembre 2022 modifiant le règlement 2014-03 relatif au plan comptable général, version avec commentaires (homologué par arrêté du 26/12/2023, JO du 30/12/2023) <https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2022/R2022_06/R2022_06_version-commentee.pdf>, relevée le 18/11/2026
 - ANC, règlement n° 2024-07 du 6 décembre 2024 relatif à la distinction dettes et autres fonds propres (homologué par arrêté du 26/12/2025, JO du 27/12/2025) <https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2024/R2024-07/REGLT_2024_07_web.pdf>, relevée le 18/11/2026
 - ANC, règlement n° 2026-01 du 9 janvier 2026 (crypto-actifs) <https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/2026/2026%20homologu%C3%A9/REGLT_2026_01_JO-site.pdf>, relevée le 18/11/2026
@@ -635,6 +636,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, Code de commerce, articles L123-12 et L123-14 (en vigueur depuis le 21/09/2000) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219304>, relevée le 29/11/2026
 - Légifrance, Code de commerce, articles L223-26 (en vigueur depuis le 01/01/2025), L225-100 (idem), L227-9 (en vigueur depuis le 01/10/2025), L232-22 (en vigueur depuis le 01/01/2025), L232-23 (en vigueur depuis le 03/05/2025) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535091>, relevée le 29/11/2026
 - Légifrance, Code du travail, article L3133-1 (en vigueur depuis le 10/08/2016) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020901>, relevée le 29/11/2026
+- Légifrance, code de commerce, article D123-200 (seuils des micro, petites et moyennes entreprises, en vigueur depuis le 01/03/2024) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216681>, relevée le 11/12/2026
+- Légifrance, code de commerce, article L123-16-1 (micro-entreprises, en vigueur depuis le 02/02/2014) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028556285>, relevée le 11/12/2026
+- Légifrance, code de commerce, article L123-16-2 (entités exclues des régimes micro et petite entreprise, en vigueur depuis le 03/07/2021) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043757746>, relevée le 11/12/2026
+- Légifrance, code de commerce, article L123-18 (évaluation des biens, en vigueur depuis le 21/09/2000) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219310>, relevée le 11/12/2026
+- Légifrance, code de commerce, article L123-25 (régime simplifié d'imposition, en vigueur depuis le 02/02/2014) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028556295>, relevée le 11/12/2026
 - Service-Public Entreprendre, « Dépôt des comptes annuels d'une entreprise » (F31214), vérifiée le 11/06/2025 <https://entreprendre.service-public.gouv.fr/vosdroits/F31214>, relevée le 18/11/2026
 - Service-Public Entreprendre, « Impôt sur les sociétés (IS) : taux, déclaration, paiement » (F23575), vérifiée le 17/02/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23575>, relevée le 18/11/2026
 - impots.gouv.fr, calendrier fiscal des professionnels, mai 2027 <https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-05>, relevée le 18/11/2026
@@ -986,10 +992,11 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Legifrance - CGI art. 1668 (solde d'IS au plus tard le 15 du quatrième mois suivant la clôture) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033836779>, relevée le 18/11/2026
 - Legifrance - Code de commerce D.123-200 (seuils micro/petite/moyenne) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049216681>, relevée le 18/11/2026
 - Legifrance - Code de commerce L.123-16 (petites et moyennes entreprises, persistance deux exercices) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038611029>, relevée le 18/11/2026
-- Legifrance - Code de commerce L.123-16-1 (micro-entreprises, persistance deux exercices) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028556285>, relevée le 18/11/2026
+- Legifrance - Code de commerce L.123-16-1 (micro-entreprises, dispense d'annexe sauf gestion de titres, persistance deux exercices) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028556285>, relevée le 11/12/2026
+- Legifrance - Code de commerce L.123-16-2 (entites exclues des regimes micro et petite entreprise) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043757746>, relevée le 11/12/2026
 - Legifrance - Code de commerce L.123-5-1 (injonction a la demande de tout interesse) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219291>, relevée le 18/11/2026
 - Legifrance - Code de commerce L.232-21 a L.232-26 <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000005634379/LEGISCTA000006161292/>, relevée le 18/07/2026
-- Legifrance - Code de commerce L.232-25 (confidentialite des comptes) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038611013>, relevée le 18/11/2026
+- Legifrance - Code de commerce L.232-25 (confidentialite des comptes) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038611013>, relevée le 11/12/2026
 - Legifrance - Code de commerce L.611-2 (injonction du president du tribunal) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044052535>, relevée le 18/11/2026
 - Legifrance - Code de commerce R.247-3 (contravention defaut de depot) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006265627>, relevée le 18/11/2026
 - Service-Public Entreprendre - Depot des comptes annuels d'une societe <https://entreprendre.service-public.gouv.fr/vosdroits/F31214>, relevée le 11/12/2026

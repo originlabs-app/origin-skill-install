@@ -17,7 +17,7 @@ Approches voisines, à connaître : l'expert-comptable travaille souvent par cyc
 
 ## Étape 3 : inventaire
 
-- Stocks : comptage physique au dernier jour, ou à une date proche corrigée des mouvements. Feuilles signées par la personne qui compte et par celle qui valorise.
+- Stocks : comptage physique au dernier jour, ou à une date proche corrigée des mouvements. Feuilles signées par la personne qui compte et par celle qui valorise. Valorisation au coût d'entrée ; pour des articles interchangeables, coût moyen pondéré (à chaque entrée ou sur une période qui ne dépasse pas la durée moyenne de stockage) ou premier entré, premier sorti (code de commerce, L123-18 ; plan comptable, article 213-34).
 - Immobilisations : présence, mises au rebut, ventes, biens mis en service dans l'exercice.
 - Le Code de commerce (L123-12) impose ce contrôle au moins une fois tous les douze mois.
 
