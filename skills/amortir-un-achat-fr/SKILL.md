@@ -4,7 +4,7 @@ description: "Amortir un achat : sur combien d'années, et combien par an. Méth
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 12/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Amortir un achat : sur combien d'années, et combien par an
 
@@ -84,8 +84,9 @@ art. 212-9, recueil ANC 2026, p. 41). Choisir la charge est définitif : une mé
 lu le 11/12/2026). Leur traitement fiscal n'est pas relevé ici.
 
 **Le prorata temporis, en jours sur 360.** L'amortissement linéaire part du jour de la mise en service ; la première annuité est
-réduite au prorata des jours, sur une année de 360 jours, soit douze mois de 30 jours (BOFiP, BOI-BIC-AMT-20-10, version du
-12/09/2012, lu le 29/11/2026 : le texte compte la première annuité en jours ; l'année de 360 jours ne s'y lit pas et reste relevée le 30/09/2026, à reconfirmer avant d'agir). Les jours se comptent de la mise en service à la
+réduite au prorata du nombre de jours (BOFiP, BOI-BIC-AMT-20-10, § 120 et 240, version du 12/09/2012, lu le 12/12/2026). L'année de
+360 jours, soit douze mois de 30 jours, est une convention de calcul : le BOFiP l'emploie dans ses exemples (BOI-BIC-AMT-20-20-30, § 220) sans
+en faire une règle, et son exemple ne compte que 15 jours du 15 au 31 décembre, là où le calcul servi en compte 16. L'écart est faible et le total amorti ne change pas ; garder la même convention pour tous les biens. Les jours se comptent de la mise en service à la
 clôture, début et fin compris, le 31 et le dernier jour de février valant 30 ; le 1er janvier au 31 décembre fait exactement 360.
 Première dotation = base × taux annuel × jours / 360. La dernière dotation est le reste à amortir : avec un départ en cours
 d'année, un amortissement sur n ans court sur n + 1 exercices. La durée d'un plan est celle que la personne estime pour ce bien

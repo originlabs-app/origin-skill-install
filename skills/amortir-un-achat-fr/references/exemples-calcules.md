@@ -1,7 +1,7 @@
 # Exemples chiffrés
 
 Chaque exemple est rejoué par l'outil (cas de référence) ; les chiffres sont ceux du calcul exact au centime. Règles relevées le 30/09/2026, textes officiels relus le
-29/11/2026 sauf l'année de 360 jours, convention de calcul absente du texte lu : ce point est à reconfirmer avant d'agir.
+29/11/2026 ; l'année de 360 jours est une convention de calcul, que le texte ne fixe pas (relu le 12/12/2026).
 
 ## 1. Un logiciel à 450 € HT
 

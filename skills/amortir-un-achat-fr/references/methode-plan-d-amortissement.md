@@ -1,7 +1,7 @@
 # Méthode : le plan d'amortissement en cinq temps
 
-Méthode proposée, jamais imposée. Règles relevées le 30/09/2026, textes officiels relus le 29/11/2026, sauf l'année de 360 jours,
-convention de calcul absente du texte lu : ce point est à reconfirmer avant d'agir.
+Méthode proposée, jamais imposée. Règles relevées le 30/09/2026, textes officiels relus le 29/11/2026 ; l'année de 360 jours
+est une convention de calcul, que le texte ne fixe pas (relu le 12/12/2026).
 
 1. **Fixer la base amortissable.** Prix hors taxes si la TVA est récupérable (assujetti à un régime réel, hors véhicule de tourisme) ; prix toutes
    taxes comprises si elle ne l'est pas (franchise en base, véhicule de tourisme). Frais d'installation et de mise en route : à ajouter par la

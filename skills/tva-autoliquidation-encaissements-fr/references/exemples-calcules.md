@@ -1,6 +1,6 @@
 # Exemples calculés
 
-Chiffres fictifs. Chaque résultat est rejoué par les tests de la fiche : un écart entre ce document et le calcul est un défaut de l'un des deux. Règles relues sur les textes officiels les 18 et 19/11/2026 ; de la notice de la déclaration de TVA, seules les lignes d'autoliquidation (A2, A3, B2, 17, E2) ont été lues.
+Chiffres fictifs. Chaque résultat est rejoué par les tests de la fiche : un écart entre ce document et le calcul est un défaut de l'un des deux. Règles relues sur les textes officiels entre le 18/11 et le 12/12/2026, lignes de la CA3 comprises (formulaire et notice 2026, lus le 12/12/2026).
 Régime réel normal, CA3 mensuelle, date du jour supposée : 2 octobre 2026.
 
 ## 1. Un service : encaissement ou débits
@@ -16,7 +16,9 @@ Avec l'option, la TVA est exigible avant que le client ait payé. En trésorerie
 
 ## 2. Des biens avec un acompte
 
-Matériel de 8 000 € hors taxes, TVA 20 % (1 600 €), livré et facturé le 18 septembre. Acompte de 2 880 € toutes taxes comprises (30 %) encaissé le 2 septembre : TVA de 480 € (2 880 divisés par 6) due le 2 septembre ; reste 1 120 € dus le 18 septembre. Les deux tombent dans la CA3 de septembre. Facture finale : 9 600 € toutes taxes comprises, moins l'acompte de 2 880 €, reste à payer 6 720 €.
+Matériel désigné avec précision à la commande (sans quoi l'acompte ne rend pas la TVA due), 8 000 € hors taxes, TVA 20 % (1 600 €), livré et facturé le 18 septembre. Acompte de 2 880 € toutes taxes comprises (30 %) encaissé le 2 septembre : TVA de 480 € (2 880 divisés par 6) due le 2 septembre ; reste 1 120 € dus le 18 septembre. Les deux tombent dans la CA3 de septembre. Facture finale : 9 600 € toutes taxes comprises, moins l'acompte de 2 880 €, reste à payer 6 720 €.
+
+Avance sur des biens à choisir plus tard : 300 € hors taxes à 20 % (60 € de TVA), 90 € toutes taxes comprises versés le 10 mars 2026, biens choisis puis livrés le 20 mai : 60 € dus en mai, rien en mars. Les mêmes biens désignés avec précision dès mars : 15 € en mars, 45 € en mai.
 
 ## 3. Sous-traitance de travaux de construction, achat
 
@@ -41,3 +43,16 @@ Livrées le 18 août et facturées le 20 octobre : due le 15 septembre.
 ## 7. Contrôle d'une facture reçue
 
 Achat de fournitures de 500 € hors taxes à 20 % : TVA attendue 100 €. Facture à 100 € : conforme. Facture à 80 € : à corriger (80 € au lieu de 100 €).
+
+## 8. Déduire la TVA d'un service payé avec un acompte
+
+Conseil de 300 € hors taxes, TVA 20 % (60 €), CA3 mensuelle. Acompte de 90 € toutes taxes comprises payé le 19 mars 2026 : 15 € de TVA (90 divisés par 6). Facture du 11 mai avec la mention des débits, reçue le 12 mai. Solde de 270 € payé le 15 août.
+
+| Facture d'acompte | Les 15 € de l'acompte | Les 45 € du reste |
+| --- | --- | --- |
+| Reçue le 20 mars | Déclaration de mars 2026 | Déclaration de mai 2026 |
+| Aucune | Déclaration d'avril 2026 si elle est déposée le 12 mai ou après, sinon celle de mai | Déclaration de mai 2026 |
+
+Même achat sans mention sur la facture : les 45 € attendent le paiement du 15 août. Même opération côté vente, sans option mais avec la mention sur sa propre facture : 15 € dus le 19 mars, 45 € dus le 11 mai, pas en août.
+
+Délai dépassé : même acompte payé le 19 mars 2022, facture reçue le 12 mai 2026. Les 15 € devaient figurer sur une déclaration déposée avant le 31 décembre 2024 ; ils ne sont plus à déduire par la voie ordinaire. Reste 45 € au paiement du solde.
