@@ -35,7 +35,8 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 | **Maladie ordinaire, accident du travail / maladie professionnelle, ou accident de trajet** | Carence de l'employeur : sept jours en maladie et en accident de trajet, aucune en accident du travail ou maladie professionnelle. Le calcul de la caisse change aussi : voir « Accident du travail ». Si le dirigeant ne sait pas (accident un week-end, circonstances inconnues), donner les deux chiffrages et demander les circonstances. |
 | **Plusieurs arrêts rapprochés** | Y a-t-il eu une reprise du travail entre les deux, et de combien de temps ? Elle décide si la carence de la caisse s'applique de nouveau (voir « Ordre des calculs »). |
 | **Les jours de complément déjà versés sur douze mois** | Ils sont déduits des paliers : plusieurs arrêts dans l'année ne donnent pas plusieurs fois les mêmes droits. |
-| **Les heures travaillées sur trois mois** | 150 heures ouvrent le droit aux indemnités ; en dessous, il faut regarder les cotisations. |
+| **Les heures travaillées sur trois mois** | 150 heures ouvrent le droit aux indemnités des six premiers mois ; en dessous, il faut regarder les cotisations. |
+| **Arrêt de plus de six mois : affiliation et heures sur douze mois** | Le critère des trois mois ne suffit pas pour la suite. Après le sixième mois, la caisse ne continue de payer que si le salarié est affilié depuis douze mois à la date de l'arrêt et a travaillé 600 heures sur les douze mois précédents, ou cotisé sur au moins 2 030 fois le Smic horaire en vigueur au 1er janvier qui précède ces douze mois (CSS art. R313-3, 2°, a) ; Assurance maladie, page datée du 01/12/2026, lue le 14/12/2026). Sans ces faits, chiffrer les six premiers mois et présenter la suite sous condition. |
 | **Le statut particulier** (saisonnier, intermittent, à domicile, intérimaire) | Ces salariés sont exclus du complément légal. |
 | **La convention collective (son numéro IDCC) et une éventuelle prévoyance** | Elles peuvent supprimer la carence, relever les taux ou allonger les durées ; une prévoyance payée par l'employeur se déduit du complément. Les demander, nommer la convention si la branche est évidente, mais ne jamais donner son contenu de mémoire : le lire sur Légifrance ou sur le Code du travail numérique, sinon dire qu'il n'a pas été lu. |
 
@@ -172,9 +173,9 @@ il ne prétend jamais avoir créé un fichier.
 
 ## Ce qui n'est pas relevé
 
-La majoration de l'indemnité à partir du 31e jour pour trois enfants à charge ; le chiffrage par l'outil des indemnités des accidents du travail et maladies professionnelles (la formule est donnée plus haut, à appliquer à la main) ; les conventions collectives et accords plus favorables ;
+Les indemnités de la Sécurité sociale en accident de trajet (régime non relevé : l'outil ne donne que les paliers de l'employeur ; les accidents du travail et maladies professionnelles, eux, sont chiffrés) ; les conventions collectives et accords plus favorables ;
 le temps partiel thérapeutique ; la maternité et la paternité ; la contre-visite médicale ; le contrôle de la caisse. Pour chacun, le dire et orienter vers la caisse primaire, la convention collective
-ou un gestionnaire de paie quand l'enjeu le justifie.
+ou un gestionnaire de paie quand l'enjeu le justifie. La majoration de l'indemnité pour trois enfants à charge n'apparaît plus dans la version relevée de l'article R323-5 : ne pas la promettre ni en donner un taux ; renvoyer à la caisse si le salarié en parle.
 
 ## Annexes
 
