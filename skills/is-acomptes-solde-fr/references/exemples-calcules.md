@@ -11,7 +11,7 @@ Impôt du dernier exercice : 18 400 €. Bénéfice de l'exercice 2026 : 120 000
 | --- | --- | --- |
 | Acomptes | 18 400 € divisés par 4 | 4 acomptes de 4 600 € : 15 mars, 15 juin, 15 septembre, 15 décembre 2026 |
 | Impôt de l'exercice | 15 % de 42 500 € (6 375 €) plus 25 % de 77 500 € (19 375 €) | 25 750 € |
-| Solde | 25 750 € moins 18 400 € | 7 350 € au plus tard le 15 mai 2027 |
+| Simulation si les quatre acomptes sont payés | 25 750 € moins 18 400 € | 7 350 € au plus tard le 15 mai 2027 |
 
 ## 2. Impôt du dernier exercice de 3 000 € ou moins
 
@@ -20,7 +20,7 @@ Impôt de 2 800 € : aucun acompte. Bénéfice de 60 000 € : 6 375 € plus 2
 ## 3. Grand bénéfice et déficits reportables
 
 Bénéfice de 2 400 000 €, déficits reportables de 1 800 000 €, chiffre d'affaires de 30 millions (pas de taux réduit). Plafond de déduction : 1 000 000 € plus 50 % de 1 400 000 € = 1 700 000 €.
-Bénéfice imposable : 700 000 €, impôt à 25 % : 175 000 €. Il reste 100 000 € de déficits. Avec 400 000 € d'acomptes versés : aucun solde, excédent de 225 000 €.
+Bénéfice imposable : 700 000 €, impôt à 25 % : 175 000 €. Il reste 100 000 € de déficits. Avec un impôt de référence de 400 000 €, si les quatre acomptes sont intégralement versés, l'excédent simulé est de 225 000 €.
 
 ## 4. Premier acompte sur l'avant-dernier exercice
 
@@ -44,7 +44,7 @@ Sans la date de première clôture, aucune date n'est annoncée et la question e
 ## 8. Solde en cours d'année : le dernier acompte n'est pas encore payé
 
 Impôt du dernier exercice clos : 25 250 €, soit quatre acomptes de 6 313 € (6 312,50 € arrondi à l'euro le plus proche, 0,50 compté pour 1). Au 12 octobre 2026, trois sont payés (18 939 €) ; le quatrième tombe le 15 décembre, avant le solde du 15 mai 2027. Bénéfice de 2026 : 135 000 €, impôt 6 375 € plus 25 % de 92 500 € (23 125 €) = 29 500 €.
-Le solde se compte avec les quatre acomptes : 29 500 € moins 25 252 € = 4 248 €. Compter seulement les trois payés donnerait 10 561 €, faux de 6 313 € si le quatrième est payé. L'outil donne les deux chiffres, retient le premier en disant l'hypothèse (le quatrième acompte sera payé à sa date), et la reprend dans `en_clair.non_verifie`. Si le total des acomptes versés ne correspond ni aux acomptes déjà échus ni au total de l'exercice, rien n'est deviné : le solde est calculé sur le seul montant donné et la limite est dite.
+Le solde n'est pas arrêté. Si les quatre acomptes sont payés, le solde simulé est de 29 500 € moins 25 252 €, soit 4 248 €. Sans autre versement, il serait de 10 561 €. En cas d'écart avec l'échéancier, vérifier quels versements concernent cet exercice avant de conclure.
 
 ## 9. Clôture au 30 septembre : premier acompte du nouvel exercice
 
