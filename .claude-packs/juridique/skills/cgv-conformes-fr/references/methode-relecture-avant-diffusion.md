@@ -7,7 +7,7 @@ change avec la loi). Paraphrasée ici ; le rythme reste au choix de la personne.
 ## Étapes
 
 1. **Situer les CGV.** À qui vend-on : des professionnels, des particuliers, les deux ? Vente à
-   distance (site, téléphone) ou hors établissement (salon, démarchage) ? Biens neufs,
+   distance (site, téléphone) ou hors établissement (vérifier les circonstances pour un salon) ? Biens neufs,
    d'occasion, services ? Quel secteur ? Ne demander que ce qui manque, et laisser l'outil
    dire ce qui change le verdict.
 2. **Faire passer `cgv_verifier`** sur le texte tel quel, en précisant à qui l'on vend, avec les faits connus.

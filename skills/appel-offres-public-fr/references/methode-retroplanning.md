@@ -17,10 +17,11 @@ l'heure limites du RC sont une règle (pli hors délai non examiné, R2151-5).
 Le nombre de jours restants se calcule en jours civils entre aujourd'hui et la date limite (écart de dates,
 date du jour comprise ou non : le dire) ; le refaire à la main avant de l'écrire.
 
-Quand il reste moins de 14 jours, les jalons déjà passés se ramènent à aujourd'hui :
-traiter d'abord ce qui élimine (pièces, signature, date), ensuite ce qui fait gagner.
+Avancer les étapes qui tombent le week-end au vendredi précédent. Rassembler les étapes
+déjà passées au premier jour de semaine disponible, aujourd’hui compris. Si la clôture
+intervient avant ou dès le lundi et que le week-end a commencé, vérifier immédiatement
+qui peut déposer. Vérifier aussi les jours fériés et les heures du support.
 
-Exemple : date limite le mardi 06/10/2026 à 12 h, aujourd'hui le dimanche 27/09/2026
-(9 jours restants). J-14 (22/09) et J-10 (26/09) sont passés : go/no-go et questions
-aujourd'hui ; prix et capacités le 29/09 (J-7) ; mémoire le 01/10 (J-5) ; pièces le 02/10
-(J-4) ; relecture le 04/10 (J-2) ; dépôt le 05/10 (J-1), accusé de réception conservé.
+Exemple pour une clôture le mardi 06/10/2026 à midi, vu le dimanche 27/09/2026 (9 jours
+restants). Décision et questions le lundi 28/09, prix le 29/09, mémoire le 01/10,
+pièces et relecture le vendredi 02/10, dépôt le lundi 05/10 avec accusé conservé.

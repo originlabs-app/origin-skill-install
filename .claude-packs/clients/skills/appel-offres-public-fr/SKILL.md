@@ -164,7 +164,7 @@ l'acheteur (R2152-1).
    d'abord. Inspirée des grilles « bid/no-bid » des praticiens de la réponse
    (Shipley, APMP), adaptée aux PME. Détails : [Méthode proposée : go/no-go en une heure](references/methode-go-no-go.md).
 2. **Rétroplanning depuis la date limite** : partir de l'heure de dépôt et remonter
-   jusqu'à aujourd'hui, jalons à J-14, J-10, J-7, J-5, J-4, J-2 et J-1. Détails :
+   jusqu'à aujourd'hui, jalons indicatifs à J-14, J-10, J-7, J-5, J-4, J-2 et J-1. Avancer au vendredi les étapes du week-end si le temps le permet. Vérifier les jours fériés, les horaires du support et les disponibilités de l’équipe. Garder la date et l’heure de clôture annoncées. Détails :
    [Méthode proposée : rétroplanning depuis la date limite](references/methode-retroplanning.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.

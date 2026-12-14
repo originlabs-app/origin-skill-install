@@ -24,7 +24,7 @@ Règles relevées le 30/09/2026, textes officiels relus le 29/11/2026.
 ## 4. Un acompte
 
 - Avis de 2025 à 3 200 € : acompte de 50 % = 1 600 € au plus tard le lundi 15 juin 2026, solde le mardi 15 décembre 2026 (montant de l'avis, déduction faite de l'acompte).
-- Avis à 2 999,99 € : pas d'acompte. À exactement 3 000 € : acompte compté dû, à confirmer sur l'avis (les sources diffèrent sur ce seul montant).
+- Avis à 2 999,99 € : pas d'acompte. À exactement 3 000 € : acompte compté dû, à confirmer sur l'avis. Pour 3 001 € de référence, 1 500,50 € est arrondi à 1 501 € (CGI, article 1679 quinquies).
 
 ## 5. Une date limite un dimanche
 

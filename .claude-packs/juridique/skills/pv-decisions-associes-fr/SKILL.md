@@ -4,7 +4,7 @@ description: "Faire voter les associés et préparer le procès-verbal. Méthode
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/07/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 14/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Faire voter les associés et préparer le procès-verbal
 
@@ -65,11 +65,11 @@ Repères clés en SARL (détail plus bas ; majorités à confirmer sur l'article
 est écrite et répertoriée au registre des décisions. Le plus courant : oublier de l'écrire et de la
 répertorier, sous prétexte que « c'est moi qui décide ».
 
-**En SAS, tout vient des statuts.** La forme des décisions collectives, le quorum et la majorité sont
+**En SAS, lire les statuts et respecter la majorité minimale.** La forme des décisions collectives, le quorum et la majorité sont
 fixés par les statuts ; sans eux, ces éléments ne se déterminent pas, et il ne faut jamais importer de
 mémoire les règles de la SA ou de la SARL (par exemple quinze jours de convocation). Une seule limite
 relevée : une clause ne peut pas permettre d'adopter une décision sans la majorité des voix exprimées
-(Cass., ass. plén., 15/11/2024, n° 23-16.670, relevée par identifiant, arrêt non relu). L'outil demande
+(Cass., ass. plén., 15/11/2024, n° 23-16.670, point 13 relu le 14/12/2026). L'outil demande
 donc la clause lue dans les statuts ; sans elle, il rend tous les cas usuels.
 
 **En SARL, la règle relevée est la règle ordinaire.** Pour les décisions ordinaires (L223-29) : en première

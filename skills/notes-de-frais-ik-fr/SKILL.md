@@ -4,7 +4,7 @@ description: "Rembourser des notes de frais et des kilomètres. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 09/10/2026 et le 11/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 09/10/2026 et le 13/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Rembourser des notes de frais et des kilomètres
 
@@ -12,6 +12,8 @@ Une seule tâche : savoir, sur des chiffres réels, combien on peut rembourser �
 requalifié en salaire, et quelle TVA l'entreprise récupère. Trois règles en jeu, à ne pas mélanger : le barème kilométrique (un montant par
 véhicule et par année, pas par trajet), les limites d'exonération de l'Urssaf (un plafond par repas ou par nuit) et la TVA (qui suit la facture, pas
 le remboursement). Fiche relue le 18/11/2026.
+
+**Un remboursement demandé et un remboursement déjà fait sont deux faits différents.** Si aucun versement n’est indiqué, présenter le calcul comme une simulation. Distinguer le barème, le montant réellement payé et ce que prévoit l’entreprise. Citer la tranche et son coefficient. Pour une période en cours d’année, calculer la différence entre les montants au cumul final et au cumul initial du même véhicule, majoration électrique comprise ([BOFiP, barème du 20/07/2023, I](https://bofip.impots.gouv.fr/bofip/2185-PGP.html/identifiant=BOI-BAREME-000001-20230720)).
 
 ## Quand l'utiliser
 

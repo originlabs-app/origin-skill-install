@@ -412,6 +412,7 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
+- **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Savoir si vous êtes en franchise de TVA, au réel simplifié ou au réel normal** (outil `originskill_tva_franchise_regime`) : À partir du chiffre d'affaires de l'année précédente et de l'année en cours, dit dans quel régime de TVA vous êtes, la date de bascule et ses conséquences.
 
 ### Avec l'abonnement, en plus

@@ -4,7 +4,7 @@ description: "Quand et combien je paie de CFE après la création. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 18/11/2026 et le 14/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Quand et combien je paie de CFE après la création
 
@@ -67,9 +67,7 @@ les articles 1478 et 1647 D du CGI ont été relus sur Légifrance le 18/11/2026
 - *La réduction de moitié.* La première année d'imposition, la base est réduite de moitié (CGI art. 1478, II). Appliquée à la base minimum, elle est
   déduite du BOFiP (résultat de recherche, page non relue) : à confirmer sur l'avis. Exemple fictif : commune à 500 € de base et 28,5 % de taux, première
   année 250 € x 28,5 % = 71,25 €, deuxième année 500 € x 28,5 % = 142,50 €, hors taxes additionnelles.
-- *Les dates.* Déclaration 1447-C avant le 31 décembre de l'année de création. Ensuite, le solde se paie au plus tard le 15 décembre ; un acompte de 50 % de la
-  CFE de l'année précédente se paie au plus tard le 15 juin quand cette CFE est d'au moins 3 000 € (impots.gouv, fiche « La contribution économique territoriale
-  (CET) et l'IFER », lue le 29/11/2026 : « supérieure ou égale à 3 000 € » ; règle d'échéance du solde et de l'acompte relevée le 28/09/2026 dans les échéances d'OriginSkill). Un créateur n'a en pratique pas d'acompte la première
+- *Les dates.* Déclaration 1447-C avant le 31 décembre de l'année de création. Ensuite, le solde se paie au plus tard le 15 décembre. Hors mensualisation ou réduction, acompte de 50 % si la CFE et les taxes additionnelles de l’année précédente mises en recouvrement avant le 1er avril atteignent 3 000 €. Arrondir à l’euro le plus proche, 0,50 € comptant pour 1 €. Exigible le 31 mai, à payer au plus tard le 15 juin. Voir l’article 1679 quinquies du CGI, relu le 14/12/2026, et l’avis pour les dates limites. Un créateur n'a en pratique pas d'acompte la première
   année d'imposition (la CFE de l'année de création est nulle). Une date qui tombe un samedi, un dimanche ou un jour férié est signalée avec la veille ouvrée ;
   aucune source relevée ne dit qu'elle est reportée.
 
@@ -84,8 +82,7 @@ dépasser la cotisation minimum. L'outil ne calcule pas la valeur locative ; il 
 chiffre d'affaires : paiement direct en ligne, prélèvement à l'échéance ou prélèvement mensuel ; un autre mode de paiement entraîne une majoration de 0,2 %
 (BOFiP, BOI-IF-CFE-40-10, lu le 29/11/2026). L'avis est mis en ligne dans l'espace professionnel impots.gouv.fr.
 
-**Points où les sources divergent.** Le seuil de l'acompte est écrit « au moins égal à 3 000 € » sur impots.gouv et « dépassait 3 000 € » dans une règle
-relevée le 28/09/2026 ; ils ne diffèrent que pour une CFE d'exactement 3 000 €, traitée comme donnant droit à l'acompte, à confirmer sur l'avis. Le barème de la base
+**Points où les sources divergent.** Le barème de la base
 minimum : le texte de l'article 1647 D donne 247 à 589 € (première tranche) jusqu'au 30/06/2026 puis 250 à 597 € depuis le 01/07/2026, sans écrire l'année
 d'imposition de chacun ; une page de economie.gouv.fr relevée le 30/09/2026 (non relue) donnait 247 à 589 € comme barème 2026. La fiche retient 250 à 597 €
 pour 2026, par déduction dite comme telle.
@@ -101,7 +98,7 @@ Détail : [Divergences des sources](references/divergences-des-sources.md).
 - **Attendre l'avis sans avoir déclaré.** C'est la déclaration initiale qui permet à l'administration d'établir la CFE des années suivantes.
 - **Payer par chèque ou virement.** Le paiement dématérialisé est obligatoire ; un autre mode coûte 0,2 % de majoration.
 - **Compter sur un report de la date limite.** Un samedi, un dimanche ou un jour férié : aucune source relevée ne dit que l'échéance est reportée, payer ou déposer avant.
-- **Oublier l'acompte quand la CFE dépasse 3 000 €.** Rare pour un créateur ; fréquent avec un local.
+- **Oublier l'acompte dès 3 000 € de taxes de référence.** Rare pour un créateur ; fréquent avec un local.
 - **Confondre création et reprise.** Une reprise d'entreprise ou un transfert total d'activité dans la même commune n'est pas une création : l'exonération peut ne pas jouer.
 - **Oublier les taxes additionnelles.** L'avis ajoute des frais de chambre de commerce ou de métiers et des frais de gestion : le calcul de la fiche est un minimum hors ces lignes.
 

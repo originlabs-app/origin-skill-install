@@ -106,7 +106,11 @@ coefficient en une phrase, sans le laisser inexpliqué) et l'ordre par échéanc
 traiter en premier ce qui expire dans les sept jours, puisque l'offre disparaît à cette date, et de
 faire le reste le même jour par score. Un tableau et un plan d'action qui se contredisent sont une
 erreur : l'ordre annoncé est le même partout. Un devis déjà expiré est sorti du total en jeu et du
-gain espéré, et la réponse le dit.
+gain espéré, et la réponse le dit. Séparer le montant encore valable à la date du calcul
+des offres sans validité connue. Appliquer les taux au premier montant, puis chiffrer à part
+l’hypothèse où les offres à vérifier seraient encore valables. Distinguer le temps depuis
+l’envoi du temps depuis le dernier échange. Sans date de contact, seul le premier est connu.
+Pour une décision collective, demander la date du vote et la date limite d’inscription à l’ordre du jour.
 
 **Estimer ce que les relances peuvent rapporter.** Avec un historique donné (par exemple 18 devis
 relancés dont 9 signés, 22 non relancés dont 5 signés), montrer le calcul : taux de chaque groupe,

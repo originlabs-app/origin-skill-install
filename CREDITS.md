@@ -453,8 +453,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code de commerce art. L227-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322706>, relevée le 29/11/2026
 - Code de commerce art. L232-22 / L232-23 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048535223>, relevée le 29/11/2026
 - Code de commerce art. L612-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048539508>, relevée le 29/11/2026
-- Code de la securite sociale, article R243-6 (dates limites de paiement des cotisations et de depot de la DSN), 1o et 3o <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 29/11/2026
-- Code de la securite sociale, article R243-6 (dates limites de paiement des cotisations et de depot de la DSN), 2o <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 29/11/2026
+- Code de la securite sociale, article R243-6 (dates limites de paiement des cotisations et de depot de la DSN), II, 1° <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 13/12/2026
+- Code de la securite sociale, article R243-6 (dates limites de paiement des cotisations et de depot de la DSN), II, 2° <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 13/12/2026
 - Code du travail art. R6352-22 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039355607>, relevée le 29/11/2026
 - Code du travail art. R6352-23 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043766609>, relevée le 29/11/2026
 - Code du travail art. R6352-23 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043766609>, relevée le 29/11/2026
@@ -474,8 +474,8 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, art. R1231-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537730>, relevée le 29/11/2026
 - Code general des impots, annexe III, article 359, 3 (dispense d'acomptes d'impot sur les societes) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006299811>, relevée le 29/11/2026
 - Code general des impots, article 1668 (acomptes d'impot sur les societes) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033836779>, relevée le 29/11/2026
-- Code general des impots, article 1679 quinquies (cotisation fonciere des entreprises : acompte et solde), I <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033812199>, relevée le 29/11/2026
-- Code general des impots, article 1679 quinquies (cotisation fonciere des entreprises : acompte et solde), II <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033812199>, relevée le 29/11/2026
+- Code general des impots, article 1679 quinquies (cotisation fonciere des entreprises : acompte et solde), I <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033812199>, relevée le 14/12/2026
+- Code general des impots, article 1679 quinquies (cotisation fonciere des entreprises : acompte et solde), II <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033812199>, relevée le 14/12/2026
 - Decret n 2008-1354, article 3 (categories d'entreprises) <https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019970722>, relevée le 29/11/2026
 - Loi n° 2023-1322 du 29 décembre 2023 (loi de finances pour 2024), art. 91 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048727345>, relevée le 29/11/2026
 - Loi n° 2023-1322 du 29 décembre 2023 (loi de finances pour 2024), art. 91 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048727345>, relevée le 29/11/2026
@@ -528,7 +528,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail, article L3133-1 (Légifrance) : jours fériés légaux <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020901>, relevée le 29/11/2026
 - Code général des impôts, article 1478 (Légifrance) : création d'établissement, II <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053544711>, relevée le 29/11/2026
 - Code général des impôts, article 1647 D (Légifrance) : cotisation minimum (version en vigueur depuis le 01/07/2026 ; version précédente du 01/01 au 30/06/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373077>, relevée le 18/11/2026
-- Code général des impôts, article 1679 quinquies (Légifrance) : acompte et solde de CFE <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033812199>, relevée le 29/11/2026
+- Code général des impôts, article 1679 quinquies (Légifrance) : acompte et solde de CFE <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033812199>, relevée le 14/12/2026
 - Décret n° 2026-562 du 29 juin 2026 portant incorporation au code général des impôts de divers textes (Légifrance, JORF du 30/06/2026) : article 2, nouveau tableau du 1 du I de l'article 1647 D <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054341109>, relevée le 18/11/2026
 - Service-Public Entreprendre, Cotisation foncière des entreprises (F23547) : exonération l'année de création, déclaration initiale 1447-C-SD avant le 31 décembre <https://entreprendre.service-public.gouv.fr/vosdroits/F23547>, relevée le 29/11/2026
 - impots.gouv.fr : Comment puis-je accéder à mon avis d'acompte ou de solde de CFE/IFER et le payer ? <https://www.impots.gouv.fr/professionnel/questions/comment-puis-je-acceder-mon-avis-de-cfe-et-le-payer>, relevée le 29/11/2026
@@ -1703,7 +1703,7 @@ Aucune source datée n'est rattachée à cette compétence.
 - BOSS, communiqué du 30/10/2026 sur l'évolution du traitement social des frais de trajet domicile-travail <https://boss.gouv.fr/portail/accueil/actualites-boss-et-rescrits/actualites-boss/2026/octobre/evolution-du-traitement-social-1.html>, relevée le 03/12/2026
 - BOSS, frais professionnels, § 415 et § 820 (version au 01/01/2026) <https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/frais-professionnels.html>, relevée le 03/12/2026
 - Code de la sécurité sociale, art. L243-16 (documents servant au calcul et au contrôle des cotisations conservés au moins six ans ; version en vigueur depuis le 23/12/2018) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037853712>, relevée le 02/12/2026
-- Code de la sécurité sociale, article R243-6 : dates limites de paiement des cotisations et de dépôt de la DSN <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 29/11/2026
+- Code de la sécurité sociale, article R243-6 : dates limites de paiement des cotisations et de dépôt de la DSN <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 13/12/2026
 - Code général des impôts, annexe II, article 206 (coefficient d'admission nul : IV-2-5° transports de personnes, 6° véhicules conçus pour transporter des personnes, 10° services afférents aux biens exclus), version en vigueur depuis le 08/07/2024, LEGIARTI000049904359 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049904359>, relevée le 11/12/2026
 - Décret n° 2026-974 du 20/10/2026 (JO du 21/10/2026), plafonds d'exonération des frais de trajet domicile-travail <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055002925>, relevée le 03/12/2026
 - Entreprendre Service Public, Indemnité de frais de repas : relèvement des seuils d'exonération <https://entreprendre.service-public.gouv.fr/actualites/A17991>, relevée le 18/11/2026
@@ -2096,9 +2096,10 @@ Aucune source datée n'est rattachée à cette compétence.
 
 ## Faire voter les associés et préparer le procès-verbal (`pv-decisions-associes-fr`)
 
+- Cour de cassation, assemblée plénière, 15 novembre 2024, n° 23-16.670 (JURITEXT000050510287) <https://www.legifrance.gouv.fr/juri/id/JURITEXT000050510287>, relevée le 14/12/2026
 - Guichet unique des formalités d'entreprises <https://formalites.entreprises.gouv.fr/>, relevée le 10/10/2026
 - Légifrance - Code de commerce, article L223-27 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049720548>, relevée le 18/11/2026
-- Légifrance - Code de commerce, article L223-29 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038799356>, relevée le 18/11/2026
+- Légifrance - Code de commerce, article L223-29 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038799356>, relevée le 14/12/2026
 - Légifrance - Code de commerce, article L223-31 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019291719>, relevée le 29/11/2026
 - Légifrance - Code de commerce, article L227-9 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051322706>, relevée le 29/11/2026
 - Légifrance - Code de commerce, article R223-20 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036665390>, relevée le 18/11/2026
@@ -2697,9 +2698,9 @@ Aucune source datée n'est rattachée à cette compétence.
 - BOFiP, BOI-TVA-DECLA-40-10-20 : franchise en base, conséquences (01/07/2026) <https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701>, relevée le 19/11/2026
 - BOFiP, BOI-TVA-DED-50-20-10 : droits à déduction, remboursement, régime général (06/05/2015) <https://bofip.impots.gouv.fr/bofip/1435-PGP.html/identifiant=BOI-TVA-DED-50-20-10-20150506>, relevée le 27/09/2026
 - Code de commerce, article L441-10 : délai de paiement entre professionnels <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392>, relevée le 19/11/2026
-- Code de la sécurité sociale, article R243-6 : dates limites de paiement des cotisations et de dépôt de la DSN <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 29/11/2026
+- Code de la sécurité sociale, article R243-6 : dates limites de paiement des cotisations et de dépôt de la DSN <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034668597>, relevée le 13/12/2026
 - Code general des impots, article 1668 (acomptes d'impot sur les societes) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033836779>, relevée le 29/11/2026
-- Code general des impots, article 1679 quinquies (cotisation fonciere des entreprises : acompte et solde) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033812199>, relevée le 29/11/2026
+- Code general des impots, article 1679 quinquies (cotisation fonciere des entreprises : acompte et solde) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033812199>, relevée le 14/12/2026
 - Harriet Stevenson (Float) : 13-week cash flow forecast <https://www.floatapp.com/blog/13-week-cash-flow-forecast>, relevée le 11/12/2026
 - Samuel Hayot (Hayot Expertise) : Prévisionnel de trésorerie 13 semaines, le construire <https://hayot-expertise.fr/blog/previsionnel-tresorerie-13-semaines-construire>, relevée le 29/11/2026
 - impots.gouv, Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027 (actualité) <https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027>, relevée le 11/12/2026

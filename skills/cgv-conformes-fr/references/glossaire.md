@@ -8,7 +8,7 @@
 | Indemnité forfaitaire de recouvrement | Somme fixe due par le professionnel en retard de paiement, par facture, sans justificatif. |
 | Escompte | Réduction accordée pour un paiement avant l'échéance. |
 | Vente à distance | Contrat conclu sans présence physique simultanée des parties (site, téléphone, courrier). |
-| Vente hors établissement | Contrat conclu ailleurs que dans les locaux habituels du vendeur (domicile, salon, foire). |
+| Vente hors établissement | Voir les conditions de l’article L221-1 et le cas du stand dans la fiche. Le lieu seul ne suffit pas. |
 | Droit de rétractation | Faculté du consommateur de renoncer à un achat à distance ou hors établissement, sans motif, dans un délai légal. |
 | Garantie légale de conformité | Garantie due par le vendeur de biens à un consommateur, indépendante de toute garantie commerciale. |
 | Garantie des vices cachés | Garantie civile distincte, pour les défauts cachés rendant le bien impropre à l'usage. |
