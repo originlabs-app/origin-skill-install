@@ -31,7 +31,7 @@ Il faut un compte OriginSkill gratuit.
 
 | Votre assistant | Ce que vous faites | État |
 |---|---|---|
-| claude.ai, Claude Desktop, Claude mobile | Sur la page des connecteurs de Claude, ajoutez un connecteur personnalisé et autorisez-le. Claude mobile reprend le connecteur du même compte. | Prévu, essai en cours |
+| Claude en ligne, Claude Desktop, Claude mobile | Sur la page des connecteurs de Claude, ajoutez un connecteur personnalisé et autorisez-le. Claude mobile reprend le connecteur du même compte. | Prévu, essai en cours |
 | ChatGPT | Sur la page Plugins, ajoutez un serveur personnalisé, autorisez l’accès, puis installez le plugin créé. Business, Enterprise ou Edu pour l’accès complet. Pro se limite à la lecture et à la recherche. Plus reste à confirmer. | Possible à la main |
 | Mistral Le Chat, Grok | Depuis la page des connecteurs, ajoutez un connecteur personnalisé. | Possible à la main |
 | Perplexity | Dans Plugins, ajoutez un connecteur distant puis autorisez l’accès. | Possible à la main |
