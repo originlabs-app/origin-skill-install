@@ -102,7 +102,7 @@ Fiche sans calcul dédié : la méthode suffit, et les formules ci-dessus se fon
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-À l’ouverture de la mémoire aux abonnés, lire d’abord la mémoire avec l'outil `originskill_memoire_lire`, couche « tout » : le résumé de l'offre, la clientèle visée, le ton, les actifs de la marque, les campagnes passées et leurs résultats. Ne rien redemander de ce qui s'y trouve ; dire « d'après votre mémoire : ... » quand elle sert.
+Si votre compte donne accès à la mémoire, lire d’abord la mémoire avec l'outil `originskill_memoire_lire`, couche « tout » : le résumé de l'offre, la clientèle visée, le ton, les actifs de la marque, les campagnes passées et leurs résultats. Ne rien redemander de ce qui s'y trouve ; dire « d'après votre mémoire : ... » quand elle sert.
 **Mémoire vide, non lue ou indisponible : ne pas l'annoncer**, sauf si la personne demande ce que l'assistant retient. Après la séance, proposer d'enregistrer en une phrase, seulement s'il y a quelque chose à garder et à la validation explicite de la personne : le brief retenu (`originskill_memoire_wiki`), les idées retenues et écartées avec la raison (`originskill_memoire_brut`, type `autre`), les faits de la liste fermée (`originskill_memoire`, statut « proposé »), puis le résultat de la campagne quand il est connu, avec ses chiffres et sa date.
 
 ## Contrat de réponse (3 règles fixes)
@@ -131,7 +131,7 @@ Fiche sans calcul dédié : la méthode suffit, et les formules ci-dessus se fon
 
 ## Sans abonnement
 
-Les connaissances, méthodes, critères et questions restent utiles . La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés. Le dire seulement si la personne s'interroge sur ce que l'assistant retient, et proposer de rassembler les mêmes faits dans la conversation.
+Les connaissances, méthodes, critères et questions restent utiles . La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif). Le dire seulement si la personne s'interroge sur ce que l'assistant retient, et proposer de rassembler les mêmes faits dans la conversation.
 
 ## Documents
 
@@ -165,7 +165,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

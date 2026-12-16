@@ -204,7 +204,7 @@ décembre ; acompte d'IS le 15 mars. À vérifier, dépassées pour l'exercice 2
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calendrier se calcule sans mémoire : on lui donne les faits. À l’ouverture de la mémoire d’entreprise aux abonnés, deux calculs feront le même travail sans qu’on redonne les faits :
+Le calendrier se calcule sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, deux calculs feront le même travail sans qu’on redonne les faits :
 
 - **`originskill_echeances`** (paramètre `horizon_jours`, 90 par défaut) : construit les échéances des
   mêmes calculs exacts à partir des faits de la mémoire (mêmes noms de faits que ci-dessus) ; un fait que
@@ -273,7 +273,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -205,7 +205,7 @@ Pour toute demande, lire la mémoire avec l'outil `originskill_memoire_lire`, co
 
 ## Sans abonnement
 
-Les connaissances, les formules, les tables d'incertitude, l'exemple chiffré, les pièges et les questions à poser restent utiles. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés : le dire seulement si la personne s'interroge sur ce que l'assistant retient. Rien n'est calculé par un serveur : les calculs sont refaits et vérifiés par l'assistant.
+Les connaissances, les formules, les tables d'incertitude, l'exemple chiffré, les pièges et les questions à poser restent utiles. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : le dire seulement si la personne s'interroge sur ce que l'assistant retient. Rien n'est calculé par un serveur : les calculs sont refaits et vérifiés par l'assistant.
 
 ## Documents
 
@@ -236,7 +236,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

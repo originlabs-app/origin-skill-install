@@ -143,7 +143,7 @@ Les outils lisent ; ils ne contrôlent ni l'acte ni le contrat d'assurance, ne c
 
 ## Sans abonnement
 
-Toute la fiche reste utile : règles, calculs avec le plafond indiqué, pièges, méthode. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
+Toute la fiche reste utile : règles, calculs avec le plafond indiqué, pièges, méthode. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -194,7 +194,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

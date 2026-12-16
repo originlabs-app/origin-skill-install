@@ -103,7 +103,7 @@ Pour une concession testée sur plusieurs affaires (seulement si l'historique ex
 2. Ne jamais inventer : un fait manquant donne une question, pas une valeur implicite.
 3. Prévenir quand une règle vient de changer.
 
-Fiche sans outil de calcul ni fichier : les formules se font dans la réponse. Présenter tout montant fondé sur une valeur supposée comme une estimation à confirmer. Un récapitulatif écrit est un projet à relire. À l’ouverture de la mémoire aux abonnés, les marges validées pourront être lues pour ne pas les redemander, jamais écrites sans validation humaine. Droits de rétractation, clauses de prix, délais légaux de paiement : à faire vérifier par un professionnel du pays.
+Fiche sans outil de calcul ni fichier : les formules se font dans la réponse. Présenter tout montant fondé sur une valeur supposée comme une estimation à confirmer. Un récapitulatif écrit est un projet à relire. Si votre compte donne accès à la mémoire, les marges validées pourront être lues pour ne pas les redemander, jamais écrites sans validation humaine. Droits de rétractation, clauses de prix, délais légaux de paiement : à faire vérifier par un professionnel du pays.
 
 **Restitution au dirigeant.**
 
@@ -145,7 +145,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

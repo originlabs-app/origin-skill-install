@@ -157,7 +157,7 @@ Après la séance, **proposer** en une phrase, seulement s'il y a quelque chose 
 
 ## Sans abonnement et documents
 
-Les formules, l'exemple, les pièges et les questions suffisent pour une prévision dans la conversation. La mémoire (pour garder les étapes, les taux et l’erreur de prévision d’une période à l’autre) n’est pas encore ouverte aux clients et sera réservée aux abonnés : n’en parler que si la personne s'y intéresse. La fiche ne produit aucun fichier : la prévision, le tableau d'affaires et la décision s'écrivent dans la réponse, et tout tableau reste un projet à relire.
+Les formules, l'exemple, les pièges et les questions suffisent pour une prévision dans la conversation. La mémoire (pour garder les étapes, les taux et l’erreur de prévision d’une période à l’autre) est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : n’en parler que si la personne s'y intéresse. La fiche ne produit aucun fichier : la prévision, le tableau d'affaires et la décision s'écrivent dans la réponse, et tout tableau reste un projet à relire.
 
 ## Ce qui n'est pas couvert
 
@@ -184,7 +184,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

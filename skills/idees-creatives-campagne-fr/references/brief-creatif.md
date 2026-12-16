@@ -14,7 +14,7 @@ Les six lignes viennent de la pratique du métier ; la fiche ne les attribue à 
 
 ## Comment l'assistant le remplit
 
-1. Après l’ouverture de la mémoire aux abonnés, lire la couche « tout » et pré-remplir les lignes pour lesquelles elle contient un renseignement, avec « d'après votre mémoire » et la date du fait.
+1. Si votre compte donne accès à la mémoire, lire la couche « tout » et pré-remplir les lignes pour lesquelles elle contient un renseignement, avec « d'après votre mémoire » et la date du fait.
 2. Marquer en « hypothèse » toute ligne remplie par déduction.
 3. Poser **une** question, celle qui change le plus la suite : dans l'ordre, l'objectif, la cible, le message, ce qui a déjà été fait, les contraintes.
 4. Relire le brief en cinq lignes et demander « est-ce bien cela ? » avant de chercher des idées.

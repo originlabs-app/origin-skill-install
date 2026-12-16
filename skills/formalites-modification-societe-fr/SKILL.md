@@ -134,7 +134,7 @@ La fiche peut lire dans la mémoire la forme juridique, le capital, la liste des
 
 ## Sans abonnement
 
-Les connaissances, les pièges, la méthode, l'exemple chiffré et les questions restent entièrement utiles. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
+Les connaissances, les pièges, la méthode, l'exemple chiffré et les questions restent entièrement utiles. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
@@ -167,7 +167,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

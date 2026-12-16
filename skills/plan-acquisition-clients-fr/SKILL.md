@@ -148,7 +148,7 @@ L'outil calcule ; il ne choisit pas les canaux, ne note pas la qualité d'un can
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les chiffres des canaux. À l’ouverture de la mémoire aux clients, l'outil complétera la valeur d'un client avec les faits validés de la liste fermée (panier moyen hors taxes, achats par client et par an, taux de marge brute sur le prix hors taxes, valeur d'une heure de travail hors taxes) et le signalera en tête de sa réponse avec la date de la valeur. Les dépenses et les clients de chaque canal ne sont jamais lus en mémoire : ils changent d'une campagne à l'autre et se donnent dans l'appel. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
+Le calcul se fait sans mémoire : on lui donne les chiffres des canaux. Si votre compte donne accès à la mémoire, l'outil complétera la valeur d'un client avec les faits validés de la liste fermée (panier moyen hors taxes, achats par client et par an, taux de marge brute sur le prix hors taxes, valeur d'une heure de travail hors taxes) et le signalera en tête de sa réponse avec la date de la valeur. Les dépenses et les clients de chaque canal ne sont jamais lus en mémoire : ils changent d'une campagne à l'autre et se donnent dans l'appel. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
 Les chiffres de canaux peuvent se déposer comme texte (mémoire brute, type `autre`) pour être retrouvés d'un mois à l'autre. Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. N'écrire dans la mémoire que si elle le demande, toujours proposé, jamais validé sans son accord explicite.
 
 ## Quatre usages
@@ -162,7 +162,7 @@ Les chiffres de canaux peuvent se déposer comme texte (mémoire brute, type `au
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir ; le dire ainsi, jamais comme un service indisponible. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir ; le dire ainsi, jamais comme un service indisponible. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
@@ -203,7 +203,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

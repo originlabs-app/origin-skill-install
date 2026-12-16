@@ -139,7 +139,7 @@ Fiche sans calcul dédié : les formules se refont dans la conversation, étape 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
 Pour toute demande, commencer par lire la mémoire avec l'outil `originskill_memoire_lire`, couche « tout » : le résumé de l'offre, la clientèle, des exemples de clients types, le panier moyen, les pages et dépôts qui racontent les départs passés, les chiffres de clients et de revenu par mois. Ne rien redemander de ce qui s'y trouve ; dire « d'après votre mémoire : ... » quand elle contient quelque chose d'utile. Un fait absent donne une question, jamais une invention.
-**Mémoire vide, non lue ou non disponible : ne pas l'annoncer** ; partir de ce que la personne dit. Exceptions : elle demande ce que l'assistant sait ou retient d'elle. Après le calcul, **proposer** d'enregistrer, en une phrase et seulement s'il y a quelque chose à garder (la série mensuelle de clients et de départs, le diagnostic, le levier choisi et sa date de départ), toujours à la validation explicite de la personne, jamais automatiquement : page de la mémoire pour le diagnostic, dépôt pour les chiffres, puis le résultat du levier trois mois plus tard pour comparer. Les faits de la liste fermée (offre, cible) se proposent au statut « proposé ». La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés : la méthode reste utile, sans l'historique.
+**Mémoire vide, non lue ou non disponible : ne pas l'annoncer** ; partir de ce que la personne dit. Exceptions : elle demande ce que l'assistant sait ou retient d'elle. Après le calcul, **proposer** d'enregistrer, en une phrase et seulement s'il y a quelque chose à garder (la série mensuelle de clients et de départs, le diagnostic, le levier choisi et sa date de départ), toujours à la validation explicite de la personne, jamais automatiquement : page de la mémoire pour le diagnostic, dépôt pour les chiffres, puis le résultat du levier trois mois plus tard pour comparer. Les faits de la liste fermée (offre, cible) se proposent au statut « proposé ». La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : la méthode reste utile, sans l'historique.
 
 ## Quatre usages
 
@@ -152,7 +152,7 @@ Pour toute demande, commencer par lire la mémoire avec l'outil `originskill_mem
 
 ## Sans abonnement
 
-Les connaissances, les formules, les exemples chiffrés, les pièges, les méthodes et les questions à poser restent utiles. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés : le dire seulement si la personne s'interroge sur ce que l'assistant retient, et proposer alors de rassembler les mêmes chiffres dans la conversation. Rien n'est calculé par un serveur : les calculs sont refaits et vérifiés par l'assistant.
+Les connaissances, les formules, les exemples chiffrés, les pièges, les méthodes et les questions à poser restent utiles. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : le dire seulement si la personne s'interroge sur ce que l'assistant retient, et proposer alors de rassembler les mêmes chiffres dans la conversation. Rien n'est calculé par un serveur : les calculs sont refaits et vérifiés par l'assistant.
 
 ## Documents
 
@@ -185,7 +185,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

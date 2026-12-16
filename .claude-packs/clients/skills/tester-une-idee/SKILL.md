@@ -123,7 +123,7 @@ La fiche ne s'appuie sur aucun fait de la liste fermée de la mémoire d'entrepr
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes, la table de lecture et les questions à poser restent entièrement utiles : la fiche ne dépend d'aucun outil. Cette compétence n'a pas d'outil de calcul : aucune ligne d'état n'est rendue. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés ; elle servira ici seulement à retrouver l’offre et la clientèle.
+Les connaissances, les pièges, les méthodes, la table de lecture et les questions à poser restent entièrement utiles : la fiche ne dépend d'aucun outil. Cette compétence n'a pas d'outil de calcul : aucune ligne d'état n'est rendue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) ; elle servira ici seulement à retrouver l’offre et la clientèle.
 
 ## Documents
 
@@ -157,7 +157,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

@@ -167,7 +167,7 @@ L'outil calcule et contrôle ; il n'accède à aucun compte de réseau social, n
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les faits. À l'ouverture de la mémoire aux clients, l'outil de calendrier complétera les heures disponibles par semaine et la valeur de l'heure (sur les chiffres de réseau donnés dans l'appel) avec les faits validés de la liste fermée, et le signalera en tête de sa réponse avec la date de la valeur. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises. En revanche, pour choisir un réseau et une ligne éditoriale, commencer par lire la mémoire (outil `originskill_memoire_lire`, couche « tout ») : le résumé de l'offre, la clientèle visée, des exemples de clients types, le canal de contact préféré
+Le calcul se fait sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, l'outil de calendrier complétera les heures disponibles par semaine et la valeur de l'heure (sur les chiffres de réseau donnés dans l'appel) avec les faits validés de la liste fermée, et le signalera en tête de sa réponse avec la date de la valeur. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises. En revanche, pour choisir un réseau et une ligne éditoriale, commencer par lire la mémoire (outil `originskill_memoire_lire`, couche « tout ») : le résumé de l'offre, la clientèle visée, des exemples de clients types, le canal de contact préféré
 et la zone géographique, et les pages de la mémoire qui racontent les campagnes passées et leurs résultats, au lieu de les redemander.
 Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. N'écrire dans la mémoire que si elle le demande, toujours proposé, jamais validé sans son accord explicite.
 Quand la personne demande de garder la trace d'une méthode, proposer d'enregistrer : le ou les réseaux retenus et pourquoi, la ligne éditoriale en une phrase, le rythme tenable (publications et heures par semaine), les chiffres mensuels de chaque réseau avec leur date. Le texte est déposé comme source brute (type `autre`) ou proposé comme page de mémoire, toujours **proposé** et jamais validé sans l'accord explicite de la personne.
@@ -183,7 +183,7 @@ Quand la personne demande de garder la trace d'une méthode, proposer d'enregist
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir ; le dire ainsi, jamais comme un service indisponible. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir ; le dire ainsi, jamais comme un service indisponible. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
@@ -221,7 +221,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant

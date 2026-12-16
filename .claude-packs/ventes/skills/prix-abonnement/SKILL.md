@@ -287,7 +287,7 @@ Fiche sans calcul dédié : les formules ci-dessus suffisent, l'assistant les ap
 ## Lien avec la mémoire d'entreprise (abonnés)
 
 La fiche consomme, quand ils existent dans la mémoire, les faits de la liste fermée : le résumé de l'offre, la clientèle visée, le panier moyen. Pour toute demande, lire d'abord la mémoire avec l'outil `originskill_memoire_lire`, couche « tout », et dire « d'après votre mémoire : ... » pour ce qui s'y trouve ; ne rien redemander de ce qui y est. Un fait absent donne une question, jamais une invention. **Mémoire vide, non lue ou non disponible : ne pas l'annoncer** ; partir de ce que la personne dit.
-Après la séance, **proposer** d'enregistrer, en une phrase et seulement s'il y a quelque chose à garder, toujours à la validation explicite de la personne : la grille retenue et sa date (page de la mémoire, `originskill_memoire_wiki`), les chiffres du calcul (revenu moyen, marge, attrition, coût d'acquisition) avec leur date (dépôt, `originskill_memoire_brut`). Rien n'est écrit sans validation humaine. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés : la méthode reste utile.
+Après la séance, **proposer** d'enregistrer, en une phrase et seulement s'il y a quelque chose à garder, toujours à la validation explicite de la personne : la grille retenue et sa date (page de la mémoire, `originskill_memoire_wiki`), les chiffres du calcul (revenu moyen, marge, attrition, coût d'acquisition) avec leur date (dépôt, `originskill_memoire_brut`). Rien n'est écrit sans validation humaine. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : la méthode reste utile.
 
 ## Quatre usages
 
@@ -301,7 +301,7 @@ Après la séance, **proposer** d'enregistrer, en une phrase et seulement s'il y
 
 ## Sans abonnement
 
-Les formules, les pièges, les méthodes, les repères d'auteurs et les questions à poser restent utiles et suffisent pour le calcul. La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés : le dire seulement si la personne s'interroge sur ce que l'assistant retient, et proposer de rassembler les mêmes faits dans la conversation. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les formules, les pièges, les méthodes, les repères d'auteurs et les questions à poser restent utiles et suffisent pour le calcul. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : le dire seulement si la personne s'interroge sur ce que l'assistant retient, et proposer de rassembler les mêmes faits dans la conversation. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 
 ## Documents
 
@@ -331,7 +331,7 @@ Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 
-- La mémoire de votre entreprise n'est pas encore ouverte aux clients et sera réservée aux abonnés.
+- La mémoire de votre entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 - Les alertes ne sont pas encore ouvertes aux clients et seront réservées aux abonnés.
 
 ### Brancher OriginSkill à votre assistant
