@@ -222,11 +222,10 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 ### Les calculs de cette fiche
 
-Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
+Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Lire un article de votre convention collective** (outil `originskill_convention_article`) : Lit, dans la convention collective de l'entreprise, les articles d'un thème (période d'essai, préavis, indemnités…), cités tels quels avec leur date.
-- **Trouver les arrêts de la Cour de cassation sur une question** (outil `originskill_jurisprudence_cassation`) : Cherche, au moment de la question, les décisions de la Cour de cassation qui portent sur votre situation, avec leur date, leur numéro, leur résumé officiel et le lien vers la décision.
 - **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 - **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Calculer les indemnités légales de rupture** (outil `originskill_indemnites_calculer`) : Calcule au centime les montants légaux minimums d'une rupture de contrat : indemnité de licenciement, de fin de CDD, de préavis.

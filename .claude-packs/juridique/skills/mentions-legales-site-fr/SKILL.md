@@ -294,7 +294,7 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 ### Les calculs de cette fiche
 
-Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
+Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
 - **Vérifier qu'un article de loi est toujours en vigueur** (outil `originskill_article_en_vigueur`) : Dit si un article de loi suivi par OriginSkill est en vigueur à la date voulue, d'après le dernier relevé daté du texte officiel.
 - **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.

@@ -240,7 +240,7 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 ### Les calculs de cette fiche
 
-Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
+Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
 - **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Connaître les jours fériés et la date exacte d'un délai** (outil `originskill_calendrier_delais`) : Donne les jours fériés légaux d'une année selon la zone (métropole, Alsace-Moselle, outre-mer) et la date exacte où un délai en jours se termine.

@@ -188,7 +188,7 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 ### Les calculs de cette fiche
 
-Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
+Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
 - **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
 - **Repérer les événements récents sur une liste d'entreprises** (outil `originskill_entreprise_signaux`) : Pour une liste de 1 à 50 entreprises (numéros SIREN), rend ce que les registres officiels disent de chacune, avec sa date : activité, effectif, création, signaux utiles pour une prospection.

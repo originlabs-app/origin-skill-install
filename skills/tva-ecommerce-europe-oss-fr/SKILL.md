@@ -172,7 +172,7 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 ### Les calculs de cette fiche
 
-Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
+Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
 - **Calculer la TVA de vos ventes en Europe et la déclaration du guichet unique** (outil `originskill_tva_oss_calculer`) : À partir de vos ventes aux particuliers des autres pays de l'Union, dit si vous avez dépassé 10 000 €, à partir de quelle vente la TVA du pays du client s'applique, combien vous devez par pays et à quelle date déclarer chaque trimestre.
 

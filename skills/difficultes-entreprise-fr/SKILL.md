@@ -309,7 +309,7 @@ déposé une demande. Un document aidé reste un **projet à relire**, jamais «
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. Avec un compte OriginSkill, même gratuit, votre assistant la reçoit à jour, chaque règle avec sa source et sa date.
 
 ### Les calculs de cette fiche
 

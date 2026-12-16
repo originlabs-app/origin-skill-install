@@ -265,7 +265,7 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 ### Les calculs de cette fiche
 
-Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
+Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
 - **Connaître le taux de change officiel de la Banque centrale européenne** (outil `originskill_taux_change_bce`) : Donne le taux de change officiel d'une devise contre l'euro (dernier taux publié ou celui d'un jour passé) et convertit un montant.
 - **Établir un plan de trésorerie mois par mois** (outil `originskill_tresorerie_plan`) : À partir du solde de départ, des ventes, des charges, des cotisations et des emprunts, rend pour chaque mois les encaissements, les décaissements, le solde et le premier mois négatif.

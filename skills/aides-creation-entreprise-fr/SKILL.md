@@ -188,7 +188,12 @@ qui annule le maintien et le mois où le maintien rattrape l'ARCE ; il ne dit pa
 personne, sans intérêt ni garantie demandée, par les réseaux Initiative France, Réseau Entreprendre…), prêt d'honneur
 Création-Reprise de Bpifrance, garantie de Bpifrance sur le prêt bancaire, microcrédit, aides des régions. La NACRE, qui
 associait un accompagnement et un prêt à taux zéro, a été transférée aux régions au 1er janvier 2017 : plus de dispositif
-national de l'État ; chaque région propose son accompagnement (ex-Nacre), à chercher sur le site de la région. La CFE est exonérée
+national de l'État ; chaque région propose son accompagnement (ex-Nacre), à chercher sur le site de la région. Les aides publiques
+ouvertes pour un projet, ici et jusqu'à quand, au-delà de l'Acre et de l'ARCE, sont recensées
+sur aides-territoires.beta.gouv.fr (organisme, dates d'ouverture et de clôture, conditions). Écarter les
+aides échues, ne jamais présenter comme ouverte une aide sans date limite, et faire confirmer l'éligibilité par
+l'organisme. Sans l'outil de recherche des aides publiques dans la liste `outils`, renvoyer vers ce site sans citer
+d'aide de mémoire. La CFE est exonérée
 l'année de création (voir « Avant de calculer »).
 
 **Quand les pages officielles ne disent pas la même chose.** Une page de France Travail (guide 2026) parle encore d'une
@@ -304,7 +309,6 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul des 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
 | `aides_creation_calculer` (nom servi : `originskill_aides_creation_calculer`) | Volet `acre` : situation, trois ans, contrôle effectif, taux et durée selon le statut, bande d'exonération selon le revenu prévu, date limite de demande (60 jours) avec le dernier jour ouvré avant un week-end ou un férié, économie estimée. Volet `are` : ARCE (capital, deux versements, net estimé, différé de reprise des droits) contre maintien (allocation mensuelle, revenu qui l'annule, mois du plafond de 60 %, rattrapage de l'ARCE), à un horizon en mois, avec les dates | Dès qu'une date, un taux ou un montant est demandé |
-| `aides_territoires` (nom servi : `originskill_aides_territoires`) | Lire en direct, sur Aides-territoires (beta.gouv.fr), les aides publiques en cours pour un projet (mots-clés, type de bénéficiaire, territoire) : organisme, dates d'ouverture et de clôture, taux de subvention, extrait des conditions, lien de la fiche ; échues écartées, aide sans date limite jamais dite ouverte ; source et date de consultation ; éligibilité non jugée, à confirmer auprès de l'organisme | Le client demande « quelles aides existent pour mon projet, ici, jusqu'à quand ? » (au-delà du calcul Acre et ARCE). **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, renvoyer vers aides-territoires.beta.gouv.fr sans citer d'aide de mémoire.** |
 
 Entrées : `acre` (`statut`, `date_debut_activite`, `situation`, `acre_dans_les_3_ans`, `controle_effectif`,
 `revenu_annuel_prevu`, `cotisations_annuelles_concernees`, `chiffre_affaires_periode_acre`,
@@ -376,9 +380,8 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 
 ### Les calculs de cette fiche
 
-Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
+Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
-- **Trouver les aides publiques en cours pour un projet** (outil `originskill_aides_territoires`) : Cherche les aides publiques recensées sur le site Aides-territoires pour un projet décrit en quelques mots, avec le type de bénéficiaire et le territoire.
 - **Savoir à quelles aides à la création vous avez droit** (outil `originskill_aides_creation_calculer`) : Évalue, avec des montants exacts, l'éligibilité à l'exonération de cotisations de création (Acre) et le choix entre capital (ARCE) et maintien des allocations chômage (ARE).
 
 ### Avec l'abonnement, en plus

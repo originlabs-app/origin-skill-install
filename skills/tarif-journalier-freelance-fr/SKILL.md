@@ -35,7 +35,7 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 | **L'entreprise est-elle artisanale ?** (activités commerciales ou de vente) | La contribution à la formation passe à 0,3 % (0,1 % pour une activité commerciale non artisanale, 0,2 % pour une activité libérale). |
 | **La date de début d'activité**, si l'activité a commencé en 2026 ou après | Elle décide du taux réduit de l'ACRE et de la durée de la réduction (voir « Règles à lire avant de répondre »). |
 | **Le versement libératoire** (option pour payer l'impôt avec les cotisations) | 1 %, 1,7 % ou 2,2 % du chiffre d'affaires en plus. |
-| **La date** | Les taux ont changé en 2024, 2025 et 2026, les plafonds en 2026 : l'outil prend la version de la date du calcul. |
+| **La date** | Les taux ont changé en 2024, 2025 et 2026, les plafonds en 2026 : prendre la version en vigueur à la date du calcul (l'outil, s'il est proposé, le fait). |
 | **Le chiffre d'affaires des années passées** (N-1, N-2), quand la personne en donne | Il décide de la franchise de TVA et de la sortie du régime micro (voir plus bas). |
 
 ## Connaissances du métier
@@ -48,7 +48,7 @@ auxquels s'ajoute la contribution à la formation (0,1 % pour la vente, 0,2 % po
 
 - *Le tarif d'un développeur en BNC en 2026.* 36 000 euros nets par an, 3 000 euros de frais, 252 jours ouvrés moins 30 jours de congés et 20 jours non facturés, soit 202 jours facturés : taux de 25,8 % (25,6 % + 0,2 %), chiffre d'affaires de 52 560,65 euros, tarif de 260,20 euros par jour hors taxes, à arrondir à 261 euros (37,17 euros de l'heure sur 7 heures).
   À 300 euros par jour, il reste 41 965,20 euros par an, soit 3 497,10 euros par mois avant impôt.
-- *Les jours.* Il y a 261 jours du lundi au vendredi en 2026 et 9 jours fériés tombent en semaine : 252 jours ouvrés (251 en 2025, 254 en 2027). Sur l'exemple ci-dessus, diviser le chiffre d'affaires par 220 jours donne 238,91 euros au lieu de 260,20 euros (8,2 % de moins ; à 202 jours le tarif est 8,9 % plus haut qu'à 220 jours, l'outil rend l'écart exact) et par 365 jours 144 euros (45 % de moins).
+- *Les jours.* Il y a 261 jours du lundi au vendredi en 2026 et 9 jours fériés tombent en semaine : 252 jours ouvrés (251 en 2025, 254 en 2027). Sur l'exemple ci-dessus, diviser le chiffre d'affaires par 220 jours donne 238,91 euros au lieu de 260,20 euros (8,2 % de moins ; à 202 jours le tarif est 8,9 % plus haut qu'à 220 jours, l'outil, s'il est proposé, rend l'écart exact) et par 365 jours 144 euros (45 % de moins).
 - *Les frais.* Ils ne réduisent pas les cotisations : 5 000 euros de frais coûtent 5 000 euros plus les cotisations sur le chiffre d'affaires qui les couvre.
 - *Le taux d'une même activité a changé trois fois en dix-huit mois.* L'activité libérale hors Cipav : 21,1 % jusqu'au 30/06/2024, 23,1 % du 01/07/2024 au 31/12/2024, 24,6 % en 2025, 25,6 % depuis le 01/01/2026. Un tarif calculé avec un taux de 2024 est trop bas de plusieurs points.
 - *Le plafond.* Il est de 83 600 euros pour les services et les activités libérales et de 203 100 euros pour la vente à partir de l'année 2026 (la révision triennale porte sur 2026 à 2028), contre 77 700 euros et 188 700 euros pour 2025 et avant. Ne pas dater le nouveau plafond du 1er juillet : c'est la date d'entrée en vigueur de la [version du texte](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054373853), le plafond s'applique à l'année civile 2026 entière ([Service-Public, « Régime fiscal de la micro-entreprise », vérifié le 13/05/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23267)). Le seuil exact : en activité libérale hors Cipav, 83 600 euros × (1 − 25,8 %) = 62 031,20 euros nets par an au plus avant impôt sur le revenu, moins les frais (l'outil rend ce seuil). Le plafond est porté par l'article 50-0 du CGI pour la vente et les services commerciaux ou artisanaux, et par l'article 102 ter du CGI pour les professions libérales (BNC) : ne pas citer l'un pour l'autre.
@@ -118,7 +118,7 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 2. **Ne jamais inventer** : un fait manquant donne une question et aucun chiffre ; dire l'hypothèse retenue (cinq jours par semaine, fériés non travaillés, activité non artisanale, TVA à 20 %) et ce qui n'est pas calculé (impôt sur le revenu, ACRE, régime réel, TVA à reverser, prix du marché).
 3. **Prévenir** quand une règle vient de changer (champ `prudence`) : taux de cotisations de l'activité libérale au 01/01/2026, plafonds de 2026, taux de l'ACRE pour les créations du 01/07/2026.
 
-Avant d'envoyer, refaire chaque calcul de la réponse et vérifier que ses chiffres et ses phrases sont cohérents entre eux (un net, un écart, un « au-dessus » ou « en dessous » doivent se retrouver par l'opération écrite) ; quand l'outil `tarif_prestation_calculer` est disponible, citer ses chiffres plutôt que de calculer à la main.
+Avant d'envoyer, refaire chaque calcul de la réponse et vérifier que ses chiffres et ses phrases sont cohérents entre eux (un net, un écart, un « au-dessus » ou « en dessous » doivent se retrouver par l'opération écrite) ; quand l'outil de calcul du tarif est proposé, citer ses chiffres plutôt que de calculer à la main.
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
 
@@ -133,13 +133,10 @@ Avant d'envoyer, refaire chaque calcul de la réponse et vérifier que ses chiff
 
 ## Outils (description ouverte)
 
-L'exécution exacte est servie par le connecteur, avec le service de calcul des tarifs de prestation.
+Quand l'outil de calcul du tarif est proposé dans la conversation, l'exécution exacte est servie par le connecteur, avec le service de calcul des tarifs de prestation. Sinon, faire le calcul avec les taux et la formule de « La réponse courte », et dire l'hypothèse retenue.
 
-| Outil | Sert à | Appeler quand |
-| --- | --- | --- |
-| `tarif_prestation_calculer` (nom servi : `originskill_tarif_prestation_calculer`) | Calculer le tarif journalier et horaire pour un revenu net voulu, ou ce que laisse un tarif envisagé, avec les taux de la date, les vrais jours facturables et le plafond de la micro-entreprise | Dès qu'une activité et un revenu voulu (ou un tarif) sont donnés |
 
-Entrées de `tarif_prestation_calculer` : `regime`, `activite`, `artisan`, `revenu_net_annuel_vise_eur`, `revenu_net_mensuel_vise_eur`, `frais_annuels_eur`, `jours_facturables_par_an`, `jours_travailles_par_semaine`, `jours_conges`, `jours_non_factures`, `jours_feries_travailles`, `zone`,
+Entrées de l'outil de calcul du tarif : `regime`, `activite`, `artisan`, `revenu_net_annuel_vise_eur`, `revenu_net_mensuel_vise_eur`, `frais_annuels_eur`, `jours_facturables_par_an`, `jours_travailles_par_semaine`, `jours_conges`, `jours_non_factures`, `jours_feries_travailles`, `zone`,
 `heures_par_jour`, `versement_liberatoire`, `acre`, `tva_applicable`, `taux_tva_pct`, `tarif_journalier_envisage_eur`, `jours_facturables_comparaison`, `date_reference`. Les montants s'écrivent comme la personne les donne (« 36 000 € »). Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 
 Lire la réponse : `en_clair.resultats` porte les phrases à citer telles quelles ; `resultat.taux` donne les taux de la date, `resultat.jours` le décompte des jours, `resultat.tarif_voulu` et `resultat.tarif_envisage` les chiffres, `resultat.plafond_micro` le contrôle du plafond (article cité, revenu net maximal sous le plafond), `resultat.comparaison_des_jours` l'écart exact en pourcentage entre deux nombres de jours, `resultat.acre` la consigne sur l'ACRE (l'outil ne la chiffre pas, voir règle 7) : les chiffres de l'outil se citent tels quels, jamais recalculés ;
@@ -156,14 +153,14 @@ Rien n'est écrit dans la mémoire sans validation humaine.
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quel taux de cotisations en micro-entreprise en BNC ? ») | Répondre d'abord avec le taux de la date et sa source, proposer de chiffrer ensuite | `tarif_prestation_calculer` si des chiffres sont donnés |
-| Objectif précis (« je veux 3 000 € nets par mois, 200 jours facturés : quel TJM ? ») | Appeler l'outil tout de suite, rendre la réponse d'abord, puis le détail et les hypothèses | `tarif_prestation_calculer` |
+| Question simple (« quel taux de cotisations en micro-entreprise en BNC ? ») | Répondre d'abord avec le taux de la date et sa source, proposer de chiffrer ensuite | L'outil de calcul du tarif, s'il est proposé, si des chiffres sont donnés |
+| Objectif précis (« je veux 3 000 € nets par mois, 200 jours facturés : quel TJM ? ») | Faire le calcul tout de suite avec les taux et la formule de la fiche (ou l'outil, s'il est proposé), rendre la réponse d'abord, puis le détail et les hypothèses | L'outil de calcul du tarif, s'il est proposé |
 | Suivre une méthode (« guide-moi pour fixer mon tarif ») | Proposer l'une des méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« est-ce que je me sous-vends ? ») | Conversation libre, faits justes, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Quand l'outil est proposé, avec ou sans abonnement, il rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
 La mémoire d’entreprise n’est pas encore ouverte aux clients et sera réservée aux abonnés.
 
 ## Documents
@@ -188,13 +185,11 @@ les cotisations minimales ; les taux avant le 01/07/2024 ; les taux de cotisatio
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. Avec un compte OriginSkill, même gratuit, votre assistant la reçoit à jour, chaque règle avec sa source et sa date.
 
 ### Les calculs de cette fiche
 
-Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
-
-- **Tarif journalier ou horaire en micro-entreprise** (outil `originskill_tarif_prestation_calculer`) : Calcule le tarif à facturer pour obtenir le revenu net voulu, avec les cotisations de la date, les jours réellement facturables et le plafond de la micro-entreprise.
+Cette fiche n'a pas de calcul à part : la méthode ci-dessus est son contenu.
 
 ### Avec l'abonnement, en plus
 

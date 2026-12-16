@@ -32,7 +32,17 @@ Quand **ne pas** l'utiliser :
 Trois choses à ne pas mélanger : les critères d'**organisation** (activité, taille, zone,
 urgence), les **rôles** à convaincre (qui paie, qui utilise, qui fait bouger le groupe) et
 les **événements** qui rendent le moment favorable. Un filtre sélectionne une population, il
-ne dit pas qui appeler en premier ; un signal ne compte que daté et sourcé.
+ne dit pas qui appeler en premier ; un signal ne compte que daté et sourcé. Un signal se dit public et daté
+(annonce, avis de marché, page datée) ; un appel entrant ou une conversation n'en est pas un.
+Pas de saison ni de calendrier d'achat affirmés sans source : les dire « hypothèse à tester ».
+
+**Compter et dater la liste.** Après les retraits, les comptes qui restent se comptent sans recoupement
+(le total moins chaque retrait) ; quand les retraits peuvent se recouper, dire aussi le plus grand nombre
+possible (le total moins le plus gros retrait) et demander combien de comptes sont dans deux retraits à la fois.
+Un filtre par code d'activité dit sa révision : NAF rév. 2 jusqu'au 31/12/2026, NAF 2025 ensuite ; une liste
+extraite avant et utilisée après voit chaque code repris dans la nouvelle nomenclature (correspondance de
+l'INSEE). Entre l'extraction et le lancement, le BODACC publie cinq fois par semaine : relire les annonces de
+chaque compte (procédures collectives, cessions, radiations) juste avant de lancer.
 
 ### Réponse complète d'abord
 
@@ -206,7 +216,7 @@ La personne peut ignorer les méthodes, en changer ou sauter une étape.
 Si la mémoire OriginSkill est disponible (outil originskill_memoire), lire d'abord les faits
 commerciaux validés au lieu de les redemander. Le filtre par code d'activité ne se mentionne
 que si la liste vient d'un code d'activité ; il dit alors la révision de nomenclature utilisée
-(l'outil donne la date de bascule).
+(la date de bascule est dans [Filtres d’activité en France](references/filtres-activite-france.md)).
 
 **Restitution au dirigeant.**
 
@@ -219,25 +229,22 @@ que si la liste vient d'un code d'activité ; il dit alors la révision de nomen
 
 ## Outils (description ouverte)
 
-Des outils exacts, servis par le connecteur, s'ajoutent à la méthode gratuite. `prospects_trier`
-applique la méthode pas à pas et calcule ; les trois outils de registre lisent les faits d'un SIREN.
-Aucun ne note un compte : l'ordre reste une hypothèse à tester. Sans SIREN, `prospects_trier`
-sert quand même.
+Des outils exacts, servis par le connecteur quand ils sont proposés dans la conversation, s'ajoutent
+à la méthode gratuite. L'outil de tri des prospects, s'il est proposé, applique la méthode pas à pas et calcule ; les trois outils de registre lisent les faits d'un SIREN.
+Aucun ne note un compte : l'ordre reste une hypothèse à tester. Sans SIREN, l'outil de tri
+sert quand même ; s'il n'est pas proposé, appliquer la méthode à la main.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `prospects_trier` (nom servi : `originskill_prospects_trier`) | Compter les comptes qui restent après les retraits (sans recoupement, et au plus si les retraits se recoupent) ; dire la révision NAF à l'extraction et au lancement (NAF rév. 2 jusqu'au 31/12/2026, NAF 2025 ensuite) et les jours de BODACC à relire ; ranger 1 à 50 comptes (exclus, hors profil, à vérifier, prioritaires par signal daté et sourcé le plus récent, à suivre ; la note ne fait que départager) ; un lot de test et un témoin ; la lecture de la note et du profil, auteurs qui divergent compris | Dès qu'il y a une liste, un décompte, une date d'extraction ou de lancement, des comptes décrits, une note de logiciel ; sans rien de cela, il rend le chemin en quatre étapes |
 | `entreprise_signaux` (nom servi : `originskill_entreprise_signaux`) | Enrichir 1 à 50 SIREN connus de faits datés et sourcés (activité, effectif, création, état, dirigeants publiés, aucune coordonnée) et de trois signaux : création récente, changement de dirigeant récent, cessation (risque d'impayé, jamais un signal d'achat) | La personne a une liste de SIREN à vérifier ou à dater |
 | `bodacc_annonces` (nom servi : `originskill_bodacc_annonces`) | Lire en direct les annonces BODACC d'un SIREN, datées et avec leur lien : procédures collectives (jugement tel que publié), ventes et cessions, modifications, radiations ; un signal de risque si une procédure collective n'est pas clôturée | La personne a un ou plusieurs SIREN dont il faut savoir s'ils sont en procédure collective, radiés ou en cession |
 | `entreprise_profil` (nom servi : `originskill_entreprise_profil`) | Lire à la source (registre Sirene, API Recherche d'entreprises) la fiche d'une entreprise dont on a le SIREN : raison sociale, forme juridique, activité (code NAF), tranche d'effectif, siège, date de création, état (active ou cessée) ; la sortie dit « Lu le JJ/MM/AAAA » et la source | La personne a un SIREN et veut savoir à quoi ressemble l'entreprise (activité, taille en tranche, âge, état) avant de la garder dans la liste |
 
-Usage de `prospects_trier` : décrire ce que la personne a donné (un syndic « en sauvegarde » va
+Usage de l'outil de tri des prospects, s'il est proposé : décrire ce que la personne a donné (un syndic « en sauvegarde » va
 dans `exclusion`, un critère inconnu vaut `null`, un signal sans date se passe sans date) ; ne
 jamais inventer une date, une source ou un nombre. Une question sur la note d'un logiciel passe
 `note_logiciel` (`historique_gagne_perdu` à `null` si la personne ne le dit pas) : la réponse se
-donne alors par cas, sans supposer que la note n'est pas vérifiée. Un signal se dit public et daté
-(annonce, avis de marché, page datée) ; un appel entrant ou une conversation n'en est pas un.
-Pas de saison ni de calendrier d'achat affirmés sans source : les dire « hypothèse à tester ». Reprendre les phrases de `en_clair.resultats`
+donne alors par cas, sans supposer que la note n'est pas vérifiée. Reprendre les phrases de `en_clair.resultats`
 telles quelles, puis donner la réponse complète du métier de la personne (section « Réponse complète d'abord »).
 
 Méthode d'usage des outils de données du jour (fiche entreprise du prospect) :
@@ -251,8 +258,8 @@ Méthode d'usage des outils de données du jour (fiche entreprise du prospect) :
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple | Réponse complète d'abord, puis le fait décisif et le calcul | `prospects_trier` dès qu'un nombre, une date ou une note est en jeu |
-| Objectif précis | Borner le profil ou challenger la liste, puis une question décisive | `prospects_trier` ; `entreprise_signaux` et `bodacc_annonces` si des SIREN sont fournis |
+| Question simple | Réponse complète d'abord, puis le fait décisif et le calcul | L'outil de tri des prospects, s'il est proposé, dès qu'un nombre, une date ou une note est en jeu |
+| Objectif précis | Borner le profil ou challenger la liste, puis une question décisive | L'outil de tri des prospects, s'il est proposé ; `entreprise_signaux` et `bodacc_annonces` si des SIREN sont fournis |
 | Suivre une méthode | Proposer le rythme ; la personne pilote | aucun |
 | Comprendre / explorer | Conversation libre, désaccords montrés côte à côte | aucun |
 
@@ -277,16 +284,15 @@ Pour filtrer des entreprises françaises par activité, ouvrir [Filtres d’acti
 
 ## Aller plus loin avec OriginSkill
 
-Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : des calculs et des contrôles exacts, faits avec des règles tenues à jour (chacune porte sa source et sa date).
+Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous. OriginSkill ajoute ce qu'un texte ne peut pas faire seul : la lecture de sources publiques au moment de la question, chacune avec sa source et sa date.
 
-### Les calculs de cette fiche
+### Les lectures de cette fiche
 
-Avec un compte Découverte, gratuit et sans carte, vous les essayez dans un quota mensuel. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
+Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
 - **Retrouver la fiche d'une entreprise avec son numéro SIREN** (outil `originskill_entreprise_profil`) : Rend ce que les registres publics disent d'une entreprise : nom, forme juridique, activité, effectif, adresse du siège, dirigeants publiés, entreprise en activité ou fermée.
 - **Repérer les événements récents sur une liste d'entreprises** (outil `originskill_entreprise_signaux`) : Pour une liste de 1 à 50 entreprises (numéros SIREN), rend ce que les registres officiels disent de chacune, avec sa date : activité, effectif, création, signaux utiles pour une prospection.
 - **Lire les annonces légales d'une entreprise** (outil `originskill_bodacc_annonces`) : Lit les annonces publiées au Bulletin officiel des annonces civiles et commerciales sur une entreprise : procédures collectives, ventes, comptes déposés, modifications.
-- **Ranger une liste de prospects** (outil `originskill_prospects_trier`) : Compte les prospects qui restent après les retraits, dit si votre filtre par code d'activité tient à la date du lancement, et range vos comptes : exclusions, critères, signaux datés, puis un petit lot de test.
 
 ### Avec l'abonnement, en plus
 
