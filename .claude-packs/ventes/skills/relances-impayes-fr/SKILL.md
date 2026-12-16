@@ -226,7 +226,7 @@ Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abo
 
 Relance, mise en demeure, requête en injonction de payer : toujours un **projet à relire**,
 jamais « prêt à envoyer ». Le projet reprend les montants de l'outil avec leur source, la facture
-concernée, le délai laissé au client et la suite annoncée. Des modèles de départ sont fournis avec la fiche.
+concernée, le délai laissé au client et la suite annoncée. Partir des modèles joints : relance, mise en demeure.
 
 ## Annexes
 
@@ -235,6 +235,8 @@ concernée, le délai laissé au client et la suite annoncée. Des modèles de d
 - [Glossaire](references/glossaire.md)
 - [Méthode : prioriser un portefeuille d'impayés](references/methode-priorisation-portefeuille.md)
 - [Méthode : relance graduée](references/methode-relance-graduee.md)
+- [Projet de mise en demeure (à relire)](references/modele-mise-en-demeure.md)
+- [Projet de relance chiffrée (à relire)](references/modele-relance.md)
 
 ## Aller plus loin avec OriginSkill
 
