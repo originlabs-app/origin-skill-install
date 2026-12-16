@@ -4,6 +4,7 @@
 | --- | --- |
 | Apprenti | Salarié en contrat d'apprentissage : entre 16 et 29 ans révolus au début, il alterne formation et travail en entreprise. |
 | Année d'exécution | Première, deuxième ou troisième année du contrat, comptée à partir du début. |
+| Année retenue pour le salaire | Elle tient compte des années déjà acquises quand le contrat couvre la fin du même cycle. |
 | Tranche d'âge | 16-17 ans, 18-20 ans, 21-25 ans, 26 ans et plus : elle fixe le pourcentage du SMIC. |
 | Minimum conventionnel | Salaire minimum d'un emploi fixé par la convention collective, lu dans sa grille. |
 | Aide à l'embauche | Aide de l'État versée à l'employeur d'un apprenti, mensuellement la première année. |

@@ -250,6 +250,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 ## Calculer la rémunération d'un apprenti ou d'un stagiaire (`apprentissage-stagiaire-fr`)
 
 - Arrêté du 18 novembre 2026 portant fixation du plafond de la sécurité sociale pour l'année 2027 (JO du 28/11/2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295>, relevée le 29/11/2026
+- Arrêté du 23 décembre 2011, art. 7 (JO du 29 décembre) <https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000025047765>, relevée le 16/12/2026
 - Code de l'éducation, art. D124-6 (durée du stage calculée sur la présence effective : sept heures valent un jour, vingt-deux jours valent un mois) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029814160>, relevée le 19/11/2026
 - Code de l'éducation, art. D124-8 (gratification due pour chaque heure de présence, dès le premier jour du premier mois, versée mensuellement) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029814165>, relevée le 29/11/2026
 - Code de l'éducation, art. L124-1 (stages hors de la formation professionnelle tout au long de la vie) et Code du travail, art. L6341-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029233449>, relevée le 19/11/2026
@@ -258,18 +259,22 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code de l'éducation, art. L124-6 (gratification obligatoire au-delà de deux mois de stage dans le même organisme, d'au moins 15 % du plafond horaire de la Sécurité sociale, due dès le premier jour, versée mensuellement et forfaitaire) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029234400>, relevée le 18/11/2026
 - Code de la sécurité sociale, art. D242-19 (valeurs du plafond autres que mensuelle et journalière) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033516173>, relevée le 29/11/2026
 - Code de la sécurité sociale, art. L136-1-1, II, 7° (assiette de la CSG sur la rémunération des apprentis) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055004433>, relevée le 29/11/2026
-- Code du travail, art. D6222-26 (salaire minimum de l'apprenti en pourcentage du SMIC selon l'âge et l'année d'exécution du contrat : 27, 39 et 55 % de seize à dix-sept ans ; 43, 51 et 67 % de dix-huit à vingt ans ; 53, 61 et 78 % du SMIC ou du minimum conventionnel s'il est supérieur de vingt et un à vingt-cinq ans ; 100 % à partir de vingt-six ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038033238>, relevée le 18/11/2026
+- Code du travail, art. D6222-26 (salaire minimum de l'apprenti en pourcentage du SMIC selon l'âge et l'année d'exécution du contrat : 27, 39 et 55 % de seize à dix-sept ans ; 43, 51 et 67 % de dix-huit à vingt ans ; 53, 61 et 78 % du SMIC ou du minimum conventionnel s'il est supérieur de vingt et un à vingt-cinq ans ; 100 % à partir de vingt-six ans) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038033238>, relevée le 16/12/2026
 - Code du travail, art. D6222-28 (prolongation : salaire de la dernière année) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038033232>, relevée le 18/11/2026
+- Code du travail, art. D6222-28-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041769591>, relevée le 16/12/2026
 - Code du travail, art. D6222-29 (nouveau contrat : au moins la rémunération de la dernière année du contrat précédent qui a conduit au diplôme) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038033223>, relevée le 18/11/2026
-- Code du travail, art. D6222-30 (majoration de 15 points pour un contrat d'un an au plus préparant un diplôme de même niveau en rapport direct) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041770358>, relevée le 18/11/2026
-- Code du travail, art. D6222-31 (majoration à compter du premier jour du mois suivant le jour où l'apprenti atteint dix-huit, vingt et un ou vingt-six ans ; années déjà exécutées comptées ; jamais plus de 100 % du SMIC sauf disposition plus favorable) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041770354>, relevée le 18/11/2026
+- Code du travail, art. D6222-30 (majoration de 15 points pour un contrat d'un an au plus préparant un diplôme de même niveau en rapport direct) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041770358>, relevée le 16/12/2026
+- Code du travail, art. D6222-31 (majoration à compter du premier jour du mois suivant le jour où l'apprenti atteint dix-huit, vingt et un ou vingt-six ans ; années déjà exécutées comptées ; jamais plus de 100 % du SMIC sauf disposition plus favorable) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041770354>, relevée le 16/12/2026
 - Code du travail, art. D6243-1 (aide forfaitaire de l'État : entreprises de moins de 250 salariés, contrat d'apprentissage visant un diplôme ou un titre au plus au niveau du baccalauréat) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041461005>, relevée le 18/11/2026
 - Code du travail, art. D6243-2 (aide unique aux employeurs d'apprentis : 5 000 € au plus, 6 000 € au plus pour un travailleur handicapé, première année, versement mensuel) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052476041>, relevée le 18/11/2026
 - Code du travail, art. D6243-5 (plafond d'exonération des cotisations salariales de l'apprenti) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051400212>, relevée le 29/11/2026
 - Code du travail, art. L3121-41 (1 607 heures sur une période de référence annuelle) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033020315>, relevée le 29/11/2026
 - Code du travail, art. L6222-1 (apprenti : seize ans au moins et vingt-neuf ans révolus au plus au début de l'apprentissage ; quinze ans après la scolarité du premier cycle) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037385936>, relevée le 18/11/2026
+- Code du travail, art. L6222-27 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037385939>, relevée le 16/12/2026
+- Code du travail, art. L6222-7-1 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038951821>, relevée le 16/12/2026
 - Code du travail, art. L6243-2 et Service-Public F2918 : exonération de cotisations salariales de l'apprenti <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284811>, relevée le 29/11/2026
 - Code général des impôts, art. 81 bis (exonération d'impôt sur le revenu des salaires d'apprentis et des gratifications de stage) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029236245>, relevée le 19/11/2026
+- Décret n° 2019-14 du 8 janvier 2019, art. 2 <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000037964754>, relevée le 16/12/2026
 - Décret n° 2025-290 du 28 mars 2025 relatif à l'abaissement du seuil d'exonération des cotisations salariales des apprentis <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051393046>, relevée le 29/11/2026
 - Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987>, relevée le 29/11/2026
 - Décret n° 2026-168 du 6 mars 2026 relatif à l'aide exceptionnelle aux employeurs d'apprentis (contrats conclus à compter du 8 mars 2026 et débutant avant le 1er janvier 2027) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053634597>, relevée le 18/11/2026
@@ -278,6 +283,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Service-Public (entreprises), Gratification minimale d'un stagiaire (4,50 € par heure en 2026, soit 15 % du plafond horaire de la Sécurité sociale de 30 €) <https://entreprendre.service-public.gouv.fr/vosdroits/F32131>, relevée le 29/11/2026
 - Service-Public, Contrat d'apprentissage (durée du contrat : six mois au moins, trois ans au plus ou durée indéterminée) <https://www.service-public.gouv.fr/particuliers/vosdroits/F2918>, relevée le 03/10/2026
 - Service-Public, Sécurité sociale : quel sera le plafond annuel en 2027 ? (publié le 19/10/2026) <https://www.service-public.gouv.fr/particuliers/actualites/A15386>, relevée le 19/11/2026
+- Syntec (IDCC 1486), accord du 28 juin 2011 sur les rémunérations minimales des apprentis, art. 1er <https://www.legifrance.gouv.fr/conv_coll/article/KALIARTI000024683673>, relevée le 16/12/2026
 
 ## Gérer l'arrêt maladie d'un salarié (`arret-maladie-salarie-fr`)
 
