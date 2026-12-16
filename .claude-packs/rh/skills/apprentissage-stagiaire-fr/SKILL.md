@@ -8,7 +8,7 @@ license: CC-BY-4.0
 
 # Calculer la rémunération d'un apprenti ou d'un stagiaire
 
-Une seule tâche : savoir ce que coûte, au minimum, un alternant en contrat d'apprentissage ou un stagiaire, et si l'État aide. Pour l’apprenti, comparer la loi, la convention et le contrat. Pour le stagiaire, la gratification est due au-delà de deux mois. Le calcul est exact ; ce qui dépend d'un fait que la personne n'a pas donné (date de naissance, durée de présence, taille de l'entreprise,
+Savoir ce que coûte, au minimum, un alternant en contrat d'apprentissage ou un stagiaire, et si l'État aide. Pour l’apprenti, comparer la loi, la convention et le contrat. Pour le stagiaire, la gratification est due au-delà de deux mois. Le calcul est exact ; ce qui dépend d'un fait que la personne n'a pas donné (date de naissance, durée de présence, taille de l'entreprise,
 niveau du diplôme) donne une question, jamais une valeur supposée. Grille Syntec et cycle de formation vérifiés le 16/12/2026.
 
 ## Quand l'utiliser
@@ -21,6 +21,16 @@ niveau du diplôme) donne une question, jamais une valeur supposée. Grille Synt
 
 Quand **ne pas** l'utiliser : calculer en détail un contrat de professionnalisation (ses minimums sont donnés plus bas, l'outil ne les calcule pas) ; contrôler la fiche de paie d'un apprenti (fiche `controle-fiche-de-paie-fr` ; les apprentis sont un cas particulier de cotisations) ;
 rédiger le contrat (fiche `contrat-travail-fr`) ; les stages de la fonction publique et les stages d'élèves.
+
+## Jusqu’à quand rompre librement le contrat d’apprentissage ?
+
+**Le 45e jour de formation pratique en entreprise est inclus.** Les jours peuvent être discontinus. Relever les présences, pas seulement la date d’entrée du bulletin. Écarter les cours au centre de formation, repos, congés et arrêts maladie. Un jour de cours obligatoire sous contrat est rémunéré sans consommer de jour de pratique. Textes consultés le 16/12/2026, [L6222-18](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037386025), [L6222-24](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904020), [Cass. soc., 15 novembre 2023, n° 21-23.949 pour la maladie](https://www.legifrance.gouv.fr/juri/id/JURITEXT000048430284) et [Colmar, 24 novembre 2023, n° 22/00521 pour les cours et repos](https://www.courdecassation.fr/decision/65619d3ef64b618318aec6a5) (passage officiel lu en extrait, arrêt intégral non vérifié).
+
+Appeler `originskill_delais_rh_calculer` avec `calcul` valant `apprentissage`, `date_debut` du contrat signé, `date_reference` du bilan et `calendrier`. Chaque jour civil a une valeur, dans l’ordre, sans trou, jusqu’au 45e jour de pratique (`entreprise`, `ecole`, `repos`, `conge` ou `maladie`). Distinguer le décompte réalisé à la date du bilan de la projection selon le planning à venir. Demander les jours manquants sans inventer des lundis à vendredis.
+
+Si la paie indique une entrée trop tôt, fournir aussi `date_entree_paie` et commencer le calendrier à cette ancienne date. Avant le début réel, utiliser uniquement le planning reconstitué pour cette hypothèse. La date prudente sert à anticiper une contestation. Elle ne prouve pas une présence. Si cette borne est passée, confronter le contrat, le relevé de présence et le calendrier du centre avant de conclure. Faire corriger la paie. **Ne jamais lier rupture ou maintien du contrat à un remboursement.**
+
+Dans ce délai, chaque partie peut rompre sans motiver sa décision, sous réserve des protections applicables. Vérifier notamment accident du travail, protection particulière ou risque de discrimination. Prévoir un écrit remis à l’autre partie avec preuve datée dans le délai. Associer le représentant légal si l’apprenti est mineur. Notifier le directeur du centre de formation et l’organisme chargé du dépôt du contrat. Pas d’indemnité de rupture sauf clause contraire. Au-delà, la rupture libre est fermée, vérifier notamment la possibilité d’un accord écrit des deux parties. Sources consultées le 16/12/2026, [guide de la direction régionale du travail, p. 20 et 25](https://bourgogne-franche-comte.dreets.gouv.fr/sites/dreets-bourg-fc/files/files-spip/pdf/guide_apprentissage_2025_v3.pdf), [R6222-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041771333) et [L6222-21](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037386022).
 
 ## Avant de répondre : l'ordre des règles
 
@@ -202,6 +212,7 @@ Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de ca
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
 - **Retrouver la convention collective d'une entreprise** (outil `originskill_convention_collective`) : Retrouve la convention collective applicable à une entreprise à partir de son numéro SIREN, et le texte daté de la clause qui vous intéresse.
 - **Connaître le SMIC et le plafond de la Sécurité sociale à une date** (outil `originskill_parametres_sociaux`) : Rend le SMIC (horaire et mensuel) et le plafond de la Sécurité sociale (annuel et mensuel) en vigueur à la date voulue, et leurs multiples.
+- **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Calculer la rémunération d'un apprenti ou d'un stagiaire** (outil `originskill_apprentissage_stage_calculer`) : Calcule le salaire de l’apprenti selon son âge et sa progression dans le cycle, les hausses et l’aide à l’embauche. Compare la loi à l’accord Syntec ou signale l’accord à vérifier. Pour un stage, indique la gratification due et la durée maximale.
 
 ### Avec l'abonnement, en plus

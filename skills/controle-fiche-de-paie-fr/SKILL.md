@@ -8,7 +8,7 @@ license: CC-BY-4.0
 
 # Vérifier ma fiche de paie, ligne par ligne
 
-Une seule tâche : dire à un employeur si une fiche de paie est juste, et nommer chaque écart : la ligne, la base, le taux, le montant attendu et le montant indiqué. Le calcul est exact ;
+Contrôler le bulletin par rapport au contrat signé et expliquer chaque écart de date, de base, de taux ou de montant. Le calcul est exact ;
 ce qui dépend d'un fait que la personne n'a pas donné (taux d'accident du travail, effectif, cadre ou non, Alsace-Moselle, versement mobilité, taux de prélèvement à la source) donne une question, jamais une valeur supposée.
 Fiche relue le 02/10/2026, sources officielles relues le 29/11/2026 ; un taux ou une règle dont le texte n'a pas été relu le dit (« relevé le 02/10/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir ») : répartition salarié et employeur de la retraite complémentaire, salaires minima de branche.
 
@@ -21,9 +21,20 @@ Fiche relue le 02/10/2026, sources officielles relues le 29/11/2026 ; un taux ou
 - Vous comparez le net que le salarié touche à ce que le calcul donne : net imposable, net avant impôt, prélèvement à la source, net payé.
 
 Quand **ne pas** l'utiliser : calculer le coût complet d'une embauche et les démarches (fiche `premiere-embauche-fr`) ; les congés payés et leur indemnité (fiche `conges-payes-fr`) ; la rémunération du dirigeant
-(fiche `remuneration-dirigeant-fr`) ; une rupture de contrat et ses indemnités ; la déclaration sociale nominative (DSN) ; un salarié apprenti, un mineur, un intermittent ou un régime spécial (calcul différent, expert en paie).
+(fiche `remuneration-dirigeant-fr`) ; une rupture de contrat et ses indemnités ; la déclaration sociale nominative (DSN) ; le calcul des cotisations propres aux apprentis, mineurs, intermittents et régimes spéciaux.
 
 Pour rédiger le contrat, préférer `contrat-travail-fr`.
+
+## Date d’entrée fausse et salaire versé en trop
+
+**Même si le net paraît juste**, comparer les dates d’entrée et de fin inscrites sur le bulletin aux dates d’emploi du contrat signé et de ses avenants. Distinguer ces dates des bornes du mois payé. Vérifier la première prise de poste s’il y a contradiction. Une mauvaise date ne prouve pas à elle seule une dette.
+Demander la correction du dossier et des bulletins concernés avec un décompte avant et après. Faire contrôler salaire, acquisition des congés, exonérations et déclaration sociale nominative, puis vérifier les dates d’affiliation avec la mutuelle et la prévoyance. Rapprocher les virements et régularisations pour éviter de reprendre deux fois la même somme.
+
+**Mois entier versé par erreur.** Dans le contrôle de paie, comparer `date_entree_contrat` et `date_entree_bulletin`, puis `date_fin_contrat` et `date_fin_bulletin` si elles existent. Pour chiffrer séparément l’indu, appeler le même outil avec `nature_versement` valant `indu`, le brut mensuel intégral versé (`salaire_base`), les `heures_normales_mois` et les `heures_dues` depuis l’entrée. Pour 2 200 € et 70 heures dues sur 154, il fallait payer 1 000 € brut. L’écart de 1 200 € brut ne donne pas la somme à réclamer. **Demander le net en trop sur le bulletin refait**, après prise en compte du prélèvement à la source. Ne jamais le déduire du brut. Voir [Cass. soc., 14 mai 1987, n° 84-43.854](https://www.legifrance.gouv.fr/juri/id/JURITEXT000007018764) pour les heures réelles.
+
+**Récupération.** Pour une période payée à tort, appliquer la fraction saisissable. Le dixième vise les avances en espèces. Vérifier la nature du versement et les limites dans « Récupérer un salaire versé en trop ». Avant tout étalement, demander « Le salarié reste-t-il au moins jusqu’à la fin du remboursement ? » En cas de départ possible, aucune projection sur des paies incertaines. Le dernier bulletin, congés payés compris, reste protégé. Proposer un virement volontaire du net restant avec un écrit. Ne jamais conditionner une rupture ou la poursuite du contrat au remboursement.
+
+**Apprenti.** Avant le contrat, la seule présence au centre de formation sans employeur sous statut de stagiaire ne crée pas de salaire chez le futur employeur. Vérifier le début d’exécution du contrat et tout travail antérieur. Sous contrat, inclure les cours obligatoires dans les heures rémunérées, mais les exclure des 45 jours de pratique. Voir [L6222-12-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037385961) et [L6222-24](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904020). Pour la « période d’essai », consulter la fiche apprentissage et compter la pratique avec `originskill_delais_rh_calculer`, calcul `apprentissage`. Fournir aussi l’ancienne date en paie et le planning correspondant pour mesurer le risque de contestation. Sources de cette section consultées le 16/12/2026.
 
 ## Les faits du calcul
 
@@ -87,7 +98,7 @@ L’outil contrôle la présence des mentions de R3243-1. L’ordre et les libel
 
 ## Méthodes proposées (jamais imposées)
 
-1. **Refaire la fiche ligne par ligne** : donner le mois, le salaire de base et ce qui s'y ajoute, les faits de l'entreprise (cadre ou non, effectif, taux d'accident du travail, Alsace-Moselle, versement mobilité), les lignes de la fiche telles qu'elles sont imprimées ;
+1. **Refaire la fiche ligne par ligne**. Comparer les dates d’emploi au contrat signé, puis donner le mois, le salaire de base et ce qui s'y ajoute, les faits de l'entreprise (cadre ou non, effectif, taux d'accident du travail, Alsace-Moselle, versement mobilité), les lignes de la fiche telles qu'elles sont imprimées ;
    faire calculer, lire les écarts nommés et les lignes non contrôlées, répondre à la question posée. Détails : [Méthode : refaire la fiche ligne par ligne](references/methode-refaire-la-fiche.md).
 2. **Vérifier les planchers et les mentions** : heures payées et SMIC du mois, minimum de la grille de la convention collective, mentions obligatoires présentes sur le bulletin. Détails : [Méthode : vérifier les planchers et les mentions](references/methode-planchers-et-mentions.md).
 
@@ -160,7 +171,7 @@ il ne prétend jamais avoir créé un fichier ni corrigé un bulletin.
 ## Ce qui n'est pas relevé
 
 La réduction générale dégressive unique (son montant se lit sur la fiche) ; la réduction de cotisations salariales sur les heures supplémentaires et l'exonération d'impôt qui s'y rattache ; les taux de prévoyance et de mutuelle (contrat ou convention) ;
-la taxe d'apprentissage ; le temps partiel à plafond proratisé sans le plafond donné ; les apprentis, les mineurs, les contrats de professionnalisation et les régimes spéciaux ; les taux des années autres que 2026 ; les majorations d'entrée et de sortie en cours de mois ;
+la taxe d'apprentissage ; le temps partiel à plafond proratisé sans le plafond donné ; les cotisations propres aux apprentis, les mineurs, les contrats de professionnalisation et les régimes spéciaux ; les taux des années autres que 2026 ; les majorations d'entrée et de sortie en cours de mois ;
 les indemnités de rupture et de congés ; la DSN. Pour chacun, le dire et orienter vers un expert-comptable ou un gestionnaire de paie quand l'enjeu le justifie.
 
 ## Annexes
@@ -173,6 +184,7 @@ les indemnités de rupture et de congés ; la DSN. Pour chacun, le dire et orien
 - [Méthode : vérifier les planchers et les mentions](references/methode-planchers-et-mentions.md)
 - [Méthode : refaire la fiche ligne par ligne](references/methode-refaire-la-fiche.md)
 - [Questions à poser (une seule d'abord)](references/questions-a-poser.md)
+- [Récupérer un salaire versé en trop](references/recuperer-un-trop-verse.md)
 
 ## Aller plus loin avec OriginSkill
 
@@ -183,6 +195,7 @@ Ce que vous venez de lire est la méthode de la fiche : elle est ouverte à tous
 Avec un compte Découverte, gratuit et sans carte, vous essayez les outils de calcul et les données officielles en accès libre, dans un quota mensuel. Les lectures supplémentaires (texte officiel d'un article de loi ou d'une convention collective, comptes et dirigeants déposés au registre, disponibilité d'un nom de société) sont réservées aux offres payantes, selon disponibilité des sources. Les réponses des outils indiquent la date de vérification des règles ou ce qui reste à confirmer. L'abonnement donne droit à davantage d'appels par mois.
 
 - **Lire le texte officiel d'un article de loi** (outil `originskill_article_texte`) : Va chercher, au moment de la question, le texte officiel d'un article de loi sur le site de l'État, tel qu'il est en vigueur à la date voulue.
+- **Calculer les délais d'une procédure de ressources humaines** (outil `originskill_delais_rh_calculer`) : Calcule les dates d'une procédure côté employeur : rupture de période d'essai, rupture conventionnelle, entretien, lettre, préavis, CDD.
 - **Contrôler une fiche de paie ligne par ligne** (outil `originskill_controle_fiche_de_paie`) : À partir des lignes de la fiche de paie, refait le brut, les cotisations et le net, compare au SMIC et au minimum de la convention collective, et nomme chaque écart et chaque mention obligatoire manquante.
 
 ### Avec l'abonnement, en plus
