@@ -1,21 +1,20 @@
 ---
 name: relances-impayes-fr
-description: "Se faire payer une facture en retard. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un client ne paie pas une ou plusieurs factures et la personne veut savoir quoi lui réclamer ; Calculer les pénalités de retard, l'indemnité de 40 € ou les intérêts d'un client particulier ; Rédiger une relance, puis une mise en demeure, avec des montants justes et sourcés."
+description: "Se faire payer une facture en retard. Méthode professionnelle française, avec ses pièges et ses questions à poser. À utiliser quand : Un client ne paie pas une ou plusieurs factures et la personne veut savoir quoi lui réclamer ; Déterminer le délai de paiement entre entreprises, avec ou sans accord ; Rédiger une relance ou une mise en demeure à partir des modèles en annexe."
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/09/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/09/2026 et le 17/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Se faire payer une facture en retard
 
 ## Quand l'utiliser
 
 - Un client ne paie pas une ou plusieurs factures et la personne veut savoir quoi lui réclamer.
-- Calculer les pénalités de retard, l'indemnité de 40 € ou les intérêts d'un client particulier.
-- Rédiger une relance, puis une mise en demeure, avec des montants justes et sourcés.
-- Choisir la suite quand la relance amiable échoue : petites créances, procédure entre
-  commerçants, injonction de payer.
-- Vérifier qu'un délai de paiement convenu entre professionnels respecte la loi.
+- Déterminer le délai de paiement entre entreprises, avec ou sans accord.
+- Rédiger une relance ou une mise en demeure à partir des modèles en annexe.
+- Chiffrer un impayé (solde, pénalités, indemnité de 40 € ou intérêts d'un particulier).
+- Choisir la suite (petites créances, procédure entre commerçants, injonction de payer).
 
 Quand **ne pas** l'utiliser : vérifier les mentions d'une facture (fiche `facture-conforme-fr`) ;
 client en redressement ou liquidation judiciaire (déclaration de créance, délais propres : orienter
@@ -23,6 +22,26 @@ vers un avocat ou le mandataire) ; créance contestée sur le fond ; délais sec
 denrées périssables, BTP en sous-traitance) : le dire et orienter vers un professionnel.
 
 ## Connaissances du métier
+
+### Délais de paiement entre professionnels
+
+Hors régime spécial, les parties peuvent convenir de **60 jours maximum après l'émission de la facture**.
+Une clause expresse du contrat peut prévoir **45 jours fin de mois** à partir de cette émission,
+sans abus manifeste envers le créancier. Pour une **facture périodique**, le plafond convenu
+est de **45 jours après l'émission**, sans report en fin de mois.
+
+Sans clause ni accord contraire, payer **au plus tard 30 jours après la réception des marchandises ou l'exécution de la prestation**.
+Voir le [Code de commerce, art. L441-10, I, du 26/04/2019 au 31/12/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392).
+La [version prévue le 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567689)
+conserve ces délais et change le renvoi fiscal sur la facture périodique.
+
+Vérifier les exceptions, notamment pour le transport routier
+de marchandises et les denrées périssables ([art. L441-11, du 01/01/2024 au 31/12/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048639492),
+[version prévue le 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151438)).
+L'amende administrative pour dépassement des délais ne s'ajoute pas à la facture
+([art. L441-16, depuis le 01/11/2021](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043750778)).
+
+### Que réclamer en cas de retard ?
 
 Entre professionnels, le retard de paiement produit trois sommes. Les **pénalités de retard**
 courent dès le lendemain de l'échéance, sans relance préalable ; leur taux est celui des
@@ -33,7 +52,8 @@ forfaitaire** pour frais de recouvrement est due par facture, sans justificatif 
 élevés peuvent être réclamés s'ils sont justifiés. Le **principal** reste dû TTC.
 
 Avec un client particulier, rien de tout cela : ni pénalités du Code de commerce, ni indemnité
-forfaitaire. Les intérêts courent au taux légal à partir de la **mise en demeure**, et les frais
+forfaitaire. Les intérêts courent au taux légal à partir de la **mise en demeure**
+([Code civil, art. 1231-6, depuis le 01/10/2016](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032010133)), et les frais
 de recouvrement amiable ne peuvent pas lui être facturés, sauf ceux d'un acte que la loi impose
 au créancier ; toute clause contraire est réputée non écrite (CPCE L111-8). Une clause pénale ou un intérêt de
 retard conventionnel accepté par le particulier reste possible, sous le contrôle des clauses
@@ -107,7 +127,7 @@ débiteur : une entreprise qui réclame des intérêts à un client particulier 
 
 | Valeur | Montant | Source (relevée le) |
 | --- | --- | --- |
-| Indemnité forfaitaire pour frais de recouvrement (client professionnel) | 40 EUR par facture | C. com. L441-10 (20/07/2026) |
+| Indemnité forfaitaire pour frais de recouvrement (client professionnel) | 40 EUR par facture | C. com. L441-10, II et [D441-5, depuis le 27/02/2021](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043197457) |
 | Prescription de l'action en paiement | 5 ans entre professionnels ; 2 ans contre un consommateur ; le délai court du jour où le créancier a connu ou aurait dû connaître les faits (C. civ. 2224) ; pour une facture, point de départ retenu : son échéance (à confirmer) | C. com. L110-4, C. consom. L218-2 ; DGCCRF, fiche « Délais de prescription » (écrite le 16/10/2023, lue le 10/10/2026) |
 | Procédure simplifiée des petites créances | 5 000 EUR au plus, principal et intérêts ; accord du client ; frais au créancier ; fermée aux factures entre commerçants depuis le 25/04/2026 | CPCE L125-1 et R125-1 (19/11/2026) |
 | Procédure des créances commerciales incontestées (facture entre commerçants) | sans plafond ; 1 mois pour payer ou contester ; procès-verbal au plus tôt 8 jours après ; requête du commissaire de justice au greffe dans les 3 mois du procès-verbal ; frais au client | CPCE L126-1 à L126-5 (19/11/2026) ; R126-1 à R126-13, applicables au plus tard le 31/12/2026 (version à venir lue le 19/11/2026) |
@@ -118,23 +138,6 @@ sans taux : du 01/08 au 28/09/2026, 59 jours ; 2 500 × 12,40 % × 59 / 365 = 50
 pénalités, plus 40 EUR d'indemnité. Face à un particulier : ni pénalités ni 40 EUR ; intérêts au
 taux de 2,75 % à compter de la réception de la mise en demeure seulement.
 
-## Pièges fréquents
-
-- **Attendre une mise en demeure pour calculer les pénalités d'un client professionnel.** Elles
-  courent sans rappel dès le lendemain de l'échéance ; certaines pages grand public disent le
-  contraire en généralisant la règle des particuliers.
-- **Appliquer les pénalités B2B et les 40 EUR à un particulier.** C'est interdit ; sans clause
-  acceptée par le client, seuls les intérêts au taux légal après mise en demeure sont dus.
-- **Prendre un seul taux pour tout le retard.** Le taux change au 1er janvier et au 1er juillet ;
-  laisser l'outil découper par semestre.
-- **Oublier les paiements partiels.** Les pénalités courent sur le reste dû, pas sur le montant initial.
-- **Conserver un taux contractuel sous le minimum légal.** La clause ne tient pas : le minimum
-  de trois fois le taux légal s'applique.
-- **Croire qu'une relance par e-mail protège de la prescription.** Seuls les actes de procédure
-  ou la reconnaissance de dette l'interrompent.
-- **Laisser caduque une injonction de payer.** Depuis le 1er septembre 2026, l'ordonnance doit
-  être signifiée dans les trois mois.
-
 ## Méthodes proposées (jamais imposées)
 
 1. **Relance graduée** : rappel courtois, relance ferme chiffrée, mise en demeure, puis
@@ -144,9 +147,8 @@ taux de 2,75 % à compter de la réception de la mise en demeure seulement.
    les factures par montant, ancienneté et prescription avant de relancer. Détails :
    [Méthode : prioriser un portefeuille d'impayés](references/methode-priorisation-portefeuille.md).
 
-La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière.
-Beaucoup de credit managers préfèrent appeler le client avant toute lettre : c'est compatible,
-l'outil sert alors à annoncer les bons montants au téléphone.
+La personne peut changer de méthode, sauter une étape ou appeler le client avant tout courrier
+avec les montants calculés.
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -201,13 +203,25 @@ Lire la réponse :
   question décisive**, plutôt que de seulement la demander. L'exemple sert à situer l'ordre de
   grandeur : ne jamais le présenter comme un montant dû.
 - `anomalies` : à dire à la personne (délai de paiement hors limite, taux convenu sous le
-  minimum, prescription acquise sauf interruption, paiement daté dans le futur ignoré). `delai_paiement_conforme: true` confirme le délai convenu.
+  minimum, prescription acquise sauf interruption, paiement daté dans le futur ignoré).
+  `delai_paiement_conforme: true` indique seulement que l'échéance ne dépasse pas le plus tardif
+  des plafonds généraux calculés. Vérifier la clause, la nature de la facture et le secteur.
 - État de la réponse (`en_clair.fraicheur`) : reprendre la formulation indiquée par l’outil, avec la date de vérification des règles ou ce qui reste à confirmer.
   Une ligne de prudence signale ce qui peut avoir bougé depuis : la mentionner une fois, surtout avant un courrier
   définitif, sans la répéter à chaque montant.
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /
 `garanti`.
+
+## Pièges fréquents
+
+- Entre professionnels, les pénalités courent dès le lendemain de l'échéance, sans rappel.
+  Vérifier le plancher de trois fois le taux légal et traiter chaque semestre séparément.
+  Réduire la base de calcul après chaque paiement partiel.
+- Pour un particulier, exclure les pénalités commerciales et les 40 €. Sans clause
+  particulière acceptée, les intérêts légaux courent à partir de la mise en demeure.
+- Un courriel de relance n'interrompt pas la prescription.
+- Depuis le 01/09/2026, faire signifier l'ordonnance d'injonction de payer dans les trois mois.
 
 ## Quatre usages
 
@@ -224,9 +238,16 @@ Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abo
 
 ## Documents
 
-Relance, mise en demeure, requête en injonction de payer : toujours un **projet à relire**,
-jamais « prêt à envoyer ». Le projet reprend les montants de l'outil avec leur source, la facture
-concernée, le délai laissé au client et la suite annoncée. Partir des modèles joints : relance, mise en demeure.
+Rédiger un **projet à relire**, y compris pour une requête en injonction de payer.
+Pour une relance ou une mise en demeure, partir du modèle en annexe. La personne décide de l'envoi.
+Remplacer les crochets par les faits confirmés et retirer les variantes sans objet.
+Laisser les champs inconnus à compléter. Ne mentionner une relance antérieure ou une suite
+envisagée que si la personne l'a confirmée. Donner les sources datées à part pour la relecture.
+
+Si les outils sont branchés, reprendre pour chaque facture les montants de `penalites_retard`
+après paiements partiels (`reste_du_ttc`, `penalites` ou `interets`, `indemnite_forfaitaire`,
+`total_reclamable` et date `calcule_au`). Si le total manque, distinguer le seul solde connu
+des montants à confirmer. Aucun montant d'exemple dans le courrier.
 
 ## Annexes
 

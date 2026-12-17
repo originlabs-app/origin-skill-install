@@ -2181,10 +2181,15 @@ Aucune source datée n'est rattachée à cette compétence.
 
 - Assistant-juridique.fr, Pénalités de retard de paiement : mode de calcul (base TTC, retard sur plusieurs semestres) <https://www.assistant-juridique.fr/penalites_retard.jsp>, relevée le 11/12/2026
 - Bpifrance Création, Taux des pénalités de retard (formule de calcul, indemnité de 40 EUR) <https://bpifrance-creation.fr/boiteaoutils/taux-penalites-retard>, relevée le 11/12/2026
-- Code civil, article 1231-6 (intérêts au taux légal à compter de la mise en demeure) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032010133>, relevée le 29/11/2026
+- Code civil, article 1231-6 (intérêts au taux légal à compter de la mise en demeure) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032010133>, relevée le 17/12/2026
+- Code de commerce, article D441-5, depuis le 27/02/2021 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043197457>, relevée le 17/12/2026
 - Code de commerce, article L121-1 (définition du commerçant), version en vigueur depuis le 21/09/2000 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219167>, relevée le 29/11/2026
 - Code de commerce, article L210-1 (sociétés commerciales par leur forme), version en vigueur depuis le 21/09/2000 ; société à associé unique : articles L223-1 (SARL) et L227-1 (SAS) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006222344>, relevée le 19/11/2026
-- Code de commerce, article L441-10 (pénalités de retard, indemnité forfaitaire) et article D441-5 (montant de l'indemnité : 40 €) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392>, relevée le 19/11/2026
+- Code de commerce, article L441-10, I et II (délais, pénalités de retard et indemnité forfaitaire), du 26/04/2019 au 31/12/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392>, relevée le 17/12/2026
+- Code de commerce, article L441-10, version prévue le 01/01/2027 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567689>, relevée le 17/12/2026
+- Code de commerce, article L441-11, du 01/01/2024 au 31/12/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048639492>, relevée le 17/12/2026
+- Code de commerce, article L441-11, version prévue le 01/01/2027 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053151438>, relevée le 17/12/2026
+- Code de commerce, article L441-16, depuis le 01/11/2021 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043750778>, relevée le 17/12/2026
 - Code des procédures civiles d'exécution, article L111-8 (charge des frais de recouvrement), version en vigueur depuis le 19/03/2014 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028747701>, relevée le 29/11/2026
 - Code des procédures civiles d'exécution, article L125-1 (procédure simplifiée de recouvrement des petites créances), version en vigueur depuis le 25/04/2026 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053936531>, relevée le 29/11/2026
 - Code des procédures civiles d'exécution, article R125-1 (plafond de la procédure des petites créances), version en vigueur depuis le 01/01/2020 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039624858>, relevée le 29/11/2026

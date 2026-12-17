@@ -1,31 +1,40 @@
 # Projet de mise en demeure (à relire)
 
-Lettre recommandée avec accusé de réception
+[Nom et adresse du créancier]
 
-Objet : mise en demeure de payer, facture [numéro]
+[Nom et adresse du débiteur désigné au contrat]
+
+À [lieu], le [date du courrier]
+
+Lettre recommandée avec avis de réception
+
+Objet : mise en demeure de payer la facture n° [numéro de facture]
 
 Madame, Monsieur,
 
-[Si des relances ont eu lieu : Malgré nos relances du [dates],] la facture [numéro] du
-[date d'émission], échue le [date d'échéance], reste impayée pour [reste dû] EUR TTC.
+La facture n° [numéro de facture] du [date d'émission], relative à [bien livré ou prestation
+réalisée], est échue depuis le [date d'échéance]. Son solde impayé est de [reste dû TTC] €.
 
-Par la présente, nous vous mettons en demeure de régler la somme de [total réclamable] EUR,
-détaillée ainsi : principal [reste dû] EUR ; [client professionnel : pénalités de retard
-[pénalités] EUR au [date du calcul] et indemnité forfaitaire de 40 EUR] [client particulier :
-intérêts au taux légal à compter de la réception de la présente], dans un délai de [8 ou 15]
-jours à compter de sa réception.
+[Décompte applicable au client]
 
-À défaut, nous engagerons sans nouvel avis [la procédure choisie].
+Nous vous mettons en demeure de nous régler [montant demandé] € dans un délai de
+[nombre de jours choisi] jours à compter de la réception de cette lettre.
 
-[Signature]
+[Suite décidée par le créancier en cas de non-paiement, à supprimer si aucune n'est prévue]
 
-À la rédaction :
+[Nom, fonction et signature du représentant du créancier]
 
-- Chaque montant vient de `penalites_retard`.
-- Choisir la procédure selon les parties. Dans tous les cas : injonction de payer. Deux
-  commerçants : aussi la procédure des créances commerciales incontestées, une fois vérifié
-  qu'elle est ouverte. Au moins un non-commerçant et 5 000 EUR au plus, principal et intérêts :
-  aussi la procédure simplifiée des petites créances, avec l'accord du client.
-- Noter la date de réception : pour un particulier, elle fait courir les intérêts
-  (`date_mise_en_demeure` de `penalites_retard`).
-- La personne relit et décide de l'envoi.
+## Adapter le décompte avant de rédiger
+
+- Client professionnel en retard, si les montants sont établis : « À ce solde s'ajoutent
+  [pénalités] € de pénalités de retard arrêtées au [date du calcul] et [indemnité] €
+  d'indemnité forfaitaire pour frais de recouvrement (Code de commerce, art. L441-10, II
+  et D441-5). » Demander le total réclamable.
+- Client particulier, première mise en demeure : demander le seul solde et préciser
+  « Les intérêts au taux légal courront à compter de la réception de cette lettre
+  (Code civil, art. 1231-6). » Conserver la preuve de réception. Si une mise en demeure
+  a déjà été reçue, retirer cette phrase, reprendre les intérêts calculés depuis sa réception et le total correspondant,
+  sans pénalités commerciales ni indemnité forfaitaire.
+- Plusieurs factures : une ligne par facture (numéro, échéance, solde, pénalités ou intérêts,
+  indemnité), puis le total réclamable. Entre professionnels, l'indemnité de 40 € est due pour
+  chaque facture payée en retard.
