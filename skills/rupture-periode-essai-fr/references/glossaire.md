@@ -7,4 +7,4 @@
 - **Rupture abusive** : rupture pour un motif sans lien avec les compétences professionnelles.
 - **Nullité** : la rupture est annulée (discrimination, grossesse, harcèlement, accident du travail).
 - **Solde de tout compte** : récapitulatif des sommes versées à la fin du contrat.
-- **Attestation France Travail** : document qui permet au salarié de demander ses allocations.
+- **Document d'assurance chômage** : document qui permet au salarié de demander ses allocations ; nom de l'attestation France Travail depuis le 23/12/2026.

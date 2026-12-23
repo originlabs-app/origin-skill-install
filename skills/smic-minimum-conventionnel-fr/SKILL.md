@@ -4,7 +4,7 @@ description: "Vérifier le SMIC et le minimum de la convention collective. Méth
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées du 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vérifier le SMIC et le minimum de la convention collective
 
@@ -115,7 +115,7 @@ L'outil calcule ; il ne lit pas la convention à votre place (la grille se lit d
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne le salaire. La convention collective et l'effectif de la mémoire d'entreprise peuvent servir à retrouver la convention. Rien n'est écrit dans la mémoire sans validation humaine.
+Le calcul peut se faire sans mémoire : on lui donne le salaire. La convention collective et l'effectif de la mémoire d'entreprise peuvent servir à retrouver la convention. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

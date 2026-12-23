@@ -4,7 +4,7 @@ description: "Remplir les formulaires de candidature d'un marché public. Métho
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Remplir les formulaires de candidature d'un marché public
 
@@ -38,9 +38,8 @@ d'un tiers : ce sont des appréciations juridiques, orienter vers un juriste.
 Règles du Code de la commande publique en vigueur, sauf mention contraire (liens : [Liens ressources officiels](references/liens-ressources.md)). Le RC
 de chaque consultation fixe le reste (support, pièces, signature, traduction, format) : il fait foi.
 
-**Jamais de mémoire.** Une règle, un taux, un seuil ou un calendrier qui ne figure pas dans cette fiche ne
-s'avance pas de mémoire : le lire sur Légifrance (article du Code de la commande publique) ou sur
-service-public.gouv.fr, ou dire qu'on ne l'a pas lu. Ne pas nommer une loi, un décret ou un article non lu.
+**Au-delà de la fiche**, chercher sur Légifrance ou service-public.gouv.fr, donner le lien et dire
+ce qui n'est pas vérifié.
 
 **Avant de répondre, trois contrôles** : (1) la **date d'envoi de l'avis** (ou de lancement de la consultation)
 décide de la règle applicable, surtout pour le chiffre d'affaires exigé ; (2) la **nature du marché** (travaux,
@@ -55,11 +54,10 @@ financières, techniques et professionnelles demandées par le RC).
 Deux supports possibles. Les formulaires du ministère de l'Économie (DAJ) : **DC1**,
 lettre de candidature avec la déclaration sur l'honneur, et **DC2**, déclaration du
 candidat pour les capacités (support de la déclaration et des renseignements de R2143-3). Ou le **DUME**,
-document unique de marché européen, que l'acheteur doit accepter à la place des deux (R2143-4) : le candidat choisit en principe entre les deux
-supports. Aucun texte n'impose le DUME par principe (service-public F32144), mais l'acheteur peut l'exiger
-dans le RC (« l'acheteur exige parfois que la réponse soit transmise avec un DUME », F32144) et ne peut jamais le refuser (R2143-4) :
-lire le RC avant de dire lequel remplir. L'acheteur ne peut donc jamais imposer DC1 et DC2 contre un DUME. Le code ne nomme ni DC1 ni DC2 : ce sont des
-**modèles facultatifs**, pas la norme ; l'acheteur peut en proposer d'autres. Le RC dit ce qu'il veut. Le DUME
+document unique de marché européen, qui remplace les deux : le candidat choisit en principe entre les deux
+supports, sauf si le RC exige le DUME ; lire le RC avant de dire lequel remplir. L'acheteur ne peut donc jamais
+imposer DC1 et DC2 contre un DUME. Le code ne nomme ni DC1 ni DC2 : ce sont des
+**modèles facultatifs**, pas la norme ; l'acheteur peut en proposer d'autres. Le DUME
 se remplit en ligne (service Chorus Pro, profil d'acheteur ou eDUME de la Commission européenne) ; la
 plateforme e-Certis liste les documents qu'un acheteur peut demander. Un DUME peut être réutilisé d'une
 procédure à l'autre si le candidat confirme que les informations sont toujours valables (R2143-4). Le candidat
@@ -83,18 +81,27 @@ le mandataire et peut être commun à plusieurs lots. Un DC2 par membre ; s'il y
 savoir si un dossier par lot est demandé, sinon prévoir un DC2 par membre et par lot par prudence.
 
 **Déclaration et justificatifs** : à la candidature, une **déclaration sur l'honneur** suffit à attester
-l'absence des motifs d'exclusion des articles L2141-1, L2141-4 et L2141-5 (R2143-6 ; la déclaration était déjà
-la base avec R2143-3, ne pas dater la règle). Les justificatifs (attestations fiscale et sociale, extrait
-d'immatriculation) ne peuvent être exigés que du **seul candidat auquel il est envisagé d'attribuer le marché**
+l'absence des motifs d'exclusion des articles L2141-1, L2141-4 et L2141-5 (R2143-6 et
+R2143-3). Les justificatifs (attestations fiscale et sociale, extrait d'immatriculation) ne peuvent être exigés que du **seul candidat auquel il est envisagé d'attribuer le marché**
 (R2144-4 ; attestations R2143-7). Un candidat n'a pas à fournir un justificatif que l'acheteur peut obtenir
 lui-même par un système électronique officiel gratuit ou un espace de stockage numérique gratuit, si le dossier
 donne les informations pour y accéder (R2143-13), ni un justificatif déjà transmis à ce même acheteur lors d'une
-consultation précédente et encore valable (R2143-14). Exception : quand l'acheteur limite le nombre de candidats admis à poursuivre, ces vérifications interviennent
-au plus tard avant l'invitation à soumissionner (R2144-5) ; la règle ordinaire est « à tout moment de la procédure et au plus tard avant l'attribution du marché » (R2144-3). Avec un DUME rempli en ligne par le service Chorus Pro
+consultation précédente et encore valable (R2143-14). Exception : quand l'acheteur limite le nombre de candidats admis à poursuivre, vérification
+avant l'invitation à soumissionner (R2144-5) ; sinon, à tout moment et au plus tard avant l'attribution
+(R2144-3). Avec un DUME rempli en ligne par le service Chorus Pro
 (principe « Dites-le nous une fois »), il n'a pas à transmettre l'attestation de régularité fiscale ni
 l'attestation de vigilance (service-public F32144, vérifié le 01/04/2026). L'acheteur peut
 demander de compléter une candidature absente ou incomplète, dans un délai identique pour tous, mais ce n'est
 pas un droit du candidat (R2144-2) : une pièce oubliée peut suffire à être écarté.
+**Un renseignement ou un document faux rend la candidature irrecevable et le candidat est éliminé**, comme
+celui qui est exclu, qui ne remplit pas les conditions ou qui ne fournit pas les pièces à temps
+(R2144-7). Le dire dès que la personne hésite sur une case. La
+déclaration atteste l'**absence de motif d'exclusion**, pas de toute difficulté : procédure ou condamnation,
+lire l'article avant de cocher et joindre la pièce. Impôts et cotisations (L2141-2) : exclusion si une
+déclaration obligatoire n'est pas déposée ou si une somme exigible de la liste (IR, IS, TVA, cotisations
+sociales : arrêté du 22/03/2019) reste impayée ; sauf, avant que l'acheteur se
+prononce et sans mesure d'exécution, paiement ou garantie **jugée suffisante par l'organisme de recouvrement**,
+ou à défaut accord contraignant respecté, qui couvre aussi intérêts, pénalités et amendes.
 
 **Assurance (DC2)** : pour un marché de **travaux**, le candidat déclare dans le DC2 une assurance de
 responsabilité **décennale** (service-public F32144). L'assurance de responsabilité civile professionnelle est
@@ -109,9 +116,10 @@ raisons figurent dans les documents de la consultation ou, à défaut, dans le r
 l'acheteur (R2142-7, version en vigueur depuis le 01/01/2026). **Date d'application** : les dispositions du
 code issues de ce décret s'appliquent aux marchés dont la consultation est engagée ou l'avis envoyé à compter du
 01/01/2026 (article 4 du décret) ; pour un avis envoyé avant, le plafond était **2 fois**.
-Toujours demander ou lire la date d'envoi de l'avis avant de choisir 1,5 ou 2. Au-delà du plafond sans
-justification, l'exigence est contestable : interroger l'acheteur avant de renoncer. Un candidat sous
-l'exigence n'est pas forcément écarté : il peut se grouper ou s'appuyer sur les capacités d'autres entreprises
+Au-delà sans
+justification, l'exigence est contestable : interroger l'acheteur avant de renoncer. **Ne jamais dire « vous passez »** sans le
+minimum lu dans le RC : sans lui, comparer au plafond légal, dire que ce n'est qu'un plafond et demander la
+page des niveaux minimaux. Un candidat sous l'exigence n'est pas forcément écarté : il peut se grouper ou s'appuyer sur les capacités d'autres entreprises
 en prouvant qu'il en disposera (R2143-12) ; l'appréciation reste à un juriste, mais le dire.
 
 Un **sous-traitant** présenté avec l'offre se déclare avec un DC4 (R2193-1), sept rubriques : nature des
@@ -155,18 +163,13 @@ l'acheteur, ne pas le deviner.
 
 ## Pièges fréquents
 
-- **Remplir à la fois DC1, DC2 et un DUME**, ou croire que l'acheteur peut refuser le DUME : il doit l'accepter (R2143-4) ; on dépose l'un ou l'autre, et le RC dit ce qu'il attend en plus.
+- **Remplir à la fois DC1, DC2 et un DUME**, ou croire que l'acheteur peut refuser le DUME : on dépose l'un ou l'autre.
 - **Joindre ou exiger des attestations dès la candidature** : elles ne sont exigées qu'au candidat retenu,
   mais doivent alors être à jour ; garder un dossier de pièces tenu.
-- **Confondre responsabilité civile professionnelle et décennale**, ou ignorer la nature du marché.
-- **Appliquer un plafond de chiffre d'affaires sans la date de l'avis.**
 - **Oublier un membre du groupement** : chacun fournit sa déclaration ; le mandataire
   doit être désigné et habilité selon le RC.
 - **Déclarer un sous-traitant sans DC4 complet** : une rubrique vide retarde son
   acceptation et son paiement direct.
-- **Croire que l'acheteur réclamera la pièce manquante** : c'est une faculté, pas une obligation.
-- **Signer quand ce n'est pas demandé, ne pas signer quand ça l'est** : le code n'impose
-  pas de signature à la candidature, le RC peut l'exiger.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -184,9 +187,6 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** ([Liens ressources officiels](references/liens-ressources.md)) et la date de sa version, jamais une date de lecture (« consulté le ») (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) ni un numéro d'article ou de circulaire sans lien (les outils donnent la source).
 2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
@@ -209,8 +209,7 @@ avec les fiches `appel-offres-public-fr` et `memoire-technique-marche-public-fr`
 | `delais_calculer` | Dater l'acceptation tacite d'un sous-traitant présenté en cours de marché | Un acte spécial a été remis |
 | `boamp_avis` (nom servi : `originskill_boamp_avis`) | Chercher en direct les avis de marché du BOAMP par mots-clés, département et date limite de réponse : acheteur, objet, date limite, lien et avis liés (rectificatif, annulation) | Retrouver l'avis d'une consultation (acheteur, date limite, lien) avant de constituer le DUME ou les DC |
 
-Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /
-`garanti`. Les informations se passent telles qu'elles figurent dans le RC et le dossier.
+Les informations se passent telles qu'elles figurent dans le RC et le dossier.
 
 ## Quatre usages
 
@@ -223,14 +222,16 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir ; le dire ainsi, jamais comme un service indisponible.
+Les connaissances, les pièges et les méthodes restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir ; le dire ainsi, une seule fois dans la conversation, jamais comme un service indisponible.
 
 ## Documents
 
 Préremplissage du DUME, du DC1, du DC2 ou du DC4 : toujours un **projet à relire**,
 recopié par la personne dans le modèle officiel ou le service indiqué par l'acheteur.
 La fiche ne signe, ne dépose et n'envoie rien, et n'invente aucune référence, attestation
-ou capacité.
+ou capacité. Un texte à copier qui affirme une autorisation, un statut ou une capacité non prouvés porte
+**la condition dans le texte même** (« [à garder seulement si ... le confirme par écrit] »), pas à côté. Il garde
+chaque fait déjà donné ; les crochets ne servent qu'à l'inconnu, et nomment la donnée manquante.
 
 ## Annexes
 

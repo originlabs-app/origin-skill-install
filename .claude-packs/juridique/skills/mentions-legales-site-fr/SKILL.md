@@ -4,7 +4,7 @@ description: "Vérifier les mentions légales de mon site. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 19/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vérifier les mentions légales de mon site
 
@@ -48,7 +48,7 @@ de l'éditeur, ne produit que des statistiques anonymes, n'est pas recoupé avec
 à des tiers et ne permet pas de suivre la navigation sur d'autres sites ; la CNIL recommande en outre d'en
 informer l'internaute, une durée de vie de 13 mois sans prolongation automatique et une conservation des
 données de 25 mois au plus (CNIL, « Cookies : solutions pour les outils de mesure d'audience », publiée le
-04/07/2025, relue le 10/10/2026). Un outil d'audience qui ne remplit pas ces conditions demande le
+04/07/2025, relue le 22/12/2026). Un outil d'audience qui ne remplit pas ces conditions demande le
 consentement comme les autres. 
 **La vente aux consommateurs** :
 informations précontractuelles (Code de la consommation, L221-5 : rétractation et, pour un contrat conclu

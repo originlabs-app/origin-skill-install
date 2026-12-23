@@ -4,7 +4,7 @@ description: "Rédiger le mémoire technique d'un marché public. Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 11/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Rédiger le mémoire technique d'un marché public
 
@@ -57,9 +57,8 @@ lue le 19/11/2026) : avant de dire « mon dossier est complet », lister les pi�
 
 - **Critères** : les critères d'attribution et leurs modalités de mise en œuvre figurent dans les documents
   de la consultation (R2152-11) ; en procédure formalisée, ils sont **pondérés** ; un simple **ordre décroissant**
-  d'importance n'est admis que si la pondération est **impossible pour des raisons objectives**, que l'acheteur
-  doit pouvoir prouver (R2152-12 ; fiche DAJ « L'examen des offres », mise à jour du 01/04/2019, lue le
-  10/10/2026 ; texte de l'article à confirmer sur Légifrance).
+  d'importance n'est admis que si la pondération est **impossible pour des raisons objectives**
+  (R2152-12, relu sur Légifrance le 22/12/2026).
 - **Environnement** : pour une consultation dont l'avis est envoyé à partir du **21/08/2026**, l'offre la plus
   avantageuse est choisie sur des critères dont **au moins un** prend en compte les caractéristiques
   environnementales de l'offre (R2152-7, repris par L2152-7 au 22/08/2026). Le prix seul est écarté.
@@ -72,7 +71,7 @@ lue le 19/11/2026) : avant de dire « mon dossier est complet », lister les pi�
   l'ancienne version de R2152-7 s'applique : l'acheteur pouvait attribuer sur le coût seul, sur le **prix seul**
   à condition que le marché ait pour seul objet l'achat de services ou de fournitures standardisés dont la
   qualité ne varie pas d'un opérateur à l'autre, ou sur plusieurs critères dont la valeur technique ; le critère
-  environnemental restait facultatif (ancienne version relue sur Légifrance le 18/11/2026).
+  environnemental restait facultatif (ancienne version relue sur Légifrance le 22/12/2026).
 - **Clause sociale** (L2112-2-1, lu le 04/12/2026). Depuis le 22/08/2026, pour une consultation engagée ou un avis envoyé à la publication à compter de cette date, l'acheteur prévoit une condition d'exécution sociale ou liée à l'emploi si la valeur estimée atteint le seuil européen applicable. Il peut y déroger si une solution immédiatement disponible satisfait le besoin, si le lien avec l'objet est insuffisant, si la clause risque de restreindre la concurrence ou de rendre l'exécution techniquement ou économiquement difficile, ou pour des travaux de moins de six mois. Le pouvoir adjudicateur consigne les motifs dans les documents conservés au titre de L2184-1, l'entité adjudicatrice par tout moyen approprié. Vérifier les conditions d'exécution dans le cahier des charges, puis expliquer dans le mémoire comment les engagements seront tenus.
 - **Variantes** : depuis le 28/05/2026, la loi les autorise **sauf mention contraire** des documents de la
   consultation (L2151-2) ; le règlement, lui, les **interdit sauf mention contraire** en procédure formalisée

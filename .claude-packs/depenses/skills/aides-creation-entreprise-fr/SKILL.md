@@ -4,7 +4,7 @@ description: "Quelles aides pour créer mon entreprise ?. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 02/12/2026, sauf 20 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Quelles aides pour créer mon entreprise ?
 
@@ -47,8 +47,8 @@ Sans eux, donner les règles et les cas possibles, puis poser la question en fin
 - **La rémunération ou le chiffre d'affaires prévu** les premiers mois, et la nature du revenu (rémunération,
   micro-vente, micro-services, micro-BNC).
 
-**Faits d'entreprise lisibles dans la mémoire d'entreprise** (mêmes noms que la mémoire ; un fait lu n'est plus vrai
-après un changement, le confirmer) :
+**Faits d'entreprise lisibles dans la mémoire d'entreprise** (mêmes noms que la mémoire ; après un
+changement, confirmer seulement le fait qu'il touche ; les autres restent valables) :
 
 | Fait | Ce qu'on en tire pour cette fiche |
 | --- | --- |
@@ -164,7 +164,7 @@ ne voit plus ses cotisations de première année supprimées mais réduites d'un
 fin de contrat de travail à compter du 1er juillet 2023, 45 % avant (circulaire Unédic n° 2023-08). Deux versements
 égaux : le premier au début d'activité (ou à l'ouverture des droits si elle est plus tardive, après les différés et
 le délai d'attente), le second six mois après le premier si l'activité continue et sans CDI à temps plein (condition
-ajoutée le 1er avril 2025 ; les créateurs sous forme de Scop en sont dispensés à partir du 1er septembre 2026).
+ajoutée le 1er avril 2025 ; à partir du 1er septembre 2026, le CDI à temps plein que le créateur d'une Scop occupe dans sa propre Scop ne compte plus).
 Conditions : allocataire de l'ARE avec des droits restants, Acre obtenue (attestation d'admission), justificatif de
 création (Kbis ou synthèse du guichet unique), création après la fin du contrat qui a ouvert les droits. De l'ARCE est
 déduite la participation de 3 % aux retraites complémentaires. Si l'activité cesse, les droits non consommés (40 % pour
@@ -196,9 +196,10 @@ l'organisme. Sans l'outil de recherche des aides publiques dans la liste `outils
 d'aide de mémoire. La CFE est exonérée
 l'année de création (voir « Avant de calculer »).
 
-**Quand les pages officielles ne disent pas la même chose.** Une page de France Travail (guide 2026) parle encore d'une
-exonération de 50 % : c'est le taux minoré des micro-entrepreneurs d'avant le 1er juillet 2026, pas celui d'un
-indépendant ; certains sites de cabinets, de blogs ou de comparateurs montrent encore l'Acre « automatique », « pour tous » ou « divisée par deux » :
+**Quand les pages officielles ne disent pas la même chose.** Le taux forfaitaire de 50 % ne vaut
+que pour une micro-entreprise créée avant le 1er juillet 2026 (guide 2026 de France Travail). Un autre indépendant qui crée depuis le
+1er janvier 2026 a 25 % au plus ([L131-6-4, II](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282569)) ; une création plus ancienne suit l'ancienne règle, totale sous 75 % du plafond puis
+dégressive ; certains sites de cabinets, de blogs ou de comparateurs montrent encore l'Acre « automatique », « pour tous » ou « divisée par deux » :
 ce sont les règles d'avant 2026, à écarter. Dans le doute, l'Urssaf pour l'Acre, l'Unédic et
 France Travail pour l'ARCE et le cumul ; dire la divergence plutôt que choisir en silence.
 
@@ -275,7 +276,7 @@ dans [Exemples calculés](references/exemples-calcules.md), les règles datées 
    conclure », la restriction de 2026 (article L5141-1) en clair et la question décisive ; l'exonération de 25 % n'est
    donnée que « si vous y avez droit ».
 3. **Prévenir** quand une règle vient de changer : l'Acre depuis le 01/01/2026, le taux micro depuis le 01/07/2026, le
-   plafond de 60 % du cumul depuis le 01/04/2025, la dispense Scop depuis le 01/09/2026 (champ `prudence`).
+   plafond de 60 % du cumul depuis le 01/04/2025, la dispense du CDI à temps plein dans sa propre Scop depuis le 01/09/2026 (champ `prudence`).
 
 4. **Ne rien avancer de mémoire.** Un taux, un seuil, un délai ou un calendrier que la fiche ne donne pas (aides régionales,
    plafond d'un microcrédit, règles de 2027, taxes de chambre) n'est pas affirmé d'après un blog, un cabinet ou un souvenir :

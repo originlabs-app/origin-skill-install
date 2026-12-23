@@ -4,7 +4,7 @@ description: "Calculer une date limite et connaître les jours fériés. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 04/12/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Calculer une date limite et connaître les jours fériés
 
@@ -59,10 +59,11 @@ exceptions, avant de connaître la zone ou la nature.
   les autres fériés, un accord d'entreprise ou, à défaut, de branche définit les jours chômés
   (L3133-3-1, lu le 10/10/2026). À dire sans réserve.
 - **Alsace-Moselle** (Moselle, Bas-Rhin, Haut-Rhin, L3134-1). Le Vendredi saint et le 26 décembre
-  s'ajoutent aux fériés légaux, et tous les fériés de la liste y sont chômés (hors secteurs exclus par
-  L3134-1) ; le Vendredi saint ne
-  l'est que dans les communes ayant un temple protestant ou une église mixte (L3134-13, lu le
-  10/10/2026).
+  s'ajoutent aux fériés légaux, et tous les fériés de la liste y sont chômés, sauf dans les
+  métiers exclus par L3134-1 (professions libérales, agriculture, assurance, enseignement, professions
+  médicales, entre autres). Le Vendredi saint ne l'est que dans les communes ayant un temple
+  protestant ou une église mixte (L3134-13 ; textes lus le 23/12/2026) : quand il change une date,
+  donner les deux échéances et demander si la commune en a un.
 - **Outre-mer.** Chaque territoire ajoute le jour d'abolition de l'esclavage : 27 avril à
   Mayotte, 22 mai en Martinique, 27 mai en Guadeloupe, 10 juin en Guyane, 20 décembre à La
   Réunion.
@@ -191,6 +192,8 @@ L'exécution exacte est servie par le connecteur.
 Entrées de `originskill_calendrier_delais` (seul `type` est obligatoire ; dates au format AAAA-MM-JJ) :
 
 - `type` : `jours_feries` (avec `annee`) ou `delai` (avec `date_depart` et `nombre_jours`).
+- `vendredi_saint_ferie` (Alsace-Moselle) : vrai si la commune a un temple protestant ou une église
+  mixte, faux sinon ; absent, les deux cas sont rendus quand le Vendredi saint change le résultat.
 - `zone` : `metropole`, `alsace-moselle`, `guadeloupe`, `martinique`, `guyane`, `la-reunion`,
   `mayotte`. Sans zone, la métropole, l'Alsace-Moselle et toute zone où la date diffère.
 - `type_jours` : `calendaires`, `ouvrables` ou `ouvres`. Sans type, les trois décomptes.

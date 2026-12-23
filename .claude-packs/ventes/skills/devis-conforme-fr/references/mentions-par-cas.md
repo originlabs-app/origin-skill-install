@@ -1,14 +1,14 @@
 # Mentions du devis par cas
 
-Sources : S1 à S5, S13 à S17. Relevé le 11/10/2026 sur les pages ; l'arrêté du 24 janvier 2017 n'est pas ouvert sur Légifrance (S20).
+Sources : S1 à S5, S13 à S17, relevées le 11/10/2026 ; arrêtés du 24 janvier 2017 (S20) et du 17 mars 2015 (S55), lus en entier sur Légifrance le 22/12/2026.
 
 ## A. Devis de travaux ou de dépannage dans le bâtiment et l'équipement de la maison (particulier)
 
-À indiquer : date de rédaction ; nom et adresse de l'entreprise, nom du client ; lieu d'exécution ; nature exacte des travaux ; décompte détaillé par prestation et produit (quantité, prix unitaire, unité : heure, mètre linéaire, mètre carré) ; taux horaire de main-d'œuvre TTC et mode de décompte du temps ; frais de déplacement ; total HT, total TTC et taux de TVA ; durée de validité de l'offre ; devis gratuit ou payant (et prix si payant) ; information que le client peut conserver les pièces remplacées. Hors établissement : information des articles L221-5 et L221-9 dont le formulaire de rétractation.
+À indiquer : date de rédaction ; nom et adresse de l'entreprise, nom du client ; lieu d'exécution ; nature exacte des travaux ; décompte détaillé par prestation et produit (quantité, prix unitaire, unité : heure, mètre linéaire, mètre carré) ; taux horaire de main-d'œuvre TTC et mode de décompte du temps ; frais de déplacement ; total HT, total TTC et taux de TVA ; durée de validité de l'offre ; devis gratuit ou payant (et prix si payant) ; information que le client peut conserver les pièces remplacées, avec la question modèle « Souhaitez-vous conserver les pièces, éléments ou appareils remplacés ? OUI / NON » et la signature du client précédée de la mention manuscrite « Lu et approuvé » (S20, annexe 2). Hors établissement : information des articles L221-5 et L221-9 dont le formulaire de rétractation.
 
 À ajouter, selon S2 et S6 : date de début et durée des travaux, conditions de règlement (S6 les recommande pour le contrat).
 
-Plus de seuil de 150 EUR (S4 : supprimé par l'arrêté de 2017).
+Aucun seuil de montant pour le devis (S20, article 4 ; S4). Métiers visés (S20, annexe 1) : maçonnerie, chauffage et énergies renouvelables, ramonage, isolation, menuiserie, serrurerie, toiture, étanchéité, plomberie, plâtrerie, peinture, vitrerie, revêtements, électricité, débouchage, alarmes, plates-formes élévatrices, dératisation, vide-ordures, extincteurs. Hors champ : contrats d'entretien, de garantie ou de service après-vente au forfait, raccordement à un réseau public (article 1er).
 
 ## B. Déménagement
 
@@ -16,7 +16,7 @@ Devis gratuit et conditions générales avant le contrat ; mentions : référenc
 
 ## C. Services à la personne
 
-Devis obligatoire à partir de 100 EUR TTC par mois (S1 et S2 disent « supérieur ou égal », S3 « dépasse » : à trancher sur l'arrêté du 17 mars 2015) ; en dessous, à la demande. Mentions : date, validité, identité du prestataire et numéro d'agrément ou d'autorisation, client, lieu, description, nombre d'heures, tarifs, TVA, totaux HT et TTC, frais annexes. Conservation un an au moins.
+Devis gratuit obligatoire dès 100 EUR TTC par mois, 100 EUR compris ; en dessous, à la demande (arrêté du 17 mars 2015, S55). Mentions : date et durée de validité, nom et adresse du prestataire, numéro de déclaration, d'agrément ou d'autorisation, nom et adresse du client, lieu, description, mode d'intervention (prestataire, mandataire, mise à disposition), nombre d'heures, prix horaire ou forfait, taux de TVA, total à payer et frais annexes, HT et TTC. En mode mandataire ou mise à disposition, la phrase d'avertissement de l'arrêté figure de façon visible sur le devis et la première page du contrat. Conservation un an au moins.
 
 ## D. Autres secteurs à devis obligatoire (non détaillés ici)
 

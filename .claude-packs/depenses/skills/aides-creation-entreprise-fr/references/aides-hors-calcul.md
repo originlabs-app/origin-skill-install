@@ -1,9 +1,9 @@
 # Les aides qui ne se calculent pas ici
 
 Quatre aides complètent l'Acre, l'ARCE et le maintien de l'ARE. Elles dépendent du dossier, d'un comité ou d'une banque :
-aucune n'est calculée, et aucun chiffre n'est donné comme une règle. Chaque ligne vient d'une recherche du 30/09/2026
-restreinte au site cité ; la page n'a pas pu être ouverte : **à relire avant de s'appuyer dessus**. La CFE (dernier paragraphe) est lue à la
-source le 19/11/2026.
+aucune n'est calculée, et aucun chiffre n'est donné comme une règle. Chaque page citée a
+été ouverte et lue le 22/12/2026 ; la CFE (dernier paragraphe), le 19/11/2026. Ces chiffres changent : les relire avant de
+s'appuyer dessus.
 
 ## Le prêt d'honneur
 
@@ -11,10 +11,9 @@ source le 19/11/2026.
   accordé après examen du projet par un comité d'un réseau d'accompagnement (Initiative France, Réseau Entreprendre,
   France Active, Adie selon les cas). La personne l'apporte ensuite à son entreprise, en capital ou en compte courant.
 - **Ordres de grandeur annoncés par Initiative France** (initiative-france.fr) : de 3 000 à 50 000 € ; moyenne de
-  10 000 € ; remboursement sur 3 à 5 ans ; effet de levier annoncé : la banque prête en moyenne huit fois le montant du
-  prêt d'honneur. Ce sont des chiffres du réseau, pas une règle : le comité décide.
+  10 000 € ; pour 1 € de prêt d'honneur, les banques prêtent 9,50 € en moyenne. La durée se demande au réseau. Ce sont des chiffres du réseau, pas une règle : le comité décide.
 - **Bpifrance** finance les réseaux avec le « prêt d'honneur Création-Reprise » (de 1 000 à 80 000 €, sur 1 à 7 ans, avec
-  un différé de 18 mois, lancé en 2021 avec Initiative France et Réseau Entreprendre ; bpifrance-creation.fr).
+  un différé modulable de 0 à 24 mois, sans garantie, assurance décès exigée ; bpifrance-creation.fr).
 - **Comment s'y prendre.** Un business plan avancé, un rendez-vous avec le conseiller du réseau de son territoire, puis le
   comité. Le prêt d'honneur sert souvent d'apport pour un prêt bancaire.
 - **Piège.** Le présenter comme un don ou une subvention : il se rembourse, par la personne.
@@ -23,25 +22,26 @@ source le 19/11/2026.
 
 - **Ce que c'est.** Bpifrance garantit à la **banque** une part du prêt accordé à l'entreprise ; la banque reste le
   prêteur et décide.
-- **Ordre de grandeur annoncé** (bpifrance.fr, recherche du 30/09/2026) : pour une création, de 50 à 60 % du prêt, la
-  banque pouvant mobiliser la garantie sans instruction préalable jusqu'à 200 000 € de prêt. À confirmer avec la banque.
+- **Ordre de grandeur annoncé** (bpifrance.fr, garantie Création Standard) : 60 % du prêt pour une création, sur 2 à 15 ans. À
+  confirmer avec la banque.
 - **Comment s'y prendre.** C'est la banque qui en fait la demande ; la personne demande simplement si elle peut y recourir.
 
 ## Le microcrédit
 
 - **Ce que c'est.** Un petit prêt pour les porteurs de projet que les banques ne financent pas, avec un accompagnement
   (l'Adie en est l'acteur principal).
-- **Le plafond diverge selon les pages** (12 000 € sur l'une, 15 000 € sur une autre, recherche du 30/09/2026) : ne pas en
-  citer un ; renvoyer à adie.org.
+- **Plafond de l'Adie : 15 000 €** (adie.org, lu le 22/12/2026), pour un projet que les banques ne financent probablement
+  pas ; un proche se porte garant pour la moitié ; une avance à taux zéro jusqu'à 3 000 € peut s'y ajouter.
 
 ## Les aides des régions et la NACRE
 
 - **La NACRE** (nouvel accompagnement pour la création ou la reprise d'entreprise), qui associait un accompagnement et un
-  prêt à taux zéro, n'existe plus comme dispositif national : depuis le 1er janvier 2017, l'accompagnement à la création
-  ou à la reprise relève des régions (ministère du Travail, travail-emploi.gouv.fr, recherche du 30/09/2026). Les
-  personnes accompagnées au 31/12/2017 ont poursuivi avec leur opérateur jusqu'à la fin de leur phase.
-- **Les régions** ont chacune leurs dispositifs, conditions et démarches (conseil régional). Un moteur de recherche des
-  aides existe sur aides-entreprises.fr (cité par economie.gouv.fr).
+  prêt à taux zéro, n'existe plus comme dispositif national : depuis le 1er janvier 2017, la région participe, par convention,
+  au financement d'actions d'accompagnement et de conseil avant la création ou la reprise et pendant les trois années suivantes, pour des
+  personnes sans emploi ou en difficulté d'insertion durable : ni un droit automatique, ni trois ans promis ([code du
+  travail, article L5141-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031019158)).
+- **Les régions** ont chacune leurs dispositifs, conditions et démarches (conseil régional). Le moteur de
+  recherche les-aides.fr, tenu par les chambres de commerce et d'industrie, recense les aides nationales, régionales et locales.
 - **Piège.** Annoncer une aide régionale précise (nom, montant) sans l'avoir lue sur le site de la région.
 
 ## Comment elles s'articulent avec l'Acre et l'ARCE

@@ -4,7 +4,7 @@ description: "Lever des fonds sans trop me diluer. Méthode professionnelle fran
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 04/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Lever des fonds sans trop me diluer
 
@@ -158,7 +158,7 @@ Si ces outils figurent parmi ceux de la fiche, les appeler quand la personne en 
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche ne consomme aucun fait de la mémoire d'entreprise. Rien n'est écrit dans la mémoire sans validation humaine.
+La fiche ne consomme aucun fait de la mémoire d'entreprise. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

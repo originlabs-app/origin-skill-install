@@ -4,7 +4,7 @@ description: "Augmenter mon chiffre d'affaires. Méthode professionnelle, avec s
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 03/10/2026 et le 11/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Augmenter mon chiffre d'affaires
 
@@ -55,8 +55,8 @@ des achats plus fréquents) et insiste sur leur combinaison : un seul levier agi
 - *Frederick Reichheld et W. Earl Sasser, « Zero Defections » (Harvard Business Review, septembre 1990) : retenir.* Ils observent, sur des cas de services (la page lue cite une société de cartes de crédit), qu'une baisse du taux de perte de clients fait fortement monter les profits, jusqu'à presque les doubler en retenant 5 % de clients de plus. Lu : la page de présentation de Bain & Company. Non lu : l'article. Ordre de grandeur de quelques cas de services de 1990, pas une loi.
 - *Byron Sharp, How Brands Grow : gagner plus d'acheteurs.* Une marque grandit surtout par la pénétration, c'est-à-dire en gagnant plus d'acheteurs, et par sa disponibilité mentale et physique. Lu : la page de l'Institut Ehrenberg-Bass (sans date). Non lu : l'ouvrage. Cette page ne cite pas Reichheld ; l'opposition « acheteurs d'abord » contre « fidélité d'abord » est celle de la fiche, pas celle de l'Institut.
 - *Alex Hormozi, $100M Offers : relever la valeur de l'offre et ne pas brader.* Relever les prix augmenterait la valeur perçue et l'engagement ; une offre irrésistible empile des bonus plutôt que des remises. Lu : un résumé de tiers (Belt Course, 16/08/2025), qui ne dit rien du coût d'acquisition ni de la valeur d'un client. Non lu : l'ouvrage.
-- *Michael Marn, Eric Roegner et Craig Zawada, « The power of pricing » (McKinsey Quarterly, 01/02/2003) : le prix pèse lourd.* Selon un résultat de recherche, un point de prix pèserait nettement plus sur le résultat d'une entreprise moyenne d'un grand indice qu'un point de volume ou de coût variable. Non relu : la page ne s'est pas ouverte. Le chiffre n'est pas repris comme un fait.
-- *Où ils divergent.* Abraham regarde les trois facteurs du chiffre d'affaires et leur combinaison ; Reichheld et Sasser mettent la perte de clients au premier plan ; Sharp met le nombre d'acheteurs au premier plan ; Hormozi et McKinsey (non relu) mettent la valeur et le prix au premier plan.
+- *Michael Marn, Eric Roegner et Craig Zawada, « The power of pricing » (McKinsey Quarterly, 01/02/2003) : le prix pèse lourd.* Dans le compte de résultat moyen des entreprises de l'indice américain S&P 1500, 1 % de prix en plus à volume égal augmente le résultat d'exploitation de 8 %, plus de trois fois l'effet de 1 % de volume en plus ; une baisse de prix de 5 % demande 18,7 % de volume en plus pour être compensée. Lu : [l'article](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-power-of-pricing), le 22/12/2026. De grandes entreprises en 2003 : ne pas annoncer ces chiffres comme ceux de la personne, l'outil calcule les siens.
+- *Où ils divergent.* Abraham regarde les trois facteurs du chiffre d'affaires et leur combinaison ; Reichheld et Sasser mettent la perte de clients au premier plan ; Sharp met le nombre d'acheteurs au premier plan ; Hormozi et McKinsey mettent la valeur et le prix au premier plan.
   Aucun ne chiffre ce que cela donne chez vous : c'est ce que fait le calcul. Aucun, non plus, n'a mesuré l'effort d'un levier sur une petite entreprise comme la vôtre.
 - *Ce que le calcul fait de ces divergences.* Il chiffre chaque levier à variation égale, sans dire lequel est le plus facile : l'effort, le délai et le risque restent à apprécier avec la personne.
 
@@ -121,8 +121,8 @@ L'outil calcule ; il ne prévoit pas, ne mesure pas l'effort et ne choisit pas �
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les chiffres de la période. Si votre compte donne accès à la mémoire, l'outil complétera ce qui n'est pas donné avec les faits validés de la liste fermée (panier moyen hors taxes, taux de marge brute sur le prix hors taxes, clients actifs sur 12 mois, achats par client et par an) et le signalera en tête de sa réponse avec la date de la valeur. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
-Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. N'écrire dans la mémoire que si elle le demande, toujours proposé, jamais validé sans son accord explicite.
+Le calcul peut se faire sans mémoire : on lui donne les chiffres de la période. Si votre compte donne accès à la mémoire, l'outil complétera ce qui n'est pas donné avec les faits validés de la liste fermée (panier moyen hors taxes, taux de marge brute sur le prix hors taxes, clients actifs sur 12 mois, achats par client et par an) et le signalera en tête de sa réponse avec la date de la valeur. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
+Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne.
 
 ## Quatre usages
 
@@ -144,7 +144,7 @@ il ne prétend jamais avoir créé un fichier.
 
 ## Ce qui n'est pas relevé
 
-Les ouvrages et articles eux-mêmes (Abraham, Reichheld et Sasser, Sharp, Hormozi) ; la page de McKinsey (non ouverte) ; l'élasticité réelle du prix de la personne et la perte de clients qu'une hausse provoquera ; l'effort, le délai et le risque de chaque levier ;
+Les ouvrages et articles eux-mêmes (Abraham, Reichheld et Sasser, Sharp, Hormozi) ; l'élasticité réelle du prix de la personne et la perte de clients qu'une hausse provoquera ; l'effort, le délai et le risque de chaque levier ;
 la saisonnalité et la tendance ; la valeur d'un client actualisée ; l'effet des promotions sur la marge ; les parts de marché et les prix des concurrents (voir `analyse-concurrence-fr`). Pour chacun, le dire et orienter.
 
 ## Annexes

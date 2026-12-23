@@ -1,6 +1,6 @@
 # Trame du brief créatif
 
-Une trame de conversation, pas un document : l'assistant la remplit avec la personne, ligne par ligne, à partir de la mémoire d'entreprise et de quelques questions, puis la relit à voix haute. Elle est ensuite proposée à l'enregistrement dans la mémoire, avec l'accord de la personne.
+Une trame de conversation, pas un document : l'assistant la remplit avec la personne, ligne par ligne, à partir de la mémoire d'entreprise et de quelques questions, puis la relit à voix haute. Une fois confirmée, elle est notée dans la mémoire, sauf réglage contraire.
 Les six lignes viennent de la pratique du métier ; la fiche ne les attribue à aucun auteur.
 
 | Ligne | Question | Piège |
@@ -18,8 +18,8 @@ Les six lignes viennent de la pratique du métier ; la fiche ne les attribue à 
 2. Marquer en « hypothèse » toute ligne remplie par déduction.
 3. Poser **une** question, celle qui change le plus la suite : dans l'ordre, l'objectif, la cible, le message, ce qui a déjà été fait, les contraintes.
 4. Relire le brief en cinq lignes et demander « est-ce bien cela ? » avant de chercher des idées.
-5. Proposer d'enregistrer le brief retenu dans la mémoire, avec la date, une fois confirmé.
+5. Noter le brief retenu dans la mémoire, avec la date, une fois confirmé, sauf réglage contraire.
 
 ## Ce que le brief n'est pas
 
-Pas un document à télécharger, pas un plan média, pas un texte de publicité. Il reste dans la conversation et, avec l'accord de la personne, dans la mémoire d'entreprise.
+Pas un document à télécharger, pas un plan média, pas un texte de publicité. Il reste dans la conversation et, sauf réglage contraire, dans la mémoire d'entreprise.

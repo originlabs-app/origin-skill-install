@@ -4,7 +4,7 @@ description: "Se séparer d'un salarié d'un commun accord (rupture conventionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Se séparer d'un salarié d'un commun accord (rupture conventionnelle)
 
@@ -76,8 +76,12 @@ fiche du ministère du Travail consultée le 28/08/2026).
 
 Le salarié peut ensuite percevoir l'allocation chômage ; pour les ruptures à partir du 01/09/2026, sa
 durée maximale est réduite (loi n° 2026-470 du 11/06/2026) : la durée n'est pas chiffrée ici, la vérifier
-auprès de France Travail. Après la rupture : certificat de travail (L1234-19, D1234-6), attestation France
-Travail (R1234-9), solde de tout compte dénonçable dans les **6 mois** de sa signature (L1234-20). La
+auprès de France Travail. Après la rupture : certificat de travail (L1234-19, D1234-6), **document
+d'assurance chômage** (R1234-9), solde de tout compte dénonçable dans les **6 mois** de sa signature (L1234-20).
+Depuis le 23/12/2026, « document d'assurance chômage » est le nom officiel de l'attestation France Travail. À partir du **01/07/2027**, France Travail le mettra lui-même en ligne
+pour le salarié, d'après les informations transmises par l'employeur, qui en reste responsable et devra dire au salarié comment
+l'obtenir ; il le remettra encore lui-même si ces informations sont incomplètes ou inexactes, ou s'il n'est pas tenu à la
+déclaration de fin de contrat ([décret n° 2026-1214 du 21/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108), art. 1 et 2). La
 convention peut être contestée devant le conseil de prud'hommes, par l'employeur ou le salarié, dans les
 **12 mois à compter de la date d'homologation** (ou du refus d'homologation) ; elle peut être annulée si le
 **consentement n'était pas libre**, par exemple signée dans un contexte de **harcèlement moral** ou sous la

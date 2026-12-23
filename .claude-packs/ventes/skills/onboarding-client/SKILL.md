@@ -192,7 +192,7 @@ Fiche sans calcul dédié : les formules se refont dans la conversation, étape 
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Pour toute demande, lire la mémoire avec l'outil `originskill_memoire_lire`, couche « tout » : l'offre, les segments de clientèle, la marge par client, le coût horaire, les exemples de clients types, les chiffres de nouveaux clients et de départs par mois. Ne rien redemander de ce qui s'y trouve ; dire « d'après votre mémoire : ... ». Mémoire vide ou non disponible : ne pas l'annoncer. Après le calcul, **proposer** d'enregistrer, seulement s'il y a quelque chose à garder (le premier résultat défini, les tables par cohorte et segment, l'action choisie et sa date de départ, le résultat du test trois mois plus tard), toujours à la validation explicite de la personne.
+Pour toute demande, lire la mémoire avec l'outil `originskill_memoire_lire`, couche « tout » : l'offre, les segments de clientèle, la marge par client, le coût horaire, les exemples de clients types, les chiffres de nouveaux clients et de départs par mois. Ne rien redemander de ce qui s'y trouve ; dire « d'après votre mémoire : ... ». Mémoire vide ou non disponible : ne pas l'annoncer. Après le calcul, **noter**, sauf réglage contraire et seulement s'il y a quelque chose à garder, ce que la personne a donné ou retenu (le premier résultat défini, les tables par cohorte et segment, l'action choisie et sa date de départ, le résultat du test trois mois plus tard), avec son origine ; ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

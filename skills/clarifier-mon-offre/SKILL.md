@@ -4,7 +4,7 @@ description: "Clarifier mon offre. Méthode professionnelle, avec ses pièges et
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 06/08/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 06/08/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Clarifier mon offre
 
@@ -33,8 +33,9 @@ traite pas) :
 - Un rendez-vous client à préparer : fiche « Préparer un premier rendez-vous avec un prospect ».
 - Une facture à contrôler : fiche « Vérifier qu'une facture est en règle » ; des conditions générales de
   vente à relire : fiche « Vérifier mes conditions générales de vente ».
-- Objections, négociation, accroche publicitaire : hors de cette fiche, et aucune fiche
-  disponible ne les traite encore. Si la demande porte dessus, le dire et poser la question
+- Objections (fiche « Répondre aux objections d'un client »), négociation (fiche « Négocier un prix ou
+  un contrat »), accroche publicitaire (fiche « Avoir des idées créatives pour une campagne ») : hors de
+  cette fiche. Si la demande porte dessus, le dire, donner la bonne fiche et poser la question
   qui oriente, sans inventer la suite.
 
 ## Les fondamentaux, dits en premier

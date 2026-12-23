@@ -13,4 +13,4 @@ Une seule question, à la fin de la réponse : le fait décisif du cas, celui do
 | Les contraintes | Quel budget, quel délai, quels canaux, quels interdits ? | Les idées réalisables |
 | La méthode | Préférez-vous chercher seul ou à plusieurs, sur plusieurs jours ou en une séance ? | Le choix de la méthode |
 | Le groupe | Qui peut relire l'idée finale en critique bienveillante ? | La mise en forme |
-| La mémoire | Voulez-vous que je propose d'enregistrer le brief, les idées retenues et les écartées ? | L'historique de la prochaine campagne ; toujours à votre accord |
+| La mémoire | Lesquelles de ces idées retenez-vous, lesquelles écartez-vous, et pourquoi ? | L'historique de la prochaine campagne ; sauf réglage contraire, ce que vous affirmez est noté, et vous pouvez le corriger ou le retirer |

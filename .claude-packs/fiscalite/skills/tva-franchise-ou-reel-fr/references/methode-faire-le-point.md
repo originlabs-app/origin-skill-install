@@ -36,7 +36,7 @@ Appeler l'outil, puis rendre dans cet ordre :
 ## Garde-fous
 
 - Ne jamais classer l'activité à la place de la personne ; proposer et laisser confirmer.
-- Ne jamais annoncer un plafond sans sa date et son état de relevé (non relu en ligne à ce jour).
+- Ne jamais annoncer un plafond sans sa date et son état de relevé.
 - Ne jamais dire « vous pouvez attendre » avant de connaître le cumul de l'année à ce jour : au-dessus du plafond de
   base, la marge avant le plafond majoré est le plafond majoré moins ce cumul.
 - Ne rien avancer de mémoire (plafond, taux, calendrier, régime de 2027) : lire la source ou renvoyer au service des impôts.

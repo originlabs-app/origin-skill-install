@@ -4,7 +4,7 @@ description: "Facturer un client professionnel d'un autre pays de l'Union europ�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 27/09/2026 et le 11/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Facturer un client professionnel d'un autre pays de l'Union européenne
 
@@ -49,14 +49,21 @@ biens partant de France vers son pays : c'est une livraison intracommunautaire e
 262 ter I du CGI), facturée sans TVA, avec le numéro de TVA des deux parties et la référence de
 l'exonération. Vente d'un service à un professionnel de l'Union : en règle générale le client est
 redevable de la TVA dans son pays, la facture porte la mention « Autoliquidation » et le numéro de
-TVA du client. Numéro non valide, client particulier ou preuve de transport manquante : pas
+TVA du client. **Le pays du client ne suffit pas : demander d'abord la nature du service.** Restent taxés
+en France, même pour un client allemand ([article 259 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048835181), lu le
+22/12/2026) : un service rattaché à un immeuble situé en France (travaux, architecte, agence, hôtel),
+la restauration sur place en France, l'accès à un salon ou à un spectacle en France, le transport de
+passagers pour la distance parcourue en France, un véhicule remis en France pour une location de trente jours au plus. Numéro non valide, client particulier ou preuve de transport manquante : pas
 d'exonération sur cette base, la TVA française s'applique en principe.
 
 **Ce qui conditionne l'exonération.** Le numéro de TVA du client conditionne l'exonération d'une
 livraison intracommunautaire : il faut le vérifier et conserver la preuve de la consultation (date
 et heure, résultat, numéro de consultation). Le statut vaut à l'instant de la consultation, pas
-pour toujours. Le texte de l'article 262 ter et la liste officielle des preuves de transport ne
-sont pas relevés ici : les lire en direct avant d'affirmer une condition précise.
+pour toujours. **L'exonération tombe aussi si l'état récapitulatif n'est pas déposé ou est incomplet**,
+sauf à justifier le manquement auprès de l'administration ([262 ter I du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051764907), lu le 22/12/2026) ; elle ne vaut
+ni pour un vendeur en franchise en base, ni si le vendeur ne pouvait ignorer que l'acheteur n'avait
+pas d'activité réelle. La liste officielle des preuves de transport n'est pas relevée ici : la lire
+en direct avant de l'affirmer.
 
 **Selon ce que l'on sait :**
 
@@ -73,7 +80,7 @@ sont pas relevés ici : les lire en direct avant d'affirmer une condition préci
 pièces à Beta GmbH (Berlin, TVA DE811128135). Sa consultation VIES rend « valide », avec le numéro
 de consultation si Alpha donne son propre numéro de TVA. La facture, au plus tard le 15/10/2026,
 porte 1 000 EUR HT, TVA 0, les deux numéros de TVA et « Exonération de TVA, livraison
-intracommunautaire, art. 262 ter I du CGI ». Dans la CA3, ces 1 000 EUR restent hors
+intracommunautaire, art. 262 ter I du CGI ». Dans la CA3, ces 1 000 EUR vont en ligne F2, hors
 des lignes de taux et de la TVA brute (le mois de CA3 qui les porte n'est pas relevé ici : à confirmer). Si VIES avait répondu « non valide » et que la vente avait
 été facturée avec TVA au taux normal (20 %), la facture aurait porté 1 000 EUR HT + 200 EUR de TVA
 (ligne 08 de la CA3).
@@ -104,14 +111,20 @@ facturer les acomptes ne s'applique pas à une livraison intracommunautaire exon
 
 **Après la vente : deux déclarations à part, et la CA3.**
 
-- Livraisons de biens : **état récapitulatif de TVA**. Services rendus à un client de l'Union :
-  **déclaration européenne de services (DES)**. Ce sont des déclarations distinctes de la CA3, à
-  transmettre par voie électronique ; la fiche n'en dépose aucune. Périodicité, seuils, contenu
-  et sanctions ne sont pas relevés ici : les faire confirmer sur le texte officiel ou par
-  l'expert-comptable avant d'affirmer une échéance.
+- Livraisons de biens : **état récapitulatif de TVA**. Services dont la TVA est due
+  par le client dans son pays : **déclaration européenne de services (DES)**. N'y vont ni un service taxé en
+  France (immeuble situé en France, par exemple), ni un service exonéré dans le pays du client. Ce sont des déclarations distinctes de la CA3,
+  transmises aux douanes par voie électronique (pro.douane.gouv.fr) **dans les dix jours ouvrables qui
+  suivent le mois où la TVA est devenue exigible** ([notice de la CA3 2026](https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5426.pdf)) : client par
+  client, son numéro de TVA et le montant total. Retard : amende de 750 €, puis 1 500 € si rien
+  n'est produit dans les trente jours d'une mise en demeure ; 15 € par erreur ou oubli, plafonnés à
+  1 500 € ([article 1788 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044983701), lu le 22/12/2026). La fiche n'en dépose aucune.
 - CA3 : une livraison exonérée n'entre ni dans les lignes de taux (08, 9B, 09, T6) ni dans la TVA
-  brute (ligne 16). L'outil la reprend en « opérations sans TVA » sans indiquer la case du cadre A
-  (cases E et F : à lire sur la notice de la CA3, à ne pas deviner). Une vente facturée avec TVA
+  brute (ligne 16). L'outil la reprend en « opérations sans TVA » sans indiquer la case du cadre A :
+  **ligne F2** pour une livraison de biens exonérée, **ligne E2** pour un service **non imposable en
+  France** rendu à un client établi à l'étranger (notice de la CA3 2026, lue le 22/12/2026). Un service resté taxable en France
+  va dans la ligne de son taux : 5 000 EUR HT de travaux dans un local de Lyon pour un client allemand se
+  facturent avec 1 000 EUR de TVA à 20 %, ligne 08, sans E2 ni DES. Une vente facturée avec TVA
   (numéro non valide, particulier) va dans la ligne de son taux (20 % : ligne 08). Le mois de CA3 où se déclare
   une livraison intracommunautaire (son exigibilité) et l'effet d'une facture émise en retard sur l'exonération
   ne sont pas relevés : ne pas les affirmer, les faire confirmer.
@@ -153,8 +166,9 @@ numéros ne sont pas relevés : ne jamais les deviner, les lire en direct.
   intracommunautaire exonérée (annexe II du CGI, article 242 nonies A, II).
 - **Facturer après le 15 du mois suivant.**
 - **Ranger la livraison exonérée dans une ligne de taux de la CA3**, ou l'y oublier : elle reste
-  hors TVA brute et se déclare à part.
-- **Oublier l'état récapitulatif ou la DES** parce que la CA3 est déposée.
+  hors TVA brute, en ligne F2, et se déclare aussi à part.
+- **Oublier l'état récapitulatif ou la DES** parce que la CA3 est déposée : pour des biens, c'est
+  l'exonération elle-même qui est en jeu, en plus de l'amende.
 - **VIES ne répond pas.** « Non vérifié » n'est ni un oui ni un non : relancer plus tard, sans
   deviner un oui pour facturer hors TVA. Le délai du 15 du mois suivant laisse le temps de
   réessayer.

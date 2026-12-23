@@ -9,7 +9,7 @@ Pour la fiche : la réponse ne cite aucun auteur sauf désaccord qui change la d
 3. **Donner les charges fixes** de toute la période, puis, pour chaque ligne, celles qui disparaîtraient vraiment si elle s'arrêtait (un local dédié, un salarié affecté, un abonnement qu'elle seule utilise).
    Dire quand on ne sait pas : l'outil suppose alors zéro charge évitable et le dit.
 4. **Faire calculer** : marge sur coût variable, taux de marque et taux de marge, parts, contribution, rang, résultat, seuil de rentabilité.
-5. **Lire la courbe cumulée** : combien de lignes font 80 % de la marge, où la courbe passe son pic, ce que coûtent les lignes qui ne couvrent pas leurs charges évitables. Rapprocher du repère observé (environ 20 % de lignes très rentables, 60 % proches de l'équilibre, 20 % déficitaires) seulement à partir de cinq lignes, en le disant ordre de grandeur constaté et non règle.
+5. **Lire la courbe cumulée** : combien de lignes font 80 % de la marge, où la courbe passe son pic, ce que coûtent les lignes qui ne couvrent pas leurs charges évitables. Quand les lignes sont des clients, et à partir de cinq, rapprocher du repère observé (environ 20 % de clients très rentables, 70 % proches de l'équilibre, 10 % déficitaires), en le disant ordre de grandeur constaté et non règle.
 6. **Décider ligne par ligne**, en disant les deux lectures quand elles changent la décision : arrêter si les charges évitables dépassent la marge, ou renchérir et réduire le coût de
    service avant de rompre ; garder une ligne déficitaire pour ce qu'elle apporte ailleurs (à dire et à chiffrer si possible).
 7. **Dire ce que le chiffre ne dit pas** : l'effet d'une ligne sur les ventes des autres, la saisonnalité, le lancement, la dépendance à un seul client.

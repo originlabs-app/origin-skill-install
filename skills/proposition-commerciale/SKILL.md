@@ -4,7 +4,7 @@ description: "Écrire une proposition commerciale qui se signe. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Écrire une proposition commerciale qui se signe
 
@@ -51,7 +51,7 @@ Outils : phrase type « Je peux aller dans votre sens sur [un point], à conditi
 
 Points à couvrir :
 - Partir de ce qui a été convenu à la fin du rendez-vous : date de décision donnée, dépassée ou absente.
-- Appeler avant d'écrire un nouveau mail ; un deuxième « avez-vous vu ma proposition ? » n'apporte rien.
+- Appeler avant d'écrire un nouveau mail ; un deuxième « avez-vous vu ma proposition ? » n'apporte rien. En France, appeler un particulier pour le relancer demande son accord préalable depuis le 11/08/2026, sauf appel lié à l'objet d'un contrat en cours (Code de la consommation, [L223-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830285)) ; autres exceptions, horaires et interdictions, dont les travaux du logement : fiches `droit-de-contacter-fr` et `relance-devis-fr`.
 - Chaque contact apporte un élément nouveau : précision, cas proche, échéance de validité comme motif honnête.
 - Obtenir à chaque contact la date de décision et le nom de celui qui signe.
 - Poser une question ouverte au téléphone (« qu'est-ce qui reste à voir de votre côté ? »).

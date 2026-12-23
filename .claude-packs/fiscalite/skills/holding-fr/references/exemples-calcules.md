@@ -14,7 +14,7 @@
 
 **Exemple 7. Cession le 20 février 2026 pour 1 000 000 euros.** Ancienne règle : 60 %, soit 600 000 euros avant le 20 février 2028, conservés douze mois. Cession le 21 février 2026 : 70 %, soit 700 000 euros avant le 21 février 2029.
 
-**Exemple 8. Taux réduit de 15 % : 100 000 euros de dividendes, holding à 100 % détenue par une personne physique, chiffre d'affaires du groupe sous 10 M€.** Quote-part de 5 % : 5 000 euros, impôt 5 000 × 15 % = 750 euros, 99 250 euros conservés, 30 650 euros de trésorerie en plus qu'une distribution directe (68 600 euros). Tout redistribué : 99 250 × (1 − 31,4 %) = 68 085,50 euros, soit 514,50 euros de moins. L'exemple 1 donne le même cas à 25 %.
+**Exemple 8. Taux réduit de 15 % : 100 000 euros de dividendes, holding à 100 % détenue par une personne physique, chiffre d'affaires du groupe de 10 M€ au plus.** Quote-part de 5 % : 5 000 euros, impôt 5 000 × 15 % = 750 euros, 99 250 euros conservés, 30 650 euros de trésorerie en plus qu'une distribution directe (68 600 euros). Tout redistribué : 99 250 × (1 − 31,4 %) = 68 085,50 euros, soit 514,50 euros de moins. L'exemple 1 donne le même cas à 25 %.
 
 **Exemple 9. Frais de la holding déduits : 150 000 euros de dividendes, 3 200 euros de frais.** Quote-part 7 500 euros, bénéfice imposable 7 500 − 3 200 = 4 300 euros, impôt 4 300 × 15 % = 645 euros (1 125 euros sans la déduction des frais).
 

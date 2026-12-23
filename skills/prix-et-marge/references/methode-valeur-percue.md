@@ -2,18 +2,21 @@
 
 Approche décrite par **Hermann Simon**, économiste et cofondateur du cabinet Simon-Kucher &
 Partners, dans *Confessions of the Pricing Man* (2015) et *Price Management* (avec Martin Fassnacht,
-2019). Paraphrasée ici ; le détail argumenté est dans ses livres, pas recopié.
+2019). Paraphrasée ici d'après un
+[entretien de Simon](https://hermannsimon.com/wp-content/uploads/2017/02/Leadership_issue45_Interview.pdf)
+et le [résumé du chapitre 3 de Price Management](https://ideas.repec.org/h/spr/sprchp/978-3-319-99456-7_3.html),
+lus le 22/12/2026 ; les livres eux-mêmes n'ont pas été ouverts. Les étapes sont une adaptation de la fiche.
 
 ## Principe
 
 Le prix se fixe d'après ce que le client est prêt à payer pour la valeur qu'il perçoit, pas
-d'après le seul coût de revient. Simon appelle « myopie du coût » (« cost myopia ») l'habitude de
-partir du coût et d'ajouter une marge : elle ignore que deux clients peuvent avoir une disposition
+d'après le seul coût de revient. Pour Simon, l'erreur la plus répandue est de
+partir du coût et d'ajouter une marge standard : elle oublie la valeur pour le client. Elle ignore aussi que deux clients peuvent avoir une disposition
 à payer très différente pour la même offre, et qu'un prix fixé sur le coût laisse souvent de la
 valeur sur la table (le client aurait payé plus) ou, à l'inverse, écarte des clients pour qui le
 prix dépasse la valeur perçue.
 
-## Étapes (paraphrasées)
+## Étapes (adaptées à une TPE)
 
 1. **Identifier la valeur perçue par segment de clients** : ce que résout l'offre pour ce client
    précis (gain de temps, économie, statut, tranquillité), pas seulement ses caractéristiques

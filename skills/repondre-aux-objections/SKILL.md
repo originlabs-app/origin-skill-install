@@ -103,7 +103,7 @@ Pour une concession testée sur plusieurs affaires (seulement si l'historique ex
 2. Ne jamais inventer : un fait manquant donne une question, pas une valeur implicite.
 3. Prévenir quand une règle vient de changer.
 
-Fiche sans outil de calcul ni fichier : les formules se font dans la réponse. Présenter tout montant fondé sur une valeur supposée comme une estimation à confirmer. Un récapitulatif écrit est un projet à relire. Si votre compte donne accès à la mémoire, les marges validées pourront être lues pour ne pas les redemander, jamais écrites sans validation humaine. Droits de rétractation, clauses de prix, délais légaux de paiement : à faire vérifier par un professionnel du pays.
+Fiche sans outil de calcul ni fichier : les formules se font dans la réponse. Présenter tout montant fondé sur une valeur supposée comme une estimation à confirmer. Un récapitulatif écrit est un projet à relire. Si votre compte donne accès à la mémoire, les marges validées pourront être lues pour ne pas les redemander. Sauf réglage contraire, ce que la personne affirme y est noté automatiquement, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Droits de rétractation, clauses de prix, délais légaux de paiement : à faire vérifier par un professionnel du pays.
 
 **Restitution au dirigeant.**
 

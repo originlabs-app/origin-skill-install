@@ -7,7 +7,7 @@
 | Congé triennal | Congé donné sans motif par le locataire, 6 mois avant la fin d'une période de 3 ans |
 | Tacite prolongation | Poursuite du bail sans écrit après son terme, pour une durée indéterminée, aux mêmes conditions |
 | Indemnité d'éviction | Somme due au locataire par le bailleur qui refuse le renouvellement sans motif grave et légitime (art. L145-14) |
-| Droit de repentir | Faculté du bailleur de renoncer à son refus de renouvellement après la décision fixant l'indemnité (art. L145-58) |
+| Droit de repentir | Faculté du bailleur de renoncer à son refus de renouvellement jusqu'à 15 jours après que la décision est devenue définitive, tant que le locataire est dans les lieux et n'a ni loué ni acheté un autre local (art. L145-58) |
 | ILC | Indice des loyers commerciaux, publié par l'INSEE chaque trimestre, pour les activités commerciales ou artisanales |
 | ILAT | Indice des loyers des activités tertiaires, publié par l'INSEE, pour les autres activités |
 | Révision triennale | Révision du loyer demandable tous les 3 ans (art. L145-37 et L145-38) |
@@ -18,7 +18,7 @@
 | Valeur locative | Loyer de marché du local, apprécié selon des critères légaux (art. L145-33) |
 | Inventaire des charges | Liste précise et limitative des charges, impôts et taxes répartis entre bailleur et locataire (art. L145-40-2) |
 | État prévisionnel des travaux | Document remis tous les 3 ans listant les travaux prévus sur 3 ans avec budget |
-| Garantie solidaire du cédant | Engagement du cédant de payer les loyers du cessionnaire pendant 3 ans au plus |
+| Garantie solidaire du cédant | Engagement du cédant de payer les loyers du cessionnaire : 3 ans au plus quand une clause du bail ou de l'acte la prévoit. Sans clause, l'article 1216-1 du Code civil peut le garder tenu : demander sa libération écrite au bailleur |
 | Clause d'agrément | Clause exigeant l'accord du bailleur sur le cessionnaire |
 | Commissaire de justice | Officier ministériel qui délivre les actes (anciens huissiers de justice) |
-| Dépôt de garantie | Somme versée à l'entrée, plafonnée à un trimestre de loyers pour les baux conclus après le 28 mai 2026 |
+| Dépôt de garantie | Somme versée à l'entrée, plafonnée à un trimestre de loyers pour les baux de commerce ou de prestations commerciales ou artisanales conclus depuis le 28 mai 2026 (pas les bureaux ni les entrepôts seuls) |

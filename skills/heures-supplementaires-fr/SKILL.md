@@ -4,7 +4,7 @@ description: "Calculer les heures supplémentaires et complémentaires. Méthode
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 03/10/2026 et le 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées du 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Calculer les heures supplémentaires et complémentaires
 
@@ -154,7 +154,7 @@ L'outil calcule ; il ne remplit aucune fiche de paie ni déclaration et ne lit a
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les heures. La convention collective et l'effectif de la mémoire d'entreprise peuvent servir à répondre aux questions de l'outil. Rien n'est écrit dans la mémoire sans validation humaine.
+Le calcul peut se faire sans mémoire : on lui donne les heures. La convention collective et l'effectif de la mémoire d'entreprise peuvent servir à répondre aux questions de l'outil. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

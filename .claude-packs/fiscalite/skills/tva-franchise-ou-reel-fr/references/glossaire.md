@@ -19,7 +19,7 @@
 | Option pour le paiement de la TVA | Renonciation à la franchise : effet le premier jour du mois de la demande, engagement de deux années civiles (CGI art. 293 F). |
 | Numéro de TVA intracommunautaire | Numéro nécessaire pour facturer la TVA. |
 | SIE | Service des impôts des entreprises, à informer de la sortie de la franchise. |
-| CIBS | Code des impositions sur les biens et services, où la TVA sera recodifiée à compter du 01/01/2027 (report du 01/09/2026 par l'ordonnance n° 2026-671) ; la franchise y est reprise aux articles L. 233-3, L. 233-9 et L. 233-10 (lus le 04/10/2026) ; la mention de facture à compter du 01/01/2027 n'est fixée par aucun texte lu. |
+| CIBS | Code des impositions sur les biens et services, où la TVA sera recodifiée à compter du 01/01/2027 (report du 01/09/2026 par l'ordonnance n° 2026-671) ; la franchise y est reprise aux articles L. 233-3, L. 233-9 et L. 233-10 (lus le 04/10/2026) ; la mention de facture devient « TVA non applicable, article L. 233-3 du Code des impositions sur les biens et services (CIBS) » (impots.gouv.fr, page modifiée le 18/11/2026). |
 | Micro-entreprise | Régime de l'impôt sur le revenu et des cotisations, avec ses propres plafonds ; distinct de la franchise de TVA. |
 | Ramené à douze mois | CA prévu de l'année de création × jours de l'année civile (365, ou 366 une année bissextile) / jours d'activité, comparé au plafond de base : dit si la franchise tient l'an prochain. |
 | TVA à rattraper | TVA due depuis la date de bascule sur des factures émises sans TVA : ajoutée au prix (HT × taux) ou prélevée sur le prix payé (prix × taux / (1 + taux)) ; deux lectures, aucune choisie par l'outil. |

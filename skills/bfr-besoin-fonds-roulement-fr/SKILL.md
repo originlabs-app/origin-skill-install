@@ -4,7 +4,7 @@ description: "Calculer mon besoin en fonds de roulement. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 07/10/2026 et le 18/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées du 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Calculer mon besoin en fonds de roulement
 
@@ -51,9 +51,9 @@ et bon signe : l'activité se finance avec l'argent des clients et des fournisse
   45 jours fin de mois ; 45 jours pour une facture périodique (article L441-10 du Code de commerce, lu le 07/10/2026). **Valable jusqu'au 31/12/2026** : à compter du 01/01/2027 les mêmes délais s'appliquent et seul le renvoi à la facture périodique change
   (code des impositions sur les biens et services) ; ensuite, la version applicable est dans le service ou sur la source officielle.
 
-**Les experts ne disent pas la même chose.** Bpifrance Création compte les créances et les dettes toutes taxes comprises, le stock hors taxes, sur 365 jours. Des résumés de recherche du 07/10/2026 indiquent que d'autres pages d'analyse financière comptent sur 360 jours et ajoutent
-les dettes fiscales et sociales dans un « BFR d'exploitation » plus large (pages non ouvertes, non attribuées : à confirmer). L'outil suit Bpifrance Création, donne le besoin élargi en plus quand on lui donne les autres créances et dettes,
-et dit toujours la base retenue ; passer de 365 à 360 jours change chaque poste d'environ 1,4 % ; l'effet sur le besoin net, qui est une différence entre postes, peut être plus faible ou plus fort, et ne change pas la conclusion. L'outil calcule sur 365 jours. Le besoin n'est pas une notion comptable fixée par le plan comptable : l'important est de garder la même méthode d'une période à l'autre.
+**Les experts ne disent pas la même chose.** Bpifrance Création compte les créances et les dettes toutes taxes comprises, le stock hors taxes, sur 365 jours. L'Expert-comptable.com ([page lue le 22/12/2026](https://www.l-expert-comptable.com/c/besoin-en-fonds-de-roulement-bfr)) calcule les délais sur 360 jours et ajoute
+les autres créances, les dettes fiscales et sociales et les autres dettes dans un besoin d'exploitation plus large. L'outil suit Bpifrance Création, donne le besoin élargi en plus quand on lui donne les autres créances et dettes,
+et dit toujours la base retenue ; passer de 365 à 360 jours change chaque poste d'environ 1,4 % ; si tous les postes sont calculés sur la même base, le besoin net varie d'autant ; si certains sont des montants fixes lus au bilan, il peut varier bien plus et même changer de signe : 100 000 € de créances face à 101 000 € de dettes fixes donnent 1 000 € d'excédent, mais 389 € de besoin sur 360 jours (créances de 101 389 €). L'outil calcule sur 365 jours. Le besoin n'est pas une notion comptable fixée par le plan comptable : l'important est de garder la même méthode d'une période à l'autre.
 
 ## Pièges fréquents
 
@@ -109,7 +109,7 @@ L'outil calcule ; il ne décide pas, ne rédige aucun courrier à vos clients et
 ## Lien avec la mémoire d'entreprise (abonnés)
 
 Le calcul se fait sans mémoire : on lui donne les faits. La fiche ne consomme aucun fait de la liste fermée de la mémoire d'entreprise ; les chiffres d'affaires et les délais donnés dans la conversation sont les seuls utilisés.
-Rien n'est écrit dans la mémoire sans validation humaine.
+Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

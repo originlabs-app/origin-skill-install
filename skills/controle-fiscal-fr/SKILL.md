@@ -4,7 +4,7 @@ description: "Préparer et traverser un contrôle fiscal. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Préparer et traverser un contrôle fiscal
 
@@ -143,6 +143,7 @@ Aucune statistique officielle de fréquence n'a été relevée : la liste de [Po
 | Conservation des documents (droit de communication) | 6 ans | **10 ans** | Documents dont le délai expire après le 01/01/2027 | Loi 2026-534 du 25/06/2026, art. 36 (L. 102 B) |
 | Contrôle inopiné des caisses | Détention du justificatif du logiciel de caisse | S'étend aux **terminaux de paiement** et aux comptes bancaires qui reçoivent les fonds ; amende de **7 500 euros par appareil** non présenté | 27/06/2026 | Loi 2026-534 art. 87 (L. 80 O en vigueur depuis le 27/06/2026, art. 1770 quaterdecies) |
 | Justificatif du logiciel de caisse | Certificat d'organisme accrédité seul (loi de finances pour 2025) | Certificat **ou** attestation individuelle de l'éditeur ; sans l'un ou l'autre, 7 500 euros par logiciel (1770 duodecies) | 21/02/2026 | Loi 2026-103 de finances pour 2026, art. 125 ; CGI art. 286, I, 3° bis ; BOFiP du 25/03/2026 |
+| Justificatif du logiciel de caisse, à partir de 2027 | Certificat ou attestation individuelle de l'éditeur | L'amende de 7 500 euros par logiciel ne vise plus que l'absence du **certificat** : ne pas promettre qu'une attestation de l'éditeur suffira encore, demander le certificat à l'éditeur ; un décret doit préciser les caractéristiques du logiciel | 01/01/2027 | [CGI art. 1770 duodecies, version au 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054567638) et [code des impositions sur les biens et services, art. L216-40](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054525377), lus le 22/12/2026 |
 | Reprise quand l'administration fait jouer l'assistance d'un autre État | Pas de règle | Si elle l'annonce dans le délai normal, reprise jusqu'au 31/12 de la troisième année suivant la fin de ce délai | 27/06/2026 | Loi 2026-534 art. 85 (L. 188 AA, L. 51, 9°) |
 | Numéros des articles de TVA | Code général des impôts | Code des impositions sur les biens et services (ex. : logiciel de caisse, art. L. 216-48) | 01/01/2027 | Ordonnance 2025-1247 du 17/12/2025 ; L. 80 O « à venir » |
 | Intérêt de retard | 0,40 % par mois (jusqu'au 31/12/2017) | **0,20 %** par mois, pérennisé | 01/01/2018, pérennisé par la loi de finances pour 2021 | Art. 1727 ; BOFiP BOI-CF-INF-10-10-20 |
@@ -179,7 +180,7 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (« lu sur Légifrance le 18/11/2026 ») ; ce qui n'est pas relu en ligne le dit (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
 2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question. Un délai est toujours calculé avec la date de réception, jamais avec celle du courrier.
-3. **Prévenir** quand une règle vient de changer : seuils 2026 à 2028 et renvoi de L. 52 au 01/01/2027, lieu de contrôle, loi du 25/06/2026, attestation de caisse rétablie le 21/02/2026, articles de TVA renumérotés au 01/01/2027 (ordonnance du 17/12/2025).
+3. **Prévenir** quand une règle vient de changer : seuils 2026 à 2028 et renvoi de L. 52 au 01/01/2027, lieu de contrôle, loi du 25/06/2026, attestation de caisse rétablie le 21/02/2026 puis certificat seul visé au 01/01/2027, articles de TVA renumérotés au 01/01/2027 (ordonnance du 17/12/2025).
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
 
@@ -198,7 +199,7 @@ Fiche sans calcul dédié : la méthode suffit. Les délais (dates limites), l'i
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par cette fiche. Rien n'est écrit dans la mémoire sans validation humaine.
+Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par cette fiche. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

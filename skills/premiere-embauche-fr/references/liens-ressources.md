@@ -1,7 +1,7 @@
 # Liens officiels
 
-Liens vers les pages officielles citées. Plusieurs ont été vus en résultat de recherche le 30/09/2026 sans être relus
-en ligne (mention « non relu en ligne à ce jour » dans les sources de la fiche) : lire le texte à jour avant d'agir.
+Liens vers les pages officielles citées, toutes ouvertes entre le 03/09/2026 et le 22/12/2026 (date de chacune dans les
+sources de la fiche) : lire le texte à jour avant d'agir.
 
 ## Démarches
 

@@ -19,15 +19,18 @@ texte (« légale »), un calcul (« calculée ») ou un repère de bonne pratiq
 2. **Faire calculer le plan** (`premiere_embauche_plan`). Lire d'abord ce qui est à faire maintenant et les dates
    passées, puis les étapes par ordre de date.
 3. **Avant le contrat.** Identifier la convention collective et la lire (méthode suivante) : elle peut changer
-   l'essai, la santé, le préavis. Écrire l'essai dans le contrat, sinon il n'existe pas. Adhérer au service de
-   prévention et de santé au travail et mettre en place la complémentaire santé, à fournir dès le premier jour.
+   l'essai, la santé, le préavis. Prévoir expressément la période d'essai dans le contrat de travail ou la lettre
+   d'engagement, sinon elle ne s'applique pas (L1221-23). Adhérer au service de prévention et de santé au travail et
+   mettre en place la complémentaire santé, à fournir dès le premier jour.
 4. **Avant le premier jour.** Faire la DPAE dans sa fenêtre (8 jours avant l'embauche au plus tôt, avant la prise de
    poste au plus tard), afficher les informations obligatoires, ouvrir le registre unique du personnel.
 5. **Après l'arrivée.** Remettre les informations écrites au 7e jour et à un mois, faire passer la visite
    d'information et de prévention dans les trois mois, tenir l'entretien de parcours dans la première année, déposer la
-   première DSN le mois suivant la première paie.
-6. **Mettre la mémoire à jour.** Proposer de mémoriser l'effectif et la convention collective après l'embauche,
-   avec validation humaine : ils décident ensuite des seuils et de l'échéance de la DSN.
+   première DSN le mois suivant l'embauche.
+6. **Mettre la mémoire à jour.** Après l'embauche, mettre à jour l'effectif et la convention collective que
+   la personne affirme ; ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne.
+   L'effectif décide des seuils et du jour d'échéance de la DSN (à cinquante salariés et plus, le 5 ou le 15 selon
+   le jour de paie, jamais le mois) ; la convention collective décide des règles du salarié (essai, santé, préavis).
 
 ## Ce qu'elle ne fait pas
 

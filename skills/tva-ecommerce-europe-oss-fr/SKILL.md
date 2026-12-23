@@ -4,13 +4,13 @@ description: "Facturer la TVA de mes ventes en Europe et déclarer au guichet un
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées du 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Facturer la TVA de mes ventes en Europe et déclarer au guichet unique
 
 Une seule tâche : dire à un dirigeant qui vend en ligne à des particuliers d'autres pays de l'Union européenne quelle TVA il doit facturer, à partir de quelle vente, combien il doit
 à chaque pays et quand le déclarer. Le calcul est exact ; savoir si un produit précis a droit à un taux réduit dans un pays reste à lire dans la liste officielle de ce pays.
-Fiche relue le 02/10/2026 ; chaque règle ou taux propre à la fiche est « relevé le 02/10/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir ».
+Fiche relue le 02/10/2026 ; chaque règle propre à la fiche est « relevée le 02/10/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir » ; les taux par pays sont relus le 22/12/2026.
 
 ## Quand l'utiliser
 
@@ -60,11 +60,17 @@ la vente qui le dépasse et toutes les suivantes sont taxées dans le pays du cl
 Le montant se donne pays par pays et taux par taux. Un résultat de recherche donnait le 30 juillet pour le deuxième trimestre : la fiche officielle du guichet unique (impots.gouv.fr, avril 2022, lue le 29/11/2026) donne le 31 juillet ;
 elle donne ces quatre dates et ne prévoit aucun report quand elles tombent un samedi, un dimanche ou un jour férié (le 31 octobre 2026 est un samedi, le 31 janvier 2027 un dimanche) : déposer et payer au plus tard la veille ouvrée ; l'outil rend la date avec le jour de la semaine et cette veille.
 
-**Ce qui est relevé et ce qui ne l'est pas.** La fiche le dit dans [Points sur lesquels les sources ne concordent pas, ou ne sont pas relues](references/divergences-des-sources.md) : la date de la deuxième échéance (30 ou 31 juillet), les taux réduits de la plupart des pays, la franchise en base.
-Un taux ou une date relevés par recherche se relisent sur la page officielle avant de déclarer.
+**Ce qui est relevé et ce qui ne l'est pas.** La fiche le dit dans [Points sur lesquels les sources ne concordent pas, ou ne sont pas relues](references/divergences-des-sources.md) : le délai d'inscription au guichet unique, le plafond de franchise de chaque pays.
 
-**La franchise en base.** Au-delà du seuil, la franchise en base de TVA ne dispense pas, d'après les pratiques décrites par les professionnels, de la TVA du pays du client pour ces ventes à distance ; le reste de l'activité peut rester en franchise.
-Cette règle est reprise de résultats de recherche, pas d'une page officielle ouverte : à confirmer avant d'y fonder une décision.
+**Taux par pays.** La table de l'outil suit le [tableau de la Commission européenne](https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_fr.htm), vérifié le 13/07/2026, et sa base TEDB, lus le 22/12/2026.
+- *Le taux est celui du jour de la vente*, depuis le 01/01/2025. Ont changé : l'Estonie (22 puis 24 % au 01/07/2025), la Roumanie (19 puis 21 %, et 5 et 9 % remplacés par 11 %, au 01/08/2025), la Lituanie (9 puis 12 %) et la Finlande (14 puis 13,5 %) au 01/01/2026,
+  l'Autriche (4,9 % en plus pour certaines denrées au 01/07/2026). Exemple : 1 000 € au taux lituanien passé de 9 à 12 % donnent 90 € de TVA pour une vente de mars 2025, 120 € en mars 2026. Avant 2025, l'outil calcule au premier taux connu et demande de le vérifier.
+- *Certains taux sont réservés à un usage ou à un lieu*, et l'outil le dit. Grèce : 17 % seulement dans certaines îles de la mer Égée (24 % ailleurs), 4 % seulement pour des travaux d'accessibilité aux personnes handicapées ; une vente ordinaire à taux réduit y est à 6 ou 13 %. Estonie : 13 % pour l'hébergement.
+
+**La franchise en base.** Au-delà du seuil, la franchise française ne dispense pas de la TVA du pays du client pour ces ventes à distance ; le reste de l'activité peut rester en franchise.
+Depuis le 1er janvier 2025, une **franchise européenne** peut en dispenser, pays par pays ([BOFiP, BOI-TVA-DECLA-40-15](https://bofip.impots.gouv.fr/bofip/14624-PGP.html/identifiant=BOI-TVA-DECLA-40-15-20260701), version du 01/07/2026, lue le 23/12/2026) : ventes dans ce pays sous le plafond de ce pays,
+ventes dans toute l'Union, France comprise, de 100 000 € au plus cette année et l'année précédente, demande préalable à l'administration française, qui donne un numéro de TVA terminé par EX (35 jours ouvrables au plus), puis déclaration des ventes chaque trimestre.
+Exemple : 3 000 € vendus à un particulier allemand, seuil déjà dépassé l'an dernier : 570 € de TVA allemande, ou rien si la franchise européenne est obtenue pour l'Allemagne. **La question se pose avant d'annoncer un montant dû** ; l'outil la pose et ne garantit pas le montant sans la réponse.
 
 ## Pièges fréquents
 
@@ -74,7 +80,7 @@ Cette règle est reprise de résultats de recherche, pas d'une page officielle o
 - **Attendre la fin du trimestre pour s'inscrire.** Après le dépassement, sans inscription au guichet unique, il faut s'immatriculer à la TVA dans chaque pays de vente ; le délai exact pour s'inscrire n'est pas relevé : s'inscrire avant le dépassement.
 - **Appliquer le taux normal à tout.** Certains produits ont un taux réduit dans le pays du client ; l'outil ne choisit jamais ce taux à votre place.
 - **Oublier la déclaration d'un trimestre sans vente.** Une fois inscrit, elle reste à déposer.
-- **Croire la franchise en base protectrice à l'étranger.** Au-delà du seuil, elle ne couvre pas, à confirmer, la TVA du pays du client.
+- **Croire la franchise en base protectrice à l'étranger.** Au-delà du seuil, la franchise française ne couvre pas la TVA du pays du client ; seule une franchise européenne demandée et obtenue pour ce pays en dispense.
 - **Mélanger devises et euros.** La déclaration et le paiement se font en euros ; la conversion des ventes en devises n'est pas calculée ici.
 - **Oublier un stock dans un autre pays.** Les ventes locales faites depuis un entrepôt étranger sont hors du champ de la fiche.
 
@@ -116,7 +122,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 | `vies_tva` (nom servi : `originskill_vies_tva`) | Contrôler en direct qu'un numéro de TVA d'entreprise est actif, quand un client se dit professionnel | Un client déclare une entreprise : il sort du seuil si son numéro est valide. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, demander au client de vérifier le numéro sur le site de VIES (ec.europa.eu/taxation_customs/vies) et de conserver la preuve (date, heure, résultat), sans le déclarer valide de mémoire.** |
 
 Entrées de `tva_oss_calculer` : `ventes` (500 au plus ; chacune : `date`, `pays`, `montant_ht`, `nature`, `client`, `taux` ou `taux_pct`, `libelle`), `ventes_annee_precedente_ht`, `annee`,
-`inscrit_oss_depuis`, `etablissements_dans_plusieurs_etats`, `stock_dans_un_autre_etat`, `date_reference`. Les montants s'écrivent comme la personne les donne (« 12 000 € », « 7 500,50 »), les pays par code (DE) ou par nom (Allemagne).
+`inscrit_oss_depuis`, `etablissements_dans_plusieurs_etats`, `stock_dans_un_autre_etat`, `regime_tva`, `franchise_europeenne` (pays et date d'effet ; liste vide si elle n'est demandée nulle part), `date_reference`. Les montants s'écrivent comme la personne les donne (« 12 000 € », « 7 500,50 »), les pays par code (DE) ou par nom (Allemagne).
 Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 
 Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases ; `seuil` le cumul, le reste avant le seuil, la date et la vente du franchissement ; `ventes` le pays qui taxe chaque vente, son taux et sa TVA ; `par_pays` la TVA par pays et par taux ;
@@ -127,9 +133,9 @@ L'outil calcule ; il ne dépose aucune déclaration, ne s'inscrit à aucun porta
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les ventes. Seul le régime de TVA (fait `regime_tva`) est lu quand il est donné, pour la remarque sur la franchise en base ; les autres faits d'un dossier collé tel quel sont ignorés sans bruit.
+Le calcul peut se faire sans mémoire : on lui donne les ventes. Seul le régime de TVA (fait `regime_tva`) est lu quand il est donné, pour savoir s'il faut demander la franchise européenne ; les autres faits d'un dossier collé tel quel sont ignorés sans bruit.
 Les ventes et les montants ne sont pas des faits de la liste fermée de la mémoire : ils se redonnent, ou se déposent comme texte (mémoire brute, type `autre`) pour être retrouvés d'un trimestre à l'autre.
-Rien n'est écrit dans la mémoire sans validation humaine.
+Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

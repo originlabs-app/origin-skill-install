@@ -10,7 +10,7 @@ Méthode proposée par la fiche, inspirée de la démarche des pages officielles
 
 ## Étape 2 : vérifier qu'elle s'impose
 
-- Étendue ? (mention « étendue par arrêté du … » sur Légifrance). Sinon : adhésion à une organisation signataire ?
+- Étendue ? (mention « étendue par arrêté du … » sur Légifrance). Sinon : signature directe, ou adhésion à une organisation signataire ?
 - Pour chaque avenant utile (salaires surtout) : signé le, étendu le, applicable à partir du.
 
 ## Étape 3 : trouver l'article et sa version

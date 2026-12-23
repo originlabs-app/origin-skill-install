@@ -7,7 +7,7 @@ Sujet non réglementé : plusieurs voix, divergences montrées, aucune tranchée
 | Auteur | Texte | Date | Ce qui a été lu |
 | --- | --- | --- | --- |
 | Aaron Ross (avec Marylou Tyler) | « Predictable Revenue » (livre) | non relevée | Livre non lu ; notes de lecture d'un tiers (grahammann.net). Le site predictablerevenue.com ouvert ne dit rien de la méthode |
-| Mark Roberge | « The Sales Acceleration Formula » (livre) | non relevée | Livre non lu ; deux résumés (IMPACT, Freshworks) |
+| Mark Roberge | « The Sales Acceleration Formula » (livre) | non relevée | Livre non lu ; page de l'éditeur Wiley et résumé Freshworks |
 | Jacco van der Kooij | « Bowtie Standard » (Winning by Design) | 22/01/2026 | Page de présentation ; PDF de 46 pages non lu ; page d'un atelier (2023) |
 | Jason Jordan et Michelle Vazzana | « Cracking the Sales Management Code » (livre) | non relevée | Livre non lu ; page de l'université Baylor (2013), résumés Shortform et getAbstract |
 | Jason Jordan | article de blog sur la couverture du pipeline (Salesforce) | non relevée | Page ouverte |
@@ -21,7 +21,7 @@ Sujet non réglementé : plusieurs voix, divergences montrées, aucune tranchée
 
 | Sujet | Voix 1 | Voix 2 | Ce que fait la fiche |
 | --- | --- | --- | --- |
-| Ce qu'il faut piloter | Ross (d'après les notes) : le volume de pistes en amont rend le revenu prévisible ; Roberge (d'après les résumés) : un tableau de bord par vendeur et par étape | Jordan et Vazzana : les résultats ne se gèrent pas directement, on gère les activités reliées aux objectifs ; van der Kooij : tout le parcours du client, après la vente aussi | Mesure des étapes et de la couverture, sans trancher entre volume et activité |
+| Ce qu'il faut piloter | Ross (d'après les notes) : le volume de pistes en amont rend le revenu prévisible ; Roberge (d'après le résumé Freshworks) : un tableau de bord par vendeur et par étape | Jordan et Vazzana : les résultats ne se gèrent pas directement, on gère les activités reliées aux objectifs ; van der Kooij : tout le parcours du client, après la vente aussi | Mesure des étapes et de la couverture, sans trancher entre volume et activité |
 | La règle du « 3 fois » | Jordan : valable seulement à 33 % de signature et un cycle d'un an ; le coefficient dépend du taux et du cycle | Yancey : 1 / taux de signature (19 % donne environ 5,3) ; Kellogg : tient son plan avec 2,5 et trouve 3,0 élevé pour lui | Dit le taux caché derrière la règle et montre les trois calculs côte à côte |
 | Inverser le taux de signature | Yancey et la page d'eChai Ventures : couverture requise = 1 / taux | Kellogg : l'inversion est fausse, le taux ignore les affaires qui glissent et se mesure à la mort des affaires, pas au début de période | Propose la couverture nécessaire pour le pipeline considéré, plus facile à vérifier |
 | Les catégories de prévision | Outreach : le « commit » est un engagement public du vendeur, un signal de responsabilité et non une probabilité | SalesforceBen : le « commit » concerne les affaires « très probables » | Définit les trois paniers par critères client et mesure un taux par panier |

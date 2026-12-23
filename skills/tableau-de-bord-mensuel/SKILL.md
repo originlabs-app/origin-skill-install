@@ -202,7 +202,7 @@ Cités seulement si l'écart change la décision.
 2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait ; jamais de repère de marché sans périmètre.
 3. **Prévenir** quand une règle vient de changer.
 
-Aucun calcul n'est servi par un outil : les calculs se refont à la main sous ses yeux. Si la mémoire d'entreprise est disponible, y lire la nature d'activité et les chiffres validés ; après le rituel, proposer, avec accord explicite, d'enregistrer les chiffres et décisions. Aucun fichier produit, rien d'envoyé.
+Aucun calcul n'est servi par un outil : les calculs se refont à la main sous ses yeux. Si la mémoire d'entreprise est disponible, y lire la nature d'activité et les chiffres validés ; après le rituel, noter, sauf réglage contraire, les chiffres et décisions donnés par la personne, avec leur origine. Ne jamais y noter de donnée de santé ni de secret. Aucun fichier produit, rien d'envoyé.
 
 **Restitution au dirigeant.**
 

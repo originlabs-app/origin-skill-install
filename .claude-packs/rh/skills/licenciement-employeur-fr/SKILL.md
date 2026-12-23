@@ -4,7 +4,7 @@ description: "Licencier un salarié en CDI (côté employeur). Méthode professi
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/07/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/07/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Licencier un salarié en CDI (côté employeur)
 
@@ -157,7 +157,8 @@ sans elle, il la demande dès que l'ancienneté de fin de préavis est proche du
   préavis (L1226-14) ; inaptitude non professionnelle : préavis ni exécuté ni
   payé, mais compté dans l'ancienneté (L1226-4).
 
-**Cotisations sur l'indemnité** : exonération dans la limite de **2 PASS**, indemnité supérieure à
+**Cotisations sur l'indemnité** : exonération de la seule part non imposable à l'impôt sur le revenu
+(Code général des impôts, art. 80 duodecies), dans la limite de **2 PASS**, indemnité supérieure à
 **10 PASS** entièrement soumise (Code de la sécurité sociale, L242-1). PASS 2026 : **48 060 €** (arrêté du
 22/12/2025), soit 96 120 € et 480 600 € ; valable jusqu'au 31/12/2026 ; ensuite, la
 nouvelle valeur est dans le service ou sur la source officielle. La part exonérée exacte se fait valider
@@ -165,17 +166,22 @@ par la paie.
 
 **Après la rupture** : solde de tout compte, dont le reçu peut être dénoncé dans les **6 mois** de sa
 signature (L1234-20) ; certificat de travail (dates d'entrée et de sortie, emplois occupés, D1234-6) ;
-attestation France Travail (R1234-9). Le salarié peut contester la rupture pendant **12 mois** à compter
+**document d'assurance chômage** (R1234-9). Depuis le 23/12/2026, c'est le nom officiel de l'attestation France Travail. À partir du **01/07/2027**, France Travail le mettra lui-même en ligne
+pour le salarié, d'après les informations transmises par l'employeur, qui en reste responsable et devra dire au salarié comment
+l'obtenir ; il le remettra encore lui-même si ces informations sont incomplètes ou inexactes, ou s'il n'est pas tenu à la
+déclaration de fin de contrat ([décret n° 2026-1214 du 21/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108), art. 1 et 2).
+Le salarié peut contester la rupture pendant **12 mois** à compter
 de la notification (L1471-1). **À répondre à toute question « combien dois-je verser »** : indemnité de
 licenciement (si le seuil est franchi), préavis payé ou indemnité compensatrice (jamais en faute grave),
 **indemnité compensatrice de congés payés pour les congés non pris, due quelle que soit la cause de la
 rupture, faute grave comprise** (L3141-28), prorata des primes et du 13e mois selon le contrat, puis les
-documents remis (certificat de travail, attestation France Travail, reçu pour solde de tout compte). Si le licenciement est jugé sans cause réelle et sérieuse, le juge fixe une
+documents remis (certificat de travail, document d'assurance chômage, reçu pour solde de tout compte). Si le licenciement est jugé sans cause réelle et sérieuse, le juge fixe une
 indemnité entre un minimum et un maximum en mois de salaire brut selon les années complètes d'ancienneté
 (L1235-3, barème dans la méthode de chiffrage), sauf nullité. Licenciement économique : plan de sauvegarde
 de l'emploi dès **50 salariés** et **10 licenciements** sur **30 jours** (L1233-61) ; contrat de
-sécurisation professionnelle : l'employeur verse le préavis, **3 mois** de salaire au plus, à France
-Travail (L1233-69).
+sécurisation professionnelle : à partir d'un an d'ancienneté, l'employeur verse le préavis, **3 mois**
+de salaire au plus, cotisations en plus, à France Travail (L1233-69) ; à moins d'un an, l'indemnité de
+préavis est due au salarié (Service-Public F24660).
 
 **Salarié qui ne vient plus (abandon de poste).** Deux voies distinctes : le licenciement (procédure
 ci-dessus) ou la **présomption de démission** (L1237-1-1, R1237-13 ; Service-Public
@@ -192,7 +198,7 @@ salarié est **présumé démissionnaire** à son expiration ; (4) il peut conte
 prud'hommes**, saisi directement au bureau de jugement, qui statue au fond **dans un mois** de la saisine.
 Pendant l'absence injustifiée le contrat est suspendu et le salarié **n'est pas payé** ; le salarié réputé
 démissionnaire n'est en principe **pas indemnisé par France Travail**. Le contrat étant rompu, l'employeur
-remet les **documents de fin de contrat**, attestation France Travail comprise (R1234-9).
+remet les **documents de fin de contrat**, document d'assurance chômage compris (R1234-9).
 Ni période d'essai ni CDD. L'employeur peut aussi ne pas mettre en demeure : le contrat reste alors en
 cours et suspendu, et c'est dans ce cas seulement qu'aucun document de fin de contrat n'est remis
 (Service-Public F31209). Un salarié qui reprend sans justifier peut être sanctionné pour absence
@@ -242,7 +248,7 @@ Un licenciement économique « de façade », un poste aussitôt recréé ou un 
 - *Salaire de référence.* Entrée le 01/09/2022, fin le 01/09/2026 (4 ans), 10 mois à 2 000 € puis 2 mois à
   2 200 € : moyenne des 12 mois 2 033,33 €, tiers des 3 derniers (2 000 + 2 200 + 2 200) / 3 = 2 133,33 €,
   retenu ; 2 133,33 × 4 × 1/4 = **2 133,33 €**.
-- *Sanction disciplinaire.* Entretien le 30/01/2026 : sanction au plus tard le 28/02/2026 (pas de 30 février).
+- *Sanction disciplinaire.* Entretien le 30/01/2026 : un mois mène au samedi 28/02/2026 (pas de 30 février), reporté au lundi 02/03/2026 (R1332-3) ; envoyer au plus tard le vendredi 27/02.
 
 ## Pièges fréquents
 

@@ -36,8 +36,7 @@ en fin de réponse.
 
 ## 4. Déclarer
 
-- Livraison de biens : état récapitulatif de TVA. Service : DES. Échéances à confirmer sur le
-  texte officiel.
-- CA3 du mois : la livraison exonérée reste hors des lignes de taux ; la case exacte est à lire
-  sur la notice.
+- Livraison de biens : état récapitulatif de TVA. Service dont la TVA est due par le client dans son pays : DES. Dans les dix jours
+  ouvrables qui suivent le mois.
+- CA3 du mois : la livraison exonérée va en ligne F2, hors des lignes de taux ; un service non imposable en France, en ligne E2 ; un service taxable en France (immeuble situé en France, par exemple), dans la ligne de son taux.
 - Classer le dossier : facture, preuve VIES, preuves du transport, déclaration transmise.

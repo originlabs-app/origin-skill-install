@@ -16,8 +16,7 @@ effectif retenu : 1.
 - Registre unique du personnel : inscription à l'arrivée, le 02/11/2026.
 - Informations écrites : les premières au plus tard le 08/11/2026 (un dimanche : aucun report n'est relevé, viser
   le vendredi 06/11/2026), les autres au plus tard le 02/12/2026.
-- Première DSN : le 15/12/2026 (un mardi), si la première paie est versée en novembre ; le 15/01/2027 si elle n'est
-  versée qu'en décembre.
+- Première DSN, celle de novembre : le 15/12/2026 (un mardi), que la paie soit versée en novembre ou en décembre.
 - Visite d'information et de prévention : au plus tard le 02/02/2027.
 - Fin d'essai : le 01/03/2027 à minuit (4 mois de quantième à quantième) ; avec un renouvellement prévu par un accord
   de branche, au plus tard le 01/07/2027.
@@ -34,8 +33,8 @@ Faits : premier jour de travail le 01/10/2026, ouvrier, CDI, durée d'essai non 
   31/01/2027.
 - Informations écrites : le 07/10/2026 et le 01/11/2026 (un dimanche, jour de la Toussaint : viser le vendredi
   30/10/2026).
-- Première DSN : le 15/11/2026 tombe un dimanche, échéance lue au lundi 16/11/2026 (report rapporté par des sources
-  secondaires) ; le 15/12/2026 si la première paie est versée en novembre.
+- Première DSN : le 15/11/2026 tombe un dimanche, échéance le lundi 16/11/2026 (report au jour ouvrable
+  suivant, Urssaf), que la paie soit versée en octobre ou en novembre.
 - Visite d'information et de prévention : au plus tard le 01/01/2027, un jour férié : viser un jour ouvré qui
   précède.
 - Entretien de parcours professionnel : au plus tard le 30/09/2027.
@@ -59,8 +58,8 @@ Faits : CDD, 60 jours, essai de 10 jours prévu au contrat.
 Faits : effectif de 52 salariés, paie versée dans le mois.
 
 - À 50 salariés et plus sans décalage de paie, la DSN est due le 5 du mois suivant : le 05/12/2026 est un samedi,
-  échéance lue au lundi 07/12/2026 ; le 05/01/2027 si la première paie est versée le mois suivant.
-- Avec décalage de paie : le 15/12/2026. Sans l'indiquer, la date n'est pas donnée et la question est posée.
+  échéance lue au lundi 07/12/2026.
+- Avec décalage de paie (paie de novembre versée en décembre) : le 15/12/2026. Sans l'indiquer, la date n'est pas donnée et la question est posée.
 - Le franchissement à la hausse du seuil de 50 salariés peut être neutralisé pendant cinq années civiles
   consécutives (article L130-1 du Code de la sécurité sociale) ; son effet sur la date de paiement n'est pas
   tranché. Sans objet pour une première embauche.

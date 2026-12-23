@@ -38,6 +38,6 @@ Hypothèse : cas simple (un seul salarié, ni mineur, ni personne vulnérable, n
 | --- | --- | --- | --- |
 | Procédure avant le 01/06/2026 : 25 %, réduction de 10 points | 10 000,00 | 15 % = 6 000,00 | 52 000,00 ; rapide 48 000,00 |
 | Procédure à partir du 01/06/2026 : 35 %, réduction de 10 points | 14 000,00 | 25 % = 10 000,00 | 56 000,00 ; rapide 52 000,00 |
-| Procédure engagée à partir de la date du décret, au plus tard le 01/01/2027 (loi du 25/06/2026) : 35 %, réduction de 20 points | 14 000,00 | 15 % = 6 000,00 | 56 000,00 ; rapide 48 000,00 |
+| Procédure engagée à partir du 01/01/2027 (loi du 25/06/2026) : 35 %, réduction de 20 points | 14 000,00 | 15 % = 6 000,00 | 56 000,00 ; rapide 48 000,00 |
 
-Total = 40 000,00 + majoration + 2 000,00. La date d'engagement de la procédure fait varier le coût de 4 000,00 (52 000,00 contre 56 000,00 sans paiement rapide). Au 18/11/2026, le décret du troisième régime n'est pas publié : une procédure engagée depuis le 01/06/2026 relève de la deuxième ligne. En récidive, la réduction ne joue pas (L243-7-7, II). Le droit à l'erreur ne joue pas en travail dissimulé.
+Total = 40 000,00 + majoration + 2 000,00. La date d'engagement de la procédure fait varier le coût de 4 000,00 (52 000,00 contre 56 000,00 sans paiement rapide). Une procédure engagée du 01/06/2026 au 31/12/2026 relève de la deuxième ligne. En récidive, la réduction ne joue pas (L243-7-7, II). Le droit à l'erreur ne joue pas en travail dissimulé.

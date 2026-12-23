@@ -1,24 +1,27 @@
 # Exemples calculés
 
 Chiffres hors taxes. Plafonds de 2026 : base 85 000 € (ventes) et 37 500 € (services), majorés 93 500 € et 41 250 €,
-relevés le 30/09/2026 (extraits de pages officielles, non relu en ligne à ce jour). Dates calculées avec le calendrier
+relus en ligne le 19/11/2026. Dates calculées avec le calendrier
 des jours fériés ; les montants viennent de l'outil et sont rejoués à chaque vérification de la fiche.
 
 ## 1. Entre le plafond de base et le plafond majoré
 
-30 000 € de services en 2025, 39 000 € en 2026. 39 000 € dépasse 37 500 € sans atteindre 41 250 € : la franchise
+30 000 € de services encaissés en 2025, 39 000 € en 2026. 39 000 € dépasse 37 500 € sans atteindre 41 250 € : la franchise
 continue jusqu'au 31/12/2026, la TVA se facture à partir du 01/01/2027. Comme le régime simplifié n'existe plus à cette
 date, l'entreprise est au réel normal : CA3. La périodicité n'est pas décidée avant la fin de l'année (le chiffre d'affaires de
 2026 n'est pas final) : mensuelle, première période janvier 2027, dépôt entre le 15 et le 24 février 2027 ; ou
 trimestrielle (sauf option contraire sous 1 000 000 €), premier trimestre 2027, dépôt entre le 15 et le 24 avril 2027 (le jour
-exact est dans l'espace professionnel). Il reste 2 250 € HT à facturer avant le plafond majoré (41 250 € - 39 000 €).
+exact est dans l'espace professionnel). Il reste 2 250 € HT à encaisser avant le plafond majoré (41 250 € - 39 000 €).
+
+La même année avec 43 400 € facturés et 41 050 € encaissés : ce sont les 41 050 € qui comptent (BOFiP BOI-TVA-DECLA-40-10-10, § 180, lu le
+22/12/2026). La franchise tient en 2026, il reste 200 € à encaisser avant le plafond majoré, et la TVA commence le 01/01/2027.
 
 ## 2. Le plafond majoré franchi en cours d'année
 
-30 000 € de services en 2025. En 2026, trois opérations : 20 000 € le 10/02, 18 000 € le 12/05, 4 000 € le 03/07.
+30 000 € de services encaissés en 2025. En 2026, trois encaissements : 20 000 € le 10/02, 18 000 € le 12/05, 4 000 € le 03/07.
 Le cumul passe à 38 000 € le 12/05 (plafond de base franchi : la franchise aurait cessé au 01/01/2027) puis à 42 000 € le
-03/07, au-dessus de 41 250 € : la franchise cesse le vendredi 3 juillet 2026, et la TVA est due pour cette opération
-et les suivantes. Régime : simplifié en 2026 (30 000 € est sous 286 000 €) ; première déclaration : CA12 du 03/07/2026
+03/07, au-dessus de 41 250 € : la franchise cesse le vendredi 3 juillet 2026, et la TVA est due pour les prestations
+exécutées à partir de ce jour (une prestation terminée avant n'est pas taxée, même payée ce jour-là ou après). Régime : simplifié en 2026 (30 000 € est sous 286 000 €) ; première déclaration : CA12 du 03/07/2026
 au 31/12/2026, à déposer le mardi 4 mai 2027 (1er mai 2027 samedi : lundi 3 mai premier jour ouvré, mardi 4 mai
 deuxième). Ensuite CA3 dès janvier 2027.
 

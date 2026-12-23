@@ -1,6 +1,6 @@
 # Acte, formalités et opposabilité
 
-Sources : F36015 (SARL, EURL), F36022 (SAS, SASU), BOFiP BOI-ENR-DMTOM-40-10-20 ; pages secondaires CG Legal, CCI Paris Île-de-France, LegalPlace. Articles cités, texte non relu sur Légifrance.
+Sources : F36015 (SARL, EURL), F36022 (SAS, SASU), BOFiP BOI-ENR-DMTOM-40-10-20 ; pages secondaires CG Legal, CCI Paris Île-de-France, LegalPlace. Articles cités lus sur Légifrance le 22/12/2026.
 
 ## Contenu d'un acte de cession (SARL)
 
@@ -16,7 +16,7 @@ En SAS, l'acte écrit n'est pas obligatoire mais recommandé ; sans acte, la ces
 | Acte signé | Acte de cession | Entre les parties | Date de l'acte = point de départ |
 | Enregistrement | Acte en deux exemplaires, paiement des droits | Service de l'enregistrement du domicile d'une des parties (téléservice possible) | Un mois (CGI 635) |
 | Opposabilité à la société | Signification (Code civil 1690) ou dépôt d'un original au siège contre récépissé | La société | Dès que possible |
-| Statuts mis à jour | Décision des associés (deux tiers des parts présentes ou représentées pour une SARL postérieure au 04/08/2005, associé unique en EURL), statuts certifiés | La société | Avant le dépôt |
+| Statuts mis à jour | Décision des associés (deux tiers des parts présentes ou représentées pour une SARL créée après la loi du 2 août 2005, trois quarts de toutes les parts pour une SARL plus ancienne, associé unique en EURL), statuts certifiés | La société | Avant le dépôt |
 | Dépôt | Déclaration, procès-verbal, statuts à jour | Guichet des formalités des entreprises | Un mois (R123-66) |
 | Bénéficiaires effectifs | Déclaration modificative | Même guichet | Si le seuil de 25 % ou le contrôle change |
 
@@ -38,4 +38,4 @@ Annonce légale seulement si une modification statutaire soumise à publicité a
 
 ## Sanctions de retard
 
-Enregistrement hors du mois : pénalités possibles (CGI 1727 et suivants), non relevées. Information des salariés manquée : dommages et intérêts plafonnés à 0,5 % du prix depuis le 27/07/2026 (F36015, F36022).
+Enregistrement hors du mois : pénalités possibles (CGI 1727 et suivants), non relevées. Information des salariés manquée : amende civile de 0,5 % du prix au plus depuis le 27/07/2026, à la demande du ministère public, si une action en responsabilité est engagée (Code de commerce L23-10-1).

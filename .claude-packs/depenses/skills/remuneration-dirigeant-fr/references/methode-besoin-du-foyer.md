@@ -13,7 +13,7 @@ besoin pour vivre ? », surtout quand la société n'a pas encore de bénéfice 
 3. **Fixer un plancher de salaire.** C'est le niveau qui couvre le besoin net du foyer, ou qui valide des droits
    (retraite, protection). Le calcul donne le seuil qui valide les quatre trimestres de retraite
    (7 212 € bruts par an en 2026, soit 150 fois le SMIC horaire du 1er janvier, 12,02 € ; à viser au moins, arrondi
-   au-dessus ; à confirmer auprès de la caisse de retraite) ; le seuil se compare au besoin du foyer : le plancher est le plus haut des deux.
+   au-dessus, et à répartir sur plusieurs mois : un seul mois payé valide deux trimestres au plus pour un président ; à confirmer auprès de la caisse de retraite) ; le seuil se compare au besoin du foyer : le plancher est le plus haut des deux.
 4. **Faire tourner la comparaison à trois niveaux de salaire.** Avec l'enveloppe, appeler le calcul en faisant varier la
    part de salaire (par exemple le plancher, un niveau intermédiaire, tout en salaire) et lire le net après impôt et le coût
    pour la société de chaque niveau.

@@ -4,7 +4,7 @@ description: "Acheter, financer ou louer un équipement. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 07/10/2026 et le 11/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 07/10/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Acheter, financer ou louer un équipement
 
@@ -56,8 +56,8 @@ Un achat se déduit par l'amortissement réellement effectué dans la limite des
 - *Une location.* 48 loyers de 600 euros : 28 800 euros avant impôt, 21 600 euros après impôt à 25 %, soit 450 euros par mois d'usage (600 euros avant impôt). Un achat gardé 60 mois et revendu coûte, dans le premier exemple, 366,67 euros par mois d'usage avant impôt : une location de 48 mois et un achat de 60 mois ne se comparent qu'au mois d'usage.
 
 **Les experts ne disent pas la même chose.** La Banque de France (fiche 415, mai 2021) présente le crédit-bail comme un financement total qui préserve la trésorerie et l'endettement, et comme un moyen d'optimiser la fiscalité : les loyers sont déduits sur une durée souvent plus courte que l'amortissement du bien,
-et l'on peut majorer les premiers loyers pour déduire davantage au début. Bpifrance Création, d'après les résumés de recherche du 07/10/2026 (pages non ouvertes), met l'accent sur la propriété : si posséder le véhicule compte, l'achat doit être préféré ; sinon le crédit-bail ou la location longue durée,
-qui demandent surtout un premier loyer et non un apport d'environ 20 %. Les pages de banques relevées par recherche (non ouvertes) présentent la location longue durée avec ses services (entretien, assistance) compris. Le calcul ne tranche pas entre ces points de vue : il chiffre le coût, et la décision garde sa part de souplesse, de risque de revente et de goût pour la propriété.
+et l'on peut majorer les premiers loyers pour déduire davantage au début. Bpifrance Création ([page lue le 22/12/2026](https://bpifrance-creation.fr/faq/est-ce-important-detre-proprietaire-son-vehicule)) met l'accent sur la propriété : si posséder le véhicule compte, l'achat est à privilégier ; sinon le crédit-bail ou la location longue durée,
+dont les loyers passent en charges sans amortissement à suivre ni plus-value à calculer à la restitution. Des deux, seul le crédit-bail propose une option d'achat à la fin du contrat. Le calcul ne tranche pas entre ces points de vue : il chiffre le coût, et la décision garde sa part de souplesse, de risque de revente et de goût pour la propriété.
 Un avantage fiscal du crédit-bail est surtout un décalage dans le temps : sans taux d'actualisation, l'outil le compte comme neutre ; donner un taux le fait apparaître.
 
 ## Règles à lire avant de calculer
@@ -163,7 +163,7 @@ L'outil calcule ; il ne décide pas, ne rédige aucun contrat et ne lit aucun si
 ## Lien avec la mémoire d'entreprise (abonnés)
 
 Le calcul se fait sans mémoire : on lui donne les faits. La fiche ne consomme aucun fait de la liste fermée de la mémoire d'entreprise ; les chiffres donnés dans la conversation sont les seuls utilisés.
-Rien n'est écrit dans la mémoire sans validation humaine.
+Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

@@ -9,7 +9,7 @@ du relevé du 30/09/2026 ; ce sont des exemples, pas des règles.
   société peut le financer.
 - À peser : le niveau de rémunération qui couvre le besoin du foyer ; ce que le dirigeant accepte de ne pas valider en retraite
   ou en protection la première année (un trimestre se valide à 1 803 € bruts en 2026, soit 7 212 € pour l'année : une petite
-rémunération annuelle suffit à valider les quatre trimestres, c'est un seuil bas à atteindre, pas un salaire complet ;
+rémunération annuelle suffit à valider les quatre trimestres si elle est versée sur plusieurs mois (un seul mois payé en valide deux au plus pour un président), c'est un seuil bas à atteindre, pas un salaire complet ;
 SMIC du 1er janvier 2026, article R351-9 lu le 19/11/2026) ; les aides de début d'activité
   (modalités 2026 non relevées ici).
 - À ne pas faire : se verser des dividendes au prétexte que le compte bancaire est approvisionné. Il faut un bénéfice distribuable et

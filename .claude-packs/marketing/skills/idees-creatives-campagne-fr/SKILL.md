@@ -4,7 +4,7 @@ description: "Avoir des idées créatives pour une campagne. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 03/10/2026 et le 11/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 03/10/2026 et le 22/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avoir des idées créatives pour une campagne
 
@@ -102,8 +102,8 @@ Fiche sans calcul dédié : la méthode suffit, et les formules ci-dessus se fon
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Si votre compte donne accès à la mémoire, lire d’abord la mémoire avec l'outil `originskill_memoire_lire`, couche « tout » : le résumé de l'offre, la clientèle visée, le ton, les actifs de la marque, les campagnes passées et leurs résultats. Ne rien redemander de ce qui s'y trouve ; dire « d'après votre mémoire : ... » quand elle sert.
-**Mémoire vide, non lue ou indisponible : ne pas l'annoncer**, sauf si la personne demande ce que l'assistant retient. Après la séance, proposer d'enregistrer en une phrase, seulement s'il y a quelque chose à garder et à la validation explicite de la personne : le brief retenu (`originskill_memoire_wiki`), les idées retenues et écartées avec la raison (`originskill_memoire_brut`, type `autre`), les faits de la liste fermée (`originskill_memoire`, statut « proposé »), puis le résultat de la campagne quand il est connu, avec ses chiffres et sa date.
+Si votre compte donne accès à la mémoire, la lire d’abord avec l'outil `originskill_memoire_lire`, couche « tout » : le résumé de l'offre, la clientèle visée, le ton, les actifs de la marque, les campagnes passées et leurs résultats. Ne rien redemander de ce qui s'y trouve ; dire « d'après votre mémoire : ... » quand elle sert.
+**Mémoire vide, non lue ou indisponible : ne pas l'annoncer**, sauf si la personne demande ce que l'assistant retient. Après la séance, noter, sauf réglage contraire et seulement s'il y a quelque chose à garder, ce que la personne a donné ou retenu, avec son origine (ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) : le brief retenu (`originskill_memoire_wiki`), les idées que la personne retient ou écarte, avec la raison qu'elle donne et jamais les propres idées de l'assistant (`originskill_memoire_brut`, type `autre`), les faits de la liste fermée (`originskill_memoire`), puis le résultat de la campagne quand il est connu, avec ses chiffres et sa date. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Contrat de réponse (3 règles fixes)
 
@@ -149,7 +149,7 @@ Les travaux sur l'efficacité des campagnes (Binet et Field), les tests de créa
 - [Critères pour trier les idées](references/criteres-pour-trier.md)
 - [Désaccords des auteurs et des sources](references/divergences-des-sources.md)
 - [Glossaire](references/glossaire.md)
-- [Mémoire d'entreprise et campagnes : ce que l'assistant lit et propose d'enregistrer](references/memoire-et-campagnes.md)
+- [Mémoire d'entreprise et campagnes : ce que l'assistant lit et note](references/memoire-et-campagnes.md)
 - [Méthode : brief puis moisson](references/methode-brief-puis-moisson.md)
 - [Méthode : changer d'angle](references/methode-changer-d-angle.md)
 - [Questions à poser](references/questions-a-poser.md)

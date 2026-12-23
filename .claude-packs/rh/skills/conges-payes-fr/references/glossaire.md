@@ -7,7 +7,7 @@
 - **Mois de travail effectif** : quatre semaines ou 24 jours de travail ; un mois incomplet compte au prorata.
 - **Période assimilée** : une absence traitée comme du travail effectif pour l'acquisition (congé payé, maternité, accident du travail, et, à 2 jours par mois, maladie non professionnelle).
 - **Méthode du dixième** : indemnité égale au dixième de la rémunération brute de la période de référence, rapportée aux jours acquis.
-- **Maintien de salaire** : indemnité égale à la rémunération que le salarié aurait perçue s'il avait travaillé ; ici, le salaire mensuel divisé par 26 (jours ouvrables) ou 21,67 (jours ouvrés), convention de paie courante.
+- **Maintien de salaire** : indemnité égale à la rémunération que le salarié aurait perçue s'il avait travaillé ; ici, le salaire mensuel divisé par 26 (jours ouvrables) ou 21,67 (jours ouvrés), nombres moyens de jours ; l'horaire réel du mois est la méthode reconnue par les juges (Service-Public F33359).
 - **Indemnité compensatrice de congés payés** : somme versée à la rupture du contrat pour les jours non pris.
 - **Report de quinze mois** : délai supplémentaire pour prendre ses congés après un arrêt maladie ou un accident, à compter de la réception de l'information de l'employeur.
 - **Période en cours d'acquisition** : la période de référence qui n'est pas terminée ; ses jours s'ajoutent à ceux de la dernière période terminée.

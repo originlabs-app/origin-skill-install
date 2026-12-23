@@ -4,7 +4,7 @@ description: "Combien me verser en salaire et en dividendes. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 13/07/2026 et le 04/12/2026, sauf 27 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Combien me verser en salaire et en dividendes
 
@@ -61,10 +61,9 @@ hypothèses dites, et poser en fin de réponse la question de ce qui manque.
   compris) : sans elle, la comparaison flat tax ou barème reste conditionnelle.
 - **Les autres associés** : leur nature (personnes physiques, sociétés, fonds) décide du taux réduit d'impôt sur les
   sociétés ; leur part décide de ce qui revient au dirigeant.
-- **Le taux de cotisations du gérant majoritaire** : le taux officiel est non relevé ici ; à lire sur le simulateur de
-  l'Urssaf ou chez l'expert-comptable, en demandant sur quelle base il est exprimé. À défaut, l'outil applique une règle
-  indicative sourcée (environ 45 % de la rémunération nette, sources secondaires non officielles, non relues) et le dit :
-  ce n'est jamais un taux garanti.
+- **Le taux de cotisations du gérant majoritaire** : aucun taux global officiel ici (quatre postes seulement, dans les repères datés) ; à lire sur le simulateur de
+  l'Urssaf ou chez l'expert-comptable, en demandant sur quelle base il est exprimé. À défaut, l'outil ne chiffre ni le net ni le coût du salaire : il pose la question et cite l'ordre de
+  grandeur d'environ 45 % de la rémunération nette (sources secondaires non officielles) sans l'appliquer.
 - **Ce que la personne veut précisément** : un salaire (en brut, ou en coût total pour la société), des dividendes (bruts ou
   nets avant impôt sur le revenu), une augmentation de capital envisagée. Les poser comme entrées plutôt que de bricoler
   l'enveloppe à la main.
@@ -72,7 +71,8 @@ hypothèses dites, et poser en fin de réponse la question de ce qui manque.
   prévoyance et mutuelle obligatoires.
 
 **Faits de la mémoire d'entreprise consommables** (clés fermées de la mémoire ; un fait donné dans la conversation prime
-toujours sur la mémoire, et un fait pris en mémoire se dit « à confirmer ») :
+toujours sur la mémoire, et un fait pris en mémoire
+se cite avec sa date ; ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) :
 
 | Fait mémoire | Ce qu'il change ici |
 | --- | --- |
@@ -124,7 +124,7 @@ balayage de 0 à 100 % de salaire les rend visibles.
 1. Statut du dirigeant et part qu'il détient (si inconnue, la demander ou chiffrer plusieurs cas, sans la supposer).
 2. Impôt sur les sociétés, **calculé sur le bénéfice après coût du salaire** (enveloppe moins coût total du salaire pour la
    société, jamais sur l'enveloppe entière quand il y a un salaire) : 15 % sur les 42 500 premiers euros seulement si **toutes** les conditions sont réunies (chiffre
-   d'affaires sous 10 M€, capital entièrement libéré, détenu à 75 % au moins par des personnes physiques, directement ou
+   d'affaires de 10 M€ au plus, capital entièrement libéré, détenu à 75 % au moins par des personnes physiques, directement ou
    par des sociétés elles-mêmes détenues à 75 % par des personnes physiques) ; la participation des sociétés de
    capital-risque, fonds communs de placement à risques, fonds professionnels de capital investissement, sociétés de
    développement régional et sociétés financières d'innovation, sans lien de dépendance, n'est pas comptée pour ce 75 %
@@ -204,34 +204,36 @@ Sur ces seuls chiffres les dividendes laissent plus de net. Mais le salaire ouvr
 les dividendes n'ouvrent pas, et les cotisations patronales non comptées (accident du travail, versement mobilité,
 prévoyance) baissent encore le net du salaire. Un exemple n'est pas une règle : les chiffres changent avec l'enveloppe.
 
-**Repères datés** (photo au 30/09/2026 ; recherche en ligne du 30/09/2026, pages officielles identifiées mais non relues
-en ligne à ce jour, sauf mention) :
+**Repères datés** (pages ouvertes et relues une par une le 22/12/2026, sauf autre date dans la ligne) :
 
 | Repère | Valeur | Source |
 | --- | --- | --- |
-| Flat tax (PFU) sur les dividendes | 31,4 % = 12,8 % d'impôt + 18,6 % de prélèvements sociaux, pour les dividendes payés depuis le 01/01/2026 (30 % = 12,8 % + 17,2 % en 2025) ; le taux dépend de la date de mise en paiement | Service-Public Entreprendre (actualité A18796) ; impots.gouv.fr, « Les revenus mobiliers » (relu le 13/07/2026) |
-| CSG sur les revenus du capital | 10,6 % depuis le 01/01/2026 (9,2 % avant), loi de financement de la Sécurité sociale pour 2026, art. 12 ; la CSG sur les salaires reste à 9,2 % | pages professionnelles concordantes (Hagnéré, Legea), texte de loi non relu |
+| Flat tax (PFU) sur les dividendes | 31,4 % = 12,8 % d'impôt + 18,6 % de prélèvements sociaux, pour les dividendes payés depuis le 01/01/2026 (30 % = 12,8 % + 17,2 % pour un versement de 2025 dont les prélèvements ont été retenus au versement ; 18,6 % sinon, sur la déclaration) ; le taux dépend de la date de mise en paiement | Service-Public Entreprendre (actualité A18796) ; impots.gouv.fr, « Les revenus mobiliers » (relu le 13/07/2026) |
+| CSG sur les revenus du capital | 10,6 % depuis le 01/01/2026 (9,2 % avant), loi de financement de la Sécurité sociale pour 2026, art. 12 ; la CSG sur les salaires reste à 9,2 % | [Code de la sécurité sociale, art. L136-8, I](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054336623) (version du 27/06/2026) |
 | Option pour le barème | abattement de 40 % sur les dividendes, 6,8 points de CSG déductibles du revenu imposable de l'année de leur paiement ; option globale pour tous les revenus du capital du foyer (case 2OP de la déclaration, faite après le paiement) ; **plus irrévocable à compter de 2026** (impots.gouv.fr : « À compter de 2026, le caractère irrévocable de cette option a été supprimé » ; l'article 200 A, 2 du Code général des impôts disait « option expresse et irrévocable » [jusqu'au 20/02/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042909847), il dit « option expresse » [depuis le 21/02/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546896), exercée au plus tard à la date limite de déclaration : deux versions lues le 29/11/2026, le point est établi) | [impots.gouv.fr, « Les revenus mobiliers »](https://www.impots.gouv.fr/particulier/les-revenus-mobiliers) (relu le 29/11/2026) ; Code général des impôts, art. 154 quinquies, II et art. 200 A, 2 (Légifrance, lus le 29/11/2026) |
 | Acompte de 12,8 % sur les dividendes | prélevé par la société à chaque versement sur le dividende brut (en plus des prélèvements sociaux), puis imputé sur l'impôt de l'année ou restitué ; **dispense possible** si le revenu fiscal de référence de l'avant-dernière année est inférieur à 50 000 € (célibataire, divorcé, veuf) ou 75 000 € (imposition commune), sur attestation sur l'honneur remise à la société **avant le 30 novembre de l'année précédant le paiement** | Code général des impôts, art. 117 quater et 242 quater (Légifrance, lus le 18/11/2026) ; impots.gouv.fr, « Les revenus mobiliers » (relu le 18/11/2026) |
-| Impôt sur les sociétés | 25 % ; 15 % sur les 42 500 premiers euros par période de douze mois, sous conditions (chiffre d'affaires sous 10 M€, capital entièrement libéré, détenu à 75 % au moins par des personnes physiques ou par des sociétés elles-mêmes détenues à 75 % par des personnes physiques ; parts de sociétés de capital-risque, fonds de capital investissement et assimilés, sans lien de dépendance, neutralisées) | Code général des impôts, art. 219, I, b (Légifrance, lu le 18/11/2026) ; Service-Public Entreprendre (F23575) ; BOFiP IS-LIQ-20-10 |
+| Impôt sur les sociétés | 25 % ; 15 % sur les 42 500 premiers euros par période de douze mois, sous conditions (chiffre d'affaires inférieur ou égal à 10 M€, capital entièrement libéré, détenu à 75 % au moins par des personnes physiques ou par des sociétés elles-mêmes détenues à 75 % par des personnes physiques ; parts de sociétés de capital-risque, fonds de capital investissement et assimilés, sans lien de dépendance, neutralisées) | Code général des impôts, art. 219, I, b (Légifrance, lu le 18/11/2026) ; Service-Public Entreprendre (F23575) ; BOFiP IS-LIQ-20-10 |
 | Gérant majoritaire, dividendes | fraction des dividendes perçus par le dirigeant, son conjoint ou partenaire de PACS et ses enfants mineurs qui dépasse 10 % de la somme du capital et des primes d'émission **détenus par eux** et de leurs comptes courants d'associé ; le texte prévoit aussi un abattement de 26 % sur l'assiette | [Code de la sécurité sociale, art. L136-3, II, 2° et III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051284498) (lu le 29/11/2026) ; notice Urssaf des revenus 2026 (relue le 13/07/2026) |
 | Barème de l'impôt sur le revenu (revenus de 2025) | 0 % jusqu'à 11 600 € ; 11 % jusqu'à 29 579 € ; 30 % jusqu'à 84 577 € ; 41 % jusqu'à 181 917 € ; 45 % au-delà, par part | Service-Public (A18045), loi n° 2026-103 du 19 février 2026, art. 4 |
 | Plafond de la Sécurité sociale 2026 | 48 060 € | arrêté du 22 décembre 2025 |
-| Président (ou gérant minoritaire ou égalitaire) assimilé salarié, cotisations patronales 2026 | maladie 13 % ; vieillesse plafonnée 8,55 % (jusqu'au plafond) ; vieillesse déplafonnée 2,11 % ; allocations familiales 5,25 % ; Fnal 0,10 % (moins de 50 salariés, jusqu'au plafond) ; contribution solidarité autonomie 0,30 % ; ni assurance chômage ni réduction générale | Urssaf, taux du secteur privé et Fnal : pages officielles identifiées, taux lus dans des extraits concordants de pages professionnelles, non relus en ligne |
-| Assimilé salarié, cotisations salariales 2026 | vieillesse plafonnée 6,90 % (jusqu'au plafond) ; vieillesse déplafonnée 0,40 % ; ni chômage ni maladie | Urssaf, taux du secteur privé, mêmes réserves |
-| Retraite complémentaire Agirc-Arrco 2026 (salarié / employeur) | tranche 1 (jusqu'au plafond) 3,15 % / 4,72 % ; tranche 2 (du plafond à 8 plafonds) 8,64 % / 12,95 % ; contribution d'équilibre général 0,86 % / 1,29 % (tranche 1) et 1,08 % / 1,62 % (tranche 2) ; contribution d'équilibre technique 0,14 % / 0,21 % sur toute la rémunération dès qu'elle dépasse le plafond | Agirc-Arrco, barèmes 2026 : page officielle identifiée, non relue en ligne |
-| CSG et CRDS sur un salaire | CSG 9,2 % (dont 6,8 % déductible de l'impôt sur le revenu) et CRDS 0,5 %, sur 98,25 % du brut jusqu'à 4 plafonds, 100 % au-delà | Urssaf, taux du secteur privé : extraits de recherche concordants, page non relue |
-| Déduction de 10 % sur les salaires (impôt sur le revenu) | 10 % du salaire imposable pour frais professionnels, plafonnée à 14 555 € pour les rémunérations de 2025 | impots.gouv.fr, déduction forfaitaire de 10 % : extrait de recherche, page non relue |
-| Trimestre de retraite validé | 150 fois le SMIC horaire **en vigueur au 1er janvier de l'année** (12,02 € au 01/01/2026, soit 1 803 € bruts par trimestre et 7 212 € pour quatre trimestres), quatre trimestres au plus par an. Le SMIC est monté à 12,31 € le 01/06/2026 puis à 12,51 € le 01/12/2026 (décret n° 2026-1082) : cela ne change pas le seuil de 2026 ; 12,51 € servira pour 2027 s'il est encore en vigueur au 01/01/2027 (1 876,50 € par trimestre, 7 506 € pour quatre), à relire à cette date | [Code de la sécurité sociale, art. R351-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053335598) (lu le 29/11/2026 : « en vigueur au 1er janvier de l'année considérée ») ; décret n° 2025-1228 du 17 décembre 2025 (12,02 € au 01/01/2026) ; arrêté du 22 mai 2026 (12,31 € au 01/06/2026), Légifrance, lus le 19/11/2026 ; [décret n° 2026-1082 du 25 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987) (12,51 € au 01/12/2026), lu le 29/11/2026 |
+| Président (ou gérant minoritaire ou égalitaire) assimilé salarié, cotisations patronales 2026 | maladie 13 % ; vieillesse plafonnée 8,55 % (jusqu'au plafond) ; vieillesse déplafonnée 2,11 % ; allocations familiales 5,25 % ; Fnal 0,10 % (moins de 50 salariés, jusqu'au plafond) ; contribution solidarité autonomie 0,30 % ; ni assurance chômage ni réduction générale | [Urssaf, taux de cotisations du secteur privé](https://www.urssaf.fr/accueil/outils-documentation/taux-baremes/taux-cotisations-secteur-prive.html) (mise à jour au 01/01/2026) ; pas de réduction générale pour le dirigeant assimilé salarié : [simulateur de l'Urssaf](https://mon-entreprise.urssaf.fr/simulateurs/sasu) |
+| Assimilé salarié, cotisations salariales 2026 | vieillesse plafonnée 6,90 % (jusqu'au plafond) ; vieillesse déplafonnée 0,40 % ; ni chômage ni maladie | Urssaf, taux du secteur privé (même page) |
+| Retraite complémentaire Agirc-Arrco 2026 (salarié / employeur) | tranche 1 (jusqu'au plafond) 3,15 % / 4,72 % ; tranche 2 (du plafond à 8 plafonds) 8,64 % / 12,95 % ; contribution d'équilibre général 0,86 % / 1,29 % (tranche 1) et 1,08 % / 1,62 % (tranche 2) ; contribution d'équilibre technique 0,14 % / 0,21 % sur toute la rémunération dès qu'elle dépasse le plafond | [LégiSocial, cotisations Agirc-Arrco 2026](https://www.legisocial.fr/reperes-sociaux/cotisations-agirc-arrco-2026.html) (source secondaire, recoupée par une seconde ; le site de l'Agirc-Arrco ne répondait pas) |
+| CSG et CRDS sur un salaire | CSG 9,2 % (dont 6,8 % déductible de l'impôt sur le revenu) et CRDS 0,5 %, sur 98,25 % du brut jusqu'à 4 plafonds, 100 % au-delà | Urssaf, taux du secteur privé (même page ; 4 plafonds = 192 240 € en 2026) |
+| Déduction de 10 % sur les salaires (impôt sur le revenu) | 10 % du salaire imposable pour frais professionnels, au moins 509 € et au plus 14 555 € par personne pour les rémunérations de 2025 | [impots.gouv.fr, déduction forfaitaire de 10 %](https://www.impots.gouv.fr/particulier/questions/comment-puis-je-beneficier-de-la-deduction-forfaitaire-de-10) |
+| Gérant majoritaire, taux officiels par poste (sur le revenu après abattement de 26 %) | retraite de base 17,87 % jusqu'au plafond puis 0,72 % ; retraite complémentaire 8,1 % jusqu'au plafond puis 9,1 % jusqu'à quatre plafonds ; maladie progressive de 0 % à 6,5 % (110 % du plafond) puis jusqu'à 8,5 % (300 %) ; indemnités journalières 0,5 %. **Total non donné** : la page ne dit ni l'invalidité-décès, ni les allocations familiales, ni la CSG-CRDS | [Urssaf, réforme de l'assiette sociale](https://www.urssaf.fr/accueil/independant/comprendre-payer-cotisations/reforme-cotisations-independants.html) (mise à jour le 07/05/2026) |
+| Trimestre de retraite validé | 150 fois le SMIC horaire **en vigueur au 1er janvier de l'année** (12,02 € au 01/01/2026, soit 1 803 € bruts par trimestre et 7 212 € pour quatre trimestres), quatre trimestres au plus par an. Le SMIC est monté à 12,31 € le 01/06/2026 puis à 12,51 € le 01/12/2026 (décret n° 2026-1082) : cela ne change pas le seuil de 2026 ; 12,51 € servira pour 2027 s'il est encore en vigueur au 01/01/2027 (1 876,50 € par trimestre, 7 506 € pour quatre), à relire à cette date. **Président de SAS ou de SASU, gérant assimilé salarié : deux trimestres au plus pour un seul mois payé**, quel que soit le montant, car les cotisations de retraite se calculent chaque mois dans la limite du plafond mensuel (4 005 € bruts en 2026) | [Code de la sécurité sociale, art. R351-9](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053335598) (lu le 29/11/2026 : « en vigueur au 1er janvier de l'année considérée ») ; décret n° 2025-1228 du 17 décembre 2025 (12,02 € au 01/01/2026) ; arrêté du 22 mai 2026 (12,31 € au 01/06/2026), Légifrance, lus le 19/11/2026 ; [décret n° 2026-1082 du 25 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987) (12,51 € au 01/12/2026), lu le 29/11/2026 ; [Service-Public, fiche F1761](https://www.service-public.gouv.fr/particuliers/vosdroits/F1761), lue le 22/12/2026 : « l'Assurance retraite valide au maximum 2 trimestres en un mois » |
 | SMIC horaire brut en novembre 2026 | 12,31 € du 01/06 au 30/11/2026 : à utiliser pour un salaire au SMIC de ces mois, pas pour le seuil d'un trimestre de 2026 | Service-Public (F2300), lu le 19/11/2026 |
 | SMIC horaire brut à compter de décembre 2026 | 12,51 € depuis le 01/12/2026, soit 1 897,35 € pour 35 heures : à utiliser pour un salaire au SMIC de ces mois, pas pour le seuil d'un trimestre de 2026 | [Décret n° 2026-1082](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987), lu le 29/11/2026 |
 
 Le barème des revenus perçus en 2026 n'est pas voté à cette date : l'estimation prend celui des revenus de 2025. Les
 lignes de cotisations du président (maladie, vieillesse, allocations familiales, retraite complémentaire, CSG-CRDS) sont
 dans le calcul, avec leur date et leur source ; ce sont les taux du tableau ci-dessus. **Pour un président ou un gérant
-assimilé salarié, ces taux suffisent à chiffrer le salaire ligne par ligne, même sans le calcul** : coût pour la société,
-cotisations, CSG-CRDS, net, impôt. Chiffrer avec eux en disant leur source et la date de recherche, plutôt que de refuser
-de chiffrer. Seul le gérant majoritaire (travailleur indépendant) n'a pas de taux officiels relevés ici.
+assimilé salarié, ces taux chiffrent le salaire ligne par ligne, même sans le calcul, mais le coût pour la société est partiel** :
+il manque l'accident du travail, le versement mobilité, la prévoyance et la mutuelle obligatoires, la formation professionnelle et la taxe
+d'apprentissage. Donner le coût « avant ces postes », les nommer et demander leurs taux ; puis cotisations, CSG-CRDS, net, impôt. Chiffrer avec eux en disant leur source et leur date, plutôt que de refuser
+de chiffrer. Seul le gérant majoritaire (travailleur indépendant) n'a pas de taux global officiel ici : quatre postes
+sont donnés dans le tableau, le total se lit sur le simulateur de l'Urssaf.
 
 **Échéances des dividendes** (à dater avant de répondre ; la date du jour de la question compte) :
 
@@ -249,7 +251,7 @@ de chiffrer. Seul le gérant majoritaire (travailleur indépendant) n'a pas de t
 - **Comparer sur le seul net.** Zéro salaire peut rapporter plus net aujourd'hui et ne valider aucun trimestre de
   retraite : un trimestre se valide à 150 fois le SMIC horaire du 1er janvier (1 803 € bruts en 2026, soit 7 212 € pour les
   quatre trimestres : un brut annuel de 7 200 € n'en valide que trois ; toujours viser au moins le seuil, arrondi au-dessus,
-  et ne pas utiliser pour 2026 le SMIC de 12,31 € du 1er juin ni celui de 12,51 € du 1er décembre), et l'outil dit combien de trimestres valide chaque scénario. Le montant de la pension, lui, n'est pas
+  et ne pas utiliser pour 2026 le SMIC de 12,31 € du 1er juin ni celui de 12,51 € du 1er décembre), et l'outil dit combien de trimestres valide chaque scénario. Son compte suppose une rémunération répartie sur plusieurs mois : ne jamais promettre quatre trimestres pour une paie unique. Exemple : un président de SASU qui n'a rien touché de l'année et se verse 7 500 € bruts en décembre valide deux trimestres au plus, pas quatre ; les mêmes 7 500 € versés en plusieurs mois peuvent en valider quatre. Le montant de la pension, lui, n'est pas
   calculé.
 - **Répondre « oui, c'est possible » à « puis-je me verser la trésorerie ? ».** Un solde de compte n'est pas un bénéfice
   distribuable : ouvrir par le fait décisif (bénéfice distribuable après approbation des comptes, ou réserves distribuables
@@ -300,7 +302,7 @@ questions à peser sont dans [Cas types et arbitrages](references/cas-types-et-a
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les taux viennent du calcul avec leur source ;
-   un repère se cite avec sa source et la date de la recherche, et on dit quand la page officielle n'a pas été relue.
+   un repère se cite avec sa source et sa date, et on dit quand la source est secondaire.
 2. **Ne jamais inventer** : dire ce qui manque (taux de cotisations du gérant majoritaire, cotisations propres à
    l'entreprise, capital) et ce qui n'est pas relevé. Les taux du président ou du gérant assimilé salarié sont relevés
    (repères datés) : ils se disent avec leur source et servent à chiffrer, ce n'est pas inventer. Un ordre de grandeur de site professionnel n'est jamais présenté comme un taux
@@ -362,7 +364,7 @@ SARL), `impot`, `part_salaire_mixte` (0,5 par défaut), `capital_social`, `reser
 ignorée en silence. Les mêmes noms de faits que la mémoire d'entreprise servent : `forme_juridique`, `impot`.
 
 Lire la réponse : `resultat.reponse` porte la synthèse ; `resultat.scenarios` donne les trois scénarios ligne par ligne ;
-`retraite` et `retraite_trimestres_valides` (par scénario et par point du balayage) disent combien de trimestres la rémunération valide, à
+`retraite` et `retraite_trimestres_valides` (par scénario et par point du balayage) disent combien de trimestres la rémunération valide si elle est répartie sur plusieurs mois (deux au plus pour un seul mois payé), à
 lire à côté du net, jamais à sa place ; `balayage_part_salaire` le net après impôt pour chaque part de salaire ; `net_apres_impot_le_plus_eleve` le meilleur point
 du balayage, à ne pas lire comme une recommandation ; `hypotheses` et `non_calcule` se disent toujours ; `manquant` devient
 la question à poser ; `prudence` se dit une fois. Chaque appel répond sous la forme unique `resultat` / `regles` / `manquant` /
@@ -371,7 +373,7 @@ la question à poser ; `prudence` se dit une fois. Chaque appel répond sous la 
 Sans taux de cotisations pour le gérant majoritaire, l'outil NE chiffre PAS (ni net, ni coût du salaire) : il rend la question
 décisive (taux réel lu sur l'appel de cotisations ou au simulateur de l'Urssaf, **et sur quelle base il est exprimé**) et cite, sans
 l'appliquer, la règle indicative `cotisations-gerant-majoritaire-taux-indicatif` (autour de 40 à 45 % du net selon des sources
-secondaires non officielles, pages non relues, règle non vérifiée). Relancer avec le taux de la personne, qui déclenche le calcul.
+secondaires non officielles, règle non vérifiée). Relancer avec le taux de la personne, qui déclenche le calcul.
 `cotisations_tns_pct_assiette` est le taux sur l'assiette (la rémunération brute versée et la fraction de dividendes
 au-delà de 10 % du capital : la forme que donne un expert-comptable) ; `cotisations_tns_pct_du_net` est le même taux sur
 la rémunération nette (45 % du net valent environ 31 % de l'assiette ; l'outil convertit et le dit). Ne pas confondre les
@@ -403,7 +405,7 @@ comparaison ne contient pas.
 
 ## Ce qui n'est pas relevé
 
-Les taux officiels de cotisations par poste du gérant majoritaire en 2026 (seul un ordre de grandeur indicatif non officiel est porté, avec ses sources secondaires) ; le taux d'accident du travail, le versement mobilité, la
+Le taux global officiel des cotisations du gérant majoritaire en 2026 (quatre postes officiels sont donnés dans les repères datés ; le total n'est qu'un ordre de grandeur non officiel, avec ses sources secondaires) ; le taux d'accident du travail, le versement mobilité, la
 prévoyance et la mutuelle obligatoires, la formation professionnelle et la taxe d'apprentissage ; le montant de la pension
 (seuls les trimestres validés sont comptés) ; les modalités 2026 de l'ACRE et des autres aides de début d'activité ; la décote et le
 plafonnement du quotient familial de l'impôt sur le revenu ; le barème des revenus de 2026 ; les contributions sur les hauts

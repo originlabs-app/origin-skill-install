@@ -14,6 +14,6 @@ Un budget de 2 000 € au CPA de 30 € permet 2 000 / 30 = 66,67, soit 66 vente
 
 **4. Une campagne déjà faite.** 900 € pour 30 ventes : CPA de 30 €. Ventes : 3 000 €. Marge : 30 x 40 = 1 200 €. Bénéfice après 900 € de publicité et 100 € de frais : 200 €. Seuil : (900 + 100) / 40 = 25 ventes. À 500 € dépensés pour zéro vente : pas de CPA (division par zéro), perte de 500 €, dite.
 
-**5. Google Ads.** 10 ventes en 30 jours, c'est 10 conversions par 30 jours, sous les 15 que Google demande pour les enchères au ROAS cible et sous les 30 qu'il recommande pour le CPA cible. Budget par jour qui donnerait 15 conversions en 30 jours au CPA de 30 € : 30 x 15 / 30 = 15 € ; pour 30 conversions : 30 €.
+**5. Google Ads.** 10 ventes en 30 jours, c'est 10 conversions par 30 jours, sous les 15 que Google demande pour les enchères au ROAS cible et sous les 30 qu'il conseille pour juger un CPA cible. Budget par jour qui donnerait 15 conversions en 30 jours au CPA de 30 € : 30 x 15 / 30 = 15 € ; pour 30 conversions : 30 €.
 
 **6. Un prix barré.** Prix affiché 80 € toutes taxes comprises, prix barré 120 €, prix le plus bas pratiqué envers tous les consommateurs pendant les 30 jours précédents 100 €. Réduction affichée : (120 - 80) / 120 = 33,33 %. Réduction calculée sur le prix le plus bas : (100 - 80) / 100 = 20 %. Écart : 20 €. Si le prix barré est de 100 € : 20 % des deux côtés, écart nul.

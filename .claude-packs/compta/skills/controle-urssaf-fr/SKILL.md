@@ -4,7 +4,7 @@ description: "Préparer et traverser un contrôle URSSAF. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Préparer et traverser un contrôle URSSAF
 
@@ -32,7 +32,7 @@ Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, pui
 | Employeur ou travailleur indépendant ; régime général ou agricole | Les années contrôlées, le départ de la prescription et la durée changent |
 | Montant redressé, par année, et total comparé au plafond annuel de la Sécurité sociale | Sous le plafond : pas de majoration initiale de 5 %, sauf abus de droit, réitération, travail dissimulé ou obstacle ; à partir du plafond, elle s'applique |
 | Travail dissimulé, abus de droit, obstacle au contrôle, ou erreur déjà relevée lors d'un contrôle précédent | Ces quatre cas écartent le droit à l'erreur et ajoutent des majorations propres ; travail dissimulé, obstacle et abus de droit lèvent aussi la limite de 3 mois, et le travail dissimulé supprime la prolongation à 60 jours |
-| Date d'engagement de la procédure de contrôle | La majoration pour travail dissimulé dépend de cette date : avant le 01/06/2026, à partir du 01/06/2026, puis à partir d'une date fixée par décret (au plus tard le 01/01/2027) |
+| Date d'engagement de la procédure de contrôle | La majoration pour travail dissimulé dépend de cette date : avant le 01/06/2026, à partir du 01/06/2026, puis à partir du 01/01/2027 |
 | Le dirigeant a-t-il déjà été contrôlé, et sur quels points ? | Un point vérifié sans observation lors d'un contrôle précédent ne peut pas être redressé (accord tacite) ; une erreur déjà notée coûte 10 % de plus |
 | Le dirigeant peut-il payer tout de suite ? | Paiement dans les 30 jours de la mise en demeure : majoration complémentaire réduite de moitié ; difficultés : délai de paiement jusqu'à 12 mois |
 
@@ -85,10 +85,10 @@ Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, pui
 | Saisine de la commission de recours amiable (CRA) | 2 mois | réception de la mise en demeure ou de la décision confirmant les observations pour l'avenir | R142-1 ; charte BOSS ; urssaf.fr |
 | Réponse de la CRA | 2 mois ; au-delà, rejet implicite et possibilité de saisir le tribunal sans attendre | réception de la réclamation, ou des pièces envoyées après elle | R142-6 ; charte BOSS |
 | Saisine du tribunal judiciaire (pôle social) | 2 mois | réception de la décision de la CRA ; au-delà elle devient définitive | R142-1-A ; charte BOSS ; urssaf.fr |
-| Opposition à une contrainte | 15 jours | signification ou notification de la contrainte | charte BOSS |
+| Opposition à une contrainte, motivée, **directement devant le tribunal** (pas la CRA), copie de la contrainte jointe | 15 jours ; **travail illégal, contrainte décernée à partir du 01/01/2027 : saisie possible après 2 jours**, agir aussitôt (voir « Contrainte pour travail illégal ») | signification ou notification de la contrainte | [R133-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054560805) ; L244-9 ; charte BOSS |
 | Prescription de l'action de l'Urssaf pour recouvrer | 3 ans (5 ans en travail illégal constaté par procès-verbal) | expiration du délai de la mise en demeure | L244-8-1 ; L244-11 |
 
-Contester n'oblige pas à payer d'abord, mais **le recours n'arrête pas les majorations de retard**, dont le calcul n'est définitif qu'après paiement complet (charte BOSS). Saisir la CRA est un préalable obligatoire à tout recours judiciaire ; la procédure est gratuite et sans audience obligatoire (urssaf.fr). Les délais de recours de 2 mois ne sont opposables que s'ils sont indiqués, avec les voies de recours, dans la décision notifiée (R142-1-A, III) : vérifier cette mention sur la mise en demeure. Si la mise en demeure est envoyée plus de 2 mois après la fin de la période contradictoire, la majoration complémentaire ne court pas sur l'intervalle, sauf abus de droit, absence de mise en conformité, obstacle ou travail dissimulé (R243-17 ; charte BOSS).
+Contester n'oblige pas à payer d'abord, mais **le recours n'arrête pas les majorations de retard**, dont le calcul n'est définitif qu'après paiement complet (charte BOSS). Saisir la CRA est obligatoire avant de contester devant le tribunal une mise en demeure ou une décision de l'Urssaf ; l'opposition à une contrainte, elle, se forme directement devant le tribunal (R133-3) ; la procédure est gratuite et sans audience obligatoire (urssaf.fr). Les délais de recours de 2 mois ne sont opposables que s'ils sont indiqués, avec les voies de recours, dans la décision notifiée (R142-1-A, III) : vérifier cette mention sur la mise en demeure. Si la mise en demeure est envoyée plus de 2 mois après la fin de la période contradictoire, la majoration complémentaire ne court pas sur l'intervalle, sauf abus de droit, absence de mise en conformité, obstacle ou travail dissimulé (R243-17 ; charte BOSS).
 
 ### Chiffrer le risque
 
@@ -109,13 +109,17 @@ Méthode : (1) lister le redressement par année et par chef ; (2) additionner e
 | --- | --- | --- | --- |
 | Avant le 01/06/2026 (version en vigueur du 01/01/2023 au 31/12/2025) | 25 % ; 40 % dans les cas de l'article L8224-2 du Code du travail | 10 points | 45 % ou 60 % |
 | À partir du 01/06/2026 (loi 2025-1403 du 30/12/2025, art. 44) | 35 % ; 50 % dans les cas de L8224-2 | 10 points | 45 % ou 60 % |
-| À partir d'une date fixée par décret, au plus tard le 01/01/2027 (loi 2026-534 du 25/06/2026, art. 77) | 35 % ; 50 % dans les cas des deux premiers alinéas de L8224-2 ; 60 % en bande organisée (dernier alinéa) | **20 points** | 45 %, 60 % ou 70 % |
+| À partir du 01/01/2027 (loi 2026-534 du 25/06/2026, art. 77) | 35 % ; 50 % dans les cas des deux premiers alinéas de L8224-2 ; 60 % en bande organisée (dernier alinéa) | **20 points** | 45 %, 60 % ou 70 % |
 
-La réduction de 10 ou 20 points ne joue pas en récidive (L243-7-7, II). Les cas de L8224-2 : emploi dissimulé d'un mineur soumis à l'obligation scolaire, faits commis à l'égard de plusieurs personnes ou d'une personne vulnérable, bande organisée (L8224-2, texte lu le 18/11/2026). **Au 18/11/2026**, le décret qui fixe la date du troisième régime n'est pas publié : l'échéancier de la loi sur Légifrance (mis à jour le 11/08/2026) annonce une « publication éventuelle envisagée en décembre 2026 ». Une procédure engagée entre le 01/06/2026 et cette date relève donc du deuxième régime ; le troisième s'applique au plus tard aux procédures engagées à partir du 01/01/2027. Revérifier sur Légifrance avant de répondre après cette date.
+La réduction de 10 ou 20 points ne joue pas en récidive (L243-7-7, II). Les cas de L8224-2 : emploi dissimulé d'un mineur soumis à l'obligation scolaire, faits commis à l'égard de plusieurs personnes ou d'une personne vulnérable, bande organisée (L8224-2, texte lu le 18/11/2026). **Date du troisième régime** : aucun décret ne l'a avancée (recherche sur Légifrance le 22/12/2026 ; le [décret n° 2026-1213 du 18/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054) applique d'autres articles de la loi, pas l'article 77). Procédure engagée du 01/06/2026 au 31/12/2026 : deuxième régime ; à partir du 01/01/2027 : troisième régime.
+
+**Paiement rapide, ce qui change le 25/12/2026** (L243-7-7, II, loi du 25/06/2026, art. 95). *Entreprise contrôlée* : la réduction devient un droit (« bénéficie » au lieu de « peut bénéficier ») si, dans les 30 jours de la notification de la mise en demeure, tout est payé ou un plan d'échelonnement est présenté et accepté ; pour un contrôle commencé avant cette date, faire confirmer par l'Urssaf. *Donneur d'ordre ou maître d'ouvrage tenu solidairement* : il échappe à ces majorations dans le même délai et aux mêmes conditions, pour les contrôles engagés à partir du 25/12/2026 (R243-60-2 ; décret n° 2026-1213, art. 5).
 
 S'y ajoutent : le redressement sur 5 années civiles et l'année en cours, la majoration de retard de droit commun de 5 %, le calcul forfaitaire de l'assiette si les éléments manquent, la non-application et l'annulation des exonérations de cotisations, l'indemnité forfaitaire de 6 mois de salaire due au salarié, des sanctions pénales et administratives (urssaf.fr « Le travail illégal », mis à jour le 23/10/2025, page qui affiche encore les taux de 25 % et 40 %). Pas de prolongation de la période contradictoire (L243-7-1 A) ; pas d'avis préalable quand le contrôle vise le travail dissimulé (R243-59, I). Le droit à l'erreur ne joue pas ; aucune remise de ces majorations n'est possible (R243-20).
 
-**Flagrance sociale** (loi du 25/06/2026, art. 93) : en cas de procès-verbal de travail dissimulé et de risque pour le recouvrement, l'agent peut dresser un procès-verbal de flagrance sociale ; le directeur de l'Urssaf peut ensuite prendre des mesures conservatoires sans passer par le juge, sans que le cotisant puisse d'abord les écarter en justifiant de garanties (il peut en demander la mainlevée en apportant des garanties). Même article : la contrainte issue d'un travail illégal devient exécutoire à titre provisoire 2 jours après sa notification. Entrée en vigueur à une date fixée par décret, au plus tard le 01/01/2027 (texte de la loi sur Légifrance ; service-public.gouv.fr, actualité publiée le 29/06/2026).
+**Flagrance sociale** (loi du 25/06/2026, art. 93) : en cas de procès-verbal de travail dissimulé et de risque pour le recouvrement, l'agent peut dresser un procès-verbal de flagrance sociale ; après la notification de sa copie, le directeur de l'Urssaf peut prendre des mesures conservatoires sans passer par le juge, sans que le cotisant puisse d'abord les écarter en justifiant de garanties (il peut en demander la mainlevée en apportant des garanties). **S'applique aux contrôles engagés à partir du 01/01/2027** ([décret n° 2026-1213 du 18/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054), art. 5) ; avant, la personne contrôlée peut encore présenter des garanties. Le procès-verbal mentionne la période, les faits et ce qui menace le recouvrement (R133-1).
+
+**Contrainte pour travail illégal : ne pas attendre les 15 jours.** Pour une contrainte décernée à partir du 01/01/2027, l'exécution provisoire commence 2 jours calendaires après la notification ou la signification (L244-9 ; la loi permettait une date plus proche, aucun décret trouvé au 22/12/2026). Elle vise le travail dissimulé, le marchandage, le prêt illicite de main-d'œuvre et l'emploi d'un étranger sans autorisation de travail (L8211-1, 1° à 4°), et **seulement les sommes redressées à ce titre** : une erreur ordinaire de cotisations sur la même contrainte garde la règle des 15 jours. Former opposition reste possible pendant 15 jours, mais n'arrête pas à elle seule cette exécution. Qui a formé opposition peut demander au président du tribunal judiciaire d'arrêter cette exécution : assignation en référé, moyen sérieux et conséquences manifestement excessives à démontrer, décision sans appel (R133-4, contraintes notifiées à partir du 01/01/2027).
 
 ### Ce qui se négocie ou se demande
 
@@ -160,8 +164,9 @@ L'Urssaf ne publie pas de classement détaillé des motifs de redressement (non 
 | Lettre d'observations | signée par les agents ; contresignature du directeur pour l'abus de droit prévue ailleurs (R243-60-3, abrogé) | signée par au moins un agent ; contresignature du directeur inscrite dans R243-59 | 28/12/2025 (décret 2025-1338, art. 1 et 4) | R243-59, III |
 | Corrections d'anomalies de la DSN | non prévu | l'Urssaf peut corriger les données déclarées après la période contradictoire (décret en Conseil d'État) | 31/12/2025 (loi 2025-1403, art. 5) | L243-7-8 |
 | Travail dissimulé : majoration | 25 % ou 40 % | 35 % ou 50 % | procédures engagées à compter du 01/06/2026 | L243-7-7 (loi 2025-1403, art. 44) |
-| Travail dissimulé : refonte | 35 / 50 %, réduction de 10 points, récidive 45 / 60 % | 35 / 50 / 60 %, réduction de **20 points**, récidive 45 / 60 / 70 % | texte en vigueur le 27/06/2026 ; appliqué aux procédures engagées à partir d'une date fixée par décret (non publié au 18/11/2026), au plus tard le 01/01/2027 | L243-7-7 (loi 2026-534, art. 77) |
-| Mesures conservatoires | mesures sur travail dissimulé avec possibilité de justifier de garanties | procès-verbal de flagrance sociale, sans justificatifs de garanties ; contrainte exécutoire à titre provisoire après 2 jours | au plus tard 01/01/2027 | loi 2026-534, art. 93 ; service-public.gouv.fr |
+| Travail dissimulé : refonte | 35 / 50 %, réduction de 10 points, récidive 45 / 60 % | 35 / 50 / 60 %, réduction de **20 points**, récidive 45 / 60 / 70 % | texte en vigueur le 27/06/2026 ; appliqué aux procédures engagées à partir du 01/01/2027 (aucun décret trouvé avant, recherche du 22/12/2026) | L243-7-7 (loi 2026-534, art. 77) |
+| Mesures conservatoires | mesures sur travail dissimulé avec possibilité de justifier de garanties | procès-verbal de flagrance sociale, sans justificatifs de garanties ; contrainte pour travail illégal exécutoire à titre provisoire après 2 jours, pour les seules sommes redressées à ce titre | contrôles engagés à partir du 01/01/2027 ; contraintes décernées à partir du 01/01/2027 | loi 2026-534, art. 93 ; décret 2026-1213, art. 5 |
+| Travail dissimulé : réduction pour paiement rapide | la personne contrôlée « peut bénéficier » de la réduction | elle « bénéficie » de la réduction ; le donneur d'ordre solidaire qui paie en 30 jours échappe aux majorations | 25/12/2026 ; donneur d'ordre : contrôles engagés à partir de cette date | L243-7-7, II ; R243-60-2 (décret 2026-1213) |
 | Plafond annuel de la Sécurité sociale | 47 100 euros en 2025 (charte) | 48 060 euros en 2026 | 01/01/2026 | urssaf.fr « Plafonds de la Sécurité sociale » |
 
 **La charte du cotisant contrôlé relevée (mise à jour le 19/05/2026) décrit encore les taux de 25 % et 40 % et une réduction de 10 points pour le travail dissimulé, et cite le plafond 2025 : elle précède les changements de 2026 sur ce point.** Dans un doute, le texte de Légifrance prime sur la charte.
@@ -199,7 +204,7 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'est pas relu en ligne le dit (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »), jamais une mention de vérification.
 2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question.
-3. **Prévenir** quand une règle vient de changer : avis passé à 30 jours et entretien de fin de contrôle (2023), prolongation de la période contradictoire encadrée (2024), signature de la lettre d'observations (fin 2025), majorations de travail dissimulé (procédures engagées à partir du 01/06/2026, puis au plus tard du 01/01/2027), flagrance sociale (2027 au plus tard).
+3. **Prévenir** quand une règle vient de changer : avis passé à 30 jours et entretien de fin de contrôle (2023), prolongation de la période contradictoire encadrée (2024), signature de la lettre d'observations (fin 2025), majorations de travail dissimulé (procédures engagées à partir du 01/06/2026, puis du 01/01/2027), réduction pour paiement rapide (25/12/2026), contrainte pour travail illégal exécutoire après 2 jours (01/01/2027), flagrance sociale (contrôles engagés à partir du 01/01/2027).
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
 
@@ -218,7 +223,7 @@ Fiche sans calcul dédié : la méthode suffit. Les majorations se posent une à
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par cette fiche. Rien n'est écrit dans la mémoire sans validation humaine.
+Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par cette fiche. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 
@@ -240,7 +245,7 @@ La fiche ne produit aucun fichier. Si la personne veut une trame de réponse à 
 ## Ce qui n'est pas relevé
 
 - Régime agricole (MSA) : mêmes grandes règles dans la charte, non détaillé ici.
-- Décret fixant la date d'application de l'article 77 de la loi du 25/06/2026 (troisième régime de travail dissimulé) : non publié au 18/11/2026 selon l'échéancier Légifrance ; dire la date limite du 01/01/2027 et renvoyer à Légifrance.
+- Décret fixant la date d'application de l'article 77 de la loi du 25/06/2026 (troisième régime de travail dissimulé) : aucun trouvé au 22/12/2026 ; la loi fixe elle-même la date limite du 01/01/2027.
 - Article L133-4-2 (annulation des exonérations) et arrêté fixant le seuil de compétence de la CRA pour les remises : non lus ; dire « non relevé ».
 - Durée de la prolongation des 3 mois du contrôle : le texte ne la fixe pas.
 - Barèmes exacts de frais et d'avantages en nature, seuils de dividendes des dirigeants : à lire sur BOSS, non relevés.

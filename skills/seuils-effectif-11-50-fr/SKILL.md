@@ -4,7 +4,7 @@ description: "Franchir 11 et 50 salariés. Méthode professionnelle française, 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Franchir 11 et 50 salariés
 
@@ -85,7 +85,7 @@ Accidents du travail : le taux se calcule sur l'effectif de la dernière année 
 | --- | --- | --- |
 | CSE : attributions complètes ; réunion au moins tous les 2 mois à défaut d'accord, dont 4 par an au moins sur la santé et la sécurité ; subvention de fonctionnement de 0,20 % de la masse salariale brute ; base de données économiques, sociales et environnementales | Douze mois après les 12 mois consécutifs à 50, ou au renouvellement s'il reste moins d'un an de mandat | L2312-2, L2315-27, L2315-28, L2315-61, L2312-18 |
 | CSE de 50 à 74 : 4 titulaires et 4 suppléants, 18 heures par mois chacun | À l'élection : le protocole préélectoral fixe les sièges selon l'effectif | R2314-1 |
-| Règlement intérieur : avis du CSE, dépôt au greffe du conseil de prud'hommes, envoi à l'inspection du travail, entrée en vigueur un mois au moins après ces formalités | Même échéance que les attributions complètes du CSE | L1311-2, L1321-4, R1321-2, R1321-4 |
+| Règlement intérieur : avis du CSE, publicité, envoi à l'inspection du travail, entrée en vigueur un mois au moins après la publicité ; plus de dépôt au greffe du conseil de prud'hommes (R1321-2 abrogé le 23/12/2026, [décret n° 2026-1214](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108), art. 3) | Même échéance que les attributions complètes du CSE | L1311-2, L1321-4, R1321-1, R1321-4 |
 | Délégué syndical, puis négociation sur la rémunération et sur l'égalité professionnelle : chaque année à défaut d'accord de méthode, au moins tous les 4 ans si un accord le prévoit | Désignation possible après 12 mois consécutifs à 50 | L2143-3, L2242-1, L2242-11, L2242-13 |
 | Égalité professionnelle : accord ou, à défaut, plan d'action ; pénalité jusqu'à 1 % des rémunérations sinon | Entreprises d'au moins 50 ; délai non précisé par le texte lu | L2242-8 |
 | Participation obligatoire (formule légale, accord à négocier, sinon régime d'autorité) ; forfait social de 20 % sur ces sommes | 5 années consécutives à 50, premier exercice ouvert ensuite ; accord dans l'année qui suit la clôture de cet exercice, sinon régime d'autorité | Urssaf, participation, 17/07/2026 ; L3323-5 |
@@ -120,7 +120,7 @@ Accidents du travail : le taux se calcule sur l'effectif de la dernière année 
 
 - **Dès 9 ou 10 salariés (6 à 12 mois avant)** : suivre l'effectif mois par mois sur les deux décomptes, ouvrir l'espace Urssaf et lire l'effectif moyen annuel, relever la convention collective, repérer si un CDD de remplacement ou un apprenti est compté à tort.
 - **À 11, mois 1 à 12** : le CSE n'est dû qu'au bout de 12 mois consécutifs ; préparer l'information du personnel, le calendrier du premier tour (au plus tard 90 jours après l'information) et le protocole préélectoral. Les cotisations de 11 attendent la sixième année ; la taxe d'apprentissage sur les apprentis, non.
-- **À 50, mois 1 à 24** : 12 mois consécutifs à 50, puis encore 12 mois : à cette date, attributions complètes du CSE (budget, réunions tous les 2 mois, base de données) et règlement intérieur en vigueur. Le règlement entre en vigueur un mois au moins après les formalités de publicité (dépôt au greffe, affichage), elles-mêmes précédées de l'avis du CSE (L1321-4) : boucler avis et formalités plus d'un mois avant l'échéance.
+- **À 50, mois 1 à 24** : 12 mois consécutifs à 50, puis encore 12 mois : à cette date, attributions complètes du CSE (budget, réunions tous les 2 mois, base de données) et règlement intérieur en vigueur. Le règlement entre en vigueur un mois au moins après sa publicité (par tout moyen, R1321-1), elle-même précédée de l'avis du CSE (L1321-4) : boucler avis et publicité plus d'un mois avant l'échéance.
 - **Années 1 à 5 à 50** : accord ou plan d'action sur l'égalité professionnelle, index dans les 3 ans ; budgeter FNAL, PEEC, forfait social, local de restauration ; tenir les entretiens de parcours professionnel ; négocier la participation avant l'échéance.
 - **À tout moment** : un plan de licenciement économique de 10 salariés ou plus sur 30 jours demande un plan de sauvegarde de l'emploi, sans attendre.
 - Écrire à chaque échéance « effectif de l'année, seuil, année du franchissement, année d'effet » dans un tableau de suivi tenu par l'entreprise.
@@ -191,7 +191,7 @@ Fiche sans calcul dédié : la méthode suffit. Les opérations (effectif par mo
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par cette fiche. Rien n'est écrit dans la mémoire sans validation humaine.
+Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par cette fiche. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

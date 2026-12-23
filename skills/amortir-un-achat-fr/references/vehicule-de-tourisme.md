@@ -1,17 +1,16 @@
 # Le véhicule de tourisme : plafond et réintégration
 
 Relevé le 30/09/2026 ; plafonds et exclusion de la TVA relus le 29/11/2026 sur le BOFiP (BOI-BIC-AMT-20-40-50, BOI-TVA-DED-30-30-20). Les bornes
-exactes de CO2 sont à reconfirmer sur le texte pour un véhicule proche d'une borne.
+de CO2 sont lues dans la loi le 22/12/2026 (CGI, article 39, 4, 1°) : un véhicule à 20 g/km pile relève du plafond de 20 300 €.
 
 | Taux d'émission de CO2 (WLTP) | Plafond d'amortissement déductible |
 | --- | --- |
-| 20 g/km ou moins | 30 000 € |
-| Plus de 20 et moins de 50 g/km | 20 300 € |
+| Moins de 20 g/km | 30 000 € |
+| De 20 à moins de 50 g/km | 20 300 € |
 | De 50 à 160 g/km | 18 300 € |
 | Plus de 160 g/km | 9 900 € |
 
-Source : BOFiP, BOI-BIC-AMT-20-40-50 (version du 18/12/2019, page relevée par résultat de recherche). Les pages relevées disent ce barème inchangé
-depuis 2021 ; aucune modification de 2026 n'a été relevée. L'outil ne calcule le plafond que pour un véhicule acquis à partir du 01/01/2021 et le dit
+Source : CGI, article 39, 4, 1°, a (version en vigueur jusqu'au 31/12/2026 ; mêmes montants et mêmes bornes dans la version du 01/01/2027). L'outil ne calcule le plafond que pour un véhicule acquis à partir du 01/01/2021 et le dit
 sinon.
 
 ## Comment la réintégration se calcule

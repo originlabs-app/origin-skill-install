@@ -4,7 +4,7 @@ description: "Vérifier mes conditions générales de vente. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/09/2026 et le 03/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vérifier mes conditions générales de vente
 
@@ -49,6 +49,8 @@ générale et ses exceptions, et demander le fait.
 **Contrat entre professionnels hors établissement.** Vérifier trois conditions ensemble avant d’écarter la rétractation et les formalités associées. Le contrat est-il hors établissement, l’achat étranger à l’activité principale du professionnel sollicité et son effectif de cinq salariés au plus ? Si oui, vérifier les exceptions à la rétractation selon l’objet du contrat ([L221-3, 01/07/2016](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226882), sections 2, 3 et 6).
 Un salon ne tranche pas à lui seul. Que laissaient attendre le stand et les informations du salon sur la vente sur place ? Le client a-t-il été abordé personnellement ailleurs, en présence du vendeur, juste avant de signer ? Examiner le lieu d’exercice habituel et les circonstances ([L221-1, I, 2°, 28/05/2022](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563164), [CJUE, 07/08/2018, C-485/17, repère en matière de consommation](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex%3A62017CJ0485)). L’assistant qualifie ces faits avant le contrôle des clauses.
 
+**Vente à un consommateur sur un salon ou une foire.** Repère de départ : pas de droit de rétractation pour un contrat signé sur le stand où le vendeur exerce de façon habituelle. Deux cas le changent : le client abordé hors du stand juste avant de signer peut se rétracter ; un achat financé par un crédit affecté tombe si le client se rétracte du crédit. Le vendeur doit prévenir de l’absence de rétractation, par un panneau sur le stand et un encadré apparent dans l’offre ([réponse ministérielle n° 12830, 11/06/2024, qui cite l’article L224-59](https://questions.assemblee-nationale.fr/q16/16-12830QE.htm), lue le 23/12/2026). La fiche officielle F33527 range pourtant salons et foires dans les ventes hors établissement : signaler cette divergence, puis demander où et comment le client a été abordé.
+
 Si la personne ne donne qu’un extrait, limiter les constats au passage reçu. Une clause introuvable dans cet extrait reste à vérifier dans le document complet et ses annexes.
 
 Ce qui est exigé dépend de faits que le texte ne donne pas toujours : à qui l'on vend, si la
@@ -70,29 +72,28 @@ lecture dans son contexte : c'est là que le jugement du modèle et du juriste c
 
 | Point | Valeur | Source |
 | --- | --- | --- |
-| Délai de paiement entre professionnels | au plus 60 jours après la date d'émission de la facture, ou 45 jours fin de mois si c'est expressément stipulé et sans abus manifeste ; 45 jours pour une facture périodique ; sans clause, 30 jours après la réception des marchandises ou l'exécution de la prestation. « 60 jours fin de mois » est interdit. Des délais dérogatoires existent par secteur, dans les deux sens : plus courts (produits alimentaires périssables, bétail, transport) et plus longs (sports de glisse sur neige 90 jours, jouets 75 ou 95 jours, matériel agricole, horlogerie, cuir) ; export hors UE en franchise de TVA : jusqu'à 90 jours si le contrat le prévoit | C. com. L441-10, I (version du 26/04/2019, en vigueur au 17/11/2026), relevé sur Légifrance le 20/07/2026 et le 18/11/2026 ; dérogations : C. com. L441-11, liste lue sur entreprendre.service-public.gouv.fr/vosdroits/F23211 (page vérifiée le 07/08/2026) |
-| Taux des pénalités de retard (B2B) | deux valeurs à ne pas confondre. Plancher : le taux inscrit dans les CGV ne peut être inférieur à 3 fois le taux de l'intérêt légal. Taux de référence : sans taux dans les CGV, ou si les CGV renvoient au « taux de référence » ou à « BCE + 10 points », le taux est celui de la BCE à son opération de refinancement la plus récente majoré de 10 points, pris au 1er janvier pour le 1er semestre et au 1er juillet pour le 2d. Les pénalités sont exigibles dès le lendemain de l'échéance, sans rappel. Pour une somme réclamée, appliquer le taux convenu conforme. Distinguer le minimum légal et le taux applicable à défaut de stipulation | C. com. L441-10, II, relevé le 20/07/2026 et le 18/11/2026 |
+| Délai de paiement entre professionnels, cas général | au plus 60 jours après la date d'émission de la facture, ou 45 jours fin de mois si c'est expressément stipulé et sans abus manifeste ; 45 jours pour une facture périodique ; sans clause, 30 jours après la réception des marchandises ou l'exécution de la prestation. « 60 jours fin de mois » est interdit | C. com. L441-10, I, relu le 23/12/2026 (la version du 01/01/2027 garde ces délais) |
+| Secteurs où le maximum est plus court | transport routier de marchandises, location de véhicules, commission de transport, transit, agence maritime, fret aérien, courtage de fret, commission en douane : 30 jours après l'émission de la facture. Produits alimentaires périssables, viandes et poissons surgelés, plats cuisinés, conserves de produits périssables : 30 jours après la livraison (facture périodique : 30 jours après la fin de la décade de livraison). Bétail sur pied et viandes fraîches : 20 jours après la livraison. Alcools : 30 jours après la fin du mois de livraison. Produits alimentaires non périssables : 60 jours après l'émission, sans l'option « 45 jours fin de mois ». Un accord professionnel étendu par décret peut encore réduire un délai ; contrats de raisins, de moût et d'intégration de fruits et légumes : règles propres à lire à l'article | C. com. L441-11, I et II, 1° à 5°, relu le 23/12/2026 (mêmes délais au 01/01/2027) |
+| Ventes où le maximum est plus long | seulement si le contrat l'écrit et sans abus manifeste ; sinon le cas général s'applique. D'un industriel, constructeur ou importateur à un distributeur spécialisé ou à un réparateur : matériel d'espaces verts, 55 jours fin de mois ; matériel agricole, 110 jours fin de mois, sauf tracteurs, matériels de transport et d'élevage. D'un fabricant de jouets à un distributeur spécialisé : 95 jours nets pour les factures de janvier à septembre, 75 d'octobre à décembre. Horlogerie, bijouterie, joaillerie, orfèvrerie à un distributeur spécialisé ou à sa centrale d'achat : 59 jours fin de mois ou 74 jours nets. Filière du cuir à un distributeur spécialisé : 54 jours fin de mois. Équipements de glisse sur neige livrés avant la saison à une entreprise saisonnière : 90 jours pour le solde. Biens achetés en franchise de TVA et livrés en l'état hors de l'Union européenne : 90 jours, sauf achats d'une grande entreprise | C. com. L441-11, II, 6° à 10°, et III ; L441-12 ; relus le 23/12/2026 (mêmes délais au 01/01/2027) |
+| Taux des pénalités de retard (B2B) | deux valeurs à ne pas confondre. Plancher : le taux inscrit dans les CGV ne peut être inférieur à 3 fois le taux de l'intérêt légal. Taux de référence : sans taux dans les CGV, ou si les CGV renvoient au « taux de référence » ou à « BCE + 10 points », le taux est celui de la BCE à son opération de refinancement la plus récente majoré de 10 points, pris au 1er janvier pour le 1er semestre et au 1er juillet pour le 2d. Les pénalités sont exigibles dès le lendemain de l'échéance, sans rappel, même si les CGV les oublient. Pour une somme réclamée, appliquer le taux convenu conforme. | C. com. L441-10, II, relu le 22/12/2026 |
 | Taux du 2d semestre 2026 | intérêt légal (créancier professionnel) 2,75 %, donc plancher 3 × 2,75 = 8,25 % ; BCE 2,40 % au 01/07/2026, donc taux de référence 12,40 % ; valable jusqu'au 31/12/2026 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle (arrêté publié au Journal officiel chaque semestre ; taux BCE du 1er janvier) | [arrêté du 26/06/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054341315) et [BCE, décision du 11/06/2026 applicable le 17/06](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp260611~4d41bd5e83.fr.html) ; 8,25 % et 12,40 % recoupés sur entreprendre.service-public.gouv.fr/vosdroits/F23211 (page vérifiée le 07/08/2026) |
 | Semestre précédent (1er semestre 2026) | intérêt légal 2,62 %, plancher 7,86 % ; BCE 2,15 %, taux de référence 12,15 % | arrêté du 15/12/2025 ; F23211 pour 12,15 % |
-| Indemnité forfaitaire de recouvrement (B2B) | 40 €, due par facture payée en retard, une seule fois quelle que soit la durée du retard, sans justificatif, en plus des pénalités ; non soumise à la TVA ; une indemnité complémentaire peut être demandée sur justificatifs | C. com. L441-10, II et D441-5 (en vigueur depuis le 01/01/2013) ; absence de TVA : entreprendre.service-public.gouv.fr/vosdroits/F23211 (page vérifiée le 07/08/2026) |
+| Indemnité forfaitaire de recouvrement (B2B) | 40 €, due de plein droit, même si les CGV l'oublient, par facture payée en retard, une seule fois quelle que soit la durée du retard, sans justificatif, en plus des pénalités ; non soumise à la TVA ; une indemnité complémentaire peut être demandée sur justificatifs ; ni l'une ni l'autre si une procédure collective du client interdit de payer à l'échéance | C. com. L441-10, II et D441-5 (depuis le 01/01/2013) ; absence de TVA : entreprendre.service-public.gouv.fr/vosdroits/F23211 (page vérifiée le 07/08/2026) |
 | Sanctions des délais, pénalités et indemnité (B2B) | amende administrative jusqu'à 75 000 € pour une entreprise individuelle (personne physique), 2 000 000 € pour une société ; le double en cas de réitération sous 2 ans | C. com. L441-16 ; montants relus sur F23211 (07/08/2026) |
-| Contenu des CGV entre professionnels | conditions de vente, barème des prix unitaires, réductions de prix, conditions de règlement (dont l'escompte éventuel, ou son absence) | C. com. L441-1 |
+| Contenu des CGV entre professionnels | conditions de vente, barème des prix unitaires, réductions de prix, conditions de règlement (dont l'escompte éventuel, ou son absence, que la facture doit aussi porter : L441-9) | C. com. L441-1 |
 | Livraison au consommateur | à la date ou dans le délai indiqué ; à défaut, sans retard injustifié et au plus tard 30 jours après la conclusion du contrat | C. conso. L216-1, L111-1 |
 | Garantie légale de conformité (consommateur seulement) | le vendeur répond des défauts de conformité qui apparaissent dans les 2 ans de la délivrance, y compris pour un bien d'occasion ; les défauts apparus dans les 24 mois (12 mois pour un bien d'occasion) sont présumés exister à la délivrance : c'est la présomption, pas la durée de la garantie. Le consommateur choisit entre réparation et remplacement ; mise en conformité dans un délai raisonnable d'au plus 30 jours après sa demande, sans frais (transport et main-d'œuvre compris) ; refus du vendeur seulement si impossible ou coût disproportionné, motivé par écrit ; à défaut de solution, réduction du prix ou résolution. Après une réparation, la garantie est prolongée de 6 mois (version en vigueur au 17/11/2026). Contrats conclus depuis le 01/01/2022. Hors conformité, la garantie des vices cachés (C. civ. 1641, action dans les 2 ans de la découverte, art. 1648) vaut aussi pour un acheteur professionnel | C. conso. L217-3, L217-7, L217-9 à L217-13, lus sur Légifrance le 18/11/2026 (version en vigueur depuis le 01/10/2021) |
 | Prolongation de 12 mois après réparation (à venir) | la directive (UE) 2024/1799 la prévoit, applicable au niveau européen depuis le 31/07/2026 ; au 17/11/2026 Légifrance donne encore 6 mois à L217-13 et service-public précise (10/09/2026) que la prolongation d'un an s'appliquera en France à compter de la transposition, dont aucun texte n'est publié. Ne jamais annoncer 12 mois comme déjà en vigueur : relire L217-13 le jour de la réponse | Légifrance L217-13 (18/11/2026) ; service-public.gouv.fr/particuliers/actualites/A19033 (mise à jour 10/09/2026) |
-| Rétractation (vente à distance ou hors établissement) | 14 jours calendaires, sans motif, à compter du lendemain de la réception du bien (du dernier bien ou lot en cas de livraisons séparées) ; si l'information sur la rétractation n'a pas été donnée, le délai est prolongé de 12 mois ; remboursement de la totalité des sommes, frais de livraison standard compris, au plus tard 14 jours après la décision de se rétracter (peut attendre la récupération du bien ou la preuve d'expédition), par le même moyen de paiement ; information préalable et formulaire type ; sur une interface en ligne, fonctionnalité gratuite « renoncer au contrat ici » et accusé de réception depuis le 19/06/2026 ; exceptions à qualifier (biens confectionnés selon les spécifications du client, biens périssables…). Qui paie le retour : relire L221-23 à L221-25 | C. conso. L221-18 (lu le 18/11/2026), L221-21 (version du 19/06/2026), L221-24, L221-5, L221-28 |
-| Médiation de la consommation | recours gratuit à un médiateur ; ses coordonnées figurent notamment dans les CGV ; manquement à l'information : amende administrative jusqu'à 3 000 € (personne physique) ou 15 000 € (personne morale) | C. conso. L612-1, L616-1, L641-1 |
-| Sanction du défaut d'information du consommateur à distance ou hors établissement | amende administrative jusqu'à 15 000 € (personne physique) ou 75 000 € (personne morale) ; ne pas la confondre avec l'amende du médiateur | C. conso. L242-10 (version du 19/06/2026) |
-| Clauses noires (contrat avec un consommateur) | réputées abusives sans discussion, notamment : supprimer ou réduire le droit à réparation du consommateur ; stipuler une date d'exécution indicative hors des cas prévus par la loi ; modifier seul la durée, les caractéristiques ou le prix ; inverser la charge de la preuve ; résilier à sa guise sans réciprocité | C. conso. R212-1, L212-1 |
+| Rétractation (vente à distance ou hors établissement) | 14 jours calendaires, sans motif, à compter du lendemain de la réception du bien (du dernier bien ou lot en cas de livraisons séparées) ; si l'information sur la rétractation n'a pas été donnée, le délai est prolongé de 12 mois ; remboursement de la totalité des sommes, frais de livraison standard compris, au plus tard 14 jours après que le vendeur a été informé de la rétractation (peut attendre la récupération du bien ou la preuve d'expédition, au premier des deux, sauf si le vendeur a proposé de reprendre lui-même le bien), par le même moyen de paiement ; information préalable et formulaire type ; sur une interface en ligne, fonctionnalité gratuite « renoncer au contrat ici » et accusé de réception depuis le 19/06/2026 ; exceptions à qualifier (biens confectionnés selon les spécifications du client, biens périssables…). Qui paie le retour : relire L221-23 à L221-25 | C. conso. L221-18 (lu le 18/11/2026), L221-21 (version du 19/06/2026), L221-24, L221-5, L221-28 |
+| Médiation de la consommation | recours gratuit à un médiateur ; ses coordonnées figurent notamment dans les CGV ; interdit d'obliger le consommateur à y passer avant le juge (la loi exige parfois elle-même un essai amiable avant le procès, dont les demandes jusqu'à 5 000 €, sauf exceptions comme l'urgence : CPC 750-1) ; manquement à l'information : amende administrative jusqu'à 3 000 € (personne physique) ou 15 000 € (personne morale) | C. conso. L612-1, L612-4 et CPC 750-1 (lus le 23/12/2026), L616-1, L641-1 |
+| Sanction du défaut d'information du consommateur à distance ou hors établissement | amende administrative jusqu'à 15 000 € (personne physique) ou 75 000 € (personne morale) ; ne pas la confondre avec l'amende du médiateur | C. conso. L242-10 (version du 28/05/2022, relue le 22/12/2026) |
+| Clauses noires (contrat avec un consommateur) | réputées abusives sans discussion, notamment : supprimer ou réduire le droit à réparation du consommateur ; modifier seul la durée, les caractéristiques ou le prix (admis si le contrat le prévoit : prix d'un contrat à durée indéterminée, client averti à temps pour résilier ; évolution technique sans hausse de prix ni perte de qualité, le client ayant pu y inscrire les caractéristiques essentielles pour lui) ; inverser la charge de la preuve ; résilier à sa guise sans réciprocité | C. conso. R212-1, R212-4, L212-1 |
 
-Les articles du Code de la consommation non datés dans la colonne de source n'ont pas de date de
-relecture propre : avant de citer un article dans un litige, le relire sur Légifrance.
+Article du Code de la consommation sans date ci-dessus : le relire avant de le citer.
 
-**Ne rien avancer de mémoire.** Un taux, un montant d'amende, une durée de garantie, un délai
-sectoriel ou une date d'entrée en vigueur qui n'est pas dans le tableau ci-dessus ne s'énonce pas
-comme acquis : dire qu'il n'est pas dans la fiche, donner l'adresse où le lire (Légifrance pour
-l'article, entreprendre.service-public.gouv.fr/vosdroits/F23211 pour les délais de paiement et
-leurs dérogations, service-public.gouv.fr pour la garantie) et le relire avant de le citer.
+**Au-delà du tableau** (taux, amende, garantie, délai sectoriel, entrée en vigueur), chercher le texte
+et donner son lien : Légifrance, entreprendre.service-public.gouv.fr/vosdroits/F23211 pour les délais
+de paiement et leurs dérogations, service-public.gouv.fr pour la garantie. Dire ce qui n'est pas vérifié.
 
 **Exemples chiffrés.**
 
@@ -100,9 +101,20 @@ leurs dérogations, service-public.gouv.fr pour la garantie) et le relire avant 
   sous le plancher de 8,25 % du 2d semestre 2026 : non conforme. « Taux légal + 5 points » :
   2,75 + 5 = 7,75 %, aussi sous le plancher. « 3 fois le taux de l'intérêt légal » : conforme
   à tout semestre.
-- « Payables à 90 jours à compter de la date de facture » : au-delà de 60 jours, non
-  conforme. « 60 jours fin de mois » : au-delà de 45 jours fin de mois, non conforme.
-  « 45 jours fin de mois » : admis s'il est expressément convenu.
+- « Payables à 90 jours à compter de la date de facture » : trop long dans le cas général
+  (60 jours) et en transport routier (30 jours) ; admis si le contrat l'écrit pour des jouets
+  vendus à un distributeur spécialisé et facturés de janvier à septembre (95 jours, mais 75
+  d'octobre à décembre), pour le solde de skis livrés avant la saison ou pour des biens achetés
+  en franchise de TVA et exportés hors de l'Union européenne. Donner ces cas, puis demander ce
+  qui est vendu et à qui.
+- « Payables à 60 jours » : conforme dans le cas général, non conforme pour un transporteur
+  (30 jours) ou un grossiste en fruits et légumes (30 jours après la livraison).
+  « 60 jours fin de mois » : au-delà de 45 jours fin de mois, non conforme dans le cas général,
+  admis pour du matériel agricole vendu à un distributeur. « 45 jours fin de mois » : admis s'il
+  est expressément convenu, sauf dans un secteur au maximum plus court. Deux façons de compter sont
+  admises (F23211, relue le 23/12/2026) : facture du 12 octobre 2026, 45 jours puis fin du mois, soit
+  le 30 novembre ; ou fin du mois puis 45 jours, soit le 15 décembre. Conseiller d'écrire laquelle
+  s'applique ; sinon, donner les deux dates.
 - Pénalités et indemnité d'une facture de 3 000 € TTC échue le 30/09/2026 et payée le
   18/11/2026 : 49 jours de retard (du lendemain de l'échéance au jour du paiement) ; au taux de
   référence du 2d semestre, 3 000 × 12,40 % × 49 / 365 = 49,94 € ; au plancher, 3 000 × 8,25 % ×
@@ -113,18 +125,20 @@ leurs dérogations, service-public.gouv.fr pour la garantie) et le relire avant 
   + 10 points », elle suit le semestre (12,15 % au 1er semestre 2026, 12,40 % au 2d) : signaler
   l'écart, et conseiller soit « trois fois le taux d'intérêt légal », soit « taux de refinancement
   de la BCE en vigueur au 1er jour du semestre + 10 points ».
-- Boutique en ligne sans mention du droit de rétractation : clause absente ; le délai
-  attendu est de 14 jours.
+- Boutique en ligne sans mention du droit de rétractation dans les CGV : clause absente. Si le
+  client n'a été informé nulle part dans son achat, son délai de 14 jours est prolongé de 12 mois ;
+  informé pendant cette prolongation, il a 14 jours à partir de ce moment (C. conso. L221-20, relu
+  le 22/12/2026). Exemple : bien reçu le 1er juin 2026 sans information, rétractation possible
+  jusqu'au 15 juin 2027 et non jusqu'au 15 juin 2026.
 
 ## Pièges fréquents
 
 - **Vérifier la présence d'une clause sans lire son chiffre.** « Pénalités de retard : 5 % l'an »
-  est présent et pourtant sous le plancher légal (8,25 % au 2d semestre 2026). Faire le calcul,
-  pas à l'œil.
-- **Dire « 90 jours est interdit » sans connaître le secteur.** Le plafond général est de 60 jours,
-  mais des secteurs ont plus long (sports de glisse sur neige, jouets, matériel agricole,
-  horlogerie, cuir) et l'export hors UE en franchise de TVA peut aller à 90 jours : donner la
-  règle générale, les exceptions, et demander le secteur et la destination avant de conclure.
+  est présent et pourtant sous le plancher légal (8,25 % au 2d semestre 2026). Faire le calcul.
+- **Conclure sur un délai sans connaître le secteur, dans un sens ou dans l'autre.** « 90 jours »
+  n'est pas toujours interdit et « 60 jours » n'est pas toujours permis (tableau) : donner la
+  règle générale, les cas qui changent la réponse avec leur condition, puis demander ce qui est
+  vendu, à qui et la destination.
 - **Prendre le plancher pour le taux à réclamer.** 8,25 % est un minimum ; le taux de référence
   (12,40 %) s'applique quand les CGV s'y réfèrent ou se taisent.
 - **Remplacer le délai de 30 jours** de mise en conformité par un « délai raisonnable », ou annoncer
@@ -133,8 +147,9 @@ leurs dérogations, service-public.gouv.fr pour la garantie) et le relire avant 
   médiateur, elles sont incomplètes pour un particulier.
 - **Promettre « ni repris ni échangé »** à un consommateur en vente à distance : c'est une
   exclusion de la rétractation, valable seulement pour certaines catégories de produits.
-- **Écrire un délai de livraison « à titre indicatif »** vis-à-vis d'un consommateur : formulation
-  de la liste noire des clauses abusives.
+- **Écrire un délai de livraison « à titre indicatif »** vis-à-vis d'un consommateur : clause
+  présumée abusive, sauf si la loi autorise une date indicative ou si le vendeur apporte la preuve
+  contraire (C. conso. R212-2, 7°, relu le 22/12/2026), et non interdite d'office. La remplacer par une date ou un délai.
 - **Citer la garantie légale et l'écarter deux articles plus loin** (produits soldés, occasion).
 - **Juger « conforme » un texte incomplet** : dire ce qui n'a pas été contrôlé (la liste
   « ce qui n'est pas contrôlé ») et la rendre au client.
@@ -184,8 +199,10 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul part
 
 Entrée, en mots simples : `texte`, `cible` (`professionnel`, `particulier` ou `mixte`),
 `vente_a_distance` et `hors_etablissement` (vrai ou faux, seulement si on le sait), `objet`
-(`biens_neufs`, `biens_occasion`, `services`, `contenu_numerique`), `secteur`, `date` (le
-taux d'intérêt légal dépend du semestre). Ce qu'on ignore, on ne le met pas : l'outil
+(`biens_neufs`, `biens_occasion`, `services`, `contenu_numerique`), `secteur` (l'activité en
+quelques mots : elle peut changer le délai de paiement), `delai_sectoriel` (le cas du tableau qui
+s'applique, une fois confirmé par la personne, ou `aucun`), `date` (le taux d'intérêt légal
+dépend du semestre). Ce qu'on ignore, on ne le met pas : l'outil
 demande seulement ce qui change le verdict. Sans texte, il rend les clauses exigées.
 
 Sortie : `verdict` (`a_corriger`, `incomplet`, `conforme_sur_les_points_controles` : jamais

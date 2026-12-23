@@ -4,7 +4,7 @@ description: "Rembourser des notes de frais et des kilomètres. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 09/10/2026 et le 13/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 09/10/2026 et le 23/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Rembourser des notes de frais et des kilomètres
 
@@ -34,13 +34,13 @@ total exonéré, une seule d'abord.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
-| Statut : salarié, dirigeant assimilé salarié (président de SAS), dirigeant non salarié (entrepreneur individuel, gérant majoritaire) | Les limites d'exonération ne valent que pour les salariés ; un dirigeant non salarié relève de ses frais réels déductibles |
+| Statut : salarié, dirigeant assimilé salarié (président de SAS), dirigeant non salarié (entrepreneur individuel, gérant majoritaire) | Les forfaits de repas et de nuit ne valent que pour les salariés ; un président ou dirigeant de SAS ou de SASU a droit au barème kilométrique, mais ses repas et ses nuits se remboursent au réel sur justificatif ; le forfait ne s'ouvre à lui que s'il remplit toutes ces conditions : un contrat de travail en plus du mandat, une rémunération versée à ce titre et distincte de celle du mandat, l'affiliation à l'assurance chômage pour ce contrat ; et seulement pour les frais de ce travail salarié (arrêté du 4 septembre 2025, art. 1 et 2 ; Bulletin officiel de la sécurité sociale, frais professionnels, § 90, 130 et 140, lus le 22/12/2026) ; un dirigeant non salarié relève de ses frais réels déductibles |
 | Pour chaque véhicule : voiture, moto ou cyclomoteur ; puissance fiscale ; électrique ou non ; personnel ou de l'entreprise | Décide la ligne du barème, la majoration de 20 %, et s'il y a des indemnités kilométriques |
 | Pour chaque déplacement : date, kilomètres, véhicule | La tranche dépend du total de l'année pour le véhicule, pas du trajet |
 | Kilomètres déjà faits avant la liste, dans la même année | Décalent le cumul annuel, donc la tranche |
 | Indemnité réellement versée (par kilomètre ou au total) | Sans elle, l'indemnité est supposée égale au barème et rien ne dépasse |
 | Pour chaque frais : nature, montant TTC, taux de TVA, date | Le plafond et la TVA en dépendent |
-| Justificatif (ticket, facture) de chaque frais | Avec lui, le remboursement réel est exonéré à hauteur de la dépense ; sans lui, seul le plafond forfaitaire l'est |
+| Justificatif (ticket, facture) de chaque frais | Avec lui, le remboursement réel est exonéré à hauteur de la dépense ; sans lui, seul le plafond forfaitaire l'est, et pour un salarié seulement : rien pour un président ou dirigeant de SAS ou de SASU au titre de son mandat |
 | Repas : au restaurant par contrainte, hors restaurant, sur le lieu de travail, en grand déplacement | Le plafond est de 21,40 €, 10,40 €, 7,50 € ou dégressif |
 | Hébergement : Paris et petite couronne ou non, rang du mois de séjour | Le plafond de la nuit en dépend |
 | Facture au nom de l'entreprise avec la TVA | Condition de la TVA récupérable |
@@ -66,7 +66,7 @@ total exonéré, une seule d'abord.
 6. **Frais réels sur justificatifs : exonérés sous conditions.** L'exonération du montant réel suppose que les conditions du déplacement soient réunies (déplacement empêchant de rentrer, dépense engagée dans l'intérêt de l'entreprise,
    justificatif, montant non supérieur à la dépense). Écrire « exonéré sous ces conditions », jamais « exonéré en totalité » sans réserve.
 7. **Le forfait repas se choisit sur la situation réelle.** Chaque limite suppose sa condition (tableau des repas plus bas). Ne pas retenir 10,40 € par défaut : poser la question « où le salarié déjeune-t-il, et pouvait-il rentrer ou
-   déjeuner sur place ? ». Si le montant versé dépasse la limite, la différence, par repas, est l'assiette réintégrée ; les cotisations qui s'y appliquent dépendent de taux que la fiche ne donne pas : le dire et renvoyer à urssaf.fr, sans fourchette
+   déjeuner sur place ? ». Si le montant versé dépasse la limite, la différence, par repas, est l'assiette réintégrée, sauf dépense réelle plus élevée et prouvée ; les cotisations qui s'y appliquent dépendent de taux que la fiche ne donne pas : le dire et renvoyer à urssaf.fr, sans fourchette
    inventée.
 8. **Question « quelque chose a-t-il changé ? ».** Répondre sur chaque poste : barème kilométrique du secteur privé (inchangé), plafonds de repas (relevés au 1er janvier 2026), grand déplacement, et une mesure qui ne concerne pas
    l'interlocuteur (la hausse temporaire de 3,2 % des indemnités kilométriques vise les seuls personnels de l'État, du 1er juin au 31 décembre 2026 : service-public.gouv.fr, A18943, lu le 18/11/2026). Citer les pages officielles lues.
@@ -75,9 +75,9 @@ total exonéré, une seule d'abord.
 ## Connaissances du métier
 
 **La réponse courte.** Les indemnités kilométriques d'un salarié qui utilise son véhicule personnel sont exonérées de cotisations dans la limite du barème
-kilométrique fiscal ; ce qui dépasse est réintégré dans l'assiette des cotisations (Urssaf, page Indemnités kilométriques,
-lue le 29/11/2026). Les frais de repas et de grand déplacement sont exonérés, soit pour leur montant réel sur justificatif,
-soit dans la limite d'un plafond forfaitaire fixé par l'Urssaf chaque année.
+kilométrique fiscal ; ce qui dépasse est réintégré dans l'assiette des cotisations, sauf si l'employeur prouve des dépenses réelles plus élevées : ne jamais présenter ce montant comme définitif (Urssaf, page Indemnités kilométriques,
+lue le 29/11/2026 ; BOSS, frais professionnels, § 120, 270 et 400, lu le 22/12/2026). Les frais de repas et de grand déplacement sont exonérés, soit pour leur montant réel sur justificatif,
+soit, pour un salarié, dans la limite d'un plafond forfaitaire fixé par l'Urssaf chaque année (un président de SAS ou de SASU, au titre de son mandat, n'a que le montant réel justifié).
 
 **Ce que le calcul apporte que le texte seul ne donne pas.** Le barème est une formule par tranche sur la distance **annuelle** du véhicule. Chaque déplacement
 y prend une part, qui dépend de ce qui a déjà été parcouru depuis le 1er janvier : le même trajet de 1 200 km rapporte 763,20 € en première tranche (5 CV, sous 5 000 km
@@ -121,26 +121,28 @@ Le plafond de 21,10 € est celui de 2025 : toute réponse qui l'emploie pour 20
 
 **Le grand déplacement.** Il suppose que le salarié ne puisse pas rentrer chaque jour : lieu de travail à au moins 50 km de sa résidence (aller) et
 transports en commun ne permettant pas le trajet en moins de 1 h 30 (Urssaf, annexe lue le 29/11/2026). Limites par repas et par
-nuit (logement et petit déjeuner) en métropole, 2026, dégressives selon le mois du séjour sur le même lieu (15 % de moins du 4e au 24e mois, 30 % du 25e au 72e mois) :
+nuit (logement et petit déjeuner) en métropole, 2026, dégressives selon le mois du séjour sur le même lieu (15 % de moins du 4e au 24e mois, 30 % à partir du 25e mois) :
 
-| | 3 premiers mois | 4e au 24e mois | 25e au 72e mois |
+| | 3 premiers mois | 4e au 24e mois | 25e au 60e mois ; du 61e au 72e, non acquis : textes divergents, voir sous le tableau |
 | --- | --- | --- | --- |
 | Repas | 21,40 € | 18,20 € | 15,00 € |
 | Nuit à Paris, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne | 76,60 € | 65,10 € | 53,60 € |
 | Nuit dans les autres départements | 56,80 € | 48,30 € | 39,80 € |
 
-Au-delà de 72 mois sur le même lieu, il n'y a plus de forfait : l'outil dit « à confirmer ». Le montant de la nuit hors Paris diffère selon les pages relevées
+Du 61e au 72e mois, les textes officiels divergent : l'arrêté du 4 septembre 2025 (art. 5, II) arrête l'exonération au 60e mois ; le Bulletin officiel de la sécurité sociale (frais professionnels, § 1300) l'ouvre pendant six ans et l'Urssaf publie un montant jusqu'au 72e mois (lus le 22/12/2026). Ne pas l'annoncer comme acquise : demander une réponse écrite à l'Urssaf, ou rembourser au réel sur justificatifs. Au-delà de 72 mois, plus de forfait : l'outil dit « à confirmer ». Le montant de la nuit hors Paris diffère selon les pages relevées
 (56,80 € ou 56,10 €) : 56,80 € est retenu car ses deux abattements concordent ; lire le montant sur la page Urssaf avant d'agir.
 
 **Justificatif ou forfait.** Un remboursement de frais réels sur justificatifs (repas, nuit, péage, stationnement, carburant d'un véhicule de l'entreprise),
 engagé dans l'intérêt de l'entreprise et dans les conditions du déplacement, est exonéré pour son montant réel, sans plafond forfaitaire ; il ne l'est pas si ces conditions manquent. Sans justificatif, seul le plafond forfaitaire est exonéré et la suite est
 réintégrée dans l'assiette des cotisations et de la CSG-CRDS, déclarée en paie (Urssaf, page Les frais professionnels, lue le 29/11/2026).
 Un remboursement supérieur à la dépense réelle est réintégré pour la différence. Quand le justificatif change le total, l'outil donne les deux montants.
+**Président ou dirigeant de SAS ou de SASU, au titre de son mandat : aucun forfait de repas ni de nuit.** Sans justificatif, rien n'est exonéré ; avec, la dépense réelle. Pour un repas de 25 € et une nuit de 120 € hors Paris sans justificatifs :
+0 € exonéré et 145 € réintégrés s'ils lui sont versés, ou 145 € exonérés avec les deux justificatifs. L'outil le calcule ainsi, sauf si `contrat_de_travail_distinct` est déclaré. Les conditions qui ouvrent le forfait à un mandataire également salarié sont dans « Les faits du calcul ».
 
-**La requalification.** La part réintégrée se déclare dans la paie du mois où elle est versée ; les cotisations se paient au plus tard le 5 ou le 15 du mois suivant selon
-l'effectif (Code de la sécurité sociale, art. R243-6, relevé le 28/09/2026, avec le calendrier des jours fériés d'OriginSkill). L'outil date cette échéance, signale un samedi,
-un dimanche ou un jour férié, et renvoie alors au calendrier officiel des déclarations de net-entreprises, qui peut reporter l'échéance au jour ouvré
-suivant (lu le 09/10/2026 : DSN d'octobre 2026 exigible le lundi 16 novembre) ; il ne calcule pas lui-même ce report. Il ne calcule pas le montant des cotisations, seulement la base réintégrée.
+**La requalification.** La part réintégrée se déclare dans la paie du mois où elle est versée ; les cotisations se paient le mois qui suit la période travaillée, jamais compté depuis le versement :
+le 5 au plus tard si l'entreprise a au moins 50 salariés et paie dans le mois travaillé, le 15 sinon (Code de la sécurité sociale, art. R243-6, II, relu le 22/12/2026) ; sous 11 salariés avec l'option trimestrielle, le 15 du premier mois du trimestre qui suit la période travaillée (15 janvier, 15 avril, 15 juillet, 15 octobre ; art. R243-6-1, lu le 23/12/2026) ; option non connue : donner les deux dates. Une page [Service Public](https://entreprendre.service-public.gouv.fr/actualites/A17932) (lue le 22/12/2026) compte depuis le mois où la paie est versée : si elle l'est le mois suivant, garder la date du décret, la plus proche, et la faire confirmer par l'Urssaf. L'outil date cette échéance ; si elle tombe un samedi,
+un dimanche ou un jour férié, elle passe au jour ouvrable suivant (Urssaf, « Déclarer en DSN », lu le 22/12/2026) : le dimanche 15 novembre 2026 devient
+le lundi 16 novembre, date que fixe aussi le calendrier officiel des déclarations de net-entreprises (lu le 09/10/2026). Il ne calcule pas le montant des cotisations, seulement la base réintégrée.
 
 **La TVA suit la facture, pas le remboursement.**
 
@@ -148,8 +150,9 @@ suivant (lu le 09/10/2026 : DSN d'octobre 2026 exigible le lundi 16 novembre) ; 
 - *Hébergement* (nuit d'hôtel) du personnel et des dirigeants : TVA exclue du droit à déduction (CGI, annexe II, art. 206, IV) ; elle reste déductible pour des tiers (clients).
 - *Restaurant* : TVA déductible si la dépense est engagée dans l'intérêt de l'entreprise et justifiée par une facture ou un ticket au nom de l'entreprise, avec la TVA, le nom
   des participants et l'objet du repas. Le taux de TVA se lit sur le justificatif.
-- *Carburant d'un véhicule de l'entreprise* : 80 % de la TVA déductible pour un véhicule de tourisme (essence ou gazole), 100 % pour un utilitaire ; la recharge électrique 100 %
-  (BOFiP, BOI-TVA-DED-30-30-60, lu le 29/11/2026, pour le carburant ; la recharge électrique n'y est pas traitée : pages concordantes, à relire).
+- *Carburant d'un véhicule de l'entreprise* : 80 % de la TVA déductible pour un véhicule de tourisme (essence ou gazole), 100 % pour un utilitaire ; la recharge d'un véhicule de tourisme 100 %
+  s'il est exclusivement électrique, aucune TVA s'il est hybride rechargeable : 120 € de recharge, 20 € récupérables dans le premier cas, 0 € dans le second. Sans savoir lequel, demander
+  (BOFiP, BOI-TVA-DED-30-30-40 ; [CGI 273 septies B](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304317), lus le 23/12/2026).
 - *Péages* : TVA déductible quelle que soit la catégorie du véhicule (voiture de tourisme de l'entreprise, voiture de location, voiture personnelle du salarié
   remboursée en plus des indemnités kilométriques, utilitaire), pour un déplacement utile à l'activité, sur un reçu portant l'identification complète de
   l'entreprise, l'immatriculation du véhicule, son utilisateur et l'objet du déplacement (BOFiP, BOI-TVA-DED-40-40, § 330, lu le 11/12/2026). Aucune
@@ -158,7 +161,7 @@ suivant (lu le 09/10/2026 : DSN d'octobre 2026 exigible le lundi 16 novembre) ; 
 - *Franchise en base de TVA* : aucune TVA déductible, donc aucune TVA récupérable (règle de TVA d'OriginSkill).
 
 **Le dirigeant non salarié.** Un entrepreneur individuel ou un gérant majoritaire n'est pas un salarié : les limites d'exonération ne lui sont pas applicables. Le barème sert à
-évaluer ses frais réels déductibles ; l'outil chiffre le barème et ne dit ni exonération ni requalification. La frontière avec la rémunération se règle avec l'expert-comptable.
+évaluer ses frais réels déductibles, sauf en micro-entreprise, où aucun frais ne se déduit pour son montant réel (impots.gouv.fr, lu le 23/12/2026) : l'abattement forfaitaire le couvre déjà. Régime non connu : dire les deux cas. L'outil chiffre le barème, met la déduction à zéro si `micro_entreprise` est vrai, et ne dit ni exonération ni requalification. La frontière avec la rémunération se règle avec l'expert-comptable.
 
 **Pratiques et désaccords.** Les voix relevées ne disent pas la même chose du forfait et du réel, ni du choix entre indemnités kilométriques et frais réels du véhicule.
 Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-desaccords.md).
@@ -166,7 +169,7 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
 ## Pièges fréquents
 
 - **Appliquer le barème trajet par trajet.** Il se calcule sur la distance annuelle du véhicule : le premier trajet de janvier et celui de décembre ne valent pas la même somme.
-- **Payer un taux au kilomètre unique au-dessus du barème.** Un taux fixe de 0,60 € dépasse le barème d'un 5 CV au-delà d'environ 5 740 km sur l'année : la partie excédentaire est requalifiée.
+- **Payer un taux au kilomètre unique au-dessus du barème.** Un taux fixe de 0,60 € dépasse le barème d'un 5 CV au-delà d'environ 5 740 km sur l'année : la partie excédentaire est requalifiée, sauf dépenses réelles plus élevées et prouvées.
 - **Rembourser le carburant en plus des indemnités kilométriques.** Le barème le couvre déjà ; seuls péages et stationnement s'ajoutent, sur justificatif.
 - **Verser des indemnités kilométriques pour le trajet domicile-travail sans vérifier que le salarié est contraint d'utiliser son véhicule.** La simple convenance personnelle n'ouvre pas l'exonération (BOSS, frais professionnels, § 415 et § 820).
 - **Oublier la puissance fiscale** (ligne P.6 de la carte grise) ou confondre avec la puissance réelle : la ligne du barème en dépend.
@@ -179,10 +182,10 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
 - **Croire que la TVA d'un hôtel se récupère.** Elle ne se récupère pas pour le personnel ni les dirigeants.
 - **Compter de la TVA récupérable sans facture au nom de l'entreprise**, ou dans une entreprise en franchise en base.
 - **Oublier que le grand déplacement a ses conditions** (50 km et 1 h 30) et qu'il est dégressif après le 3e mois.
-- **Appliquer les limites des salariés à un dirigeant non salarié.**
+- **Appliquer les limites des salariés à un dirigeant non salarié**, ou accorder un forfait de repas ou de nuit à un président de SAS ou SASU au titre de son mandat.
 - **Utiliser le barème d'une autre année.** Les valeurs de la fiche sont celles de 2026 (repas, nuits) et du barème des dépenses de 2025.
 - **Prendre la revalorisation de 3,2 % des agents de l'État pour une règle générale** : elle ne vise pas les salariés du privé.
-- **Croire que le barème forfaitaire dispense de prouver les déplacements, ou jeter les justificatifs trop tôt** (remesure du 02/12/2026). Le forfait dispense de justifier la dépense réelle, pas le déplacement : la réalité du trajet professionnel et les kilomètres se prouvent (règle de réponse 4 ci-dessus), sinon l'indemnité est réintégrée. Conserver le relevé des trajets et les pièces au moins six ans : pour l'Urssaf, à compter de leur établissement (CSS L243-16, version du 23/12/2018) ; pour le fisc, six ans à compter de la dernière opération (LPF L102 B, version en vigueur au 02/12/2026), porté à **dix ans** pour les pièces dont le délai expire après le 01/01/2027 (version à venir du même article, lue sur Légifrance le 02/12/2026). Conseiller de garder dix ans.
+- **Croire que le barème forfaitaire dispense de prouver les déplacements, ou jeter les justificatifs trop tôt** (remesure du 02/12/2026). Le forfait dispense de justifier la dépense réelle, pas le déplacement : la réalité du trajet professionnel et les kilomètres se prouvent (règle de réponse 4 ci-dessus), sinon l'indemnité est réintégrée. Conserver le relevé des trajets et les pièces au moins six ans : pour l'Urssaf, à compter de leur établissement (CSS L243-16, version du 23/12/2018) ; pour le fisc, six ans à compter de la dernière opération inscrite sur un registre ou de l'établissement de la pièce (LPF L102 B, version en vigueur au 02/12/2026), porté à **dix ans** pour les pièces dont le délai expire après le 01/01/2027 (version à venir du même article, lue sur Légifrance le 02/12/2026). Les pièces comptables se gardent déjà dix ans (C. com. L123-22, lu le 22/12/2026) : conseiller dix ans pour tout.
 - **Trancher le cas d'un salarié qui roule avec sa voiture sans savoir si le trajet est professionnel ou domicile-travail** (remesure du 03/12/2026). Demander d'abord la nature des trajets. Un déplacement professionnel ouvre les indemnités kilométriques au barème. Le trajet domicile-travail suit d'autres conditions : lorsque le salarié est contraint d'utiliser son véhicule, l'employeur peut lui verser soit une prime carburant ou recharge, soit des indemnités kilométriques (BOSS, frais professionnels, § 820, version au 01/01/2026, lu le 03/12/2026). La prime est facultative (C. trav. L3261-3), fixée par accord ou, à défaut, par décision de l'employeur (L3261-4), selon les mêmes modalités pour tous les salariés éligibles et en fonction de la distance (R3261-11). En droit commun, elle est réservée aux salariés remplissant les conditions de L3261-3 et ne se cumule pas avec la prise en charge de l'abonnement de transport public. **Pour les sommes versées jusqu'au 31/12/2026**, ces conditions d'éligibilité sont assouplies et ce non-cumul est suspendu, pour le carburant comme pour la recharge électrique (BOSS, communiqué du 30/10/2026 ; modalités à préciser par le projet de loi de finances pour 2027). Exonération de cotisations et contributions sociales en droit commun : 600 € par an et par salarié au total pour le carburant, la recharge électrique et le forfait mobilités durables, dont 300 € au plus pour le carburant ; 900 € (ou le montant de l'abonnement s'il est supérieur) en cas de cumul du forfait mobilités durables avec l'abonnement de transport public. Pour les sommes versées jusqu'au 31/12/2026, ces montants sont portés à **1 000 €** (décret n° 2026-974 du 20/10/2026, art. 2) ; le plafond est annuel, sans prorata, et les sommes déjà versées en 2026 comptent (BOSS, 30/10/2026). Pour l'impôt sur le revenu, le texte en vigueur au 03/12/2026 reste à 600 € dont 300 € pour le carburant (CGI art. 81, 19° ter b) : ne pas affirmer un relèvement à 1 000 €. Ne jamais dire qu'une somme domicile-travail est « impossible » sans avoir présenté ces deux voies.
 
 ## Méthodes proposées (jamais imposées)
@@ -222,8 +225,8 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul des 
 | --- | --- | --- |
 | `notes_de_frais_calculer` (nom servi : `originskill_notes_de_frais_calculer`) | Les indemnités kilométriques ligne par ligne (cumul annuel, tranche, part de chaque déplacement, majoration électrique), les limites d'exonération des repas et des nuits avec et sans justificatif, la TVA de chaque frais et la part récupérable, le total non soumis à cotisations, la part requalifiée, le reste à confirmer, la date de paiement des cotisations | Dès qu'il y a un barème à appliquer sur une année, un plafond à comparer, une TVA à dire ou un total à donner |
 
-Entrées principales : `statut`, `vehicules` (`id`, `type`, `puissance_fiscale`, `electrique`, `propriete`, `taux_paye_par_km`, `km_deja_parcourus`), `deplacements` (`date` AAAA-MM-JJ, `kilometres`, `vehicule`, `trajet`),
-`frais` (`date`, `nature`, `situation`, `montant_ttc` ou `montant_ht` avec `taux_tva_pct`, `montant_rembourse`, `justificatif`, `facture_au_nom_entreprise`, `zone_hebergement`, `mois_de_sejour`), `regime_tva`, `effectif`, `mois_de_paie`.
+Entrées principales : `statut`, `vehicules` (`id`, `type`, `puissance_fiscale`, `electrique`, `propriete`, `taux_paye_par_km`, `km_deja_parcourus`, `depenses_reelles_justifiees`), `deplacements` (`date` AAAA-MM-JJ, `kilometres`, `vehicule`, `trajet`),
+`frais` (`date`, `nature`, `situation`, `montant_ttc` ou `montant_ht` avec `taux_tva_pct`, `montant_rembourse`, `justificatif`, `facture_au_nom_entreprise`, `zone_hebergement`, `mois_de_sejour`), `regime_tva`, `effectif`, `mois_de_paie`, `decalage_paie`, `paiement_trimestriel`, `micro_entreprise`.
 Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence ; un montant TTC ou HT, une virgule décimale, des dates AAAA-MM-JJ sont acceptés.
 
 Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases ; `synthese` donne le total remboursé, le total non soumis à cotisations, le total requalifié, le reste à confirmer et la TVA ;
@@ -236,15 +239,14 @@ L'outil calcule et range ; il ne rédige rien, ne juge pas la réalité professi
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les faits. Il prend, avec les mêmes noms que la mémoire d'entreprise, trois faits :
+Le calcul peut se faire sans mémoire : on lui donne les faits. Il prend, avec les mêmes noms que la mémoire d'entreprise, trois faits :
 
 - `regime_tva` (`reel_normal`, `reel_simplifie` ou `franchise` dans la mémoire ; l'outil accepte aussi `mini_reel` et `franchise_en_base`) : en franchise en base, aucune TVA n'est récupérable ;
 - `forme_juridique` : `EI` donne un dirigeant non salarié ; `SAS`, `SASU` et `SA` un dirigeant assimilé salarié ; les autres formes (SARL, EURL) ne décident pas et la question du statut est posée ;
-- `effectif` : le jour de paiement des cotisations (5 ou 15 du mois suivant) sur la part requalifiée.
+- `effectif` : le jour de paiement des cotisations (5 ou 15 du mois qui suit la période travaillée) sur la part requalifiée.
 
 Un dossier de faits collé tel quel est accepté ; les faits sans effet sur des notes de frais (raison sociale, clôture, activité) sont ignorés sans bruit. Véhicules, déplacements et frais ne sont pas des faits de la
-liste fermée de la mémoire : ils se redonnent à chaque calcul, ou se déposent comme texte (mémoire brute, type `autre`) pour refaire le calcul du mois suivant sans tout redemander. Un fait lu dans la mémoire
-n'est plus vrai après un changement : le confirmer. Rien n'est écrit dans la mémoire sans validation humaine.
+liste fermée de la mémoire : ils se redonnent à chaque calcul, ou se déposent comme texte (mémoire brute, type `autre`) pour refaire le calcul du mois suivant sans tout redemander. Après un changement, confirmer seulement le fait qu'il touche ; les autres restent valables. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

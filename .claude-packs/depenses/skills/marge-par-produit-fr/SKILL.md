@@ -4,7 +4,7 @@ description: "Savoir quels produits ou clients me rapportent vraiment. Méthode 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite sans date de référence des règles.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées du 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Savoir quels produits ou clients me rapportent vraiment
 
@@ -54,11 +54,11 @@ Quand **ne pas** l'utiliser : fixer le prix d'un seul produit, sa remise maximal
 
 La marge d'une ligne est son chiffre d'affaires hors taxes moins ses coûts variables. Elle sert à couvrir les charges fixes : une ligne se juge sur ce qu'elle apporte à ces charges, pas sur le résultat qu'un tableau lui attribue après répartition des charges communes ; seules comptent les charges fixes évitables. Arrêter une ligne ne vaut que si sa marge est inférieure aux seules charges fixes qui disparaîtraient avec elle.
 
-- *Taux de marque et taux de marge ne sont jamais les mêmes nombres.* Un produit vendu 300 € HT pour 100 € de coût variable a 200 € de marge : 66,67 % du prix (taux de marque) et 200 % du coût (taux de marge), jamais « 300 % ». Un coefficient 3 sur le coût donne ces deux nombres.
+- *Taux de marque et taux de marge ont des bases différentes : ils ne sont égaux, avant arrondi, que si la marge est nulle.* Un produit vendu 300 € HT pour 100 € de coût variable a 200 € de marge : 66,67 % du prix (taux de marque) et 200 % du coût (taux de marge), jamais « 300 % ». Un coefficient 3 sur le coût donne ces deux nombres.
 - *La contribution n'est pas le résultat réparti.* Exemple fictif d'une boutique avec trois lignes, 6 000 € de charges fixes sur la période : les Mugs (10 000 € de chiffre d'affaires, 4 000 € de coûts variables) rapportent 6 000 € ; les Assiettes (6 000 €, 5 000 €, plus un entrepôt dédié de 1 500 € qui disparaîtrait avec elles) rapportent 1 000 € de marge mais 1 500 € de charges évitables : contribution de moins 500 € ; les Coffrets (4 000 €, 4 500 €) ont une marge négative de moins 500 €. Total : 6 500 € de marge sur 20 000 € de chiffre d'affaires, résultat de 500 €, seuil de rentabilité de 18 461,54 €. Arrêter les Assiettes et les Coffrets gagnerait 1 000 € : résultat de 1 500 €. Le tableau qui répartit les 4 500 € de charges communes au prorata du chiffre d'affaires montre les Assiettes à moins 1 850 € : c'est une présentation, pas une cause ; arrêter les Assiettes ne supprime pas leur part des 4 500 €. À réserver au cas où la personne n'a donné aucun chiffre.
 - *Le seuil de rentabilité dépend du mélange.* Charges fixes divisées par le taux de marque moyen pondéré de toutes les lignes (marge totale sur chiffre d'affaires total) ; si la part des lignes change, le seuil change. Une moyenne peut cacher deux segments : calculer la marge de chaque ligne avant de lire la moyenne.
 - *Un client ou un projet se mesure avec ce qu'il consomme.* Remises, retouches, livraisons express, support, heures passées : tout ce qui n'est pas facturé est un coût variable de ce client. Sans eux, la marge est trop belle.
-- *La courbe cumulée montre où l'argent se perd.* Lignes triées de la plus à la moins contributive : la courbe monte puis redescend ; l'écart entre son pic et son point final est ce que coûtent les lignes sous leurs charges évitables. Le repère de 20 % de lignes très rentables, 60 % proches de l'équilibre et 20 % déficitaires est un ordre de grandeur constaté, pas une règle ; ne pas le citer comme norme ni l'appliquer à un catalogue de moins de cinq lignes.
+- *La courbe cumulée montre où l'argent se perd.* Lignes triées de la plus à la moins contributive : la courbe monte puis redescend ; l'écart entre son pic et son point final est ce que coûtent les lignes sous leurs charges évitables. Le repère de 20 % de clients très rentables, 70 % proches de l'équilibre et 10 % déficitaires est un ordre de grandeur constaté, pas une règle ; il vient d'une étude sur des **clients** : ne pas l'appliquer à des produits ou à des projets, ni à moins de cinq clients.
 - *Quand une ressource limite l'activité, le classement change.* Trois lignes : P1 rapporte 600 € de marge pour 10 heures (60 € par heure), P2 400 € pour 20 heures (20 € par heure), P3 450 € pour 5 heures (90 € par heure) ; on ne dispose que de 20 heures pour 35 demandées. Le classement par marge totale met P1 en tête ; le classement par heure donne P3, P1, puis un quart de P2 : 1 150 € de marge, contre 828,57 € en réduisant toutes les lignes pareil. Si la capacité n'est pas saturée, ce classement ne s'applique pas : demander d'abord si l'équipe ou la machine a du creux.
 
 ## Les désaccords qui changent la décision
@@ -119,7 +119,7 @@ L'outil calcule et classe ; il ne décide pas d'arrêter un produit, ne produit 
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les lignes. Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé ; un dossier de faits collé tel quel est accepté et ces faits sont ignorés sans bruit. Les lignes, les montants et les charges fixes ne sont pas des faits de cette liste : ils se redonnent, ou se déposent comme texte (mémoire brute, type `autre`). Rien n'est écrit dans la mémoire sans validation humaine.
+Le calcul se fait sans mémoire : on lui donne les lignes. Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé ; un dossier de faits collé tel quel est accepté et ces faits sont ignorés sans bruit. Les lignes, les montants et les charges fixes ne sont pas des faits de cette liste : ils se redonnent, ou se déposent comme texte (mémoire brute, type `autre`). Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Contrat de réponse (3 règles fixes)
 

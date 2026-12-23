@@ -4,7 +4,7 @@ description: "Prévoir ses ventes à partir de son pipeline. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 11/10/2026 et le 11/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Prévoir ses ventes à partir de son pipeline
 
@@ -153,7 +153,7 @@ Ne pas écrire « la cause est ... » sans ce test.
 
 Parmi les faits validés, la fiche consomme le résumé de l'offre, la clientèle visée et le panier moyen ; pour la liste des affaires, les taux d'étape et l'objectif, elle lit la mémoire avec `originskill_memoire_lire`, couche « tout », et dit « d'après votre mémoire : ... » quand elle y trouve quelque chose. Un fait absent donne une question, jamais une invention.
 **Mémoire vide, non lue ou indisponible : ne pas l'annoncer** ; partir de ce que la personne dit, sauf si elle demande ce que l'assistant retient d'elle.
-Après la séance, **proposer** en une phrase, seulement s'il y a quelque chose à garder et à la validation explicite : la définition des étapes (page de mémoire, `originskill_memoire_wiki`) ; l'export des affaires et les taux mesurés avec leur date (`originskill_memoire_brut`, type `autre`) ; la prévision du trimestre et, plus tard, le réalisé. Le panier moyen se propose avec `originskill_memoire`, statut « proposé ».
+Après la séance, **noter**, sauf réglage contraire et seulement s'il y a quelque chose à garder, ce que la personne a donné ou retenu, avec son origine (ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) : la définition des étapes (page de mémoire, `originskill_memoire_wiki`) ; l'export des affaires, sans coordonnées ni commentaire sur un client, et les taux mesurés avec leur date (`originskill_memoire_brut`, type `autre`) ; la prévision du trimestre et, plus tard, le réalisé. Le panier moyen que la personne affirme se note avec `originskill_memoire`. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Sans abonnement et documents
 

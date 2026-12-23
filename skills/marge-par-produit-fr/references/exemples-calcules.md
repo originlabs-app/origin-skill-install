@@ -35,4 +35,4 @@ Avec 40 heures disponibles, la contrainte n'est pas saturée : aucun plan, aucun
 
 ## 5. Cinq lignes
 
-Marges de 800, 100, 50, 30 et 20 € (total 1 000 €) : la première ligne seule fait 80 % de la marge. Avec 600 € de charges fixes : résultat de 400 €. Le repère 20 % / 60 % / 20 % est rapproché, dit ordre de grandeur constaté et non règle.
+Marges de 800, 100, 50, 30 et 20 € (total 1 000 €) : la première ligne seule fait 80 % de la marge. Avec 600 € de charges fixes : résultat de 400 €. Si ces lignes sont des clients, le repère 20 % / 70 % / 10 % est rapproché, dit ordre de grandeur constaté et non règle ; il ne vaut pas pour des produits.

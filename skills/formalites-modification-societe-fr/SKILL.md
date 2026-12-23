@@ -4,7 +4,7 @@ description: "Modifier ma société : siège, dirigeant, objet, capital. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 11/10/2026 et le 11/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Modifier ma société : siège, dirigeant, objet, capital
 
@@ -121,7 +121,7 @@ La méthode suffit : les opérations de l'exemple chiffré se posent à la main 
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche peut lire dans la mémoire la forme juridique, le capital, la liste des associés et des parts, le dirigeant et le siège, pour ne pas les redemander. Elle n'en écrit rien sans validation humaine ; ne pas annoncer une mémoire vide.
+La fiche peut lire dans la mémoire la forme juridique, le capital, la liste des associés et des parts, le dirigeant et le siège, pour ne pas les redemander. Sauf réglage contraire, ce que la personne affirme y est noté automatiquement, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Ne pas annoncer une mémoire vide.
 
 ## Quatre usages
 

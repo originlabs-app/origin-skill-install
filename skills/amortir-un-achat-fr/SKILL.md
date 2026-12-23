@@ -4,7 +4,7 @@ description: "Amortir un achat : sur combien d'années, et combien par an. Méth
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 12/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Amortir un achat : sur combien d'années, et combien par an
 
@@ -105,9 +105,9 @@ limitative : le classement d'un bien dans la liste est une décision à confirme
 que le matériel industriel, la manutention et l'informatique.
 
 **Le véhicule de tourisme.** Un véhicule de tourisme n'est amortissable fiscalement que dans la limite d'un plafond qui dépend du
-taux d'émission de CO2 (cycle WLTP) : 30 000 € jusqu'à 20 g/km, 20 300 € de plus de 20 à moins de 50 g/km, 18 300 € de 50 à 160 g/km,
-9 900 € au-dessus de 160 g/km (BOFiP, BOI-BIC-AMT-20-40-50, version du 18/12/2019, lu le 29/11/2026 ; reconfirmer la
-tranche d'un véhicule proche d'une borne). Le prix comparé au plafond est le prix TTC. La fraction du prix au-dessus du plafond
+taux d'émission de CO2 (cycle WLTP) : 30 000 € à moins de 20 g/km, 20 300 € de 20 à moins de 50 g/km, 18 300 € de 50 à 160 g/km,
+9 900 € au-dessus de 160 g/km ([CGI, article 39, 4, 1°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542680), lu le 22/12/2026,
+mêmes montants et mêmes bornes en 2027 : à 20 g/km pile, le plafond est de 20 300 €). Le prix comparé au plafond est le prix TTC. La fraction du prix au-dessus du plafond
 forme un amortissement non déductible, réintégré chaque année à hauteur de la même part de l'annuité : pour 32 000 € TTC et un
 plafond de 18 300 €, 42,8125 % de chaque annuité. Le plafond se lit sur le taux de CO2 de la carte grise ; la fiche ne le devine pas.
 
@@ -203,7 +203,7 @@ tombe un samedi, un dimanche ou un jour férié est signalée : l'exercice se cl
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le plan se calcule sans mémoire : on lui donne les faits. Il prend, avec les mêmes noms que la mémoire d'entreprise, quatre faits :
+Le plan peut se calculer sans mémoire : on lui donne les faits. Il prend, avec les mêmes noms que la mémoire d'entreprise, quatre faits :
 
 - `date_cloture_exercice` (jour et mois, par exemple le 31 décembre) : donne la clôture de chaque exercice, au lieu du 31/12 supposé ;
 - `regime_tva` (`reel_normal`, `reel_simplifie` ou `franchise` dans la mémoire) : décide si la TVA de l'achat entre dans la base amortissable ;
@@ -213,7 +213,7 @@ Le plan se calcule sans mémoire : on lui donne les faits. Il prend, avec les m�
 Un dossier de faits collé tel quel est accepté ; les faits qui n'ont pas d'effet sur un plan (effectif, convention collective, périodicité de
 TVA) sont ignorés sans bruit. Le montant, la date de mise en service et la durée d'un achat ne sont pas des faits de la liste fermée de la
 mémoire : ils se redonnent à chaque achat, ou se déposent comme texte (mémoire brute, type `autre`) pour retrouver le registre des immobilisations.
-Un fait lu dans la mémoire n'est plus vrai après un changement : le confirmer. Rien n'est écrit dans la mémoire sans validation humaine.
+Après un changement, confirmer seulement le fait qu'il touche ; les autres restent valables. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

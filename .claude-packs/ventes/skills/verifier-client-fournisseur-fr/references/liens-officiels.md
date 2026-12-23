@@ -15,7 +15,8 @@ Dates : version en vigueur ou date de la page, telles que lues le 29/11/2026.
 | Article D8222-5 | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046078939 | en vigueur depuis le 01/01/2023 |
 | Articles L8222-1, R8222-1, L8254-1, D8254-2 | https://code.travail.gouv.fr/code-du-travail/l8222-1 | versions de 2008 à 2015 affichées |
 | Loi n° 2026-534 du 25/06/2026 | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429 | JO du 26/06/2026 |
-| Article L8222-1-1 (vigilance du maître de l'ouvrage) | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335512 | version à venir au 26/12/2026 |
+| Article L8222-1-1 (vigilance du maître de l'ouvrage) | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335512 | opérations engagées à partir du 25/12/2026 (décret n° 2026-1213, art. 5) |
+| Décret n° 2026-1213 du 18/12/2026 (seuil de 5 000 € HT, dates, délai de 30 jours) | https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054 | JO du 20/12/2026 |
 | Loi de 1975, articles 3 et 14-1 | https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006467159 | 14-1 en vigueur depuis le 01/01/2006 |
 | Faux RIB, fraude au virement | https://www.cybermalveillance.gouv.fr/tous-nos-contenus/fiches-reflexes/que-faire-en-cas-de-fraude-au-virement-ou-au-faux-rib | mise à jour du 14/10/2026 |
 | Vérification du bénéficiaire | https://www.banque-france.fr/system/files/2025-09/CNMP_Guide-d-utilisation-Verification-du-beneficiaire.pdf | septembre 2025 |

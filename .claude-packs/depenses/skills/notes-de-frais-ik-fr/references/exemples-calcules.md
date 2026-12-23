@@ -13,8 +13,8 @@ Trois déplacements : 4 800 km (10 mars), 1 200 km (2 juin), 12 000 km (1er sept
 | 2 juin, 1 200 km | 4 800 | 6 000 | (6 000 × 0,357) + 1 395 = 3 537 | 484,20 |
 | 1er septembre, 12 000 km | 6 000 | 18 000 | (18 000 × 0,357) + 1 395 = 7 821 | 4 284 |
 
-Barème de l'année : 7 821 €. Versé : 18 000 × 0,60 = 10 800 €. Exonéré : 7 821 €. Requalifié : 2 979 €, réintégré dans l'assiette des cotisations. Si cette part est versée avec la paie
-d'octobre 2026 (effectif inférieur à 50), le 15 novembre 2026 tombe un dimanche : signalé, et le calendrier officiel des déclarations de net-entreprises (lu le 09/10/2026) fixe l'exigibilité de la DSN d'octobre au lundi 16 novembre 2026.
+Barème de l'année : 7 821 €. Versé : 18 000 × 0,60 = 10 800 €. Exonéré : 7 821 €. Requalifié : 2 979 €, réintégré dans l'assiette des cotisations, sauf dépenses réelles plus élevées et prouvées. Si cette part figure sur la paie du travail
+d'octobre 2026 (effectif inférieur à 50, cotisations payées chaque mois ; sous 11 salariés avec l'option trimestrielle, ce serait le 15 janvier 2027), le 15 novembre 2026 tombe un dimanche : les cotisations se paient donc au plus tard le lundi 16 novembre 2026, jour ouvrable suivant (Urssaf, « Déclarer en DSN », lu le 22/12/2026 ; même date au calendrier officiel des déclarations de net-entreprises, lu le 09/10/2026).
 
 ## 2. Un véhicule électrique de 4 CV, 10 000 km
 
@@ -22,13 +22,14 @@ Barème d'un 4 CV : (10 000 × 0,340) + 1 330 = 4 730 €. Majoration de 20 % po
 
 ## 3. Un repas de 25 € au restaurant, avec et sans justificatif
 
-Déplacement professionnel, contraint de manger au restaurant : limite de 21,40 €. Sans justificatif : 21,40 € exonérés, 3,60 € requalifiés. Avec le ticket : 25 € exonérés (la dépense réelle), rien de requalifié.
+Salarié en déplacement professionnel, contraint de manger au restaurant : limite de 21,40 €. Sans justificatif : 21,40 € exonérés, 3,60 € requalifiés. Avec le ticket : 25 € exonérés (la dépense réelle), rien de requalifié.
+Président de SAS ou de SASU, au titre de son mandat : 0 € exonéré sans justificatif, 25 € avec le ticket.
 TVA contenue à 10 % : 25 × 10 / 110 = 2,27 € ; récupérable seulement avec un ticket ou une facture au nom de l'entreprise.
 
 ## 4. Une nuit à Paris, 120 €, au 5e mois du séjour
 
-Grand déplacement (au moins 50 km et 1 h 30 de transport en commun, à confirmer). Limite de la nuit à Paris du 4e au 24e mois : 65,10 €. Sans justificatif : 65,10 € exonérés, 54,90 € requalifiés.
-TVA contenue à 10 % : 10,91 €, non récupérable (hébergement du personnel). Avec un justificatif, 120 € seraient exonérés.
+Salarié en grand déplacement (au moins 50 km et 1 h 30 de transport en commun, à confirmer). Limite de la nuit à Paris du 4e au 24e mois : 65,10 €. Sans justificatif : 65,10 € exonérés, 54,90 € requalifiés.
+TVA contenue à 10 % : 10,91 €, non récupérable (hébergement du personnel). Avec un justificatif, 120 € seraient exonérés. Président de SAS ou de SASU, au titre de son mandat : 0 € exonéré sans justificatif, 120 € avec.
 
 ## 5. Le carburant d'un véhicule de l'entreprise : 120 € TTC de gazole
 

@@ -4,7 +4,7 @@ description: "Fixer le bon prix et connaître ma marge. Méthode professionnelle
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées du 28/09/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées du 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Fixer le bon prix et connaître ma marge
 
@@ -72,7 +72,7 @@ périmètre réduit.
 - **Appliquer une remise en pourcentage sur un prix TTC** alors que la marge et le plancher se
   raisonnent en HT.
 - **Fixer un prix uniquement au coût de revient majoré**, sans regarder ce que le client est prêt
-  à payer pour la valeur perçue (Hermann Simon appelle cela la « myopie du coût »).
+  à payer pour la valeur perçue (pour Hermann Simon, l'erreur de prix la plus répandue).
 - **Négocier une remise sans plancher fixé à l'avance** : le plancher se décide au calme, pas
   pendant l'échange avec le client.
 - **Oublier les charges fixes** en ne raisonnant qu'à la marge unitaire : une bonne marge par
@@ -115,10 +115,9 @@ du sien. Un prix donné sans précision se lit hors taxes, et la réponse dit qu
    défendable devant un client, mais qui ignore la disposition à payer. Détails :
    [Méthode : coût de revient majoré (cost-plus)](references/methode-cout-majore.md).
 
-Simon et Ramanujam-Tacke rejettent tous deux le cost-plus comme point de départ unique, mais pour
-des raisons différentes : Simon insiste sur la segmentation par la disposition à payer une fois
-l'offre existante, Ramanujam et Tacke sur le moment où le prix se décide, avant que l'offre soit
-figée. Les trois méthodes se rejoignent sur un point : quel que soit le prix visé, il se vérifie
+Simon et Ramanujam-Tacke rejettent tous deux le cost-plus comme point de départ unique, mais
+avec un accent différent : Simon part de la valeur que le client perçoit dans l'offre, Ramanujam
+et Tacke du moment où le prix se décide, avant que l'offre soit figée. Les trois méthodes se rejoignent sur un point : quel que soit le prix visé, il se vérifie
 toujours contre le coût réel et une marge plancher avant d'être proposé. La personne peut choisir
 l'une, les combiner, ou s'en tenir au coût majoré et vérifier seulement le plancher. C'est un choix
 d'affaires, jamais imposé par cette fiche.

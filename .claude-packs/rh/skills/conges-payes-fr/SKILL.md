@@ -4,15 +4,15 @@ description: "Calculer les congés payés d'un salarié. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées du 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Calculer les congés payés d'un salarié
 
 Une seule tâche : savoir combien de jours de congé un salarié a acquis, combien il lui en reste, jusqu'à quand il peut les prendre,
 ce que vaut un jour de congé en euros et ce qui lui est dû s'il part. Le calcul est long et plein de pièges (mois incomplets, arrêts
 maladie depuis 2024, samedis, jours fériés, deux méthodes d'indemnité) : il se fait par le calcul exact, sur les chiffres de la
-personne, et la fiche donne les règles pour le lire. Règles relevées le 30/09/2026, textes officiels relus les 18 et 29/11/2026 ; les diviseurs de
-26 et 21,67 jours restent une convention de paie, pas une règle lue.
+personne, et la fiche donne les règles pour le lire. Règles relevées le 30/09/2026, articles du Code du travail relus le 22/12/2026 ; les diviseurs de
+26 et 21,67 jours sont des nombres moyens de jours, une des trois bases admises pour le maintien.
 
 ## Quand l'utiliser
 
@@ -91,8 +91,10 @@ point de départ, non relevée sur une source officielle : à reconfirmer.
 inférieure à la rémunération que le salarié aurait perçue s'il avait continué à travailler, le **maintien de salaire** (L3141-24 ; Service-Public F33359). Pour le dixième, la base comprend
 l'indemnité de congé de l'année précédente et les périodes assimilées, réputées rémunérées sur l'horaire de l'établissement, celles de maladie non professionnelle à 80 % de la rémunération
 correspondante. Le dixième est ensuite rapporté aux jours acquis (un jour vaut le dixième divisé par les jours acquis) : 30 000 € de brut et 30 jours donnent 100 € le jour. Le maintien
-se calcule ici par jour en divisant le salaire mensuel par **26 jours ouvrables** (21,67 jours ouvrés) : c'est une convention de paie courante, que le Code du travail ne fixe pas (un mois
-moyen de 312 jours lundi-samedi divisé par 12, ou de 260 jours lundi-vendredi divisé par 12) ; le nombre réel de jours du mois peut être donné à la place. Exemple : 2 400 € de salaire, 92,31 € le
+se calcule ici par jour en divisant le salaire mensuel par **26 jours ouvrables** (21,67 jours ouvrés) : c'est le nombre moyen de jours par mois
+(312 jours lundi-samedi divisés par 12, ou 260 jours lundi-vendredi divisés par 12), que le Code du travail ne fixe pas. L'employeur peut aussi prendre le nombre réel de jours du mois, ou
+l'horaire réel, « méthode la plus juste et reconnue par les juges » ([Service-Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F33359), relue le 22/12/2026) : 10 jours de congé dans un mois de 21 jours ouvrés, à 2 000 € par mois,
+donnent 2 000 € x 70 heures ÷ 147 heures = 952,38 €. En cas de litige ou d'écart faible avec le dixième, refaire le maintien sur l'horaire réel avant de choisir. Exemple : 2 400 € de salaire, 92,31 € le
 jour au maintien, contre 100 € au dixième pour 30 000 € de brut.
 
 **À la sortie : l'indemnité compensatrice.** Quand le contrat est rompu avant que le salarié ait pris tous ses congés, il reçoit pour la fraction non prise une indemnité compensatrice calculée
@@ -170,13 +172,13 @@ L'outil calcule et range ; il ne rédige aucun bulletin ni courrier, ne tranche 
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les faits. Deux faits de la mémoire d'entreprise servent, avec leurs noms :
+Le calcul peut se faire sans mémoire : on lui donne les faits. Deux faits de la mémoire d'entreprise servent, avec leurs noms :
 
 - `convention_collective` : l'IDCC ou l'intitulé donné à l'outil ; elle supprime la question sur la convention, mais ses règles plus favorables (jours supplémentaires, période de référence) restent à lire dans le texte de la convention ;
 - `zone_geographique` : indique la zone des jours fériés (Alsace-Moselle, Antilles, Guyane, La Réunion, Mayotte) quand le lieu de travail y est ; l'outil attend l'une des zones qu'il connaît.
 
 Les absences, les congés pris, les salaires et les soldes ne font pas partie de la liste fermée de la mémoire : ils se redonnent à chaque calcul, ou se déposent comme texte (mémoire brute, type `autre`) pour reprendre au mois suivant. Un fait donné dans la
-conversation prime sur la mémoire ; un fait lu dans la mémoire n'est plus vrai après un changement : le confirmer. Rien n'est écrit dans la mémoire sans validation humaine.
+conversation prime sur la mémoire. Après un changement, confirmer seulement le fait qu'il touche ; les autres restent valables. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Une absence se note ou se dépose sans son motif.
 
 ## Quatre usages
 

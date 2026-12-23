@@ -25,19 +25,17 @@ npx skills add originlabs-app/origin-skill-install
 Un connecteur relie votre assistant au service OriginSkill, qui effectue les calculs et consulte les données officielles.
 
 Consultez le [guide d’installation](https://originskill.ai/installer?ref=github&utm_source=github&utm_medium=depot-public) pour les étapes et l’offre requise, quand elle est connue.
-
-Aucun de ces branchements n’a encore été validé de bout en bout.
 Il faut un compte OriginSkill gratuit.
 
 | Votre assistant | Ce que vous faites | État |
 |---|---|---|
-| Claude en ligne, Claude Desktop, Claude mobile | Sur la page des connecteurs de Claude, ajoutez un connecteur personnalisé et autorisez-le. Claude mobile reprend le connecteur du même compte. | Prévu, essai en cours |
-| ChatGPT | Sur la page Plugins, ajoutez un serveur personnalisé, autorisez l’accès, puis installez le plugin créé. Business, Enterprise ou Edu pour l’accès complet. Pro se limite à la lecture et à la recherche. Plus reste à confirmer. | Possible à la main |
-| Mistral Le Chat, Grok | Depuis la page des connecteurs, ajoutez un connecteur personnalisé. | Possible à la main |
-| Perplexity | Dans Plugins, ajoutez un connecteur distant puis autorisez l’accès. | Possible à la main |
-| Claude Code, Codex | Utilisez la commande du guide, puis autorisez l’accès avec `/mcp` dans Claude Code ou avec la commande de connexion du guide dans Codex si nécessaire. | Prévu, essai en cours |
-| Cursor, VS Code avec GitHub Copilot, Gemini CLI, Windsurf | Suivez le guide pour installer Node.js 20 ou plus récent, créer une clé d’accès et lancer la commande. | Prévu, essai en cours |
-| Kimi Code CLI | Suivez l’aide de l’éditeur, citée dans le guide. Cette commande reste à essayer. | Possible à la main |
+| Claude en ligne, Claude Desktop, Claude mobile | Sur la page des connecteurs de Claude, ajoutez un connecteur personnalisé et autorisez-le. Claude mobile reprend le connecteur du même compte. | Claude en ligne · Essayé le 22/12/2026<br>Claude Desktop · Pas encore essayé par notre équipe<br>Claude mobile · Pas encore essayé par notre équipe |
+| ChatGPT | Sur la page Plugins, ajoutez un serveur personnalisé, créez le plugin, autorisez l’accès, puis installez-le. Business, Enterprise ou Edu, sur ordinateur. Non confirmé par OpenAI pour Plus et Pro. Avec Business, un administrateur ou un propriétaire fait l’ajout ; avec Enterprise et Edu, il peut aussi y autoriser des membres. | Pas encore essayé par notre équipe |
+| Mistral Le Chat, Grok | Depuis la page des connecteurs, ajoutez un connecteur personnalisé. | Pas encore essayé par notre équipe |
+| Perplexity | Dans Plugins, ajoutez un connecteur distant puis autorisez l’accès. | Pas encore essayé par notre équipe |
+| Claude Code, Codex | Utilisez la commande du guide, puis autorisez l’accès avec `/mcp` dans Claude Code ou avec la commande de connexion du guide dans Codex si nécessaire. | Pas encore essayé par notre équipe |
+| Cursor, VS Code avec GitHub Copilot, Gemini CLI, Windsurf | Suivez le guide pour installer Node.js 20 ou plus récent, créer une clé d’accès et lancer la commande. | Pas encore essayé par notre équipe |
+| Kimi Code CLI | Suivez l’aide de l’éditeur, citée dans le guide. Nous n’avons pas encore essayé cette commande. | Pas encore essayé par notre équipe |
 
 **Pas encore possible** · Gemini, Microsoft Copilot, Kimi (kimi.com), DeepSeek, Qwen.
 
@@ -53,7 +51,7 @@ Avec un compte gratuit Découverte, vous avez 50 appels gratuits par mois pour l
 
 Les ventes doivent ouvrir le 25 décembre 2026. [Voir les offres](https://originskill.ai/tarif?ref=github&utm_source=github&utm_medium=depot-public).
 
-La mémoire d’entreprise n’est pas encore ouverte.
+La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif?ref=github&utm_source=github&utm_medium=depot-public).
 
 [Le détail de nos essais](https://originskill.ai/bancs/detail?ref=github&utm_source=github&utm_medium=depot-public) publie les résultats et leurs limites, défaites comprises.
 
@@ -63,7 +61,7 @@ La mémoire d’entreprise n’est pas encore ouverte.
 
 Nous n’avons pas démontré que nous faisons mieux que Paperasse.
 
-Les règles datées s’étendent du 26/06/2026 au 17/12/2026.
+Les règles datées s’étendent du 26/06/2026 au 23/12/2026.
 
 ## Les 114 compétences, par besoin
 

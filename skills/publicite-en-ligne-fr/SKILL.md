@@ -4,7 +4,7 @@ description: "Lancer une publicité en ligne rentable et conforme. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 03/10/2026 et le 11/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 18/11/2026 et le 23/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Lancer une publicité en ligne rentable et conforme
 
@@ -115,7 +115,7 @@ Les dates entre parenthèses sont celles d'entrée en vigueur de la version rele
 - **Juger une campagne sur le ROAS sans regarder la marge.** Un ROAS de 3 ne rapporte rien à 33 % de marge. Le seuil est l'inverse du taux de marge.
 - **Mélanger hors taxes et toutes taxes comprises.** Le ROAS de rentabilité toutes taxes comprises est celui hors taxes multiplié par un plus la TVA ; la valeur de conversion suivie doit être du même côté.
 - **Payer la première vente au-delà de sa marge sans que le client rachète.** Accepter un CPA supérieur à la marge de la première vente suppose des rachats réels.
-- **Lancer une enchère automatique sans assez de conversions.** Google demande au moins 15 conversions sur 30 jours pour le ROAS cible et recommande 30 conversions sur 30 jours pour le CPA cible (aide Google, sans date) ; un CPA visé trop bas fait renoncer à des clics qui auraient converti.
+- **Lancer une enchère automatique sans assez de conversions.** Google demande au moins 15 conversions sur 30 jours pour le ROAS cible ; le CPA cible peut démarrer sans historique, mais Google recommande de le juger sur 30 conversions sur 30 jours (aide Google, sans date, relue le 23/12/2026) ; un CPA visé trop bas fait renoncer à des clics qui auraient converti.
 - **Installer le pixel sans bandeau, ou compter les conversions comme si tous les visiteurs avaient accepté.** Les refus rendent invisible une partie des ventes : recouper avec la caisse.
 - **Conclure sur trois demandes ou dix clics.** Voir la table de l'incertitude.
 - **Barrer un prix qui n'est pas le plus bas des 30 derniers jours.** Le texte désigne ce prix-là comme prix antérieur.
@@ -168,8 +168,8 @@ L'outil calcule et rappelle les textes ; il ne lit pas le texte réel d'une anno
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les chiffres de la vente et de la campagne. Si votre compte donne accès à la mémoire, l'outil complétera le prix de vente (le panier moyen hors taxes) et le taux de marge brute avec les faits de la liste fermée présents dans la mémoire, et le signalera en tête de sa réponse avec la date de la valeur ; si la question porte sur un autre prix (un produit, une offre), donner ce prix hors taxes dans l'appel. Un coût de la vente donné dans l'appel remplace le taux de marge mémorisé. Un chiffre donné dans l'appel l'emporte toujours. Un fait que le dirigeant n'a pas confirmé ne donne qu'une estimation : l'outil le signale et demande de le confirmer. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
-Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. N'écrire dans la mémoire que si elle le demande, toujours proposé, jamais validé sans son accord explicite.
+Le calcul peut se faire sans mémoire : on lui donne les chiffres de la vente et de la campagne. Si votre compte donne accès à la mémoire, l'outil complétera le prix de vente (le panier moyen hors taxes) et le taux de marge brute avec les faits de la liste fermée présents dans la mémoire, et le signalera en tête de sa réponse avec la date de la valeur ; si la question porte sur un autre prix (un produit, une offre), donner ce prix hors taxes dans l'appel. Un coût de la vente donné dans l'appel remplace le taux de marge mémorisé. Un chiffre donné dans l'appel l'emporte toujours. Un fait que le dirigeant n'a pas confirmé ne donne qu'une estimation : l'outil le signale et demande de le confirmer. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
+Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne.
 
 ## Quatre usages
 

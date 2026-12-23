@@ -4,7 +4,7 @@ description: "Utiliser les réseaux sociaux sans y passer sa vie. Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 03/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Utiliser les réseaux sociaux sans y passer sa vie
 
@@ -167,10 +167,10 @@ L'outil calcule et contrôle ; il n'accède à aucun compte de réseau social, n
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, l'outil de calendrier complétera les heures disponibles par semaine et la valeur de l'heure (sur les chiffres de réseau donnés dans l'appel) avec les faits validés de la liste fermée, et le signalera en tête de sa réponse avec la date de la valeur. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises. En revanche, pour choisir un réseau et une ligne éditoriale, commencer par lire la mémoire (outil `originskill_memoire_lire`, couche « tout ») : le résumé de l'offre, la clientèle visée, des exemples de clients types, le canal de contact préféré
+Le calcul peut se faire sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, l'outil de calendrier complétera les heures disponibles par semaine et la valeur de l'heure (sur les chiffres de réseau donnés dans l'appel) avec les faits validés de la liste fermée, et le signalera en tête de sa réponse avec la date de la valeur. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises. En revanche, pour choisir un réseau et une ligne éditoriale, commencer par lire la mémoire (outil `originskill_memoire_lire`, couche « tout ») : le résumé de l'offre, la clientèle visée, des exemples de clients types, le canal de contact préféré
 et la zone géographique, et les pages de la mémoire qui racontent les campagnes passées et leurs résultats, au lieu de les redemander.
-Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. N'écrire dans la mémoire que si elle le demande, toujours proposé, jamais validé sans son accord explicite.
-Quand la personne demande de garder la trace d'une méthode, proposer d'enregistrer : le ou les réseaux retenus et pourquoi, la ligne éditoriale en une phrase, le rythme tenable (publications et heures par semaine), les chiffres mensuels de chaque réseau avec leur date. Le texte est déposé comme source brute (type `autre`) ou proposé comme page de mémoire, toujours **proposé** et jamais validé sans l'accord explicite de la personne.
+Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne.
+Quand la personne demande de garder la trace d'une méthode, enregistrer : le ou les réseaux retenus et pourquoi, la ligne éditoriale en une phrase, le rythme tenable (publications et heures par semaine), les chiffres mensuels de chaque réseau avec leur date. Le texte est déposé comme source brute (type `autre`) ou rangé comme page de mémoire, avec son origine.
 
 ## Quatre usages
 

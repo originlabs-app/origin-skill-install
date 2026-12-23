@@ -4,7 +4,7 @@ description: "Toutes mes échéances d'entreprise des prochains mois. Méthode p
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/09/2026 et le 14/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Toutes mes échéances d'entreprise des prochains mois
 
@@ -63,8 +63,22 @@ période, dans une fenêtre officielle du 15 au 24 ; le calendrier donne une lig
 mensuelle ou trimestrielle de l'horizon. Le jour exact propre à l'entreprise dépend de sa forme
 juridique et, selon le cas, du département du siège, du SIREN ou de la première lettre du nom de
 l'exploitant. Le calendrier indique la date exacte si elle est connue, la première date possible d'après le tableau
-officiel ou, faute d'information suffisante, le début de la fenêtre. L'espace professionnel fait foi. Au réel simplifié, la TVA se déclare sur la CA12 avec deux acomptes :
-ces dates ne sont pas relevées, le calendrier le dit et ne les invente pas.
+officiel ou, faute d'information suffisante, le début de la fenêtre. L'espace professionnel fait foi.
+
+**Le régime simplifié de TVA prend fin.** Il est supprimé au 1er janvier 2027 : l'entreprise qui déclarait
+sa TVA une fois par an passe au réel normal et dépose des CA3, sans démarche. Exercice clos le 31
+décembre : le régime s'arrête le 31/12/2026, dernière CA12 au plus tard le 04/05/2027, première CA3 sur
+janvier ou sur le 1er trimestre 2027. Exercice décalé : il dure jusqu'à la clôture de l'exercice qui
+comprend le 31/12/2026, dernière déclaration annuelle (CA12E) dans les trois mois. CA3 trimestrielle tant
+que le chiffre d'affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l'année civile
+précédente ni 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur option. Dernier acompte : décembre
+2026, sauf l'acompte de juillet 2027 d'un exercice clos de juillet à novembre 2027 (TVA de l'exercice précédent
+au-dessus de 1 000 €). La franchise en base et le régime agricole ne changent pas. Le calendrier date tout
+cela avec la clôture et le chiffre d'affaires de l'année précédente (`chiffre_affaires_annee_precedente`) ; si le
+client donne aussi celui de l'année en cours, le transmettre (`chiffre_affaires_annee_en_cours`), sans le demander.
+Entreprise créée récemment : avec `date_debut_activite`, rien n'est réclamé pour une période d'avant la création.
+Exemple : création le 01/10/2026 et première clôture le 30/09/2027, aucune CA12E au 31/12/2026 ; une CA12 pour la
+période du 01/10 au 31/12/2026, au plus tard le 04/05/2027, puis la dernière CA12E au plus tard le 31/12/2027.
 
 **Impôts.** La liasse fiscale : deuxième jour ouvré suivant le 1er mai pour une clôture au 31
 décembre, trois mois après la clôture pour une autre clôture d'une société à l'IS, plus quinze jours si
@@ -74,11 +88,15 @@ exercice clos n'excède pas 3 000 €. La cotisation foncière des entreprises (
 décembre, sans objet l'année de création et sous exonération ; son acompte de juin dépend de la CFE
 de l'année précédente et n'est pas calculé. La CFE et les acomptes d'IS ne sont datés que si la
 date de début d'activité est connue : l'année de création n'a ni CFE ni acompte d'IS, et le calendrier
-ne suppose jamais une entreprise ancienne (il pose la question).
+ne suppose jamais une entreprise ancienne (il pose la question). Quand le 15 tombe un samedi, un
+dimanche ou un jour férié, l'acompte d'IS et le solde de CFE sont placés au premier jour ouvrable
+suivant, leur date limite de paiement (CGI, annexe IV, article 199-0, lu le 22/12/2026).
 
 **Cotisations sociales.** La DSN et le paiement des cotisations : le 15 du mois suivant sous 50
 salariés, le 5 ou le 15 à 50 salariés et plus selon que la paie est versée le mois même ou le mois
-suivant.
+suivant. Une date qui tombe un samedi, un dimanche ou un jour férié passe au jour ouvrable suivant
+([Urssaf, Déclarer en DSN](https://www.urssaf.fr/accueil/employeur/gerer-entreprise/declaration-sociale-nominative.html), lu le 23/12/2026) :
+le dimanche 15 novembre 2026 devient le lundi 16.
 
 **Formation.** Un organisme de formation déclaré transmet chaque année son bilan pédagogique et
 financier avant le 30 avril qui suit la clôture de l'exercice concerné ; la tolérance de l'administration
@@ -112,8 +130,9 @@ obligatoire.
   jour du mois d'arrivée (31 décembre). Donner les deux dates, dire laquelle l'outil retient (le même
   quantième), ne jamais déclarer en retard une décision signée le dernier jour du mois sans avoir
   montré les deux lectures, et conseiller de signer avant la date la plus tôt.
-- **Le régime simplifié.** Chercher une CA3 alors que l'entreprise déclare sa TVA sur la CA12 : le
-  calendrier n'a pas de date de CA3 pour elle, ni de date de CA12 relevée. Vérifier aussi que la
+- **Le régime simplifié de TVA après 2026.** Répondre « une CA12 par an et deux acomptes » pour 2027, ou
+  laisser « réel simplifié » dans les faits de l'entreprise une fois ce régime terminé : dire la date où il
+  s'arrête, la première CA3, et proposer de noter « réel normal » avec son rythme. Vérifier aussi que la
   liasse à déposer est bien celle du régime simplifié (2033) : l'échéance relevée l'est pour elle.
 - **La première année.** Un premier exercice peut durer plus de douze mois : donner la date de clôture du
   premier exercice, sinon le calendrier suppose un exercice antérieur qui n'a jamais existé. La CFE est
@@ -184,7 +203,7 @@ d'un dossier collés tels quels donnent le même calendrier) : `forme_juridique`
 `ir`), `regime_benefices` (`reel_normal` ou `reel_simplifie` : liasse 2050 ou 2033), `statuts_delai_approbation_mois`, `comptes_approuves_le`, `associe_unique_dirigeant`,
 `associe_unique_personne_physique`, `decalage_paie`, `taille`, `chiffre_affaires`, `total_bilan`,
 `etabli_en_france`, la liste `dossiers` (titre, calcul, faits du dossier), `horizon_mois` (de 3 à 12,
-6 par défaut) et `date_reference`. Un fait absent n'est jamais supposé : il sort dans `faits_manquants`,
+6 par défaut, 12 avec un `siren`) et `date_reference`. Un fait absent n'est jamais supposé : il sort dans `faits_manquants`,
 avec ce qu'il empêche.
 
 **Lire la réponse.** `echeances` : ce qui vient, daté et trié, avec les règles citées ; `au_dela_de_l_horizon` : le dépôt des comptes quand il tombe après l'horizon alors que l'AG est dedans ; `passees_a_verifier` :
@@ -197,14 +216,14 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 
 **Exemple.** SARL qui clôt au 31/12, TVA au réel normal, mensuelle, jour de dépôt 19, 12 salariés,
 consultée le 29/09/2026 sur six mois : CA3 les 19 octobre, 19 novembre, 19 décembre, 19 janvier, 19
-février et 19 mars ; DSN le 15 de chaque mois de octobre à mars ; solde de CFE et acompte d'IS le 15
+février et 19 mars ; DSN le 15 de chaque mois d'octobre à mars, sauf le lundi 16 en novembre ; solde de CFE et acompte d'IS le 15
 décembre ; acompte d'IS le 15 mars. À vérifier, dépassées pour l'exercice 2025 : liasse (5 et 20 mai
 2026), assemblée (30 juin), dépôt au plus tard (30 août). Trois entreprises calculées en entier :
 [Trois entreprises calculées](references/exemples-calcules.md).
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calendrier se calcule sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, deux calculs feront le même travail sans qu’on redonne les faits :
+Le calendrier peut se calculer sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, deux calculs feront le même travail sans qu’on redonne les faits :
 
 - **`originskill_echeances`** (paramètre `horizon_jours`, 90 par défaut) : construit les échéances des
   mêmes calculs exacts à partir des faits de la mémoire (mêmes noms de faits que ci-dessus) ; un fait que
@@ -217,9 +236,10 @@ Le calendrier se calcule sans mémoire : on lui donne les faits. Si votre compte
 
 Choisir : avec la mémoire, appeler `originskill_echeances` ou `originskill_brief` ; sans mémoire ou pour un
 horizon en mois, exercice par exercice, avec les dates passées à vérifier, appeler `calendrier_obligations`
-avec les faits lus dans la conversation (ou lus dans la mémoire par `originskill_memoire`). Un fait lu dans la mémoire
-n'est plus vrai après un changement : le confirmer avant de conclure. Rien n'est écrit dans la mémoire sans
-validation humaine.
+avec les faits lus dans la conversation (ou lus dans la mémoire par `originskill_memoire`). Après un changement, confirmer seulement le fait qu'il touche ; les autres restent valables. Sauf réglage contraire, ce que la
+personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer
+à tout moment.
+Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 
@@ -232,11 +252,11 @@ validation humaine.
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise, les échéances qu’elle calculera et le brief du lundi ne sont pas encore ouverts aux clients et seront réservés aux abonnés.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise, les échéances qu’elle calcule et le brief du lundi sont réservés aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Ce qui n'est pas relevé
 
-La CA12 et ses deux acomptes ; les acomptes d'IS d'un exercice qui ne suit pas l'année civile ; l'acompte
+Les acomptes d'IS d'un exercice qui ne suit pas l'année civile ; l'acompte
 de CFE de juin ; le jour exact de dépôt de la CA3 d'une entreprise ; le cycle Qualiopi ; les échéances
 propres à une convention collective, à un contrat ou à un groupe de sociétés ; l'option pour l'IR d'une
 société de capitaux. Pour chacun, lire le texte (`article_texte`), l'espace professionnel ou les statuts

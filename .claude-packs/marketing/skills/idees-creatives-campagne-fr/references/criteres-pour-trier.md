@@ -21,7 +21,7 @@ Cinq critères par défaut, les mêmes que dans la réponse : sert l'objectif, p
 1. Faire écrire à la personne ses critères et leur ordre d'importance avant de voir les idées. Si elle n'en a pas, proposer ceux-ci et lui demander d'en retirer ou d'en ajouter.
 2. Noter chaque idée par critère avec trois valeurs : oui, non, à vérifier. Pas de note chiffrée inventée : le tri est qualitatif.
 3. Éliminer d'abord sur la légalité, la preuve et la capacité, qui sont des conditions ; départager ensuite sur la reconnaissance de la marque.
-4. Recommander une idée (deux au plus), dire ce qui reste à vérifier, garder les autres en réserve et proposer de les enregistrer dans la mémoire avec les raisons des idées écartées.
+4. Recommander une idée (deux au plus), dire ce qui reste à vérifier, garder les autres en réserve. Sauf réglage contraire, noter dans la mémoire les seules idées que la personne retient ou écarte, avec la raison qu'elle donne.
 
 ## Ce que le tri ne fait pas
 

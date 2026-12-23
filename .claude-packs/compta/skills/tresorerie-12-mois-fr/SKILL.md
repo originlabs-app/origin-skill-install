@@ -4,7 +4,7 @@ description: "Prévoir ma trésorerie sur 12 mois. Méthode professionnelle, ave
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 27/09/2026 et le 14/12/2026, sauf 11 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Prévoir ma trésorerie sur 12 mois
 
@@ -47,9 +47,9 @@ question qui change le premier mois négatif, une seule d'abord.
 
 **La réponse courte.** Un plan de trésorerie est un tableau des encaissements et décaissements prévus, mois par mois, dont on
 surveille le solde : il doit rester positif. Chaque flux est porté au mois où il se produit, pas à celui de la facture, et en toutes taxes
-comprises quand il est assujetti à la TVA : un achat fait en janvier et payable en mars va en mars (Bpifrance Création, page relevée
-par résultat de recherche le 30/09/2026, non relue en ligne). La TVA à payer est une ligne à part : TVA collectée moins TVA déductible
-(Bpifrance Création, même date).
+comprises quand il est assujetti à la TVA : un achat fait en janvier et payable en mars va en mars (Bpifrance Création, page lue
+le 22/12/2026). La TVA à payer est une ligne à part : TVA collectée moins TVA déductible
+([impots.gouv.fr](https://www.impots.gouv.fr/professionnel/questions/comment-deduire-la-tva-sur-mes-achats), page lue le 22/12/2026).
 
 **Ce que le calcul apporte que le texte seul ne donne pas.** Les décalages se croisent et ne se tiennent pas de tête. Exemple, en
 franchise en base, sur six mois : 3 000 € en banque au 1er octobre, 2 500 € HT de prestations facturées chaque mois, 2 000 € de charges par
@@ -62,8 +62,8 @@ du 15 janvier 2027 à 45 jours est payée le 1er mars, pas en février. Un déla
 45 jours **avec la mention « fin de mois »**, jamais 45 tout court. Deux décomptes existent en pratique : *fin du mois de la facture, puis 45 jours*
 (facture du 15/11, 30/11 + 45 jours = **14/01**) ou *45 jours, puis fin du mois atteint* (15/11 + 45 jours = 30/12, donc le 31/12). 45 jours nets
 donnent le 30/12. Si la personne dit « fin de mois » sans dire le décompte, la lecture est « non précisée » : l'outil chiffre par défaut « le délai, puis
-fin du mois atteint » (repère, non certitude), le dit, pose la question décisive et rend l'autre lecture à côté ; ne jamais choisir en silence (DGCCRF, relevé par résultat de
-recherche le 02/10/2026, page non ouverte). Plusieurs taux de TVA sur une même charge ou une même vente : une ligne par taux.
+fin du mois atteint » (repère, non certitude), le dit, pose la question décisive et rend l'autre lecture à côté ; ne jamais choisir en silence (les deux méthodes sont admises :
+[Service-Public F23211](https://entreprendre.service-public.gouv.fr/vosdroits/F23211), lu le 22/12/2026). Plusieurs taux de TVA sur une même charge ou une même vente : une ligne par taux.
 Entre professionnels, le délai convenu est en principe limité à 60 jours nets après l'émission de la facture, ou 45 jours fin de mois si c'est
 stipulé et non abusif ; à défaut de stipulation, 30 jours après réception (Code de commerce, art. L441-10, lu le 19/11/2026). Un
 client particulier paie en général à la commande ou à la livraison : délai 0, à confirmer. Un délai que la personne n'a pas dit ne devient jamais
@@ -92,14 +92,14 @@ de 30 jours, dit dans la phrase de tête, et la conclusion (« le compte tient �
   un encaissement.
 - *Réel simplifié* : CA12 annuelle et deux acomptes semestriels (juillet 55 %, décembre 40 % de la TVA de l'année précédente ; un nouveau
   redevable estime lui-même ses premiers acomptes, au moins 80 % de la TVA du semestre). **Ce régime est supprimé à compter du 1er janvier
-  2027** : passage au réel normal (CA3), trimestrielle ou mensuelle selon le chiffre d'affaires (impots.gouv, résultats de recherche du
-  30/09/2026, pages non relues en ligne). Le passage de 2026 à 2027 n'est pas calculé : la TVA est mise de côté mois par mois, ou datée par les
+  2027** : passage au réel normal (CA3), trimestrielle ou mensuelle selon le chiffre d'affaires (impots.gouv et
+  [Service-Public, F23566](https://entreprendre.service-public.gouv.fr/vosdroits/F23566), pages lues le 22/12/2026). Le passage de 2026 à 2027 n'est pas calculé : la TVA est mise de côté mois par mois, ou datée par les
   versements lus dans l'espace professionnel.
 
 **Les cotisations suivent le salaire, un mois plus tard.** Cotisations des salariés : payées au plus tard le 15 du mois suivant pour un
 employeur de moins de 50 salariés (Code de la sécurité sociale, art. R243-6, relevé le 28/09/2026) ; à 50 salariés et plus, le 5 ou le 15 selon
-le décalage de paie. Dirigeant indépendant : prélèvement mensuel le 5 (par défaut) ou le 20, ou paiement trimestriel les 5 février, 5 mai,
-5 août et 5 novembre (Urssaf, résultat de recherche du 30/09/2026, non relu en ligne). Le montant vient de la paie, de l'avis de l'Urssaf ou
+le décalage de paie. Dirigeant indépendant : prélèvement mensuel le 5 ou le 20, ou paiement trimestriel les 5 février, 5 mai,
+5 août et 5 novembre (Urssaf, page lue le 22/12/2026). Le montant vient de la paie, de l'avis de l'Urssaf ou
 d'un simulateur : la fiche ne l'invente pas.
 
 **Un prêt, ce sont trois flux.** Le déblocage (un encaissement, pas du chiffre d'affaires), les mensualités (intérêts et capital, plus l'assurance),
@@ -110,9 +110,8 @@ entreprise, c'est un apport ; à confirmer avec le réseau prêteur.
 
 **L'impôt sur les sociétés et la CFE sont des décaissements optionnels, jamais devinés.** À l'IS, les quatre acomptes de l'exercice valent chacun un quart de l'IS du dernier exercice clos (pas d'acompte à 3 000 € et en dessous, chacun arrondi à l'euro le plus proche), versés les 15 mars, 15 juin, 15 septembre et 15 décembre pour une clôture au 31 décembre ; le solde de l'exercice (IS moins acomptes versés) se paie le 15 mai suivant, texte exprès de l'article 1668, 2 du CGI (texte lu sur Légifrance le 19/11/2026 ; BOFiP et impots.gouv, lus en ligne le 04/10/2026). Pour une clôture hors 31 décembre, l'outil lit les dates de chaque exercice dans la table de l'annexe III au CGI (art. 360 bis, lue sur Légifrance le 19/11/2026) : acomptes aux quatre dates de la table, solde le 15 du quatrième mois qui suit la clôture (30 septembre : 15 janvier ; 30 juin : 15 octobre) ; chaque exercice se repère par son année de clôture dans `is_par_exercice` et `acomptes_verses`. Une entreprise à l'impôt sur le revenu n'a ni acompte ni solde d'IS. À la CFE, l'acompte du 15 juin vaut 50 % de la CFE de l'année précédente si elle atteint 3 000 €, le solde du 15 décembre est la CFE de l'année moins cet acompte ; la CFE n'est pas due l'année de création et la base est réduite de moitié l'année suivante. Il faut donc l'IS de l'exercice précédent, ou la CFE des avis : sans eux, l'échéance est dite non calculée.
 
-**Un solde négatif se traite avant d'arriver.** Bpifrance Création invite à revoir le plan de financement ou à négocier des crédits de
-fonctionnement (escompte, mobilisation de créances professionnelles, découvert) en tenant compte de leur coût (résultat de recherche du
-30/09/2026, non relu en ligne). La fiche chiffre le besoin et la date, elle ne recommande pas un financement.
+**Un solde négatif se traite avant d'arriver.** Bpifrance Création invite à revoir le plan de financement, à renforcer ses fonds propres ou à
+négocier un crédit bancaire de fonctionnement (découvert, escompte, mobilisation de créances professionnelles ; page lue le 22/12/2026). La fiche chiffre le besoin et la date, elle ne recommande pas un financement.
 
 **Pratiques et désaccords.** Les voix relevées ne disent pas la même chose du pas de temps et du rythme de mise à jour.
 
@@ -196,13 +195,13 @@ Taux de TVA acceptés : les taux légaux de la France continentale, 20, 10, 5,5,
 
 Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases ; `synthese` donne le premier mois négatif, le point le plus bas, le
 besoin de financement et ce qui reste à encaisser ou à payer après la fin du plan ; `mois` donne chaque mois ; `echeances_datees` (et, dans chaque mois, la liste de ses échéances) toutes les sorties datées du plan, du plus tôt au plus tard, avec jour de la semaine, `date_a_retenir` et, pour un jour non ouvré, `date_a_payer_au_plus_tard` ; `encaissements_clients` (et, dans chaque mois, `factures_encaissees`) la date d'encaissement de chaque facture à délai telle que le plan la compte, à citer sans la recalculer ; une alerte `solde_encore_en_baisse_en_fin_de_plan` dit qu'un plan s'arrête en pleine baisse et ce que le dernier mois perd sans l'emprunt ; `synthese.mois_en_tension` les mois négatifs ou sous le seuil de réserve ; `en_clair` le tout en phrases prêtes à citer ; `tva.echeances` les paiements de
-TVA datés (une date limite un samedi, un dimanche ou un jour férié porte son jour, le report au premier jour ouvré suivant et la mention « à confirmer » : le texte officiel du report n'est pas relu) ; `alertes` ce qui demande une décision ; `sensibilite_delai_clients` le même plan à 0, 30, 45 et 60 jours, avec les soldes de fin de mois de chacun (`soldes_fin_de_mois`) ; `paiement_comptant_a_confirmer` le plan au délai par défaut entre professionnels quand un comptant est donné sans clientèle de particuliers ; `sensibilite_ventes` le même plan si les ventes futures baissent de 10, 20 et 30 %, et la baisse (en %) à partir de laquelle le solde passe sous zéro ou sous le seuil de réserve, avec le premier mois négatif (ou sous le seuil) à CETTE baisse (`a_cette_baisse_premier_mois_negatif`) et la façon dont elle est cherchée (`methode`) : c'est la marge de sécurité, pas une prévision, et la phrase de tête de `reponse` la dit avec son mois et sa méthode ; le mois d'un palier (10, 20, 30 %) ne se reprend jamais pour une autre baisse ; `hypotheses` ce qui a été
+TVA datés (une date limite un samedi, un dimanche ou un jour férié porte son jour et la date reportée au premier jour ouvré suivant, qui est la date limite : pour la TVA, déclaration et paiement, [CIBS, article A161-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049803656), lu le 23/12/2026 ; pour l'IS et la CFE, CGI, annexe IV, article 199-0, lu le 22/12/2026) ; `alertes` ce qui demande une décision ; `sensibilite_delai_clients` le même plan à 0, 30, 45 et 60 jours, avec les soldes de fin de mois de chacun (`soldes_fin_de_mois`) ; `paiement_comptant_a_confirmer` le plan au délai par défaut entre professionnels quand un comptant est donné sans clientèle de particuliers ; `sensibilite_ventes` le même plan si les ventes futures baissent de 10, 20 et 30 %, et la baisse (en %) à partir de laquelle le solde passe sous zéro ou sous le seuil de réserve, avec le premier mois négatif (ou sous le seuil) à CETTE baisse (`a_cette_baisse_premier_mois_negatif`) et la façon dont elle est cherchée (`methode`) : c'est la marge de sécurité, pas une prévision, et la phrase de tête de `reponse` la dit avec son mois et sa méthode ; le mois d'un palier (10, 20, 30 %) ne se reprend jamais pour une autre baisse ; `hypotheses` ce qui a été
 retenu faute de fait (solde, délai, régime, taux, jour de facturation supposé le 15 pour des ventes à délai de paiement) ; `questions` et `question_decisive` ce qu'il faut demander ; `suivi` les écarts avec le réel. Chaque appel répond sous la forme
 unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`. Conventions dites par l'outil : plan mensuel, facture émise le 15 (réglable),
 TVA déductible au mois du paiement, crédit de TVA reporté. `impots` liste chaque échéance d'IS et de CFE du plan avec sa date, son mois et son montant, ou `calcule: false` et la raison quand
 un fait manque (la question est alors posée, `question_decisive` si c'est la plus décisive) ; chaque mois porte `impot_societes` et `cfe`.
 
-**Le calcul est complet, l'assistant ne recalcule rien.** Appeler l'outil avec tout ce que la personne a donné (solde, ventes et délais, charges, cotisations, prêts, régime de TVA, clôture, IS, CFE), puis présenter son tableau : `en_clair.resultats` donne le verdict, le tableau mois par mois (encaissements, décaissements, solde de fin de mois) et les échéances datées au jour exact ; reprendre ces chiffres et ces dates tels quels, ne refaire aucune addition, ne dater aucune échéance de tête. **Présenter le cas retenu de l'outil (celui des chiffres donnés) et son total d'impôts et cotisations, pas une variante** : les analyses de sensibilité (`variantes` : délai de paiement, baisse des ventes, lecture de « fin de mois ») ne sont pas le résultat, elles ne se citent que si la personne les demande, jamais en titre ; seule exception, un paiement comptant à confirmer (alerte `paiement_comptant_a_confirmer`), dit dans la phrase de tête avec le résultat au délai par défaut ; ne pas inventer de scénario non demandé (une paie d'avant le plan, par exemple). **Recopier les dates sûres** : une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec sa « date sûre » (dernier jour ouvré avant, à payer au plus tard) et le report éventuel « à confirmer », pour chacune ; recopier aussi le mois de la TVA déclarée et le mois du versement, sans jamais les confondre (la TVA de décembre se verse en janvier : un mois sans versement se dit par le mois du paiement, comme dans `en_clair`, « février : aucun versement (TVA de janvier : 0 €) »), et la ligne « Hypothèses » (IS d'un exercice non clos estimé, jour de facturation supposé le 15). Ce qui manque devient une question (`question_decisive`), jamais une hypothèse silencieuse. Une source se cite avec la date de relevé de SA règle (`regles[].source`), jamais celle de la règle voisine. **La règle d'exigibilité de la TVA et le critère de la CA3 trimestrielle se citent comme l'outil les rend** (`tva.exigibilite`, `tva.periodicite_trimestrielle`), avec l'article et la date de lecture, jamais « les règles de l'administration fiscale » ; une taxe annuelle donnée par la personne ne se compare pas à la TVA payée dans le plan.
+**Le calcul est complet, l'assistant ne recalcule rien.** Appeler l'outil avec tout ce que la personne a donné (solde, ventes et délais, charges, cotisations, prêts, régime de TVA, clôture, IS, CFE), puis présenter son tableau : `en_clair.resultats` donne le verdict, le tableau mois par mois (encaissements, décaissements, solde de fin de mois) et les échéances datées au jour exact ; reprendre ces chiffres et ces dates tels quels, ne refaire aucune addition, ne dater aucune échéance de tête. **Présenter le cas retenu de l'outil (celui des chiffres donnés) et son total d'impôts et cotisations, pas une variante** : les analyses de sensibilité (`variantes` : délai de paiement, baisse des ventes, lecture de « fin de mois ») ne sont pas le résultat, elles ne se citent que si la personne les demande, jamais en titre ; seule exception, un paiement comptant à confirmer (alerte `paiement_comptant_a_confirmer`), dit dans la phrase de tête avec le résultat au délai par défaut ; ne pas inventer de scénario non demandé (une paie d'avant le plan, par exemple). **Recopier les dates de paiement** : une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec sa date « à payer au plus tard », le premier jour ouvré suivant, pour la TVA comme pour l'IS et la CFE ; recopier aussi le mois de la TVA déclarée et le mois du versement, sans jamais les confondre (la TVA de décembre se verse en janvier : un mois sans versement se dit par le mois du paiement, comme dans `en_clair`, « février : aucun versement (TVA de janvier : 0 €) »), et la ligne « Hypothèses » (IS d'un exercice non clos estimé, jour de facturation supposé le 15). Ce qui manque devient une question (`question_decisive`), jamais une hypothèse silencieuse. Une source se cite avec la date de relevé de SA règle (`regles[].source`), jamais celle de la règle voisine. **La règle d'exigibilité de la TVA et le critère de la CA3 trimestrielle se citent comme l'outil les rend** (`tva.exigibilite`, `tva.periodicite_trimestrielle`), avec l'article et la date de lecture, jamais « les règles de l'administration fiscale » ; une taxe annuelle donnée par la personne ne se compare pas à la TVA payée dans le plan.
 
 L'outil calcule et range ; il ne rédige rien, ne choisit pas le financement et ne décide pas à la place de la personne. Pour des achats qui suivent le
 chiffre d'affaires, la personne donne leur part du chiffre d'affaires HT (`pourcentage_du_ca_ht`) ; si elle ne connaît qu'un coefficient multiplicateur ou un
@@ -210,7 +209,7 @@ taux de marque, la fiche `prix-et-marge` les convertit (la part d'achat est le c
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le plan se calcule sans mémoire : on lui donne les faits. Il prend, avec les mêmes noms que la mémoire d'entreprise, quatre faits de TVA et de personnel, et deux faits d'impôt (`impot`, `date_cloture_exercice`) :
+Le plan peut se calculer sans mémoire : on lui donne les faits. Il prend, avec les mêmes noms que la mémoire d'entreprise, quatre faits de TVA et de personnel, et deux faits d'impôt (`impot`, `date_cloture_exercice`) :
 
 - `regime_tva` (`reel_normal`, `reel_simplifie` ou `franchise` dans la mémoire ; l'outil accepte aussi `mini_reel` et `franchise_en_base`) ;
 - `periodicite_tva` (`mensuelle`, `trimestrielle`) : avec le régime, elle date la TVA ; sans elle, la TVA est mise de côté mois par mois ;
@@ -219,8 +218,7 @@ Le plan se calcule sans mémoire : on lui donne les faits. Il prend, avec les m�
 
 Un dossier de faits collé tel quel est accepté ; les faits qui n'ont pas d'effet sur un plan (forme juridique, activité) sont
 ignorés sans bruit. Ventes, charges, emprunts et soldes ne sont pas des faits de la liste fermée de la mémoire : ils se redonnent à chaque plan, ou se
-déposent comme texte (mémoire brute, type `autre`) pour refaire le suivi du mois suivant sans tout redemander. Un fait lu dans la mémoire n'est
-plus vrai après un changement : le confirmer. Rien n'est écrit dans la mémoire sans validation humaine.
+déposent comme texte (mémoire brute, type `autre`) pour refaire le suivi du mois suivant sans tout redemander. Après un changement, confirmer seulement le fait qu'il touche ; les autres restent valables. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

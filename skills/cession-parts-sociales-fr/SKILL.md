@@ -4,7 +4,7 @@ description: "Céder ou racheter des parts entre associés. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées du 11/12/2026, sauf 5 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Céder ou racheter des parts entre associés
 
@@ -71,32 +71,32 @@ Question : « Votre société est-elle une SARL/EURL ou une SAS/SASU, et vos sta
 
 ## Ce que dit le droit, règle par règle
 
-Chaque ligne : la règle, sa source, ce qui n'est pas relu. « F36015 » et « F36022 » sont les fiches officielles d'Entreprendre.service-public (SARL et EURL ; SAS et SASU), vérifiées le 22/07/2026 selon leurs pages, ouvertes le 11/10/2026.
+Chaque ligne : la règle et sa source. Les articles cités du Code de commerce, du Code civil et du CGI ont été lus sur Légifrance le 22/12/2026 (liens dans les sources de la fiche). « F36015 » et « F36022 » sont les fiches officielles d'Entreprendre.service-public (SARL et EURL ; SAS et SASU), vérifiées le 22/07/2026 selon leurs pages, ouvertes le 11/10/2026.
 
 ### SARL et EURL : l'agrément
 
 - **Entre associés** : en principe libre ; les statuts peuvent imposer un agrément (F36015, L223-16 cité).
 - **Conjoint, ascendant, descendant** : libre, sauf si les statuts exigent l'agrément (Code de commerce L223-13).
-- **Tiers** : consentement des associés représentant au moins la moitié des parts, ou plus si les statuts l'exigent (L223-14, F36015). Une page secondaire (CG Legal) ajoute une condition de majorité en nombre d'associés : la **double condition** (majorité des associés et moitié des parts) est la lecture prudente, à confirmer sur le texte de L223-14.
-- **Notification** : le cédant notifie son projet (identité du cessionnaire, nombre de parts, prix, modalités) à la société et à chaque associé, par acte d'huissier ou lettre recommandée ; le gérant convoque les associés dans les huit jours (CG Legal, non relu sur Légifrance).
+- **Tiers** : **double condition** : la majorité des associés **en nombre**, représentant au moins la **moitié des parts**, ou plus si les statuts l'exigent ([L223-14](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006223059)). Avec trois associés dont un à 70 %, sa seule voix ne suffit pas : il en faut deux.
+- **Notification** : le cédant notifie son projet (identité du cessionnaire, nombre de parts, prix, modalités) à la société et à chaque associé, par acte d'huissier ou lettre recommandée ; le gérant convoque les associés dans les huit jours (source secondaire : CG Legal).
 - **Délai de réponse** : **trois mois**, à compter de la dernière notification (F36015, CCI). Pas de réponse notifiée dans ce délai : l'agrément est réputé acquis.
-- **Refus** : non motivé, notifié par lettre recommandée (CCI). Dans les trois mois, les associés rachètent ou font racheter les parts par un tiers, ou la société les rachète avec l'accord du cédant (réduction de capital). Le délai peut être prolongé par le juge, une seule fois, de six mois au plus (F36015). À défaut de rachat, le cédant peut réaliser la cession projetée (F36015 ; Cass. com. 2 nov. 2011, n° 10-15.887, page du Monde du droit).
-- **Condition de deux ans** : F36015 et la page de la CCI disent que le rachat forcé après refus ne s'impose pas, sauf statuts contraires, au cédant détenant ses parts depuis moins de deux ans. Aucun article précis n'est cité : le dire et faire vérifier L223-14 avant de s'y fier.
+- **Refus** : non motivé, notifié par lettre recommandée (CCI). Dans les trois mois, les associés rachètent ou font racheter les parts par un tiers, ou la société les rachète avec l'accord du cédant (réduction de capital). Le délai peut être prolongé par le juge, une seule fois, de six mois au plus (L223-14, F36015) ; les frais d'expertise sont à la charge de la société. À défaut de rachat, le cédant peut réaliser la cession projetée (F36015 ; Cass. com. 2 nov. 2011, n° 10-15.887, page du Monde du droit).
+- **Condition de deux ans** : un associé qui détient ses parts depuis **moins de deux ans** ne peut pas exiger le rachat après un refus, ni passer outre : il reste associé. Exceptions : parts reçues par succession, liquidation de communauté de biens entre époux ou donation au profit d'un conjoint, ascendant ou descendant, donc pas d'un frère ni d'une sœur (L223-14). F36015 ajoute « sauf statuts contraires », mais l'article dit que toute clause contraire est réputée non écrite : ne pas compter sur une telle clause.
 - **EURL** : l'associé unique décide seul ; la cession à un tiers n'a pas d'agrément à obtenir (pas d'autre associé).
 
 ### SAS et SASU : les statuts font la loi
 
 - **Principe** : actions librement cessibles (F36022). Rien à notifier, aucun agrément, si les statuts sont muets.
 - **Clause d'agrément** : la cession doit être approuvée par les associés ; cession réalisée en violation : nulle (F36022, Code de commerce L227-15 cité).
-- **Clause de préemption** : les actions sont d'abord offertes au bénéficiaire. Sanction : les deux versions de F36022 lues ne sont pas d'accord (nullité d'un côté, dommages et intérêts de l'autre) : ne pas trancher, relire la clause et la faire vérifier.
-- **Inaliénabilité** : interdiction de céder pendant une durée **de dix ans au plus** ; adoption ou modification **à l'unanimité** des associés (F36022).
-- **Autres clauses** : exclusion, changement de contrôle (L227-16, L227-17, non relus) ; elles ajoutent des cas d'agrément ou de rachat.
+- **Clause de préemption** : les actions sont d'abord offertes au bénéficiaire. Sanction : inscrite dans les statuts, sa violation rend la cession **nulle** ([L227-15](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006227152) : « toute cession effectuée en violation des clauses statutaires est nulle ») ; dans un simple pacte d'associés, cet article ne joue pas et les dommages et intérêts sont la voie ordinaire, à faire vérifier.
+- **Inaliénabilité** : interdiction de céder pendant une durée **de dix ans au plus** ; adoption ou modification **à l'unanimité** des associés ([L227-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006227107), [L227-19](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038799606)). Même unanimité pour la clause de changement de contrôle. Les clauses d'agrément et d'exclusion s'adoptent, elles, par une décision collective aux conditions des statuts (L227-19).
+- **Autres clauses** : exclusion, changement de contrôle (L227-16, L227-17) : un associé peut être tenu de céder ses actions, ses droits de vote peuvent être suspendus ; si les statuts ne fixent pas le prix, accord ou expert de l'article 1843-4 (L227-18).
 - **SASU** : l'associé unique décide seul ; la cession totale fait entrer un nouvel associé unique.
 
 ### Le prix
 
 - **Libre**, mais **déterminé ou déterminable** à la signature (F36015). Un prix manifestement fictif ou dérisoire expose à la nullité ou à la requalification en donation déguisée ; entre personnes liées, l'administration peut contrôler que le prix correspond à la valeur réelle (F36015).
-- **Expert de l'article 1843-4 du Code civil** : lorsque la loi y renvoie (refus d'agrément en SARL, rachat de parts), la valeur est fixée par un expert désigné par les parties ou, à défaut, par le président du tribunal ; sa valeur s'impose en principe (F36015). Le texte actuel de l'article n'est pas relu : une page secondaire en cite la rédaction d'avant 2014.
+- **Expert de l'article 1843-4 du Code civil** : lorsque la loi y renvoie (refus d'agrément en SARL, rachat de parts), la valeur est fixée par un expert désigné par les parties ou, à défaut, par le président du tribunal. « Sans recours possible » vise le jugement qui **désigne** l'expert, pas son chiffre : la valeur s'impose, sauf **erreur grossière** de l'expert, par exemple une évaluation à une mauvaise date ([Cass. com., 15/01/2013, n° 12-11.666](https://www.courdecassation.fr/decision/6079dfb39ba5988459c5c073)) ; le juge ne fixe alors pas le prix à sa place ([Cass. civ. 1re, 25/01/2005, n° 01-10.395](https://www.courdecassation.fr/decision/60794dc59ba5988459c48a6f)). Contester un chiffre se prépare avec un avocat. Il est **tenu d'appliquer la méthode de valorisation des statuts ou de toute convention entre les parties** quand elle existe ([1843-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038790979), version du 01/01/2020) : lire cette clause avant de discuter le prix.
 - **Méthodes de valorisation** : voir [Agrément, prix et expertise](references/agrement-et-prix.md) (patrimoine, rendement, multiples). Aucune n'est imposée par la loi ; la clause de valorisation des statuts, si elle existe, doit être lue en premier.
 - **Prix et droits** : l'assiette des droits est le prix augmenté des charges, ou la valeur réelle si elle est supérieure (CGI 726, BOFiP). Sous-évaluer ne fait pas économiser de droits de façon sûre.
 
@@ -113,17 +113,17 @@ Chaque ligne : la règle, sa source, ce qui n'est pas relu. « F36015 » et « F
 
 - **Qui paie** : en principe l'acheteur (Code civil 1593 ; F36015, F36022), sauf accord contraire dans l'acte.
 - **Délai** : dans le **mois** de l'acte (CGI 635), au service de l'enregistrement du domicile d'une des parties ; sans acte, déclaration dans le mois (formulaire 2759-SD ou e-enregistrement, BOFiP).
-- **Abattement de 500 000 euros** (CGI 732 ter) sous conditions de cession à un salarié ou à un membre de la famille : conditions non relevées, à vérifier à la source.
+- **Abattement de 500 000 euros** (CGI 732 ter), **sur la seule part de la valeur des titres qui représente le fonds ou la clientèle**, jamais sur la trésorerie, les placements ou l'immobilier de la société : demander cette part avant de chiffrer. Exemple : titres vendus 600 000 euros, dont 300 000 euros de trésorerie et 300 000 euros de fonds ; l'abattement s'arrête à 300 000 euros et les droits restent dus sur les 300 000 euros de trésorerie. Conditions : vente en pleine propriété à un salarié (contrat à durée indéterminée à temps plein depuis deux ans, ou apprenti) ou à un proche (conjoint, partenaire de PACS, ascendant, descendant, frère ou sœur) ; titres achetés détenus depuis plus de deux ans ; société opérationnelle ; l'acheteur poursuit l'activité **cinq ans**, à titre d'activité professionnelle unique, et l'un d'eux dirige ; une seule fois entre les mêmes personnes ([732 ter](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806597)).
 - **Taux à revérifier** à chaque dossier : version BOFiP la plus récente lue du 24/04/2024, fiches officielles vérifiées le 22/07/2026 ; lois de finances postérieures non reflétées.
 
 ### Formalités et opposabilité
 
 - **SARL** : cession constatée par écrit (L223-17) ; opposable à la société par signification par huissier (Code civil 1690) ou dépôt d'un original au siège contre récépissé du gérant ; opposable aux tiers après dépôt au registre du commerce des statuts mis à jour (CG Legal, CCI, L223-17). Sans cela, le cessionnaire ne peut pas faire valoir ses droits.
-- **Statuts de SARL** : à mettre à jour (répartition des parts) ; décision des associés à la majorité des deux tiers des parts des associés présents ou représentés, quorum d'un quart puis d'un cinquième, pour une SARL créée après le 04/08/2005 ; associé unique en EURL ; statuts datés et certifiés par le représentant légal (F36015, L223-30). Le capital ne bouge pas.
+- **Statuts de SARL** : à mettre à jour (répartition des parts) ; décision des associés à la majorité des deux tiers des parts des associés présents ou représentés, quorum d'un quart puis d'un cinquième, pour une SARL créée après la loi du 2 août 2005 (trois quarts de toutes les parts pour une SARL plus ancienne) ; associé unique en EURL ; statuts datés et certifiés par le représentant légal (F36015, L223-30). Le capital ne bouge pas.
 - **SAS** : la cession est opposable à la société par l'inscription au registre des mouvements de titres sur ordre de mouvement signé du cédant (L228-1, R228-8 cités par F36022 ; LegalPlace) puis aux comptes d'actionnaires. Statuts à modifier seulement s'ils nomment les associés.
 - **Guichet des formalités des entreprises** : déclaration dans le mois si des mentions changent (R123-66) ; un simple changement d'associés ne modifie pas l'extrait du registre (F36015, F36022). Annonce légale seulement si une modification statutaire soumise à publicité accompagne la cession.
 - **Bénéficiaires effectifs** : déclaration modificative si une personne franchit 25 % ou le contrôle change (F36015, F36022).
-- **Information des salariés** : si plus de 50 % du capital est cédé, informer les salariés (directement en dessous de 50 salariés ou sans comité social et économique, par le comité sinon). Depuis le **27/07/2026**, au moins **un mois** avant la signature (deux mois auparavant) ; dommages et intérêts plafonnés à **0,5 %** du prix (2 % auparavant) ; exceptions : conjoint, ascendant, descendant (F36015, F36022 ; Code de commerce L23-10-1 et suivants, texte non relu).
+- **Information des salariés** : si plus de 50 % du capital est cédé. *Moins de 50 salariés, ou 50 et plus sans comité social et économique* : informer chaque salarié au plus tard **un mois** avant la vente (deux mois auparavant). *50 salariés et plus avec un comité* : pas d'information individuelle, le comité est informé et consulté avant la vente, avec un mois pour rendre son avis à défaut d'accord (F36015). Règle des ventes conclues deux mois au moins après la promulgation de la [loi n° 2026-403 du 26/05/2026, article 22, II](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054131304), soit depuis le **27/07/2026** selon Service-Public. À défaut d'information, si une action en responsabilité est engagée, **amende civile** de **0,5 %** du prix au plus, à la demande du ministère public ([L23-10-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054140991), version du 28/05/2026 ; F36015 et F36022 écrivent « dommages et intérêts », le texte dit amende civile ; 2 % auparavant) ; la vente peut avoir lieu plus tôt si chaque salarié a dit ne pas présenter d'offre ; exceptions : conjoint, ascendant, descendant (F36015, F36022).
 
 ### Garantie d'actif et de passif
 
@@ -143,11 +143,11 @@ Pas de régime légal : c'est une **clause libre** de l'acte (F36015, F36022). L
 
 - **Cession sans agrément.** En SARL, une cession à un tiers sans notification est nulle selon la CCI ; en SAS, une cession qui viole une clause d'agrément est nulle (F36022). Une cession annulée n'a pas d'effet : suivre la procédure avant de signer, pas après.
 - **Prix dérisoire ou fictif.** Nullité ou requalification en donation déguisée (F36015) ; entre proches, le contrôle de la valeur réelle est ouvert à l'administration.
-- **Compte courant d'associé oublié.** La cession des titres ne transfère pas la créance de compte courant. Soit la société rembourse avant, soit une cession de créance par écrit est signée et opposée à la société (Code civil 1321 à 1324, non relus). Prix et régime fiscal à traiter à part : non relevés.
-- **Majorité qui bascule.** Céder des parts change les votes. En SARL, la majorité des deux tiers modifie les statuts ; celui qui détient plus d'un tiers des parts présentes ou représentées bloque (L223-30). Un associé à 51 % qui cède 2 points perd la majorité simple (plus de la moitié des parts, L223-29, non relu). Faire le tableau des votes avant et après ([Exemple chiffré : cession de parts de SARL (droits et plus-value brute)](references/exemple-chiffre.md)).
+- **Compte courant d'associé oublié.** La cession des titres ne transfère pas la créance de compte courant. Soit la société rembourse avant, soit une cession de créance par écrit est signée et opposée à la société (Code civil 1321 à 1324 ; l'écrit est exigé à peine de nullité). Prix et régime fiscal à traiter à part : non relevés.
+- **Majorité qui bascule.** Céder des parts change les votes. Pour modifier les statuts d'une SARL ([L223-30](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038799345)), demander d'abord sa date de création. *Créée après la loi du 2 août 2005* : deux tiers des parts présentes ou représentées, avec un quorum d'un quart puis d'un cinquième des parts ; plus d'un tiers des parts présentes ou représentées bloque. *Créée avant* : trois quarts de **toutes** les parts, donc plus d'un quart suffit à bloquer, sauf si les associés ont adopté le nouveau régime à l'unanimité. Les statuts d'une société au nouveau régime peuvent exiger plus : les lire. Un associé à 51 % qui cède 2 points perd la majorité simple (plus de la moitié des parts, L223-29 ; à la seconde consultation, la majorité des votes émis suffit, sauf statuts contraires). Faire le tableau des votes avant et après ([Exemple chiffré : cession de parts de SARL (droits et plus-value brute)](references/exemple-chiffre.md)).
 - **Conjoint.** Parts de communauté : accord du conjoint requis, sinon annulation possible dans les deux ans (F36015 ; Code civil 1424 cité par la CCI).
-- **Droits payés trop tard ou sur un mauvais taux.** Un mois à compter de l'acte ; retard : pénalités (CGI 1727 et suivants, non relus). Ne pas appliquer 0,1 % à des parts de SARL.
-- **Information des salariés oubliée.** Plafond de 0,5 % du prix en dommages et intérêts, mais la cession est exposée (F36015, F36022).
+- **Droits payés trop tard ou sur un mauvais taux.** Un mois à compter de l'acte ; retard : pénalités (CGI 1727 et suivants, non relevées ici). Ne pas appliquer 0,1 % à des parts de SARL.
+- **Information des salariés oubliée.** Amende civile de 0,5 % du prix au plus, mais la cession est exposée (F36015, F36022).
 - **Pacte d'associés ignoré.** Il peut imposer préemption, sortie conjointe, non-concurrence : le lire avant le prix.
 - **Dates.** Le jour de l'acte fait courir le mois d'enregistrement et celui des formalités ; ne pas antidater.
 
@@ -167,7 +167,7 @@ La personne peut ignorer les méthodes, en changer ou revenir en arrière. Quest
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; un article cité mais non relu sur Légifrance le dit (« cité par la fiche officielle, texte non relu ; à reconfirmer avant d'agir »), jamais une mention de vérification.
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui vient d'une page secondaire le dit, jamais une mention de vérification.
 2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question, jamais une valeur implicite.
 3. **Prévenir** quand une règle vient de changer (information des salariés au 27/07/2026, prélèvements sociaux à 18,6 %).
 
@@ -188,7 +188,7 @@ Fiche sans calcul dédié : la méthode suffit, les calculs sont posés à la ma
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé ni écrit. Rien n'est écrit dans la mémoire sans validation humaine.
+Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 
@@ -209,9 +209,7 @@ La fiche ne produit aucun fichier. Si la personne veut un récapitulatif, le LLM
 
 ## Ce qui n'est pas relevé
 
-- Texte en vigueur sur Légifrance des articles du Code de commerce (L223-13 à L223-17, L223-29, L223-30, L227-13 à L227-19, L228-1, L23-10-1 et suivants), du Code civil (1843-4, 1424, 1321 à 1324) et du CGI (635, 726, 150-0 D) : cités par des pages officielles ou secondaires ouvertes, pas relus.
-- Majorité exacte de l'agrément en SARL (double condition) et condition de deux ans du rachat forcé : à confirmer sur L223-14.
-- Sanction de la préemption en SAS ; conditions de l'abattement de 500 000 euros des droits ; pénalités de retard d'enregistrement.
+- Sanction d'une préemption prévue par un simple pacte d'associés ; pénalités de retard d'enregistrement.
 - Plus-value d'un associé société à l'IS, EURL à l'IR, apport-cession, report d'imposition, donation ; TVA ; cession de créance de compte courant : non traités.
 - Jurisprudence au-delà d'un arrêt de 2011 ; prix vil, abus de majorité, vote du cédant.
 Pour chacun, le dire et orienter vers l'avocat, le notaire ou l'expert-comptable quand l'enjeu le justifie.

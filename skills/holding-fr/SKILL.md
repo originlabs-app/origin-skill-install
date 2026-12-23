@@ -4,7 +4,7 @@ description: "Créer une holding : quand, pourquoi, combien. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Créer une holding : quand, pourquoi, combien
 
@@ -174,8 +174,8 @@ L'outil calcule ; il ne rédige aucun acte, ne dépose aucune déclaration et ne
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, la forme juridique et l'impôt (IS ou IR) de l'entreprise validés dans la mémoire pourront être lus par l'outil et cités dans la réponse (« D'après votre mémoire »). Une valeur donnée dans la conversation prime toujours.
-Rien n'est écrit dans la mémoire sans validation humaine.
+Le calcul peut se faire sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, la forme juridique et l'impôt (IS ou IR) de l'entreprise validés dans la mémoire pourront être lus par l'outil et cités dans la réponse (« D'après votre mémoire »). Une valeur donnée dans la conversation prime toujours.
+Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

@@ -1,7 +1,7 @@
 # Méthode : comparer les leviers à variation égale
 
 Méthode de la fiche, qui s'appuie sur les trois facteurs du chiffre d'affaires d'Abraham et sur la mécanique de la marge (un prix qui monte passe en entier dans la marge si les coûts ne bougent pas, un volume qui monte ne passe que par la marge de chaque vente). Ce n'est pas une méthode d'auteur.
-L'article de McKinsey sur le poids du prix (Marn, Roegner et Zawada, 2003) n'a pas pu être ouvert : son chiffre n'est pas repris comme un fait.
+L'article de McKinsey sur le poids du prix (Marn, Roegner et Zawada, 2003) a été lu le 22/12/2026 : ses chiffres décrivent la moyenne de grandes entreprises américaines, pas la vôtre.
 
 1. **Base et marge.** Donner clients, achats par client, panier, taux de marge.
 2. **Une variation commune.** Choisir la même variation relative pour chaque levier (10 % par défaut, modifiable). Le but n'est pas de prévoir mais de voir où un point de variation rapporte le plus de marge.

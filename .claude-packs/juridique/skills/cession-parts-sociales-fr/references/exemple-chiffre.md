@@ -41,9 +41,9 @@ Société alpha, SARL, capital de 50 000 euros divisé en **1 000 parts** de 50 
 | C | 100 parts, soit 10 % | 100 parts, soit 10 % |
 | D | 0 | 400 parts, soit 40 % |
 
-Seuils comparés (la majorité ordinaire de plus de la moitié des parts, L223-29, et les deux tiers des parts présentes ou représentées pour modifier les statuts, L223-30 selon F36015, sont non relus sur Légifrance) :
+Seuils comparés (la majorité ordinaire de plus de la moitié des parts, L223-29, et les deux tiers des parts présentes ou représentées pour modifier les statuts, L223-30, pour une SARL créée après la loi du 2 août 2005 ; avant cette loi, trois quarts de toutes les parts : A + C = 70 % ne suffirait plus, il faudrait A + B, et B bloquerait seul avec ses 30 %) :
 
 - **Avant** : A (60 %) dépasse la moitié des parts, donc emporte seul une décision ordinaire ; il n'atteint pas 66,7 %, donc il lui faut B ou C (A + C = 70 %) pour modifier les statuts.
 - **Après** : personne ne dépasse 50 % ; une décision ordinaire demande une alliance (A + B = 50 %, ce qui n'est pas plus de la moitié ; D + B = 70 %, A + B + C = 60 %). D, avec 40 %, détient plus d'un tiers : il bloque une modification de statuts si tous les associés sont présents.
-- **Agrément de D** (avant la cession) : A seul représente plus de la moitié des parts. Si la lecture prudente de L223-14 (majorité des associés en nombre et moitié des parts) s'applique, deux associés sur trois doivent voter oui : A avec B ou avec C. À confirmer sur le texte.
+- **Agrément de D** (avant la cession) : A seul représente plus de la moitié des parts. Mais l'article L223-14 exige aussi la majorité des associés en nombre : deux associés sur trois doivent voter oui, A avec B ou avec C. A ne peut pas agréer D seul.
 - **Leçon** : A cède 40 % du capital et perd à la fois le pouvoir seul et la minorité de blocage ; ce changement doit être dit à A avant le prix, et le pacte d'associés relu.

@@ -10,7 +10,7 @@
 | Taux de conversion | Part des visiteurs qui achètent. |
 | Marge | Le prix de vente moins les coûts qui varient avec la vente. |
 | Seuil de rentabilité | Nombre de ventes à partir duquel la marge dépasse la publicité et les frais fixes de la campagne. |
-| Enchère au ROAS cible, au CPA cible | Réglages de Google Ads qui fixent l'enchère pour atteindre un retour ou un coût visé ; ils demandent un nombre minimal de conversions déjà mesurées. |
+| Enchère au ROAS cible, au CPA cible | Réglages de Google Ads qui fixent l'enchère pour atteindre un retour ou un coût visé ; ROAS cible : Google demande au moins 15 conversions mesurées sur 30 jours ; CPA cible : il peut démarrer sans historique, Google recommande de le juger sur 30 conversions sur 30 jours. |
 | Profit incrémental | Ce que la publicité ajoute vraiment, c'est-à-dire sans compter ce qui se serait vendu sans elle (Avinash Kaushik). |
 | Publicité comparative | Publicité qui compare des biens ou services en identifiant, même implicitement, un concurrent ou ses produits. |
 | Pratique commerciale trompeuse | Pratique reposant sur des allégations fausses ou de nature à induire en erreur, ou qui omet une information substantielle (L121-2, L121-3). |

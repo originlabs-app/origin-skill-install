@@ -20,10 +20,12 @@ license: CC-BY-4.0
 
 Quand **ne pas** l'utiliser : choisir qui contacter (fiche « Savoir qui appeler en premier »), organiser les relances (fiche « Lancer une prospection en séquence »), rendre
 l'offre claire (fiche « Clarifier mon offre »), vérifier le droit de contacter
-(fiche « Ai-je le droit de contacter ce prospect ? »). Fixer son prix, préparer une
-proposition, traiter les objections, négocier, conclure la vente, le contrat et
-la facturation restent hors de cette fiche, et aucune fiche disponible ne les traite
-encore : le dire, poser la question qui oriente, ne pas inventer la suite.
+(fiche « Ai-je le droit de contacter ce prospect ? »). Fixer son prix
+(fiche « Fixer le bon prix et connaître ma marge »), préparer une proposition et la faire signer
+(fiche « Écrire une proposition commerciale qui se signe »), traiter les objections (fiche « Répondre
+aux objections d'un client »), négocier le prix ou le contrat (fiche « Négocier un prix ou un
+contrat ») et la facturation (fiche « Vérifier qu'une facture est en règle ») restent hors de cette
+fiche : le dire, donner la bonne fiche, poser la question qui oriente, ne pas inventer la suite.
 
 ## Connaissances du métier
 

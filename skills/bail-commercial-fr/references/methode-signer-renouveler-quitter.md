@@ -8,7 +8,7 @@ Méthode sans auteur : c'est la lecture du Code de commerce (articles L145-1 et 
 2. **Durée et sortie.** Chercher la clause qui exclut le congé triennal. Bail de plus de 9 ans : sortie possible seulement si le bail le permet. Bail de plus de 12 ans : acte notarié.
 3. **Loyer** : montant, périodicité, mode de révision (révision triennale légale ou clause d'indexation), indice (ILC pour le commerce ou l'artisanat, ILAT sinon), trimestre de référence.
 4. **Inventaire des charges** annexé (art. L145-40-2) : y trouver la taxe foncière, les ordures ménagères, les honoraires. Ce qui n'y est pas ne se facture pas.
-5. **Dépôt de garantie** : montant et date d'encaissement au bail ; depuis la loi de 2026, plafond d'un trimestre de loyers pour les baux conclus ou renouvelés après le 28 mai 2026.
+5. **Dépôt de garantie** : montant et date d'encaissement au bail ; depuis la loi de 2026, plafond d'un trimestre de loyers pour les baux conclus ou renouvelés depuis le 28 mai 2026, si le local sert au commerce ou à des prestations commerciales ou artisanales (pas des bureaux ou un entrepôt seuls).
 6. **Destination** (activité autorisée) : elle limite l'activité et pèse sur le loyer. Un changement d'activité suppose une procédure (non relevée ici).
 7. **Garanties** demandées par le bailleur (caution personnelle, garantie bancaire) : comptées dans le plafond depuis 2026 selon les sources secondaires lues.
 8. **État des lieux d'entrée** daté, signé, avec photographies. Diagnostics et annexe environnementale selon les surfaces (F23927).
@@ -26,7 +26,7 @@ Méthode sans auteur : c'est la lecture du Code de commerce (articles L145-1 et 
 1. **Départ à une échéance triennale** : congé par commissaire de justice ou lettre recommandée avec avis de réception, 6 mois avant. Calculer la date limite, prévoir une marge, garder la preuve.
 2. **Départ hors échéance** : retraite ou invalidité (conditions strictes), accord amiable écrit avec le bailleur (date de libération, solde, dépôt), cession.
 3. **Tacite prolongation** : congé 6 mois avant, pour le dernier jour d'un trimestre civil.
-4. **Cession** : fonds ou droit au bail seul, clause d'agrément, droit de préemption communal, garantie solidaire de 3 ans, notification au bailleur, enregistrement dans le mois, état des lieux.
+4. **Cession** : fonds ou droit au bail seul, clause d'agrément, droit de préemption communal, clause éventuelle de garantie du cédant (3 ans au plus) ou, sans clause, libération écrite du cédant par le bailleur, notification au bailleur, enregistrement dans le mois, état des lieux.
 5. **Sortie** : état des lieux de sortie, restitution des clés, dépôt restitué dans les 3 mois de la remise des clés pour les baux concernés par la loi de 2026.
 
 ## D. Renouveler ou être évincé

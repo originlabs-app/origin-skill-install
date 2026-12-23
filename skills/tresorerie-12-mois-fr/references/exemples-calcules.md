@@ -45,7 +45,7 @@ quatre mois.
 | janvier 2027 | 1 200 | 200 | 2 800 |
 
 La TVA des biens est exigible à la facture : la vente d'octobre (200 € de TVA) se paie en novembre, le mois avant le premier encaissement. Dates de dépôt : 19 octobre,
-19 novembre, 19 décembre 2026 et 19 janvier 2027. À la fin du plan, 2 400 € TTC restent à encaisser et 200 € de TVA (janvier) sont à reverser en février. Avec des
+19 novembre, 21 décembre 2026 (le 19 est un samedi) et 19 janvier 2027. À la fin du plan, 2 400 € TTC restent à encaisser et 200 € de TVA (janvier) sont à reverser en février. Avec des
 prestations de services au lieu de biens, la TVA suivrait l'encaissement.
 
 ## 3. Un prêt de 10 000 € à 12 % sur 12 mois

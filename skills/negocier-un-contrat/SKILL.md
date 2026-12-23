@@ -216,7 +216,7 @@ en rendant quand même la trame déjà possible (plancher selon trois délais de
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé. Rien n'est écrit dans la mémoire sans validation humaine.
+Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

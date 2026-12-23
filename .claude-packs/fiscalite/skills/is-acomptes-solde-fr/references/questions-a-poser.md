@@ -13,5 +13,5 @@ La question décisive du calcul (`question_decisive`) est, dans cet ordre : la d
 | Déficits reportables | « Avez-vous des déficits des exercices précédents, de quel montant ? » | Aucun déficit imputé (dit) | L'impôt et le solde |
 | Acomptes versés | « Combien d'acomptes avez-vous déjà versés cette année ? » | Vérifier les paiements avant de conclure | Le solde |
 | Durée de l'exercice | « L'exercice dure-t-il douze mois ? » | Douze mois (dit) | Le plafond du taux réduit |
-| Bénéfice de l'exercice précédent | « Quel bénéfice imposable pour l'exercice précédent, et quelle part distribuée ? » | Aucune distribution retenue (dit) | Le report en arrière |
+| Bénéfice de l'exercice précédent | « Quel bénéfice imposable pour l'exercice précédent, quelle part distribuée, et quels crédits d'impôt ont payé l'impôt ? » | Aucune distribution ni aucun crédit retenus (dit) | Le report en arrière |
 | Changement d'activité | « L'activité a-t-elle changé depuis l'exercice du bénéfice ? » | Non demandé par le calcul : à dire | La possibilité d'opter |

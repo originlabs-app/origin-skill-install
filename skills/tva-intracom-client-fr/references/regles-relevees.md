@@ -29,9 +29,10 @@ Source : notice 3310-NOT-CA3-SD de la CA3, millésime 2026, et impots.gouv ; pou
 | Décompte | TVA brute ligne 16, TVA déductible ligne 23, TVA due ligne TD et 28, crédit ligne 25. Une livraison exonérée n'entre pas dans la TVA brute. |
 | Achat de biens dans l'Union (côté acheteur) | Base en B2, TVA collectée en ligne 17, déduite en ligne 19 ou 20 si le droit à déduction existe. |
 | Achat de services à un prestataire non établi en France (côté acheteur) | Base en A3, TVA au taux français dans les lignes de taux ; articles 259-1 et 283-2 du CGI. |
-| Régimes | CA3 pour le réel normal et le mini-réel ; franchise en base : pas de déclaration de TVA, sauf pour les acquisitions intracommunautaires taxables et les importations de biens. |
+| Régimes | CA3 pour le réel normal et le mini-réel ; franchise en base : pas de déclaration de TVA, sauf pour les acquisitions intracommunautaires taxables, les importations de biens et les services imposables en France achetés à un prestataire établi hors de France, dès le premier euro (articles 259, 1°, 259 A et 283, 2 du CGI). |
 | Dépôt | Dans le mois qui suit la période, à la date propre à l'entreprise (entre le 15 et le 24), lue dans son espace professionnel. |
-| Livraisons intracommunautaires exonérées | Reprises hors lignes de taux, en « opérations sans TVA ». La case du cadre A (cases E et F) est à lire sur la notice : non relevée ici. |
+| Livraisons intracommunautaires exonérées | Reprises hors lignes de taux, en « opérations sans TVA ». Ligne F2 du cadre A (biens) ; un service non imposable en France rendu à un preneur établi à l'étranger va en ligne E2 (notice lue le 22/12/2026) ; un service taxable en France (article 259 A du CGI : immeuble situé en France, restauration sur place, accès à une manifestation, transport de passagers, location de véhicule de trente jours au plus) reste dans la ligne de son taux. |
+| État récapitulatif (biens) et DES (services dont le client est redevable dans son pays, sauf service qui y est exonéré) | Dans les dix jours ouvrables qui suivent le mois où la TVA est devenue exigible, par voie électronique, client par client (notice ; article 289 B du CGI). Sans état récapitulatif complet, l'exonération de la livraison ne s'applique pas, sauf manquement justifié (article 262 ter du CGI). Amende de 750 €, 1 500 € après mise en demeure, 15 € par erreur dans la limite de 1 500 € (article 1788 A du CGI). Textes lus le 22/12/2026. |
 
 ## Vigilance : recodification de la TVA au CIBS
 
@@ -58,17 +59,12 @@ pas relevé : ne pas le deviner, lire l'article en direct.
 
 À dire comme tel, et à faire confirmer sur le texte officiel ou par l'expert-comptable :
 
-- Le texte de l'article 262 ter du CGI : conditions exactes de l'exonération d'une livraison
-  intracommunautaire (transport hors de France vers un autre État membre, qualité de l'acquéreur).
 - Les preuves de transport acceptées par l'administration, leur liste et leur force probante.
 - La durée de conservation de la preuve de la consultation VIES.
 - L'article qui fixe le lieu d'une prestation de services rendue à un client professionnel d'un
   autre État membre, et ses exceptions ; seul le pendant côté acheteur (articles 259-1 et 283-2)
   est relevé.
-- L'état récapitulatif de TVA et la déclaration européenne de services : articles, périodicité,
-  seuils éventuels, contenu, échéances, portail de dépôt, sanctions.
-- La case exacte de la CA3 où se déclarent les livraisons intracommunautaires et les services
-  rendus à un client de l'Union, et le mois de CA3 qui les porte (exigibilité de la livraison).
+- Le mois de CA3 qui porte une livraison intracommunautaire (exigibilité de la livraison).
 - L'effet d'une facture émise après le délai sur l'exonération, et les sanctions de ce retard.
 - Le traitement des ventes B2B à un client de l'Union par la réforme de la facturation
   électronique (facture électronique ou transmission des données de transaction).

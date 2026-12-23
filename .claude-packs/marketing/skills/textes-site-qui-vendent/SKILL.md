@@ -154,7 +154,7 @@ Sans outil de calcul dédié, cette fiche présente une méthode et des sources 
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche ne consomme aucun fait de la mémoire d'entreprise. Rien n'est écrit dans la mémoire sans validation humaine.
+La fiche ne consomme aucun fait de la mémoire d'entreprise. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

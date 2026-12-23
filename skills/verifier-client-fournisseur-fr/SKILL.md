@@ -4,7 +4,7 @@ description: "Vérifier un client ou un fournisseur avant de signer. Méthode pr
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 29/11/2026 et le 02/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vérifier un client ou un fournisseur avant de signer
 
@@ -82,7 +82,7 @@ Partir des dates et montants donnés, écrire le jour exact et son point de dép
 - Sans ces vérifications, en cas de travail dissimulé du cocontractant : **solidarité financière** : impôts, cotisations, pénalités et majorations, aides publiques à rembourser, rémunérations dues ([L8222-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904824)), **à proportion de la valeur des travaux ou services** ([L8222-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904825)). Aucun plafond en euros ne s'en déduit : demander le calcul à l'organisme. Réclamation reçue : réunir les attestations obtenues et leurs dates, vérifier le montant du contrat retenu, répondre dans le délai écrit sur le courrier ; une attestation obtenue après coup ne répare pas le passé.
 - **Signalement écrit** (agent de contrôle, syndicat, association professionnelle, représentants du personnel) que le cocontractant emploie sans déclarer : **enjoindre aussitôt** par écrit de faire cesser sans délai, même avec des attestations à jour ; à défaut, même solidarité ([L8222-5, en vigueur depuis le 12/07/2014](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029236559)). Notre conseil : recommandé daté du jour d'envoi, faits au conditionnel, auteur du signalement non nommé, justificatifs sous délai court, attestations authentifiées de nouveau, suspension si cela dure. Méconnaître les interdictions de L8221-1 : 3 ans d'emprisonnement et 45 000 € d'amende ([L8224-1](https://code.travail.gouv.fr/code-du-travail/l8224-1)).
 - Salariés étrangers : même logique ([article L8254-1](https://code.travail.gouv.fr/code-du-travail/l8254-1)) ; à la signature, obtenir la liste nominative des salariés étrangers soumis à autorisation de travail ([article D8254-2](https://code.travail.gouv.fr/code-du-travail/d8254-2)).
-- **Ce qui change** (chaîne de sous-traitance ou maître de l’ouvrage seulement) : le nouvel [L8222-1-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335512) étend la vérification aux sous-traitants acceptés ; entrée en vigueur par décret, au plus tard six mois après la [loi du 25 juin 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429) : vérifier le décret.
+- **Ce qui change** (chaîne de sous-traitance ou maître de l’ouvrage seulement) : le nouvel [L8222-1-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335512) oblige aussi le maître de l'ouvrage à vérifier, jusqu'à la fin du contrat, les sous-traitants qu'il accepte, dès **5 000 € HT**, pour les **opérations engagées à partir du 25/12/2026** ([décret n° 2026-1213 du 18/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054), art. 4 et 5). En est exclu le particulier qui contracte pour son usage ou celui de son conjoint, partenaire de pacs, concubin, parents, grands-parents, enfants ou petits-enfants. Ce décret ne donne pas la liste des documents : demander les mêmes que ci-dessus (notre conseil). Contrôle engagé à partir du 25/12/2026 : le donneur d'ordre ou le maître de l'ouvrage appelé en solidarité échappe aux majorations pour travail dissimulé s'il paie tout le reste, ou fait accepter un échelonnement, dans les 30 jours de la notification de la mise en demeure ([R243-60-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055307886)).
 - Fait décisif : le montant total de la mission et qui contracte avec qui (direct, ou sous-traitant de son prestataire).
 
 ## 6. Travaux de bâtiment : sous-traitant de mon entreprise principale
@@ -143,7 +143,7 @@ La personne peut les ignorer ou en changer. Questions à poser : [Questions à p
 1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, jamais une date de lecture (« consultée le ») (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) ni un nom de
    circulaire sans lien ; ce qui n'est pas relu en ligne le dit (« source à vérifier »).
 2. **Ne jamais inventer** : indiquer ce qui manque et distinguer les cas selon les faits à confirmer ; jamais de valeur implicite, un fait manquant donne une question.
-3. **Prévenir** quand une règle vient de changer (champ `prudence`) : ici, la loi du 25 juin 2026 sur la vigilance du maître de l'ouvrage (article L8222-1-1), si la situation le justifie. Vérifier le décret et la date applicable.
+3. **Prévenir** quand une règle vient de changer (champ `prudence`) : ici, la loi du 25 juin 2026 sur la vigilance du maître de l'ouvrage (article L8222-1-1), si la situation le justifie : opérations engagées à partir du 25/12/2026.
 
 **Dans chaque réponse, en plus.** Ne jamais dire qu'une entreprise est « fiable » ou « solvable » : dire ce que les registres montrent, à quelle date, et ce qu'ils ne montrent pas. Calculer chaque date limite au jour exact avec son point de départ ; si elle tombe un samedi, un dimanche ou un jour férié, le signaler et conseiller d'agir avant (report non relu à la source).
 
@@ -174,7 +174,7 @@ Les appeler seulement quand la personne a donné elle-même le SIREN (ou le num�
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche ne consomme aucun fait de la mémoire d'entreprise. Rien n'est écrit dans la mémoire sans validation humaine.
+La fiche ne consomme aucun fait de la mémoire d'entreprise. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 
@@ -195,7 +195,7 @@ La fiche ne produit aucun fichier et n'envoie rien ; une demande de pièces, une
 
 ## Ce qui n'est pas relevé
 
-- Le décret de l'article L8222-1-1 (documents, montant minimal, périodicité) et la date exacte d'entrée en vigueur (26/12/2026 sur Légifrance, 27/12/2026 sur Service-Public).
+- La liste des documents et la périodicité propres à l'article L8222-1-1 (la loi dit « périodiquement ») : absentes du décret du 18/12/2026.
 - L'article 14 de la loi de 1975 (forme de la caution).
 - Le capital minimum des sociétés, l'agrément des sociétés de domiciliation, le contenu de L8221-1, l'obligation de dépôt des comptes hors sociétés citées.
 - L'accès « intérêt légitime » aux bénéficiaires effectifs ; l'aide de VIES (non lue) ; la vigilance pour un prestataire établi à l'étranger (D8222-7).

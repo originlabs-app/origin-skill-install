@@ -4,7 +4,7 @@ description: "Mettre fin à une période d'essai. Méthode professionnelle fran�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 19/07/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 19/07/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Mettre fin à une période d'essai
 
@@ -96,10 +96,14 @@ contre signature, ou lettre recommandée avec accusé de réception) prouve la d
 ni la rupture anticipée du CDD ni l'indemnité de fin de contrat ne s'appliquent (L1242-11).
 
 À la fin du contrat, l'employeur remet le **certificat de travail** (date d'entrée et de sortie, emplois
-occupés et leurs périodes, D1234-6), l'**attestation France Travail** (remise au salarié et transmise sans
+occupés et leurs périodes, D1234-6), le **document d'assurance chômage** (remis au salarié, informations transmises sans
 délai, par voie électronique dès 11 salariés, R1234-9) et le **solde de tout compte** : le reçu signé peut
 être dénoncé dans les **6 mois** qui suivent sa signature, puis il libère l'employeur pour les sommes qu'il
 mentionne (L1234-20). Ces documents sont dus même pour quelques jours de travail.
+Depuis le 23/12/2026, « document d'assurance chômage » est le nom officiel de l'attestation France Travail. À partir du **01/07/2027**, France Travail le mettra lui-même en ligne
+pour le salarié, d'après les informations transmises par l'employeur, qui en reste responsable et devra dire au salarié comment
+l'obtenir ; il le remettra encore lui-même si ces informations sont incomplètes ou inexactes, ou s'il n'est pas tenu à la
+déclaration de fin de contrat ([décret n° 2026-1214 du 21/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108), art. 1 et 2).
 
 **Ce que l'employeur paie, dans tous les cas** : le salaire jusqu'au dernier jour du contrat, l'indemnité
 compensatrice des congés payés acquis et non pris (solde de tout compte, Service-Public F21789, lu le 10/10/2026),

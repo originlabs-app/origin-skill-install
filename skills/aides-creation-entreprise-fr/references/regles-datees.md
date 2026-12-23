@@ -17,7 +17,7 @@ Quand une règle est décisive pour la personne, la faire relire à la source (c
 | Durée (indépendant hors micro, dirigeant du régime général) | 12 mois, de la date d'affiliation ou du début d'activité | 01/01/2026 | Légifrance, L131-6-4 et D131-6-1 |
 | Taux (indépendant hors micro, dirigeant du régime général) | 25 % au plus des cotisations de maladie-maternité, allocations familiales, retraite de base, invalidité-décès si le revenu est au plus égal à 75 % du plafond (36 045 € en 2026 ; 36 675 € avec le plafond 2027 de 48 900 €, arrêté du 18/11/2026, Journal officiel du 28/11/2026) ; dégressif linéaire jusqu'à zéro au plafond (48 060 € en 2026 ; 48 900 € en 2027 ; les règles de l'Acre pour 2027 ne sont pas encore relues) | 01/01/2026 | Légifrance, L131-6-4 ; décret n° 2026-69 du 06/02/2026 |
 | Avant 2026 (indépendant) | Exonération totale sous 75 % du plafond, dégressive jusqu'au plafond : règle antérieure non calculée | avant 01/01/2026 | Urssaf, pages Acre (« n'est plus totale ») |
-| Taux (micro-entrepreneur), début avant le 01/07/2026 | 50 % des taux habituels | 01/01/2020 | Urssaf, mon-entreprise.fr, taux Acre |
+| Taux (micro-entrepreneur), début avant le 01/07/2026 | 50 % des taux habituels (vente : 6,2 %) | jusqu'au 30/06/2026 | autoentrepreneur.urssaf.fr, L'essentiel du statut |
 | Taux (micro-entrepreneur), début à compter du 01/07/2026 | 75 % des taux habituels (exonération de 25 %), arrondi au dixième de point supérieur : vente 9,3 %, services 15,9 %, libérale 19,2 %, Cipav 17,4 % | 01/07/2026 | Légifrance, D131-6-3 (version du 01/07/2026) ; décret n° 2026-69 du 06/02/2026 |
 | Taux habituels (micro-entrepreneur) | Vente 12,3 % ; services 21,2 % ; libérale non réglementée 25,6 % ; Cipav 23,2 % | 01/01/2026 | Légifrance, D613-4 ; service-public.gouv.fr, F36232 |
 | Plafonds du régime micro | 203 100 € (vente) ; 83 600 € (services, libéral) | 01/01/2026 | service-public.gouv.fr, F23267 (à jour au 13/05/2026) |
@@ -30,7 +30,7 @@ Quand une règle est décisive pour la personne, la faire relire à la source (c
 | --- | --- | --- | --- |
 | Montant de l'ARCE | 60 % des droits restants à la date de début d'activité (jours × allocation journalière) pour une fin de contrat depuis le 01/07/2023 ; 45 % avant | 01/07/2023 | Unédic, fiche ARCE (à jour au 05/10/2026) |
 | Versements | Deux parts égales ; le second six mois après le premier, si l'activité continue et sans CDI à temps plein | 01/04/2025 (condition CDI) | Unédic, fiche ARCE (avril 2025) |
-| Scop | Dispense de la condition « pas de CDI à temps plein » pour le second versement | 01/09/2026 | Unédic, « ce qui change le 1er septembre 2026 » |
+| Scop | Le CDI à temps plein occupé dans sa propre Scop n'écarte plus du second versement | 01/09/2026 | Service-Public F15252 |
 | Conditions de l'ARCE | ARE avec droits restants, Acre justifiée, pas de cumul de l'ARE avec une rémunération déjà en cours, justificatif de création (Kbis, synthèse INPI, guichet unique) | date non relevée | Unédic, fiche ARCE (à jour au 05/10/2026) |
 | Retenue | 3 % de participation aux retraites complémentaires, estimée sur le capital (exemple publié : 12 432 € de capital, 373 € retenus, deux fois 6 029,50 €) ; le règlement l'assoit sur le salaire journalier de référence et l'impute sur l'allocation journalière : montant notifié par France Travail | date non relevée | Unédic, fiche ARCE ; service-public.gouv.fr, F15252 ; règlement d'assurance chômage, art. 19 (lus le 29/11/2026) |
 | Paiement mensuel de l'ARE | Trente allocations journalières par mois, sauf événement qui vient en déduction | 01/04/2025 | Règlement d'assurance chômage, art. 24 ; circulaire Unédic n° 2025-03 (lus le 29/11/2026) |
@@ -46,8 +46,8 @@ Quand une règle est décisive pour la personne, la faire relire à la source (c
 
 | Aide | Ce qui est relevé | Où la relire |
 | --- | --- | --- |
-| Prêt d'honneur | Prêt à la personne, sans intérêt ni garantie demandée ; Initiative France : 3 000 à 50 000 €, moyenne 10 000 €, 3 à 5 ans | initiative-france.fr |
-| Prêt d'honneur Création-Reprise | 1 000 à 80 000 €, 1 à 7 ans, différé de 18 mois, lancé en 2021 | bpifrance-creation.fr |
-| Garantie Bpifrance | 50 à 60 % du prêt bancaire pour une création | bpifrance.fr |
-| NACRE | Transférée aux régions au 01/01/2017 ; plus de dispositif national | travail-emploi.gouv.fr |
-| Microcrédit Adie | Plafond divergent selon les pages (12 000 € ou 15 000 €) : ne pas citer | adie.org |
+| Prêt d'honneur | Prêt à la personne, sans intérêt ni garantie demandée ; Initiative France : 3 000 à 50 000 €, moyenne 10 000 € | initiative-france.fr |
+| Prêt d'honneur Création-Reprise | 1 000 à 80 000 €, 1 à 7 ans, différé de 0 à 24 mois | bpifrance-creation.fr |
+| Garantie Bpifrance | 60 % du prêt bancaire pour une création | bpifrance.fr |
+| NACRE | Transférée aux régions au 01/01/2017 ; plus de dispositif national | Légifrance, L5141-5 |
+| Microcrédit Adie | 15 000 € au plus ; un proche garant pour 50 % | adie.org |

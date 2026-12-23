@@ -4,7 +4,7 @@ description: "Recruter le bon profil. Méthode professionnelle, avec ses pièges
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées du 18/11/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Recruter le bon profil
 
@@ -151,7 +151,7 @@ Aucun outil de calcul : les calculs se font dans la conversation. Une grille, un
 
 ## Ce qui n'est pas relevé
 
-Texte de 2022 de Sackett et coauteurs non ouvert (chiffres lus dans l'article de 2023) ; Oh, Le et Roth et la réponse de 2023 par résumé ; pas de valeur récente pour les références ; rien sur les outils d'évaluation automatisés ni sur le coût d'une mauvaise embauche, que la fiche refuse de chiffrer sans source.
+Article de 2022 de Sackett et coauteurs, critique d'Oh, Le et Roth et réponse de 2023 : lus par leur résumé publié (chiffres de 2022 pris dans l'article de 2023) ; pas de valeur récente pour les références ; rien sur les outils d'évaluation automatisés ni sur le coût d'une mauvaise embauche, que la fiche refuse de chiffrer sans source.
 
 ## Annexes
 

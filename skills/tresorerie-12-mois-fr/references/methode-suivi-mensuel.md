@@ -23,8 +23,8 @@ la banque, on comprend l'écart, on corrige l'hypothèse qui a dévié, puis on 
 ## Garder les hypothèses
 
 Les hypothèses du plan (délais, taux, régime, dépenses) ne sont pas des faits de la liste fermée de la mémoire d'entreprise. Pour ne pas les
-redemander chaque mois, l'assistant peut les déposer comme texte dans la mémoire brute (type `autre`), après accord de la personne ; rien n'y est écrit
-sans validation humaine. Les faits d'entreprise (`regime_tva`, `periodicite_tva`, `tva_ca3_jour_limite`, `effectif`) se lisent, eux, dans la mémoire.
+redemander chaque mois, l'assistant peut les déposer comme texte dans la mémoire brute (type `autre`). Sauf réglage
+contraire, ce que la personne affirme y est noté automatiquement, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Les faits d'entreprise (`regime_tva`, `periodicite_tva`, `tva_ca3_jour_limite`, `effectif`) se lisent, eux, dans la mémoire.
 
 ## Ce qu'elle ne fait pas
 

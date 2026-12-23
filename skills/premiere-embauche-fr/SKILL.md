@@ -4,7 +4,7 @@ description: "Embaucher mon premier salarié. Méthode professionnelle français
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 11/12/2026, sauf 8 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Embaucher mon premier salarié
 
@@ -45,27 +45,27 @@ trois catégories, les délais en durée) et poser la question de ce qui manque 
 - **L'effectif après l'embauche** : 1 pour un premier salarié ; à 50 salariés et plus, le jour de la DSN
   dépend du décalage de paie.
 - **La durée d'essai prévue au contrat**, renouvellement non compris.
-- **La date de la première paie** : elle dit si la première DSN est celle du mois de l'embauche ou d'un
-  mois suivant (sans elle, les deux hypothèses sont rendues).
 - **La zone** du lieu de travail (métropole, Alsace-Moselle, outre-mer) : elle décale une date qui tombe un
   jour férié propre à la zone.
 
 ### Faits de la mémoire d'entreprise consommés
 
 Quand la mémoire d'entreprise est branchée, ces faits servent sans être redemandés ; un fait donné dans la
-conversation prime sur la mémoire, et un fait mémorisé est à confirmer.
+conversation prime sur la mémoire ; ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne.
 
 | Fait mémorisé | Sert à |
 | --- | --- |
-| `effectif` | Jour d'échéance de la DSN (le 15, ou le 5 à 50 salariés et plus sans décalage) et seuil de 50. Après l'embauche, sa mise à jour (validation humaine) change les seuils suivants. |
+| `effectif` | Jour d'échéance de la DSN (le 15, ou le 5 à 50 salariés et plus sans décalage) et seuil de 50. Après l'embauche, sa mise à jour change les seuils suivants. |
 | `convention_collective` | Lire l'essai, la santé, le préavis ; fournie à l'outil de plan (`convention_collective`). |
 | `activite` | Retrouver la convention collective : c'est l'activité principale qui décide, pas le code APE seul. |
 | `forme_juridique` | Situer l'entreprise (SAS, SASU, SARL, EURL, EI, autre) ; le dirigeant n'est pas le salarié dont il s'agit ici. |
 | `zone_geographique` | Zone des jours fériés quand le lieu de travail est en Alsace-Moselle ou outre-mer. |
 | `denomination` et `siren` | Retrouver la convention collective par le numéro SIREN et remplir la DPAE (SIRET). |
 
-Aucun agent n'écrit en mémoire sans validation humaine : proposer de mettre à jour `effectif` et
-`convention_collective` après l'embauche, jamais de le faire seul.
+Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ;
+elle peut le corriger ou le retirer à tout moment.
+Ne jamais y noter de donnée de santé ni de secret. Après l'embauche, mettre à jour l'effectif et la
+convention collective que la personne affirme ; ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne.
 
 ## Connaissances du métier
 
@@ -91,17 +91,24 @@ autres suivent : informations écrites à 7 jours et à 1 mois, visite d'informa
   collective à adhésion obligatoire, quelle que soit leur ancienneté : cotisation financée au moins pour
   moitié par l'employeur, garanties au moins égales au panier de soins minimal (article L911-7 du Code de la
   sécurité sociale ; Service Public, page vérifiée le 20/01/2026). Une convention de branche peut imposer
-  plus. Un salarié peut demander à être dispensé dans des cas listés (CDD ou mission de moins de 3 mois,
-  temps partiel jusqu'à 15 heures par semaine, déjà couvert par ailleurs), avec justificatif : la dispense
-  ne se présume pas. Sans contrat collectif, il se met en place par accord collectif ou, à défaut, par
+  plus. Un salarié peut demander à être dispensé dans des cas listés (CDD ou mission dont la couverture dure moins de 3 mois, renouvellement compris, avec une
+  couverture responsable ; déjà couvert par ailleurs), avec justificatif : la dispense ne se présume pas. **À trois mois exactement**, le Code
+  écrit « inférieure » à trois mois ([L911-7, III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031686110)) et le Bulletin officiel de la Sécurité
+  sociale admet trois mois compris pour le versement santé (§ 840, lu le 22/12/2026) : garder la demande écrite et le justificatif, sans dire la dispense acquise. Un temps
+  partiel de 15 heures ou moins ne donne pas ce droit à lui seul : il faut un accord ou une décision de l'employeur qui prévoie le versement santé (L911-7-1, III). Sans contrat collectif, il se met en place par accord collectif ou, à défaut, par
   décision unilatérale de l'employeur, avec information écrite des salariés.
 - *Affichages.* Coordonnées de l'inspection du travail (et nom de l'inspecteur), du médecin du travail ou du
   service de santé au travail et des secours d'urgence (article D4711-1) ; horaire collectif affiché dans
   chaque lieu de travail (article D3171-2) ; consignes d'incendie affichées de façon très apparente
   (article R4227-37) ; avis indiquant où consulter le document unique (article R4121-4) ; intitulé de la
   convention collective et lieu où la consulter ; textes sur l'égalité de rémunération ; information sur le
-  harcèlement sexuel. La liste complète varie avec l'effectif : la page Service Public sur les obligations
-  d'affichage fait foi.
+  harcèlement sexuel. S'y ajoutent, dès le premier salarié : le numéro du service d'accueil contre les
+  discriminations (09 69 39 00 00), les textes du Code pénal sur le harcèlement moral (222-33-2), le
+  harcèlement sexuel (222-33) et les discriminations (225-1 à 225-4), l'interdiction de fumer et de vapoter,
+  la période des congés payés (deux mois avant son ouverture) et l'ordre des départs (un mois avant). Une
+  partie s'affiche, le reste se communique par tout moyen. La liste s'allonge à 11 puis à 50 salariés :
+  [Service Public, obligations d'affichage](https://entreprendre.service-public.gouv.fr/vosdroits/F23106)
+  (page vérifiée le 08/07/2026).
 - *Document unique d'évaluation des risques (DUERP).* Obligatoire **dès le premier salarié**, sans seuil
   d'effectif : l'employeur évalue les risques pour la santé et la sécurité (article L4121-3) et en transcrit
   les résultats dans un document unique qui inventorie les risques de chaque unité de travail (article
@@ -127,8 +134,14 @@ autres suivent : informations écrites à 7 jours et à 1 mois, visite d'informa
   L1221-23).
 
 **Le jour de l'arrivée.** Le salarié est inscrit sur le **registre unique du personnel**, obligatoire dès
-le premier salarié (article L1221-13). Ses mentions et sa conservation sont fixées par les articles D1221-23
-à D1221-27, vus en recherche et non relus ici.
+le premier salarié (article L1221-13). En plus du nom et du prénom, il porte : nationalité, date de naissance, sexe, emploi, qualification, dates d'entrée et de sortie,
+type et numéro du titre de travail, avec copie annexée, seulement pour un salarié étranger qui doit en avoir un (pas pour un citoyen de l'Union européenne : un salarié espagnol n'en a pas besoin,
+[R5221-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055027103)), et la mention « contrat
+à durée déterminée », « salarié à temps partiel », « apprenti » ou « contrat de professionnalisation »
+quand c'est le cas (articles [D1221-23](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537878)
+et [D1221-24](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036483477)). Les changements s'y
+notent quand ils surviennent (D1221-25). Les mentions se gardent **cinq ans après le départ** du salarié
+([R1221-26](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031392972)).
 
 **Après l'arrivée.**
 
@@ -143,11 +156,13 @@ le premier salarié (article L1221-13). Ses mentions et sa conservation sont fix
   (Service Public, page vérifiée le 01/06/2026).
 - *Entretien de parcours professionnel.* Au cours de la première année suivant l'embauche, puis tous les
   quatre ans (article L6315-1, version du 31/12/2025). Il ne porte pas sur l'évaluation du travail.
-- *Première DSN.* La DSN du mois de l'embauche, si la première paie est versée dans ce mois : au plus tard
-  **le 15 du mois suivant** pour un employeur de moins de 50 salariés ; à 50 salariés et plus, le 5 sans
-  décalage de paie, le 15 avec décalage (article R243-6 du Code de la sécurité sociale). Les cotisations se
-  paient à la même échéance. Une échéance qui tombe un samedi, un dimanche ou un jour férié est lue au jour
-  ouvré suivant : report rapporté par des sources secondaires, non relu sur les sites officiels. La
+- *Première DSN.* Celle du mois de l'embauche : le délai part du mois travaillé, pas du jour où la paie est
+  versée (article R243-6 du Code de la sécurité sociale, II). Moins de 50 salariés : au plus tard **le 15 du
+  mois suivant**, dans tous les cas. Exemple : embauche le 11 janvier 2027, paie versée fin janvier ou début
+  février, première DSN le 15 février 2027. À 50 salariés et plus : le 5 du mois suivant si la paie est versée
+  le mois travaillé, le 15 si elle l'est le mois suivant. Les cotisations se
+  paient à la même échéance. Une échéance qui tombe un samedi, un dimanche ou un jour férié passe au jour
+  ouvrable suivant ([Urssaf, Déclarer en DSN](https://www.urssaf.fr/accueil/employeur/gerer-entreprise/declaration-sociale-nominative.html), lu le 23/12/2026). La
   première DPAE crée l'espace employeur Urssaf ; le dispositif simplifié TESE intègre la DPAE pour
   l'employeur qui l'utilise (Service Public).
 
@@ -190,11 +205,11 @@ la Toussaint). Ces décalages, ces fériés et ces fins d'essai ne se tiennent p
 - **Oublier le registre du personnel** ou les affichages, que l'inspection du travail contrôle en premier.
 - **Penser le document unique réservé aux grandes entreprises.** Il est dû dès le premier salarié, même
   seul ; seule la mise à jour annuelle dépend du seuil de onze salariés.
-- **Confondre la DPAE et la DSN.** La DPAE précède l'embauche ; la DSN est mensuelle et commence le mois
-  suivant la première paie.
+- **Confondre la DPAE et la DSN.** La DPAE précède l'embauche ; la DSN est mensuelle ; la première se
+  dépose le mois qui suit l'embauche.
 - **Croire la DSN due le 5.** Sous 50 salariés, l'échéance est le 15 du mois suivant.
-- **Compter le mois de l'embauche au lieu du mois de la première paie.** Si la première paie n'est versée que
-  le mois suivant, la première DSN est celle du mois suivant.
+- **Repousser la première DSN parce que la première paie est versée le mois suivant.** Le mois déclaré reste
+  celui de l'embauche : attendre un mois de plus, c'est déposer et payer en retard.
 - **Ne pas prévoir la visite d'information et de prévention** : le délai de trois mois court dès la prise
   effective du poste.
 - **Traiter un repère comme une obligation légale.** Avant l'embauche, à l'arrivée du salarié : ce sont des
@@ -215,10 +230,10 @@ revenir en arrière. Trois exemples datés et calculés : [Exemples calculés](r
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : le plan la donne pour chaque étape ;
-   un texte non relu en ligne le dit (« texte non relu en ligne à ce jour »).
+   ce qui n'a pas été relu en ligne le dit.
 2. **Ne jamais inventer** : dire ce qui manque (convention collective, catégorie, durée d'essai, effectif) et
-   ce qui n'est pas relevé (mentions du registre, liste complète des affichages, régimes particuliers de la
-   visite médicale).
+   ce qui n'est pas relevé (régimes particuliers de la visite médicale, dispenses de la complémentaire
+   santé).
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand
@@ -252,8 +267,8 @@ Entrées de `premiere_embauche_plan` : `date_embauche` (AAAA-MM-JJ) ; facultativ
 défaut ou `cdd`), `categorie` (`ouvrier_employe`, `agent_maitrise_technicien`, `cadre`),
 `duree_contrat_jours` (CDD), `duree_essai_mois` (CDI) ou `duree_essai_jours` (CDD), `effectif` (1 par
 défaut, dit comme hypothèse), `decalage_paie` (utile à 50 salariés et plus), `convention_collective`,
-`poste_a_risques`, `zone` (`metropole`, `alsace-moselle`, `guadeloupe`, `martinique`, `guyane`, `la-reunion`, `mayotte` ; `alsace_moselle` et `la_reunion` avec un tiret bas sont acceptés et rangés sous le nom canonique), `date_premiere_paie` (date de versement de la première paie : elle fixe le mois de
-la première DSN), `date_reference` (date du jour du plan). Une entrée non comprise, ou comprise mais sans
+`poste_a_risques`, `zone` (`metropole`, `alsace-moselle`, `guadeloupe`, `martinique`, `guyane`, `la-reunion`, `mayotte` ; `alsace_moselle` et `la_reunion` avec un tiret bas sont acceptés et rangés sous le nom canonique),
+`date_reference` (date du jour du plan). Une entrée non comprise, ou comprise mais sans
 effet (décalage de paie sous 50 salariés, catégorie donnée pour un CDD, durée de contrat donnée pour un CDI),
 est dite dans `manquant`, jamais ignorée en silence ; la zone donnée est rendue dans `resultat.zone_appliquee`
 avec les dates qu'elle touche (ou la mention qu'elle n'en touche aucune).
@@ -262,7 +277,7 @@ Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases **e
 étapes par ordre de date, chacune avec sa `date_limite`, sa `nature_de_la_date` (`legale`, `calculee` ou
 `repere`), son `statut` (à venir, à faire maintenant, dernier jour, date passée), ses `sources` et ce qu'il
 y a à faire ; `resultat.essai` donne le plafond de chaque catégorie et la fin d'essai (si la durée stipulée dépasse le plafond légal, `depasse_le_plafond` est vrai et `resultat.reponse` commence par dire que la date de fin n'est pas valable : ne jamais la reprendre comme une date à inscrire au contrat) ; `resultat.dsn` donne
-la première DSN dans les deux hypothèses de paie ; `hypotheses` se dit, `manquant` devient la question à
+la première DSN (mois déclaré, date limite) ; `hypotheses` se dit, `manquant` devient la question à
 poser, `prudence` se dit une fois. Chaque appel répond sous la forme unique `resultat` / `regles` /
 `manquant` / `prudence` / `garanti`.
 
@@ -291,8 +306,7 @@ apparaît. La DPAE se fait par l'employeur sur le site de l'Urssaf ou sur net-en
 
 ## Ce qui n'est pas relevé
 
-Les mentions du registre unique du personnel, sa conservation et sa tenue à disposition (articles D1221-23 à
-D1221-27) ; la liste complète des affichages selon l'effectif ; les régimes particuliers de la visite
+Le détail des affichages ajoutés à 11 et à 50 salariés (lien donné plus haut) ; les régimes particuliers de la visite
 d'information et de prévention (travail de nuit, jeunes travailleurs, apprentis) et de l'examen d'aptitude
 des postes à risques ; les décrets de dispense de la complémentaire santé, le versement santé des contrats
 courts et le panier de soins chiffré ; l'adhésion à un service interentreprises et son délai ; le contenu
@@ -302,8 +316,7 @@ l'embauche ; l'apprentissage et le contrat de professionnalisation ; le salarié
 la déclaration à l'inspection du travail quand l'établissement a cessé d'employer du personnel pendant six
 mois au moins ; le cas du dirigeant lui-même. Sur la DSN : le lissage du seuil de 50 salariés sur cinq
 années civiles (article L130-1 du Code de la sécurité sociale) n'est pas tranché pour la date de paiement
-des cotisations, sans effet sur un premier salarié ; le report d'une échéance un jour non ouvré vient de
-sources secondaires. Pour chacun, le dire et orienter vers le texte, l'Urssaf, le service de santé au
+des cotisations, sans effet sur un premier salarié. Pour chacun, le dire et orienter vers le texte, l'Urssaf, le service de santé au
 travail ou un juriste.
 
 ## Annexes

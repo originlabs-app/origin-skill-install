@@ -24,10 +24,13 @@ sans conclure à la place de l'expert-comptable.
 
 ## 3. Préparer les déclarations
 
-- CA3 : reporter les ventes taxées dans leur ligne de taux ; les livraisons exonérées restent hors
-  TVA brute. L'outil de calcul de la CA3 montre l'effet des ventes à taux zéro.
-- État récapitulatif de TVA pour les livraisons de biens, DES pour les services : reprendre
-  client par client les montants HT de la période. Échéances à confirmer.
+- CA3 : reporter les ventes taxées dans leur ligne de taux ; les livraisons exonérées vont en
+  ligne F2, hors TVA brute ; les services non imposables en France rendus à un client établi à l'étranger, en ligne E2 (un service rattaché à un immeuble situé en France reste dans sa ligne de taux). L'outil de calcul de la CA3 montre l'effet des ventes à taux zéro.
+- État récapitulatif de TVA pour les livraisons de biens, DES pour les services dont la TVA est due par le client dans son pays : reprendre
+  client par client les montants HT de la période, dans les dix jours ouvrables qui suivent le mois.
+  Sans état récapitulatif, ou s'il est incomplet, la livraison de biens perd son exonération, sauf à justifier
+  le manquement auprès de l'administration (article 262 ter, I du CGI) : déposer l'état manquant et préparer cette
+  justification avant de refacturer la vente avec TVA.
 
 ## 4. Archiver
 

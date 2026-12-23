@@ -4,7 +4,7 @@ description: "Faire voter les associés et préparer le procès-verbal. Méthode
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 14/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Faire voter les associés et préparer le procès-verbal
 
@@ -121,7 +121,8 @@ quarts » ne l'est pas : à l'égalité exacte, la décision passe.
 
 **Le procès-verbal.** En SARL et EURL, établi et signé conformément à R.223-24, puis inscrit au registre des
 décisions (R.223-26) : coté et paraphé sur papier, ou électronique avec signature avancée et horodatage.
-En SAS, établi conformément aux statuts, il retrace les décisions, les votes et les incidents pertinents ;
+En SAS, établi conformément aux statuts, il retrace les décisions, les votes et les incidents pertinents ; les
+décisions sont répertoriées au registre des procès-verbaux de la société (Service-Public, F36625) ;
 R.225-106 (SA) ne s'y applique pas directement. La liste des mentions de R.223-24 n'est pas relevée article
 par article : les mentions de trame (société, date et lieu, associés et voix, résolution, résultat du
 vote, signature) sont d'usage et à confirmer sur le texte.
@@ -227,8 +228,7 @@ signe, ne dépose et n'envoie rien.
 
 Majorité légale et quorum propres à chaque type de décision en SARL (nomination et révocation du gérant,
 modification des statuts, transfert de siège, changement de dénomination ou d'objet, augmentation de capital) ;
-conditions de la consultation écrite et de l'acte unanime en SARL ; liste des mentions de R.223-24 ; inscription
-du PV au registre en SAS ; règles propres à la SASU pour les décisions autres que les comptes annuels ;
+conditions de la consultation écrite et de l'acte unanime en SARL ; liste des mentions de R.223-24 ; règles propres à la SASU pour les décisions autres que les comptes annuels ;
 règles d'acceptation, d'incompatibilité et d'inscription d'un dirigeant ; règles de libération, de
 constatation et de souscription d'une augmentation de capital ; formalités de publicité, de dépôt au greffe
 et de modification du registre, pièces, délais et frais pour chacun des types de décision (seul le guichet

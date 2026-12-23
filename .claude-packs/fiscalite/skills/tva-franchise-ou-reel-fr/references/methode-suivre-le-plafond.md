@@ -6,14 +6,16 @@ chaque mois, à la cadence que la personne choisit.
 ## Chaque fin de mois
 
 1. Reporter le cumul depuis le 1er janvier (ou depuis le début d'activité), **par nature** : ventes d'un côté, services de
-   l'autre. Une liste des factures avec leur date fait l'affaire.
+   l'autre. Pour des services, compter les **encaissements** du mois, acomptes compris, et non les factures émises ; pour des
+   ventes, les livraisons. Les relevés de compte font l'affaire.
 2. Appeler l'outil avec ce cumul (ou avec la liste datée des opérations). Il rend la marge restante avant le plafond de
    base et avant le plafond majoré, en distinguant le plafond global et le plafond des services.
 3. Lire l'état :
    - **loin des plafonds** : rien à faire, prochain point le mois suivant ;
    - **au-dessus du plafond de base, sous le plafond majoré** : la franchise continue cette année, la TVA commence au
      1er janvier ; préparer la bascule (étape suivante) sans attendre ;
-   - **au-dessus du plafond majoré** : la TVA est due dès l'opération du dépassement ; agir le jour même.
+   - **au-dessus du plafond majoré** : la franchise cesse le jour de l'encaissement (ou de la livraison) qui le franchit, et la TVA
+     est due sur les prestations exécutées à partir de ce jour ; agir le jour même.
 
 ## Préparer la bascule
 
@@ -30,5 +32,4 @@ chaque mois, à la cadence que la personne choisit.
 ## Ce que la méthode ne fait pas
 
 Elle ne choisit pas le seuil d'alerte (à la personne : un mois avant ? à la moitié de la marge ?). Elle ne remplace
-ni le suivi comptable ni l'avis d'un expert-comptable quand l'activité est atypique. Elle ne présume pas de la date
-d'une opération (livraison, encaissement) : la règle exacte n'est pas relevée ici, la dire.
+ni le suivi comptable ni l'avis d'un expert-comptable quand l'activité est atypique.

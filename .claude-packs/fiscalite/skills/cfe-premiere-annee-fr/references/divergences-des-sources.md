@@ -1,13 +1,11 @@
 # Divergences des sources
 
-Les règles ci-dessous sont relevées le 30/09/2026 ; textes officiels relus le 29/11/2026, sauf la page de economie.gouv.fr (refusée) : à reconfirmer avant d'agir. Une divergence est montrée,
+Les règles ci-dessous sont relevées le 30/09/2026 ; textes officiels relus du 18/11/2026 au 22/12/2026. Une divergence est montrée,
 pas tranchée en silence.
 
 | Question | Une source | Une autre | Ce que fait la fiche |
 | --- | --- | --- | --- |
-| Base minimum, première tranche | CGI art. 1647 D, ses trois dernières versions relues le 18/11/2026 : de 247 à 589 € jusqu'au 30/06/2026, de 250 à 597 € depuis le 01/07/2026 (aucune année d'imposition écrite) | economie.gouv.fr (résultat de recherche du 30/09/2026, non relu) : de 247 à 589 € présenté comme barème 2026 | 250 à 597 € retenu pour 2026 et 247 à 589 € pour 2025, par déduction de la clause de revalorisation annuelle de l'article 1647 D (décret n° 2026-562 sans disposition d'entrée en vigueur) ; dit dans `prudence`, à confirmer sur l'avis |
 | Dates de l'acompte et du solde | CGI, article 1679 quinquies relu le 14/12/2026, exigibilité le 31 mai et à partir du 1er décembre | impots.gouv 2026, dates limites de paiement le 15 juin et le 15 décembre | Distinguer exigibilité et date limite de paiement |
-| Réduction de moitié et base minimum | CGI art. 1478, II : base réduite de moitié la première année d'imposition | BOFiP (résumé de recherche) : s'applique aussi à la cotisation minimum | Appliquée à la base minimum, dit comme déduit du BOFiP, à confirmer sur l'avis |
-| Méthode du prorata | BOFiP : chiffre d'affaires « corrigé pour correspondre à une année pleine » | Aucun détail relevé (jours ou mois) | Prorata en jours, dit dans les hypothèses de la réponse |
+| Méthode du prorata | BOFiP : chiffre d'affaires « corrigé pour correspondre à une année pleine » | Service-Public F23547 (lue le 22/12/2026) : au prorata « selon le temps réel d'exploitation », sans dire jours ou mois | Prorata en jours, dit dans les hypothèses de la réponse |
 
-Non relevé : le report éventuel d'une date limite qui tombe un jour non ouvré pour la CFE ; aucune date n'est décalée dans le calcul.
+Jour non ouvré : l'acompte et le solde se paient jusqu'au premier jour ouvrable suivant (CGI, annexe IV, article 199-0, lu le 22/12/2026 ; le BOFiP BOI-IF-CFE-40-10 cite cet article pour la CFE). Non relevé : un report de la date de dépôt de la 1447-C, qui n'est pas décalée dans le calcul.

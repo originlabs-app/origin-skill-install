@@ -4,7 +4,7 @@ description: "Remplir ma déclaration de TVA mensuelle ou trimestrielle. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 09/07/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Remplir ma déclaration de TVA mensuelle ou trimestrielle
 
@@ -17,8 +17,8 @@ license: CC-BY-4.0
 - Répondre à une question précise : « je déclare chaque mois ou chaque trimestre ? », « quelle date
   limite ? », « à partir de quel montant puis-je me faire rembourser mon crédit ? ».
 
-Quand **ne pas** l'utiliser : réel simplifié (déclaration annuelle CA12) et franchise en
-base, que l'outil reconnaît et signale sans calcul (repères sourcés plus bas) ; DOM, Corse, TVA immobilière,
+Quand **ne pas** l'utiliser : réel simplifié (déclaration annuelle CA12, régime supprimé au
+1er janvier 2027 : la CA3 le remplace, voir plus bas) et franchise en base, que l'outil reconnaît et signale sans calcul ; DOM, Corse, TVA immobilière,
 régimes de marge ou sectoriels, groupe TVA, taxes assimilées (orienter vers
 l'expert-comptable, en le disant) ; vérifier une facture (fiche `facture-conforme-fr`).
 
@@ -123,7 +123,18 @@ de mémoire : ces repères viennent de pages officielles lues le 19/11/2026.
   31/12/2026 ; trois mois après la clôture pour un exercice décalé. **Aucun acompte en 2027** pour un
   exercice civil (juillet ni décembre) ; l'acompte de juillet 2027 reste dû pour un exercice qui se
   clôt de juillet à novembre 2027 si la TVA exigible de l'exercice précédent dépasse 1 000 EUR. Première
-  CA3 : janvier ou 1er trimestre 2027.
+  CA3 : janvier ou 1er trimestre 2027. **Exercice décalé** : le régime simplifié dure jusqu'à la clôture de
+  l'exercice qui comprend le 31/12/2026, puis la CA3 commence le mois ou le trimestre suivant.
+- **Les dates de l'entreprise** : `tva_ca3_echeance` avec `regime: reel_simplifie`, `date_cloture_exercice`
+  (par exemple `06-30`) et `chiffre_affaires_annee_precedente` rend la fin du régime, la dernière déclaration
+  annuelle, les derniers acomptes et la première CA3. Exemple : clôture au 30/06, fin du régime le 30/06/2027,
+  dernière CA12E le 30/09/2027, première CA3 sur le 3e trimestre 2027, en octobre.
+- **Entreprise créée récemment** : donner aussi `date_debut_activite` (et `date_premiere_cloture` si le premier
+  exercice dure plus de douze mois). Rien n'est dû pour une période d'avant le début d'activité. Aucun exercice clos
+  en 2026 : une CA12 couvre la période finie le 31/12/2026, au plus tard le 04/05/2027, puis une autre va du 1er
+  janvier à la clôture (CIBS, article D162-2, 3° ; BOFiP BOI-TVA-DECLA-20-20-30-20 § 40 et 50, lus le 23/12/2026).
+  Exemple : création le 01/10/2026, clôture le 30/09/2027, rien au 31/12/2026, CA12 le 04/05/2027, CA12E le
+  31/12/2027. La première année, l'entreprise fixe elle-même ses acomptes, au moins 80 % de la TVA due pour le semestre.
 - **En 2026, le régime simplifié s'applique encore** : acompte de **juillet 55 %** puis de **décembre
   40 %** de la TVA due l'année précédente (date exacte dans l'espace professionnel), solde à la CA12.
   L'acompte de décembre 2026 reste donc à payer, calculé sur l'année 2025 et non sur l'estimation de
@@ -294,13 +305,16 @@ autoliquidations), lignes de taux, 16, 17, 19 à 24, TD, 25 à 28. Les hypothès
 | TVA-07 | Périodes jusqu'au 31/12/2026 : trimestrielle seulement sous 4 000 EUR de TVA annuelle |
 | TVA-07-2027 | Périodes à compter du 01/01/2027 : trimestrielle tant que le chiffre d'affaires majoré des acquisitions taxables n'a pas dépassé 1 000 000 EUR l'année précédente ni 1 100 000 EUR l'année en cours, mensuelle au-delà |
 | TVA-08 | Date limite dans l'espace professionnel, fenêtre du 15 au 24 |
-| TVA-09 | Régimes : CA3 au réel normal et mini-réel, CA12 au réel simplifié |
+| TVA-09 | Régimes : CA3 au réel normal et mini-réel, CA12 au réel simplifié (jusqu'à sa suppression, TVA-17) |
 | TVA-10 | Franchise en base : pas de CA3 |
 | TVA-11 | Franchise en base : mention sur factures |
 | TVA-12 | CIBS à compter du 01/01/2027 (report du 01/09/2026), pour toute déclaration déposée à compter de cette date |
 | TVA-13 | Autres autoliquidations : cases A2, A3, A4, B4 et ligne 24 |
 | TVA-14 | Dépôt tardif : majoration de 10 %, 40 %, 80 % |
 | TVA-15 | Intérêt de retard : 0,20 % par mois |
+| TVA-17 | Régime simplifié supprimé au 01/01/2027 ; exercice décalé : jusqu'à la clôture de l'exercice qui comprend le 31/12/2026 |
+| TVA-18 | Dernière déclaration annuelle : 2e jour ouvré de mai (04/05/2027), ou trois mois après une clôture décalée ; premier exercice sans clôture en 2026 : une déclaration de plus, au 31/12/2026 |
+| TVA-19 | Derniers acomptes du régime simplifié : décembre 2026, juillet 2027 pour certains exercices décalés |
 
 ### Date limite dépassée
 

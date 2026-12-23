@@ -43,7 +43,7 @@ Les pages d'aide de Google n'affichent pas de date de version : elles peuvent ch
 | Prospection commerciale par SMS et courriel (CNIL) | https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel | 10/06/2026 |
 | Délai de réponse à une demande d'exercice de droits (CNIL) | https://www.cnil.fr/fr/cnil-direct/question/exercice-des-droits-informatique-et-libertes-dans-quel-delai-doit-me-repondre | date non affichée |
 | Influence commerciale : mention obligatoire (loi n° 2023-451, article 5-2) | https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050457275 | en vigueur depuis le 08/11/2024 |
-| Chantage (Code pénal, article 312-10 ; texte non relu) | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571659 | non lue |
+| Chantage (Code pénal, article 312-10) | https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571659 | 22/12/2026 |
 | Règles pour les prestataires qui gèrent des fiches (Google, pour ses services) | https://support.google.com/business/answer/7353941?hl=en | date non affichée |
 | Plainte contre un prestataire (formulaire Google, cité par la page précédente) | https://support.google.com/business/contact/gmb_3p_complaints | non lue |
 | Demander l'accès à une fiche tenue par un autre (Google, pour ses services) | https://support.google.com/business/answer/4566671?hl=en | date non affichée |

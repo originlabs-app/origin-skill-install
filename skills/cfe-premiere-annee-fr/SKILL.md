@@ -4,7 +4,7 @@ description: "Quand et combien je paie de CFE après la création. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 14/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Quand et combien je paie de CFE après la création
 
@@ -44,32 +44,36 @@ résultat, une seule d'abord.
 ## Connaissances du métier
 
 **La réponse courte.** L'année de la création, pas de CFE, mais une déclaration initiale (1447-C) à déposer avant le 31 décembre. L'année suivante,
-première année d'imposition : la base est réduite de moitié. La deuxième année d'imposition, base entière. Quand le chiffre d'affaires de référence est
+première année d'imposition : la base réelle est réduite de moitié, mais la base minimum, celle que paie un créateur sans local, reste entière. La deuxième année d'imposition, base entière. Quand le chiffre d'affaires de référence est
 inférieur ou égal à 5 000 €, la cotisation minimum n'est pas due. Le montant vient de la base et du taux de la commune. Règles relevées le 30/09/2026 ;
-les articles 1478 et 1647 D du CGI ont été relus sur Légifrance le 18/11/2026, les pages de Service-Public et d'impots.gouv pas encore : à reconfirmer avant d'agir.
+les articles 1478 et 1647 D du CGI ont été relus sur Légifrance le 18/11/2026, les pages de Service-Public et d'impots.gouv le 29/11/2026, le barème 2026 le 22/12/2026, le barème 2027 et la règle de la base minimum le 23/12/2026.
 
 **Ce que le calcul apporte que le texte seul ne donne pas.**
 
 - *Le chiffre d'affaires est ramené à douze mois.* Pour une entreprise créée en cours d'année, la référence est le chiffre d'affaires de la création au
-  31 décembre, corrigé pour correspondre à une année pleine (BOFiP, BOI-IF-CFE-20-20-40-10, lu le 29/11/2026).
+  31 décembre, corrigé pour correspondre à une année pleine (BOFiP, BOI-IF-CFE-20-20-40-10, lu le 23/12/2026).
   Une création le 10 décembre 2026 avec 2 000 € facturés n'est pas « sous 5 000 € » : 22 jours d'activité sur 365 donnent 33 181,82 € de référence, tranche 3.
   Une création le 10 mars 2025 avec 12 000 € donne 14 747,47 € (297 jours), tranche 2. Le prorata en jours est le choix de l'outil, dit comme tel : la source ne
   détaille pas si c'est en jours ou en mois.
 - *Les seuils sont au centime.* 5 000 € exactement : exonéré (seuil inclus, CGI art. 1647 D). 5 000,01 € : plus exonéré. Les tranches de chiffre d'affaires
   sont 10 000, 32 600, 100 000, 250 000 et 500 000 €.
-- *La base minimum est celle de la commune, dans une fourchette.* Pour 2026 : de 250 à 597 € jusqu'à 10 000 € de chiffre d'affaires, de 250 à 1 194 € jusqu'à
+- *La base minimum est celle de la commune, dans une fourchette.* Pour 2027 : de 254 à 607 € jusqu'à 10 000 € de chiffre d'affaires, de 254 à 1 214 € jusqu'à
+  32 600 €, de 254 à 2 552 € jusqu'à 100 000 €, de 254 à 4 254 € jusqu'à 250 000 €, de 254 à 6 076 € jusqu'à 500 000 €, de 254 à 7 901 € au-delà ; à Mayotte, de 127 à 304 €
+  dans la première tranche ([BOFiP, BOI-IF-CFE-20-20-40-10, § 150 et 290](https://bofip.impots.gouv.fr/bofip/9617-PGP.html/identifiant=BOI-IF-CFE-20-20-40-10-20261216), version du 16/12/2026).
+  Une base lue sur un avis de 2026 est revalorisée de 1,7 % en 2027, sauf nouveau vote de la commune ou changement de tranche (§ 160). Pour 2026 : de 250 à 597 € jusqu'à 10 000 € de chiffre d'affaires, de 250 à 1 194 € jusqu'à
   32 600 €, de 250 à 2 509 € jusqu'à 100 000 €, de 250 à 4 183 € jusqu'à 250 000 €, de 250 à 5 974 € jusqu'à 500 000 €, de 250 à 7 769 € au-delà
   (CGI, art. 1647 D, I, 1, version en vigueur depuis le 01/07/2026, relue sur Légifrance le 18/11/2026). Le barème précédent, en vigueur du 19/06/2025 au
   30/06/2026, était de 247 à 589 € jusqu'à 10 000 €, de 247 à 1 179 €, de 247 à 2 477 €, de 247 à 4 129 €, de 247 à 5 897 €, de 247 à 7 669 € au-delà ;
-  il est rattaché à l'année d'imposition 2025. Cette année d'application n'est pas écrite dans le texte : elle est déduite de la clause de revalorisation
-  annuelle de l'article 1647 D (le décret n° 2026-562 du 29 juin 2026 n'a pas de disposition d'entrée en vigueur), à confirmer sur l'avis de CFE. Le barème
-  est actualisé chaque année : celui de 2027 n'est pas relevé et n'est jamais extrapolé.
-- *La réduction de moitié.* La première année d'imposition, la base est réduite de moitié (CGI art. 1478, II). Appliquée à la base minimum, elle est
-  déduite du BOFiP (résultat de recherche, page non relue) : à confirmer sur l'avis. Exemple fictif : commune à 500 € de base et 28,5 % de taux, première
-  année 250 € x 28,5 % = 71,25 €, deuxième année 500 € x 28,5 % = 142,50 €, hors taxes additionnelles.
+  il est rattaché à l'année d'imposition 2025. L'année 2026 du nouveau barème est écrite par [Service-Public](https://entreprendre.service-public.gouv.fr/vosdroits/F23547), lue le 22/12/2026. Le barème
+  est actualisé chaque année : celui de 2028 n'est pas publié et n'est jamais extrapolé.
+- *La réduction de moitié ne diminue pas la base minimum.* La première année d'imposition, la base réelle est réduite de moitié (CGI art. 1478, II). Cette base
+  réduite est ensuite comparée à la base minimum : si elle est plus basse, c'est la base minimum entière qui est retenue ([BOFiP, BOI-IF-CFE-20-20-40-10, § 180](https://bofip.impots.gouv.fr/bofip/9617-PGP.html/identifiant=BOI-IF-CFE-20-20-40-10-20261216),
+  lu le 23/12/2026). Un créateur sans local paie donc la cotisation minimum entière dès la première année, **sauf jusqu'à 5 000 €
+  de chiffre d'affaires de référence, ramené à douze mois** (CGI, art. 1647 D, I) : à 4 000 € sur une année pleine, il ne paie rien. Exemple fictif : commune à 500 € de base et 28,5 % de
+  taux, 500 € x 28,5 % = 142,50 € la première année comme la deuxième, hors taxes additionnelles.
 - *Les dates.* Déclaration 1447-C avant le 31 décembre de l'année de création. Ensuite, le solde se paie au plus tard le 15 décembre. Hors mensualisation ou réduction, acompte de 50 % si la CFE et les taxes additionnelles de l’année précédente mises en recouvrement avant le 1er avril atteignent 3 000 €. Arrondir à l’euro le plus proche, 0,50 € comptant pour 1 €. Exigible le 31 mai, à payer au plus tard le 15 juin. Voir l’article 1679 quinquies du CGI, relu le 14/12/2026, et l’avis pour les dates limites. Un créateur n'a en pratique pas d'acompte la première
-  année d'imposition (la CFE de l'année de création est nulle). Une date qui tombe un samedi, un dimanche ou un jour férié est signalée avec la veille ouvrée ;
-  aucune source relevée ne dit qu'elle est reportée.
+  année d'imposition (la CFE de l'année de création est nulle). Une date qui tombe un samedi, un dimanche ou un jour férié est signalée : l'acompte et le solde se
+  paient jusqu'au premier jour ouvrable suivant (CGI, annexe IV, article 199-0, lu le 22/12/2026) ; la déclaration 1447-C, que ce texte ne vise pas, se dépose la veille ouvrée.
 
 **Le taux et la base ne sont pas nationaux.** La commune ou son groupement les vote chaque année ; ils se lisent sur l'avis de CFE (espace professionnel
 impots.gouv.fr) ou auprès du service des impôts des entreprises. Sans eux, la fiche donne la fourchette légale de la base et pose la question : jamais un taux
@@ -79,13 +83,10 @@ impots.gouv.fr) ou auprès du service des impôts des entreprises. Sans eux, la 
 dépasser la cotisation minimum. L'outil ne calcule pas la valeur locative ; il le dit.
 
 **Payer : en ligne ou par prélèvement, obligatoirement.** La CFE, ses taxes additionnelles et son acompte se paient par voie dématérialisée, quel que soit le
-chiffre d'affaires : paiement direct en ligne, prélèvement à l'échéance ou prélèvement mensuel ; un autre mode de paiement entraîne une majoration de 0,2 %
-(BOFiP, BOI-IF-CFE-40-10, lu le 29/11/2026). L'avis est mis en ligne dans l'espace professionnel impots.gouv.fr.
+chiffre d'affaires : paiement direct en ligne, prélèvement à l'échéance ou prélèvement mensuel ; un autre mode de paiement entraîne une majoration de 0,2 %,
+60 € au minimum (CGI, art. 1738 ; BOFiP, BOI-IF-CFE-40-10, relu le 22/12/2026). L'avis est mis en ligne dans l'espace professionnel impots.gouv.fr.
 
-**Points où les sources divergent.** Le barème de la base
-minimum : le texte de l'article 1647 D donne 247 à 589 € (première tranche) jusqu'au 30/06/2026 puis 250 à 597 € depuis le 01/07/2026, sans écrire l'année
-d'imposition de chacun ; une page de economie.gouv.fr relevée le 30/09/2026 (non relue) donnait 247 à 589 € comme barème 2026. La fiche retient 250 à 597 €
-pour 2026, par déduction dite comme telle.
+**Points à surveiller.** Date d'exigibilité et date limite de paiement, prorata du chiffre d'affaires, base minimum de la première année.
 Détail : [Divergences des sources](references/divergences-des-sources.md).
 
 ## Pièges fréquents
@@ -93,11 +94,12 @@ Détail : [Divergences des sources](references/divergences-des-sources.md).
 - **Croire qu'il n'y a rien à faire l'année de création.** La CFE n'est pas due, mais la déclaration initiale 1447-C est à déposer avant le 31 décembre ; elle conditionne l'exonération de la première année d'après Service-Public.
 - **Se croire exonéré sous 5 000 € sans annualiser.** Un chiffre d'affaires d'une création tardive est multiplié : 2 000 € en 22 jours deviennent 33 181,82 €.
 - **Confondre les deux avantages.** L'année de création, la CFE n'est pas due ; l'année suivante, la base est réduite de moitié ; ce sont deux années différentes.
+- **Prévoir une demi-cotisation la première année.** Sans local, la cotisation minimum est due en entier : la réduction de moitié ne joue que sur une base réelle supérieure à la base minimum.
 - **Croire que l'exonération de 5 000 € dispense de tout.** Elle supprime la cotisation minimum ; avec un local, la CFE sur la valeur locative reste possible, et la déclaration reste à faire.
 - **Supposer le taux ou la base.** Ils sont communaux : ne jamais annoncer un montant sans eux.
 - **Attendre l'avis sans avoir déclaré.** C'est la déclaration initiale qui permet à l'administration d'établir la CFE des années suivantes.
-- **Payer par chèque ou virement.** Le paiement dématérialisé est obligatoire ; un autre mode coûte 0,2 % de majoration.
-- **Compter sur un report de la date limite.** Un samedi, un dimanche ou un jour férié : aucune source relevée ne dit que l'échéance est reportée, payer ou déposer avant.
+- **Payer par chèque ou virement.** Le paiement dématérialisé est obligatoire ; un autre mode coûte 0,2 % de majoration, 60 € au minimum. Exception : le virement reste autorisé pour qui réside dans un État désigné par l'arrêté du 24 janvier 2022, par exemple un loueur de locaux nus établi à l'étranger (BOFiP, [BOI-IF-CFE-40-10, § 205](https://bofip.impots.gouv.fr/bofip/291-PGP.html/identifiant=BOI-IF-CFE-40-10-20240925), lu le 23/12/2026).
+- **Compter sur un report pour déposer la 1447-C.** Le report au premier jour ouvrable suivant vaut pour le paiement de l'acompte et du solde ; aucune source relevée ne le prévoit pour le dépôt de la déclaration : la déposer avant.
 - **Oublier l'acompte dès 3 000 € de taxes de référence.** Rare pour un créateur ; fréquent avec un local.
 - **Confondre création et reprise.** Une reprise d'entreprise ou un transfert total d'activité dans la même commune n'est pas une création : l'exonération peut ne pas jouer.
 - **Oublier les taxes additionnelles.** L'avis ajoute des frais de chambre de commerce ou de métiers et des frais de gestion : le calcul de la fiche est un minimum hors ces lignes.
@@ -107,7 +109,7 @@ Détail : [Divergences des sources](references/divergences-des-sources.md).
 1. **Les dates de la première CFE, pas à pas** : poser la date de création et le chiffre d'affaires ; faire calculer les trois années ; relever les échéances à
    venir (1447-C, solde, acompte) avec les alertes de jour non ouvré ; poser la question sur la commune ; décider (prélèvement mensuel, provision). Détails :
    [Méthode : les dates de la première CFE, pas à pas](references/methode-dates-de-la-premiere-cfe.md).
-2. **Relire son premier avis de CFE** : comparer la base, le taux, la tranche et la réduction de moitié de l'avis au calcul ; repérer l'écart (taxes additionnelles,
+2. **Relire son premier avis de CFE** : comparer la base, le taux et la tranche de l'avis au calcul, sans attendre de réduction de moitié sur une base minimum ; repérer l'écart (taxes additionnelles,
    arrondis, valeur locative) ; savoir quand interroger le service des impôts des entreprises. Détails : [Méthode : relire son premier avis de CFE](references/methode-relire-son-avis.md).
 
 La première convient à la création et à la première année ; la seconde, dès qu'un avis arrive. La personne peut ignorer les méthodes, en changer, sauter une
@@ -118,7 +120,7 @@ La première convient à la création et à la première année ; la seconde, d�
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les règles d'autres sujets viennent du calcul avec leur source ; ce qui n'est pas relu en
    ligne le dit (« relevée le 30/09/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait (chiffre d'affaires, local, commune) et ce qui n'est pas relevé (taux, base, barème hors 2026, valeur locative).
+2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait (chiffre d'affaires, local, commune) et ce qui n'est pas relevé (taux, base, barème hors 2025 à 2027, valeur locative).
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
 « Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
@@ -143,12 +145,12 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 
 Entrées : `date_creation` (AAAA-MM-JJ ; JJ/MM/AAAA accepté), `forme` (micro ou non_micro), `ca_annee_creation` (chiffre d'affaires HT réalisé de la création au
 31 décembre) ou `ca_annuel_previsionnel` (année pleine), `commune`, `base_minimum_commune` et `taux_communal_pct` (lus sur l'avis), `local_professionnel`,
-`cfe_annee_precedente` (avis de l'année précédente, pour l'acompte), `zone` (jours fériés), `date_reference`. Les montants s'écrivent comme la personne les donne
+`cfe_annee_precedente` (avis de l'année précédente, pour l'acompte), `zone` (jours fériés, et barème réduit de moitié à Mayotte), `date_reference`. Les montants s'écrivent comme la personne les donne
 (« 12 000 € », « 28,5 »). Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 
 Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases ; `annees` donne, pour chaque année, son statut, le chiffre d'affaires de référence, la
 tranche, la base retenue, la cotisation estimée et les `lignes` de calcul ; `declaration_initiale` la date limite de la 1447-C ; `echeances` les dates à venir avec
-`jour_semaine`, `jour_ouvre` et `alerte_jour_non_ouvre` ; `paiement` l'obligation de payer en ligne ou par prélèvement ; `hypotheses` ce qui a été retenu faute de
+`jour_semaine`, `jour_ouvre`, `alerte_jour_non_ouvre` et, pour un paiement un jour non ouvré, `date_a_payer_au_plus_tard` ; `paiement` l'obligation de payer en ligne ou par prélèvement ; `hypotheses` ce qui a été retenu faute de
 fait ; `questions` et `question_decisive` ce qu'il faut demander. Chaque appel répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 
 Quand `cfe_taux_commune` figure dans les outils de la fiche et que le code INSEE de la commune est connu, l'appeler d'abord (avec le chiffre d'affaires s'il est donné), puis passer `taux_cfe_pct` dans `taux_communal_pct` et `base_minimum_pour_ce_chiffre_d_affaires.base_minimum_eur` dans `base_minimum_commune` : la question sur la base et le taux de la commune n'est plus posée. Dire le millésime du fichier et inviter à comparer avec l'avis de CFE du client (taux et bases peuvent changer chaque année ; taxes additionnelles non incluses). Si l'outil refuse (commune absente, panne), poser la question comme avant. Sans cet outil, ou sans code INSEE, rien ne change.
@@ -158,13 +160,13 @@ additionnelles, les exonérations décidées par une commune, la reprise d'entre
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les faits. Il prend, avec le même nom que la mémoire d'entreprise, un fait :
+Le calcul peut se faire sans mémoire : on lui donne les faits. Il prend, avec le même nom que la mémoire d'entreprise, un fait :
 
 - `zone_geographique` : lue comme la commune du lieu d'exercice (rappel seulement, à confirmer) quand la commune n'est pas donnée.
 
 Un dossier de faits collé tel quel est accepté ; les faits qui n'ont pas d'effet sur la CFE (forme juridique, clôture, activité, régime de TVA) sont ignorés sans bruit.
 La date de création, le chiffre d'affaires, la base et le taux de la commune ne sont pas des faits de la liste fermée de la mémoire : ils se redonnent, ou se déposent
-comme texte (mémoire brute, type `autre`). Un fait lu dans la mémoire n'est plus vrai après un changement : le confirmer. Rien n'est écrit dans la mémoire sans validation humaine.
+comme texte (mémoire brute, type `autre`). Après un changement, confirmer seulement le fait qu'il touche ; les autres restent valables. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 
@@ -186,10 +188,10 @@ récapitulatif, le LLM l'écrit dans sa réponse à partir des résultats du cal
 
 ## Ce qui n'est pas relevé
 
-Le taux et la base minimum de chaque commune (ils se lisent sur l'avis) ; le barème de la base minimum des années autres que 2026 ; la valeur locative d'un local et le
+Le taux et la base minimum de chaque commune (ils se lisent sur l'avis) ; le barème de la base minimum des années autres que 2025, 2026 et 2027 ; la valeur locative d'un local et le
 calcul de la CFE avec local ; les taxes additionnelles et les frais de gestion de l'avis ; les exonérations et réductions décidées par une commune, liées à une zone
 ou à une activité (artisans, jeunes entreprises, zones d'aide) ; la reprise d'une entreprise ; la clôture d'un premier exercice avant le 31 décembre ; la méthode exacte du
-prorata du chiffre d'affaires (jours ou mois) ; la conséquence d'une 1447-C déposée en retard ; le report éventuel d'une date limite tombant un jour non ouvré ; l'activité
+prorata du chiffre d'affaires (jours ou mois) ; la conséquence d'une 1447-C déposée en retard ; le report éventuel de la date de dépôt de la 1447-C tombant un jour non ouvré ; l'activité
 exercée à domicile ; la modulation de l'acompte. Pour chacun, le dire et orienter vers l'avis de CFE, le service des impôts des entreprises ou un professionnel.
 
 ## Annexes

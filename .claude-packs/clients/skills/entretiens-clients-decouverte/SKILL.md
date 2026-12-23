@@ -165,7 +165,7 @@ Dans chaque réponse, en plus :
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Aucun fait n'en est requis ; si elle est disponible, y lire l'offre et la clientèle, et y proposer la page de décision, avec accord explicite et sans nom de client.
+Aucun fait n'en est requis ; si elle est disponible, y lire l'offre et la clientèle, et y noter la page de décision, sauf réglage contraire et sans nom de client. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

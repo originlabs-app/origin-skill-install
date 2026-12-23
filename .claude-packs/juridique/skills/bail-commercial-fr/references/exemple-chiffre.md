@@ -31,7 +31,7 @@ Si l'indice baisse (par exemple 118,00 contre 120,00), le rapport est 0,98333 et
 
 ## 3. Dépôt de garantie
 
-Bail signé après le 28 mai 2026 : plafond d'un trimestre de loyers. 24 000 / 4 = 6 000 euros, soit **6 000 euros au maximum** pour le dépôt (cautions et garanties comprises selon les sources secondaires lues).
+Bail d'une boutique signé après le 28 mai 2026 : plafond d'un trimestre de loyers. 24 000 / 4 = 6 000 euros, soit **6 000 euros au maximum** pour le dépôt, et la même limite pour la valeur des cautions et autres garanties (art. L145-40 ; le texte ne dit pas en toutes lettres si les deux s'additionnent). Pour des bureaux ou un entrepôt seuls, ce plafond ne s'applique pas.
 
 ## 4. Charges (contrôle d'une régularisation)
 

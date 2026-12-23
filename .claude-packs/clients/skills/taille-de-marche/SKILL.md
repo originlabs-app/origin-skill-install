@@ -4,7 +4,7 @@ description: "Estimer la taille de son marché. Méthode professionnelle, avec s
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 29/11/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Estimer la taille de son marché
 
@@ -108,9 +108,9 @@ Où chercher (organismes vérifiés le 18/11/2026 ; une ligne marquée « à rec
 | Pays | Foyers, emplois | Entreprises et concurrents |
 | --- | --- | --- |
 | France | Insee, « Dossier complet » de la commune (ménages selon leur composition, données 2023, paru le 27/08/2026) ; pour une zone qui ne suit pas les communes, les données carroyées Filosofi (carreaux de 200 mètres, revenus 2021, paru le 16/02/2026), en additionnant les carreaux de la zone | Concurrents de proximité : Insee, base permanente des équipements (235 types d'équipements, commerces et services aux particuliers compris, par commune, édition 2025). Vente aux entreprises : base Sirene de l'Insee sur data.gouv.fr (unités légales et établissements, code d'activité APE, tranche d'effectifs ; mise à jour du 05/11/2026). Les codes APE changent au 1er janvier 2027 : dire la nomenclature du comptage |
-| Belgique | Statbel, ménages par commune (à reconfirmer) | Banque-Carrefour des Entreprises, « Public Search » : recherche par code d'activité Nacebel 2025 et par commune ou code postal, unités d'établissement actives |
+| Belgique | Statbel, page « Ménages » : fichier « Nombre de ménages par commune selon le type » (situation au 01/01/2025, page du 12/06/2025) | Banque-Carrefour des Entreprises, « Public Search » : recherche par code d'activité Nacebel 2025 et par commune ou code postal, unités d'établissement actives |
 | Suisse | Office fédéral de la statistique, ménages privés par commune et taille du ménage (tableau 2010-2020 lu le 29/11/2026 ; une version plus récente existe, à prendre) | Office fédéral de la statistique, STATENT : établissements et emplois par branche NOGA (page lue en partie) |
-| Canada | Statistique Canada, profil du recensement 2021 par subdivision de recensement (à reconfirmer) | Statistique Canada, Registre des entreprises, tableau 33-10-1097-01 : entreprises par tranche d'effectifs et code SCIAN, par région métropolitaine et subdivision de recensement (à reconfirmer) |
+| Canada | Statistique Canada, Profil du recensement de 2021, à chercher par localité ou code postal (mis à jour le 15/11/2023) | Statistique Canada, Registre des entreprises, tableau 33-10-1097-01 (décembre 2025, diffusé le 13/02/2026) : entreprises avec employés par tranche d'effectifs et code SCIAN, par région métropolitaine et subdivision de recensement ; le numéro du tableau change à chaque semestre, prendre le plus récent |
 | Europe, États-Unis | Eurostat, « Structural business statistics » (dernière actualité du 30/09/2026) | Bureau du recensement, County Business Patterns, par code postal et activité (page révisée le 08/10/2026, qui se dit non à jour) |
 
 Interdit : conclure sur un extrait de résultat de recherche, sur un blog ou un rapport vendu qui ne montre pas sa source, ou sur un chiffre sans année. Si la page n'est pas ouverte, écrire « relevée par recherche, page non relue ; à reconfirmer ».
@@ -146,7 +146,7 @@ Fiche sans calcul dédié : la méthode et les calculs de l'annexe suffisent, le
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche peut lire, si elle existe, la capacité de production et la marge par produit validées, pour ne pas les redemander. Rien n'est écrit dans la mémoire sans validation humaine.
+La fiche peut lire, si elle existe, la capacité de production et la marge par produit validées, pour ne pas les redemander. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 
@@ -168,7 +168,7 @@ Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier. Si
 ## Ce qui n'est pas relevé
 
 - Aucun taux d'adoption, temps de trajet accepté, fréquence, panier ou part de marché moyen par secteur n'est donné : la fiche ne les connaît pas et refuse de les citer.
-- Les organismes officiels sont nommés pour la France, la Belgique, la Suisse, le Canada, l'Europe et les États-Unis ; les pages de Statbel, de l'Office fédéral de la statistique (ménages) et de Statistique Canada n'ont pas pu être relues en ligne le 18/11/2026 (accès refusé aux robots ou page déplacée) : à reconfirmer avant de citer un chiffre. Les autres pays ne sont pas listés.
+- Les organismes officiels sont nommés pour la France, la Belgique, la Suisse, le Canada, l'Europe et les États-Unis ; les pages de Statbel et de Statistique Canada ont été lues le 22/12/2026 sur leur copie archivée, sans ouvrir les fichiers : ouvrir la dernière version avant de citer un chiffre. Les autres pays ne sont pas listés.
 - Valorisation d'entreprise, étude de marché par enquête, choix du prix : hors périmètre.
 - Les positions de Damodaran, Gurley et Tunguz sont données telles que leurs pages le disent ; l'article de Damodaran et Cornell sur le « grand marché », la version FiveThirtyEight de 2014 et les livres ne sont pas lus.
 

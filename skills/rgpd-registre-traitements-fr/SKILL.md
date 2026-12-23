@@ -4,7 +4,7 @@ description: "Tenir le registre des données personnelles (RGPD). Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 20/09/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 20/09/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Tenir le registre des données personnelles (RGPD)
 
@@ -17,10 +17,12 @@ license: CC-BY-4.0
    donnés (la date du jour est celle que donne la personne). Le détail vient ensuite.
 2. **Donner les fiches concrètement**, une par finalité, regroupées : un logiciel, une
    messagerie ou un agenda sont des moyens qui se notent dans les fiches, pas des fiches.
-   Pour chaque fiche, les mentions de l'article 30, par. 1 : (a) responsable et contacts,
-   (b) finalité, (c) personnes et données, (d) destinataires (comptable, prestataires),
-   (e) transferts hors Union le cas échéant, (f) durée, (g) mesures de sécurité, (f) et (g)
-   « dans la mesure du possible » (texte relevé le 20/09/2026).
+   Pour chaque fiche, les mentions (a) à (g) de l'article 30, listées dans « Connaissances du métier ».
+   **Au moment d'écrire un tableau ou une fiche à envoyer, relire chaque case : qui l'a dit ?** Un fait
+   donné par la personne s'écrit tel quel. Tout le reste, même probable ou habituel dans le métier (type
+   de donnée, prestataire, sauvegarde, mot de passe), s'écrit « [à confirmer : ...] » dans la case même,
+   jamais comme un fait avec une réserve à côté. Une durée de cette fiche que l'entreprise n'a pas dit
+   appliquer s'écrit « durée proposée ».
    Quand la personne demande combien de fiches : numéroter les fiches, annoncer le total en
    première phrase et vérifier avant d'envoyer qu'il est égal à la liste, partout dans la
    réponse. Dire d'où vient le nombre : chaque activité citée par la personne est soit une
@@ -34,10 +36,9 @@ license: CC-BY-4.0
 4. **Une question finale seulement si un fait change la réponse** (rôle de l'entreprise,
    usage des données pour ses propres fins, données sensibles), jamais sur une mention
    secondaire dont rien n'indique l'existence.
-5. **Aucune règle de mémoire.** Un chiffre, un taux, un délai, un calendrier ou un article que
-   cette fiche ne donne pas ne s'avance pas de mémoire : dire où le lire (page CNIL, texte
-   officiel, outil) et ce qui reste à vérifier. Rien de ce qui touche la réforme n'est affirmé
-   au-delà de ce que la section réforme rapporte, avec sa date.
+5. **Compléter et actualiser la fiche.** Chercher ce qu'elle ne donne pas (CNIL, texte officiel,
+   outil) et, pour la réforme, si le texte est paru depuis le relevé ; donner la date et le lien,
+   et dire ce qui n'est pas vérifié.
 6. **Une seule réserve par point.** Une question voisine (durée de CV, de bulletins, d'images,
    de factures, de prospects) reçoit le chiffre de la section « Durées de conservation » plus
    bas, avec sa source, jamais un refus ni un « je ne donne pas de durée » ; un registre
@@ -59,11 +60,11 @@ chacun : l'effacer dans l'un n'empêche pas de la garder dans l'autre.
 
 | Donnée | Durée | Source (lue le 19/11/2026) |
 | --- | --- | --- |
-| Candidat non retenu | 2 ans maximum, sauf demande d'effacement (à honorer sans attendre) ; vivier : jusqu'à 2 ans après le dernier contact, sauf opposition. Le référentiel RH admet en plus un archivage séparé de 5 ans à compter du poste pourvu, pour prouver l'absence de discrimination (art. L1134-5 du Code du travail) : pas par défaut, le dire seulement comme option à justifier | CNIL, page des durées (02/04/2026) et référentiel RH (avril 2026) |
+| Candidat non retenu | **Recrutement** : jusqu'à son résultat. **Vivier** pour de futurs postes : seulement les profils intéressants, 2 ans au plus après le dernier contact, candidat informé (durée, destinataires, droits) et sans opposition ni demande d'effacement ; donner la phrase à ajouter à l'annonce. **Preuve** : archivage séparé possible, 5 ans à compter du poste pourvu (CNIL), à justifier ; le délai pour agir (5 ans, C. trav. L1134-5) part de la révélation de la discrimination | CNIL, page des durées (02/04/2026), référentiel RH (avril 2026), recrutement en TPE (30/01/2023, lue le 22/12/2026) |
 | Bulletin de paie (double ou bulletin électronique) | 5 ans ; si le bulletin est électronique, il doit rester disponible pour le salarié 50 ans ou jusqu'à l'âge de L1237-5 plus 6 ans (D3243-8). Éléments d'identification de paie : 6 ans après la DSN | Code du travail L3243-4 et D3243-8 (Légifrance) ; référentiel RH |
 | Factures et pièces comptables | 10 ans (le texte ne dit pas à partir de quand : retenir la clôture de l'exercice, le plus prudent, et le dire) | Code de commerce L123-22 (Légifrance) ; CNIL |
 | Prospects | jusqu'au retrait du consentement ou 3 ans après le dernier contact venu du prospect (réponse, clic) ; le point de départ glisse à chaque contact | CNIL, guide des durées (juillet 2020) |
-| Clients | le temps de la relation commerciale, puis archivage séparé limité à ce que la loi impose (factures : 10 ans) | CNIL ; durée à confirmer sur le référentiel de gestion commerciale |
+| Clients et anciens clients | le temps de la relation commerciale ; pour la prospection, 3 ans au plus après sa fin (dernier achat, fin du contrat ou de la garantie, dernier contact venu du client), sauf opposition ; puis archivage séparé pour ce que la loi impose (factures : 10 ans) ou une preuve justifiée en vue d'un litige, dans le délai de prescription | CNIL, référentiel de gestion commerciale (lu le 22/12/2026) |
 | Vidéosurveillance | 1 mois au plus, quelques jours suffisent en règle générale ; images extraites si procédure | CNIL, référentiel RH |
 | Géolocalisation de véhicules | 2 mois en base active ; 1 an pour prouver une intervention si aucune autre preuve ; jusqu'à facturation si utilisée pour facturer | CNIL, référentiel RH |
 
@@ -80,7 +81,6 @@ conservation) et ne pas inventer de chiffre.
   mise à jour.
 - Savoir ce qui change quand l'entreprise traite des données pour le compte de ses
   clients (registre du sous-traitant).
-- Une question simple (« les durées de conservation sont-elles obligatoires ? »).
 
 Quand **ne pas** l'utiliser : mener une analyse d'impact (AIPD), désigner un délégué à la
 protection des données, choisir un mécanisme de transfert hors Union européenne, répondre à
@@ -164,14 +164,10 @@ durées, contrats avec les prestataires.
   tranche : pour chaque activité, qui décide des finalités, et les données servent-elles
   à ses propres fins ?
 - **Répondre aussi à la question voisine.** Une question sur le registre en porte souvent
-  une autre que cette fiche ne relève pas : combien de temps garder des CV, des images de
-  vidéosurveillance, des factures, des dossiers de patients ; quelles autres formalités.
-  Ne pas répondre « je ne peux pas vous dire » : donner d'abord le repère que l'on connaît
-  avec certitude (son texte ou la page de la CNIL qui le porte), marqué « non relevé ici, à
-  confirmer », faire les calculs de dates demandés à partir des faits donnés (date de
+  une autre : une durée, une formalité. Donner d'abord le repère du tableau des durées ; s'il n'y est
+  pas, dire ce que l'on sait, comme à vérifier, et où. Faire les calculs de dates demandés à partir des faits donnés (date de
   départ, date d'effacement, nombre de jours en trop, ce qui peut être détruit le jour de
-  la question), puis revenir au registre : la fiche à écrire, avec ses mentions (a) à (g).
-  Une seule réserve par point ; la date du jour est celle que donne la personne.
+  la question), puis revenir au registre : la fiche à écrire.
 - **Le registre du prestataire ne remplace pas le sien.** L'expert-comptable, la plateforme
   de paie ou l'hébergeur est sous-traitant et tient son propre registre de sous-traitant ;
   l'entreprise, responsable de la paie ou du fichier clients, garde le sien et y note ce
@@ -212,22 +208,20 @@ par canal et par cible quand les règles diffèrent.
 - Ne pas affirmer le sort de la liste d'opposition au démarchage téléphonique (Bloctel) ni
   d'autres sanctions de mémoire : renvoyer à la page CNIL et au Code de la consommation.
 
-**Réforme européenne (état relevé le 18/11/2026 sur les pages officielles).** Deux procédures
-distinctes, souvent confondues. (1) Omnibus IV, procédure 2025/0130(COD), proposition
-COM(2025) 501 du 21/05/2025 : elle propose de porter la dispense à moins de 750 personnes,
-l'obligation ne restant, dessous, que pour les traitements à risque élevé (article 30,
-par. 5). Le Conseil et le Parlement ont annoncé un accord provisoire sur ce paquet le
-09/06/2026 (communiqué du Conseil), le Parlement en commission a approuvé le texte négocié le
-02/07/2026, et la séance plénière est seulement « prévue » le 23/11/2026 (fiche de procédure du
-Parlement) : pas de vote final, pas de publication, pas en vigueur. Le communiqué du Conseil ne
-détaille pas l'article 30 et le texte final de ce point n'a pas été lu : ne pas affirmer que
-750 est confirmé. (2) « Digital Omnibus » (omnibus numérique, COM(2025) 837 du 19/11/2025,
-2025/0360(COD)) : le Conseil a arrêté sa position de négociation le 21/10/2026 ; le Parlement
-n'a pas encore sa position et les négociations n'ont pas commencé ; ce communiqué ne mentionne
-pas le registre. Dans les deux cas rien n'est en vigueur : le seuil de 250 et ses trois
-conditions s'appliquent, et un cabinet de 480 personnes ne peut pas supprimer son registre.
-Même adopté à 750, un traitement à risque élevé resterait inscrit. Ne donner aucune date
-d'entrée en vigueur ; dire où suivre ([Liens officiels et sources](references/liens-ressources.md)).
+**Réforme européenne (état relevé le 22/12/2026 sur les pages officielles).** Deux procédures
+distinctes, souvent confondues. (1) Omnibus IV, procédure 2025/0130(COD) : règlement voté par le
+Parlement le 24/11/2026, adopté par le Conseil le 11/12/2026, signé le 16/12/2026, **pas encore
+publié** au Journal officiel de l'Union (parutions vérifiées jusqu'au 22/12/2026), donc pas en
+vigueur. Il le sera le vingtième jour suivant sa publication. Son texte signé dispense les
+organisations de moins de **1 000** personnes (750 était la proposition de 2025), sauf pour
+l'activité précise qui présente un risque élevé (article 35) ou qui est une activité de base
+imposant un délégué à la protection des données (article 37, par. 1, b ou c) ; le registre ne porte
+alors que sur elle. Les organismes publics n'en bénéficieraient pas (considérant 10). (2) « Digital Omnibus » (omnibus numérique, 2025/0360(COD)) : le Conseil a
+arrêté sa position le 21/10/2026, dans un communiqué qui ne mentionne pas le registre ; le Parlement
+en est au stade de la commission. Tant que le premier texte n'est pas en vigueur, le seuil de 250 et
+ses trois conditions s'appliquent : un cabinet de 480 personnes ne peut pas supprimer son registre.
+Ne donner aucune date d'entrée en vigueur sans avoir lu la publication ; dire où la suivre
+([Liens officiels et sources](references/liens-ressources.md)).
 
 ## Pièges fréquents
 
@@ -245,10 +239,8 @@ d'entrée en vigueur ; dire où suivre ([Liens officiels et sources](references/
 - **Compter comme un manque une mention conditionnelle** : les transferts hors Union
   européenne ne sont exigés que s'il y en a ; durées et sécurité, « dans la mesure du
   possible ». Les dire « à confirmer » ou « à préciser », pas « absentes ».
-- **Minimiser l'obligation** (« risque faible si vous êtes de bonne foi ») : le registre est exigé et se présente sur demande ; ne pas conseiller de s'en passer.
-- **Croire qu'il faut envoyer le registre à la CNIL** : il se présente sur demande.
-- **Un registre fait une fois puis oublié** : il suit les nouveaux logiciels et les nouvelles
-  activités.
+- **Minimiser l'obligation** (« risque faible si vous êtes de bonne foi ») : le registre est exigé ; ne pas conseiller de s'en passer.
+- **Un registre fait une fois puis oublié** : il suit les nouveaux logiciels et activités.
 - **Présenter un registre complet comme une preuve de conformité** : il décrit, il ne
   valide ni les bases légales, ni les durées, ni la sécurité.
 
@@ -270,9 +262,6 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
    tirée d'un registre que la personne n'a pas montré.
 3. **Prévenir** quand une règle vient de changer ou va changer (champ `prudence` de l'outil,
    et la réforme européenne ci-dessus tant qu'elle n'est pas en vigueur).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
 
 **Restitution au dirigeant.**
 
@@ -314,14 +303,13 @@ d'une analyse d'impact ou d'un délégué, ni la conformité des transferts : il
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la dire une seule fois dans la conversation, au premier résultat qu'elle concerne, sans la renforcer ni l'affaiblir, jamais dans un registre ou un courriel à envoyer.
 
 ## Documents
 
 Une fiche de registre, un registre complet ou un tableau à reprendre dans le modèle de la
 CNIL : toujours un **projet à relire**, jamais « conforme » ni « prêt à présenter à la
-CNIL ». Chaque mention reprend ce que la personne a dit ; une case inconnue reste marquée
-« à compléter ».
+CNIL ». Chaque case suit la règle « qui l'a dit ? » du début de cette fiche.
 
 ## Annexes
 

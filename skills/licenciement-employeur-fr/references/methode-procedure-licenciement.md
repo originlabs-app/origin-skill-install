@@ -27,7 +27,7 @@ sauf le dimanche et les jours fériés, jour de départ non compté (L1232-4, L1
    jour tombe un samedi, un dimanche ou un jour férié ou chômé, reporter au premier jour ouvrable
    suivant (R1332-3).
 6. **Préavis** (un mois de 6 mois à 2 ans d'ancienneté, deux mois au-delà, L1234-1) et
-   **documents de fin** : certificat de travail, attestation France Travail, reçu pour
+   **documents de fin** : certificat de travail, document d'assurance chômage (ex-attestation France Travail), reçu pour
    solde de tout compte (dénonçable 6 mois, L1234-20), après paiement des congés payés non pris, dus même en
    cas de faute grave (L3141-28).
 

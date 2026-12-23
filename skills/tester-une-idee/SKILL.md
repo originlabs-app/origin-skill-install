@@ -110,7 +110,7 @@ Ordre de la question décisive : le geste déjà accompli par les gens, le publi
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche ne s'appuie sur aucun fait de la liste fermée de la mémoire d'entreprise : un test d'idée porte sur un projet que l'entreprise n'a, le plus souvent, pas encore enregistré. Si la mémoire est disponible, y lire seulement l'offre existante et la clientèle visée pour ne pas les redemander ; ne pas annoncer une mémoire vide. Après la décision, **proposer** d'enregistrer l'hypothèse, les seuils et le résultat daté (un dépôt de source brute), uniquement avec l'accord explicite de la personne, jamais automatiquement.
+La fiche ne s'appuie sur aucun fait de la liste fermée de la mémoire d'entreprise : un test d'idée porte sur un projet que l'entreprise n'a, le plus souvent, pas encore enregistré. Si la mémoire est disponible, y lire seulement l'offre existante et la clientèle visée pour ne pas les redemander ; ne pas annoncer une mémoire vide. Après la décision, **noter**, sauf réglage contraire, l'hypothèse, les seuils et le résultat daté donnés ou retenus par la personne (un dépôt de source brute), avec leur origine ; ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 
@@ -123,7 +123,7 @@ La fiche ne s'appuie sur aucun fait de la liste fermée de la mémoire d'entrepr
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes, la table de lecture et les questions à poser restent entièrement utiles : la fiche ne dépend d'aucun outil. Cette compétence n'a pas d'outil de calcul : aucune ligne d'état n'est rendue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) ; elle servira ici seulement à retrouver l’offre et la clientèle.
+Les connaissances, les pièges, les méthodes, la table de lecture et les questions à poser restent entièrement utiles : la fiche ne dépend d'aucun outil. Cette compétence n'a pas d'outil de calcul : aucune ligne d'état n'est rendue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) ; elle sert ici seulement à retrouver l’offre et la clientèle.
 
 ## Documents
 

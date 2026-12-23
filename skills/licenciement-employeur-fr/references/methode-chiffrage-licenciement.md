@@ -69,9 +69,12 @@ licenciement.
   l'indemnité légale et indemnité égale au préavis ; une règle conventionnelle plus
   favorable s'applique.
 - **Contrat de sécurisation professionnelle accepté** (licenciement économique) : le
-  préavis n'est pas exécuté ; une partie de son montant est versée à France Travail.
-  Le chiffre à présenter est le total des sommes brutes versées au salarié et à France
+  préavis n'est pas exécuté ; à partir d'un an d'ancienneté, son montant est versé à France Travail,
+  dans la limite indiquée ci-dessous ; à moins d'un an, il est dû au salarié.
+  Le chiffre à présenter est le total des sommes brutes versées au salarié et, le cas échéant, à France
   Travail, ni le seul dû au salarié, ni le coût employeur complet.
 
-Contrat de sécurisation professionnelle : la part du préavis versée à France Travail est
-plafonnée à 3 mois de salaire, cotisations comprises (L1233-69).
+Contrat de sécurisation professionnelle : à partir d'un an d'ancienneté, la part du préavis versée à
+France Travail est plafonnée à 3 mois de salaire, cotisations en plus (L1233-69), et ce qui dépasse
+revient au salarié (L1233-67) ; à moins d'un an, l'indemnité de préavis est due au salarié
+(Service-Public F24660, vérifié le 09/09/2025).

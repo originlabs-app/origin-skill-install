@@ -26,7 +26,7 @@ Méthode proposée, jamais imposée, pour tenir l'obligation des articles L8222-
 
 7. Maître de l'ouvrage : exiger que l'entrepreneur principal fasse accepter chaque sous-traitant et agréer ses conditions de paiement (loi de 1975, article 3). Sous-traitant non accepté vu sur le chantier : mettre en demeure par écrit (article 14-1).
 8. Sous-traitant accepté sans délégation de paiement : exiger la preuve de la caution (article 14-1).
-9. Loi du 25/06/2026 : le maître de l'ouvrage devra aussi vérifier les sous-traitants qu'il accepte (article L8222-1-1, entrée en vigueur à vérifier à la date de la situation), selon un décret non relevé au 29/11/2026 qui fixera les documents et le montant minimal. Le surveiller.
+9. Loi du 25/06/2026 : le maître de l'ouvrage vérifie aussi les sous-traitants qu'il accepte (article L8222-1-1), dès 5 000 € HT, pour les opérations engagées à partir du 25/12/2026 ([décret n° 2026-1213](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054)). La liste des documents n'y figure pas : demander les mêmes pièces que le donneur d'ordre (notre conseil).
 
 ## Approche concurrente
 

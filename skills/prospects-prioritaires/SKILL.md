@@ -4,7 +4,7 @@ description: "Savoir quels prospects contacter en premier. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 09/08/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 09/08/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Savoir quels prospects contacter en premier
 
@@ -182,7 +182,8 @@ Entre professionnels, le message ou l'appel peut reposer sur l'intérêt légiti
 est en rapport avec la profession de la personne contactée ; elle doit être informée (qui
 vous êtes, d'où vient son contact) et pouvoir s'opposer simplement et gratuitement, et
 l'opposition se respecte (liste d'exclusion). Pour un particulier, l'accord préalable est
-requis pour le courriel et le SMS. Source : cnil.fr, pages « la prospection commerciale par
+requis pour le courriel et le SMS, et pour le téléphone depuis le 11/08/2026, même s'il s'agit d'un
+ancien client, sauf appel lié à l'objet d'un contrat en cours (Code de la consommation, [L223-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830285)). Source : cnil.fr, pages « la prospection commerciale par
 courrier électronique » et « par téléphone ». À reconfirmer avant d'agir ; cette fiche ne
 tranche pas un cas précis.
 

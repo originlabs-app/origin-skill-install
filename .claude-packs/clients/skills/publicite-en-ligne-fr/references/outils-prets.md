@@ -20,9 +20,9 @@
 | Mois | Dépense hors taxes | Gestes vus par la plateforme | Gestes recoupés (caisse, comptabilité, code promo, question d'origine) | Nouveaux clients | Marge hors taxes | Coût par geste | Bilan |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
-## Demande d'avis (client satisfait)
+## Demande d'avis (à tous les clients)
 
-« Bonjour [prénom], merci pour votre confiance. Si vous êtes satisfait de [prestation], un avis de quelques lignes sur notre fiche Google nous aide beaucoup : [lien]. Merci, [signature]. » Ne demander l'avis qu'aux vrais clients, ne rien offrir en échange et ne jamais corriger un avis reçu.
+« Bonjour [prénom], merci pour votre confiance. Votre avis sincère sur [prestation], bon ou moins bon, nous aide et aide les prochains clients à choisir : [lien]. Merci, [signature]. » L'envoyer à tous les vrais clients, sans choisir les plus contents (Google l'interdit), ne rien offrir en échange et ne jamais corriger un avis reçu.
 
 ## Rappel d'entretien ou de rachat (clients existants, selon leur accord de contact)
 

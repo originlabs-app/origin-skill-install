@@ -66,9 +66,10 @@ de l'entreprise (01/09/2026 ou 01/09/2027).
 le code des impositions sur les biens et services (CIBS, articles L215-39, L216-36, L216-47
 et L216-48) ; le calendrier d'émission ne change pas, et les anciennes références du CGI
 restent admises jusqu'au 30/06/2028. La mention « TVA non applicable, art. 293 B du CGI »
-des entreprises en franchise est valable jusqu'au 31/12/2026 ; ensuite, la nouvelle valeur
-est dans le service ou sur la source officielle (aucun texte lu ne fixe encore la nouvelle
-mention). La durée de conservation fiscale des factures, 6 ans, est valable jusqu'au
+des entreprises en franchise est à écrire jusqu'au 31/12/2026 ; à compter du
+01/01/2027, la DGFiP donne « TVA non applicable, article L.233-3 du Code des impositions des
+biens et des services (CIBS) », l'ancienne restant admise jusqu'au 30/06/2028
+([impots.gouv.fr](https://www.impots.gouv.fr/professionnel/questions/en-tant-que-micro-entrepreneur-puis-je-etre-redevable-de-la-tva), lue le 22/12/2026 ; tolérance : [ordonnance n° 2025-1247, article 46](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053091516), modifiée par [l'ordonnance n° 2026-671, article 17](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054497160)). La durée de conservation fiscale des factures, 6 ans, est valable jusqu'au
 31/12/2026 ; à compter du 01/01/2027, elle passe à 10 ans pour les pièces dont le délai de
 conservation expire après le 01/01/2027 (LPF art. L102 B, loi n° 2026-534 du 25/06/2026,
 relue le 04/10/2026).

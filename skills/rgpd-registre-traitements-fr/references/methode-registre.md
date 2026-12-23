@@ -13,7 +13,7 @@ du registre la première étape. La mise en étapes est la nôtre.
    s'inscrit par défaut.
 3. **Une fiche par activité.** Personnes concernées, données, destinataires (y compris les
    prestataires), transferts hors Union européenne, durées de conservation, mesures de
-   sécurité. Ce qui est inconnu reste « à compléter ».
+   sécurité. Ce que la personne n'a pas dit s'écrit « [à confirmer : ...] » dans la case.
 4. **Le contrôle par `registre_verifier`.** Il dit si le registre est obligatoire et, fiche
    par fiche, ce qui manque ou reste à confirmer.
 5. **La relecture de ce que l'outil ne juge pas.** Durées au regard des repères relevés dans

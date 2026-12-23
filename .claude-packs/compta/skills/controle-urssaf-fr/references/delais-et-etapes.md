@@ -21,7 +21,8 @@ Relevé le 18/11/2026 : charte du cotisant contrôlé (boss.gouv.fr/portail/char
 | Saisine de la commission de recours amiable | 2 mois | réception de la mise en demeure | décision définitive, si le délai et la voie de recours sont indiqués sur la mise en demeure (R142-1-A) |
 | Réponse de la commission | 2 mois, sinon rejet implicite | réception de la réclamation, ou des pièces envoyées après elle | saisine du tribunal possible sans attendre |
 | Saisine du tribunal judiciaire (pôle social) | 2 mois | réception de la décision de la commission | décision définitive |
-| Opposition à contrainte | 15 jours | notification de la contrainte | contrainte exécutoire |
+| Opposition à contrainte, directement devant le tribunal | 15 jours (R133-3) | notification ou signification de la contrainte | contrainte exécutoire |
+| Contrainte pour travail illégal, décernée à partir du 01/01/2027 | **2 jours calendaires** avant exécution provisoire (L244-9) | notification ou signification de la contrainte | saisie possible, même si les 15 jours d'opposition courent encore, pour les sommes redressées à ce titre |
 | Prescription des cotisations | 3 ans (5 ans en travail illégal constaté par procès-verbal) | fin de l'année civile au titre de laquelle elles sont dues (30 juin de l'année suivante pour un indépendant non agricole) ; suspendue pendant la période contradictoire | cotisations non redressables |
 | Prescription de l'action en recouvrement | 3 ans (5 ans en travail illégal) | expiration du délai de la mise en demeure | action éteinte |
 

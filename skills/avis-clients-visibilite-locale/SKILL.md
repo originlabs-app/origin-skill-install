@@ -4,7 +4,7 @@ description: "Avis clients et visibilité locale. Méthode professionnelle, avec
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées du 29/11/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avis clients et visibilité locale
 
@@ -86,7 +86,7 @@ Cette section suffit pour répondre. Ordre constant : **la loi d'abord, la règl
 - Voie sûre : répondre aux anciens avis (« nouvelle équipe depuis le… »), solliciter tous les nouveaux clients, calculer la note atteignable (voir 7). **Fait décisif** : le nom change-t-il vraiment, qui a la main sur la fiche ?
 
 **12. « Un rabais, ou je mets une étoile »**
-- Ne pas céder, ne pas acheter son silence (voir 1). Le client garde le droit de publier un avis négatif sincère ; menacer d'imputer un fait déshonorant pour obtenir une remise peut relever du chantage ([Code pénal, article 312-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571659), texte non relu : aucune peine à citer, le juge qualifie).
+- Ne pas céder, ne pas acheter son silence (voir 1). Le client garde le droit de publier un avis négatif sincère ; menacer de révéler ou d'imputer un fait portant atteinte à l'honneur ou à la considération pour obtenir de l'argent, un bien ou une renonciation peut relever du chantage : cinq ans d'emprisonnement et 75 000 € d'amende au plus ([Code pénal, article 312-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571659), lu le 22/12/2026). Le juge qualifie.
 - Garder le message ; répondre une fois, par écrit, sans marchandage, en l'invitant à écrire son reproche ; plainte possible, à proportionner (s'il insiste ou publie) ; solde à recouvrer à part (`relances-impayes-fr`), sans taux ni délai non lus. S'il publie : voir 6, sans évoquer en public la dette ni le message.
 
 ## Les faits qui changent la réponse
@@ -160,7 +160,7 @@ Cette fiche n'a pas de calcul dédié. Aucun classement ni aucune note ne peut �
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche ne consomme aucun fait de la mémoire d'entreprise. Rien n'est écrit dans la mémoire sans validation humaine ; aucun nom de client ni contenu d'avis nominatif ne doit y être écrit.
+La fiche ne consomme aucun fait de la mémoire d'entreprise. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Aucun nom de client ni contenu d'avis nominatif ne doit y être écrit.
 
 ## Quatre usages
 
@@ -184,7 +184,7 @@ il ne prétend jamais avoir créé un fichier ni publié quoi que ce soit. Un te
 ## Ce qui n'est pas relevé
 
 - Les règles des plateformes non citées ; le sort des avis après un changement de nom ou de propriétaire ; délai et coût des formalités.
-- La qualification pénale d'une remise contre avis ou d'un tri (aucune décision lue) ; le texte du chantage ; les amendes de la prospection par SMS ; le dénigrement.
+- La qualification pénale d'une remise contre avis ou d'un tri (aucune décision lue) ; les amendes de la prospection par SMS ; le dénigrement.
 - Le texte de la loi du 29 juillet 1881 et du règlement (UE) 2022/2065 ; un report de délai en fin de semaine ; les droits d'une société face à un annuaire ; le droit à l'image ; les règles des ordres professionnels ; le droit des autres pays.
 
 ## Annexes

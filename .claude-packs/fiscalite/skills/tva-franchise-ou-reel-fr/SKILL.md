@@ -4,7 +4,7 @@ description: "Dois-je facturer la TVA, et à partir de quand ?. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 11/12/2026, sauf 10 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Dois-je facturer la TVA, et à partir de quand ?
 
@@ -35,7 +35,9 @@ Les connaître, sinon donner la réponse pour chaque cas et poser la question de
 
 - **Le chiffre d'affaires de l'année précédente**, hors taxes, avec les ventes et les services séparés.
 - **Le chiffre d'affaires de l'année en cours** depuis le 1er janvier (ou depuis le début d'activité), séparé de la
-  même façon ; s'il est proche d'un plafond, la liste datée des opérations donne la date exacte du franchissement (la règle de la date à retenir pour une opération n'est pas relevée).
+  même façon ; s'il est proche d'un plafond, la liste datée des opérations donne la date exacte du franchissement.
+- **Pour des services : encaissé ou seulement facturé ?** Seules les sommes encaissées comptent (voir « Facturé ou encaissé »).
+  « J'ai facturé 43 400 € » ne permet pas de conclure : demander ce qui a été encaissé, avant tout « vous devez la TVA ».
 - **La date de début d'activité** : elle décide de l'année de création, où les deux plafonds sont ajustés aux jours
   d'activité, et de l'année suivante, où le chiffre d'affaires de l'année de création se ramène à douze mois.
 - **Ventes ou services** : ventes de biens, logement et consommation sur place d'un côté ; autres prestations de
@@ -81,7 +83,7 @@ facture pas la TVA et n'en déclare pas, tant que son chiffre d'affaires de l'an
 que celui de l'année en cours ne dépasse pas **93 500 €** ou **41 250 €** (plafonds majorés). Égal au plafond reste
 en franchise. Ces montants sont en vigueur depuis le 01/01/2025 (CGI art. 293 B) ; ils ont été relevés le
 30/09/2026 dans des extraits de pages d'impots.gouv.fr, de Service-Public et du BOFiP (version du 01/07/2026), puis
-**relus en ligne le 19/11/2026** (plafonds de la franchise et règle de l'année de création) ; les autres règles restent **non relues en ligne à ce jour**. Le détail daté est dans [Plafonds, dates et état des lieux (relevé du 30/09/2026)](references/seuils-et-etat-des-lieux.md).
+**relus en ligne le 19/11/2026** (plafonds de la franchise et règle de l'année de création) ; les autres pages citées ont été lues au plus tard le 22/12/2026. Le détail daté est dans [Plafonds, dates et état des lieux (relevé du 30/09/2026)](references/seuils-et-etat-des-lieux.md).
 
 **Deux plafonds, deux dates de bascule.**
 
@@ -96,6 +98,23 @@ La date du dépassement compte depuis le 01/01/2025 : on ne parle plus du « pre
 vaut mieux qu'une règle : 30 000 € de services l'an dernier, 39 000 € cette année. Le plafond de base (37 500 €)
 est dépassé, pas le plafond majoré (41 250 €) : la franchise continue jusqu'au 31/12/2026 et la TVA se facture
 dès le 01/01/2027.
+
+**Facturé ou encaissé : ce qui compte pour les plafonds.** Le chiffre d'affaires à comparer est celui des opérations
+« dont l'exigibilité est intervenue » ([BOFiP BOI-TVA-DECLA-40-10-10, § 180](https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701), version du
+01/07/2026, lu le 22/12/2026), c'est-à-dire dont la TVA serait due si l'on n'était pas en franchise ([CGI, art. 269, 2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044983827), lu le 12/12/2026) :
+
+- **services** : ce qui est **encaissé** dans l'année, acomptes compris (sauf option pour les débits). Une facture non payée
+  ne compte pas encore ; une facture de l'an dernier payée cette année compte cette année ;
+- **ventes de biens** : ce qui est **livré**, et l'acompte encaissé avant la livraison.
+
+Exemple : 30 000 € de services encaissés en 2025 ; en 2026, 43 400 € facturés mais 41 050 € encaissés au 22/12. C'est 41 050 € qui
+se compare à 41 250 € : la franchise tient en 2026, il reste 200 € à encaisser avant le plafond majoré, et la TVA
+commence le 01/01/2027 puisque 37 500 € est dépassé. Si le client règle 2 350 € le 28/12, le total passe à 43 400 € : la
+franchise cesse ce jour-là.
+
+**Ne pas confondre avec ce qui est taxé ensuite.** L'encaissement dit **quand** le plafond est franchi. La TVA porte alors
+sur les prestations **exécutées** à partir de ce jour : dans l'exemple, les 2 350 € payés le 28/12 pour un travail terminé en
+novembre ne portent pas de TVA ([BOFiP, § 160](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), lu le 22/12/2026).
 
 **Ventes et services mêlés.** Il faut tenir les deux conditions : le chiffre d'affaires global sous le plafond des
 ventes, et la part de services sous le plafond des services (le tableau de l'[article 293 B, I](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052488142) a une colonne
@@ -190,18 +209,21 @@ clients ne sont pas chiffrés ; les factures rectificatives sont traitées dans 
 
 **Franchise en base et micro-entreprise : deux choses.** Le plafond de TVA est distinct du plafond de la
 micro-entreprise (impôt sur le revenu et cotisations) : dépasser la franchise ne fait pas sortir du statut de
-micro-entrepreneur (impots.gouv.fr, extrait du 30/09/2026, non relu en ligne à ce jour).
+micro-entrepreneur, dont les plafonds propres sont plus hauts (203 100 € et 83 600 € en 2026, [Service-Public, F23267](https://entreprendre.service-public.gouv.fr/vosdroits/F23267)).
 
 **Ce que la franchise change concrètement.** Les factures portent la mention « TVA non applicable, art. 293 B du
 CGI » (version de l'article 293 B en vigueur depuis le 01/03/2025, relevée sur Légifrance le 20/07/2026). L'entreprise ne dépose pas de
-déclaration de TVA et ne peut déduire aucune TVA sur ses achats ni sur ses investissements. Cela ne gêne guère
+déclaration de TVA sur ses ventes et ne peut déduire aucune TVA sur ses achats ni sur ses investissements. **Exception : un service
+imposable en France acheté à un prestataire établi hors de France** (logiciel, publicité en ligne) l'oblige à déclarer et payer la TVA française dès le
+premier euro ([CGI, art. 283, 2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051214570) et [259, 1°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021642728)) ;
+une nuit d'hôtel à Berlin, taxée en Allemagne, n'est pas concernée ([CGI, art. 259 A](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048835181)). La franchise ne gêne guère
 une clientèle de particuliers, qui ne récupèrent pas la TVA ; cela pèse sur une clientèle de professionnels, qui
 ne peuvent pas récupérer de TVA sur vos factures.
 
 **Après la franchise : simplifié ou normal.** Jusqu'au 31/12/2026, le régime simplifié (une déclaration annuelle, la
 CA12, avec deux acomptes) s'applique de plein droit entre les plafonds de la franchise et les plafonds du régime
-simplifié de déclaration, si la TVA exigible est inférieure à 15 000 € : 840 000 € (ventes) et 254 000 € (services) de
-2023 à 2025, **945 000 € et 286 000 € pour l'année 2026** (BOFiP BOI-BAREME-000036, version du 01/07/2026 ; Service-Public
+simplifié de déclaration, si la TVA exigible est inférieure à 15 000 €. Pour le régime de 2026, **945 000 € (ventes) et 286 000 € (services)**, comparés au
+chiffre d'affaires de 2025 ([CIBS, article L162-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051216656)) ; 840 000 € et 254 000 € ne valaient que pour les régimes de 2023 à 2025 (BOFiP BOI-BAREME-000036, version du 01/07/2026 ; Service-Public
 F23566, vérifié le 06/11/2026 ; lus le 19/11/2026). Au-delà, le réel normal (CA3, mensuelle sauf TVA exigible annuelle
 inférieure à 4 000 €, règle valable jusqu'au 31/12/2026). L'outil applique les plafonds de l'année : 945 000 € et
 286 000 € pour le régime de 2026.
@@ -223,7 +245,13 @@ bénéfices (liasse 2033), qui a ses propres plafonds.
 
 **L'option pour la TVA.** Une entreprise qui respecte les plafonds peut renoncer à la franchise en optant pour le
 paiement de la TVA (CGI art. 293 F) : effet au premier jour du mois de la demande, engagement de deux années
-civiles dont celle de la demande, reconduction tacite sauf dénonciation. Intérêt : récupérer la TVA sur les
+civiles dont celle de la demande, puis reconduction par périodes de deux ans sauf dénonciation écrite. **Tant que l'option
+court, la TVA se facture même sous les plafonds** : pas de mention de franchise, TVA déductible, et des déclarations, en
+principe au régime simplifié (CA12) jusqu'au 31/12/2026, puis en CA3 (BOFiP BOI-TVA-DECLA-40-10-20, § 250, lu le 23/12/2026).
+L'option ne taxe que les opérations taxables : celles que la loi exonère (formation avec attestation, soins, location
+nue) le restent (§ 220). Après un remboursement de TVA, la reconduction pour deux ans est obligatoire (§ 230).
+Option de plus de deux ans : demander si elle a été dénoncée avant de conclure. Personne déjà au réel avec des chiffres
+sous les plafonds : demander la date de son option, ne jamais lui dire de retirer la TVA avant sa réponse. Intérêt : récupérer la TVA sur les
 achats et les investissements. Coût : facturer la TVA. Avec des clients professionnels, la TVA s'ajoute au prix
 hors taxes sans rien leur coûter, l'option est souvent favorable ; avec des particuliers, à prix payé inchangé, la
 TVA (un sixième du prix à 20 %) est prélevée sur la marge. L'outil chiffre les deux cas ; le choix reste à la personne.
@@ -242,10 +270,10 @@ TVA (un sixième du prix à 20 %) est prélevée sur la marge. L'outil chiffre l
   27/07/2026 (art. 17, texte lu le 03/10/2026) a reporté la date. Jusqu'au 31/12/2026, l'article 293 B du CGI
   s'applique ; les anciennes références du CGI restent admises jusqu'au 30/06/2028. Le CIBS consolidé au 01/01/2027
   (lu le 04/10/2026) reprend la franchise aux articles L. 233-3 (entreprise franchisée), L. 233-9 et L. 233-10
-  (plafonds, mêmes montants que l'article 293 B). La mention à écrire sur les factures à compter du 01/01/2027 n'est
-  fixée par aucun texte lu : la DGFiP (pages modifiées en mai et en juin 2026) cite « art. 293 B du CGI » ou
-  « article L.223-3 du CIBS », numéro d'avant l'ordonnance n° 2026-671 (L. 233-3 dans le texte consolidé). Garder la
-  mention « art. 293 B du CGI » relevée et la vérifier avant d'éditer un modèle de facture à compter du 01/01/2027.
+  (plafonds, mêmes montants que l'article 293 B). **Mention à écrire à compter du 01/01/2027**, donnée par la DGFiP :
+  « TVA non applicable, article L. 233-3 du Code des impositions sur les biens et services (CIBS) » ([impots.gouv.fr, page modifiée le 18/11/2026](https://www.impots.gouv.fr/professionnel/questions/en-tant-que-micro-entrepreneur-puis-je-etre-redevable-de-la-tva), lue
+  le 22/12/2026). L'ancienne mention « TVA non applicable, art. 293 B du CGI » reste admise jusqu'au 30/06/2028 : une référence au CGI y vaut référence au CIBS pour les « factures (…) susceptibles de produire des effets jusqu'au » 30 juin 2028 ([ordonnance n° 2025-1247, article 46](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053091516), date portée du 31/12/2027 au 30/06/2028 par [l'ordonnance n° 2026-671, article 17](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054497160), relues le 22/12/2026) : changer
+  le modèle de facture au 1er janvier, sans refaire les factures déjà émises. Une page qui cite « L. 223-3 » est périmée.
 
 **Les faits de mémoire que cette fiche lit et propose** (mêmes noms que la mémoire d'entreprise) :
 
@@ -291,6 +319,7 @@ se redonne. Le mini-réel (option du simplifié pour la TVA au réel normal) n'a
   source ou se renvoie au service des impôts.
 - **Appliquer 37 500 € ou 85 000 € à un auteur, un artiste-interprète ou un avocat.** Leurs plafonds sont ceux de
   l'article 293 B, I bis.
+- **Annoncer « vous devez la TVA » sur des montants facturés.** Pour des services, demander d'abord les sommes encaissées.
 - **Classer à la légère une activité mixte ou atypique.** Les cas d'exclusion et les régimes particuliers (avocats,
   auteurs et artistes, outre-mer) ne sont pas relevés ici : les dire et les faire vérifier.
 
@@ -314,7 +343,7 @@ l'option : [Sortir de la franchise, ou y renoncer par option](references/sortie-
    leur état de relevé (relus en ligne le 19/11/2026 ; « non relu en ligne à ce jour » pour une règle non relue) ; l'article 293 B du CGI pour la
    franchise, l'article 293 F pour l'option.
 2. **Ne jamais inventer ni avancer de mémoire** : dire ce qui manque (chiffre d'affaires, date du dépassement, nature de l'activité) et ce
-   qui n'est pas relevé (cas d'exclusion, outre-mer, exercice décalé, mention de facture à compter du 01/01/2027).
+   qui n'est pas relevé (cas d'exclusion, outre-mer, exercice décalé).
 3. **Prévenir** quand une règle vient de changer ou reste incertaine (champ `prudence` : plafond unique supprimé,
    régime simplifié supprimé en 2027, recodification au CIBS, projet de loi de finances pour 2027).
 
@@ -339,8 +368,8 @@ L'exécution exacte est servie par le connecteur.
 | `tva_franchise_regime` (nom servi : `originskill_tva_franchise_regime`) | À partir du chiffre d'affaires de l'année précédente et de l'année en cours par nature : franchise ou non (plafonds de base et majorés, activité mixte, année de création et prorata), date de bascule (immédiate ou au 1er janvier, date exacte d'un franchissement à partir d'une liste d'opérations), régime d'après (simplifié jusqu'au 31/12/2026, réel normal ensuite, périodicité), dès quand facturer la TVA, mention à retirer et mentions à ajouter, première déclaration et sa date, intérêt chiffré de l'option | Dès qu'il y a un chiffre d'affaires ou une date de début d'activité à examiner |
 
 Entrées : `ca_n_moins_1` et `ca_en_cours` (objets `ventes` et `services`, en euros hors taxes, les deux clés à donner, 0 s'il n'y en a pas : une clé absente
-n'est jamais lue comme 0, le chiffre est refusé et la question est posée), ou `operations_en_cours` (liste de `date`, `montant_ht`, `nature`, `taux_tva` facultatif) ; `date_debut_activite`,
-`activite_saisonniere`, `date_depassement`, `date_reference` (défaut : aujourd'hui) ; `regime_tva`, `option_tva_depuis` (date passée : option en cours ; date à venir : option envisagée, effet et engagement comptés depuis cette date),
+n'est jamais lue comme 0, le chiffre est refusé et la question est posée ; services : sommes encaissées), `services_encaisses` (true : encaissées ; false : facturées, l'outil demande alors les encaissements), ou `operations_en_cours` (liste de `date` (encaissement d'un service, livraison d'une vente), `montant_ht`, `nature`, `taux_tva` facultatif) ; `date_debut_activite`,
+`activite_saisonniere`, `date_depassement`, `date_reference` (défaut : aujourd'hui) ; `regime_tva`, `option_tva_depuis` (date passée : option en cours, la TVA se facture ; date à venir : option envisagée, effet et engagement comptés depuis cette date), `option_tva_denoncee` (option de plus de deux ans : true si elle est terminée, false si elle court ; régime réel déclaré sans date d'option : true si aucune option ne court),
 `tva_exigible_n_moins_1`, `acquisitions_taxables_n_moins_1`, `ca_annuel_previsionnel` (un objet `{"ventes": nombre, "services": nombre}`, les deux clés, 0 s'il n'y en a pas : un nombre seul est refusé),
 `ca_fin_d_annee_prevu` (même forme : le total prévu de l'année en cours au 31 décembre, ramené à douze mois l'année de création), `factures_sans_tva` (liste de `montant_ht` et `taux_tva` : la TVA à rattraper) ; pour l'option,
 `investissements_ht`, `achats_ht_annuels`, `taux_tva`, `clientele`. `cas_particulier` (liste parmi `exclusion_293b`, `avocat`, `auteur_artiste`,
@@ -389,8 +418,7 @@ Les cas où la franchise est exclue par l'article 293 B ; la doctrine des franch
 artistes (BOFiP BOI-TVA-DECLA-40-20 et 40-30, seuls les plafonds du I bis étant relevés) ; l'outre-mer ; un exercice qui n'est pas l'année civile ;
 les intérêts de retard et les pénalités d'une régularisation, le calcul du crédit de départ sur les stocks et les immobilisations
 (le principe seul est relevé) ; les années avant 2023 et l'ajustement des plafonds d'une année de création antérieure à 2025 ; les acomptes du régime simplifié ; le choix entre simplifié et normal d'une
-entreprise sans chiffre d'affaires de référence ; le traitement d'une option pour un assujetti sous les plafonds ;
-la mention de facture à compter du 01/01/2027. Pour chacun, le dire et orienter vers la source officielle ou le service des impôts
+entreprise sans chiffre d'affaires de référence. Pour chacun, le dire et orienter vers la source officielle ou le service des impôts
 des entreprises.
 
 ## Annexes

@@ -3,11 +3,14 @@
 - Code de la commande publique: https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019/
 - L2141-1 à L2141-11 motifs d'exclusion: https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000037701019/LEGISCTA000037703577/
 - L2141-1 condamnations pénales: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047293161
+- L2141-2 impôts et cotisations impayés: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703593
+- Impôts et cotisations visés, arrêté du 22/03/2019 : https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000038320166
 - L2141-3 procédure collective: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042657224
 - L2141-11 influence ou information privilegiee: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047292973
 - R2143-3 déclaration sur l'honneur: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730619
 - R2143-4 DUME: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730617
 - R2144-4 justificatifs du seul candidat retenu: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730567
+- R2144-7 faux renseignements, candidature irrecevable : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730561
 - R2144-5 nombre de candidats limite: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730565
 - R2143-12 capacités d'autres opérateurs: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730593
 - DAJ DUME: https://www.economie.gouv.fr/daj/document-unique-de-marche-europeen-dume

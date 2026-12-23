@@ -4,7 +4,7 @@ description: "Construire ma liste de prospects. Méthode professionnelle frança
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 29/11/2026 et le 06/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Construire ma liste de prospects
 
@@ -161,7 +161,7 @@ Pas de calcul dédié. Sans outil, la fiche donne critères, codes et marche à 
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche ne consomme aucun fait de la mémoire d'entreprise. Rien n'est écrit dans la mémoire sans validation humaine.
+La fiche ne consomme aucun fait de la mémoire d'entreprise. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

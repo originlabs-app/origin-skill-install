@@ -16,6 +16,7 @@ Pays : France. Consultation initiale: 2026-07-04.
   https://www.legifrance.gouv.fr/loda/id/JORFTEXT000038565293
 - Guide de lecture Qualiopi, Ministère du Travail:
   https://travail-emploi.gouv.fr/referentiel-national-qualite-guide-de-lecture-qualiopi
+  (version V10, PDF : https://travail-emploi.gouv.fr/sites/travail-emploi/files/2026-10/Guide%20lecture%20Qualiopi_novembre2026.pdf)
 - Qualité de la formation, France compétences:
   https://www.francecompetences.fr/reguler-le-marche/qualite/
 - Loi avenir professionnel, exigence qualité, France compétences:

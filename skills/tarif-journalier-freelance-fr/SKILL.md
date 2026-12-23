@@ -4,7 +4,7 @@ description: "Fixer mon tarif journalier ou horaire. Méthode professionnelle, a
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 11/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Fixer mon tarif journalier ou horaire
 
@@ -55,8 +55,8 @@ auxquels s'ajoute la contribution à la formation (0,1 % pour la vente, 0,2 % po
   Un seul dépassement ne fait pas sortir du régime : on le quitte après deux années consécutives de dépassement, au 1er janvier suivant (exemple : dépassement en 2027 puis en 2028, sortie au 1er janvier 2029). Il n'existe aucune sortie immédiate du régime micro pour un dépassement très net : la seule règle « dès le jour du dépassement » concerne la TVA. Un revenu voulu au-dessus du plafond n'est donc pas « impossible en micro » : il est possible une année, pas deux de suite. **Valables à la date de cette fiche** ; ensuite, la version applicable est dans le service ou sur la source officielle.
 
 **Les experts ne disent pas la même chose.** Bpifrance Création invite à connaître précisément son prix de revient pour ne pas vendre à perte, puis à regarder la demande et la concurrence ([« Comment fixer ses prix »](https://bpifrance-creation.fr/encyclopedie/letude-marche/determiner-sa-strategie/comment-fixer-ses-prix-projet-creation)) : le calcul de cette fiche donne le tarif plancher, celui en dessous duquel le revenu voulu n'est pas atteint.
-Jonathan Stark (« Hourly Billing Is Nuts ») et Blair Enns (« Pricing Creativity », 2018) défendent à l'inverse de ne pas fixer son prix à partir des heures et des coûts mais de la valeur que le travail apporte au client : selon les résumés de leurs interventions relevés par recherche le 07/10/2026 (non ouverts),
-Stark estime que la facturation à l'heure plafonne les revenus, Enns qu'il faut se faire payer pour la valeur plutôt que pour l'effort. Les deux lectures se complètent : le calcul dit ce qu'il faut facturer au minimum, la valeur apportée dit ce qu'on peut demander. L'outil ne donne jamais le prix du marché.
+Jonathan Stark (« Hourly Billing Is Nuts ») et Blair Enns (« Pricing Creativity », 2018) défendent à l'inverse de ne pas fixer son prix à partir des heures et des coûts mais de la valeur que le travail apporte au client. Stark ([entretien lu le 22/12/2026](https://beingfreelance.com/season-12/freelance-business-coach-jonathan-stark)) estime que l'heure crée une mauvaise incitation (finir vite fait gagner moins) : il estime la valeur du résultat pour l'entreprise cliente, propose trois prix qui en sont une fraction, puis fixe le périmètre.
+Enns ([présentation de son webinaire](https://rgd.ca/connecting-learning/events-training/videos/pricing-creativity)) veut se faire payer pour la valeur plutôt que pour les moyens ou les livrables, et prévient que la méthode échoue sans savoir vendre et négocier. Les deux lectures se complètent : le calcul dit ce qu'il faut facturer au minimum, la valeur apportée dit ce qu'on peut demander. L'outil ne donne jamais le prix du marché.
 
 ## Règles à lire avant de répondre
 
@@ -147,7 +147,7 @@ L'outil calcule ; il ne décide pas, ne rédige aucun devis et ne lit aucun site
 ## Lien avec la mémoire d'entreprise (abonnés)
 
 Le calcul se fait sans mémoire : on lui donne les faits. La fiche ne consomme aucun fait de la liste fermée de la mémoire d'entreprise ; les chiffres donnés dans la conversation sont les seuls utilisés.
-Rien n'est écrit dans la mémoire sans validation humaine.
+Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

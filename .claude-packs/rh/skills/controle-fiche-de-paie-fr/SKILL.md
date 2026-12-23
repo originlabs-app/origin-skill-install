@@ -4,7 +4,7 @@ description: "Vérifier ma fiche de paie, ligne par ligne. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 04/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vérifier ma fiche de paie, ligne par ligne
 
@@ -147,8 +147,8 @@ la prévoyance et la mutuelle (taux du contrat), ni les cas particuliers.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les lignes. Les faits `effectif` et `convention_collective` de la mémoire d'entreprise peuvent servir à répondre aux questions de l'outil (effectif, convention) ; les autres faits d'un dossier collé tel quel sont ignorés sans bruit.
-Les lignes, les taux d'accident du travail et les montants ne sont pas des faits de la liste fermée : ils se redonnent, ou se déposent comme texte (mémoire brute, type `autre`) pour être retrouvés d'un mois à l'autre. Rien n'est écrit dans la mémoire sans validation humaine.
+Le calcul peut se faire sans mémoire : on lui donne les lignes. Les faits `effectif` et `convention_collective` de la mémoire d'entreprise peuvent servir à répondre aux questions de l'outil (effectif, convention) ; les autres faits d'un dossier collé tel quel sont ignorés sans bruit.
+Les lignes, les taux d'accident du travail et les montants ne sont pas des faits de la liste fermée : ils se redonnent, ou se déposent comme texte (mémoire brute, type `autre`) pour être retrouvés d'un mois à l'autre. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Une absence lue sur un bulletin se note ou se dépose sans son motif.
 
 ## Quatre usages
 

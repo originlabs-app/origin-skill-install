@@ -30,7 +30,7 @@ Seul avec un assistant, l'assistant peut jouer le rôle des autres participants 
 
 ## 5. Laisser reposer (Young, troisième étape)
 
-Young demande de lâcher le problème complètement et de faire autre chose qui stimule l'imagination : musique, théâtre, lecture. Proposer à la personne de revenir le lendemain ; l'assistant garde la liste dans la conversation et, avec son accord, dans la mémoire.
+Young demande de lâcher le problème complètement et de faire autre chose qui stimule l'imagination : musique, théâtre, lecture. Proposer à la personne de revenir le lendemain ; l'assistant garde la liste dans la conversation et, sauf réglage contraire, note dans la mémoire les seules idées que la personne a choisies.
 
 ## 6. Le tri et la mise en forme (Young, cinquième étape)
 
@@ -38,7 +38,7 @@ Selon Young, l'idée neuve doit être adaptée au réel et montrée à des criti
 
 ## 7. Enregistrer
 
-Proposer d'enregistrer dans la mémoire : le brief, les idées retenues et les écartées avec la raison, la date. Toujours proposé, jamais enregistré sans l'accord explicite de la personne.
+Noter dans la mémoire, sauf réglage contraire : le brief confirmé, les idées que la personne retient ou écarte avec la raison qu'elle donne, la date. La personne peut les corriger ou les retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Ce que la méthode ne fait pas
 

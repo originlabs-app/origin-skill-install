@@ -57,8 +57,10 @@
 - Code du travail, R1231-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537730
 - Code du travail, R1232-13 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036212577
 - Code du travail, R1234-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035644687
-- Code du travail, R1234-9 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049816309
+- Code du travail, R1234-9 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055315100
 - Code du travail, R1237-13 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047456645
 - Code de la sécurité sociale, L242-1 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401
 
 Toutes les valeurs doivent être revérifiées en direct avant usage client.
+- Code général des impôts, 80 duodecies : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051200373
+- Service-Public F24660 indemnité compensatrice de préavis : https://www.service-public.gouv.fr/particuliers/vosdroits/F24660

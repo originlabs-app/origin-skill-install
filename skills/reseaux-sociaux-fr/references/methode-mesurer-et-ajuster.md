@@ -26,6 +26,6 @@ Poser la question : « Qu'est-ce qui vous rapporte des demandes ou des ventes, e
 Garder, alléger ou arrêter. Un taux calculé sur peu de publications ou de conversions bouge beaucoup d'un mois à l'autre : ne pas décider sur un seul mois. Avec le coût du temps par vente, comparer au panier moyen de la personne s'il est connu (mémoire) : un temps valorisé à 83 euros par vente n'a pas la même portée
 pour un panier de 40 euros ou de 2 000 euros.
 
-## 5. Enregistrer, avec l'accord de la personne
+## 5. Enregistrer
 
-Proposer d'enregistrer dans la mémoire d'entreprise : les chiffres du mois avec leur date, ce qui a été décidé, pourquoi. Toujours proposé, jamais validé sans l'accord explicite de la personne.
+Noter dans la mémoire d'entreprise, sauf réglage contraire : les chiffres du mois avec leur date, ce qui a été décidé, pourquoi. La personne peut les corriger ou les retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.

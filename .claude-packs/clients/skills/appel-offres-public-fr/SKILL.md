@@ -4,7 +4,7 @@ description: "Répondre ou non à un appel d'offres public. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 11/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Répondre ou non à un appel d'offres public
 
@@ -95,7 +95,7 @@ approche globale tenant compte de l'environnement, par exemple le coût du cycle
 ([R2152-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045739587/2026-08-25), lu le 04/12/2026).
 Avec plusieurs critères, le prix ou le coût en fait partie. À partir du 22/08/2026, L2112-2 impose une condition d'exécution environnementale. Le critère relève de l'acheteur ; c'est le RC qui dit quelle pièce le candidat fournit. En procédure formalisée, les
 critères sont pondérés ; une simple hiérarchie n'est admise que si la pondération est impossible pour des
-raisons objectives, que l'acheteur doit pouvoir prouver (R2152-12, lu sur Légifrance le 19/11/2026 ; fiche DAJ « L'examen des offres » du 01/04/2019).
+raisons objectives ; les critères sont alors indiqués par ordre décroissant d'importance (R2152-12, relu sur Légifrance le 22/12/2026).
 
 **Clause sociale** (L2112-2-1, lu le 04/12/2026). Depuis le 22/08/2026, pour une consultation engagée ou un avis envoyé à la publication à compter de cette date, l'acheteur prévoit une condition d'exécution sociale ou liée à l'emploi si la valeur estimée atteint le seuil européen applicable. Il peut y déroger si une solution immédiatement disponible satisfait le besoin, si le lien avec l'objet est insuffisant, si la clause risque de restreindre la concurrence ou de rendre l'exécution techniquement ou économiquement difficile, ou pour des travaux de moins de six mois. Le pouvoir adjudicateur consigne les motifs dans les documents conservés au titre de L2184-1, l'entité adjudicatrice par tout moyen approprié. Le candidat vérifie la clause dans le cahier des charges et explique comment il l'exécutera.
 

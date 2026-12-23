@@ -9,8 +9,8 @@ Mission de conseil de 10 000 € hors taxes, TVA 20 % (2 000 €), facture du 20
 
 | Cas | Date d'exigibilité | Déclaration | Date limite (selon l'entreprise) |
 | --- | --- | --- | --- |
-| Sans option pour les débits | 8 octobre 2026 (2 000 €) | Octobre 2026 | entre le 15 novembre 2026 et le 24 novembre 2026 |
-| Avec l'option pour les débits | 20 septembre 2026 (2 000 €) | Septembre 2026 | entre le 15 octobre 2026 et le 24 octobre 2026 |
+| Sans option pour les débits | 8 octobre 2026 (2 000 €) | Octobre 2026 | entre le 16 novembre 2026 (le 15 est un dimanche) et le 24 novembre 2026 |
+| Avec l'option pour les débits | 20 septembre 2026 (2 000 €) | Septembre 2026 | entre le 15 octobre 2026 et le 26 octobre 2026 (le 24 est un samedi) |
 
 Avec l'option, la TVA est exigible avant que le client ait payé. En trésorerie, elle n'est avancée que si le client paie après la date limite de la déclaration de septembre : payé le 8 octobre, avant le 15 octobre, la TVA est encaissée avant d'être reversée. Si le client payait le 30 octobre, les 2 000 € seraient avancés à l'État pendant quelques jours, et pour toujours s'il ne payait pas.
 
@@ -23,7 +23,7 @@ Avance sur des biens à choisir plus tard : 300 € hors taxes à 20 % (60 € d
 ## 3. Sous-traitance de travaux de construction, achat
 
 Facture reçue de 18 000 € hors taxes, TVA au taux normal de 20 % (3 600 €), du 5 octobre, payée le 25 octobre. Même si le chantier est facturé au client final à 10 %, le sous-traitant relève du taux normal : « ce taux réduit de 10 % ne concerne donc pas des travaux qui seraient fournis par un sous-traitant à son donneur d'ordre » (BOFiP BOI-TVA-LIQ-30-20-90-40, § 20, version du 09/09/2026). Conditions réunies (travaux sur un immeuble, contrat de sous-traitance, donneur d'ordre assujetti, donneur d'ordre qui n'est pas le client final) : autoliquidation.
-TVA de 3 600 € due le 25 octobre (le paiement), déclaration d'octobre, date limite entre le 15 et le 24 novembre selon l'entreprise ; base en ligne A2 de la CA3, TVA collectée et déductible dans la même déclaration si l'on a droit à déduction. Le sous-traitant déclare 18 000 € en ligne E2.
+TVA de 3 600 € due le 25 octobre (le paiement), déclaration d'octobre, date limite entre le 16 et le 24 novembre 2026 selon l'entreprise ; base en ligne A2 de la CA3, TVA collectée et déductible dans la même déclaration si l'on a droit à déduction. Le sous-traitant déclare 18 000 € en ligne E2.
 
 ## 4. Sous-traitance, vente
 

@@ -18,4 +18,4 @@ Note de lecture : ces pages servent à l'assistant, pas au client. Dans la répo
 | Actifs distinctifs | Couleurs, formes, nom, slogan, personnage, façon de parler qui font reconnaître la marque (Romaniuk, institut Ehrenberg-Bass) |
 | Bonne attribution | Part des personnes touchées par la campagne qui retiennent la bonne marque (Romaniuk) |
 | Pratique trompeuse | Pratique commerciale qui crée une confusion, ou repose sur une allégation fausse ou ambiguë (Code de la consommation) |
-| Mémoire d'entreprise | Ce que l’assistant pourra retenir de l’entreprise après l’ouverture aux abonnés (faits, pages, sources), proposé puis validé par la personne |
+| Mémoire d'entreprise | Ce que l’assistant peut retenir de l’entreprise si le compte y donne accès (faits, pages, sources) : sauf réglage contraire, ce que la personne affirme y est noté automatiquement, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. |

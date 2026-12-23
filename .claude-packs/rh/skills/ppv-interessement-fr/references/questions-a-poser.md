@@ -11,6 +11,7 @@ Une question n'est posée que si la réponse change le résultat, jamais en têt
 | Dispositif | L'entreprise a-t-elle un accord d'intéressement déjà conclu et déposé (sur quelle période), ou une participation volontaire ? | Le plafond de 3 000 € ou 6 000 € ; la possibilité d'un intéressement exonéré cette année. |
 | Salaire | Quel est le salaire brut du salarié, temps plein ou partiel ? | La réduction générale perdue avec la prime. |
 | Bénéficiaires | Qui est lié à l'entreprise par un contrat de travail à la date du versement ? | Qui reçoit la prime. |
-| Date de versement | À quelle date la prime sera-t-elle versée ? | La période d'exonération (jusqu'au 31 décembre 2026). |
+| Date de versement | À quelle date la prime sera-t-elle versée ? En plusieurs fois : à quelle date le premier versement a-t-il eu ou aura-t-il lieu ? | La période d'exonération (jusqu'au 31 décembre 2026) et le seuil de trois Smic, lu au premier versement. |
 | Masse salariale | Quel est le total des salaires bruts annuels de l'entreprise ? | Le plafond collectif de l'intéressement. |
-| Plan d'épargne | Le salarié place-t-il l'intéressement sur un plan d'épargne d'entreprise ? | L'impôt sur le revenu. |
+| Exercice récompensé | À quelle date se clôture l'exercice que cet intéressement récompense ? | Le plafond par salarié, lu pour cet exercice et non pour l'année du versement. |
+| Plan d'épargne | Le salarié place-t-il la prime ou l'intéressement sur un plan d'épargne d'entreprise ? | L'impôt sur le revenu. |

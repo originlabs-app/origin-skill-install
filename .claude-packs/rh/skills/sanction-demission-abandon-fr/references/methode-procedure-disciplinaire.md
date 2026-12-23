@@ -8,7 +8,7 @@ Méthodes de travail tirées des textes (Code du travail, Service-Public) ; ni a
 2. **Choix de la sanction** : vérifier le règlement intérieur (s'il existe : la sanction y figure-t-elle ? la mise à pied a-t-elle une durée maximale ?) ; rétrogradation, ou mutation qui modifie le contrat (hors secteur géographique sans clause de mobilité) : prévoir l'accord écrit du salarié. Règlement obligatoire mais absent : le signaler avant toute sanction.
 3. **Convocation** (sauf avertissement) : objet, date, heure, lieu, assistance ; main propre contre récépissé ou recommandé. Laisser un délai raisonnable (quelques jours ouvrables). Mise à pied conservatoire : dans la même lettre, ou la veille au plus tard.
 4. **Entretien** : exposer les faits, écouter ; ne pas annoncer la sanction ; noter le compte rendu.
-5. **Notification** : au plus tôt après 2 jours ouvrables (dimanches et fériés sautés), au plus tard un mois après le jour fixé (R1332-3 pour le calcul) ; écrite, motivée (faits datés), en recommandé ou en main propre.
+5. **Notification** : au plus tôt après 2 jours ouvrables (dimanches et fériés sautés), au plus tard un mois après le jour fixé (R1332-3 pour le calcul), même si l'employeur a reconvoqué de lui-même : premier entretien prévu le 05/01/2027, nouvel entretien le 19/01/2027, limite le 05/02/2027 et non le 19/02/2027 ; écrite, motivée (faits datés), en recommandé ou en main propre.
 
 Projet à relire, jamais « prêt à signer ».
 

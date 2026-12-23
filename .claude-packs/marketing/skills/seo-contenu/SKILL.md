@@ -136,7 +136,7 @@ Fiche sans calcul dédié : l'assistant fait les calculs de l'annexe sur les chi
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche consomme, si elles existent et sont validées, la marge par vente, le taux de signature et la zone servie. Rien n'est écrit dans la mémoire sans validation humaine.
+La fiche consomme, si elles existent et sont validées, la marge par vente, le taux de signature et la zone servie. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

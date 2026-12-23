@@ -4,7 +4,7 @@ description: "Se faire payer une facture en retard. Méthode professionnelle fra
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/09/2026 et le 17/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Se faire payer une facture en retard
 
@@ -59,12 +59,20 @@ au créancier ; toute clause contraire est réputée non écrite (CPCE L111-8). 
 retard conventionnel accepté par le particulier reste possible, sous le contrôle des clauses
 abusives (Code de la consommation L212-1) et la modération du juge (Code civil 1231-5).
 
-L'action en paiement se prescrit à compter de l'échéance : cinq ans entre professionnels, deux
-ans contre un consommateur. Une simple lettre de relance n'interrompt pas la prescription ; une
+L'action en paiement se prescrit par cinq ans entre professionnels, deux ans contre un
+consommateur. Pour des travaux ou un service, le délai court en principe de leur achèvement, et non
+de l'échéance de la facture, sauf contrat ou loi contraire ([Cass. 3e civ., 01/03/2023,
+n° 21-23.176](https://www.legifrance.gouv.fr/juri/id/JURITEXT000047268917) ; [Cass. com., 26/02/2020,
+n° 18-25.036](https://www.legifrance.gouv.fr/juri/id/JURITEXT000041701651)) ; en cas de doute, retenir la date la plus ancienne.
+Une simple lettre de relance n'interrompt pas la prescription ; une
 action en justice, un acte d'exécution ou la reconnaissance de la dette par le client, si. La
 reconnaissance par le client interrompt la prescription (Code civil, art. 2240) et un nouveau
 délai, de la même durée que l'ancien, repart de ce jour (Code civil, art. 2231) : ces deux
-articles ont été lus sur Légifrance le 29/11/2026 (sources S17 et S18).
+articles ont été lus sur Légifrance le 29/11/2026 (sources S17 et S18). Exception, une créance sur
+l'État, un département, une commune ou un établissement public doté d'un comptable public : le délai
+est de quatre ans à partir du 1er janvier qui suit l'année où la créance est née, et une réclamation
+écrite sur cette créance l'interrompt ([loi n° 68-1250 du 31/12/1968, art. 1](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006528553)
+et [2](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006528554)).
 
 Quand la relance amiable échoue, la voie rapide dépend de vous et de votre client :
 
@@ -98,8 +106,8 @@ Quand la relance amiable échoue, la voie rapide dépend de vous et de votre cli
   final ces frais d'opposition), et il convoque les deux parties à une audience : si ni vous
   ni le client n'y venez, en personne ou représentés, le procès-verbal exécutoire tombe ; si
   le tribunal juge, son jugement le remplace.
-  Elle s'ouvre à une date fixée par arrêté, au plus tard le 31 décembre 2026 : d'ici là,
-  vérifier auprès d'un commissaire de justice qu'elle est ouverte ; entre commerçants,
+  Elle est ouverte depuis le 19 décembre 2026 ([arrêté du 09/12/2026, art. 3, publié le
+  18/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055279590)) ; entre commerçants,
   l'injonction de payer reste possible.
 - **Au moins l'un des deux n'est pas commerçant** (par exemple un client particulier), pour
   5 000 EUR au plus en principal et intérêts : la procédure simplifiée de recouvrement des
@@ -121,16 +129,16 @@ Quand la relance amiable échoue, la voie rapide dépend de vous et de votre cli
 
 Ces taux sont **valables jusqu'au 31/12/2026 ; ensuite**, le taux BCE du 1er janvier 2027 et le
 taux légal fixé par arrêté pour le 1er semestre 2027 s'appliquent : les relire avant de chiffrer
-un retard qui court en 2027. Le taux légal se choisit selon **le créancier**, pas selon le
+un retard qui court en 2027. Pour une créance ancienne, l'outil porte chaque semestre depuis juillet 2021. Le taux légal se choisit selon **le créancier**, pas selon le
 débiteur : une entreprise qui réclame des intérêts à un client particulier applique le taux
 « tous les autres cas » (2,75 % au 2nd semestre 2026), jamais le taux des particuliers.
 
 | Valeur | Montant | Source (relevée le) |
 | --- | --- | --- |
 | Indemnité forfaitaire pour frais de recouvrement (client professionnel) | 40 EUR par facture | C. com. L441-10, II et [D441-5, depuis le 27/02/2021](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043197457) |
-| Prescription de l'action en paiement | 5 ans entre professionnels ; 2 ans contre un consommateur ; le délai court du jour où le créancier a connu ou aurait dû connaître les faits (C. civ. 2224) ; pour une facture, point de départ retenu : son échéance (à confirmer) | C. com. L110-4, C. consom. L218-2 ; DGCCRF, fiche « Délais de prescription » (écrite le 16/10/2023, lue le 10/10/2026) |
+| Prescription de l'action en paiement | 5 ans entre professionnels ; 2 ans contre un consommateur ; le délai court du jour où le créancier a connu ou aurait dû connaître les faits (C. civ. 2224) ; pour une facture de travaux ou de service, en principe leur achèvement, sauf contrat ou loi contraire ; 4 ans contre l'État, un département, une commune ou un établissement public doté d'un comptable public | C. com. L110-4, C. consom. L218-2 ; Cass. 3e civ., 01/03/2023, n° 21-23.176 ; loi n° 68-1250, art. 1 ; DGCCRF, fiche « Délais de prescription » (écrite le 16/10/2023, lue le 10/10/2026) |
 | Procédure simplifiée des petites créances | 5 000 EUR au plus, principal et intérêts ; accord du client ; frais au créancier ; fermée aux factures entre commerçants depuis le 25/04/2026 | CPCE L125-1 et R125-1 (19/11/2026) |
-| Procédure des créances commerciales incontestées (facture entre commerçants) | sans plafond ; 1 mois pour payer ou contester ; procès-verbal au plus tôt 8 jours après ; requête du commissaire de justice au greffe dans les 3 mois du procès-verbal ; frais au client | CPCE L126-1 à L126-5 (19/11/2026) ; R126-1 à R126-13, applicables au plus tard le 31/12/2026 (version à venir lue le 19/11/2026) |
+| Procédure des créances commerciales incontestées (facture entre commerçants) | sans plafond ; 1 mois pour payer ou contester ; procès-verbal au plus tôt 8 jours après ; requête du commissaire de justice au greffe dans les 3 mois du procès-verbal ; frais au client | CPCE L126-1 à L126-5 (19/11/2026) ; R126-1 à R126-13, en vigueur depuis le 19/12/2026 (lus le 22/12/2026) |
 | Injonction de payer : signification de l'ordonnance | dans les 3 mois, depuis le 01/09/2026 | décret n° 2026-96 du 16/02/2026 (03/10/2026) |
 
 **Exemple chiffré.** Facture de 2 500 EUR TTC échue le 31/07/2026, client professionnel, CGV
@@ -186,9 +194,13 @@ Données à passer à `penalites_retard` : `facture` (ou `factures`, même clien
 `contexte` avec `client_professionnel`, `taux_contractuel` **en pourcentage** (12 = 12 %) si
 les conditions de vente en fixent un, et pour un particulier `date_mise_en_demeure` (date de
 **réception**) ; pour un client professionnel, `entre_commercants` (vrai si le vendeur et le
-client sont tous deux commerçants) fait choisir la bonne procédure. Les pénalités courent sur le reste dû, qui baisse à chaque paiement ; une
-facture soldée en retard reste redevable des pénalités jusqu'au paiement et des 40 EUR
-(`statut: paye_en_retard`). Plusieurs clients : un appel par client, puis classer (méthode de
+client sont tous deux commerçants) fait choisir la bonne procédure, et `date_jugement_ouverture`
+(client en procédure collective) donne la somme à déclarer. `client_public` (État, collectivité,
+établissement public) : marché public, BCE + 8 points, dit sans montant. Un paiement en retard
+s'impute d'abord sur les pénalités, puis sur la facture, sauf accord (C. civ. 1343-1) : même égal
+à la facture, il en laisse une part impayée qui porte encore des pénalités, et les 40 EUR restent
+dus (`statut: paye_en_retard`). Un avoir se déduit de la facture qu'il corrige : redonner celle-ci à
+son montant corrigé. Plusieurs clients : un appel par client, puis classer (méthode de
 priorisation).
 
 Lire la réponse :
@@ -202,8 +214,10 @@ Lire la réponse :
   et dire ce taux dans la réponse, puis poser la date de réception de la mise en demeure comme
   question décisive**, plutôt que de seulement la demander. L'exemple sert à situer l'ordre de
   grandeur : ne jamais le présenter comme un montant dû.
-- `anomalies` : à dire à la personne (délai de paiement hors limite, taux convenu sous le
-  minimum, prescription acquise sauf interruption, paiement daté dans le futur ignoré).
+- `selon_la_clause` : taux convenu sous le plancher de trois fois le taux légal. Donner les deux
+  montants, BCE + 10 points (retenu par CA Paris, 10/01/2024, n° 19/08463) et minimum légal, et dire
+  que le choix se discute.
+- `anomalies` : à dire à la personne (délai de paiement hors limite, prescription acquise sauf interruption, paiement daté dans le futur ignoré).
   `delai_paiement_conforme: true` indique seulement que l'échéance ne dépasse pas le plus tardif
   des plafonds généraux calculés. Vérifier la clause, la nature de la facture et le secteur.
 - État de la réponse (`en_clair.fraicheur`) : reprendre la formulation indiquée par l’outil, avec la date de vérification des règles ou ce qui reste à confirmer.
@@ -217,10 +231,10 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 
 - Entre professionnels, les pénalités courent dès le lendemain de l'échéance, sans rappel.
   Vérifier le plancher de trois fois le taux légal et traiter chaque semestre séparément.
-  Réduire la base de calcul après chaque paiement partiel.
+  Imputer chaque paiement en retard d'abord sur les intérêts courus (C. civ. 1343-1).
 - Pour un particulier, exclure les pénalités commerciales et les 40 €. Sans clause
   particulière acceptée, les intérêts légaux courent à partir de la mise en demeure.
-- Un courriel de relance n'interrompt pas la prescription.
+- Un courriel de relance n'interrompt pas la prescription, sauf réclamation écrite à une personne publique (loi n° 68-1250, art. 2).
 - Depuis le 01/09/2026, faire signifier l'ordonnance d'injonction de payer dans les trois mois.
 
 ## Quatre usages

@@ -17,8 +17,8 @@ de résultat : la méthode réduit les oublis, elle ne remplace ni les statuts, 
    Dire la date et sa source, pas le mécanisme interne.
 4. **Fermer les trous.** Pour chaque fait manquant, dire ce qu'il empêche et poser la question
    à la fin de la réponse, jamais en tête : le jour de CA3 lu dans l'espace professionnel, le délai des statuts
-   d'une SAS, la date de l'assemblée déjà tenue, l'effectif. Refaire le calendrier avec la réponse, et proposer
-   de mémoriser le fait (mémoire d'entreprise, avec validation de la personne) pour ne plus le redemander.
+   d'une SAS, la date de l'assemblée déjà tenue, l'effectif. Refaire le calendrier avec la réponse, et noter
+   le fait dans la mémoire d'entreprise, sauf réglage contraire, pour ne plus le redemander.
 
 Exemple : une SAS à plusieurs associés, clôture au 31/12, qui n'a pas donné ses statuts. Le calendrier date
 la TVA, la liasse, la CFE, les acomptes d'IS et la DSN ; il ne date pas l'assemblée ni le dépôt des comptes et dit

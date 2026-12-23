@@ -20,7 +20,8 @@ L'essentiel par situation est en tête de la fiche ; ce fichier garde les préci
 | Complémentaire santé solidaire | D911-2 1° | non | demande écrite, attestation |
 | Contrat individuel en cours | D911-2 2° (jusqu'à l'échéance) | non | demande, échéance du contrat |
 | Couvert par un autre emploi, y compris comme ayant droit (régime collectif obligatoire, fonction publique, Madelin, régime local, IEG) | D911-2 3° | non | demande, justificatif |
-| CDD ou mission courts, temps partiel jusqu'à 15 h | L911-7 III ; Service-Public | non | demande ; versement santé si contrat responsable |
+| CDD ou mission, couverture collective de moins de 3 mois | L911-7 III ; D911-6 | non | demande, justificatif d'une couverture responsable ; versement santé |
+| Temps partiel jusqu'à 15 h | L911-7-1 III ; D911-7 | oui (accord de branche, d'entreprise ou décision) | justificatif d'une couverture responsable ; versement santé |
 | Présents lors d'une décision unilatérale avec cotisation salariale | R242-1-6 1° | oui | demande écrite |
 | CDD ou mission d'au moins 12 mois avec couverture individuelle | R242-1-6 2° a | oui | justificatif |
 | CDD ou mission de moins de 12 mois | R242-1-6 2° b | oui | demande |

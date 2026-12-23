@@ -10,4 +10,6 @@
 
 **Exemple 4. Rachat de 4 trimestres en 2026 à 58 ans (né en 1968), moyenne de salaires de 30 000 €.** Taux seul : 3 162 € par trimestre, 12 648 €. Taux et durée : 4 686 € par trimestre, 18 744 €. Moyenne de 60 000 € et taux et durée : 6 248 € par trimestre, 24 992 €.
 
-**Exemple 5. Cumul plafonné.** Retraites de 2 000 € et activité de 3 000 € par mois, moyenne des trois derniers mois de 4 000 € : plafond de 4 000 €, dépassement de 1 000 €, retraite réduite à 1 000 €.
+**Exemple 5. Cumul plafonné, première retraite de base avant le 1er janvier 2027.** Retraites de 2 000 € et activité de 3 000 € par mois, moyenne des trois derniers mois de 4 000 € : plafond de 4 000 €, dépassement de 1 000 €, retraite réduite à 1 000 €.
+
+**Exemple 6. Première retraite de base le 1er février 2027, entre l'âge légal et 67 ans.** Retraites de 2 000 € et activité de 3 000 € par mois, sur une année pleine : 36 000 € de revenus dépassent de 29 000 € le seuil de 7 000 €, la moitié (14 500 €) est retirée des 24 000 € de retraites : il reste 9 500 €. La première année, incomplète, est à faire chiffrer par la caisse.

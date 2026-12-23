@@ -12,7 +12,7 @@
 
 ## Demander un avis après une réalisation
 
-« Merci pour votre confiance. Si le travail vous a satisfait, un avis sur ma fiche Google m'aide à être trouvé : voici le lien [lien]. Il suffit de dire ce que j'ai fait et dans quelle ville. »
+« Merci pour votre confiance. Votre avis sincère sur ma fiche Google, bon ou moins bon, aide les prochains clients à choisir : voici le lien [lien]. » L'envoyer à tous les clients, sans choisir les plus contents ni dicter ce qu'il faut écrire : Google l'interdit.
 
 ## Demander une recommandation à un client satisfait
 
@@ -24,7 +24,7 @@
 
 ## Appeler une affaire perdue
 
-Trois questions, dans cet ordre : « Qu'avez-vous choisi finalement ? » ; « Qu'est-ce qui a pesé le plus : le prix, le délai, la confiance, la fonctionnalité, la décision interne ? » ; « Que faudrait-il pour que nous retravaillions ensemble ? » Noter la réponse mot pour mot, par affaire.
+Trois questions, dans cet ordre : « Qu'avez-vous choisi finalement ? » ; « Qu'est-ce qui a pesé le plus : le prix, le délai, la confiance, la fonctionnalité, la décision interne ? » ; « Que faudrait-il pour que nous retravaillions ensemble ? » Noter la réponse mot pour mot, par affaire. Si la personne est un particulier, un appel commercial demande son accord préalable depuis le 11/08/2026, sauf appel lié à l'objet d'un contrat en cours (Code de la consommation, L223-1) ; autres exceptions, horaires et interdictions, dont les travaux du logement : fiche droit-de-contacter-fr.
 
 ## Grille de suivi hebdomadaire
 

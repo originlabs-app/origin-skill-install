@@ -4,7 +4,7 @@ description: "Quel statut choisir pour créer mon entreprise. Méthode professio
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Quel statut choisir pour créer mon entreprise
 
@@ -51,7 +51,8 @@ poser en fin de réponse la question décisive.
 - **La date de début d'activité et la situation pour l'Acre.**
 
 **Faits de la mémoire d'entreprise consommables** (clés fermées de la mémoire ; un fait donné dans la conversation prime
-toujours sur la mémoire, et un fait pris en mémoire se dit « à confirmer ») :
+toujours sur la mémoire, et un fait pris en mémoire
+se cite avec sa date ; ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne) :
 
 | Fait mémoire | Ce qu'il change ici |
 | --- | --- |
@@ -115,7 +116,7 @@ dividendes ne verse aucune cotisation de retraite (les droits sont à vérifier,
 | Versement libératoire | 1 % (vente) ; 1,7 % (services BIC) ; 2,2 % (BNC, libéral) du chiffre d'affaires ; revenu fiscal de référence de 2024 au plus égal à 29 315 € par part pour 2026, de 2025 au plus égal à 29 579 € pour 2027 (le calcul prend le seuil de l'année d'application ; pour une entreprise déjà en activité, il dit aussi l'année où s'appliquerait une option demandée maintenant : le 1er janvier suivant si la demande est faite au plus tard le 30 septembre, sinon un an plus tard) | impots.gouv.fr, le versement libératoire (taux) ; Urssaf, L'essentiel du statut et Modalités d'adhésion au versement libératoire en 2026 (seuil) ; Service-Public Entreprendre F23267 (29 579 €, seuil de 2027 d'après l'Urssaf) |
 | Franchise de TVA | 85 000 € (vente) et 37 500 € (services) ; plafonds majorés 93 500 € et 41 250 € ; distincte du plafond de la micro | règles de comptabilité d'OriginSkill (fiche `tva-franchise-ou-reel-fr`) |
 | Acre depuis le 01/01/2026 | réservée à certaines situations, à demander dans les 60 jours ; micro : 75 % des taux habituels pour un début à partir du 01/07/2026 ; indépendant et dirigeant : 25 % au plus | règles des aides à la création d'OriginSkill (fiche `aides-creation-entreprise-fr`) |
-| Coûts de formalités | micro gratuit ; entreprise individuelle commerciale 21,74 € ; société commerciale 33,83 € ; annonce légale 2026 en métropole : 124 € (EURL), 142 € (SASU), à confirmer | Service-Public Entreprendre F37688, F23282, A18724 |
+| Coûts de formalités | micro gratuit ; entreprise individuelle commerciale 21,74 € ; société commerciale 33,83 €, plus 19,33 € de déclaration obligatoire des bénéficiaires effectifs ; annonce légale 2026 en métropole : 148,80 € (EURL), 177,60 € (SARL), 170,40 € (SASU), 238,80 € (SAS), soit 124 €, 148 €, 142 € et 199 € hors taxes. Tout en TTC, une EURL revient à 201,96 € | Service-Public Entreprendre F37688, F23282, A18724 ; greffe du tribunal de commerce de Brive |
 | Impôt sur les sociétés, flat tax, barème | 15 % jusqu'à 42 500 € puis 25 % ; 31,4 % sur les dividendes payés depuis le 01/01/2026 ; barème des revenus de 2025 | fiche `remuneration-dirigeant-fr` |
 
 Le barème des revenus perçus en 2026 n'est pas voté à cette date : l'estimation prend celui des revenus de 2025, sans décote
@@ -236,8 +237,8 @@ jamais y mettre un taux ou un montant que la comparaison ne contient pas.
 
 Les taux de cotisations par poste de l'entrepreneur individuel et du gérant majoritaire en 2026 (réforme de l'assiette) ; les
 honoraires d'expert-comptable ; la contribution à la formation professionnelle, les taxes des chambres et la cotisation foncière des
-entreprises ; le niveau de la retraite, des indemnités journalières et de la protection (invalidité, décès ; pour une société, le classement dit seulement combien de trimestres de retraite valide le point de tête, d'après une règle non relue en ligne) ;
-l'annonce légale des SARL et des SAS pluripersonnelles ; le cas d'une activité mixte ; le cumul de l'allocation chômage avec
+entreprises ; le niveau de la retraite, des indemnités journalières et de la protection (invalidité, décès ; pour une société, le classement dit seulement combien de trimestres de retraite valide le point de tête, pour une rémunération répartie sur plusieurs mois) ;
+le cas d'une activité mixte ; le cumul de l'allocation chômage avec
 l'activité ; la décote et le plafonnement du quotient familial ; le barème des revenus de 2026 ; le délai pour opter au versement
 libératoire. Pour chacun, le dire et orienter vers l'Urssaf, son simulateur, la caisse, les statuts ou un professionnel pour un
 enjeu important.

@@ -4,7 +4,7 @@ description: "Trouver des clients. Méthode professionnelle, avec ses pièges et
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 03/10/2026 et le 11/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 03/10/2026 et le 22/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Trouver des clients
 
@@ -41,7 +41,7 @@ Un bon praticien les dit en premier ; la méthode de la fiche vient après, jama
 - Être trouvable là où le client cherche : fiche Google (catégories, photos, horaires, zone), avis demandés après chaque réalisation, annuaires du métier.
 - Une offre d'entrée simple et peu risquée (diagnostic, audit, visite, devis rapide, essai) plutôt que « contactez-nous ».
 - Savoir d'où vient chaque client : poser la question à chaque prise de contact et la noter.
-- Garder le lien : fichier des clients (avec leur accord), relance des anciens, demande de recommandation après une réussite.
+- Garder le lien : fichier des clients (avec leur accord), relance des anciens, demande de recommandation après une réussite. Par téléphone, un particulier ne se démarche qu'avec son accord préalable depuis le 11/08/2026, même s'il est un ancien client, sauf appel lié à l'objet d'un contrat en cours (Code de la consommation, [L223-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051830285)) ; l'entreprise doit pouvoir prouver cet accord ; autres exceptions, horaires et interdictions, dont les travaux du logement : voir `droit-de-contacter-fr`.
 - Les obligations du métier d'abord (assurances, qualifications, mentions légales) : elles conditionnent la vente.
 - Regarder le calendrier de l'activité : ce qui se décide dans les prochaines semaines (fêtes, saison, budgets de fin d'année, salons) a une date limite, à dire.
 - Ne pas payer une plateforme ou une publicité avant de connaître ce qu'un client rapporte en marge.
@@ -50,7 +50,7 @@ Un bon praticien les dit en premier ; la méthode de la fiche vient après, jama
 
 Pour chaque situation : la liste à couvrir (adapter au métier, aucun point inutile à la personne), puis le fait décisif à demander à la fin. Les messages et grilles rédigés sont dans l'annexe d'outils prêts à l'emploi.
 
-**S1. Démarrer sans client.** (1) Les cinq premiers appels de la semaine, nommés (réseau, ancien employeur). (2) Sous-traitance ou renfort pour des confrères qui débordent. (3) Les prescripteurs du métier. (4) Fiche Google et premiers avis. (5) Offre d'entrée. (6) Obligations préalables. (7) Plateformes d'intermédiaires : coût par chantier ou par client comparé à la marge, jamais avant. (8) Piège du prix cassé pour décrocher : remise ciblée, bornée, contre un avis ou une référence. (9) Plan semaine par semaine sur quatre semaines. Fait décisif : particuliers ou professionnels, et ce que rapporte un client en marge.
+**S1. Démarrer sans client.** (1) Les cinq premiers appels de la semaine, nommés (réseau, ancien employeur). (2) Sous-traitance ou renfort pour des confrères qui débordent. (3) Les prescripteurs du métier. (4) Fiche Google et premiers avis. (5) Offre d'entrée. (6) Obligations préalables. (7) Plateformes d'intermédiaires : coût par chantier ou par client comparé à la marge, jamais avant. (8) Piège du prix cassé pour décrocher : remise ciblée, bornée, contre une référence, jamais contre un avis (Google interdit les avis obtenus en échange d'une remise). (9) Plan semaine par semaine sur quatre semaines. Fait décisif : particuliers ou professionnels, et ce que rapporte un client en marge.
 
 **S2. Trop dépendant de quelques clients.** (1) Sécuriser d'abord les clients actuels : contrat, durée, préavis, plan de relation. (2) Sa propre part de chiffre d'affaires et de marge par client, sans supposer qu'elle est égale. (3) Perte maximale si le plus gros s'en va, en mois de trésorerie. (4) Où l'entreprise a déjà ses meilleures références : d'abord des clients qui leur ressemblent. (5) Une personne désignée et un temps commercial fixe, en heures par semaine, déduit de la capacité libre. (6) Offre récurrente ou abonnement de service. (7) Plan mois par mois avec une cible de part des deux premiers clients déduite de sa part actuelle. (8) Tableau de suivi mensuel. Fait décisif : part de chiffre d'affaires et de marge de chaque gros client, et trésorerie disponible en mois de charges.
 
@@ -91,7 +91,7 @@ Seulement ceux qui changent la décision. Ne les nommer dans la réponse que s'i
 - **Compter seulement la dépense** : les heures sont un coût ; donner la valeur d'une heure.
 - **Juger un canal sur trop peu de clients** : un coût par client sur quelques clients bouge beaucoup avec un de plus ; dire l'incertitude.
 - **Confondre chiffre d'affaires et marge** : c'est la marge qu'on compare au coût d'acquisition.
-- **Appliquer un taux de marge à un prix toutes taxes comprises** : un taux de marge se calcule sur le prix hors taxes (prix TTC ÷ (1 + taux de TVA)) ; pour une vente en ligne, retirer aussi les frais variables connus. Dire de quel côté (HT ou TTC) est chaque chiffre.
+- **Appliquer un taux de marge à un prix toutes taxes comprises** : la marge se calcule sur le prix hors taxes (prix TTC ÷ (1 + taux de TVA)). Demander aussi à quoi le taux se rapporte : la fiche et l'outil attendent la part du prix de vente, alors que le taux de marge des comptables se rapporte au coût d'achat (acheté 100 €, vendu 150 € hors taxes : 50 % du coût, 33,33 % du prix) ; pour une vente en ligne, retirer aussi les frais variables connus. Dire de quel côté (HT ou TTC) est chaque chiffre.
 - **Croire qu'un canal tiendra ses taux à une autre échelle** : doubler le budget fait souvent monter le coût par client.
 - **Tout essayer en même temps** : on ne sait plus lequel a donné quoi.
 - **Mesurer l'activité plutôt que les rendez-vous qualifiés.**
@@ -148,8 +148,8 @@ L'outil calcule ; il ne choisit pas les canaux, ne note pas la qualité d'un can
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les chiffres des canaux. Si votre compte donne accès à la mémoire, l'outil complétera la valeur d'un client avec les faits validés de la liste fermée (panier moyen hors taxes, achats par client et par an, taux de marge brute sur le prix hors taxes, valeur d'une heure de travail hors taxes) et le signalera en tête de sa réponse avec la date de la valeur. Les dépenses et les clients de chaque canal ne sont jamais lus en mémoire : ils changent d'une campagne à l'autre et se donnent dans l'appel. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
-Les chiffres de canaux peuvent se déposer comme texte (mémoire brute, type `autre`) pour être retrouvés d'un mois à l'autre. Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. N'écrire dans la mémoire que si elle le demande, toujours proposé, jamais validé sans son accord explicite.
+Le calcul peut se faire sans mémoire : on lui donne les chiffres des canaux. Si votre compte donne accès à la mémoire, l'outil complétera la valeur d'un client avec les faits validés de la liste fermée (panier moyen hors taxes, achats par client et par an, taux de marge brute sur le prix hors taxes, valeur d'une heure de travail hors taxes) et le signalera en tête de sa réponse avec la date de la valeur. Les dépenses et les clients de chaque canal ne sont jamais lus en mémoire : ils changent d'une campagne à l'autre et se donnent dans l'appel. Un chiffre donné dans l'appel l'emporte toujours. Un fait seulement proposé n'est pas lu : l'outil le dit à valider. Un montant dont la base (hors taxes ou toutes taxes comprises) n'est pas dite n'est jamais pris pour un montant hors taxes : donner le montant hors taxes, jamais le prix affiché toutes taxes comprises.
+Les chiffres de canaux peuvent se déposer comme texte (mémoire brute, type `autre`) pour être retrouvés d'un mois à l'autre. Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré dans votre dossier » est une phrase à ne pas écrire) : la personne ne l'a pas demandé. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. Ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne.
 
 ## Quatre usages
 

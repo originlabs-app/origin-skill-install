@@ -18,7 +18,7 @@ liens utiles et les pièces à demander ; elle ne remplace pas la règle citée 
 - Indemnité de fin : L1243-8 ; taux réduit : L1243-9 ; exclusions : L1243-10 ; poursuite en CDI et
   essai : L1243-11. Renouvellement : L1243-13-1.
 - Carence (formule supplétive) : L1244-3-1. Requalification (retard de transmission) : L1245-1.
-- Documents de fin de contrat : D1234-6 (certificat de travail), R1234-9 (attestation France Travail).
+- Documents de fin de contrat : D1234-6 (certificat de travail), R1234-9 (document d'assurance chômage, nom de l'attestation France Travail depuis le 23/12/2026).
 - Légifrance : https://www.legifrance.gouv.fr
 - Service-Public, conclusion d'un CDD (F36) : https://www.service-public.fr/particuliers/vosdroits/F36
 - Convention collective : https://www.legifrance.gouv.fr/conv_coll/

@@ -28,7 +28,7 @@ Obligation d'emploi des travailleurs handicapés à 6 % de l'effectif, contribut
 | Obligation | Délai |
 | --- | --- |
 | CSE avec attributions complètes, budget de fonctionnement 0,20 %, réunion tous les 2 mois à défaut d'accord, base de données économiques, sociales et environnementales | 12 mois (+ 12 mois), ou au renouvellement s'il reste moins d'un an de mandat |
-| Règlement intérieur (avis du CSE, dépôt au greffe du conseil de prud'hommes, envoi à l'inspection du travail, entrée en vigueur un mois après la publicité) | même échéance que le CSE |
+| Règlement intérieur (avis du CSE, publicité, envoi à l'inspection du travail, entrée en vigueur un mois après la publicité) | même échéance que le CSE |
 | Délégué syndical ; négociation annuelle sur la rémunération et sur l'égalité professionnelle à défaut d'accord de méthode (jusqu'à 4 ans par accord) | 12 mois pour la désignation |
 | Accord ou plan d'action sur l'égalité professionnelle, pénalité jusqu'à 1 % sinon (L2242-8) | non précisé par le texte lu |
 | Participation obligatoire | 5 ans |

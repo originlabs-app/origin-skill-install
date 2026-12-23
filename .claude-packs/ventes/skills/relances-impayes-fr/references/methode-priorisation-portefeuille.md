@@ -8,6 +8,9 @@ créance approche de la prescription.
 
 1. Passer toutes les factures d'un même client en une fois à `penalites_retard` (`factures`) :
    l'outil rend le reste dû, le total réclamable et la date de prescription de chacune.
+   L'outil compte cette date depuis l'échéance, le dit dans sa réponse et ne lit pas de date
+   d'achèvement : pour des travaux ou un service achevés avant
+   l'échéance, la recompter depuis l'achèvement, donc plus tôt, avant de classer.
 2. Classer les clients selon trois critères, dans l'ordre choisi par la personne :
    - **montant** restant dû ;
    - **ancienneté** du retard (nombre de jours) ;

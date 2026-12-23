@@ -4,7 +4,7 @@ description: "Chômage du dirigeant : ARE, ATI, assurance perte d'emploi. Métho
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 04/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Chômage du dirigeant : ARE, ATI, assurance perte d'emploi
 
@@ -110,8 +110,8 @@ L'outil calcule ; il ne dépose aucune demande d'ATI, ne contacte pas France Tra
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Le calcul se fait sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, la forme juridique de l'entreprise validée dans la mémoire pourra être lue par l'outil et citée dans la réponse (« D'après votre mémoire »). Une valeur donnée dans la conversation prime toujours.
-Rien n'est écrit dans la mémoire sans validation humaine.
+Le calcul peut se faire sans mémoire : on lui donne les faits. Si votre compte donne accès à la mémoire, la forme juridique de l'entreprise validée dans la mémoire pourra être lue par l'outil et citée dans la réponse (« D'après votre mémoire »). Une valeur donnée dans la conversation prime toujours.
+Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 

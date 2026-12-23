@@ -11,5 +11,5 @@ Une question n'est posée que si la réponse change le résultat, jamais en têt
 | Date de départ | À quelle date voulez-vous partir ? | Les trimestres projetés et la décote. |
 | Majorations et date du relevé | Le relevé comprend-il déjà les trimestres de l'année en cours et les majorations pour enfants ? | Les trimestres projetés ; un trimestre compté deux fois change la date possible. |
 | Rachat | Combien de trimestres, pour le taux seul ou pour le taux et la durée, et quelle est votre moyenne annuelle de salaires ou de revenus ? | Le coût au barème 2026. |
-| Cumul | Toutes vos retraites sont-elles obtenues, quel total mensuel de retraites et quel revenu pour la nouvelle activité ? | Cumul intégral ou plafonné, dépassement. |
+| Cumul | À quelle date votre première retraite de base a-t-elle pris effet ou doit-elle prendre effet ? Toutes vos retraites sont-elles obtenues, quel total mensuel de retraites et quel revenu pour la nouvelle activité ? | Anciennes ou nouvelles règles (1er janvier 2027), puis plafond ou réduction. |
 | Rachat : études ou années incomplètes | Avez-vous un diplôme pour ces années d'études, dans quel régime avez-vous été affilié en premier, quels revenus sur les 12 derniers mois ? | L'éligibilité et la tranche du barème. |

@@ -4,7 +4,7 @@ description: "Protéger mon nom et mon logo par une marque. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 11/10/2026 et le 11/12/2026, sauf 3 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Protéger mon nom et mon logo par une marque
 
@@ -54,7 +54,7 @@ Ce qui change le plus la réponse est le **territoire** : où vend-on aujourd'hu
 ## Marche à suivre
 
 ### 1. Le signe peut-il être une marque ?
-D'après l'INPI (S5, S10), quatre critères : **distinctif** (ni générique, ni descriptif, ni usuel pour les produits ou services : « Boulanger » pour des appareils électriques passe, « Boulangerie Martin » pour du pain, non), **licite** (ni ordre public, ni armoiries, drapeaux, emblèmes d'État, signes officiels de contrôle), **non trompeur** (qualité, origine, nature), **disponible** (voir étape 2). Un terme purement élogieux (« Le meilleur ») ou qui désigne directement le produit est refusé. Détail : [Validité du signe](references/validite-du-signe.md). Le texte de loi (Code de la propriété intellectuelle, articles L711-1 à L711-3) n'a pas été rouvert : la page de l'INPI fait foi ici, à relire sur Légifrance avant un cas limite.
+D'après l'INPI (S5, S10), quatre critères : **distinctif** (ni générique, ni descriptif, ni usuel pour les produits ou services : « Boulanger » pour des appareils électriques passe, « Boulangerie Martin » pour du pain, non), **licite** (ni ordre public, ni armoiries, drapeaux, emblèmes d'État, signes officiels de contrôle), **non trompeur** (qualité, origine, nature), **disponible** (voir étape 2). Un dépôt fait de mauvaise foi est aussi nul ([L711-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039381542), 11°). Un terme purement élogieux (« Le meilleur ») ou qui désigne directement le produit est refusé. Détail : [Validité du signe](references/validite-du-signe.md). Le texte de loi (Code de la propriété intellectuelle, articles L711-1 à L711-3) a été lu le 22/12/2026 et confirme ces critères : motifs de refus dans [L711-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039381542), droits antérieurs dans [L711-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039381537).
 
 ### 2. Chercher les antériorités (avant de payer)
 La recherche n'est pas obligatoire, mais l'INPI juge l'omettre « particulièrement risqué » (S5) : opposition, action en contrefaçon, interdiction d'usage. Chercher **dans cet ordre** (détail et lecture des résultats : [Recherche d'antériorités](references/recherche-anteriorites.md)) :
@@ -79,7 +79,7 @@ Opposition reçue : l'adversaire paie 400 EUR pour un droit invoqué et 150 EUR 
 
 ### 6. Durée, renouvellement, usage
 - **10 ans à compter du dépôt**, renouvelable indéfiniment (S6). Renouvellement dans l'**année qui précède l'expiration** (R712-24), puis six mois de grâce avec majoration de 50 % ; passé ce délai, plus de rattrapage, un nouveau dépôt est nécessaire (S9). 290 EUR pour la première classe + 40 EUR par classe supplémentaire (S1, S9). Le renouvellement n'ajoute rien et ne change pas le signe (S6, S17).
-- **Usage sérieux obligatoire** : cinq ans ininterrompus sans exploitation exposent à la perte des droits (S6) ; une marque de plus de cinq ans peut aussi se voir opposer une demande de preuve d'usage dans une opposition (S7). Conserver factures, catalogues, captures datées. Article de loi : L714-5, non rouvert ; demande de déchéance 600 EUR (S1).
+- **Usage sérieux obligatoire** : cinq ans ininterrompus sans exploitation exposent à la perte des droits (S6) ; une marque de plus de cinq ans peut aussi se voir opposer une demande de preuve d'usage dans une opposition (S7). Conserver factures, catalogues, captures datées. Règle : [L714-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039381616) ; les cinq ans courent au plus tôt de l'enregistrement, et reprendre l'usage dans les trois mois avant la demande, en la sachant possible, ne sauve pas la marque ([L716-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039393747)). Demande de déchéance 600 EUR (S1).
 - Changements de titulaire, licence, renonciation : à inscrire au registre pour être opposables (S6).
 
 ## Les autres signes ne remplacent pas la marque
@@ -88,7 +88,7 @@ D'après Service-public (S13) : le **nom commercial** se déclare au RNE et au R
 
 ## Le logo et le droit d'auteur du graphiste
 
-Un logo original est une œuvre : son auteur (le graphiste, l'agence, le salarié créateur) a des droits sur le dessin, que le client ait payé ou non. Le dépôt à l'INPI protège le logo **comme marque** pour des produits ou services, il ne règle pas qui a le droit de le reproduire. La cession doit être **écrite**, chaque droit cédé étant distinctement mentionné avec un domaine d'exploitation délimité (étendue, destination, lieu, durée) : règle de l'article L131-3 du Code de la propriété intellectuelle, **texte non rouvert**, à relire avant de signer. Avant de déposer un logo : (1) le contrat de commande prévoit-il la cession, pour le monde entier, pour toute durée, pour tous supports, y compris le dépôt comme marque ? (2) le graphiste a-t-il repris une image, une police ou une banque d'images soumises à licence ? (3) si c'est un salarié, ne pas présumer que l'employeur détient tout : faire relire. Sans cession, le risque est qu'un dépôt soit contesté par l'auteur ; ce n'est pas rattrapable par le paiement des redevances de l'INPI. Détail : [Logo et droit d'auteur](references/logo-et-droit-d-auteur.md).
+Un logo original est une œuvre : son auteur (le graphiste, l'agence, le salarié créateur) a des droits sur le dessin, que le client ait payé ou non. Le dépôt à l'INPI protège le logo **comme marque** pour des produits ou services, il ne règle pas qui a le droit de le reproduire. La cession doit être **écrite**, chaque droit cédé étant distinctement mentionné avec un domaine d'exploitation délimité (étendue, destination, lieu, durée) : règle de l'article L131-3 du Code de la propriété intellectuelle, lu le 22/12/2026 ([L131-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278958)). Un contrat de commande ou de travail ne transfère pas les droits à lui seul ([L111-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042814694)). Avant de déposer un logo : (1) le contrat de commande prévoit-il la cession, pour le monde entier, pour toute durée, pour tous supports, y compris le dépôt comme marque ? (2) le graphiste a-t-il repris une image, une police ou une banque d'images soumises à licence ? (3) si c'est un salarié, ne pas présumer que l'employeur détient tout : faire relire. Sans cession, le risque est qu'un dépôt soit contesté par l'auteur ; ce n'est pas rattrapable par le paiement des redevances de l'INPI. Détail : [Logo et droit d'auteur](references/logo-et-droit-d-auteur.md).
 
 ## Marque française, européenne ou internationale
 
@@ -118,7 +118,7 @@ Fiche sans calcul dédié : la méthode suffit, les additions sont posées dans 
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-La fiche ne consomme aucun fait de la liste fermée de la mémoire d'entreprise. Rien n'est écrit dans la mémoire sans validation humaine ; proposer seulement, avec accord, d'y noter la date de dépôt, le numéro, les classes et la date de renouvellement.
+La fiche ne consomme aucun fait de la liste fermée de la mémoire d'entreprise. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret. À garder en particulier : la date de dépôt, le numéro, les classes et la date de renouvellement.
 
 ## Quatre usages
 
@@ -154,7 +154,7 @@ La fiche ne produit aucun fichier et ne dépose rien : l'assistant écrit le lib
 
 ## Ce qui n'est pas relevé
 
-Le texte en vigueur des articles L711-1 à L711-3, L714-5 et L131-3 (non ouverts) ; les frais de l'OMPI ; la dépendance de cinq ans de la marque internationale ; les délais moyens d'examen hors ceux de l'INPI ; le remboursement des redevances ; le droit d'auteur du salarié ; la contrefaçon et la procédure judiciaire ; les marques notoires ou renommées au-delà de leur mention ; le contenu et la fraîcheur des bases de recherche. Pour chacun, le dire et orienter vers le professionnel adapté quand l'enjeu le justifie.
+Les frais de l'OMPI ; la dépendance de cinq ans de la marque internationale ; les délais moyens d'examen hors ceux de l'INPI ; le remboursement des redevances ; le droit d'auteur du salarié ; la contrefaçon et la procédure judiciaire ; les marques notoires ou renommées au-delà de leur mention ; le contenu et la fraîcheur des bases de recherche. Pour chacun, le dire et orienter vers le professionnel adapté quand l'enjeu le justifie.
 
 ## Annexes
 

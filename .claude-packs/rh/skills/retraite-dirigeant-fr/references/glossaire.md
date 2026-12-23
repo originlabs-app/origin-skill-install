@@ -11,4 +11,4 @@
 | Assimilé salarié | Dirigeant relevant du régime général : président de SAS ou SASU, gérant minoritaire ou égalitaire de SARL. |
 | Travailleur indépendant | Gérant majoritaire de SARL ou d'EURL, entrepreneur individuel : retraite de base de la Sécurité sociale des indépendants. |
 | Versement pour la retraite (rachat) | Paiement qui valide jusqu'à douze trimestres d'études supérieures ou d'années incomplètes, au barème de l'année. |
-| Cumul emploi-retraite | Reprise ou poursuite d'une activité en touchant sa retraite : intégral (sans limite) ou plafonné. |
+| Cumul emploi-retraite | Reprise ou poursuite d'une activité en touchant sa retraite : intégral (sans limite) ou plafonné ; réduit selon l'âge quand la première retraite de base est prise à partir du 1er janvier 2027. |

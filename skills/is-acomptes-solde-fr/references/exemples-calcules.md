@@ -1,7 +1,7 @@
 # Exemples calculés
 
 Chiffres fictifs. Chaque résultat est rejoué par les tests de la fiche : un écart entre ce document et le calcul est un défaut de l'un des deux. Règles relevées le 02/10/2026,
-textes officiels relus les 18, 19 et 29/11/2026, sauf le report en arrière refusé après un changement d'activité : à reconfirmer avant d'agir.
+textes officiels relus les 18, 19 et 29/11 et le 22/12/2026 ; décision du Conseil d'État sur le changement d'activité lue le 22/12/2026.
 
 ## 1. Société de taille courante, clôture au 31 décembre
 
@@ -11,7 +11,7 @@ Impôt du dernier exercice : 18 400 €. Bénéfice de l'exercice 2026 : 120 000
 | --- | --- | --- |
 | Acomptes | 18 400 € divisés par 4 | 4 acomptes de 4 600 € : 15 mars, 15 juin, 15 septembre, 15 décembre 2026 |
 | Impôt de l'exercice | 15 % de 42 500 € (6 375 €) plus 25 % de 77 500 € (19 375 €) | 25 750 € |
-| Simulation si les quatre acomptes sont payés | 25 750 € moins 18 400 € | 7 350 € au plus tard le 15 mai 2027 |
+| Simulation si les quatre acomptes sont payés | 25 750 € moins 18 400 € | 7 350 € au plus tard le mardi 18 mai 2027 (le 15 est un samedi, le 17 le lundi de Pentecôte) |
 
 ## 2. Impôt du dernier exercice de 3 000 € ou moins
 
@@ -33,8 +33,8 @@ Bénéfice de 30 000 € sur six mois : plafond du taux réduit de 21 250 € (4
 ## 6. Report en arrière
 
 Déficit de 2026 : 120 000 €. Bénéfice imposable de 2025 : 150 000 €, dont 60 000 € distribués. Base : 90 000 € ; déficit reporté en arrière : 90 000 € (le plafond d'un million n'est pas atteint) ; 30 000 € restent reportables en avant.
-Impôt de 2025 : 6 375 € plus 25 % de 107 500 € (26 875 €) = 33 250 €. Créance : 22 500 € si le déficit s'impute d'abord sur la tranche à 25 % (25 % de 90 000 €), 18 250 € s'il s'impute d'abord sur la tranche à 15 % (6 375 € plus 25 % de 47 500 €).
-Les deux montants sont donnés, l'ordre d'imputation n'ayant pas pu être relu. La créance sert à payer l'impôt des cinq années suivantes, puis elle est remboursée.
+Impôt de 2025 : 6 375 € plus 25 % de 107 500 € (26 875 €) = 33 250 €. Les 60 000 € distribués se retirent d'abord de la tranche à 15 % (42 500 €), puis de celle à 25 % (17 500 €) : il reste 90 000 € taxés à 25 %. Créance : 25 % de 90 000 € = 22 500 €.
+Autre cas : bénéfice de 60 000 €, rien de distribué, déficit de 40 000 €. Le déficit s'impute d'abord sur les 17 500 € taxés à 25 % (4 375 €), puis sur 22 500 € taxés à 15 % (3 375 €) : créance de 7 750 € (BOFiP BOI-IS-DEF-20-10 § 100, relu le 22/12/2026). La créance sert à payer l'impôt des cinq années suivantes, puis elle est remboursée.
 
 ## 7. Première clôture
 

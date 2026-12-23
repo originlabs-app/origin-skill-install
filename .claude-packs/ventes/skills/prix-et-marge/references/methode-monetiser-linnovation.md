@@ -2,18 +2,19 @@
 
 Approche décrite par **Madhavan Ramanujam** et **Georg Tacke** (cabinet Simon-Kucher & Partners)
 dans *Monetizing Innovation: How Smart Companies Design the Product Around the Price* (2016).
-Paraphrasée ici.
+Paraphrasée ici d'après [l'article du cabinet tiré du livre](https://alumni.simon-kucher.com/news/99051)
+et la présentation de l'éditeur, lus le 22/12/2026 ; le livre lui-même n'a pas été ouvert.
 
 ## Principe
 
 Le prix et le choix de ce qu'on inclut dans l'offre se décident **ensemble**, avant de finaliser
 l'offre, pas après coup, une fois le produit ou la prestation déjà figés. Ramanujam et Tacke
-appellent « surengineering » l'erreur qui consiste à ajouter des options ou des garanties que le
-client ne valorise pas (donc ne paie pas plus cher), et « sous-tarification » celle de ne pas
-faire payer ce qu'il valorise vraiment. Comme Simon, ils rejettent le prix fixé au seul coût de
+appellent « feature shock » (trop de fonctions) l'erreur qui consiste à charger l'offre d'options que le
+client ne veut pas ou ne paie pas plus cher, et « minivation » (offre bradée) celle de la vendre
+bien en dessous de ce qu'il aurait payé. Comme Simon, ils rejettent le prix fixé au seul coût de
 revient majoré, mais avec un accent différent : eux insistent sur **le moment** où le prix doit
-être pensé (dès la conception de l'offre), Simon insiste surtout sur **la segmentation** par la
-disposition à payer une fois l'offre existante.
+être pensé (dès la conception de l'offre), Simon insiste surtout sur **la valeur perçue** par le client,
+quelle que soit l'offre. Eux aussi segmentent les clients, selon leurs besoins et ce qu'ils paieraient.
 
 ## Étapes (paraphrasées, adaptées à une TPE)
 
@@ -30,8 +31,8 @@ disposition à payer une fois l'offre existante.
 ## Divergence avec la tarification par la valeur perçue
 
 Simon et Ramanujam partagent le même rejet du coût de revient majoré comme point de départ
-unique. Ils divergent sur l'angle pratique : Simon part d'une offre déjà là et segmente les
-clients selon leur disposition à payer ; Ramanujam et Tacke partent de l'offre elle-même et la
+unique. Ils divergent sur l'angle pratique : Simon part de la valeur que le client
+perçoit dans l'offre ; Ramanujam et Tacke partent de l'offre elle-même et la
 façonnent avec le prix, avant qu'elle n'existe. Pour une TPE qui vend déjà une offre stable,
 l'angle de Simon (`methode-valeur-percue`) est souvent le plus direct à appliquer ; pour une
 nouvelle offre ou un nouveau produit, celui de Ramanujam et Tacke.

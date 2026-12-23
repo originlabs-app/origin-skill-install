@@ -1,7 +1,7 @@
 # Méthode : la revue du lundi (ou du début de mois)
 
 Un rendez-vous court, à rythme fixe, pour ne rien laisser passer. Ce n'est pas un rapport : c'est une
-relecture de dix minutes. À son ouverture aux abonnés, la mémoire d’entreprise gardera les faits de l’entreprise et les dossiers ouverts ; un fait que le dirigeant n’a pas confirmé ne donnera qu’une estimation. En attendant, repartir des faits redonnés à chaque revue.
+relecture de dix minutes. Si votre compte y donne accès, la mémoire d’entreprise garde les faits de l’entreprise et les dossiers ouverts ; un fait que le dirigeant n’a pas confirmé ne donne qu’une estimation. Sinon, repartir des faits redonnés à chaque revue.
 
 1. **Les trente prochains jours.** Avec la mémoire : `originskill_brief` (quatorze jours) ou `originskill_echeances`
    (horizon réglé à 30 jours). Sans mémoire : `calendrier_obligations` avec un horizon de 3 mois, en
@@ -11,8 +11,8 @@ relecture de dix minutes. À son ouverture aux abonnés, la mémoire d’entrepr
    personne.
 3. **Les faits qui ont bougé.** Effectif franchissant un seuil (10, 50 salariés), changement de régime de TVA
    ou de périodicité, clôture modifiée, nouvelle assemblée tenue, dossier RH ouvert ou fermé, organisme de
-   formation créé. Le refaire avec les faits à jour ; en mémoire, proposer la mise à jour et la faire valider
-   par la personne.
+   formation créé. Le refaire avec les faits à jour ; en mémoire, mettre à jour ce que la personne
+   affirme ; ne demander confirmation que pour une déduction, une contradiction ou une pièce ancienne.
 4. **Un seul trou à combler.** Prendre le fait manquant qui débloque le plus de dates et le demander
    ce lundi-là, pas tous à la fois.
 

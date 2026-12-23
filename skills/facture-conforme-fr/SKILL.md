@@ -4,7 +4,7 @@ description: "Vérifier qu'une facture est en règle. Méthode professionnelle f
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Vérifier qu'une facture est en règle
 
@@ -104,8 +104,11 @@ durées, ou qui ne dit pas que la durée fiscale change, est incomplète.
 
 - **Vérifier la présence des totaux sans refaire les calculs.** Une TVA à 210 EUR sur
   1 000 EUR HT à 20 % passe inaperçue à l'œil. Toujours faire refaire les calculs par l'outil.
-- **Exiger de la TVA sur une facture en franchise en base.** Il faut alors la mention exacte
-  de l'article 293 B, pas un taux.
+- **Exiger de la TVA sur une facture en franchise en base.** Il faut alors la mention,
+  pas un taux : « TVA non applicable, art. 293 B du CGI » jusqu'au 31/12/2026, puis « TVA non applicable, article
+  L. 233-3 du Code des impositions sur les biens et services (CIBS) » ([impots.gouv.fr](https://www.impots.gouv.fr/professionnel/questions/en-tant-que-micro-entrepreneur-puis-je-etre-redevable-de-la-tva),
+  lu le 22/12/2026, écrit « des biens et des services » : les deux libellés passent, comme « article » ou « art. » et les sigles CGI et CIBS) ; l'ancienne reste admise jusqu'au 30/06/2028.
+  C'est la date d'émission de la facture qui décide : sans elle, la mention reste à confirmer.
 - **Oublier les mentions commerciales entre professionnels.** Pénalités de retard et indemnité
   de 40 EUR sont les plus souvent absentes.
 - **Prendre un numéro de TVA bien formé pour un numéro valide.** La clé se calcule depuis le SIREN.

@@ -4,11 +4,11 @@ description: "Faire un devis conforme et qui protège. Méthode professionnelle 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 11/10/2026 et le 11/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Faire un devis conforme et qui protège
 
-Cette fiche aide un artisan, un prestataire de services ou un commerçant à établir un devis qui respecte la loi française et qui l'engage le moins possible là où il ne le veut pas : savoir s'il est obligé d'en faire un, quoi y mettre, combien de temps il vaut, comment il s'accepte, ce qui arrive en cas d'acompte, de travaux en plus ou de client qui change d'avis. Elle sert un dirigeant qui écrit ses devis lui-même. Relevé le 11/10/2026 sur les pages officielles citées ; les articles des codes cités ont été lus sur Légifrance le 29/11/2026 (S21 à S54), l'arrêté du 24/01/2017 et les articles de sanction restent à relire avant de les citer à l'adversaire.
+Cette fiche aide un artisan, un prestataire de services ou un commerçant à établir un devis qui respecte la loi française et qui l'engage le moins possible là où il ne le veut pas : savoir s'il est obligé d'en faire un, quoi y mettre, combien de temps il vaut, comment il s'accepte, ce qui arrive en cas d'acompte, de travaux en plus ou de client qui change d'avis. Elle sert un dirigeant qui écrit ses devis lui-même. Relevé le 11/10/2026 sur les pages officielles citées ; les articles des codes cités ont été lus sur Légifrance le 29/11/2026 (S21 à S54), les arrêtés du 24/01/2017 (S20) et du 17/03/2015 (S55) l'ont été le 22/12/2026 ; les articles de sanction restent à relire avant de les citer à l'adversaire.
 
 ## Quand l'utiliser
 
@@ -40,9 +40,9 @@ Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, pui
 
 | Secteur | Règle relevée | Source |
 | --- | --- | --- |
-| Bâtiment, dépannage, réparation, entretien de la maison | Devis détaillé avant tout contrat, plus de seuil de 150 EUR depuis l'arrêté du 24/01/2017 modifié le 28/02/2017 | S4 (INC), S1 |
+| Bâtiment, dépannage, réparation, entretien de la maison | Devis détaillé avant toute prestation, sans seuil de montant ([arrêté du 24/01/2017](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033935513), article 4) ; ne vise ni les contrats d'entretien ou de garantie au forfait, ni le raccordement à un réseau public (article 1er) | S20, S4, S1 |
 | Déménagement | Devis gratuit et conditions générales avant contrat (arrêté du 27/04/2010) | S1, S2 |
-| Services à la personne | À partir de 100 EUR TTC par mois (S1 et S2 : « supérieur ou égal », S3 : « dépasse » : ne pas trancher sans l'arrêté du 17/03/2015) ; en dessous, sur demande | S1, S2, S3 |
+| Services à la personne | Dès 100 EUR TTC par mois, 100 EUR compris ([arrêté du 17/03/2015](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000030395494)) ; en dessous, sur demande ; toujours gratuit | S55 |
 | Autres | Location de voiture, optique, appareillage auditif, perte d'autonomie (500 EUR TTC ou plus), chirurgie esthétique (300 EUR ou plus), santé (70 EUR), funéraire | S1, S2 |
 | Prestation hors liste, prix non connaissable d'avance | Devis détaillé ou méthode de calcul du prix sur demande (Code de la consommation R111-3) | S2 |
 
@@ -50,7 +50,7 @@ Pour un client professionnel : aucun devis imposé relevé ici ; on en fait un q
 
 ### Les mentions (modèle bâtiment, particulier)
 
-Date de rédaction ; nom et adresse de l'entreprise ; nom du client ; lieu d'exécution ; nature exacte des travaux ; décompte détaillé par ligne (quantité, prix unitaire, unité) ; taux horaire TTC de main-d'œuvre et temps estimé ou forfait ; frais de déplacement ; total HT, total TTC et taux de TVA ; **durée de validité** ; **devis gratuit ou payant** ; possibilité de garder les pièces remplacées. Hors établissement : contrat écrit avec formulaire de rétractation (S1, S3, S4, S5). Autres secteurs et clients professionnels : [Mentions du devis par cas](references/mentions-par-cas.md).
+Date de rédaction ; nom et adresse de l'entreprise ; nom du client ; lieu d'exécution ; nature exacte des travaux ; décompte détaillé par ligne (quantité, prix unitaire, unité) ; taux horaire TTC de main-d'œuvre et temps estimé ou forfait ; frais de déplacement ; total HT, total TTC et taux de TVA ; **durée de validité** ; **devis gratuit ou payant** ; possibilité de garder les pièces remplacées, pour les dépannages, réparations et entretiens listés à l'annexe 1 de l'arrêté, avec sa question modèle : « Souhaitez-vous conserver les pièces, éléments ou appareils remplacés ? OUI / NON », signée du client après la mention manuscrite « Lu et approuvé » (S20, annexe 2). Hors établissement : contrat écrit avec formulaire de rétractation (S1, S3, S4, S5). Autres secteurs et clients professionnels : [Mentions du devis par cas](references/mentions-par-cas.md).
 
 ### Gratuit ou payant
 
@@ -90,6 +90,7 @@ Bâtiment soumis : assurance avant les travaux (Code des assurances L241-1), att
 
 ## Pièges fréquents
 
+- **Croire que le devis suffit.** Taux horaire TTC, décompte du temps, forfaits, déplacement et prix du devis se communiquent avant le contrat ; ils s'affichent dans les locaux qui reçoivent des clients et doivent être faciles à trouver sur le site internet (arrêté du 24/01/2017, articles 2 et 3, S20).
 - **Faire signer chez le client sans formulaire de rétractation.** Le délai passe à 12 mois et le contrat risque la nullité (S8, S9). Remettre le formulaire, ne rien encaisser avant 7 jours.
 - **Encaisser un acompte le jour de la signature chez le client.** Interdit avant 7 jours, deux ans et 150 000 EUR cités par S8. Attendre le 8e jour.
 - **Écrire « versement à la commande » sans dire acompte ou arrhes.** Pour un consommateur, présumé arrhes, sauf sur une commande spéciale sur devis où la présomption ne joue pas (L214-3, S40) : le sens du versement devient alors incertain. Choisir le mot.
@@ -129,7 +130,7 @@ Fiche sans calcul dédié : la méthode suffit. Les opérations (lignes, TVA par
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
-Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par cette fiche. Rien n'est écrit dans la mémoire sans validation humaine.
+Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par cette fiche. Sauf réglage contraire, ce que la personne affirme est noté automatiquement dans la mémoire, avec son origine ; elle peut le corriger ou le retirer à tout moment. Ne jamais y noter de donnée de santé ni de secret.
 
 ## Quatre usages
 
@@ -150,8 +151,8 @@ La fiche ne produit aucun fichier. Si la personne veut un modèle de devis, le L
 
 ## Ce qui n'est pas relevé
 
-- Arrêté du 24/01/2017 sur Légifrance : non ouvert ; dire « relevé par les pages Service-Public/DGCCRF ». Les articles du Code civil, du Code de la consommation, du CGI et L110-3 du Code de commerce ont été lus un par un le 29/11/2026 (S21 à S54).
-- Seuil exact des services à la personne (« à partir de » ou « au-dessus de » 100 EUR TTC par mois) et mentions détaillées des autres secteurs : arrêtés sectoriels.
+- Articles de sanction cités par les pages officielles : non relus. Les articles du Code civil, du Code de la consommation, du CGI et L110-3 du Code de commerce ont été lus un par un le 29/11/2026 (S21 à S54).
+- Mentions détaillées des autres secteurs (optique, funéraire, location de voiture, santé) : arrêtés sectoriels.
 - Seuil de montant des contrats hors établissement : non relevé, ne pas en annoncer.
 - TVA d'un acompte ou d'arrhes, franchise en base de TVA : non relevé, voir `facture-conforme-fr`.
 - Construction de maison individuelle, marchés publics, contrats d'assurance construction : hors périmètre, avocat ou professionnel de la construction.

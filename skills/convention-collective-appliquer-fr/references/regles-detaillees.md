@@ -27,7 +27,7 @@ Sources : [L2253-1](https://code.travail.gouv.fr/code-du-travail/l2253-1) et [L2
 
 | Sujet | Loi | Source |
 | --- | --- | --- |
-| Préavis de licenciement | moins de 6 mois : loi, convention ou usage ; 6 mois à 2 ans : 1 mois ; 2 ans et plus : 2 mois | [L1234-1](https://code.travail.gouv.fr/code-du-travail/l1234-1), 01/05/2008 |
+| Préavis de licenciement | moins de 6 mois : loi, convention ou usage ; 6 mois à moins de 2 ans : 1 mois ; 2 ans et plus : 2 mois | [L1234-1](https://code.travail.gouv.fr/code-du-travail/l1234-1), 01/05/2008 |
 | Préavis de démission | pas de durée légale générale (loi dans certains cas, convention, accord, à défaut usage) ; Moselle, Bas-Rhin, Haut-Rhin : 1 jour, 1 semaine, 15 jours ou 6 semaines selon la paie et la fonction, sauf préavis plus long | [L1237-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901174), [L1234-15](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006901131) à [L1234-17-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018764638) |
 | Indemnité de licenciement | 8 mois d'ancienneté ; 1/4 de mois par année jusqu'à 10 ans, 1/3 à partir de 10 ans ; prorata des mois complets | [L1234-9](https://code.travail.gouv.fr/code-du-travail/l1234-9), [R1234-2](https://code.travail.gouv.fr/code-du-travail/r1234-2), [R1234-1](https://code.travail.gouv.fr/code-du-travail/r1234-1) |
 | Maintien de salaire maladie | un an d'ancienneté, 48 heures, pas de complément en cas de fraude avérée ; 90 % 30 jours puis 2/3 30 jours, chaque durée augmentée de 10 jours par période entière de 5 ans au-delà d'un an (90 jours au plus), jours indemnisés des 12 mois précédents imputés (D1226-2, D1226-4) ; à partir du 8e jour en maladie, du 1er jour en accident du travail ou maladie professionnelle, hors accident de trajet ; déduire les indemnités de Sécurité sociale et la part des prestations de prévoyance financée par l’employeur (D1226-5) | [L1226-1](https://code.travail.gouv.fr/code-du-travail/l1226-1) (27/06/2026, loi n° 2026-534 du 25/06/2026), [D1226-1](https://code.travail.gouv.fr/code-du-travail/d1226-1), [D1226-3](https://code.travail.gouv.fr/code-du-travail/d1226-3) (20/07/2008) |
@@ -38,7 +38,7 @@ Sources : [L2253-1](https://code.travail.gouv.fr/code-du-travail/l2253-1) et [L2
 ## 4. Dates d'application
 
 - Signataires et adhérents : à la date prévue par le texte, sinon le lendemain du dépôt ([L2261-1](https://code.travail.gouv.fr/code-du-travail/l2261-1)).
-- Non-adhérents : à compter de l'extension (arrêté publié au Journal officiel). Après l'extension, les salariés peuvent réclamer l'application depuis la date d'effet, même si l'employeur l'a apprise tard (Tissot, 11/07/2017).
+- Employeurs ni signataires ni adhérents : à compter de l'extension (arrêté publié au Journal officiel). Après l'extension, les salariés peuvent réclamer l'application depuis la date d'effet, même si l'employeur l'a apprise tard (Tissot, 11/07/2017).
 
 ## 5. Information des salariés
 
