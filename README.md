@@ -1,24 +1,61 @@
-# OriginSkill, compétences métier françaises pour assistants IA
+[![OriginSkill. Reprenez le contrôle de votre entreprise.](images/banniere.jpg)](https://originskill.ai/?ref=github&utm_source=github&utm_medium=depot-public)
 
-> **Vous demandez** « Mon devis de dépannage est-il complet ? »  
-> **Avec la [compétence sur les devis](https://originskill.ai/skills/devis-conforme-fr?ref=github&utm_source=github&utm_medium=depot-public)**, votre assistant relève les mentions à vérifier sur ce devis de dépannage, dont le détail des travaux, le taux horaire, les frais de déplacement et la durée de validité.  
-> Puis, si vous ne l’avez pas dit, il vous demande « Le devis est pour un particulier ou pour un professionnel ? »
+# 114 compétences gratuites pour gérer votre entreprise avec votre IA
 
-OriginSkill rassemble 114 compétences pour les dirigeants de petites entreprises et les indépendants en France, sur des sujets comme la TVA, la paie, la facturation et les appels d’offres.
+**Gérez vos obligations, comprenez tout, avancez vite. Avec l’IA que vous avez déjà.**
 
-## Installer une compétence
+OriginSkill apprend à votre assistant les métiers d’une entreprise française : TVA, paie, embauche, factures, impayés, prix, clients, appels d’offres. Chaque compétence est un texte ouvert.
 
-Choisissez une compétence dans le [catalogue](https://originskill.ai/skills?ref=github&utm_source=github&utm_medium=depot-public) et téléchargez son fichier ZIP depuis sa page.
+**[Choisir une compétence](https://originskill.ai/skills?ref=github&utm_source=github&utm_medium=depot-public)** · [Installer](#installer-en-une-étape) · [Compte gratuit](https://originskill.ai/creer-compte?ref=github&utm_source=github&utm_medium=depot-public) · [Nos tests](#testé-à-laveugle-défaites-comprises)
 
-- **claude.ai et l’appli Claude** · Ouvrez Paramètres, puis Capacités, et ajoutez le fichier zip tel quel dans la partie Compétences.
+## Un exemple
+
+> **Vous demandez**<br>« Une entreprise me doit 3 200 € TTC depuis le 28 octobre. Mes conditions prévoient 12 % de pénalités par an. Combien puis-je réclamer aujourd’hui, le 18 novembre ? »
+>
+> **Votre IA répond**<br>« Vous pouvez réclamer **3 262,09 €** : 3 200 € de facture, 22,09 € de pénalités pour 21 jours de retard et 40 € d’indemnité forfaitaire. » Elle donne ensuite l’ordre des démarches, du premier rappel à la procédure.
+
+<sub>Résumé d’une réponse obtenue lors de notre test du 18/11/2026, avec la compétence [Me faire payer une facture en retard](https://originskill.ai/skills/relances-impayes-fr?ref=github&utm_source=github&utm_medium=depot-public). Entreprise fictive.</sub>
+
+## Installer en une étape
+
+**Sans terminal.** Choisissez une compétence dans le [catalogue](https://originskill.ai/skills?ref=github&utm_source=github&utm_medium=depot-public), téléchargez son fichier ZIP depuis sa page et donnez-le à votre assistant.
+
+- **claude.ai et l’appli Claude** · Dans le menu de gauche, ouvrez Plugins, cliquez sur « Ajouter », puis sur « Télécharger un plugin », et choisissez le fichier zip tel quel. Si votre menu affiche Personnaliser à la place : ouvrez Compétences, cliquez sur « + », puis « Créer une compétence » et « Télécharger une compétence ». L’exécution de code doit être activée dans Paramètres, puis Capacités.
 - **ChatGPT** · Ouvrez le zip et ajoutez le fichier `SKILL.md` aux fichiers d’un projet, ou collez son texte dans la conversation. Pour inclure les annexes, ajoutez aussi les fichiers du dossier `references` si le dossier est présent.
 - **Claude Code, Codex, Cursor** · Sur la page de la compétence, ouvrez « Sans compte : où mettre le fichier ? ». Copiez cette instruction et collez-la à votre assistant.
 
-Si vous utilisez le terminal (la fenêtre où l’on tape des commandes), vous pouvez aussi utiliser cette commande.
+**Dans un terminal** (la fenêtre où l’on tape des commandes), pour Claude Code, Codex, Cursor et d’autres :
 
 ```sh
 npx skills add originlabs-app/origin-skill-install
 ```
+
+Pour une seule compétence, ajoutez son nom, par exemple `--skill relances-impayes-fr`.
+
+## Par où commencer
+
+| Je veux | J’obtiens | Le texte |
+|---|---|---|
+| [Me faire payer une facture en retard](https://originskill.ai/skills/relances-impayes-fr?ref=github&utm_source=github&utm_medium=depot-public) | Ce que le client doit, pénalités comprises. | [lire](skills/relances-impayes-fr/SKILL.md) |
+| [Construire ma liste de prospects](https://originskill.ai/skills/liste-de-prospects-fr?ref=github&utm_source=github&utm_medium=depot-public) | Les entreprises à viser, tirées des registres. | [lire](skills/liste-de-prospects-fr/SKILL.md) |
+| [Savoir combien me verser](https://originskill.ai/skills/remuneration-dirigeant-fr?ref=github&utm_source=github&utm_medium=depot-public) | Salaire ou dividendes : ce qu’il vous reste. | [lire](skills/remuneration-dirigeant-fr/SKILL.md) |
+| [Embaucher mon premier salarié](https://originskill.ai/skills/premiere-embauche-fr?ref=github&utm_source=github&utm_medium=depot-public) | Chaque démarche, avec sa date. | [lire](skills/premiere-embauche-fr/SKILL.md) |
+| [Fixer un prix qui laisse une marge](https://originskill.ai/skills/prix-et-marge?ref=github&utm_source=github&utm_medium=depot-public) | Prix, marge et remise maximale, calculés. | [lire](skills/prix-et-marge/SKILL.md) |
+| [Payer le juste impôt sur les sociétés](https://originskill.ai/skills/is-acomptes-solde-fr?ref=github&utm_source=github&utm_medium=depot-public) | Acomptes, solde et déficits : montants et dates. | [lire](skills/is-acomptes-solde-fr/SKILL.md) |
+
+[Voir les 114 compétences, par besoin](#les-114-compétences-par-besoin)
+
+## Gratuit, et plus si vous voulez
+
+Les ventes sont ouvertes depuis le 25 décembre 2026.
+
+- **Ici, gratuit et sans compte.** Toutes les compétences sont lisibles et téléchargeables.
+- **Découverte, gratuit et sans carte.** 50 appels gratuits par mois pour les outils de calcul et les données officielles en accès libre.
+- **Pro, 1 € TTC le premier mois** pour un abonnement pris jusqu’au 15 janvier 2027 inclus, puis 60 € TTC par mois, sans engagement. 3 000 appels inclus par mois, et les données officielles dont OriginSkill paie l’accès, selon leur disponibilité.
+
+Un appel est une demande envoyée par votre assistant au service OriginSkill, par exemple pour faire un calcul. L’abonnement Pro est prélevé chaque mois jusqu’à sa résiliation. [Voir les offres](https://originskill.ai/tarif?ref=github&utm_source=github&utm_medium=depot-public).
+
+La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif?ref=github&utm_source=github&utm_medium=depot-public).
 
 ## Brancher le service OriginSkill
 
@@ -26,6 +63,9 @@ Un connecteur relie votre assistant au service OriginSkill, qui effectue les cal
 
 Consultez le [guide d’installation](https://originskill.ai/installer?ref=github&utm_source=github&utm_medium=depot-public) pour les étapes et l’offre requise, quand elle est connue.
 Il faut un compte OriginSkill gratuit.
+
+<details>
+<summary>Votre assistant, pas à pas</summary>
 
 | Votre assistant | Ce que vous faites | État |
 |---|---|---|
@@ -39,35 +79,22 @@ Il faut un compte OriginSkill gratuit.
 
 **Pas encore possible** · Gemini, Microsoft Copilot, Kimi (kimi.com), DeepSeek, Qwen.
 
-## Gratuit ici et inclus dans l’abonnement
+</details>
 
-Un appel est une demande envoyée par votre assistant au service OriginSkill, par exemple pour faire un calcul.
+## Testé à l’aveugle, défaites comprises
 
-| Gratuit ici | Inclus dans l’abonnement Pro |
-|---|---|
-| Toutes les compétences sont lisibles et téléchargeables. | 60 € TTC par mois, 3 000 appels inclus, et les données officielles dont OriginSkill paie l’accès, selon leur disponibilité. |
+- **La même IA passe de 6,4 à 7,7 sur 10 avec nos compétences gratuites.** Test du 19/11/2026 sur 174 questions neuves de droit, de fiscalité et de social : réponse nettement meilleure 77 fois, proche 91 fois, nettement moins bonne 6 fois. Claude a répondu, avec internet dans les deux cas, en un seul passage ; une autre IA a noté sans savoir qui répondait. Réserve : 22 corrigés sur 36 relus étaient à reprendre ; notées de nouveau avec des corrigés vérifiés, ces questions gardent un écart de +1,3 point.
+- **Deux tests plus récents donnent un écart plus petit.** Début décembre, sur 156 autres questions chacun : de 7,5 à 8,1, puis de 7,4 à 8,2.
+- **Nous n’avons pas démontré que nous faisons mieux que [Paperasse](https://github.com/romainsimon/paperasse)** (compétences libres de Romain Simon, licence MIT). Le 03/10/2026, sur 20 questions écrites par nous et notées sur 10 : 7,4 pour Paperasse, 7,3 pour nos compétences gratuites, 7,1 pour notre service, 7,8 pour l’assistant seul. Après correction de nos compétences et nouvelle notation : 7,0 pour Paperasse, 7,1 pour nos compétences gratuites, 7,2 pour notre service, 7,3 pour l’assistant seul. Les écarts avec Paperasse restent dans la marge d’incertitude ; question par question, nos compétences gratuites perdent nettement 7 fois et gagnent nettement 4 fois. Sur 3 questions encore perdues puis rejouées, notre service perd les 3 comparaisons.
 
-Avec un compte gratuit Découverte, vous avez 50 appels gratuits par mois pour les outils de calcul et les données officielles en accès libre.
-
-Les ventes doivent ouvrir le 25 décembre 2026. [Voir les offres](https://originskill.ai/tarif?ref=github&utm_source=github&utm_medium=depot-public).
-
-La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif?ref=github&utm_source=github&utm_medium=depot-public).
-
-[Le détail de nos essais](https://originskill.ai/bancs/detail?ref=github&utm_source=github&utm_medium=depot-public) publie les résultats et leurs limites, défaites comprises.
-
-- **Premier passage, 03/10/2026.** Face à [Paperasse](https://github.com/romainsimon/paperasse) (compétences libres de Romain Simon, licence MIT), sur 20 questions écrites par nous et notées sur 10, les moyennes sont de 7,3 pour nos compétences gratuites, 7,1 pour le service, 7,4 pour Paperasse et 7,8 pour l’assistant seul.
-- **Après correction.** Nous avons rejoué 20 questions avec le service et 3 avec les compétences gratuites. Les réponses de Paperasse et de l’assistant seul ont été reprises. La nouvelle notation donne 7,1 aux compétences gratuites, 7,2 au service, 7,0 à Paperasse et 7,3 à l’assistant seul. Les écarts de moyenne avec Paperasse restent dans la marge d’incertitude. Question par question, nos compétences gratuites perdent nettement 7 fois et gagnent nettement 4 fois.
-- **Dernier essai.** Sur 3 questions d’assemblée et de dépôt des comptes encore perdues, le service a été rejoué sur toutes et les compétences gratuites sur 2. Avec les réponses de Paperasse reprises, les notes sont de 8,2 pour Paperasse, 7,0 pour nos compétences gratuites et 5,5 pour le service, qui perd les 3 comparaisons.
-
-Nous n’avons pas démontré que nous faisons mieux que Paperasse.
-
-Les règles datées s’étendent du 26/06/2026 au 23/12/2026.
+[Le détail de nos essais](https://originskill.ai/bancs/detail?ref=github&utm_source=github&utm_medium=depot-public) publie les questions, les résultats et leurs limites.
 
 ## Les 114 compétences, par besoin
 
-Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [Trouver plus de clients](#trouver-plus-de-clients-13) (13) · [Soigner mon image de marque](#soigner-mon-image-de-marque-4) (4) · [Faire un marketing qui rapporte](#faire-un-marketing-qui-rapporte-9) (9) · [Vendre plus et mieux](#vendre-plus-et-mieux-17) (17) · [Gérer mes RH](#gérer-mes-rh-23) (23) · [Tenir ma comptabilité](#tenir-ma-comptabilité-12) (12) · [Maîtriser ma fiscalité](#maîtriser-ma-fiscalité-11) (11) · [Faire en interne](#faire-en-interne-15) (15)
+Les règles datées s’étendent du 26/06/2026 au 23/12/2026. Ouvrez un besoin pour voir ses compétences.
 
-### Dépenser moins et mieux (10)
+<details>
+<summary><b>Dépenser moins et mieux</b> (10)</summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -82,7 +109,10 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Savoir ce que chaque produit me rapporte | [`marge-par-produit-fr`](skills/marge-par-produit-fr/SKILL.md) | [voir](https://originskill.ai/skills/marge-par-produit-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Acheter ou louer un équipement | [`acheter-ou-louer-fr`](skills/acheter-ou-louer-fr/SKILL.md) | [voir](https://originskill.ai/skills/acheter-ou-louer-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Trouver plus de clients (13)
+</details>
+
+<details>
+<summary><b>Trouver plus de clients</b> (13)</summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -100,7 +130,10 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Estimer la taille de mon marché | [`taille-de-marche`](skills/taille-de-marche/SKILL.md) | [voir](https://originskill.ai/skills/taille-de-marche?ref=github&utm_source=github&utm_medium=depot-public) |
 | Lancer une offre en 90 jours | [`lancement-90-jours`](skills/lancement-90-jours/SKILL.md) | [voir](https://originskill.ai/skills/lancement-90-jours?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Soigner mon image de marque (4)
+</details>
+
+<details>
+<summary><b>Soigner mon image de marque</b> (4)</summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -109,7 +142,10 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Positionner ma marque | [`plateforme-de-marque`](skills/plateforme-de-marque/SKILL.md) | [voir](https://originskill.ai/skills/plateforme-de-marque?ref=github&utm_source=github&utm_medium=depot-public) |
 | Protéger mon nom et mon logo | [`depot-marque-fr`](skills/depot-marque-fr/SKILL.md) | [voir](https://originskill.ai/skills/depot-marque-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Faire un marketing qui rapporte (9)
+</details>
+
+<details>
+<summary><b>Faire un marketing qui rapporte</b> (9)</summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -123,7 +159,10 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Trouver une idée de campagne | [`idees-creatives-campagne-fr`](skills/idees-creatives-campagne-fr/SKILL.md) | [voir](https://originskill.ai/skills/idees-creatives-campagne-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Être trouvé sur Google | [`seo-contenu`](skills/seo-contenu/SKILL.md) | [voir](https://originskill.ai/skills/seo-contenu?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Vendre plus et mieux (17)
+</details>
+
+<details>
+<summary><b>Vendre plus et mieux</b> (17)</summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -145,7 +184,10 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Prévoir mes ventes des prochains mois | [`previsions-ventes-pipeline`](skills/previsions-ventes-pipeline/SKILL.md) | [voir](https://originskill.ai/skills/previsions-ventes-pipeline?ref=github&utm_source=github&utm_medium=depot-public) |
 | Fixer le prix d’un abonnement | [`prix-abonnement`](skills/prix-abonnement/SKILL.md) | [voir](https://originskill.ai/skills/prix-abonnement?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Gérer mes RH (23)
+</details>
+
+<details>
+<summary><b>Gérer mes RH</b> (23)</summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -173,7 +215,10 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Savoir si j’aurai droit au chômage | [`chomage-dirigeant-fr`](skills/chomage-dirigeant-fr/SKILL.md) | [voir](https://originskill.ai/skills/chomage-dirigeant-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Protéger ma santé et mon patrimoine | [`prevoyance-patrimoine-dirigeant-fr`](skills/prevoyance-patrimoine-dirigeant-fr/SKILL.md) | [voir](https://originskill.ai/skills/prevoyance-patrimoine-dirigeant-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Tenir ma comptabilité (12)
+</details>
+
+<details>
+<summary><b>Tenir ma comptabilité</b> (12)</summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -190,7 +235,10 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Bâtir un prévisionnel qui tient | [`business-plan-previsionnel`](skills/business-plan-previsionnel/SKILL.md) | [voir](https://originskill.ai/skills/business-plan-previsionnel?ref=github&utm_source=github&utm_medium=depot-public) |
 | Suivre mon activité chaque mois | [`tableau-de-bord-mensuel`](skills/tableau-de-bord-mensuel/SKILL.md) | [voir](https://originskill.ai/skills/tableau-de-bord-mensuel?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Maîtriser ma fiscalité (11)
+</details>
+
+<details>
+<summary><b>Maîtriser ma fiscalité</b> (11)</summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -206,7 +254,10 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Savoir si j’ai droit au crédit d’impôt recherche ou innovation | [`cir-cii-jei-fr`](skills/cir-cii-jei-fr/SKILL.md) | [voir](https://originskill.ai/skills/cir-cii-jei-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 | Vendre ou transmettre mon entreprise | [`vendre-transmettre-entreprise-fr`](skills/vendre-transmettre-entreprise-fr/SKILL.md) | [voir](https://originskill.ai/skills/vendre-transmettre-entreprise-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
-### Faire en interne (15)
+</details>
+
+<details>
+<summary><b>Faire en interne</b> (15)</summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -226,6 +277,8 @@ Les besoins : [Dépenser moins et mieux](#dépenser-moins-et-mieux-10) (10) · [
 | Tenir délais et budget d’un projet | [`piloter-projet-delais-budget`](skills/piloter-projet-delais-budget/SKILL.md) | [voir](https://originskill.ai/skills/piloter-projet-delais-budget?ref=github&utm_source=github&utm_medium=depot-public) |
 | Agir quand mon entreprise est en difficulté | [`difficultes-entreprise-fr`](skills/difficultes-entreprise-fr/SKILL.md) | [voir](https://originskill.ai/skills/difficultes-entreprise-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
+</details>
+
 ## Limites
 
 Une compétence est une aide pour préparer une décision. OriginSkill ne fournit ni consultation juridique, ni expertise comptable, ni conseil fiscal personnalisé et ne se substitue à aucun professionnel habilité. Les règles changent : lisez les dates lorsqu’elles figurent en tête de la compétence et vérifiez la source avant d’agir.
@@ -240,7 +293,7 @@ La licence [CC BY 4.0](LICENSE) couvre les compétences des dossiers `skills` et
 
 Citez [OriginSkill](https://originskill.ai), indiquez la [licence CC BY 4.0](LICENSE) et vos modifications, et ne laissez pas croire qu’OriginSkill soutient votre usage. Conservez les mentions et liens fournis comme le prévoit la licence. Ces phrases résument la licence. En cas de différence, son texte l’emporte. Ces contenus sont fournis sans garantie dans les termes de la licence.
 
-La licence ne couvre pas les outils de calcul, les logiciels, le connecteur, les données fournies par le service, les textes et citations de tiers (voir les [crédits](CREDITS.md)) et la marque OriginSkill.
+La licence ne couvre pas les outils de calcul, les logiciels, le connecteur, les données fournies par le service, les textes et citations de tiers (voir les [crédits](CREDITS.md)), les images et la marque OriginSkill.
 
 Le dossier `plugin` contient le connecteur propriétaire. Il ne peut être ni copié ni modifié sans accord. Il s’installe seulement pour relier un client autorisé au service.
 
