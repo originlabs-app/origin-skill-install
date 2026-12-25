@@ -1,6 +1,6 @@
 [![OriginSkill. Reprenez le contrôle de votre entreprise.](images/banniere.jpg)](https://originskill.ai/?ref=github&utm_source=github&utm_medium=depot-public)
 
-# 114 skills Claude gratuits, en français, pour gérer votre entreprise
+# OriginSkill : 114 skills gratuits pour Claude et les autres IA
 
 **Gérez vos obligations, comprenez tout, avancez vite. Avec l’IA que vous avez déjà.**
 
@@ -27,7 +27,7 @@ OriginSkill apprend à votre IA les métiers d’une entreprise française : com
 **Dans un terminal** (la fenêtre où l’on tape des commandes), pour Claude Code, Codex, Cursor et d’autres :
 
 ```sh
-npx skills add originlabs-app/skills-entreprise-france
+npx skills add originlabs-app/originskill
 ```
 
 Pour une seule compétence, ajoutez son nom, par exemple `--skill relances-impayes-fr`.
@@ -339,7 +339,7 @@ Non. Ils préparent une décision, un calcul ou un document. Lisez les limites c
 
 ## In English
 
-**114 free Claude skills for running a business in France.** They are written in French and cover French rules: VAT, payroll, labour law, e-invoicing, corporate tax, company law, public tenders, pricing and sales. Each skill is an open `SKILL.md` file under CC BY 4.0, for Claude, Claude Code, Codex and Cursor. Install them with `npx skills add originlabs-app/skills-entreprise-france`.
+**114 free Claude skills for running a business in France.** They are written in French and cover French rules: VAT, payroll, labour law, e-invoicing, corporate tax, company law, public tenders, pricing and sales. Each skill is an open `SKILL.md` file under CC BY 4.0, for Claude, Claude Code, Codex and Cursor. Install them with `npx skills add originlabs-app/originskill`.
 
 ## Limites
 
@@ -349,7 +349,7 @@ Claude est un produit d’Anthropic ; ChatGPT et Codex sont des produits d’Ope
 
 ## Signaler une erreur
 
-Une règle fausse ou dépassée ? [Ouvrez un signalement](https://github.com/originlabs-app/skills-entreprise-france/issues/new) avec la compétence, la phrase et la source officielle. Ne mettez aucune donnée personnelle ni donnée de votre entreprise. Contact : support@originlabs.app.
+Une règle fausse ou dépassée ? [Ouvrez un signalement](https://github.com/originlabs-app/originskill/issues/new) avec la compétence, la phrase et la source officielle. Ne mettez aucune donnée personnelle ni donnée de votre entreprise. Contact : support@originlabs.app.
 
 ## Licence et sources
 
