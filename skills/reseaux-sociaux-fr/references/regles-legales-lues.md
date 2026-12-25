@@ -1,6 +1,6 @@
 # Droit relevé sur Légifrance
 
-Chaque texte a été lu en entier par l'interface officielle de Légifrance (API PISTE), dans sa version consolidée à la date indiquée pour chaque texte. Information non opposable : seul le Journal officiel signé fait foi. La fiche n'interprète pas ces textes au-delà de ce qu'ils disent.
+Chaque texte a été lu en entier par l'interface officielle de Légifrance, dans sa version consolidée à la date indiquée pour chaque texte. Information non opposable : seul le Journal officiel signé fait foi. La fiche n'interprète pas ces textes au-delà de ce qu'ils disent.
 
 | Sujet | Texte | Version lue | Ce qu'il dit, en nos mots |
 | --- | --- | --- | --- |

@@ -13,4 +13,4 @@ Une question n'est posée que si la réponse change le résultat, jamais en têt
 | Date de signature du bail | « Le bail a-t-il été signé ou renouvelé avant ou après le 28 mai 2026 ? » | Plafond du dépôt de garantie, absence d'intérêts, clause tunnel |
 | Inventaire des charges | « Le bail contient-il un inventaire des charges et la taxe foncière y figure-t-elle ? » | Sans inventaire ou sans la taxe : rien à payer ; avec : montant à la charge du locataire |
 | Cession du fonds ou du droit au bail seul | « Vendez-vous le fonds de commerce entier ou seulement le droit au bail ? » | Opposition du bailleur impossible avec le fonds ; avec le droit au bail seul, accord du bailleur et préemption possibles |
-| Date de l'acte reçu | « À quelle date avez-vous reçu le congé ou la demande, par quel moyen ? » | Les délais de réponse (3 mois, 2 ans) partent de cette date |
+| Date de l'acte reçu | « À quelle date avez-vous reçu le congé ou la demande, par quel moyen ? » | Le délai de réponse de 3 mois à une demande de renouvellement part de cette date ; les 2 ans pour contester un congé partent de la date pour laquelle il est donné (L145-9) |

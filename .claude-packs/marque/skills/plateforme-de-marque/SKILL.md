@@ -4,7 +4,106 @@ description: "Positionner sa marque. Méthode professionnelle, avec ses pièges 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Agenda plein : le gain doit venir de la marge par client, donc du prix, car des demandes en plus ne rapportent rien.
+- Place libre dans l'agenda : le gain vient de demandes en plus.
+- Budget de refonte : au plus la marge qu'elle peut rapporter, pas un pourcentage du chiffre d'affaires.
+- Site où les clients découvrent l'entreprise : le gain se compte en demandes.
+- Site consulté après le bouche à oreille : le gain se compte en taux de conclusion, pas en visites.
+- Logo que des clients récents reconnaissent sans le nom : on le garde et on soigne l'exécution.
+- Logo non reconnu sans le nom : le changer coûte peu en reconnaissance, la rentabilité décide.
+- Nom sans problème constaté (confusion, prononciation, mauvais sens) : on le garde.
+- Nom qui pose un problème constaté : la perte de notoriété se chiffre avant tout changement.
+- Clients à exclure : si leur marge des douze derniers mois dépasse le gain visé, les garder ou y renoncer peu à peu.
+- Clients qui comparent des devis : c'est la différence prouvée qui compte.
+- Achat rapide et habituel : être reconnu et facile à retrouver compte davantage.
+- Clients qui achètent tous pour la même raison : une seule promesse.
+- Deux raisons d'achat selon le type de client : une promesse et une page pour chacun.
+- Message qui attire des prospects mal ciblés : ciblage ou clarté à corriger.
+
+## Ce qui vient de changer
+- Site commandé en France par un dirigeant de cinq salariés au plus, hors de son activité principale et hors établissement : 14 jours pour se rétracter.
+- Délai de rétractation : il part de la signature, pas de la livraison (Cass. 1re civ., 28 mai 2026, n° 25-14.507).
+- Agence qui n'a pas informé de ce droit : le délai est prolongé de douze mois.
+- Information reçue pendant ces douze mois : le droit s'éteint 14 jours après sa réception.
+- Promesse « 50 % remboursé » ou « crédit d'impôt de 50 % » en France : exacte seulement pour des services à la personne.
+- Entreprise qui promet ces 50 % : déclaration obligatoire, même avec dispense d'exclusivité.
+- Même entreprise : uniquement des services à la personne, sauf dispense d'exclusivité.
+- Dispense d'exclusivité depuis le 1er janvier 2025 : micro-entrepreneurs (micro-BIC ou micro-BNC) et entreprises de moins de 11 salariés exerçant ces services à titre principal.
+- Condition de la dispense : autres activités à 30 % au plus du chiffre d'affaires total de l'année civile précédente.
+- Autres conditions de la dispense : demande sur NOVA, même si déjà déclarée ; comptabilité séparée des services à la personne ; chiffres d'affaires et effectif renseignés dans le tableau annuel et les états trimestriels.
+- Avant d'imprimer les 50 % : calculer la part des autres activités sur les factures de l'année précédente.
+- Jardinier qui promet 50 % : seul compte l'entretien courant des jardins et potagers de particuliers, taille des haies comprise.
+- Plafond au jardin : 5 000 € de dépenses par an et par foyer fiscal.
+- Conception ou réalisation de parc paysager, terrassement, élagage, vente de plantes ou de matériels : la promesse des 50 % est fausse.
+- « Écologique », « vert », « respectueux de l'environnement » : allégation déloyale sans excellente performance environnementale reconnue et pertinente pour cette allégation (directive (UE) 2024/825).
+- Performance reconnue : Écolabel européen, label écologique de type I officiellement reconnu ou meilleures performances prévues par le droit de l'Union.
+- Don ou engagement : ce n'est pas une performance reconnue.
+- Impact « neutre », « réduit » ou « positif » fondé sur des plantations ou des crédits carbone : toujours déloyal (même directive).
+- Ces règles européennes : prévues à partir du 27 septembre 2026, mais loi française de transposition pas définitivement adoptée au 27 octobre 2026.
+- Étiquettes et emballages faits pour durer : à concevoir dès maintenant selon ces règles.
+- Publicité pour un produit « neutre en carbone » en France : déjà interdite sans informations aisément disponibles au public (art. L. 229-68 du code de l'environnement).
+
+## Les pièges
+- Devis de refonte : s'y ajoutent les heures internes, l'hébergement et la maintenance sur toute la vie du site.
+- Nouvelle enseigne en France : autorisation de la mairie obligatoire si la commune a un règlement local de publicité ou en secteur protégé.
+- Enseigne posée sans cette autorisation : 7 500 € d'amende, 37 500 € pour une société.
+- Enseigne à commander : appeler la mairie avant, elle a deux mois à partir du dossier complet.
+- Enseigne changée : des clients de passage peuvent ne plus reconnaître le commerce, et être perdus.
+- Petite hausse à prouver : à 1 200 visites par mois, distinguer 1,5 % de 1,575 % de demandes prendrait près de 59 ans.
+- Dirigeant lassé de son logo : il faut une meilleure création autour du même repère, pas un autre logo (Romaniuk).
+- Petite entreprise qui veut viser large : Ritson conseille de commencer par un segment.
+- Test à 50 envois par version : seul un très grand écart, comme 20 réponses contre 2, permet de continuer.
+- Même test, 12 réponses contre 6 : il faut un second tour.
+- Test arrêté dès qu'une version devance : les faux succès se multiplient.
+- Zéro réponse sur 50 : le vrai taux peut encore atteindre environ 6 %.
+- Taux global en baisse après refonte : pas forcément un échec, la part du mobile a pu grossir.
+- Vente en ligne qui stagne : le frein est parfois le délai ou le coût de livraison, pas l'identité.
+
+## Ce qu'on oublie de lui dire
+- Refonte à 6 000 € de devis (cas fictif) : coût total de 8 760 € sur 24 mois.
+- Même cas : 365 € de marge à gagner par mois.
+- Même cas, 1 400 € de marge par client et 30 % de conclusion : il faut 0,87 demande de plus par mois.
+- Même cas, agenda plein : il faut 68 € de marge en plus par client.
+- Client qui revient : c'est la marge de tous ses achats sur la période qui compte.
+- Refonte complète envisagée : retoucher le texte et les pages clés coûte moins cher, l'écart doit se justifier.
+- Adresses de pages qui changent : exiger au devis une redirection permanente de chaque ancienne page vers la nouvelle, pas vers l'accueil.
+- Redirections : à garder au moins un an.
+- Migration du site : les visites venues des moteurs peuvent baisser un temps, risque à chiffrer.
+- Refonte sans mesure d'audience installée avant : aucune comparaison avant/après possible.
+- Devanture dont l'aspect extérieur change, en France : déclaration préalable en mairie, un mois d'instruction.
+- Même devanture en secteur protégé : deux mois en général.
+- Devanture et enseigne changées : la déclaration s'ajoute à l'autorisation d'enseigne, si celle-ci est requise.
+- Porte ou fenêtre du commerce créée ou modifiée : autorisation de travaux en plus, 4 mois d'instruction.
+- Devanture en copropriété : accord de l'assemblée générale en plus.
+- Promesse solide : un résultat constatable, un délai ou une condition, une preuve déjà détenue.
+- Peu de trafic : une relance écrite à d'anciens prospects teste une promesse, mais ne révèle que de grands écarts.
+- Demandes qui varient déjà plus que la hausse nécessaire : le gain sera invisible, même s'il existe.
+- Commerce, salon ou restaurant : passages en plus par jour = marge à gagner par mois / (ticket moyen hors taxes x taux de marge) / jours d'ouverture du mois.
+- Société changeant de nom commercial ou d'enseigne : déclarer au guichet unique sous un mois, statuts inchangés sauf clause contraire.
+
+---
+
+## La méthode complète
 
 # Positionner sa marque
 
@@ -20,20 +119,20 @@ Quand **ne pas** l'utiliser :
 - L'offre elle-même est floue (que vend-on, à qui, face à quoi) : fiche « Clarifier mon offre » (`clarifier-mon-offre`). Cette fiche-ci prend l'offre comme donnée et traite la marque : ce que le client retient, la promesse, ce qu'on montre.
 - Le prix, la marge : fiche « Fixer le bon prix et connaître ma marge » (`prix-et-marge`).
 - Quels comptes prospecter en premier : fiche « Savoir quels prospects contacter en premier » (`prospects-prioritaires`).
-- Dépôt de la marque, disponibilité d'un nom, droits sur un logo créé par un graphiste, litige : hors périmètre, aucun conseil ici. En France : fiche « Protéger mon nom et mon logo par une marque » (`depot-marque-fr`) ; ailleurs, un conseil en propriété industrielle du pays. Ne pas en dire plus.
-- Concevoir le logo, rédiger le site ou un slogan prêt à publier : hors périmètre. On donne le cahier des charges et le test, pas la création.
+- Dépôt de la marque, disponibilité d'un nom, droits sur un logo créé par un graphiste, litige : hors périmètre, aucun conseil ici. En France : fiche « Protéger mon nom et mon logo par une marque » (`depot-marque-fr`) ; ailleurs, un conseil en propriété industrielle du pays.
+- Concevoir le logo, rédiger le site ou un slogan prêt à publier : hors périmètre. Cette fiche apporte le cahier des charges et le test, pas la création.
 
 ## Règles de réponse (chacune corrige un défaut observé de l'assistant seul)
 
-1. **Rien n'est tranché avant le fait décisif.** « Faut-il refaire le logo ? », « 8 000 € pour un site, c'est bien ? » : ni le titre ni la première phrase ne contiennent un oui ou un non. Ouvrir par ce que la réponse dépend de (en une phrase), donner la décision cas par cas avec les chiffres, et finir par la question. Le fait décisif de chaque situation est dans le tableau « Le fait qui change la décision » plus bas.
+1. **Rien n'est tranché avant le fait décisif.** « Faut-il refaire le logo ? », « 8 000 € pour un site, c'est bien ? » : le fait décisif de chaque situation est dans le tableau « Le fait qui change la décision » plus bas.
 2. **Aucun chiffre venu de nulle part.** Interdit : « une marque devrait coûter x % du chiffre d'affaires », « un bon taux de conversion de site est de y % », « une refonte rapporte en moyenne z % ». Aucun repère de blog ou de cabinet sans son échantillon, son pays, son secteur et sa date, et même alors il ne sert pas de seuil. À la place : la formule et la donnée que le dirigeant sort de ses propres chiffres.
 3. **Aucun seuil inventé.** Tout seuil (« vaut le coup au-delà de... », « arrêter sous... ») est dérivé en une ligne des chiffres du dirigeant : coût total, marge par client, clients en plus nécessaires. Sinon il est supprimé. Les seuils d'un test viennent du point mort de la refonte, pas d'un pourcentage rond.
-4. **Le calcul est complet ou n'est pas rendu.** Une refonte coûte le devis, le temps du dirigeant, les coûts récurrents ajoutés, et un risque de transition (baisse temporaire de visites ou de demandes) ; le gain se compte en marge, pas en chiffre d'affaires, hors taxes si le dirigeant récupère la TVA. Ordre complet dans « Ce qu'une refonte doit rapporter ».
-5. **Petit échantillon : l'incertitude d'abord.** Toute conclusion tirée de quelques dizaines de réponses, devis ou ventes porte son intervalle (formule de Wilson, table plus bas). Zéro succès sur n ne veut pas dire zéro : la borne haute à 95 % est d'environ 3 sur n. On ne tranche jamais entre deux messages sur une différence que l'intervalle ne sépare pas.
+4. **Un calcul de refonte juste compte tous les coûts.** Une refonte coûte le devis, le temps du dirigeant, les coûts récurrents ajoutés, et un risque de transition (baisse temporaire de visites ou de demandes) ; le gain se compte en marge, pas en chiffre d'affaires, hors taxes si le dirigeant récupère la TVA. Ordre complet dans « Ce qu'une refonte doit rapporter ».
+5. **Petit échantillon : l'incertitude compte.** Toute conclusion tirée de quelques dizaines de réponses, devis ou ventes porte son intervalle (formule de Wilson, table plus bas). Zéro succès sur n ne veut pas dire zéro : la borne haute à 95 % est d'environ 3 sur n. On ne tranche jamais entre deux messages sur une différence que l'intervalle ne sépare pas.
 6. **Jamais une moyenne seule.** Séparer au moins par origine du client (nouveau ou ancien), par appareil, par canal, par type de client. Une moyenne qui monte peut cacher un segment qui s'effondre. Exemple chiffré plus bas.
 7. **Un geste, pas un avis.** « Les clients aiment ce slogan » n'est pas une preuve ; un paiement, une réservation, une réponse à une proposition précise, un rendez-vous pris l'est. Un avis recueilli sert à trouver des mots, jamais à décider.
-8. **Réalité du passé avant la méthode.** Avant toute hypothèse : combien de demandes, de devis, de ventes par mois depuis un an, par canal ? Quelle capacité pour en traiter plus ? Si le dirigeant ne peut pas servir plus de clients, des demandes en plus ne rapportent rien : le dire en premier, et chercher le gain dans la marge par client (prix, clients plus rentables), calcul à l'étape 6 plus bas. Interdit d'ouvrir par un chiffre flatteur présenté comme « attendu ».
-9. **Chercher en ligne seulement ce qui se vérifie** : voir « Quoi chercher en ligne » (trois faits au plus).
+8. **Réalité du passé avant la méthode.** Avant toute hypothèse : combien de demandes, de devis, de ventes par mois depuis un an, par canal ? Quelle capacité pour en traiter plus ? Si le dirigeant ne peut pas servir plus de clients, des demandes en plus ne rapportent rien : le gain se cherche dans la marge par client (prix, clients plus rentables), calcul à l'étape 6 plus bas. Un chiffre flatteur présenté comme « attendu » ne remplace pas ce passé.
+9. **En ligne, on ne cherche que ce qui se vérifie** : voir « Quoi chercher en ligne ».
 
 ## Connaissances du métier
 
@@ -73,6 +172,16 @@ Les mots des clients servent de matière première au message, tels quels. Les c
 | Changer de nom ? | Le nom pose-t-il un problème constaté (confusion, mauvaise prononciation, mauvais sens dans le pays visé) ? Combien de clients le connaissent déjà ? | Sans problème constaté, ne pas le changer ; avec un problème, chiffrer d'abord la perte de notoriété. La disponibilité juridique du nouveau nom est hors de cette fiche (voir « Quand ne pas l'utiliser ») |
 | « Mon message ne passe pas » | Qui ne comprend pas : les prospects (demandes mal ciblées) ou les clients (retours négatifs) ? Depuis quand, après quel changement ? | Mauvais ciblage et message flou n'ont pas la même cure |
 | Quel budget ? | Marge par client, capacité, demandes actuelles (tableau plus haut) | Le budget maximal est ce que la refonte peut rapporter, voir calcul |
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- En France, un professionnel qui emploie cinq salariés au plus et signe hors établissement un contrat de création de site qui n'entre pas dans le champ de son activité principale a 14 jours pour se rétracter (art. L. 221-3 et L. 221-18 du code de la consommation, conditions appréciées au cas par cas par le juge) ; ce texte ne vise que les contrats conclus hors établissement : un contrat signé dans les locaux de l'agence en est exclu, sauf s'il est signé immédiatement après une sollicitation personnelle et individuelle dans un autre lieu (art. L. 221-1). Pour un site personnalisé, qui est une prestation de services et non une vente, le délai court dès la conclusion du contrat et non à la livraison ([Cass. 1re civ., 28 mai 2026, n° 25-14.507](https://www.justiweb.fr/decisions/6a17df78cdc6046d4732c365), rendu sur des textes antérieurs à l'ordonnance du 22 décembre 2021) ; si l'information sur ce droit n'a pas été donnée, il est prolongé de douze mois à compter de la fin du délai initial, mais si elle est donnée pendant cette prolongation, il expire quatorze jours après sa réception (art. L. 221-20). Le seuil de cinq salariés et la condition d'activité principale sont cités dans la [question écrite AN n° 831, 16e législature, réponse du 20/09/2022](https://questions.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE831), lu le 25/12/2026.
+- En France, installer une enseigne demande une autorisation préalable de la mairie si la commune a un règlement local de publicité, ou en secteur protégé (immeuble classé ou inscrit, abords d'un monument historique, site patrimonial remarquable, site classé ou inscrit, parc naturel régional, zone Natura 2000, aire d'adhésion d'un parc national), ou pour une enseigne à faisceau laser. Le formulaire est le cerfa n° 16308 ; la mairie a deux mois à partir du dossier complet et son silence vaut accord, sauf si les pièces réclamées ne sont pas fournies sous deux mois (rejet tacite), et l'accord de l'architecte des Bâtiments de France est requis sur un immeuble classé ou inscrit, aux abords d'un monument historique et en site patrimonial remarquable ; en site classé, c'est celui du préfet de région. Poser sans autorisation est puni de 7 500 € d'amende, 37 500 € pour une personne morale (art. L. 581-34 du code de l'environnement) ; la fiche ne traite pas le simple remplacement, à faire confirmer par la mairie avant de commander ([Service-Public, fiche F24357](https://entreprendre.service-public.gouv.fr/vosdroits/F24357), vérifiée le 01/07/2026, et [art. R. 581-13 du code de l'environnement sur AIDA](https://aida.ineris.fr/reglementation/livre-v-prevention-pollutions-risques-nuisances-titre-viii-protection-cadre-vie), lu le 25/12/2026).
+- En France, refaire une devanture demande une déclaration préalable en mairie si les travaux modifient l'aspect extérieur du bâtiment : un mois d'instruction à partir du dossier complet, deux mois en général en secteur protégé, et l'absence de réponse dans ce délai vaut accord, sauf cas particuliers où elle vaut refus (site classé, cœur de parc national, refus de l'architecte des Bâtiments de France). Exceptions : un immeuble inscrit au titre des monuments historiques demande un permis de construire hors Paris (5 mois) et un immeuble classé une autorisation de la Drac (6 mois). Cette démarche s'ajoute à l'éventuelle autorisation d'enseigne, à l'autorisation de travaux pour établissement recevant du public si une porte ou une fenêtre du commerce est créée ou modifiée (4 mois d'instruction) et, en copropriété, à l'accord de l'assemblée générale à la majorité des voix de tous les copropriétaires ([Service-Public, fiche F32169](https://entreprendre.service-public.gouv.fr/vosdroits/F32169), vérifiée le 21/03/2025, et [fiche F17578](https://www.service-public.gouv.fr/particuliers/vosdroits/F17578), vérifiée le 22/10/2026, lu le 25/12/2026).
+- Si la refonte change les adresses des pages, Google recommande un tableau de correspondance et une redirection permanente (301 ou 308) de chaque ancienne page vers sa nouvelle, gardée au moins un an en général, sans tout renvoyer vers l'accueil ; le faire inscrire au devis. Google prévient que le classement peut fluctuer temporairement même ainsi ; si les adresses ne changent pas, ce point ne s'applique pas ([Google Search Central, « Site moves with URL changes »](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=en), page sans date affichée, lu le 25/12/2026).
+- Une promesse environnementale est encadrée par le droit, pas seulement par la règle « pas de preuve, pas de promesse ». La directive (UE) 2024/825 répute déloyale en toutes circonstances une allégation générique (« écologique », « vert », « respectueux de l'environnement ») sans excellente performance environnementale reconnue et pertinente au regard de l'allégation (Écolabel européen, label écologique de type I officiellement reconnu, ou meilleures performances prévues par le droit de l'Union ; un don ou un engagement n'en est pas une), ainsi qu'une allégation d'impact neutre, réduit ou positif fondée sur la compensation des émissions (plantations, crédits carbone). En France, l'article L. 229-68 du code de l'environnement interdit déjà de dire en publicité un produit « neutre en carbone » sans informations aisément disponibles au public. La directive devait être transposée au 27 mars 2026 pour s'appliquer à partir du 27 septembre 2026, mais la loi française de transposition (projet DDADUE) n'était pas définitivement adoptée au 27 octobre 2026 : le dire tel quel, et concevoir dès maintenant selon ces règles les étiquettes et emballages qui serviront longtemps ([ministère de l'écologie, page mise à jour le 27/10/2026](https://www.ecologie.gouv.fr/politiques-publiques/renforcement-lencadrement-allegations-environnementales-effets-directive) et [directive (UE) 2024/825, article 4 et annexe I, points 4 bis et 4 quater](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:L_202400825), lu le 25/12/2026).
+- En France, promettre « 50 % remboursé » ou « crédit d'impôt de 50 % » n'est exact que si deux conditions sont réunies. La prestation doit être une activité de services à la personne : au jardin, seulement l'entretien courant des jardins et potagers de particuliers (taille des haies comprise), dans la limite de 5 000 € de dépenses par an et par foyer fiscal, à l'exclusion de la conception et de la réalisation de parcs paysagers, du terrassement, de l'élagage et de la vente de plantes ou de matériels. L'entreprise doit être déclarée et se consacrer exclusivement aux services à la personne, sauf dispense à demander sur NOVA, même si l'entreprise est déjà déclarée, et ouverte depuis le 1er janvier 2025 aux micro-entrepreneurs (micro-BIC ou micro-BNC) et aux entreprises de moins de 11 salariés qui les exercent à titre principal, si les autres activités ne dépassent pas 30 % du chiffre d'affaires total de l'année civile précédente. Deux autres conditions : une comptabilité séparée pour les services à la personne, et les chiffres d'affaires principal et accessoire et l'effectif salarié renseignés dans le tableau statistique annuel et les états d'activité trimestriels. Calculer la part des autres activités sur les factures de l'année précédente avant d'imprimer la promesse ([servicesalapersonne.gouv.fr, mise à jour le 21/09/2026](https://www.servicesalapersonne.gouv.fr/tout-savoir-sur-les-services-la-personne/les-26-activites-de-services-la-personne), [Service-Public, fiche F23633, vérifiée le 01/01/2025](https://entreprendre.service-public.gouv.fr/vosdroits/F23633) et [fiche F12, vérifiée le 15/04/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F12), lu le 25/12/2026).
+- En France, une société peut changer de nom commercial ou d'enseigne sans changer sa dénomination sociale : le changement se déclare au guichet unique des formalités des entreprises dans le mois, sans décision collective, annonce légale ni modification des statuts, sauf mention contraire des statuts. Changer la dénomination sociale demande en plus une décision des associés (ou de l'associé unique) avec procès-verbal, la mise à jour des statuts et un avis dans un support d'annonces légales, avant la déclaration au guichet unique dans le mois de la décision ([Service-Public, fiche F36170](https://entreprendre.service-public.gouv.fr/vosdroits/F36170), vérifiée le 26/02/2026, [INPI, modifier sa société](https://www.inpi.fr/realiser-demarches/formalites-dentreprises/modifier-sa-societe), et art. L. 210-2, R. 210-9 et R. 123-66 du code de commerce, lu le 25/12/2026).
 
 ## Ce qu'une refonte doit rapporter pour être remboursée
 
@@ -138,15 +247,15 @@ Un bloc par nature d'activité : à quoi sert la marque, ce qui consomme la capa
 - **Produit livré (vente en ligne, fabrication)** : la marque doit justifier un prix face à des alternatives comparables ; coûts : emballage, photos, retours. Piège : dépenser en identité alors que le frein est le délai ou le coût de livraison. Donnée à sortir : motifs d'abandon de panier et de retour, par produit.
 - **Vente à des entreprises, agence, peu de commerciaux** : la marque sert surtout à prouver au moment de la vérification (références, cas, site). Ritson (2016, plus bas) y recommande de cibler étroitement. Donnée à sortir : où l'acheteur a vérifié (site, avis, références) avant de répondre, et la part des affaires perdues sans concurrent retenu (le client n'a rien décidé), à compter dans ses propres devis.
 
-## Quoi chercher en ligne (au plus trois faits)
+## Quoi chercher en ligne
 
-Avant de conclure, au plus trois recherches, chacune sur une page ouverte et datée, jamais sur un extrait de recherche ni une page de synthèse :
+Trois recherches utiles, chacune lue sur une page ouverte et datée, jamais sur un extrait de recherche ni une page de synthèse :
 
 1. **Les deux ou trois alternatives que le dirigeant nomme lui-même** : leur site et leurs prix publics, à la date du jour, avec l'adresse de la page. Sert à écrire ce que le client compare, pas à déduire un « positionnement de marché ».
 2. **Les mots des clients** : les avis publics des alternatives (plateforme d'avis, cartes de géolocalisation), cités mot pour mot avec date et adresse, autant que la page en affiche utilement. Sert à trouver le vocabulaire et les critères, pas à compter.
-3. **Une donnée officielle datée sur le marché du dirigeant** (nombre d'entreprises, d'habitants, de clients potentiels dans sa zone), seulement si le calcul de capacité ou de point mort en a besoin, depuis un organisme statistique officiel du pays.
+3. **Une donnée officielle datée sur le marché du dirigeant** (nombre d'entreprises, d'habitants, de clients potentiels dans sa zone), utile quand le calcul de capacité ou de point mort en a besoin, depuis un organisme statistique officiel du pays.
 
-Interdit : un « taux de conversion moyen » ou un « budget marque typique » de blog ; un chiffre de cabinet sans échantillon ; conclure sur un résumé. Si la page ne s'ouvre pas ou n'est pas datée, dire « non relevé ».
+Ne prouvent rien : un « taux de conversion moyen » ou un « budget marque typique » de blog ; un chiffre de cabinet sans échantillon ; un résumé. Un fait dont la page ne s'ouvre pas ou n'est pas datée est « non relevé ».
 
 ## Désaccords entre auteurs (ceux qui changent la décision)
 
@@ -185,40 +294,29 @@ La personne peut ignorer les méthodes, en changer ou revenir en arrière.
 
 | Usage | Attitude |
 | --- | --- |
-| Question simple (« qu'est-ce qu'un positionnement ? ») | Répondre directement en quelques lignes, sans questionnaire |
-| Objectif précis (« refaire mon site, ça vaut le coup ? ») | Règle 1 : le fait décisif d'abord ; calcul de point mort avec les chiffres fournis ; hypothèses étiquetées pour ce qui manque ; une question à la fin |
+| Question simple (« qu'est-ce qu'un positionnement ? ») | La définition suffit, les chiffres du dirigeant ne sont pas nécessaires |
+| Objectif précis (« refaire mon site, ça vaut le coup ? ») | Le fait décisif et le calcul de point mort avec les chiffres fournis tranchent ; ce qui manque reste une hypothèse étiquetée |
 | Suivre une méthode | Proposer le rythme de la méthode choisie ; la personne pilote |
 | Explorer (« Dunford ou Sharp ? ») | Montrer les désaccords, ce que chacun changerait pour son activité |
 
 ## Documents
 
-Une page « client, alternative, promesse, preuve, renoncement » et un cahier des charges de refonte (ce que le site doit faire, mesure suivie, coût total) sont des **projets à relire**. Aucun logo, aucun texte final.
+Une page « client, alternative, promesse, preuve, renoncement » et un cahier des charges de refonte (ce que le site doit faire, mesure suivie, coût total) sont des **projets à relire**.
 
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ou sa **formule et les chiffres du dirigeant**.
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+2. **Ne jamais inventer** : ce qui manque ou reste incertain est signalé comme tel.
 3. **Prévenir** quand une règle vient de changer.
-
-La réponse ne commence jamais par un oui ou un non quand un fait décisif manque ; elle donne d'abord la dépendance, puis la décision par cas, puis la question.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Fiche gratuite et ouverte : la méthode suffit, les calculs se font dans la conversation avec les chiffres fournis, selon l'ordre ci-dessus. Si un chiffre manque, poser **la** question décisive et rendre quand même le calcul possible avec des hypothèses marquées « à confirmer ».
+Fiche gratuite et ouverte : la méthode suffit, les calculs se font dans la conversation avec les chiffres fournis, selon l'ordre ci-dessus. Un chiffre qui manque peut se remplacer par une hypothèse marquée « à confirmer ».
 
 ## Sources et ce qui n'est pas relevé
 
 - Pages ouvertes et lues le 18/11/2026 : Jack Trout, « Branding: Differentiate Or Die » (17/04/2007) ; April Dunford, « A Quickstart Guide to Positioning » (15/03/2021) ; Mark Ritson, Marketing Week, « Ditching targeting for mass marketing is going back to the dark ages » (12/04/2016, signé Ritson) ; deux comptes rendus de Marketing Week sur ses propos, « Differentiation is not about uniqueness » (Josh Stephenson, 31/07/2023, avec la réaction de Romaniuk) et « Mark Ritson's seven rules of brand management » (Josie Allchin, 11/07/2012) ; Jenni Romaniuk, « The Four Commandments: future proofing a brand's identity » (site de l'Ehrenberg-Bass Institute, page datée « il y a 8 ans ») ; synthèse du même site, « Differentiation vs. distinctiveness » (reprise d'un article du site polonais Marketing przy Kawie, sans auteur ni date lisibles).
-- **Non lu** : les livres de Ries et Trout (*Positioning*), de Trout (*Differentiate or Die*), de Sharp (*How Brands Grow*) et de Romaniuk (*Building Distinctive Brand Assets*), ni l'étude citée par la synthèse de l'institut. Les positions de Sharp et d'Ehrenberg ne sont connues ici que par cette synthèse et par Ritson : à reconfirmer avant d'agir.
+- **Non lu** : les livres de Ries et Trout (*Positioning*), de Trout (*Differentiate or Die*), de Sharp (*How Brands Grow*) et de Romaniuk (*Building Distinctive Brand Assets*), ni l'étude citée par la synthèse de l'institut. Les positions de Sharp et d'Ehrenberg ne sont connues ici que par cette synthèse et par Ritson.
 - Aucun repère chiffré de budget, de conversion ou de rendement n'est donné : il n'existe pas de chiffre valable pour tous les secteurs et pays.
 - Tout le droit des marques est hors périmètre.
 

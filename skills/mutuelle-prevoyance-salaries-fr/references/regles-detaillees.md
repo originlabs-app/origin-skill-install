@@ -22,7 +22,7 @@ L'essentiel par situation est en tête de la fiche ; ce fichier garde les préci
 | Couvert par un autre emploi, y compris comme ayant droit (régime collectif obligatoire, fonction publique, Madelin, régime local, IEG) | D911-2 3° | non | demande, justificatif |
 | CDD ou mission, couverture collective de moins de 3 mois | L911-7 III ; D911-6 | non | demande, justificatif d'une couverture responsable ; versement santé |
 | Temps partiel jusqu'à 15 h | L911-7-1 III ; D911-7 | oui (accord de branche, d'entreprise ou décision) | justificatif d'une couverture responsable ; versement santé |
-| Présents lors d'une décision unilatérale avec cotisation salariale | R242-1-6 1° | oui | demande écrite |
+| Présents lors d'une décision unilatérale avec cotisation salariale | R242-1-6 1° et dernier alinéa ; loi n° 89-1009, art. 11 | non pour refuser ; oui pour l'exonération | demande écrite |
 | CDD ou mission d'au moins 12 mois avec couverture individuelle | R242-1-6 2° a | oui | justificatif |
 | CDD ou mission de moins de 12 mois | R242-1-6 2° b | oui | demande |
 | Temps partiel et apprentis, cotisation d'au moins 10 % du brut | R242-1-6 2° c | oui | demande |

@@ -4,7 +4,96 @@ description: "Vérifier qu'une facture est en règle. Méthode professionnelle f
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Seuil majoré de franchise en base dépassé en cours d'année : la franchise cesse le jour même du dépassement.
+- Chiffre d'affaires entre seuil de base et seuil majoré : la franchise tient jusqu'au 31 décembre, puis se perd au 1er janvier.
+- Prestataire de services en franchise, 2026 : le seuil de base est de 37 500 EUR, le seuil majoré de 41 250 EUR.
+- Ventes ou hébergement en franchise, 2026 : le seuil de base est de 85 000 EUR, le seuil majoré de 93 500 EUR.
+- Prestataire qui calcule son seuil : ses encaissements hors taxes de l'année civile comptent, en principe.
+- Année du début d'activité : les seuils de franchise sont réduits au prorata des jours restants, soit un seuil majoré de 22 942 EUR pour des services commencés le 12 juin.
+- Activité saisonnière ou intermittente, année du début d'activité : ce prorata ne s'applique pas.
+- Prestation réalisée avant le jour de dépassement du seuil majoré : elle reste sans TVA, avec la mention de franchise, même encaissée après.
+- Opération réalisée dès le jour de dépassement du seuil majoré : elle se facture avec TVA, sans la mention de franchise.
+- Sous-traitant de travaux immobiliers hors franchise en base, donneur d'ordre assujetti, contrat, devis, bon de commande signé ou autre document prouvant l'accord sur les travaux et le prix : la facture est hors taxes, porte « autoliquidation » et indique que la taxe est due par le preneur.
+- Simple livraison de matériaux, prestation intellectuelle, location d'engins, nettoyage sous contrat séparé : pas d'autoliquidation.
+- Émetteur grande entreprise ou ETI, client professionnel : SIREN du client, adresse de livraison distincte, nature de l'opération et option pour les débits sont exigibles depuis le 01/09/2026.
+- Émetteur PME, TPE ou micro-entreprise, client professionnel : ces quatre mentions sont exigibles au 01/09/2027.
+- Client professionnel : échéance, escompte, pénalités de retard et indemnité de 40 EUR figurent sur la facture ; les CGV ne suffisent pas.
+- Client redevable de la TVA (autoliquidation) : son numéro de TVA figure sur la facture, sauf sous 150 EUR HT.
+- Livraison, fin de prestation ou acompte à une autre date que la facture : le jour effectif doit être écrit.
+- Prestataire sans option pour les débits : la TVA n'est en principe exigible qu'à l'encaissement.
+- Artisan soumis à la décennale obligatoire : l'attestation est jointe aux devis et à la facture.
+- Artisan soumis à une autre assurance professionnelle obligatoire : devis et facture indiquent l'assurance, les coordonnées de l'assureur ou du garant et la couverture géographique.
+- Vendeur en société commerciale : la facture porte forme juridique, capital et RCS suivi de la ville du greffe.
+
+## Ce qui vient de changer
+- Facture en franchise émise à partir du 01/01/2027 : la mention devient « TVA non applicable, article L. 233-3 du Code des impositions sur les biens et services (CIBS) ».
+- Ancienne mention « TVA non applicable, art. 293 B du CGI » : elle reste admise jusqu'au 30/06/2028.
+- Prestation de 2026 facturée en 2027 en franchise : c'est la date d'émission de la facture qui fixe le libellé.
+- Grande entreprise ou ETI : l'émission électronique est obligatoire depuis le 01/09/2026.
+- PME, TPE ou micro-entreprise : l'émission électronique devient obligatoire le 01/09/2027.
+- Conservation fiscale des factures : la durée reste de six ans jusqu'au 31/12/2026.
+- Factures dont le délai fiscal expire après le 01/01/2027 : la durée passe à dix ans à cette date ; version annoncée, à confirmer.
+
+## Les pièges
+- TVA non due sur une facture reçue (opération autoliquidée, émetteur en franchise) : elle n'est pas déductible, même écrite.
+- TVA facturée à tort, côté client : mieux vaut obtenir la facture rectificative avant de la régler.
+- TVA facturée à tort, côté émetteur : il en devient redevable du seul fait de l'avoir facturée.
+- Preneur qui oublie de déclarer la TVA autoliquidée : il risque une amende de 5 % de la somme déductible.
+- Oubli régularisé spontanément : pas d'amende si la déclaration rectificative précède toute action de l'administration.
+- Travaux à 10 % ou 5,5 % sans la certification exigée du client (devis, facture, marché public ou contrat de travaux) : le prestataire doit seul le complément de TVA.
+- Travaux en cours au 16/02/2025 : cette certification n'est pas exigée.
+- Travaux facturés au taux normal faute de certification : une facture rectificative au taux réduit reste possible si le client, de bonne foi, certifie lors du paiement.
+- Réparation ou entretien sous 1 000 EUR TTC à taux réduit : la certification n'est pas exigée, mais le document porte nom et adresse du client, adresse de l'immeuble, nature des travaux et achèvement depuis plus de deux ans.
+- Client professionnel en retard : les pénalités courent dès le lendemain de l'échéance, sans relance.
+- Taux de pénalité choisi par le vendeur : il ne descend pas sous 3 fois le taux légal.
+- Taux de pénalité de référence : c'est celui de la BCE majoré de 10 points.
+- Facture déjà envoyée : elle se corrige par un avoir ou une facture rectificative, jamais en la modifiant.
+- PDF envoyé par e-mail : ce n'est pas une facture électronique, qui est un fichier structuré transmis par une plateforme agréée.
+- Émetteur pas encore soumis à l'émission électronique : le PDF reste admis jusqu'à sa date d'obligation.
+- Numéro de TVA à la clé cohérente avec le SIREN : cela ne prouve pas qu'il est actif.
+
+## Ce qu'on oublie de lui dire
+- Facture impayée par un client professionnel : il doit 40 EUR par facture, en plus des pénalités et hors TVA.
+- Facture impayée par un particulier : l'indemnité de 40 EUR n'est pas due.
+- Devis remis sans TVA, prestation à réaliser après la perte de la franchise : le devis est à revoir.
+- Client assujetti facturé sans TVA pour une opération réalisée dès le dépassement du seuil majoré : il reçoit une facture rectificative, acomptes compris.
+- Sortie de franchise : l'entreprise en informe son service des impôts des entreprises, dès l'opération qui entraîne le dépassement si elle sort en cours d'année.
+- Numéro de TVA après la sortie de franchise : il se demande depuis le compte professionnel sur impots.gouv.fr et figure sur les factures.
+- Preneur de travaux autoliquidés : il déclare le montant hors taxes en « Autres opérations imposables ».
+- Preneur qui récupère toute sa TVA : l'effet est nul, car la taxe se déduit.
+- Sous-traitant en autoliquidation : il déclare le montant en « Autres opérations non imposables ».
+- Sous-traitant en franchise en base : le preneur n'a rien à reverser.
+- Conservation comptable des factures : dix ans, même quand la durée fiscale est de six ans.
+- Conservation comptable, hors micro-entreprise : le délai part de la clôture de l'exercice, pas de la date de facture.
+- Facture au mauvais client : l'avoir reprend HT, TVA et TTC en négatif et cite le numéro et la date d'origine.
+- Facture refaite au bon client : elle prend le numéro suivant et la date du jour, jamais l'ancien numéro.
+- Client d'un autre État membre facturé sans TVA : son numéro se vérifie sur VIES avant de facturer.
+- Vérification VIES faite : la preuve se conserve avec jour, heure et résultat.
+- Client ou fournisseur douteux : le BODACC publie par SIREN procédures collectives, cessions et radiations.
+
+---
+
+## La méthode complète
 
 # Vérifier qu'une facture est en règle
 
@@ -18,7 +107,7 @@ license: CC-BY-4.0
 Quand **ne pas** l'utiliser : savoir si l'entreprise est concernée par la réforme de la
 facture électronique et à quelle date (fiche `facturation-electronique-2026`) ; trancher
 une opération de TVA internationale, un régime de marge ou une exonération (orienter vers
-l'expert-comptable, en le disant).
+l'expert-comptable).
 
 ## Connaissances du métier
 
@@ -66,9 +155,9 @@ adresse de facturation), et les données de la facture sont transmises à l'admi
 impots.gouv.fr, « Je découvre la facturation électronique », mis à jour le 26/05/2026,
 consultés le 04/07/2026). Le SIREN est l'identifiant de l'entreprise. Le décret n'énonce pas
 cette finalité : que le SIREN serve à retrouver le client dans l'annuaire est la lecture de
-ces sources, à présenter comme telle. Les amendes de la réforme (50 EUR par facture non
+ces sources. Les amendes de la réforme (50 EUR par facture non
 émise en électronique, 500 EUR par transmission de données manquante, Service-Public,
-actualité A18802 du 20/02/2026) sont **à relire sur le texte officiel avant de les citer** :
+actualité A18802 du 20/02/2026) restent à vérifier sur le texte officiel :
 d'autres sources professionnelles donnent encore 15 EUR et 250 EUR, montants d'avant la loi
 de finances pour 2026.
 
@@ -80,11 +169,11 @@ numéro (la numérotation suit une séquence chronologique continue, CGI annexe 
 On émet un avoir qui reprend ses montants en négatif (HT, TVA, TTC) et renvoie à son numéro, puis
 une nouvelle facture au bon client, au numéro suivant de la série des factures et à la date du jour.
 Le client erroné est prévenu qu'il peut ignorer la première facture. La TVA d'une prestation de
-services n'est en principe exigible qu'à l'encaissement, sauf option pour les débits : demander
-si la société a opté, car la TVA a pu être déclarée dès l'émission et l'avoir la régularise alors
+services n'est en principe exigible qu'à l'encaissement, sauf option pour les débits : si la
+société a opté, la TVA a pu être déclarée dès l'émission et l'avoir la régularise alors
 sur la déclaration en cours.
 
-**Conservation : toujours donner les deux durées, et dire que la durée fiscale change.** Les
+**Conservation : deux durées, et la durée fiscale change.** Les
 documents comptables et leurs pièces justificatives, dont les factures, se conservent dix ans
 (Code de commerce art. L123-22, texte lu sur Légifrance le 03/10/2026). La durée fiscale de
 conservation des factures et pièces (Livre des procédures fiscales art. L102 B) est de **six ans
@@ -93,12 +182,22 @@ jusqu'au 31/12/2026** (version en vigueur depuis le 01/01/2023, texte lu sur Lé
 de conservation expire après le 1er janvier 2027 (version annoncée du même article, texte lu sur
 Légifrance le 04/10/2026 ; l'article 36, II, de la loi n° 2026-534 du 25/06/2026, lu le même jour, le dit aussi). Une
 facture de 2024, dont le délai de six ans expirerait en 2030, entre donc dans la seconde durée :
-c'est la lecture de ces deux textes, à présenter comme telle ; le délai qui expirerait exactement
+c'est la lecture de ces deux textes ; le délai qui expirerait exactement
 le 1er janvier 2027 n'est pas tranché par le texte relevé. Une version annoncée peut encore être
 modifiée ou reportée (la recodification de la TVA l'a été) : à confirmer à l'approche du
 01/01/2027 avec `article_en_vigueur` sur L102 B (Livre des procédures fiscales), qui rend la durée
-applicable à la date demandée et annonce la bascule. Une réponse qui n'en donne qu'une des deux
-durées, ou qui ne dit pas que la durée fiscale change, est incomplète.
+applicable à la date demandée et annonce la bascule.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Travaux à TVA réduite (10 % ou 5,5 %) dans un logement achevé depuis plus de deux ans : le client certifie sur le devis, la facture, le marché public ou le contrat de travaux que les conditions du taux réduit sont remplies, au plus tard à la date du fait générateur ou de la facturation, et chacun en garde un exemplaire ; l'exigence ne vaut pas pour les travaux en cours au 16/02/2025. Si le prestataire ne peut pas produire cette certification, il reste seul débiteur du complément de TVA. S'il a facturé au taux normal (ou à 10 %) faute de certification, il peut émettre une facture rectificative au taux réduit quand le client, de bonne foi, certifie ou rectifie lors du paiement des travaux. Pour la réparation et l'entretien sous 1 000 EUR TTC, elle n'est pas exigée, mais le document porte le nom et l'adresse du client, l'adresse de l'immeuble, la nature des travaux et la mention que l'immeuble est achevé depuis plus de deux ans ([BOI-TVA-LIQ-30-20-90-40, § 60, 90, 100 et 230, version du 09/09/2026](https://bofip.impots.gouv.fr/bofip/1742-PGP.html) ; [Service-Public F23568, vérifié le 21/02/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23568) ; lus le 25/12/2026).
+- Vendeur artisan immatriculé au RNE, micro-entrepreneur compris, dont le métier impose une assurance professionnelle autre que la décennale : le devis et la facture indiquent cette assurance, les coordonnées de l'assureur ou du garant et la couverture géographique du contrat ou de la garantie. La mention n'est pas due à ce titre si l'assurance n'est pas obligatoire pour le métier. Cet article ne s'applique pas aux personnes soumises à l'assurance décennale obligatoire (C. assurances L241-1 et L241-2), par exemple le plombier pour ses travaux de construction : leur attestation d'assurance décennale doit être jointe aux devis et à la facture ([Entreprendre Service-Public F36008, vérifié le 08/12/2025](https://entreprendre.service-public.gouv.fr/vosdroits/F36008?profil=tout), renvoyant à C. artisanat L132-1 ; [F31808, vérifié le 11/08/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F31808) ; [F2034, vérifié le 10/04/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F2034) ; lus le 25/12/2026).
+- Le délai comptable de dix ans des factures clients et fournisseurs court à partir de la clôture de l'exercice, pas de la date de la facture : une clôture à une autre date que le 31 décembre décale donc l'échéance ([Entreprendre Service-Public F10029, vérifié le 01/07/2024](https://entreprendre.service-public.gouv.fr/vosdroits/F10029), lu le 25/12/2026). Cette fiche ne vise pas les micro-entrepreneurs.
+- Travaux éligibles au taux de 10 % sur les parties communes d'un immeuble collectif : si l'immeuble compte au moins 50 % de locaux d'habitation, le taux de 10 % s'applique à la totalité ; en dessous, il ne s'applique qu'à la part habitation, le reste étant au taux normal (20 % dans l'exemple du texte). Cette part se calcule en copropriété sur les tantièmes et, hors copropriété, sur la répartition des charges récupérables établie au moins une fois par an. Le syndic ou l'administrateur de biens certifie sur le devis ou la facture les informations nécessaires, dont cette proportion ([BOI-TVA-LIQ-30-20-90-10, § 340 à 450, version du 09/09/2026](https://bofip.impots.gouv.fr/bofip/1642-PGP.html), lu le 25/12/2026).
+- Sous-traitance de travaux immobiliers (construction, rénovation, réparation, équipement d'immeuble, nettoyage accessoire) pour un donneur d'ordre assujetti, sur contrat de sous-traitance ou, à défaut, devis, bon de commande signé ou autre document prouvant l'accord des deux entreprises sur les travaux et leur prix : la facture du sous-traitant est hors taxes, sans montant de TVA, indique que la taxe est due par le preneur et porte la mention « autoliquidation » ; sont exclus la simple livraison de matériaux, les prestations intellectuelles, la location d'engins et le nettoyage sous contrat séparé. Exception : si le sous-traitant est en franchise en base, sa facture porte la mention de franchise, pas « autoliquidation », et le preneur n'a rien à reverser. Le preneur porte le montant hors taxes sur la ligne « Autres opérations imposables » de sa déclaration et déduit la même taxe dans les conditions de droit commun (effet nul s'il récupère toute sa TVA), le sous-traitant le porte en « Autres opérations non imposables ». L'oubli de cette déclaration expose le preneur à une amende de 5 % de la somme déductible (CGI art. 1788 A, 4), non appliquée s'il régularise spontanément par une déclaration rectificative avant toute action de l'administration ([BOI-TVA-DECLA-10-10-20, § 531 à 537, version du 09/09/2026](https://bofip.impots.gouv.fr/bofip/3218-PGP.html/identifiant=BOI-TVA-DECLA-10-10-20-20260909) ; [Service-Public F31983, vérifié le 23/09/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F31983) ; [BOI-CF-INF-20-20, § 90 et 100](https://bofip.impots.gouv.fr/bofip/4370-PGP.html) ; lu le 25/12/2026).
+- Une TVA portée sur une facture alors que l'émetteur ne la devait pas légalement (opération autoliquidée, émetteur en franchise en base) n'est pas déductible chez le client, même si elle figure sur la facture, et l'émetteur en devient redevable du seul fait de l'avoir facturée. Le client a donc intérêt à obtenir la facture rectificative avant de régler ce montant de TVA, plutôt que de le payer en comptant le récupérer ([BOI-TVA-DED-40-10-10, § 60, version du 08/01/2025](https://bofip.impots.gouv.fr/bofip/1111-PGP.html) ; [BOI-TVA-DECLA-40-10-20, § 60, version du 01/07/2026](https://bofip.impots.gouv.fr/bofip/1079-PGP.html) ; lu le 25/12/2026).
+- Franchise en base, prestations de services, 2026 : seuil de base de 37 500 EUR et seuil majoré de 41 250 EUR (ventes et hébergement : 85 000 EUR et 93 500 EUR), appréciés sur le chiffre d'affaires hors taxes de l'année civile dont l'exigibilité est intervenue, soit en principe l'encaissement pour une prestation de services. L'année du début d'activité, ces seuils sont réduits au prorata des jours restant à courir : pour un début le 12 juin (203 jours), le seuil majoré des services est de 22 942 EUR (41 250 / 365 × 203). Exception : activité saisonnière ou intermittente (§ 285 et 290). Dépasser le seuil majoré en cours d'année met fin à la franchise dès le jour du dépassement, sans attendre le 1er janvier ; rester entre les deux seuils la conserve jusqu'au 31 décembre mais la fait perdre au 1er janvier suivant. Dans les deux cas, les devis déjà remis sans TVA pour des prestations à réaliser après la perte de la franchise sont à revoir ([BOI-TVA-DECLA-40-10-10, § 130 et 180, version du 01/07/2026](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-40-10-10) ; [Service-Public F21746, vérifié le 01/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F21746) ; lu le 25/12/2026).
+- Sortie de franchise en cours d'année : c'est le fait générateur, donc la date de réalisation de la prestation ou de la livraison, qui décide, pas la date de facture ni celle du paiement. Une prestation réalisée avant le jour du dépassement reste sans TVA, avec la mention de franchise, même encaissée après ; une opération réalisée à compter de ce jour se facture avec TVA, sans cette mention, et les clients assujettis reçoivent une facture rectificative pour ces opérations, acomptes compris. Dès l'opération qui entraîne le dépassement, l'entreprise en informe son service des impôts des entreprises, par simple lettre. Elle demande aussi un numéro de TVA depuis son compte professionnel sur impots.gouv.fr, à porter sur ses factures ([BOI-TVA-DECLA-40-10-20, § 160, 170 et 310, version du 01/07/2026](https://bofip.impots.gouv.fr/bofip/1079-PGP.html) ; [Service-Public F21746, vérifié le 01/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F21746) ; lu le 25/12/2026).
 
 ## Pièges fréquents
 
@@ -133,20 +232,8 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+2. **Ne jamais inventer**.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -159,7 +246,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul part
 | `entreprise_profil` | Rendre dénomination, forme juridique et état (actif ou cessé) d'une entreprise à partir de son SIREN, source datée | Le SIREN du vendeur ou du client est à recouper avec les bases publiques |
 | `bodacc_annonces` (nom servi : `originskill_bodacc_annonces`) | Lire en direct les annonces BODACC d'un SIREN, datées et avec leur lien : procédures collectives (jugement tel que publié), ventes et cessions, modifications, radiations ; un signal de risque si une procédure collective n'est pas clôturée | Le SIREN du client ou du vendeur est à recouper avec une procédure collective, une radiation ou une cession publiée |
 | `vies_tva` (nom servi : `originskill_vies_tva`) | Interroger VIES (Commission européenne) en direct : le numéro de TVA intracommunautaire d'un client de l'Union est-il actif à l'instant T ? Statut valide, non valide ou non vérifié, date et heure de consultation, source ; pays en panne = non vérifié, jamais un oui deviné | Le client est établi dans un autre État membre et la facture serait sans TVA (livraison intracommunautaire) : vérifier son numéro avant de facturer, et conserver la preuve. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, demander au client de vérifier le numéro sur le site de VIES (ec.europa.eu/taxation_customs/vies) et de conserver la preuve (date, heure, résultat), sans le déclarer valide de mémoire.** |
-| `taux_change_bce` (nom servi : `originskill_taux_change_bce`) | Lire le taux de change de référence de la BCE d'une devise contre l'euro (dernier taux publié, ou celui d'un jour passé), avec sa source et la date réelle de consultation, et convertir un montant au centième ; il ne dit pas la règle de conversion d'une facture ou d'une TVA | Une devise étrangère entre dans la facture ou le plan. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, demander le taux au client ou le lui faire lire sur le site de la BCE, sans en citer un de mémoire.** |
+| `taux_change_bce` (nom servi : `originskill_taux_change_bce`) | Lire le taux de change de référence de la BCE d'une devise contre l'euro (dernier taux publié, ou celui d'un jour passé), avec sa source et la date réelle de consultation, et convertir un montant au centième ; il ne dit pas la règle de conversion d'une facture ou d'une TVA | Une devise étrangère entre dans la facture ou le plan. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le taux vient du client ou du site de la BCE, jamais de mémoire.** |
 | `article_en_vigueur` | Dire si un article cité (par exemple L441-9) est en vigueur à la date demandée, d'après le dernier relevé daté ; quand l'article change à une date connue (par exemple L102 B, durée de conservation), rendre la version applicable à cette date et annoncer la bascule | Un doute sur la version d'un article de la facture, ou une durée ou une règle qui change bientôt |
 
 Pour les nouvelles mentions de la réforme, il suffit de donner à `facture_verifier` la
@@ -181,19 +268,18 @@ régimes particuliers).
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« faut-il le SIREN du client ? ») | Répondre directement avec la règle et sa source, sans questionnaire | aucun, ou `facture_verifier` sans facture pour lire les règles |
-| Objectif précis (« vérifie cette facture ») | Faire passer l'outil tout de suite, restituer d'abord ce qui est à corriger, puis les questions utiles tirées de `manquant` | `facture_verifier` |
+| Question simple (« faut-il le SIREN du client ? ») | La règle et sa source suffisent | aucun, ou `facture_verifier` sans facture pour lire les règles |
+| Objectif précis (« vérifie cette facture ») | Faire passer l'outil : il rend ce qui est à corriger, et `manquant` liste les faits à obtenir | `facture_verifier` |
 | Suivre une méthode (« aide-moi à contrôler mes factures fournisseurs ») | Proposer une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi l'indemnité de 40 EUR ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 
-Pour un avoir ou une facture rectificative : toujours un **projet à relire**, jamais « prêt
-à envoyer ». Il porte son propre numéro, la référence et la date de la facture d'origine,
+Pour un avoir ou une facture rectificative : c'est un **projet à relire**, jamais « prêt à envoyer ». Il porte son propre numéro, la référence et la date de la facture d'origine,
 le motif, et chaque mention reprend sa source. Le faire repasser par `facture_verifier`.
 
 ## Annexes

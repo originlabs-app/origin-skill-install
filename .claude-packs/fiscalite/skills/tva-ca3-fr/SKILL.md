@@ -4,7 +4,108 @@ description: "Remplir ma déclaration de TVA mensuelle ou trimestrielle. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Service sans option pour les débits : la TVA se déclare sur la période où le client paie (CGI art. 269, 2, c).
+- Service avec option pour les débits : la TVA se déclare dès la facturation.
+- Acompte encaissé sur un service, même avec l'option : la TVA est due dès cet encaissement.
+- Bien vendu : la TVA se déclare à la livraison.
+- Acompte encaissé avant la livraison d'un bien : la TVA est due sur la somme reçue.
+- Pose payée en partie, sans option : chaque part se déclare au mois de son encaissement.
+- Crédit non remboursé en ligne 27 : il se reporte en ligne 22 de la déclaration suivante et réduit la somme à payer.
+- Véhicule de tourisme inscrit à l'actif : sa TVA n'est pas déductible, sauf transport de voyageurs, location soumise à TVA ou auto-école.
+- Carburant d'un véhicule de tourisme : la TVA est déductible à 80 %.
+- Hôtel pour le dirigeant, taxi ou VTC : la TVA n'est pas déductible.
+- Régime de TVA incertain : l'espace professionnel affiche celui qui s'applique.
+- Simplifié en 2026 : l'entreprise dépose une CA12 et verse des acomptes, sans CA3.
+- Franchise en base : aucune CA3 n'est à déposer.
+- 4e trimestre 2026 déposé en janvier 2027 : l'ancienne règle vaut encore, le trimestre exige moins de 4 000 € de TVA annuelle.
+- Simplifié, exercice civil : la première CA3 porte sur janvier ou le 1er trimestre 2027.
+- Simplifié, exercice décalé : le régime dure jusqu'à la clôture de l'exercice comprenant le 31/12/2026, puis la CA3 commence.
+- Simplifié, aucun exercice clos en 2026 : une CA12 arrêtée au 31/12/2026 est due le 04/05/2027.
+- Simplifié, aucun exercice clos en 2026 : une autre CA12 va du 1er janvier 2027 à la clôture.
+
+## Ce qui vient de changer
+
+- Régime simplifié de TVA, exercice civil : il disparaît au 01/01/2027.
+- Entreprise qui sort du simplifié : elle passe d'office au réel normal, sans démarche.
+- Exploitant agricole : son régime simplifié de TVA est maintenu.
+- CA3 d'une période de 2027 : trimestrielle si le chiffre d'affaires, achats autoliquidés et importations compris, ne dépasse ni 1 000 000 € l'année précédente ni 1 100 000 € l'année en cours (CGI art. 287).
+- CA3 déjà mensuelle en 2026, sous les plafonds de 2027 : elle reste mensuelle tant que le trimestre n'a pas été demandé au service des impôts et confirmé par lui (source secondaire).
+- Plafond de 1 100 000 € dépassé en cours d'année : la CA3 devient mensuelle dès le premier jour du mois du dépassement.
+- Première CA3 mensuelle après ce dépassement : elle reprend aussi le trimestre civil en cours.
+- Simplifié, exercice clos au 31/12/2026 : la dernière CA12 est due au plus tard le 04/05/2027.
+- Simplifié, exercice décalé : la dernière CA12 est due trois mois après la clôture.
+- Simplifié, exercice civil : aucun acompte de TVA n'est dû en 2027.
+- Simplifié, clôture de juillet à novembre 2027 : l'acompte de juillet 2027 reste dû si la TVA de l'exercice précédent dépasse 1 000 €.
+- Cadeau offert à partir du 01/01/2027 : le seuil de déduction est fixé par arrêté, à 100 € au plus.
+- Plusieurs cadeaux au même client à partir de 2027 : seuls les articles de même nature s'additionnent sur l'année.
+- Passage de la TVA au CIBS : 01/01/2027, et non plus 01/09/2026.
+- Référence au CGI : elle reste admise jusqu'au 30/06/2028.
+- Simplifié en 2026 : chiffre d'affaires de 2025 jusqu'à 945 000 € (commerce, restauration) ou 286 000 € (autres services), celui de 2026 jusqu'à 1 040 000 € ou 323 000 €, TVA annuelle sous 15 000 €, ni importation ni achat de biens dans l'Union.
+
+## Les pièges
+
+- Argent insuffisant avant la date limite : déposer à temps avec un paiement partiel évite les 10 % de retard et limite les 5 % au reste à payer.
+- Dépôt tardif avec paiement partiel : la majoration de 5 % porte sur toute la TVA de l'échéance, en plus des 10 %.
+- Acompte versé dans le délai, puis dépôt tardif : lui seul réduit la base des 5 %.
+- Dépôt tardif avec paiement total : les 5 % ne sont pas dus (CGI art. 1731, 2), les 10 % le restent.
+- Date limite dépassée, somme manquante certaine avant la fin du mois de l'échéance : déposer ce jour-là avec le paiement total coûte moins qu'un dépôt immédiat avec paiement partiel.
+- Date limite dépassée, somme attendue après le mois de l'échéance : attendre fait courir l'intérêt et grandir le risque de mise en demeure.
+- TVA autoliquidée oubliée : amende de 5 % de la somme déductible, même si la déduction annule la taxe (CGI art. 1788 A, 4).
+- Oubli d'autoliquidation corrigé de soi-même par une rectificative, avant toute action de l'administration : pas d'amende.
+- Oubli d'autoliquidation corrigé de soi-même sur une déclaration ultérieure : admis en pratique si l'opération y est indiquée distinctement.
+- Oubli d'autoliquidation chez un redevable partiel : la TVA non déductible est aussi rappelée, avec intérêt et sanctions.
+- Acompte de décembre 2026 au simplifié : 40 % de la TVA de 2025 avant déduction de la TVA sur immobilisations, sauf suspension déclarée sur le relevé 3514, possible si l'acompte de juillet couvre déjà la TVA de 2026.
+- Utilitaire à la TVA déduite, utilisé aussi à titre privé : l'usage privé est taxé sur son prix de revient.
+- Bien utilisé à plus de 90 % à titre privé : aucune TVA n'est déductible.
+- Cadeau client en 2026 : au-delà de 73 € TTC par objet, par an et par bénéficiaire, port et emballage compris, aucune TVA n'est déductible.
+- TVA déductible oubliée : elle va en ligne 21, pas en ligne 19 ou 20.
+- Total à payer : ligne 32, avec taxes assimilées et régularisation d'accise, et non ligne 28.
+- Ligne 17 : elle est déjà comprise dans la ligne 16 et ne s'ajoute pas à la TVA brute.
+- Importation : elle se déclare en A4 et lignes I1 à I6, pas en ligne 08.
+- TVA déduite sur une importation : elle est reprise en ligne 24.
+
+## Ce qu'on oublie de lui dire
+
+- Déclaration en retard, sans mise en demeure : majoration de 10 % des droits (CGI art. 1728).
+- Paiement en retard : intérêt de 0,20 % par mois entamé après le mois de l'échéance, nul si tout est payé dans ce mois.
+- Déclaration en crédit : elle reste due, même en retard.
+- Date limite de la CA3 : entre le 15 et le 24, affichée dans l'espace professionnel.
+- TVA déductible oubliée sur une facture de mars 2026 : récupérable jusqu'au 31/12/2028, soit la fin de la deuxième année suivant l'omission.
+- Crédit de janvier à novembre ou des trois premiers trimestres : remboursable dès 760 €.
+- Crédit de décembre ou du 4e trimestre : remboursable dès 150 €.
+- Remboursement de crédit : le même montant va en ligne 26 et sur le formulaire 3519, envoyé avec la CA3.
+- Crédit dont le remboursement est demandé : il ne se reporte plus en ligne 27.
+- Acompte du simplifié : modulable auprès du service des impôts si la TVA attendue s'écarte de plus de 10 %.
+- TVA de l'année précédente sous 1 000 €, au simplifié : aucun acompte n'est dû.
+- Livraison exonérée dans l'Union : le numéro de TVA du client doit être valide sur VIES.
+- Livraison exonérée dans l'Union : la preuve du transport est à conserver.
+- Biens livrés à un assujetti de l'Union : état récapitulatif des clients dû dans les dix jours ouvrables suivant le mois d'exigibilité.
+- DES : elle ne vise que les services, pas les biens.
+
+---
+
+## La méthode complète
 
 # Remplir ma déclaration de TVA mensuelle ou trimestrielle
 
@@ -20,7 +121,7 @@ license: CC-BY-4.0
 Quand **ne pas** l'utiliser : réel simplifié (déclaration annuelle CA12, régime supprimé au
 1er janvier 2027 : la CA3 le remplace, voir plus bas) et franchise en base, que l'outil reconnaît et signale sans calcul ; DOM, Corse, TVA immobilière,
 régimes de marge ou sectoriels, groupe TVA, taxes assimilées (orienter vers
-l'expert-comptable, en le disant) ; vérifier une facture (fiche `facture-conforme-fr`).
+l'expert-comptable) ; vérifier une facture (fiche `facture-conforme-fr`).
 
 ## Connaissances du métier
 
@@ -39,7 +140,7 @@ d'accise Z5). Sans taxe assimilée ni accise, 32 égale 28. Un crédit s'écrit 
 part dont on demande le remboursement va en ligne 26, le reste (ligne 25 moins ligne 26) en
 ligne 27, qui devient la ligne 22 de la déclaration suivante (notice 3310-NOT-CA3-SD 2026,
 lue le 18/11/2026). L'outil rend la ligne 28 (`tva_nette_ligne_28`) et ne calcule ni la ligne
-29 ni la ligne 32 : le dire, et donner le total à payer comme « ligne 28 plus taxes assimilées
+29 ni la ligne 32 : le total à payer est « ligne 28 plus taxes assimilées
 éventuelles ».
 
 **Dépenses non déductibles** (service-public.gouv.fr, fiche « Déduction de la TVA sur les
@@ -52,14 +153,13 @@ bénéficiaire (annexe IV au CGI, art. 28-00 A, en vigueur depuis le 12/06/2021,
 lu le 04/12/2026). Au-delà du seuil, aucune TVA du cadeau n'est déductible ; biens et
 services utilisés à plus de 90 % pour des besoins étrangers à l'entreprise ; véhicules conçus pour
 le transport de personnes ou à usage mixte inscrits à l'actif (hors transport de voyageurs, location
-soumise à TVA, auto-écoles) ; carburant des véhicules de tourisme déductible à 80 %. **Avant de dire
-« oui, vous pouvez déduire », demander la nature de la dépense** et vérifier le taux appliqué.
+soumise à TVA, auto-écoles) ; carburant des véhicules de tourisme déductible à 80 %. **La déduction dépend de la nature de la dépense** et du taux appliqué, qui se vérifie.
 
 Pour les cadeaux, se référer à l'article 28-00 A. La page impots.gouv.fr affiche
 encore 65 € TTC et la fiche Service Public inverse le sens de l'exception.
 À partir du 01/01/2027, l'article L221-27 du code des impositions sur les biens et
 services renvoie à un arrêté ministériel pour le montant du seuil, dans la limite
-de 100 €. Le montant applicable reste à vérifier dans cet arrêté, non lu au 04/12/2026.
+de 100 €. Le montant applicable n'est pas connu ici : cet arrêté n'avait pas été lu au 04/12/2026.
 
 **TVA déductible oubliée.** Elle se récupère sur une déclaration déposée au plus tard le 31 décembre
 de la deuxième année qui suit celle de l'omission (une facture de mars 2026 : jusqu'au 31/12/2028 ;
@@ -88,7 +188,7 @@ deux versions lues le 04/10/2026). Jusqu'au 31/12/2026, la CA3 est mensuelle, et
 trimestrielle seulement si la taxe exigible annuellement est **inférieure à 4 000 EUR**
 (TVA-07). À compter du 01/01/2027, le régime simplifié disparaît et le critère devient le
 chiffre d'affaires : la CA3 est trimestrielle tant que le chiffre d'affaires **majoré des
-acquisitions taxables** n'a pas dépassé **1 000 000 EUR l'année civile précédente ni
+acquisitions taxables** (achats autoliquidés, dont les achats de biens dans l'Union, et importations) n'a pas dépassé **1 000 000 EUR l'année civile précédente ni
 1 100 000 EUR l'année en cours**, mensuelle au-delà (TVA-07-2027) ; si le second plafond est
 dépassé en cours d'année, la CA3 est mensuelle dès le premier jour du mois du dépassement, et
 la première déclaration mensuelle reprend le trimestre civil en cours. Une entreprise qui
@@ -104,17 +204,28 @@ les biens et services (CIBS)** ; jusqu'au 31/12/2026, ce sont les articles du CG
 s'appliquent, et les anciennes références du CGI restent admises jusqu'au 30/06/2028.
 Les fiches pratiques et les notices citent encore souvent le CGI.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Pour comparer un cadeau au seuil de 73 € TTC, ajouter à son prix d'achat les frais de distribution payés par l'entreprise, notamment l'emballage et le port : un coffret à 68 € TTC envoyé pour 8 € TTC vaut 76 € et n'ouvre droit à aucune déduction. Un coffret de plusieurs articles se juge sur sa valeur totale. Jusqu'au 31/12/2026, plusieurs cadeaux au même bénéficiaire s'additionnent sur l'année ([BOI-TVA-DED-30-30-50, § 90 et 100](https://bofip.impots.gouv.fr/bofip/1196-PGP.html), lu le 25/12/2026). À compter du 01/01/2027, seuls s'additionnent les articles de même nature cédés au même destinataire dans l'année civile (CIBS, art. L. 221-27, repris au [glossaire BOI-ANNX-000514](https://bofip.impots.gouv.fr/bofip/15203-PGP.html/identifiant=BOI-ANNX-000514-20261007), lu le 25/12/2026).
+- Demande de remboursement : le même montant va en ligne 26 de la CA3 et sur le formulaire 3519, télétransmis en même temps que la déclaration ([BOI-TVA-DECLA-20-30-10-20, § 60 et 180](https://bofip.impots.gouv.fr/bofip/5992-PGP.html), lu le 25/12/2026). Le crédit dont le remboursement est demandé ne peut plus être imputé ni reporté sur une déclaration suivante (annexe II au CGI, art. 242-0 E). Un 3519 oublié peut, selon la doctrine, encore partir jusqu'au 31 décembre de la seconde année qui suit la constatation du crédit, mais seul [BOI-TVA-DED-50-20-10, § 70 et 80](https://bofip.impots.gouv.fr/bofip/1435-PGP.html/identifiant=BOI-TVA-DED-50-20-10-20150506), lu le 25/12/2026, le dit : à faire confirmer par le service des impôts.
+- Indice de l'option pour les débits : le prestataire qui a opté doit porter sur ses factures « Option pour le paiement de la taxe d'après les débits », mais cette mention n'est obligatoire que depuis le 01/09/2026 pour les grandes entreprises et les entreprises de taille intermédiaire, et à compter du 01/09/2027 pour les PME et les microentreprises. Son absence ne prouve donc pas l'absence d'option : la faire confirmer par le comptable ou le service des impôts. Une fois la mention obligatoire, chaque omission ou inexactitude expose à une amende de 15 €, le total étant plafonné à 25 % du montant de la facture ([service-public.gouv.fr, F23208](https://entreprendre.service-public.gouv.fr/vosdroits/F23208), vérifiée le 07/08/2026, lu le 25/12/2026 ; CGI art. 1737, II).
+- Un cadeau acheté pour être offert et dont la TVA n'était pas déductible, car au-dessus du seuil, n'entraîne aucune TVA à collecter : la livraison à soi-même n'est imposable que si la taxe d'achat était déductible en tout ou partie. Le cas à surveiller est le bien pris dans le stock, dont la TVA a déjà été déduite : offert pour les besoins de l'entreprise, il n'est pas taxé jusqu'à 73 € TTC par objet, par an et par bénéficiaire (annexe IV au CGI, art. 23 N), mais l'est au-delà. Offert pour un besoin étranger à l'entreprise, par exemple privé du dirigeant, il est taxé quelle que soit sa valeur. Exception : le chef d'une entreprise individuelle qui prélève un bien pour ses besoins privés normaux ou ceux de sa famille à charge n'est pas taxé, mais il reverse la TVA déduite à l'achat. Le dirigeant d'une société n'a pas cette exception ([BOI-TVA-CHAMP-10-20-20, § 80, 90, 110 et 360 à 410](https://bofip.impots.gouv.fr/bofip/134-PGP.html), lu le 25/12/2026).
+- Bien affecté à l'entreprise mais utilisé en partie à titre privé, par exemple un utilitaire : si aucune exclusion ne le vise, sa TVA se déduit dans les conditions de droit commun, et l'usage privé est ensuite taxé comme une prestation de service à soi-même ; au-delà de 90 % d'usage étranger à l'entreprise, aucune TVA n'est déductible et cette taxation n'a pas lieu ([BOI-TVA-DED-30-10, § 1 et 10](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DED-30-10), lu le 25/12/2026). Cette prestation se calcule sur son prix de revient, et elle n'est pas imposable si la TVA du bien n'était pas du tout déductible, cas du véhicule de tourisme exclu ([BOI-TVA-CHAMP-10-20-20, § 190 et 200](https://bofip.impots.gouv.fr/bofip/134-PGP.html/identifiant=BOI-TVA-CHAMP-10-20-20-20200826), lu le 25/12/2026).
+- Entreprise déjà en CA3 mensuelle en 2026 et sous les plafonds de 2027 : selon l'actualité DGFiP du 22/09/2026 telle que la résume [LexisNexis](https://www.lexisnexis.com/blogs/fr-juridique/b/droit-fiscal/posts/tva-modalites-de-bascule-du-regime-simplifie-de-declaration-vers-le-regime-reel-normal-au-1er-janvier-2027), lu le 25/12/2026, elle passe au trimestre « sur simple demande », la bascule d'office ne visant que les entreprises sortant du simplifié (source secondaire : la page impots.gouv.fr était en maintenance et l'article 287 inaccessible sur Légifrance ce jour-là, à relire à la source). Ni le canal ni la date d'effet de cette demande n'y figurent : continuer à déposer chaque mois tant que le service des impôts n'a pas confirmé le trimestre et sa première période. Si le trimestre est confirmé dès le 1er trimestre 2027, un service encaissé en janvier 2027, sans option pour les débits, se déclare sur la CA3 de ce trimestre, déposée en avril, et non sur celle de janvier, déposée en février.
+- Un dépôt tardif accompagné du paiement total échappe à la majoration de 5 % pour retard de paiement (CGI art. 1731, 2) ; accompagné d'un paiement partiel, il la subit sur la totalité de la TVA due à l'échéance et non sur le seul reste à payer, en plus des 10 % de retard de dépôt, seul un acompte versé dans le délai réduisant cette base ([BOI-CF-INF-10-30, § 160 et 180](https://bofip.impots.gouv.fr/bofip/2428-PGP.html) ; [BOI-REC-PRO-10-30-20, § 30 et 40](https://bofip.impots.gouv.fr/bofip/205-PGP.html), lus le 25/12/2026). L'intérêt de 0,20 % par mois court du premier jour du mois suivant celui où la TVA devait être payée jusqu'au dernier jour du mois du paiement : il est nul si tout est réglé dans le mois de l'échéance, et chaque mois entamé ensuite compte en entier ([BOI-CF-INF-10-10-20, § 60](https://bofip.impots.gouv.fr/bofip/1458-PGP.html), lu le 25/12/2026). Avant la date limite, déposer à temps reste le moins cher, même avec un paiement partiel : pas de majoration de 10 %, et 5 % sur le seul reste à payer. Une fois la date limite dépassée, si la somme manquante arrive de façon certaine avant la fin du mois de l'échéance, déposer ce jour-là avec le paiement total coûte moins que déposer tout de suite avec un paiement partiel ; au-delà, l'intérêt court et le risque de mise en demeure grandit.
+- La majoration pour retard de dépôt reste à 10 % sans mise en demeure, et aussi quand la déclaration est déposée dans les 30 jours suivant la réception d'une mise en demeure ; elle passe à 40 % si la déclaration n'est pas déposée dans ces 30 jours, et à 80 % en cas d'activité occulte, sans mise en demeure ([BOI-CF-INF-10-20-10, § 20](https://bofip.impots.gouv.fr/bofip/2174-PGP.html), lu le 25/12/2026).
+- Une TVA autoliquidée oubliée sur la déclaration expose à une amende de 5 % de la somme déductible (CGI art. 1788 A, 4), même si la déduction annule la taxe ; pour un redevable partiel, la part non déductible est en outre rappelée avec intérêt de retard et sanctions de droit commun. L'amende n'est pas appliquée si le redevable corrige de lui-même, avant toute action de l'administration (un avis de vérification, par exemple), par une déclaration rectificative au titre de la période concernée ; en pratique la doctrine admet aussi une déclaration ultérieure au format habituel, à condition d'y indiquer distinctement les éléments de l'opération autoliquidée ([BOI-CF-INF-20-20, § 90 et 100](https://bofip.impots.gouv.fr/bofip/4370-PGP.html), lu le 25/12/2026).
+
 ## Réel simplifié, franchise en base et bascule de 2027 : repères sourcés
 
 Ces régimes n'ont pas de CA3 jusqu'au 31/12/2026, mais la question se pose souvent (« je suis au
-simplifié, que dois-je déposer l'an prochain ? », « trimestriel ou mensuel ? »). Ne jamais répondre
-de mémoire : ces repères viennent de pages officielles lues le 19/11/2026.
+simplifié, que dois-je déposer l'an prochain ? », « trimestriel ou mensuel ? »). Ces repères viennent de pages officielles lues le 19/11/2026.
 
 - **Le régime simplifié d'imposition à la TVA est supprimé à compter du 1er janvier 2027** (article
   38 de la loi de finances 2025 ; impots.gouv.fr, actualité du 22/09/2026 modifiée le 23/09/2026).
   La direction générale des finances publiques bascule les entreprises d'office vers le réel
   normal, sans démarche : CA3 **trimestrielle** si le chiffre d'affaires majoré des acquisitions
-  taxables de la dernière déclaration annuelle n'excède pas 1 000 000 EUR (puis 1 100 000 EUR l'année
+  taxables (achats autoliquidés et importations) de la dernière déclaration annuelle n'excède pas 1 000 000 EUR (puis 1 100 000 EUR l'année
   en cours), mensuelle au-delà ; trimestrielle d'office en l'absence de déclaration ; option pour le
   mensuel possible sur simple demande au service des impôts. Exploitants agricoles : inchangé (RSA).
   Un cabinet qui parle d'une CA3 mensuelle en 2027 pour 918 000 EUR de chiffre d'affaires doit donc
@@ -136,26 +247,27 @@ de mémoire : ces repères viennent de pages officielles lues le 19/11/2026.
   Exemple : création le 01/10/2026, clôture le 30/09/2027, rien au 31/12/2026, CA12 le 04/05/2027, CA12E le
   31/12/2027. La première année, l'entreprise fixe elle-même ses acomptes, au moins 80 % de la TVA due pour le semestre.
 - **En 2026, le régime simplifié s'applique encore** : acompte de **juillet 55 %** puis de **décembre
-  40 %** de la TVA due l'année précédente (date exacte dans l'espace professionnel), solde à la CA12.
+  40 %** de la TVA due l'année précédente, avant déduction de la TVA sur les immobilisations (date exacte dans l'espace professionnel), solde à la CA12.
   L'acompte de décembre 2026 reste donc à payer, calculé sur l'année 2025 et non sur l'estimation de
-  2026 ; il se module (demande au service des impôts) si la TVA attendue s'écarte de plus de 10 %.
+  2026 ; par exception, si l'acompte de juillet couvre déjà la TVA de 2026, il peut être suspendu, à condition de le déclarer sur le relevé 3514 avant la date limite de l'acompte (BOI-TVA-DECLA-20-20-30-20, § 260, lu le 25/12/2026), et il se module (demande au service des impôts) si la TVA attendue s'écarte de plus de 10 %.
   Pas d'acompte si la TVA versée l'année précédente est inférieure à 1 000 EUR (service-public.gouv.fr,
   fiche F23566 vérifiée le 06/11/2026).
 - **Seuils 2026 du simplifié** (service-public.gouv.fr F23566, vérifiée le 06/11/2026) : chiffre
   d'affaires N-1 jusqu'à 945 000 EUR (commerce, restauration, logement hors meublé) ou 286 000 EUR
-  (autres prestations de services, meublé compris), seuils majorés de 1 040 000 et 323 000 EUR ; la
+  (autres prestations de services, meublé compris), seuils majorés de 1 040 000 et 323 000 EUR pour l'année en cours (s'ils sont dépassés, le réel normal s'applique dès le premier jour de l'exercice et une CA3 récapitulative est due le mois suivant le dépassement : BOI-TVA-DECLA-20-20-30-10, § 100 et 120, lu le 25/12/2026) ; la
   TVA exigible de l'année doit en outre rester **inférieure à 15 000 EUR** (au-delà, réel normal
-  l'année suivante, et CA3 mensuelle). Aucun seuil de 840 000 EUR ni de 254 000 EUR dans cette fiche officielle : ne pas les citer.
+  l'année suivante, et CA3 mensuelle). Une importation ou un achat de biens dans l'Union (acquisition intracommunautaire) fait aussi passer du simplifié à la CA3 : mensuelle, ou trimestrielle sous 4 000 EUR de TVA annuelle (BOI-TVA-DECLA-20-20-30-10, § 425, lu le 25/12/2026). Aucun seuil de 840 000 EUR ni de 254 000 EUR dans cette fiche officielle : ne pas les citer.
 - **Franchise en base** (même fiche) : au 1er janvier, chiffre d'affaires N-1 d'au plus 85 000 EUR (vente,
-  logement) ou 37 500 EUR (prestations de services) **et** TVA de l'année N-1 d'au plus 15 000 EUR.
+  logement) ou 37 500 EUR (prestations de services), sans condition de montant de TVA ; sortie immédiate, en cours
+  d'année, au-delà de 93 500 EUR ou 41 250 EUR ([CGI, art. 293 B](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052488142), lu le 25/12/2026).
   Seuils inchangés pour 2026. Un traiteur ou un restaurateur est à classer selon la part vente à
-  emporter ou sur place et prestation : demander l'activité avant de choisir le seuil.
+  emporter ou sur place et prestation : l'activité décide du seuil.
 - **Quel régime pour une petite entreprise de 118 000 EUR ?** Au-dessus de la franchise, c'est le
-  simplifié si la TVA exigible reste sous 15 000 EUR et le chiffre d'affaires sous les seuils, sinon le
+  simplifié si la TVA exigible reste sous 15 000 EUR, le chiffre d'affaires sous les seuils, sans importation ni achat de biens dans l'Union, sinon le
   réel normal. En 2026, le trimestre en CA3 suppose une TVA annuelle **sous 4 000 EUR** : à
-  118 000 EUR de chiffre d'affaires, ce n'est vraisemblablement pas le cas. **Le régime en vigueur ne
-  se devine pas : le demander, ou le lire dans l'espace professionnel**, avant de dire « vous n'avez
-  rien à demander » ou « vous devez déposer ».
+  118 000 EUR de chiffre d'affaires, ce n'est vraisemblablement pas le cas. **Le régime en vigueur se
+  lit dans l'espace professionnel** ; il décide entre « vous n'avez rien à demander » et « vous devez
+  déposer ».
 
 ## Pièges fréquents
 
@@ -172,10 +284,10 @@ de mémoire : ces repères viennent de pages officielles lues le 19/11/2026.
   déclaration de décembre ou du 4e trimestre.
 - **Déclarer au trimestre à tort.** Pour une période jusqu'au 31/12/2026 : la TVA exigible de
   l'année atteint 4 000 EUR. Pour une période à compter du 01/01/2027 : le chiffre d'affaires
-  majoré des acquisitions taxables dépasse 1 000 000 EUR l'année précédente ou 1 100 000 EUR
+  majoré des achats autoliquidés et des importations dépasse 1 000 000 EUR l'année précédente ou 1 100 000 EUR
   l'année en cours (mensuelle dès le premier jour du mois du dépassement).
 - **Arrondir au centime** : la CA3 se remplit à l'euro le plus proche.
-- **Répondre oui ou non sur le mois de déclaration d'une prestation de services sans connaître l'option pour les débits** (remesure du 02/12/2026). La TVA d'un service est exigible à l'encaissement, sauf si l'entreprise a opté pour les débits : elle l'est alors à la facturation (CGI 269, 2, c, version du 01/01/2023, lu sur Légifrance le 02/12/2026). Ouvrir la réponse sur cette question (« avez-vous opté pour la TVA sur les débits ? ») avant de dire dans quelle CA3 la porter ; donner le mois dans les deux cas si la réponse manque. Les acomptes encaissés restent exigibles à l'encaissement. Le même texte est abrogé au 01/01/2027 par l'ordonnance 2025-1247, l'alinéa étant maintenu jusqu'à sa reprise par décret : à relire pour une opération de 2027.
+- **Répondre oui ou non sur le mois de déclaration d'une prestation de services sans connaître l'option pour les débits** (remesure du 02/12/2026). La TVA d'un service est exigible à l'encaissement, sauf si l'entreprise a opté pour les débits : elle l'est alors à la facturation (CGI 269, 2, c, version du 01/01/2023, lu sur Légifrance le 02/12/2026). L'option pour les débits décide de la CA3 où la porter (« avez-vous opté pour la TVA sur les débits ? ») ; tant qu'elle n'est pas connue, le mois se donne dans les deux cas. Les acomptes encaissés restent exigibles à l'encaissement. Le même texte est abrogé au 01/01/2027 par l'ordonnance 2025-1247, l'alinéa étant maintenu jusqu'à sa reprise par décret : à relire pour une opération de 2027.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -191,19 +303,12 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain. **Ne jamais avancer de
-   mémoire** une règle, un taux, un seuil, une date ou un numéro de ligne que cette fiche ou l'outil ne
-   donne pas : le lire sur la page officielle (notice 3310-NOT-CA3-SD 2026, entreprendre.service-public.gouv.fr,
-   impots.gouv.fr, bofip.impots.gouv.fr), ou dire que ce n'est pas vérifié et où le vérifier.
+2. Rien d'inventé ni tiré de la mémoire : une règle, un taux, un seuil, une date ou un numéro de ligne que ni cette fiche ni l'outil ne donnent se lit à la source officielle (notice 3310-NOT-CA3-SD 2026, entreprendre.service-public.gouv.fr,
+   impots.gouv.fr, bofip.impots.gouv.fr) ; faute de lecture, l'élément reste non vérifié, avec l'endroit où le vérifier, et ce qui manque ou reste incertain est présenté comme tel.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
 **Simple question de règle** (un seuil, une périodicité, une date limite, un arrondi) :
-répondre d'abord en une ou deux phrases, directement (le chiffre, la règle, sa source
-datée), puis seulement les détails qui servent la décision. Pas de tableau ni de liste de
-paramètres avant la réponse, et pas d'appel à `tva_ca3` quand aucun montant n'est en jeu
+pas d'appel à `tva_ca3` quand aucun montant n'est en jeu
 (les seuils sont dans « Pièges fréquents » et TVA-06 ; `{"regles": ["TVA-06"]}` rend la
 règle sourcée si la date du relevé compte). Exemple, seuil de remboursement : « Au moins
 760 EUR pour une demande au terme d'un mois ou d'un des trois premiers trimestres, au moins
@@ -211,15 +316,6 @@ règle sourcée si la date du relevé compte). Exemple, seuil de remboursement :
 se reporte sur la déclaration suivante (ligne 27 puis ligne 22, TVA-05). Ces seuils valent
 pour la CA3 : au réel simplifié (CA12), ne pas les appliquer sans vérification, le dire et
 renvoyer à l'expert-comptable. »
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -248,7 +344,7 @@ ne le passe pas : l'outil le demande, on ne met pas 0 à la place.
 | `credit_anterieur` | montant | crédit reporté de la déclaration précédente (ligne 27 → ligne 22) |
 | `remboursement_demande` | montant | remboursement demandé (ligne 26) ; `remboursement` est accepté comme alias |
 | `tva_annuelle` | montant | TVA exigible sur l'année, **obligatoire pour une période trimestrielle jusqu'au 31/12/2026** (seuil 4 000 EUR, strictement inférieur) ; à compter du 01/01/2027, n'est plus le critère (non utilisée, dit en `prudence`) |
-| `chiffre_affaires_annee_precedente` | montant | chiffre d'affaires de l'année civile précédente, hors taxe, **majoré des acquisitions taxables**, **obligatoire pour une période trimestrielle à compter du 01/01/2027** (plafond 1 000 000 EUR, comparaison stricte : 1 000 000 passe, 1 000 000,01 non) |
+| `chiffre_affaires_annee_precedente` | montant | chiffre d'affaires de l'année civile précédente, hors taxe, **majoré des achats autoliquidés et des importations**, **obligatoire pour une période trimestrielle à compter du 01/01/2027** (plafond 1 000 000 EUR, comparaison stricte : 1 000 000 passe, 1 000 000,01 non) |
 | `chiffre_affaires_annee_en_cours` | montant | même chiffre pour l'année en cours, cumulé à la fin de la période, obligatoire dans les mêmes conditions (plafond 1 100 000 EUR) |
 | `date_limite` | texte | `AAAA-MM-JJ`, lue dans l'espace professionnel |
 | `declare` | objet | totaux d'une CA3 remplie à contrôler : `tva_brute` (16), `tva_deductible` (23), `tva_due` (TD), `credit` (25), `credit_a_reporter` (27) |
@@ -288,9 +384,8 @@ autoliquidations), lignes de taux, 16, 17, 19 à 24, TD, 25 à 28. Les hypothès
 - **`echeance.etat`** : `periode_future`, `periode_en_cours`, `a_venir`, `a_verifier`
   (entre le 15 et le 24, date exacte demandée) ou `depassee`.
 - **`prudence`** : règle toute récente (CIBS), fenêtre de dépôt, divergence de sources.
-  Une règle signalée comme étant à reconfirmer demande une nouvelle lecture : le texte cité n'a pas été relu depuis 30 jours ou plus. Ne pas
-  les recopier telles quelles au client ; dire seulement, si la règle compte pour sa
-  décision, que la source est à revérifier sur Légifrance (la règle nommée par la note).
+  Une règle signalée comme étant à reconfirmer demande une nouvelle lecture : le texte cité n'a pas été relu depuis 30 jours ou plus. Cette relecture
+  se fait sur Légifrance (la règle nommée par la note) et ne concerne la personne que si la règle compte pour sa décision.
 
 ### Règles servies
 
@@ -303,7 +398,7 @@ autoliquidations), lignes de taux, 16, 17, 19 à 24, TD, 25 à 28. Les hypothès
 | TVA-05 | Report du crédit : ligne 27 → ligne 22 |
 | TVA-06 | Remboursement : 760 EUR (mois, trimestres 1 à 3), 150 EUR (décembre, T4) |
 | TVA-07 | Périodes jusqu'au 31/12/2026 : trimestrielle seulement sous 4 000 EUR de TVA annuelle |
-| TVA-07-2027 | Périodes à compter du 01/01/2027 : trimestrielle tant que le chiffre d'affaires majoré des acquisitions taxables n'a pas dépassé 1 000 000 EUR l'année précédente ni 1 100 000 EUR l'année en cours, mensuelle au-delà |
+| TVA-07-2027 | Périodes à compter du 01/01/2027 : trimestrielle tant que le chiffre d'affaires majoré des achats autoliquidés et des importations n'a pas dépassé 1 000 000 EUR l'année précédente ni 1 100 000 EUR l'année en cours, mensuelle au-delà |
 | TVA-08 | Date limite dans l'espace professionnel, fenêtre du 15 au 24 |
 | TVA-09 | Régimes : CA3 au réel normal et mini-réel, CA12 au réel simplifié (jusqu'à sa suppression, TVA-17) |
 | TVA-10 | Franchise en base : pas de CA3 |
@@ -319,7 +414,7 @@ autoliquidations), lignes de taux, 16, 17, 19 à 24, TD, 25 à 28. Les hypothès
 ### Date limite dépassée
 
 Si `echeance.etat` vaut `depassee` : dire à la personne de **déposer et payer sans
-attendre**, même en crédit (la déclaration reste due). Citer TVA-14 et TVA-15 : sans mise
+attendre**, même en crédit (la déclaration reste due) ; seule exception, quand une TVA est à payer : attendre, dans le seul mois de l'échéance, une rentrée certaine qui permet de joindre le paiement total au dépôt. Citer TVA-14 et TVA-15 : sans mise
 en demeure, majoration de 10 % des droits et intérêt de retard de 0,20 % par mois.
 L'outil ne chiffre pas ces pénalités (elles dépendent d'une mise en demeure et de la date
 de paiement) : ne pas inventer de montant, renvoyer à l'expert-comptable pour une
@@ -332,7 +427,7 @@ l'expert-comptable.
 Les taxes assimilées, les régularisations détaillées, les cases E et F du cadre A
 (exportations, livraisons intracommunautaires : l'outil les reprend dans
 `operations_sans_tva` sans case), le montant des pénalités, les régimes DOM, Corse,
-marge et sectoriels. Le dire à la personne plutôt que deviner.
+marge et sectoriels.
 
 Pour ces cases, la notice 2026 (lue le 18/11/2026) donne : **F2** pour les livraisons
 intracommunautaires exonérées à un assujetti (le numéro de TVA du client doit être valide, à vérifier
@@ -342,21 +437,18 @@ clients**, produit dans les dix jours ouvrables qui suivent le mois d'exigibilit
 (déclaration européenne de services) ne concerne que les **services** (BOI-TVA-DECLA-20-20-40, §120 et
 §230, lu le 19/11/2026).
 
-Les pénalités de TVA-14 et TVA-15 se citent avec leur source et se disent « à vérifier » si la
-personne doit agir dessus ; ne jamais en donner le montant.
-
 ## Quatre usages
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quel minimum pour un remboursement ? ») | Répondre directement avec la règle et sa source, sans questionnaire | aucun, ou `tva_ca3` en lecture de règle |
-| Objectif précis (« prépare ma CA3 d'août ») | Faire passer l'outil tout de suite avec ce qui est connu, restituer le montant à payer ou le crédit, puis les questions utiles tirées de `manquant` | `tva_ca3` |
+| Question simple (« quel minimum pour un remboursement ? ») | La règle et sa source suffisent | aucun, ou `tva_ca3` en lecture de règle |
+| Objectif précis (« prépare ma CA3 d'août ») | L'outil accepte ce qui est déjà connu ; il rend le montant à payer ou le crédit, et `manquant` nomme les faits à obtenir | `tva_ca3` |
 | Suivre une méthode (« aide-moi à faire ma TVA chaque mois ») | Proposer une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi j'ai un crédit tous les mois ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) ; sa portée ne se renforce ni ne s'affaiblit : une estimation à confirmer reste une estimation, une règle non relue reste non relue.
 
 ## Documents
 

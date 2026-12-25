@@ -1,6 +1,6 @@
 # Ressources appel d'offres public France
 
-Consultation initiale: 2026-07-04. Re-verifier en live avant chaque dossier client.
+Première consultation : 04/07/2026. À revérifier en ligne avant chaque réponse.
 
 ## Sources officielles
 
@@ -61,7 +61,7 @@ Consultation initiale: 2026-07-04. Re-verifier en live avant chaque dossier clie
 - Service-Public Entreprendre - Procédures de marchés publics :
   https://entreprendre.service-public.gouv.fr/vosdroits/F32049
 
-### Marchés privés et références sectorielles, pour comparaison ou routage
+### Marchés privés et références sectorielles, pour comparaison
 
 - Légifrance - Code civil article 1102, liberté contractuelle:
   https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032040782
@@ -82,26 +82,26 @@ Consultation initiale: 2026-07-04. Re-verifier en live avant chaque dossier clie
   https://www.marche-public.fr/Marches-publics/Definitions/Entrees/Memoire-technique.htm
 - Landot & Associés - formalisme du mémoire technique:
   https://blog.landot-avocats.net/2025/07/22/marche-public-peut-on-secarter-du-formalisme-exige-pour-la-presentation-du-memoire-technique-video-et-article-2/
-- Once For All - agregrateur privé, contexte marché seulement:
-  https://www.onceforall.com/fr-fr/
-- Tenderbolt - agregrateur privé, contexte marché seulement:
+- Once For All - site privé qui regroupe des avis, pour le contexte seulement:
+  https://onceforall.com/fr/
+- Tenderbolt - site privé qui regroupe des avis, pour le contexte seulement:
   https://www.tenderbolt.com/
 
-## Points à vérifier live
+## Points à vérifier en ligne
 
 - Date limite de remise, délai de validité et modalités de dépôt dans le DCE.
 - Signature requise ou non au stade du dépôt.
 - Pièces de candidature exigées: DUME ou DC1/DC2, attestations, références, certificats.
 - Pièces d'offre exigées: mémoire, prix, acte d'engagement, cadres, annexes.
 - Visite obligatoire, variantes, options, questions acheteur.
-- Critères, sous-criteres et pondération.
+- Critères, sous-critères et pondération.
 - Groupement, sous-traitance et qualifications réglementées.
-- Source de détection exacte: BOAMP, TED/JOUE, PLACE, profil acheteur, JAL ou
-  agregateur; ne jamais supposer que l'avis et le DCE portent les mêmes exigences.
+- Source de détection exacte: BOAMP, TED/JOUE, PLACE, profil acheteur, journal d'annonces légales ou
+  site qui regroupe des avis ; ne jamais supposer que l'avis et le DCE portent les mêmes exigences.
 - Seuils européens 2026-2027 et type d'acheteur avant de conclure à une procédure
   formalisée.
 - En cas de rejet: droits d'information, documents communicables et limites de secret
   commercial à vérifier sur CADA/DAJ avant toute demande.
 - Si la demande bascule vers un appel d'offres privé, NF P 03-001, DTU, garanties de
-  construction ou rupture de pourparlers: router hors périmètre ou limiter à une
-  comparaison sourcée.
+  construction ou rupture de pourparlers : le dire hors du sujet de cette fiche, ou s'en tenir à une
+  comparaison avec ses sources.

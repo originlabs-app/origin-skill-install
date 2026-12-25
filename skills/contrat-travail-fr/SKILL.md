@@ -4,7 +4,108 @@ description: "Rédiger ou relire un contrat de travail. Méthode professionnelle
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- CDD sans fait précis, daté et temporaire (« renfort », « pic ») : risque de requalification en CDI.
+- Licenciement économique sur le poste depuis moins de six mois : CDD pour surcroît interdit.
+- Exceptions après ce licenciement : CDD de trois mois au plus non renouvelable ou commande exceptionnelle à l'export, CSE consulté avant s'il existe.
+- Durée d'un CDD sans accord de branche : 18 mois au plus en principe, renouvellements compris.
+- CDD en attendant un salarié recruté en CDI : 9 mois au plus sans accord de branche.
+- CDD à renouveler : deux fois au plus sans accord de branche.
+- Nouveau CDD sur le même poste sans accord de branche : attendre un tiers de la durée du contrat échu, la moitié s'il a duré moins de 14 jours, en jours d'ouverture.
+- Nouveau surcroît d'activité sur le même poste : carence due, sauf accord de branche contraire.
+- CDD précédent rompu avant terme par le salarié : aucune carence, sauf accord de branche contraire.
+- Renouvellement refusé par le salarié : aucune carence pour la durée non renouvelée, sauf accord de branche contraire.
+- Temps partiel sans accord de branche étendu : 24 heures par semaine au moins, sauf dérogation.
+- Dérogations aux 24 heures : contrat de 7 jours au plus, CDD de remplacement, ou salarié en âge de retraite progressive qui le demande.
+- Autre dérogation aux 24 heures : demande écrite et motivée du salarié, pour contraintes personnelles ou pour cumuler des emplois atteignant au moins 24 heures au total.
+- Étudiant de moins de 26 ans : sa demande écrite de faire moins de 24 heures ne peut être refusée.
+- Essai d'un CDI : 2 mois au plus pour un ouvrier ou employé, 3 pour un technicien ou agent de maîtrise, 4 pour un cadre.
+- Essai d'un CDI renouvelé : 4, 6 et 8 mois au plus au total pour ces catégories.
+- Stage de fin d'études suivi d'une embauche dans les 3 mois : déduit de l'essai jusqu'à la moitié, en totalité si l'emploi correspond au stage.
+- CDD poursuivi en CDI : sa durée se déduit entièrement du nouvel essai.
+- Maladie ou accident du travail pendant l'essai : la fin recule d'autant de jours calendaires, sauf convention contraire.
+- Congés payés, congé sans solde ou fermeture pendant l'essai : report de la fin à vérifier avant toute rupture.
+- CDI rompu par l'employeur après la fin réelle de l'essai : licenciement.
+- Salarié étranger hors UE : préfet à saisir au moins 2 jours ouvrables avant l'embauche, en plus de la DPAE.
+
+## Ce qui vient de changer
+
+- Salaire au SMIC depuis le 01/12/2026 : 12,51 € brut de l'heure, soit 1 897,35 € par mois pour 35 heures.
+- Embauche sans DPAE depuis le 01/12/2026 : pénalité de 1 317 € par salarié.
+
+## Les pièges
+
+- CDD conclu sans respecter la carence : le nouveau contrat est réputé CDI.
+- Carence en cours sur un poste : autre salarié en CDD et intérimaire interdits aussi.
+- Embauche en CDI pendant la carence : possible.
+- Temps partiel sans répartition écrite des horaires : présumé à temps complet, rappel de salaire possible.
+- Essai d'un CDD : jamais renouvelable, même d'un commun accord.
+- Essai d'un CDI à renouveler : il faut l'accord du salarié, un accord de branche étendu et une clause au contrat.
+- Fin d'essai à dater : compter en jours calendaires, sauf convention ou contrat contraire.
+- CDI refusé en fin de CDD : la prime n'est perdue que si l'emploi est le même ou similaire et la rémunération au moins équivalente.
+- CDI proposé à horaire réduit au même taux horaire : prime à prévoir si le salarié refuse.
+- Heures complémentaires sans accord collectif : un dixième de la durée du contrat au plus.
+- Heures complémentaires avec accord d'entreprise ou, à défaut, de branche étendu : jusqu'au tiers au plus.
+- Heures complémentaires dans tous les cas : total sous 35 heures par semaine, ou sous la durée conventionnelle plus basse.
+- Besoin d'heures au-delà : avenant relevant la durée du contrat, ou complément d'heures si la branche le permet.
+- CDD remis en retard : un mois de salaire au plus, mais pas de CDI pour ce seul motif.
+- Délai de remise du CDD : 2 jours ouvrables après l'embauche, samedi compté.
+- Modification économique proposée en recommandé avec avis de réception : le silence du salarié vaut acceptation un mois après réception, quinze jours en redressement ou liquidation judiciaire.
+
+## Ce qu'on oublie de lui dire
+
+- Embauche à déclarer : DPAE au plus tôt 8 jours avant, au plus tard avant la prise de poste.
+- DPAE le jour même : en ligne avant l'arrivée du salarié (Net-Entreprise, ou Urssaf pour une première embauche).
+- DPAE volontairement omise : délit, 45 000 € et 3 ans de prison, 225 000 € pour une société.
+- Salarié dissimulé : 6 mois de salaire dus à la rupture.
+- Recours irrégulier au CDD : 3 750 € d'amende, 18 750 € pour une société.
+- Écrit, motif, remise, renouvellement ou carence du CDD non respectés : sanctions analogues.
+- CDD requalifié par le juge : en principe au moins un mois de salaire.
+- Prime de fin de CDD : 10 % du brut total, 6 % si un accord le prévoit contre un accès à la formation.
+- CDD poursuivi en CDI : pas de prime de fin de contrat.
+- Congés non pris en fin de CDD : au moins un dixième du brut total, même sans prime et quelle que soit la durée.
+- Congés non pris quand le CDD devient CDI : jours gardés, sans indemnité.
+- CDI proposé en fin de CDD : à notifier avant le terme, en recommandé avec avis de réception, contre décharge ou par un moyen donnant date certaine.
+- Proposition de CDI en fin de CDD : délai de réflexion raisonnable et mention que le silence vaut rejet.
+- CDI refusé après un CDD : à signaler en ligne à France Travail, pas seulement en DSN, dans le mois suivant le refus ou la fin du délai de réflexion.
+- Refus à signaler : CDI écrit, emploi identique ou similaire, rémunération au moins équivalente, durée équivalente, mêmes classification et lieu de travail.
+- Deux CDI refusés dans les 12 mois avant la fin du CDD : plus de droit au chômage pour le salarié.
+- Heures complémentaires sans taux conventionnel : majorées de 10 % jusqu'au dixième, de 25 % au-delà.
+- Nouvel embauché : informations principales dues au plus tard le 7e jour calendaire, jour d'embauche compris.
+- Autres informations au nouvel embauché : sous un mois.
+- Nouvel embauché : à inscrire au registre unique du personnel dès l'embauche.
+- Prise de poste : visite d'information et de prévention sous trois mois en principe.
+- CDD sur poste à risques sans formation renforcée à la sécurité : faute inexcusable présumée en cas d'accident.
+- Mutuelle d'entreprise : à proposer dès l'embauche, payée au moins à 50 % par l'employeur.
+- CDD de 3 mois ou moins ou temps partiel jusqu'à 15 heures par semaine : dispense de mutuelle sur demande à l'embauche, si le salarié a une mutuelle individuelle responsable ou, en CDD, si le régime d'entreprise le prévoit.
+- Congé supplémentaire de naissance : 1 ou 2 mois, chaque période à débuter en principe dans les 9 mois de la naissance ou de l'arrivée de l'enfant.
+- Enfant né entre le 01/01 et le 31/05/2026 : congé supplémentaire à débuter au plus tard le 31/03/2027.
+- Congé supplémentaire de naissance demandé dans ces délais : prévenu 1 mois avant (parfois 15 jours hors maternité), l'employeur ne peut refuser.
+- CDD de remplacement : terme reportable jusqu'au surlendemain du retour du remplacé ; un retour anticipé n'avance pas un terme précis.
+
+---
+
+## La méthode complète
 
 # Rédiger ou relire un contrat de travail
 
@@ -21,14 +122,14 @@ Quand **ne pas** l'utiliser : intérim, apprentissage, contrat de professionnali
 particulier employeur, fonction publique, détachement complet ; la rupture du contrat
 (fiches `rupture-periode-essai-fr`, `rupture-conventionnelle-fr`,
 `licenciement-employeur-fr`) ; la validité d'une clause de non-concurrence, de mobilité
-ou d'un forfait-jours, ou les minima de la convention collective : le dire et orienter
-vers un juriste en droit du travail.
+ou d'un forfait-jours, ou les minima de la convention collective : ces sujets dépassent la fiche et se font
+confirmer par un juriste en droit du travail.
 
 ## À vérifier dès le début
 
 - **Interdits du CDD.** Aucun CDD pour pourvoir durablement un emploi permanent (L1242-1) ni pour remplacer un salarié en grève (L1242-6, 1°). Les travaux particulièrement dangereux figurant sur la liste réglementaire sont interdits en CDD. Seuls ces travaux peuvent faire l’objet de la dérogation administrative prévue par L1242-6, 2°. Un surcroît d’activité sur un poste concerné dans les six mois suivant un licenciement économique est interdit sauf exceptions (L1242-5). Ouvrir [Motifs et interdits du CDD](references/motifs-recours-cdd.md) pour les faits, les dérogations et les durées.
 - **Pièges immédiats.** Vérifier le motif réel avant de calculer la durée. Un motif vague, une absence d’écrit, une période d’essai non stipulée, un temps partiel sans répartition et la poursuite après le terme appellent des réponses différentes. Distinguer l’essai du contrat, l’essai professionnel et la période probatoire (Service Public F1643).
-- **Répondre.** Donner d’abord le point qui change la décision, avec la règle datée et son lien. Si un fait décisif manque, expliquer les cas possibles et poser une question à la fin. Expliquer ce que l’outil a calculé et ce qui reste à vérifier, notamment les interdits du recours au CDD.
+- **Répondre.** Le calcul de l’outil ne couvre pas tout : les interdits du recours au CDD restent à vérifier.
 - **Choisir ou relire.** Ouvrir [Méthode : choisir CDI ou CDD en cinq questions](references/methode-choix-cdi-cdd.md) pour comparer les deux contrats, [Méthode : relire un contrat de travail en trois passes](references/methode-relecture-contrat.md) pour une pièce existante, et [Clauses sensibles et langue](references/clauses-sensibles.md) pour une clause, la langue du contrat ou un indice de discrimination.
 - **Embaucher ou modifier.** Ouvrir [Informations complémentaires à contrôler à l’embauche](references/cdi-cdd.md) pour les formalités, les informations à transmettre, le support, le SMIC applicable, un poste à risques, un départ à l’étranger, le temps partiel, la carence ou une modification pour motif économique.
 - **Relire avant de conclure.** Ouvrir [QUALITY / CHECKS](references/checks.md) pour les contrôles, [Glossaire](references/glossaire.md) pour les termes et [Liens et vérification en ligne](references/liens-ressources.md) pour les textes à vérifier.
@@ -44,7 +145,7 @@ temporaire, dans les cas de l'art. L1242-2 : remplacement d'un salarié absent o
 temporaire d'activité, emploi saisonnier ou d'usage, remplacement d'un chef d'entreprise ou d'exploitation,
 objet défini pour ingénieurs et cadres (sur accord) ; jamais pour pourvoir durablement un emploi permanent.
 La fin du CDD qui remplace plusieurs salariés à la fois (un CDD par salarié remplacé depuis le 13/04/2025) a
-été signalée le 27/09/2026 sans que le texte en vigueur soit relu : le relire avant un tel remplacement.
+été signalée le 27/09/2026 sans que le texte en vigueur ait été relu : cette règle reste à confirmer sur le texte en vigueur avant un tel remplacement.
 
 - **Écrit et mentions** (L1242-12) : motif précis, et sinon le CDD est réputé CDI ; nom et qualification de
   la personne remplacée ; date du terme et clause de renouvellement (ou durée minimale si le terme est
@@ -70,8 +171,8 @@ La fin du CDD qui remplace plusieurs salariés à la fois (un CDD par salarié r
   travaux urgents de sécurité ; emploi saisonnier ou d'usage ; remplacement d'un chef d'entreprise ou d'un
   exploitant (L1242-2, 4° et 5°) ; contrat de L1242-3 (emploi aidé, formation) ; rupture anticipée à
   l'initiative du salarié ; refus du renouvellement par le salarié, pour la durée non renouvelée. Un nouvel
-  accroissement d'activité n'en fait pas partie. Les citer quand la question porte sur la carence, puis
-  demander si l'un de ces cas ou un accord de branche s'applique.
+  accroissement d'activité n'en fait pas partie. L'un de ces cas ou un accord de branche
+  change la réponse.
 - **Indemnité de fin de contrat** : **10 %** de la rémunération brute totale versée (L1243-8), **6 %** si un
   accord de branche étendu ou d'entreprise le prévoit contre un accès à la formation (L1243-9). Pas due
   (L1243-10) : saisonnier, usage ou contrat relevant de L1242-3, sauf dispositions conventionnelles plus favorables ; jeune pendant ses vacances, refus d'un CDI équivalent, faute grave,
@@ -86,8 +187,8 @@ impératives, réductibles par accord ou contrat, jamais augmentées (L1221-22) 
 | Agents de maîtrise et techniciens | 3 mois | 6 mois |
 | Cadres | 4 mois | 8 mois |
 
-Si la catégorie professionnelle est inconnue, donner les plafonds par catégorie avant de demander
-la classification et la convention collective. La durée initiale doit rester au plus égale au plafond initial et la durée initiale ajoutée au
+Le plafond dépend de la catégorie professionnelle, qui se lit dans la classification et la convention
+collective. La durée initiale doit rester au plus égale au plafond initial et la durée initiale ajoutée au
 renouvellement au plus égale au plafond total. Vérifier si la branche permet le renouvellement.
 
 Le renouvellement n'est possible **qu'une fois**, si un accord de branche étendu le prévoit et que le contrat
@@ -97,8 +198,8 @@ le 09/10/2026). Un stage de fin d'études suivi d'une embauche dans les **3 mois
 limite de **la moitié**, en totalité si l'emploi correspond aux activités du stage (L1221-24) ; un CDD
 poursuivi en CDI se déduit entièrement (L1243-11). Un essai exprimé en jours, en semaines ou en mois se
 décompte en **jours calendaires** (fériés et chômés compris), sauf convention ou contrat contraire
-(Service-Public F1643, relue le 29/11/2026). Si une date de fin est demandée, donner la fin
-de l’essai initial à minuit, puis la fin conditionnelle en cas de renouvellement valable. Vérifier
+(Service-Public F1643, relue le 29/11/2026). L’essai initial finit à minuit ;
+un renouvellement valable ouvre une seconde date de fin, conditionnelle. Vérifier
 la durée de renouvellement prévue dans la branche et le contrat avant de calculer cette seconde date.
 Un arrêt maladie, un accident du travail ou une maladie professionnelle qui suspend le contrat
 reporte la fin de l’essai de la durée exacte de l’absence, en jours calendaires sauf disposition
@@ -149,9 +250,7 @@ moins **25 %** (L3123-22).
   60 %, ou 70 % si l’un des deux constats relève de ce cas, pour les procédures engagées à compter de
   la date fixée par décret et au plus tard du 01/01/2027 (loi n° 2026-534, art. 77 ; date anticipée à vérifier).
   Suppression des aides publiques jusqu’à 5 ans et fermeture jusqu’à 3 mois possibles (F31490). Le salarié dont l'emploi a été dissimulé a droit, à la rupture, à une
-  indemnité forfaitaire de 6 mois de salaire (L8223-1, lu le 29/11/2026). Pour toute question sur le délai,
-  donner la fenêtre, le canal et les risques d’omission. Si la date est connue, calculer les échéances ;
-  si elle manque, la demander uniquement quand une échéance précise est souhaitée.
+  indemnité forfaitaire de 6 mois de salaire (L8223-1, lu le 29/11/2026).
 - **Informations au salarié** (R1221-34, R1221-35) : identité des parties, lieu de travail, poste, date
   d'embauche, terme d'un CDD, essai, rémunération, durée du travail **au plus tard le 7e jour calendaire**
   (jour d'embauche compté) ; les autres rubriques (formation, congés, procédure de rupture, conventions,
@@ -165,6 +264,19 @@ moins **25 %** (L3123-22).
   (décret n° 2026-1082 du 25/11/2026, lu le 29/11/2026) ; 12,31 € (1 867,02 €) du 01/06 au 30/11/2026
   (arrêté du 22/05/2026) ; 12,02 € du 01/01 au 31/05/2026 (décret n° 2025-1228). Prendre le montant à la date
   d'embauche, le revérifier avant de signer, et lire le minimum de la convention collective.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- **Carence non respectée** : le nouveau CDD conclu trop tôt sur le même poste est réputé à durée indéterminée ([L1245-1](https://code.travail.gouv.fr/code-du-travail/l1245-1), qui vise L1244-3-1, L1244-4-1 et les stipulations de branche sur la carence), en plus de l'amende pénale de 3 750 € ([L1248-11](https://code.travail.gouv.fr/code-du-travail/l1248-11)). Si ni l'accord de branche ni une exception de L1244-4-1 ne dispense de carence, la date de début se décale ou l'embauche se fait en CDI (lu le 25/12/2026).
+- La carence vise le **poste** du salarié dont le CDD a pris fin : changer de personne ne l'efface pas, et l'intérim sur ce poste est interdit pendant le même délai ([L1244-3](https://code.travail.gouv.fr/code-du-travail/l1244-3)). Une embauche en CDI n'est pas visée par ce texte. Les exceptions de L1244-4-1 et un accord de branche étendu peuvent modifier ou écarter ce délai (lu le 25/12/2026).
+- **Complémentaire santé** : l'employeur privé (entreprise ou association, pas le particulier employeur) propose une couverture collective à ses salariés et paie au moins 50 % de la cotisation ([Service Public F33754](https://www.service-public.gouv.fr/entreprendre/vosdroits/F33754), vérifiée le 20/01/2026). Le salarié peut demander une dispense à l'embauche, notamment s'il est déjà couvert. En CDD de 3 mois ou moins ou à temps partiel jusqu'à 15 heures par semaine, il lui faut en principe une mutuelle individuelle responsable. Exception : si l'accord ou la décision de l'employeur qui met en place la couverture prévoit une dispense pour les CDD de moins de 12 mois, l'employeur doit l'accepter, même sans autre mutuelle. Avec une mutuelle individuelle, la dispense s'arrête à l'échéance de ce contrat ([F20740](https://www.service-public.gouv.fr/particuliers/vosdroits/F20740)). Le salarié en contrat court qui a fait valoir la dispense prévue au deuxième alinéa du III de l'article L911-7 du Code de la sécurité sociale a droit à un versement santé de l'employeur, même sans accord collectif. Pour les contrats courts ou à temps partiel sous certains seuils, ce versement peut aussi remplacer d'office la couverture si un accord de branche le prévoit, ou un accord d'entreprise à défaut d'accord de branche ou si la branche le permet, ou encore par décision unilatérale de l'employeur, sauf si ces salariés sont déjà couverts à titre collectif et obligatoire. Dans tous les cas, le salarié justifie d'un contrat responsable, et le versement ne se cumule pas avec la complémentaire santé solidaire, une couverture collective obligatoire (même comme ayant droit) ou une couverture aidée par une collectivité publique ; seuils et montant sont encadrés par décret (article L911-7-1 du Code de la sécurité sociale, lu le 25/12/2026).
+- **Refus d'un CDI et prime de fin de contrat** : le refus ne supprime la prime que si le CDI porte sur le même emploi ou un emploi similaire, avec une rémunération au moins équivalente ([L1243-10](https://code.travail.gouv.fr/code-du-travail/l1243-10)). Un CDI à horaire réduit au même taux horaire baisse le salaire mensuel : la prime reste alors à prévoir si le salarié le refuse. La proposition à signaler à France Travail obéit à des critères plus larges : écrit, même emploi ou emploi similaire, rémunération au moins équivalente, durée de travail équivalente, même classification, même lieu de travail ([L1243-11-1](https://code.travail.gouv.fr/code-du-travail/l1243-11-1), [Service Public F40](https://www.service-public.gouv.fr/particuliers/vosdroits/F40), lus le 25/12/2026).
+- **Congés payés en fin de CDD** : les congés que le salarié n'a pas pu prendre se paient par une indemnité compensatrice d'au moins un dixième de la rémunération brute totale perçue pendant le contrat, quelle que soit sa durée ([L1242-16](https://code.travail.gouv.fr/code-du-travail/l1242-16), [Service Public F2931](https://www.service-public.gouv.fr/particuliers/vosdroits/F2931), vérifiée le 10/04/2026). Elle est distincte de la prime de fin de contrat : les exclusions de L1243-10 ne la suppriment pas. Elle n'est pas versée si le CDD se poursuit en CDI, le salarié gardant alors ses jours acquis (lu le 25/12/2026).
+- **Proposer un CDI à la fin d'un CDD** : la proposition se notifie avant le terme, par lettre recommandée avec avis de réception, remise en main propre contre décharge ou tout autre moyen donnant date certaine ; elle fixe un délai de réflexion raisonnable et indique que l'absence de réponse vaut rejet ([R1243-2](https://code.travail.gouv.fr/code-du-travail/r1243-2)). Si le salarié refuse, l'employeur a un mois pour le signaler en ligne à France Travail, à compter du refus exprès ou de la fin du délai de réflexion, en justifiant les critères de L1243-11-1 ; la mention en DSN ne suffit pas, et France Travail peut demander des compléments à fournir sous quinze jours ([France Travail](https://www.francetravail.fr/employeur/vos-declarations-et-cotisations/informer-ft-refus-cdi.html), lus le 25/12/2026). Enjeu pour le salarié : deux refus de CDI dans les 12 mois précédant la fin du CDD ferment le droit à l'allocation chômage ([Service Public F40](https://www.service-public.gouv.fr/particuliers/vosdroits/F40)).
+- **Étudiant sous 24 heures** : pour le salarié de moins de 26 ans qui poursuit ses études, la durée inférieure, compatible avec ses études, est de droit à sa demande ([L3123-7](https://code.travail.gouv.fr/code-du-travail/l3123-7)). La demande est écrite et argumentée, et l'employeur ne peut pas la refuser ([Service Public F32428](https://www.service-public.gouv.fr/particuliers/vosdroits/F32428), vérifiée le 19/11/2026). La dérogation ne vaut que si la demande vient du salarié : la faire signer avant le contrat et la garder avec un justificatif d'âge et de scolarité (lu le 25/12/2026).
+- **Plafond des heures complémentaires** : sans accord collectif, elles ne dépassent pas le dixième de la durée hebdomadaire ou mensuelle prévue au contrat ([L3123-28](https://code.travail.gouv.fr/code-du-travail/l3123-28)) ; un accord d'entreprise ou, à défaut, de branche étendu peut porter cette limite jusqu'au tiers, jamais au-delà ([L3123-20](https://code.travail.gouv.fr/code-du-travail/l3123-20)). Dans tous les cas, la durée accomplie reste inférieure à la durée légale de 35 heures par semaine, ou à la durée conventionnelle si elle est plus basse ([L3123-9](https://code.travail.gouv.fr/code-du-travail/l3123-9)). À défaut de taux conventionnel, la majoration est de 10 % jusqu'au dixième et de 25 % au-delà ([Service Public F32428](https://www.service-public.gouv.fr/particuliers/vosdroits/F32428), vérifiée le 19/11/2026). Un besoin d'heures qui dépasse ce plafond passe par un avenant qui relève la durée du contrat, ou par un complément d'heures si la branche le permet (lu le 25/12/2026).
+- **Congé supplémentaire de naissance du salarié remplacé** : après son congé de maternité, de paternité ou d'adoption, chaque parent peut prendre un ou deux mois de plus, en une fois ou en deux périodes d'un mois ([L1225-46-2](https://code.travail.gouv.fr/code-du-travail/l1225-46-2)). Chaque période débute dans les neuf mois de la naissance ou de l'arrivée de l'enfant, délai allongé si le congé précédent l'a été ([D1225-11-3](https://code.travail.gouv.fr/code-du-travail/d1225-11-3)) ; pour un enfant né entre le 01/01 et le 31/05/2026, les neuf mois courent à compter du 01/07/2026, soit jusqu'au 31/03/2027 ([Service Public F39687](https://entreprendre.service-public.gouv.fr/vosdroits/F39687), vérifiée le 02/11/2026, et [F39685](https://www.service-public.gouv.fr/particuliers/vosdroits/F39685), vérifiée le 03/06/2026). Le salarié prévient l'employeur au moins un mois avant le début, par lettre recommandée avec avis de réception ou remise contre récépissé, y compris pour enchaîner après une maternité ; quinze jours suffisent si le congé suit immédiatement un congé de paternité ou d'adoption et débute dans le mois suivant la naissance ou l'arrivée ([D1225-11-4](https://code.travail.gouv.fr/code-du-travail/d1225-11-4)). Délai respecté, l'employeur ne peut ni refuser ni reporter le congé. Le CDD de remplacement à terme précis ne se prolonge pas tout seul : le renouveler par avenant soumis au salarié avant son terme (lu le 25/12/2026).
+- **Report du terme du CDD de remplacement** : quand le CDD remplace un salarié absent ou dont le contrat est suspendu, ou un chef d'entreprise ou d'exploitation (L1242-2, 4° et 5°), l'employeur peut reporter le terme initialement fixé jusqu'au surlendemain du jour où la personne remplacée reprend son emploi, pour assurer la passation ; ce n'est pas une obligation ([L1243-7](https://code.travail.gouv.fr/code-du-travail/l1243-7)). À l'inverse, si la personne remplacée revient plus tôt que prévu, un CDD à terme précis court jusqu'à sa date de fin, sauf accord des parties ou autre cas légal de rupture anticipée ([L1243-1](https://code.travail.gouv.fr/code-du-travail/l1243-1)). Si la date de retour est incertaine, conclure le CDD sans terme précis, avec une durée minimale : il prend fin avec l'absence ([L1242-7](https://code.travail.gouv.fr/code-du-travail/l1242-7), lus le 25/12/2026).
 
 ## Exemples chiffrés
 
@@ -199,7 +311,7 @@ moins **25 %** (L3123-22).
 - **Oublier de déduire un stage ou un CDD précédent** de la période d'essai.
 - **Temps partiel sans répartition des horaires**, ou sous 24 heures par semaine sans accord ni dérogation écrite (L3123-27, L3123-7).
 - **Enchaîner des CDD sur le même poste** sans respecter la carence (tiers ou moitié de la durée échue, en jours d'ouverture).
-- **Non-concurrence** : rappeler les conditions cumulatives et signaler les points à faire vérifier.
+- **Non-concurrence** : les conditions de validité sont cumulatives.
   La clause doit être indispensable à la protection des intérêts légitimes de l’entreprise, limitée dans
   le temps et l’espace, adaptée aux spécificités de l’emploi et assortie d’une contrepartie financière.
   Un critère manquant rend la clause non valable ; une contrepartie dérisoire équivaut à une absence.
@@ -223,21 +335,9 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent).
+1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et sa date (les outils les donnent).
 2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -252,7 +352,7 @@ fiches `rupture-periode-essai-fr`, `rupture-conventionnelle-fr` et
 | `delais_rh_calculer` (`embauche`, `cdd`, `essai`) | Dater la DPAE, les deux délais d’information du salarié, la remise du CDD, la carence et la fin de l’essai sans absence | Les dates nécessaires au calcul sont connues |
 | `indemnites_calculer` (`fin_cdd`) | Calculer l'indemnité de fin de CDD sur la rémunération brute totale | Un CDD se termine |
 | `convention_collective` (nom servi : `originskill_convention_collective`) | Retrouver la convention collective de l'employeur (IDCC) et lire le texte daté de la clause utile (`theme`, par exemple `periode_essai`) : durées d'essai, préavis et minima conventionnels peuvent différer du Code du travail. IDCC lu en direct (DSN, en retard de plusieurs mois) ou fourni par le client ; intitulé et texte ne sortent qu'une fois vérifiés par la veille sur KALI, sinon IDCC, lien KALI et manquant, jamais devinés | Une clause conventionnelle s'applique ou peut s'appliquer, ou le client ne sait pas quelle convention le lie |
-| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, renvoyer vers le texte de la convention sur Légifrance (liste des IDCC) sans citer d'article de mémoire.** |
+| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le texte de la convention se lit sur Légifrance (liste des IDCC), sans citer d'article de mémoire.** |
 | `parametres_sociaux` (nom servi : `originskill_parametres_sociaux`) | Lire le SMIC horaire et mensuel (35 h) à la date d'embauche pour vérifier le plancher de rémunération, et le PASS. Seule une valeur vérifiée sort un chiffre (SMIC 2026 et PASS 2026, vérifiés le 29/09/2026) ; une valeur non vérifiée sort en manquant avec le lien officiel, sans chiffre ; ne rend ni taux de cotisation ni coût employeur | Un seuil ou un plancher exprimé en SMIC ou en PASS doit être chiffré |
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /
@@ -264,13 +364,13 @@ dit ce qu'il ne contrôle pas (clauses sensibles, minima conventionnels, motif r
 | Usage | Attitude | Outils |
 | --- | --- | --- |
 | Question simple (« essai d'un cadre ? ») | Répondre avec la règle et sa source | `situation_verifier` si un contrôle aide |
-| Objectif précis (« relis ce CDD ») | Faire passer l'outil, restituer ce qui est à corriger, puis les questions tirées de `manquant` | `situation_verifier`, `delais_rh_calculer` |
-| Suivre une méthode (« aide-moi à embaucher ») | Proposer le choix CDI/CDD puis la relecture ; la personne choisit le rythme | les trois, selon l'étape |
+| Objectif précis (« relis ce CDD ») | L'outil repère ce qui est à corriger ; `manquant` donne les faits qui lui manquent | `situation_verifier`, `delais_rh_calculer` |
+| Suivre une méthode (« aide-moi à embaucher ») | Deux méthodes servent ici, le choix CDI/CDD et la relecture ; la personne choisit le rythme | les trois, selon l'étape |
 | Explorer (« c'est quoi un CDD d'usage ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

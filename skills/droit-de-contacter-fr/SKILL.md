@@ -4,7 +4,95 @@ description: "Ai-je le droit de contacter ce prospect ?. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Particulier appelé sans contrat en cours lié à l'offre : consentement préalable obligatoire depuis le 11 août 2026, sauf offre de presse (L223-1 C. conso.).
+- Particulier sous contrat en cours : appel possible sans consentement si l'offre se rattache au contrat, le complète ou l'améliore.
+- Contrat en cours au lien même évident : sans consentement, client seulement « possible » tant que l'objet écrit du contrat n'est pas comparé à l'offre.
+- Particulier sans achat, e-mail ou SMS : consentement préalable obligatoire (L34-5 CPCE).
+- Particulier déjà client, e-mail ou SMS : permis par la loi sans consentement si l'adresse a été recueillie directement lors d'une vente, si l'offre est analogue à ce qu'il a acheté et de la même entreprise, et si l'opposition a été offerte à la collecte puis dans chaque message.
+- Exception client dont une condition manque : consentement obligatoire, car offrir l'opposition au premier envoi ne rattrape rien.
+- Opposition déjà exprimée : elle arrête tout, quel que soit le canal.
+- Rénovation énergétique, énergie renouvelable ou adaptation du logement : appels interdits même avec consentement, sauf contrat en cours lié (L223-1) ou rappel demandé, dans les cinq jours ouvrables et sur ce seul objet (CNIL).
+- Formation payée par le CPF : prospection interdite par téléphone, SMS, courriel ou réseau social, même avec accord, sauf formation en cours liée (C. trav. L6323-8-1).
+- Professionnel, offre en rapport avec sa fonction : e-mail ou appel sans consentement préalable, s'il a été informé de cet usage et peut s'opposer simplement et gratuitement (CNIL ; RGPD, art. 6.1.f).
+- Professionnel, offre sans rapport avec sa fonction : consentement obligatoire.
+- Courrier postal : pas de consentement, si la personne a été informée et a pu s'opposer dès la collecte, puis à chaque envoi (CNIL).
+- Rappel demandé par un particulier : permis sans autre consentement dans les cinq jours ouvrables, sur le seul objet de la demande (R223-4).
+- Rappel hors délai ou pour une autre offre : les règles du démarchage téléphonique s'appliquent.
+- Fichier clients cédé ou repris avec un fonds de commerce : l'exception client pour l'e-mail et le SMS ne suit pas.
+- Adresse nominative, même publiée : c'est une donnée personnelle.
+- Adresse générique (contact@, standard) : ce n'est pas une donnée personnelle.
+- Adresse déduite d'un schéma (prenom.nom@société) ou prise sur un profil à visibilité limitée : mise en balance au cas par cas (CNIL, 16/10/2026).
+
+## Ce qui vient de changer
+
+- Refus pendant un appel : fin immédiate et plus aucun contact, l'ancien délai de 60 jours ayant disparu le 11 août 2026 (L221-16).
+- Bloctel, supprimé le 11 août 2026 : un fichier « nettoyé Bloctel » ne vaut pas consentement.
+- Consentement à être appelé : valable un an au plus.
+- Consentement à être appelé ou demande de rappel : preuve à garder trois ans.
+- Adaptation du logement au vieillissement ou au handicap : appels interdits depuis le 11 août 2026, sauf contrat en cours lié ou rappel demandé.
+- Rénovation énergétique, énergie renouvelable ou adaptation du logement par messagerie, courriel ou réseau social : interdit hors contrat en cours (L223-8).
+- Travaux énergétiques ou d'adaptation du logement démarchés par voie électronique : amende jusqu'à 75 000 € (personne physique) ou 375 000 € (société) depuis le 2 juillet 2025 (L242-16-1).
+- SMS promotionnel : accord préalable et envoi entre 8 h et 21 h 30 depuis le 1er mars 2026, sinon l'acheminement peut être coupé (charte af2m, règle professionnelle, présentée sans exception client).
+
+## Les pièges
+
+- « J'ai acheté le fichier, donc j'ai le droit » : e-mail et SMS vers un particulier exigent un consentement exprès, recueilli par le vendeur et nommant l'acheteur (CNIL).
+- Fichier acheté : sa provenance doit être prouvée.
+- Fichier acheté : le vendeur en retire les refus avant la remise.
+- Repreneur sans consentement à son nom : il le recueille lui-même avant tout e-mail ou SMS de prospection vers un particulier.
+- Fichier repris, client professionnel : pas de consentement si l'offre a un rapport avec sa profession, s'il a été informé et peut s'opposer (CNIL).
+- Repreneur qui vend lui-même à un client repris : l'exception client revient pour ses offres analogues, si l'adresse est recueillie lors de cette vente et l'opposition offerte à ce moment, puis dans chaque message.
+- Rachat des titres d'une société, qui reste le même vendeur : cas différent, à faire confirmer.
+- Compte sans achat, devis non signé, demande d'information ou inscription à une lettre : ce n'est pas un client.
+- « Client sous contrat, je peux tout lui proposer » : une assurance d'une autre nature, par exemple, exige un consentement.
+- Message demandant l'accord, avec une petite offre : la moindre promotion peut le faire requalifier en prospection (CNIL).
+- Rappel demandé, cinq jours ouvrables : le samedi compte, pas le dimanche ni les jours fériés habituellement non travaillés.
+- Rappel demandé, date limite : compter sans le jour de la demande, puis viser la veille ouvrable, car la règle reste incertaine.
+- Appel le week-end, un jour férié ou hors plage : possible si le consommateur a explicitement accepté une date et un horaire précis, preuve à l'appui (L223-1).
+- « La presse échappe à tout » : elle est dispensée de consentement, pas d'horaires (D223-9).
+- Offre personnelle présentée comme professionnelle : elle reste soumise au consentement.
+
+## Ce qu'on oublie de lui dire
+
+- Démarchage téléphonique irrégulier : amende jusqu'à 75 000 € (personne physique) ou 375 000 € (société) (L242-16).
+- Contrat conclu après un appel non conforme ou un démarchage électronique interdit de travaux : il est nul, la vente est perdue (L223-1 ; L242-16-1).
+- Appels aux particuliers, rappels demandés compris : du lundi au vendredi hors jours fériés, 10 h-13 h et 14 h-20 h, heure du consommateur (D223-9).
+- Même particulier : quatre appels ou tentatives au plus en trente jours (D223-9).
+- Oui oral au téléphone : le client n'est engagé qu'après avoir signé l'offre confirmée sur papier ou support durable (L221-16).
+- Oppositions reçues : une liste repoussoir les conserve d'une campagne à l'autre (RGPD, art. 21).
+- Accord pour appeler un particulier : la demande indique l'appelant, les biens ou services, la durée, le retrait à tout moment et l'accès à la preuve (R223-1).
+- Accord pour les appels : case pré-cochée interdite, conditions générales insuffisantes ; case dédiée, séparée de l'accord e-mail, conseillée (CNIL).
+- Coordonnée obtenue ailleurs : information et source dues au premier message, un mois au plus après l'obtention (RGPD, art. 14).
+- Mention pour une coordonnée obtenue ailleurs : base juridique, intérêt légitime, catégories de données, destinataires, durée de conservation, droits et réclamation à la CNIL.
+- Coordonnée collectée auprès de la personne : information due dès la collecte (RGPD, art. 13).
+- Prospect collecté et silencieux depuis plus de trois ans : à sortir du fichier, sauf durée différente justifiée (CNIL).
+- Client dont la relation est finie depuis plus de trois ans : à sortir du fichier, sauf durée différente justifiée (CNIL).
+- Mineurs, santé, secteurs réglementés, assurance, services financiers, personnes hors Union européenne : avis humain nécessaire.
+
+---
+
+## La méthode complète
 
 # Ai-je le droit de contacter ce prospect ?
 
@@ -18,7 +106,7 @@ license: CC-BY-4.0
 
 Quand **ne pas** l'utiliser : rédiger le message, choisir le meilleur canal, prospecter à
 l'étranger, utiliser un automate d'appel (hors périmètre de cette version), traiter une
-plainte ou un contrôle de la CNIL ou de la DGCCRF. Le dire. Le **SMS** suit la même règle
+plainte ou un contrôle de la CNIL ou de la DGCCRF. Le **SMS** suit la même règle
 que le courriel (article L34-5 et page CNIL citée plus bas : consentement préalable,
 exception client, opposition) : l'outil ne le qualifie pas, mais la règle se donne.
 
@@ -29,10 +117,9 @@ particulier), **par quel canal** (e-mail, téléphone, courrier), **quelle relat
 client, ancien client) et **quelle offre**. Viennent ensuite l'origine de la coordonnée et
 la date du contact.
 
-**Fait décisif absent : le demander avant de conclure.** Si la réponse change selon un fait
-que la question ne donne pas (particulier ou professionnel, ce que contient le formulaire
-rempli, un achat a-t-il eu lieu, l'opposition a-t-elle été offerte), ne pas ouvrir par « oui »
-ni « non » : poser la question, puis donner chaque branche.
+**Faits qui changent la réponse et que la question ne donne souvent pas** : particulier ou
+professionnel, ce que contient le formulaire rempli, un achat a-t-il eu lieu, l'opposition
+a-t-elle été offerte.
 
 **Fichier de plusieurs segments : trier avant de compter.** Classer chaque segment (client avec
 vente, client sous contrat en cours, prospect avec accord, compte sans achat, adresse
@@ -64,8 +151,7 @@ est établie ». Ne jamais trancher seul un cas douteux.
   2026** (le nouvel article L223-1 n'en parle plus ; service-public.gouv.fr, 11/08/2026) : un fichier « nettoyé Bloctel » ne vaut pas
   consentement et on n'invite plus personne à le consulter. **Contrat en cours** : l'appel
   doit avoir un rapport avec l'objet du contrat (produit ou service afférent, complémentaire
-  ou qui l'améliore) ; une assurance d'une autre nature n'est pas acquise : donner les deux
-  totaux. **Horaires** (D223-9, y compris pour la presse) : du lundi au vendredi hors jours
+  ou qui l'améliore) ; une assurance d'une autre nature n'est pas acquise. **Horaires** (D223-9, y compris pour la presse) : du lundi au vendredi hors jours
   fériés, de 10 h à 13 h et de 14 h à 20 h (heure du consommateur), jamais plus de quatre
   appels ou tentatives en trente jours pour un même consommateur. Samedi, dimanche, jour
   férié ou hors plage : **possible seulement si le consommateur a consenti explicitement à
@@ -77,7 +163,7 @@ est établie ». Ne jamais trancher seul un cas douteux.
   consentement, hors contrat en cours lié, **depuis la loi n° 2020-901 du 24 juillet 2020**
   (art. L223-1 C. conso), bien avant le 11 août 2026, qui ne change rien à cette interdiction
   déjà en vigueur. L'adaptation du logement au vieillissement ou au handicap rejoint la même
-  interdiction sectorielle **à compter du 11 août 2026** (extension, pas la règle d'origine).
+  interdiction sectorielle **à compter du 11 août 2026** (extension, pas la règle d'origine). Dans ces secteurs, un rappel demandé par le consommateur reste permis dans les cinq jours ouvrables, sur le seul objet de sa demande (CNIL, prospection commerciale par téléphone hors automate d'appel, lu le 25/12/2026). **CPF** : prospecter les titulaires d'un compte personnel de formation pour vendre une formation éligible est interdit par téléphone, SMS, courriel ou réseau social, même avec leur accord, depuis la loi n° 2022-1587 du 19 décembre 2022 ; seule exception, une formation en cours en lien direct avec l'offre (C. trav. L6323-8-1, lu le 25/12/2026).
   Jours, heures et nombre d'appels sont encadrés. **Rappel demandé** : rappeler une personne
   qui a demandé une information n'est pas de la prospection si l'appel a lieu **dans les cinq
   jours ouvrables** de sa demande, se limite à **l'objet de la demande** et que la demande est
@@ -91,10 +177,10 @@ est établie ». Ne jamais trancher seul un cas douteux.
 L'origine de la coordonnée fixe ce qu'il faut dire à la personne : collectée auprès d'elle,
 l'information se donne à la collecte ; obtenue ailleurs (site, annuaire, profil, fichier),
 elle se donne dans le **premier message** si l'on s'en sert pour écrire à la personne, avec
-la source de la coordonnée ; sinon dans un délai raisonnable, **un mois au plus** après
+la source de la coordonnée, et dans tous les cas **un mois au plus** après
 l'obtention (RGPD, article 14).
 
-Textes à citer dans la réponse : **e-mail** (et SMS), article **L34-5 du Code des postes et
+Textes qui fondent ces règles : **e-mail** (et SMS), article **L34-5 du Code des postes et
 des communications électroniques** (consentement de principe, exception client pour produits
 analogues, identification et opposition dans chaque message ; relu sur Légifrance le
 07/10/2026) ; **professionnel** contacté sur son adresse nominative, tolérance liée à la
@@ -108,12 +194,24 @@ jour le 11/08/2026) ; **SMS**, **message de demande d'accord** et **adresse déd
 CNIL du 10/06/2026 (« communications par voie électronique ») et du 16/10/2026
 (« reconstitution d'adresses électroniques professionnelles »).
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Durée de conservation pour la prospection : la CNIL retient, pour un prospect, trois ans à compter de la collecte de ses données ou du dernier contact venant de lui (un clic sur un lien dans un courriel compte), et, pour un client, la durée de la relation commerciale puis trois ans après sa fin. Au terme du délai, on peut demander au prospect s'il veut continuer à recevoir des sollicitations ; sans réponse positive et explicite, ses données devraient être supprimées ou archivées. Ce référentiel n'est pas contraignant, mais tout écart doit être justifié ([CNIL, questions-réponses sur les référentiels gestion commerciale et impayés, 28/01/2022](https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des), lu le 25/12/2026).
+- Coordonnée obtenue ailleurs qu'auprès de la personne : la mention donne l'identité et les coordonnées de l'entreprise (et du délégué à la protection des données s'il existe), la finalité et la base juridique, l'intérêt légitime poursuivi si c'est la base, les catégories de données, les destinataires, la durée de conservation ou ses critères, les droits (accès, rectification, effacement, limitation, opposition, portabilité), la réclamation à la CNIL et la source, en précisant si elle est accessible au public. S'y ajoutent, s'il y a lieu, le transfert hors Union européenne et sa garantie, le droit de retirer son consentement quand le consentement est la base, et toute décision automatisée. La mention n'est pas due si la personne dispose déjà de ces informations ([RGPD, art. 14, § 1, 2 et 5](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3), lu le 25/12/2026).
+- SMS ou RCS promotionnel : la charte Business Messaging de l'af2m, applicable depuis le 1er mars 2026, exige un accord préalable pour tout message promotionnel (un même accord vaut pour le SMS et le RCS) ; sa présentation ne mentionne pas l'exception client de L34-5. Elle autorise l'envoi entre 8 h et 21 h 30, de préférence du lundi au samedi ; dimanches et jours fériés sont tolérés mais déconseillés, et la désinscription ne peut pas être payante. Les messages fonctionnels (livraison, authentification, échange engagé par le client) ne sont pas soumis à ces horaires. C'est une règle professionnelle et non une loi, distincte des horaires d'appel de D223-9 ; un message non conforme peut voir son acheminement interrompu ([af2m, présentation de la charte Business Messaging 2026](https://af2m.org/charte-business-messaging-2026-laf2m-renforce-les-regles-du-jeu/), lu le 25/12/2026).
+- Le lien entre un contrat en cours et l'offre se vérifie en comparant l'objet écrit du contrat et l'offre proposée, même quand il paraît évident. Dans l'outil, `contrat_en_cours_lie` ne vaut `true` qu'une fois cette comparaison faite ; sinon le champ reste vide et ces clients sans consentement restent dans le total « possible ».
+- Après un démarchage par téléphone, le professionnel adresse au consommateur, sur papier ou sur support durable, une confirmation de l'offre qu'il a faite, reprenant toutes les informations prévues à L221-5 ; le consommateur n'est engagé qu'après l'avoir signée et acceptée sur support durable : un oui oral ne conclut pas la vente (C. conso. L221-16, version en vigueur depuis le 11/08/2026, loi n° 2025-594, art. 13). Cette confirmation ne remplace pas le consentement préalable à l'appel exigé par L223-1. Assurance et services financiers suivent un régime propre, non vérifié ici : avis humain.
+- Rappel demandé, décompte des cinq jours ouvrables : le samedi compte, le dimanche et les jours fériés habituellement non travaillés ne comptent pas ([Service-Public, jour ouvrable, ouvré, franc, calendaire](https://www.service-public.gouv.fr/particuliers/vosdroits/F35697), lu le 25/12/2026). R223-4 vise les cinq jours ouvrables « suivant la demande » et la CNIL ne dit pas si le jour de la demande compte : calculer la date limite sans ce jour, puis viser la veille ouvrable par prudence. La CNIL ne donne pas d'horaires propres à ces rappels : le samedi use donc le délai alors que les appels ne sont permis que du lundi au vendredi hors jours fériés, 10 h-13 h et 14 h-20 h, sauf si le consommateur a accepté explicitement une date et un horaire précis, preuve à l'appui (L223-1) ; sinon, rappeler dans ces plages ([CNIL, prospection commerciale par téléphone hors automate d'appel](https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles), lu le 25/12/2026).
+- Pour pouvoir appeler un particulier au-delà du rappel demandé ou pour une autre offre, la demande d'accord doit indiquer l'identité de l'appelant, la nature des biens ou services concernés, la durée de validité de l'accord (un an au plus), la possibilité de le retirer à tout moment et celle d'accéder sur demande à la preuve de cet accord. L'accord exige un geste positif et spécifique : une case pré-cochée est interdite et l'acceptation des conditions générales ne suffit pas. La CNIL recommande une case à cocher dédiée, distincte de l'accord pour les e-mails ([CNIL, prospection commerciale par téléphone hors automate d'appel](https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles), lu le 25/12/2026 ; contenu fixé par C. conso. R223-1, décret n° 2026-662).
+- Fichier clients reçu avec un fonds de commerce ou cédé par une autre entreprise : l'exception client pour l'e-mail et le SMS ne suit pas le fichier, car elle vaut pour les produits ou services similaires « fournis par la même entreprise » ([CNIL, prospection commerciale par courrier électronique](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique), lu le 25/12/2026). Quand la cession porte sur l'adresse électronique, la CNIL exige que le cédant ait recueilli le consentement exprès du client, en nommant le repreneur comme partenaire ([CNIL, cession ou échange de fichiers entre organismes commerciaux](https://www.cnil.fr/fr/cnil-direct/question/cession-ou-echange-de-fichiers-entre-organismes-commerciaux-est-ce-legal), lu le 25/12/2026). À défaut, le repreneur recueille lui-même le consentement avant tout e-mail ou SMS de prospection vers un particulier ([CNIL, vente de fichiers clients](https://cnil.fr/fr/vente-de-fichiers-clients-la-cnil-rappelle-les-regles), lu le 25/12/2026). Client professionnel : pas de consentement si l'offre a un rapport avec sa profession, s'il a été informé de cet usage et peut s'y opposer ([CNIL, prospection commerciale par courrier électronique](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique), lu le 25/12/2026). Le repreneur ne retrouve l'exception que pour les clients à qui il vend lui-même et pour ses produits ou services analogues, en recueillant l'adresse lors de cette vente et en offrant l'opposition à ce moment, puis dans chaque message ; le rachat des titres d'une société, qui laisse la même personne morale vendeuse, est une situation différente à faire confirmer.
+- Courrier postal : il est possible sans consentement seulement si, au moment de la collecte de l'adresse postale, la personne a été informée de l'usage de ses données pour la prospection et mise en mesure de s'y opposer simplement et gratuitement ; chaque envoi identifie l'émetteur et offre un moyen simple de refuser les suivants ([CNIL, publicité par voie postale](https://cnil.fr/fr/node/832), lu le 25/12/2026). Pour un fichier cédé ou repris, c'est le cédant qui doit avoir informé ses clients, avant la cession, de leur faculté de s'opposer à la mise à disposition de leurs coordonnées postales à un autre organisme à des fins de prospection : demander cette preuve et exiger que le cédant retire du fichier, avant de le remettre, les personnes qui ont refusé ([CNIL, cession ou échange de fichiers entre organismes commerciaux](https://www.cnil.fr/fr/cnil-direct/question/cession-ou-echange-de-fichiers-entre-organismes-commerciaux-est-ce-legal), lu le 25/12/2026). Le repreneur informe ensuite lui-même les personnes, dès que possible et au plus tard un mois après avoir reçu le fichier, en nommant le vendeur comme source, sauf si elles ont déjà cette information ([CNIL, vente de fichiers clients](https://cnil.fr/fr/vente-de-fichiers-clients-la-cnil-rappelle-les-regles), lu le 25/12/2026). C'est le canal de repli quand l'e-mail et le téléphone exigent un consentement qui manque.
+
 ## Pièges fréquents
 
 - **Croire qu'une donnée publiée en ligne est libre.** Une adresse nominative sur un site ou
   un profil reste une donnée personnelle ; sa réutilisation se justifie au cas par cas.
 - **Croire qu'un fichier acheté transmet le droit de prospecter.** Il faut la provenance, les
-  consentements quand ils sont requis et la liste des oppositions.
+  consentements quand ils sont requis, donnés au nom de l'acheteur pour l'e-mail et le SMS, et un fichier dont le vendeur a retiré les refus avant de le remettre.
 - **Habiller une offre personnelle en offre professionnelle** pour éviter le consentement.
 - **Continuer d'appeler des particuliers « comme avant »** : depuis le 11 août 2026, Bloctel ne
   suffit plus, il faut le consentement.
@@ -124,7 +222,7 @@ CNIL du 10/06/2026 (« communications par voie électronique ») et du 16/10/202
   à une lettre d'information.
 - **Traiter les cas sensibles comme les autres** : mineurs, données de santé, secteurs
   réglementés, personnes hors Union européenne demandent un avis humain.
-- **Ne pas chiffrer le risque, ou parler encore du délai de 60 jours après un refus** (remesure du 03/12/2026). Démarcher un particulier par téléphone sans son consentement préalable (L223-1, depuis le 11/08/2026 ; hors contrat en cours en rapport avec son objet et prospection pour la presse, L223-5) expose à une amende administrative de **75 000 €** au plus pour une personne physique et **375 000 €** pour une personne morale (C. conso. L242-16, version du 26/07/2020, lue sur Légifrance le 03/12/2026, pour les manquements aux articles L223-1 à L223-5), et le contrat conclu à la suite de cet appel est nul (L223-1). Donner ces montants dans toute réponse sur le démarchage téléphonique. Hors téléphone : la prospection par messagerie, courriel ou réseau social pour des travaux de rénovation énergétique, d'énergie renouvelable ou d'adaptation du logement, interdite hors contrat en cours (L223-8), expose au même plafond et à la nullité du contrat (L242-16-1, en vigueur depuis le 02/07/2025). Le délai de 60 jours avant de rappeler une personne qui a refusé n'est plus dans D223-9 depuis le 11/08/2026 (décret n° 2026-662) : si la personne s'oppose à la poursuite de l'appel, y mettre fin sans délai et ne plus la contacter (L221-16), sans évoquer de délai.
+- **Ne pas chiffrer le risque, ou parler encore du délai de 60 jours après un refus** (remesure du 03/12/2026). Démarcher un particulier par téléphone sans son consentement préalable (L223-1, depuis le 11/08/2026 ; hors contrat en cours en rapport avec son objet et prospection pour la presse, L223-5) expose à une amende administrative de **75 000 €** au plus pour une personne physique et **375 000 €** pour une personne morale (C. conso. L242-16, version du 26/07/2020, lue sur Légifrance le 03/12/2026, pour les manquements aux articles L223-1 à L223-5), et le contrat conclu à la suite de cet appel est nul (L223-1). Hors téléphone : la prospection par messagerie, courriel ou réseau social pour des travaux de rénovation énergétique, d'énergie renouvelable ou d'adaptation du logement, interdite hors contrat en cours (L223-8), expose au même plafond et à la nullité du contrat (L242-16-1, en vigueur depuis le 02/07/2025). Le délai de 60 jours avant de rappeler une personne qui a refusé n'est plus dans D223-9 depuis le 11/08/2026 (décret n° 2026-662) : si la personne s'oppose à la poursuite de l'appel, y mettre fin sans délai et ne plus la contacter (L221-16), sans évoquer de délai.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -139,24 +237,11 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (l'outil la donne).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain. N'avancer **jamais de
-   mémoire** une règle, un taux, une amende, un délai ou un calendrier que cette fiche ne
-   donne pas : le lire sur la page officielle (legifrance.gouv.fr, cnil.fr,
+2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain. Une règle, un taux, une amende, un délai ou un calendrier que cette fiche ne
+   donne pas ne s'avance **jamais de mémoire** : il se lit sur la page officielle (legifrance.gouv.fr, cnil.fr,
    service-public.gouv.fr, economie.gouv.fr/dgccrf) le jour même, sinon écrire qu'on ne l'a
    pas vérifié et où le lire.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` de l'outil).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outil (description ouverte)
 
@@ -178,14 +263,14 @@ décision.
 
 | Usage | Attitude | Outil |
 | --- | --- | --- |
-| Question simple (« faut-il un consentement en B2B ? ») | Répondre directement avec la règle et sa source | aucun, ou `contact_verifier` sur un cas type |
-| Objectif précis (« puis-je appeler ce client ? ») | Faire passer l'outil, donner la décision puis les conditions | `contact_verifier` |
+| Question simple (« faut-il un consentement en B2B ? ») | La règle et sa source suffisent | aucun, ou `contact_verifier` sur un cas type |
+| Objectif précis (« puis-je appeler ce client ? ») | Faire passer l'outil : il rend la décision et les conditions | `contact_verifier` |
 | Suivre une méthode (« je prépare une campagne ») | Proposer le contrôle avant campagne, au rythme de la personne | à chaque cible type |
 | Explorer (« pourquoi Bloctel ne suffit plus ? ») | Conversation libre, faits justes et sourcés | seulement s'il aide |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

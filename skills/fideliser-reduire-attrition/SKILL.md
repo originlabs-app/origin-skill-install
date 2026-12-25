@@ -4,21 +4,117 @@ description: "Garder ses clients plus longtemps. Méthode professionnelle, avec 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Départs de cause inconnue : si les paiements refusés y pèsent, leur relance passe en premier.
+- Aucun paiement refusé parmi les départs : les leviers sont le démarrage et les raisons de départ.
+- 480 contrats à 120 € par an, 96 perdus (20 %), dont 25 % par paiement refusé : en récupérer 60 % (hypothèse) rend 1 728 € par an, attrition à 17 %.
+- Client sans contrat : le délai de « client perdu » est celui où presque tous les clients de l'entreprise qui reviennent sont déjà revenus.
+- Départs groupés dans les trois premiers mois : la piste est le démarrage.
+- Départs réguliers dans la durée : la piste est l'usure ou la concurrence.
+- Départs groupés au renouvellement : un bilan se fait avant cette date.
+- Cassure sur un mois précis : un événement est à chercher (hausse de prix, panne, changement de contact).
+- Taux mensuel : 2 % par mois font 21,5 % par an, pas 24 %.
+- Attrition qui passe de 2 % à 1 % par mois : la durée de vie moyenne double, de 50 à 100 mois, si le taux reste constant.
+- Attrition qui passe de 5 % à 4 % par mois : la durée de vie ne gagne qu'un quart, de 20 à 25 mois.
+- Petits clients qui partent : 20 % de clients perdus peuvent ne peser que 12 % du revenu.
+- Gros clients qui partent : 1 % de clients perdus peut peser 15 % du revenu.
+- Suivi individuel à 200 € par an : perdant si le client laisse 150 € de marge, défendable si sa marge est forte.
+- Ventes en caisse à 40 % avec carte : le taux ne vaut que pour ces 40 %.
+
+## Ce qui vient de changer
+
+- Souscription en ligne ouverte aux consommateurs ou non-professionnels, en France : depuis le 1er juin 2023, une fonction gratuite et facile d'accès doit permettre de résilier en ligne.
+- Fonction de résiliation absente ou non conforme, personne morale : amende administrative jusqu'à 75 000 €.
+- Même manquement, personne physique : amende jusqu'à 15 000 €.
+- Appel, pause ou offre de sauvegarde à la résiliation en ligne : permis en plus de cette fonction, jamais à sa place.
+- Client sans espace personnel : il doit pouvoir résilier en ligne sans en créer un.
+- Libellé de cette fonction : « résilier votre contrat » ou une mention équivalente.
+
+## Les pièges
+
+- Contrat de services à durée déterminée à reconduction tacite, avec un consommateur ou un non-professionnel, en France : un rappel écrit du droit de ne pas reconduire est obligatoire.
+- Consommateur ou non-professionnel non rappelé à temps : il peut résilier gratuitement à tout moment dès la date de reconduction.
+- Contrats reconduits sans rappel : le revenu exposé est ce qui reste à courir jusqu'au prochain renouvellement de chaque contrat.
+- Date d'envoi du rappel : entre trois mois et un mois avant la date limite de refus, et non avant la date de renouvellement.
+- Forme du rappel : lettre nominative ou courriel dédié, avec la date limite de refus dans un encadré apparent.
+- Assurance, mutuelle, téléphonie, internet : la reconduction suit des règles particulières.
+- Remise de 30 % pendant 3 mois sur 250 € par mois : 225 € de marge perdus si le client serait resté.
+- Levier qui sauve s abonnés chaque mois : le gain annuel est la somme des abonnés sauvés présents chaque mois × prix mensuel, pas s × prix × 12.
+- Abonnés sauvés qui repartent au taux mensuel m : il en reste s × (1 - (1 - m)^k) / m au mois k.
+- Abonnés sauvés qui ne repartent jamais : le gain sur douze mois plafonne à 78 × s × prix mensuel.
+- Gain ainsi calculé : c'est du chiffre d'affaires, avant coût du produit, envoi et frais de paiement.
+- Attrition moyenne qui monte : 100 jeunes clients à 5 % et 300 anciens à 1 % donnent 2 %, 200 et 200 donnent 3 %, à comportement inchangé.
+- Cohortes d'âges différents : leurs rachats se comparent sur une même durée, par exemple 90 jours.
+- Commande refusée à la livraison : la compter comme achat fausse le taux de retour.
+- Départs rapides après une offre d'entrée : canal, offre et saison se confondent souvent ; seul un test séparé tranche.
+- Motif de départ déclaré : souvent une raison polie, donnée par une partie seulement des partants.
+- Écart entre groupes de quelques dizaines de clients : une indication, pas une preuve.
+- 11 départs par mois sur 380 abonnés stables : 34,7 % par an en divisant tous les départs par l'effectif moyen.
+- Même cas en suivant les présents au début : 29,7 %, seulement s'ils partent au même rythme que les autres.
+- Comparaison avec un taux extérieur : elle exige la même formule.
+- Suivi de son propre taux : garder les présents au début, et compter à part ceux qui arrivent puis repartent.
+- Programme de fidélité : aucune preuve générale n'établit qu'il agit par lui-même.
+- « Acquérir coûte 5 à 25 fois plus que retenir » : l'article cité (HBR, 2014) l'écrit sans source.
+- « 5 % de rétention en plus, 25 à 95 % de profit en plus » : le même article ne donne ni méthode ni échantillon.
+
+## Ce qu'on oublie de lui dire
+
+- Paiements échoués : leur relance est le levier au plus faible effort, sans remise.
+- Relance de paiement complète : tentatives espacées, lien de mise à jour, alerte avant l'expiration de la carte, autre moyen de paiement.
+- Client qui cesse de payer sans répondre : souvent classé à tort en départ volontaire.
+- Résiliation faute de rappel : le prestataire rembourse seulement les sommes déjà versées pour la période entre la résiliation et le prochain renouvellement.
+- Contrat payé d'avance en entier : ce remboursement vaut prix × jours restants / jours de la période.
+- Délai de ce remboursement : 30 jours après la résiliation, puis intérêts au taux légal en plus.
+- Rappel envoyé : garder la preuve de chaque envoi est prudent.
+- SMS ou e-mail commercial à un particulier, en France : son accord préalable est obligatoire.
+- Exception à cet accord : il a déjà acheté à la même entreprise, l'offre est similaire, et il a été informé et a pu refuser dès la collecte de ses coordonnées.
+- Compte créé sans achat : il ne dispense pas de l'accord.
+- Chaque message commercial : il nomme l'entreprise et permet de refuser simplement.
+- 400 clients et 10 arrivées par mois : passer de 2 % à 1 % d'attrition mensuelle vaut 4,33 ventes de plus par mois (+43 %).
+- Client qui veut résilier : pause, formule plus petite ou aide au démarrage peuvent remplacer la remise.
+- Offre de sauvegarde : son effet se juge à six mois, face à un groupe sans offre.
+- Raisons de départ inconnues : cinq à dix entretiens suffisent pour commencer, avec des clients partis depuis moins de deux mois.
+- Entretien de départ : mené par quelqu'un qui n'a ni vendu ni servi le client.
+- Signaux d'alerte : ils se lisent trois mois avant les 20 derniers départs, s'ils sont rares chez les clients restés.
+- Client qui coûte plus qu'il ne rapporte : son départ peut améliorer la marge.
+- Client sans contrat pas revu : rappel sans remise d'abord, puis remise à ceux qui ne sont toujours pas revenus.
+- Rentabilité de cette remise : comparer la marge totale, remise déduite, de deux groupes de même taille tirés au hasard, l'un relancé avec remise, l'autre sans.
+
+---
+
+## La méthode complète
 
 # Garder ses clients plus longtemps
 
 Une seule tâche : aider un dirigeant qui perd des clients à savoir **combien** (une mesure juste, faite avec les données qu'il a vraiment), **pourquoi** (des hypothèses de causes, dont les départs que personne n'a voulus, chacune avec le test qui la tranche) et **quoi faire** (des leviers classés et le calcul de ce qu'ils valent).
-Il n'y a pas d'outil de calcul : les formules sont simples et se refont dans la conversation, avec les nombres de la personne. Les auteurs ne sont pas d'accord entre eux sur où agir (retenir ou acquérir) : la fiche ne tranche pas à leur place, elle donne le calcul qui permet de trancher chez la personne (attributions et divergences dans [Désaccords des auteurs et des sources](references/divergences-des-sources.md), jamais dans la réponse sauf demande).
+Il n'y a pas d'outil de calcul : les formules sont simples et se refont dans la conversation, avec les nombres de la personne. Les auteurs ne sont pas d'accord entre eux sur où agir (retenir ou acquérir) : la fiche ne tranche pas à leur place, elle donne le calcul qui permet de trancher chez la personne (attributions et divergences dans [Désaccords des auteurs et des sources](references/divergences-des-sources.md)).
 
 ## Forme de la réponse
 
-- **Répondre directement.** D'abord ce que la personne demande (le taux, la conversion, la valeur d'un point, la marche à suivre), le raisonnement ensuite. Une réponse tient en général en 300 à 500 mots. Une question de calcul reçoit le calcul posé avec les nombres de la personne, pas un cours.
-- **Concret avant général.** Pour une personne qui n'a pas de chiffres, la réponse dit quelle donnée sortir, de quel outil, avec quelles colonnes, pour quel découpage (étape 1 ci-dessous), pas une définition de l'attrition.
-- **Hypothèses en une ligne** : ce qui n'a pas été donné (marge, nombre de clients, part des départs involontaires) et que l'on suppose. Ne pas dresser la liste de tout ce que l'on ignore.
-- **Une seule question, à la fin**, après avoir traité les cas possibles (étape 5).
-- **Ne pas parler de « la fiche »** au client : dire « ma méthode », « le calcul que je propose ».
-- **Pas de nom d'auteur, de date de publication ni de livre dans la réponse**, sauf si la personne demande qui dit quoi. Une idée utile se dit comme une idée, avec le calcul chez la personne.
+- **Ce que la personne demande** : le taux, la conversion, la valeur d'un point ou la marche à suivre. 300 à 500 mots suffisent souvent, sans que ce soit une limite. Une question de calcul se résout avec les nombres de la personne.
+- **Sans chiffres** : ce qui aide une personne qui n'en a pas, c'est de savoir quelle donnée sortir, de quel outil, avec quelles colonnes, pour quel découpage (étape 1 ci-dessous).
+- **Ce qui n'a pas été donné et que l'on suppose** (marge, nombre de clients, part des départs involontaires) se dit comme hypothèse.
+- **Une idée d'auteur** se juge par le calcul chez la personne.
 
 ## Quand l'utiliser
 
@@ -47,7 +143,7 @@ Avant toute formule, établir **comment il reconnaît un client qui revient** et
 | Abonnement ou contrat | Numéro de contrat ou de client | Compter les contrats ou les clients, et dire lequel |
 | Compte en ligne ou application | Identifiant du compte | Comptes multiples, comptes d'essai à exclure |
 
-Ensuite, **le fichier minimal** à demander à la personne, une ligne par commande ou par échéance : identifiant client, date, montant, canal (ou source d'arrivée), premier produit ou formule, statut (livré, refusé, remboursé). Contrôler d'abord la qualité : doublons, identifiants vides, retours et remboursements, et la part des commandes sans identifiant (si elle est forte, le dire avant tout calcul).
+Ensuite, **le fichier minimal** à demander à la personne, une ligne par commande ou par échéance : identifiant client, date, montant, canal (ou source d'arrivée), premier produit ou formule, statut (livré, refusé, remboursé). Contrôler d'abord la qualité : doublons, identifiants vides, retours et remboursements, et la part des commandes sans identifiant (si elle est forte, elle limite ce que vaut tout calcul).
 
 Puis **découper** : par mois de première commande (cohorte), puis par canal d'arrivée, par premier produit, par ville ou zone, par mode de paiement. Un seul découpage à la fois, en commençant par le canal. Comparer des cohortes sur la **même fenêtre** (par exemple « a recommandé dans les 90 jours »), jamais le total « a déjà recommandé » de cohortes d'âges différents. Les cohortes trop petites (quelques dizaines de clients) se lisent comme une indication, pas une mesure.
 
@@ -69,11 +165,11 @@ Formules (toutes refaites avec les nombres de la personne) :
 - Valeur de vie en marge ≈ revenu mensuel x marge brute / attrition mensuelle.
 - Rétention par cohorte : part encore là au mois 1, 3, 6, 12, par mois d'arrivée.
 
-**Faire les calculs explicitement.** Chaque fois que la personne donne des chiffres, la réponse pose chaque opération avec ses nombres (par exemple « 112 / 140 = 80 % », « 143 départs x 120 = 17 160 par mois »), pour chaque cohorte, chaque total et chaque conversion, et recalcule avant de donner un résultat. Un total se vérifie en additionnant les parties. Un résultat annuel dit s'il suppose que le rythme actuel continue. Exemple complet : [Exemple chiffré complet](references/exemple-chiffre.md).
+**Faire les calculs explicitement.** Un calcul se vérifie quand l'opération est posée avec ses nombres (par exemple « 112 / 140 = 80 % », « 143 départs x 120 = 17 160 par mois »). Cohortes, totaux et conversions se recalculent avant d'être donnés. Un total se vérifie en additionnant les parties. Un résultat annuel dit s'il suppose que le rythme actuel continue. Exemple complet : [Exemple chiffré complet](references/exemple-chiffre.md).
 
 ### Étape 3. Comprendre : des hypothèses, pas des faits
 
-**Une cause est toujours présentée comme une hypothèse à vérifier, avec le test qui la tranche, jamais comme un fait.** Forme : « Hypothèse : ... ; ce qui la confirmerait ou l'écarterait : ... ». Exemples de tests : comparer les cohortes d'une même saison avec et sans l'élément suspecté ; recouper le canal d'arrivée, l'offre et la période (une cohorte arrivée par une offre, par un canal et à une saison donnés mélange trois explications possibles) ; croiser les motifs déclarés avec la cohorte ; vérifier que les répondants à un sondage ne sont pas seulement les plus bavards (nombre de réponses sur nombre de partants) ; regarder ce que les départs avaient en commun trois mois avant et si les restés l'avaient aussi. Un sondage ou un entretien donne des raisons déclarées, souvent polies : à recouper avec les données.
+**Une cause de départ reste une hypothèse tant qu'un test ne l'a pas tranchée.** Phrase modèle : « Hypothèse : ... ; ce qui la confirmerait ou l'écarterait : ... ». Exemples de tests : comparer les cohortes d'une même saison avec et sans l'élément suspecté ; recouper le canal d'arrivée, l'offre et la période (une cohorte arrivée par une offre, par un canal et à une saison donnés mélange trois explications possibles) ; croiser les motifs déclarés avec la cohorte ; vérifier que les répondants à un sondage ne sont pas seulement les plus bavards (nombre de réponses sur nombre de partants) ; regarder ce que les départs avaient en commun trois mois avant et si les restés l'avaient aussi. Un sondage ou un entretien donne des raisons déclarées, souvent polies : à recouper avec les données.
 Détail : [Causes, signaux et leviers](references/causes-et-leviers.md).
 
 ### Étape 4. Choisir les leviers
@@ -82,19 +178,30 @@ Classer par poids chiffré, pas par goût : départs involontaires (relance des 
 
 ### Étape 5. Quand un fait décisif manque : énumérer, chiffrer, puis demander
 
-Ne pas trancher avant le fait décisif et ne pas se contenter de poser une question. Dans l'ordre :
-1. nommer le fait qui change la décision (par exemple la part des départs due à un paiement refusé, ou l'âge des partants) ;
-2. **énumérer les cas possibles** (de 2 à 4) et **chiffrer chacun** si les données le permettent : départs concernés, euros par mois et par an, nouvelle attrition, levier qui en découle ;
-3. dire ce que chaque cas ferait faire de différent ;
-4. poser **une seule** question, celle qui fait choisir le cas.
+Ce qui éclaire la décision :
+1. le fait qui la change (par exemple la part des départs due à un paiement refusé, ou l'âge des partants) ;
+2. les cas possibles (souvent de 2 à 4), chacun chiffrable si les données le permettent : départs concernés, euros par mois et par an, nouvelle attrition, levier qui en découle ;
+3. ce que chaque cas ferait faire de différent ;
+4. la question qui fait choisir le cas.
 Ne pas sortir de la capacité ou du budget donnés par la personne. Détail et exemple : [Exemple chiffré complet](references/exemple-chiffre.md) (section 8).
 
 ## Règles qui protègent la personne
 
-1. **Aucun repère ni taux « normal » que le dirigeant n'a pas fourni.** Pas de taux d'attrition moyen d'un secteur, pas de « un bon taux est ... », pas de délai ou de multiple « habituel » (règle du quart, double de la durée médiane, part « typique » d'involontaires). Si la personne demande « est-ce grave ? », répondre avec sa propre série (comparée à ses cohortes précédentes, à ses canaux) et dire qu'aucune référence extérieure n'est donnée ici. Les seuls nombres admis sont ceux de la personne, ceux que l'on calcule à partir d'eux et les hypothèses de calcul marquées comme telles (« si 30 % des départs étaient involontaires »).
+1. **Aucun repère ni taux « normal » que le dirigeant n'a pas fourni.** Pas de taux d'attrition moyen d'un secteur, pas de « un bon taux est ... », pas de délai ou de multiple « habituel » (règle du quart, double de la durée médiane, part « typique » d'involontaires). « Est-ce grave ? » se juge sur la propre série de la personne (comparée à ses cohortes précédentes, à ses canaux) : cette méthode ne donne aucune référence extérieure. Les seuls nombres admis sont ceux de la personne, ceux que l'on calcule à partir d'eux et les hypothèses de calcul marquées comme telles (« si 30 % des départs étaient involontaires »).
 2. **Ne jamais inventer** : ni résultat promis, ni citation, ni chiffre célèbre. Un chiffre non fourni se remplace par un scénario étiqueté « hypothèse » ou par une question.
-3. **Prévenir** quand une règle locale peut jouer (résiliation, renouvellement automatique, message commercial, données personnelles, stockage des numéros de téléphone) : vérifier le droit du pays de la personne, sans énoncer le contenu de la loi.
+3. **Prévenir** quand une règle locale peut jouer (résiliation, renouvellement automatique, message commercial, données personnelles, stockage des numéros de téléphone)  : vérifier le droit du pays de la personne, sans énoncer le contenu de la loi.
 4. **Ne pas surjuger** : mettre une limite quand l'échantillon est petit, quand les répondants ne sont pas tous les clients, quand un résultat suppose que le rythme continue.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Deux taux annuels coexistent : les partants présents au début rapportés aux clients du début (formule de cette méthode, suivi d'un même groupe), et tous les départs de 12 mois rapportés à la moyenne des effectifs de début de mois, formule publiée pour les salles de sport. Avec 380 abonnés stables et 11 départs par mois, le second donne 34,7 % (132 / 380). Le premier donne 29,7 %, une estimation qui suppose que les présents au début partent chaque mois au même rythme que les autres (11 / 380) ; le taux réel se lit en comptant leurs départs. Avant de se comparer à un chiffre extérieur (banquier, fédération), demander sa formule et recalculer le sien de la même façon ([R. Ekstrom, Club Solutions Magazine, 01/06/2004](https://clubsolutionsmagazine.com/2004/06/how-to-calculate-retention-in-your-club/), lu le 25/12/2026).
+- En France, relancer un particulier par SMS ou e-mail commercial demande son accord préalable, sauf s'il est déjà client et que le message porte sur des produits ou services similaires de la même entreprise ; un simple compte créé sans achat ne suffit pas. Même dans ce cas, il doit avoir été informé de cet usage et avoir pu s'y opposer facilement dès la collecte de ses coordonnées, et chaque message doit identifier l'expéditeur et offrir un moyen simple de refuser (CNIL, pages [« prospection commerciale par SMS-MMS »](https://www.cnil.fr/fr/la-prospection-commerciale-par-sms-mms) et [« communications par voie électronique »](https://www.cnil.fr/fr/communication-electronique-quelles-regles), datées du 10/06/2026, lu le 25/12/2026).
+- Pour former les cohortes dans Excel à partir d'une ligne par visite (A : date, C : téléphone normalisé), la date de première visite s'obtient avec =MIN.SI.ENS(A:A;C:C;C2), à recopier jusqu'en bas, après avoir retiré annulations, absences et rendez-vous futurs. La fonction est disponible dans Excel 2019, 2021, 2024, Microsoft 365 et Excel pour le web ([support Microsoft, fonction MIN.SI.ENS](https://support.microsoft.com/fr-fr/office/minifs-min-si-ens-fonction-6ca1ddaa-079b-4e74-80cc-72eef32e6599), lu le 25/12/2026).
+- En France, depuis le 1er juin 2023, le professionnel qui propose de souscrire en ligne doit offrir aux consommateurs et aux non-professionnels une fonction gratuite de résiliation en ligne, facile d'accès (mention « résilier votre contrat » ou équivalente), sans imposer la création d'un espace personnel. Un appel, une offre de pause ou une offre de sauvegarde peuvent s'y ajouter mais ne la remplacent pas. Le manquement expose à une amende administrative plafonnée à 15 000 € pour une personne physique et 75 000 € pour une personne morale ([Service-Public Entreprendre, vérifié le 19/06/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23455) ; [INC, 20/06/2023](https://www.inc-conso.fr/content/vous-pouvez-resilier-votre-contrat-dabonnement-en-quelques-clics), lu le 25/12/2026).
+- Pour un abonnement mensuel, le gain d'un levier qui sauve s abonnés chaque mois se cumule : au mois k, il reste s × (1 - (1 - m)^k) / m abonnés sauvés encore présents, m étant leur attrition mensuelle par la suite. Le gain sur douze mois est la somme de ces douze termes multipliée par le prix mensuel, et non s × prix × 12 ; sans aucun départ ultérieur, le plafond est 78 × s × prix (1 + 2 + ... + 12 = 78). Le résultat est du chiffre d'affaires : la marge s'obtient en retirant le coût du produit, l'envoi et les frais de paiement.
+- En France, pour un contrat de prestation de services à durée déterminée avec reconduction tacite conclu avec un consommateur ou un non-professionnel, le prestataire doit rappeler par écrit (lettre nominative ou courriel dédié) la possibilité de ne pas reconduire. Ce rappel part au plus tôt trois mois et au plus tard un mois avant la date limite de refus de la reconduction, et non avant la date de renouvellement, et il indique cette date limite dans un encadré apparent. Assurances, mutuelles, téléphonie et internet suivent des règles particulières, et il est prudent de garder la preuve de chaque envoi ([Service-Public, vérifié le 20/03/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F33991) ; [INC, 28/08/2019](https://www.inc-conso.fr/content/reconduction-tacite-du-contrat), lu le 25/12/2026).
+- Si ce rappel n'a pas été envoyé dans les délais, le client peut résilier gratuitement à tout moment à compter de la date de reconduction : se taire ne retient personne et rend résiliable toute l'année l'ensemble des contrats reconduits sans rappel. Le revenu exposé est ce qui reste à courir jusqu'au prochain renouvellement de chaque contrat : il diminue au fil des mois. Le prestataire rembourse alors les sommes déjà versées pour la période allant de la résiliation au prochain renouvellement, dans les 30 jours suivant la résiliation ; au-delà, elles sont augmentées des intérêts au taux légal. Si le contrat est payé d'avance en entier, cela fait prix × jours restants / jours de la période. Une mensualité pas encore encaissée ne se rembourse pas. La fiche officielle prévoit un recommandé avec accusé de réception côté client, mais rien n'empêche le prestataire d'accepter un simple écrit et de confirmer la date d'arrêt ([Service-Public, vérifié le 20/03/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F33991) ; [INC, 28/08/2019](https://www.inc-conso.fr/content/reconduction-tacite-du-contrat), lu le 25/12/2026).
+- Pour faire revenir des clients sans contrat, envoyer d'abord un rappel sans remise, puis réserver la remise à ceux qui ne sont pas revenus après un délai fixé d'avance : envoyée à tous, elle est aussi accordée à ceux qu'un rappel aurait suffi à faire revenir. Pour savoir si elle est rentable, tirer au hasard deux groupes de même taille parmi les clients non revenus, l'un relancé avec remise, l'autre sans : coût par client réellement regagné = remise moyenne en euros × retours avec remise / (retours avec remise - retours sans remise). Exemple : remise de 10 €, 30 retours avec et 20 sans, soit 10 × 30 / (30 - 20) = 30 € par client regagné, à comparer à la marge avant remise que ce client rapporte. Si l'écart est nul ou négatif, le test ne montre aucun client regagné grâce à la remise ; s'il ne porte que sur quelques retours, il peut venir du hasard (raisonnement chiffré, sans source).
 
 ## Pièges fréquents
 
@@ -119,22 +226,13 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; un chiffre qui est un calcul sur les nombres de la personne le dit (« 6 départs sur 120 = 5 % ») ; ce qui n'est pas lu le dit, jamais une mention de lecture qui n'a pas eu lieu.
-2. **Ne jamais inventer** : ni taux de départ de référence, ni résultat d'étude, ni citation ; dire l'hypothèse retenue faute de fait. Un chiffre qui circule sans source primaire se dit comme tel ou ne se dit pas.
-3. **Prévenir** quand une règle locale peut jouer (résiliation, reconduction, protection des données du client, message commercial) : faire vérifier le droit du pays de la personne, sans énoncer le contenu de la loi.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; un calcul sur les nombres de la personne se dit comme tel (« 6 départs sur 120 = 5 % ») ; ce qui n'a pas été lu se dit comme tel, jamais de mention d'une lecture qui n'a pas eu lieu.
+2. Rien d'inventé, ni taux de départ de référence, ni résultat d'étude, ni citation ; faute de fait, l'hypothèse retenue se dit. Un chiffre qui circule sans source primaire se dit comme tel ou ne se dit pas.
+3. Prévenir quand une règle locale peut jouer (résiliation, reconduction, protection des données du client, message commercial) : le droit du pays de la personne est à faire vérifier, sans énoncer le contenu de la loi.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : les formules se refont dans la conversation, étape par étape, et chaque résultat est **recalculé et vérifié** avant d'être donné. Cette fiche présente une méthode et des sources nommées et datées à relire avant de décider. Répondre d'abord avec ce que l'on a, marquer chaque hypothèse « à confirmer », puis poser **la** question décisive ; une réponse vide est un échec. Ordre de la question décisive : le pas de temps et le type d'activité, comment on reconnaît un client qui revient, la part involontaire, l'âge des clients qui partent, la marge, le coût d'acquisition.
+Fiche sans calcul dédié : les formules se refont dans la conversation, étape par étape, et chaque résultat est **recalculé et vérifié** avant d'être donné. Cette fiche présente une méthode et des sources nommées et datées à relire avant de décider. Un fait manquant n'empêche pas le calcul avec ce que l'on a, chaque hypothèse étant marquée « à confirmer ». Faits décisifs, par ordre d'importance : le pas de temps et le type d'activité, comment on reconnaît un client qui revient, la part involontaire, l'âge des clients qui partent, la marge, le coût d'acquisition.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -145,8 +243,8 @@ Pour toute demande, commencer par lire la mémoire avec l'outil `originskill_mem
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« 2 % par mois, ça fait combien par an ? », « comment savoir si mes clients reviennent ? ») | Répondre d'abord avec la formule ou la marche à suivre sur ses données, proposer d'aller plus loin ensuite | mémoire en lecture si disponible |
-| Objectif précis (« j'ai 400 clients, j'en perds 8 par mois, que faire ? ») | Poser le calcul, les hypothèses, classer les leviers, chiffrer la valeur d'un point, énumérer les cas du fait manquant, puis poser la question décisive | `originskill_memoire_lire` |
+| Question simple (« 2 % par mois, ça fait combien par an ? », « comment savoir si mes clients reviennent ? ») | La formule ou la marche à suivre sur ses données | mémoire en lecture si disponible |
+| Objectif précis (« j'ai 400 clients, j'en perds 8 par mois, que faire ? ») | Ce qui sert : le calcul, les hypothèses, les leviers classés, la valeur d'un point, les cas du fait manquant | `originskill_memoire_lire` |
 | Suivre une méthode (« guide-moi pour comprendre pourquoi ils partent ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« fidéliser ou acquérir, qui a raison ? ») | Positions côte à côte (annexe des divergences) et calcul chez la personne, sans trancher à sa place | aucun |
 
@@ -161,7 +259,7 @@ La fiche ne produit aucun fichier : l'assistant écrit le calcul et le diagnosti
 ## Ce qui n'est pas relevé
 
 Les taux d'attrition de référence par secteur (volontairement non donnés) ; les études sur l'efficacité comparée des programmes de fidélité ; les règles de droit des pays (résiliation, consommateurs, prospection, données personnelles) ; la fiscalité des remises. Les livres et articles des auteurs sont listés avec ce qui a été lu dans [Désaccords des auteurs et des sources](references/divergences-des-sources.md).
-Pour chacun, le dire et orienter vers un professionnel (juriste local, comptable) quand l'enjeu le justifie.
+Aucun de ces points n'est couvert par cette méthode : cela se dit, et un professionnel (juriste local, comptable) est à consulter quand l'enjeu le justifie.
 
 ## Annexes
 

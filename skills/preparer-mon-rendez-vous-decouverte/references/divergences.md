@@ -8,7 +8,7 @@ Pas un consensus. Des désaccords **réels**, avec l'auteur qui parle sur **sa**
 - **Dixon et Adamson / Challenger** (page challengerinc.com du 16 janvier 2024, lue 2026-09-02, pas encore de Sx) : enseigner un point de vue ; une rafale de questions interroge et met la charge sur le client.
 - **Fitzpatrick / Mom Test** (S4, S5) : les questions visent des **faits**, pas à faire aimer l'offre.
 
-Aucune de ces portes n'est « la bonne ». Le script actuel n'injecte que Sinek contre Mom Test : le LLM ajoute Challenger et SPIN quand le dossier les concerne.
+Aucune de ces portes n'est « la bonne ». Le script actuel n'injecte que Sinek contre Mom Test : l'assistant ajoute Challenger et SPIN quand le dossier les concerne.
 
 ## 2. Parler de soi ou non
 

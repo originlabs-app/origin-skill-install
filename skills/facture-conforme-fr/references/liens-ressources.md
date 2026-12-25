@@ -38,7 +38,7 @@ Consultation initiale: 2026-07-04. Toujours re-vérifier avant rapport client.
 
 ## Points à vérifier avant restitution
 
-- La version en vigueur du CGI art. 289, car la page consultee signale des changements.
+- La version en vigueur du CGI art. 289, car la page consultée signale des changements.
 - Le périmètre exact de la facturation électronique selon la date et le type de flux.
 - Le statut officiel d'une plateforme citée par le client.
 - Les mentions TVA specifiques: franchise, autoliquidation, exonération, marge,

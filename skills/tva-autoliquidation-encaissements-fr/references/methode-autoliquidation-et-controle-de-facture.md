@@ -2,7 +2,7 @@
 
 Quand l'utiliser : un sous-traitant, un prestataire étranger ou un fournisseur de l'Union est en jeu, ou une facture reçue ou émise semble douteuse. Méthode proposée, jamais imposée ; règles relues sur les textes officiels entre le 18/11 et le 12/12/2026, lignes de la CA3 comprises (formulaire et notice 2026, lus le 12/12/2026).
 
-1. **Qualifier avec le LLM** : les travaux sont-ils de la construction en lien avec un immeuble ? Y a-t-il un contrat de sous-traitance ? Le donneur d'ordre est-il assujetti, est-il le client final (propriétaire du chantier) ? Le sous-traitant est-il en franchise en base (alors pas d'autoliquidation) ? Le service acheté à l'étranger est-il taxable en France ? Ces réponses sont les faits donnés au calcul.
+1. **Qualifier avec l'assistant** : les travaux sont-ils de la construction en lien avec un immeuble ? Y a-t-il un contrat de sous-traitance ? Le donneur d'ordre est-il assujetti, est-il le client final (propriétaire du chantier) ? Le sous-traitant est-il en franchise en base (alors pas d'autoliquidation) ? Le service acheté à l'étranger est-il taxable en France ? Ces réponses sont les faits donnés au calcul.
 2. **Donner les faits** : les quatre conditions de la sous-traitance, ou l'établissement du fournisseur et le lieu de taxation, ou l'achat de biens dans l'Union.
 3. **Lire le redevable** : le calcul dit qui déclare la TVA, pourquoi, et quels faits manquent.
 4. **Lire la date et la case** : date d'exigibilité (paiement du sous-traitant pour la sous-traitance ; réalisation du service pour un prestataire étranger ; 15 du mois suivant ou facture pour les biens de l'Union), base en A2, A3 ou B2 de la CA3 (E2 chez le sous-traitant), TVA collectée et déductible dans la même déclaration.

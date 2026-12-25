@@ -4,7 +4,102 @@ description: "Remplir et relire la déclaration de résultats 2033. Méthode pro
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- CA HT de l'année précédente (N-1) sous le seuil : régime simplifié, même si l'exercice déclaré dépasse le seuil.
+- CA de N-1 au-dessus du seuil, N-2 en dessous : premier dépassement, simplifié maintenu, la 2033 reste due.
+- CA de N-1 et de N-2 tous deux au-dessus du seuil : réel normal, liasse 2050.
+- Entreprise à l'IR (toute clôture), ou société à l'IS qui clôture au 31/12 : la liasse se dépose au plus tard le deuxième jour ouvré qui suit le 1er mai de l'année suivante.
+- Société à l'IS qui clôture à une autre date : la liasse se dépose dans les 3 mois de la clôture.
+- Liasse télétransmise : le délai de dépôt gagne 15 jours calendaires.
+- Société à l'IS qui clôture au 31/12 : le solde de l'impôt se paie au plus tard le 15 mai, avec le relevé 2572.
+- Société à l'IS qui clôture à une autre date : le solde se paie au plus tard le 15 du quatrième mois après la clôture (15/01/2027 pour le 30/09/2026).
+- Exercice déficitaire à l'IS : sur option, le déficit se reporte en arrière sur le seul bénéfice de l'exercice précédent, dans la limite de 1 000 000 €.
+- Déficits antérieurs à l'IS : l'imputation de l'année est plafonnée à 1 000 000 € plus 50 % du bénéfice au-delà, sans dépasser le bénéfice.
+- Entreprise individuelle à l'IR en déficit : le déficit suit la déclaration de revenus, pas le 2033-D.
+- Entreprise individuelle sous le seuil du micro-BIC : la 2033 n'est due que sur option pour le réel, ou si l'activité est exclue du micro-BIC (agent immobilier, marchand de biens).
+- Création ou cessation dans l'année : le CA comparé au seuil se ramène à 12 mois, au prorata des jours d'activité sur 365.
+- Activité mixte, ou bâtiment qui fournit les matériaux principaux : il faut un CA global sous le seuil de la vente et une part de services sous celui des services.
+- Bâtiment, main-d'œuvre seule ou simples accessoires : seul le seuil des services compte.
+
+## Ce qui vient de changer
+
+- Vente (marchandises, restauration, logement), exercices 2026 à 2028 : le seuil du simplifié est de 945 000 € de CA HT, au lieu de 840 000 €.
+- Services, exercices 2026 à 2028 : le seuil du simplifié est de 286 000 € de CA HT, au lieu de 254 000 €.
+- Vente, micro-BIC de 2026 à 2028 : le seuil est de 203 100 €, au lieu de 188 700 €.
+- Services, micro-BIC de 2026 à 2028 : le seuil est de 83 600 €, au lieu de 77 700 €. Meublé de tourisme non classé : 15 000 €, inchangé.
+- Exercice 2025 : les anciens seuils du simplifié valent encore, 840 000 € (vente) et 254 000 € (services).
+- Après le 31/12/2028 : les seuils du simplifié et du micro-BIC changent (révision tous les trois ans).
+
+## Les pièges
+
+- Solde d'IS d'une liasse télétransmise : les 15 jours de plus ne valent pas pour le paiement.
+- Solde d'IS payé en retard : 5 % de majoration sur les sommes non versées, plus l'intérêt de retard.
+- Report en arrière au simplifié : l'option s'exerce au 2033-B, dans le délai de dépôt de la liasse.
+- Option oubliée dans le délai de dépôt : le droit au report en arrière est perdu.
+- Option oubliée, exception : elle reste possible par réclamation si un contrôle fiscal, ou une déclaration rectificative déposée dans le délai de réclamation, fait apparaître ou augmente le bénéfice précédent ou le déficit.
+- Formulaire 2039-SD déposé seul : il liquide la créance mais ne vaut pas option.
+- Créance de report en arrière : le 2039-SD se joint au relevé de solde, ou à la déclaration si l'option vient après.
+- Report en arrière obtenu : pas de remboursement immédiat, mais une créance qui paie l'IS des exercices clos dans les cinq années suivantes.
+- Bénéfice précédent taxé à 15 % et bénéfices futurs à 25 % : le report en avant rapporte plus que le report en arrière.
+- Cessation totale, cession de tout l'actif, fusion, scission, apport partiel d'actif, jugement de redressement ou de liquidation judiciaire : le report en arrière est fermé pour cet exercice.
+- Société absorbante ou bénéficiaire de l'apport : le report en arrière lui reste ouvert.
+- Voiture particulière, cas courant : l'amortissement n'est déductible que sur 18 300 € du prix TTC, équipements compris.
+- Voiture parmi les plus émettrices de CO2 : le plafond amortissable tombe à 9 900 €.
+- Voiture à très faibles émissions : le plafond amortissable monte à 20 300 € ou 30 000 € selon le CO2.
+- Voiture au-dessus du plafond : chaque année d'amortissement, on réintègre dotation × (prix TTC − plafond) / prix TTC.
+- Impôt sur les sociétés passé en charge : non déductible, il se réintègre au 2033-B.
+- Amende passée en charge : elle se réintègre au 2033-B et augmente le résultat imposé.
+- Bilan déséquilibré : souvent, le résultat fiscal a été porté au passif à la place du résultat comptable.
+- Écart d'arrondi au bilan ou entre tableaux : aucun n'est toléré, même petit.
+- Total à reporter au 2033-D : il comprend aussi le stock de déficits antérieurs.
+- Entreprise individuelle : le 2033-F et le 2033-G ne la concernent pas.
+
+## Ce qu'on oublie de lui dire
+
+- Liasse en retard à l'IS avec un impôt dû : 10 % de majoration sur l'impôt total, acomptes non déduits, plus l'intérêt de retard.
+- Mise en demeure reçue à l'IS, impôt dû : sans dépôt dans les 30 jours, la majoration passe à 40 %.
+- Liasse en retard à l'IS sans impôt dû : amende de 150 € par document manquant ou tardif.
+- Première infraction sur l'année et les trois précédentes : pas d'amende de 150 € si l'oubli est réparé spontanément ou dans les 30 jours d'une demande de l'administration.
+- Société à l'IS : la télétransmission est obligatoire, un dépôt papier coûte 0,2 % de l'impôt, 60 € au minimum.
+- Dépôt papier à l'IS sans impôt à payer : une amende par document remplace la majoration de 0,2 %.
+- Réel simplifié : l'EFI, dans l'espace professionnel, ou l'EDI, par un partenaire, au choix.
+- Réel normal : seul l'EDI est admis.
+- Créance de report en arrière non utilisée au bout des cinq ans : l'État rembourse le reste.
+- Société en conciliation, sauvegarde, redressement ou liquidation judiciaire : la créance est remboursable par avance, moins un intérêt au taux légal.
+- Montant de la créance : l'impôt réellement supporté sur la part du bénéfice précédent que le déficit efface.
+- Bénéfice précédent taxé à deux taux : le déficit efface d'abord la part au taux normal.
+- Bénéfice précédent retenu pour la créance : sans les distributions prélevées sur lui, la part exonérée ni, sur le reste non distribué, la part dont l'impôt a été payé par crédits ou réductions d'impôt.
+- Taux d'impôt égal avant et après : le report en arrière ne rapporte pas plus, il sécurise si les bénéfices futurs sont incertains.
+- Déficit bloqué par le plafond, ou non imputé en arrière : il reste reportable sur les bénéfices suivants.
+- Batterie d'un véhicule électrique ou hybride, équipement GPL ou GNV : hors plafond s'ils sont facturés à part ou distingués sur la facture.
+- Taxi, ambulance, auto-école, loueur : aucun plafond si le véhicule est nécessaire à l'activité.
+- Seuils de CO2 d'une voiture : ils se lisent à l'article 39, 4 du CGI, selon l'année d'acquisition et le mode d'homologation.
+- CA au-delà de 152 500 € HT : la valeur ajoutée du 2033-E devient exigée.
+- Résultat comptable : le même montant doit figurer au 2033-A et au 2033-B.
+
+---
+
+## La méthode complète
 
 # Remplir et relire la déclaration de résultats 2033
 
@@ -54,8 +149,8 @@ cette fiche, puis du comptable qui signe. Le calcul ne tranche jamais ces points
 | --- | --- | --- |
 | Seuils du régime simplifié (chiffre d'affaires HT de N-1, et de N-2 après un dépassement), exercices 2026 à 2028 | 945 000 € pour la vente, 286 000 € pour les services ; valable jusqu'au 31/12/2028 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle | BOFiP BOI-BAREME-000044 (version du 19/08/2026), relevé le 27/09/2026 ; en vigueur depuis le 01/01/2026 |
 | Mêmes seuils, exercice 2025 | 840 000 € (vente), 254 000 € (services) | BOFiP BOI-BAREME-000044, relevé le 27/09/2026 |
-| Seuils du micro-BIC, 2026 à 2028 (au-dessous, une entreprise individuelle n'est au simplifié que sur option) | 203 100 € (vente), 83 600 € (services) ; valable jusqu'au 31/12/2028 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle. En 2025 : 188 700 € et 77 700 € | BOFiP BOI-BAREME-000044, relevé le 27/09/2026 |
-| Activité mixte | chiffre d'affaires global sous le seuil de la vente ET part des services sous le seuil des services | BOFiP BOI-BIC-DECLA-10-10-20, § 130 (CGI art. 50-0) |
+| Seuils du micro-BIC, 2026 à 2028 (au-dessous, une entreprise individuelle n'est au simplifié que sur option, ou si son activité est exclue du micro-BIC, comme agent immobilier ou marchand de biens) | 203 100 € (vente), 83 600 € (services), 15 000 € (meublés de tourisme non classés, comme en 2025) ; valable jusqu'au 31/12/2028 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle. En 2025 : 188 700 € et 77 700 € | BOFiP BOI-BAREME-000044, relevé le 27/09/2026 |
+| Activité mixte | chiffre d'affaires global sous le seuil de la vente ET part des services sous le seuil des services | BOFiP BOI-BIC-DECLA-10-10-20, § 70 et 90 (CGI art. 50-0) |
 | Année de création ou de cessation | chiffre d'affaires ramené à 12 mois au prorata des jours d'activité sur 365 | BOFiP BOI-BIC-DECLA-10-10-20, § 30 |
 | Dépôt, IR ou IS avec clôture au 31/12 | au plus tard le deuxième jour ouvré qui suit le 1er mai de l'année suivante | CGI art. 175 et 223 (relevés sur Légifrance le 07/10/2026) ; BOFiP BOI-BIC-DECLA-30-20-10, § 230 |
 | Dépôt, IS avec clôture à une autre date | dans les 3 mois de la clôture | CGI art. 223 (relevé le 07/10/2026) |
@@ -77,6 +172,20 @@ cette fiche, puis du comptable qui signe. Le calcul ne tranche jamais ces points
   1 000 000 + 50 % × 500 000 = 1 250 000 € imputés ; résultat fiscal 250 000 € ; reste à
   reporter au 2033-D : 2 000 000 − 1 250 000 = 750 000 €.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- À l'IS, le solde de l'impôt se paie par voie électronique, avec le relevé de solde n° 2572, au plus tard le 15 du quatrième mois qui suit la clôture (15/01/2027 pour une clôture au 30/09/2026), ou le 15 mai de l'année suivante pour une clôture au 31 décembre. Les 15 jours calendaires de plus de la télétransmission ne sont prévus que pour la déclaration de résultat, pas pour ce paiement ; un solde non réglé à temps expose à une majoration de 5 % des sommes non versées et à l'intérêt de retard ([BOI-IS-DECLA-20-20, § 10, 80, 150 et 190](https://bofip.impots.gouv.fr/bofip/3560-PGP.html/identifiant=BOI-IS-DECLA-20-20-20131216) ; [BOI-CF-INF-10-30](https://bofip.impots.gouv.fr/bofip/2428-PGP.html), CGI art. 1731 ; [Service-Public Entreprendre, F23575](https://entreprendre.service-public.gouv.fr/vosdroits/F23575) ; lu le 25/12/2026).
+- Liasse déposée en retard avec un impôt dû à l'IS : majoration de 10 % des droits, acomptes non déduits (sans mise en demeure, ou dépôt dans les 30 jours suivant la réception d'une mise en demeure), portée à 40 % si le dépôt n'a pas lieu dans ces 30 jours, plus l'intérêt de retard (CGI art. 1728). Si aucun droit n'est dû (résultat déficitaire), c'est l'amende de 150 € de l'article 1729 B du CGI, due pour chaque document manquant ou tardif, et écartée pour une première infraction sur l'année civile en cours et les trois précédentes si elle est réparée spontanément ou dans les 30 jours d'une demande de l'administration. À l'IR, la majoration de 10 % repose sur l'article 1758 A du CGI et non sur l'article 1728 ([BOI-CF-INF-10-20-10, § 10 à 20](https://bofip.impots.gouv.fr/bofip/2174-PGP.html) ; [BOI-CF-INF-10-40-10, § 10, 40 et 80](https://bofip.impots.gouv.fr/bofip/4300-PGP.html) ; [BOI-CF-INF-20-10-10, § 35](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-20-10-10) ; lu le 25/12/2026).
+- Une société à l'IS doit déclarer son résultat par voie électronique : EFI ou EDI au choix au réel simplifié, EDI-TDFC seulement au réel normal, par un partenaire EDI. La date utile est donc celle qui comprend les 15 jours calendaires de plus. Un dépôt par un autre moyen expose à une majoration de 0,2 % des droits correspondants, au minimum 60 € ; s'il n'y a aucun impôt à payer, une amende par document remplace cette majoration ([Service-Public Entreprendre, F23575](https://entreprendre.service-public.gouv.fr/vosdroits/F23575) ; [BOI-CF-INF-10-40-50, § 1 et 10](https://bofip.impots.gouv.fr/bofip/4369-PGP.html), CGI art. 1738 ; lu le 25/12/2026).
+- La règle de l'activité mixte (CA global sous le seuil de la vente et part de services sous le seuil des services) s'applique notamment à l'entreprise du bâtiment qui fournit la main-d'œuvre et les matériaux ou matières premières entrant à titre principal dans l'ouvrage. Si elle ne fournit que la main-d'œuvre, ou seulement des produits accessoires, seul le seuil des services s'applique. Ces règles, écrites pour le micro-BIC (CGI art. 50-0), valent aussi pour le régime simplifié par renvoi du [BOI-BIC-DECLA-10-10-10, § 65](https://bofip.impots.gouv.fr/bofip/1802-PGP.html/identifiant=BOI-BIC-DECLA-10-10-10-20260819) ([BOI-BIC-DECLA-10-10-20, § 70 et 90](https://bofip.impots.gouv.fr/bofip/1799-PGP.html/identifiant=BOI-BIC-DECLA-10-10-20-20260819) ; lu le 25/12/2026).
+- À l'IS, le déficit de l'exercice peut, sur option, être reporté en arrière sur le seul bénéfice de l'exercice précédent, dans la limite de 1 000 000 €. L'option est fermée pour l'exercice d'une cessation totale d'activité, d'une cession de tout l'actif, d'une fusion, d'une scission ou d'un apport partiel d'actif (sauf pour la société absorbante ou bénéficiaire de l'apport), ou d'un jugement de redressement ou de liquidation judiciaire (§ 30). Ce bénéfice est pris après avoir retranché les distributions prélevées sur lui, la part exonérée et, sur le reste non distribué seulement, la part dont l'impôt a été payé par crédits ou réductions d'impôt. La créance est égale à l'impôt effectivement supporté sur la seule part de ce bénéfice que le déficit reporté efface (taux réduit de 15 % ou taux normal, le déficit étant réputé imputé d'abord sur la part au taux normal), et le déficit non imputé reste reportable en avant ([BOI-IS-DEF-20-10, § 40, 90 à 130, 200 et 210](https://bofip.impots.gouv.fr/bofip/5645-PGP.html/identifiant=BOI-IS-DEF-20-10-20260812) ; [Service-Public Entreprendre, F23628](https://entreprendre.service-public.gouv.fr/vosdroits/F23628) ; lu le 25/12/2026).
+- Le report en arrière ne donne pas un remboursement immédiat mais une créance sur l'État : elle sert à payer l'IS des exercices clos au cours des cinq années suivantes, et seule la fraction non utilisée est remboursée au terme de ce délai. Le remboursement anticipé est réservé aux sociétés en conciliation, sauvegarde, redressement ou liquidation judiciaire, sous déduction d'un intérêt au taux légal ([BOI-IS-DEF-20-20, § 30, 50, 80 et 160](https://bofip.impots.gouv.fr/bofip/5647-PGP.html) ; [Service-Public Entreprendre, F23628](https://entreprendre.service-public.gouv.fr/vosdroits/F23628) ; lu le 25/12/2026).
+- Au régime simplifié, l'option pour le report en arrière s'exerce sur le tableau 2033-B (ligne du déficit de l'exercice reporté en arrière), dans le délai de dépôt de la déclaration de résultat. Le formulaire 2039-SD se joint au relevé de solde (ou à la déclaration si l'option est exercée après) pour liquider la créance, mais son dépôt ne vaut pas option. Hors délai, le droit d'opter est perdu et le déficit reste seulement reportable en avant. Exception : l'option reste possible par réclamation si un contrôle fiscal, ou une déclaration rectificative déposée dans le délai de réclamation, fait apparaître ou augmente le bénéfice de l'exercice précédent ou le déficit de l'exercice (§ 50 et 60) ([BOI-IS-DEF-20-10, § 250 à 300](https://bofip.impots.gouv.fr/bofip/5645-PGP.html/identifiant=BOI-IS-DEF-20-10-20260812) ; [Service-Public Entreprendre, F23628](https://entreprendre.service-public.gouv.fr/vosdroits/F23628) ; lu le 25/12/2026).
+- Avant d'opter, comparer les deux voies : le report en arrière rapporte le déficit imputé multiplié par le taux auquel le bénéfice précédent a été taxé, le report en avant rapporte le déficit multiplié par le taux des bénéfices futurs. À taux égal l'économie totale est la même, et le report en arrière sert alors surtout à la sécuriser quand les bénéfices futurs sont incertains. Si le bénéfice précédent a été taxé à 15 % et que les bénéfices futurs le seront à 25 %, le report en avant vaut davantage.
+- L'impôt sur les sociétés comptabilisé en charge n'est pas déductible (CGI art. 213) : il se réintègre dans le passage au résultat fiscal du 2033-B, avec les autres charges non déductibles (amende, amortissement excédentaire d'une voiture). Un résultat comptable affiché après impôt n'est donc pas le bénéfice imposable ([BOI-ANNX-000121](https://bofip.impots.gouv.fr/bofip/2107-PGP.html) ; [BOI-BIC-CHG-40-30, § 30](https://bofip.impots.gouv.fr/doctrine/BOI-BIC-CHG-40-30) ; lu le 25/12/2026).
+- L'amortissement d'une voiture particulière n'est déductible que sur la part du prix d'achat TTC, équipements compris, qui ne dépasse pas un plafond fixé selon le CO2 : 18 300 € dans le cas courant, 9 900 € pour les plus émettrices, 20 300 € et 30 000 € pour les très faibles émissions. Chaque année jusqu'à la fin de l'amortissement, on réintègre : dotation × (prix TTC − plafond) / prix TTC. La batterie d'un véhicule électrique ou hybride et l'équipement GPL ou GNV sortent du calcul s'ils sont facturés à part ou mentionnés distinctement sur la facture (§ 35). La limite ne s'applique pas aux taxis, ambulances, auto-écoles et loueurs pour qui le véhicule est nécessaire à l'activité. La grille BOFiP des seuils de CO2 date de 2019 : lire le seuil applicable à l'année d'acquisition et au mode d'homologation dans l'article 39, 4 du CGI ([BOI-BIC-AMT-20-40-50, § 50, 80 et 120 à 150](https://bofip.impots.gouv.fr/bofip/4582-PGP.html) ; [ACTU-2017-00054](https://bofip.impots.gouv.fr/bofip/10814-PGP.html/identifiant=ACTU-2017-00054) ; lu le 25/12/2026).
+- L'IS est de 25 %, avec un taux réduit de 15 % sur la part du bénéfice allant jusqu'à 42 500 € par période de douze mois. Ce taux réduit suppose un chiffre d'affaires d'au plus 10 000 000 € (ramené à douze mois) et un capital entièrement libéré, détenu de manière continue sur l'exercice à 75 % au moins par des personnes physiques ou par des sociétés qui respectent le même plafond de chiffre d'affaires et dont le capital, entièrement libéré, est détenu directement à 75 % au moins par des personnes physiques. Une chaîne de plusieurs sociétés interposées ne convient pas. L'impôt se calcule sur le résultat fiscal après réintégrations, puis se compare à la somme provisionnée et aux acomptes déjà versés ([Service-Public Entreprendre, F23575](https://entreprendre.service-public.gouv.fr/vosdroits/F23575) ; [BOI-IS-LIQ-20-10, § 1, 30, 70, 120 et 230](https://bofip.impots.gouv.fr/doctrine/BOI-IS-LIQ-20-10) ; lu le 25/12/2026).
+
 ## Pièges fréquents
 
 - **Comparer le chiffre d'affaires de l'exercice au seuil.** C'est celui de N-1 qui compte :
@@ -96,7 +205,7 @@ cette fiche, puis du comptable qui signe. Le calcul ne tranche jamais ces points
 - **Remplir 2033-F et 2033-G pour une entreprise individuelle,** ou le cadre des déficits du
   2033-D : ses déficits suivent la déclaration de revenus.
 - **Entreprise individuelle sous le seuil du micro-BIC** : sans option pour un régime réel,
-  la 2033 n'est peut-être pas due. Demander.
+  la 2033 n'est pas due, sauf si l'activité est exclue du micro-BIC (agent immobilier, marchand de biens).
 
 ## Méthodes proposées (jamais imposées)
 
@@ -116,18 +225,6 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
 3. **Prévenir** quand une règle vient de changer, va changer à une date connue (seuils
    valables jusqu'au 31/12/2028) ou reste à confirmer.
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -154,14 +251,14 @@ ce qu'il ne contrôle pas (`non_controle`).
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quand déposer ma 2033 ? ») | Répondre directement avec la date et sa source, sans questionnaire | `liasse_2033` (avec l'exercice et l'impôt) |
-| Objectif précis (« vérifie ma liasse ») | Faire passer l'outil tout de suite, restituer d'abord les écarts, puis les questions tirées de `manquant` | `liasse_2033` (avec la liasse remplie) |
-| Suivre une méthode (« aide-moi à préparer ma liasse ») | Proposer une des deux méthodes ; la personne choisit le rythme | selon l'étape |
+| Question simple (« quand déposer ma 2033 ? ») | La date dépend de la clôture et de l'impôt (IR ou IS) | `liasse_2033` (avec l'exercice et l'impôt) |
+| Objectif précis (« vérifie ma liasse ») | L'outil contrôle la liasse, même partielle : il rend les écarts et, dans `manquant`, les faits qui manquent | `liasse_2033` (avec la liasse remplie) |
+| Suivre une méthode (« aide-moi à préparer ma liasse ») | Les deux méthodes ci-dessus s'y prêtent ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi mon bilan ne tombe pas juste ? ») | Conversation libre, faits justes et sourcés | outil seulement s'il aide |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

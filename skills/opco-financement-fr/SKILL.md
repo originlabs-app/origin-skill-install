@@ -4,7 +4,101 @@ description: "Faire financer une formation par l'OPCO. Méthode professionnelle 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 04/08/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 04/08/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Formation déjà commencée sans demande à l'OPCO : en principe, il est trop tard pour la prise en charge.
+- OPCO Mobilités, plan des moins de 50 salariés, formation débutée en 2026 : la demande peut encore s'envoyer après le début, au plus tard le 31/12/2026, sans garantie d'accord. Délai lu pour les grossistes en boissons, à vérifier pour une autre branche.
+- OPCO Mobilités, même plan, formation débutée du 15 au 31/12/2026 : demande jusqu'au 15/01/2027, à vérifier aussi.
+- Formation pas encore commencée : la demande reste possible, dans le délai propre à chaque OPCO, car il n'y a pas de délai national.
+- Moins de 50 salariés : le plan de développement des compétences ouvre droit aux fonds mutualisés de l'OPCO.
+- 50 salariés et plus : pas de fonds mutualisés pour ce plan ; restent les fonds propres, les versements volontaires ou les fonds conventionnels.
+- Accord de l'OPCO émis depuis le 01/10/2026 pour un contrat de professionnalisation, une période de reconversion, une action cofinancée ou une entreprise de 50 salariés et plus : l'entreprise paie l'organisme, puis se fait rembourser, sauf exception de l'OPCO.
+- Apprentissage, ou plan des moins de 50 salariés sans cofinancement : l'OPCO paie directement l'organisme, sauf exception de l'OPCO.
+- Argent de l'OPCO, du CPF, de la région ou de France Travail : sans organisme certifié Qualiopi, pas de financement.
+- Formation payée sur les fonds propres de l'entreprise : Qualiopi n'est pas exigé.
+- Contrat d'apprentissage : la date de signature fixe le niveau de prise en charge, la participation de l'employeur et l'aide à l'embauche.
+- Salarié qui utilise son CPF : 150 € par formation à sa charge depuis le 02/04/2026.
+- Employeur qui abonde le CPF du salarié : les 150 € ne sont pas dus.
+- Demandeur d'emploi qui utilise son CPF : les 150 € ne sont pas dus.
+- Compte professionnel de prévention utilisé, ou incapacité permanente d'au moins 10 % : les 150 € du CPF ne sont pas dus.
+
+## Ce qui vient de changer
+
+- Contrat d'apprentissage signé après le 31/12/2026, ou débutant à partir du 01/01/2027 : les aides de 2026 ne valent plus, le nouveau montant est à vérifier avant de signer.
+- Apprenti de niveau 3 ou 4, moins de 250 salariés, signature du 08/03 au 31/12/2026 : aide de 5 000 € au plus.
+- Apprenti de niveau 5, moins de 250 salariés, signature du 08/03 au 31/12/2026 : aide de 4 500 € au plus.
+- Apprenti de niveau 6 ou 7, moins de 250 salariés, signature du 08/03 au 31/12/2026 : aide de 2 000 € au plus.
+- Apprenti de niveau 3 ou 4, 250 salariés et plus, signature du 08/03 au 31/12/2026 : aide de 2 000 € au plus.
+- Apprenti de niveau 5, 250 salariés et plus, signature du 08/03 au 31/12/2026 : aide de 1 500 € au plus.
+- Apprenti de niveau 6 ou 7, 250 salariés et plus, signature du 08/03 au 31/12/2026 : aide de 750 € au plus.
+- Aide à partir de 250 salariés : elle suppose un quota d'alternants, à justifier sous 8 mois.
+- Contrat d'apprentissage signé du 01/11/2025 au 07/03/2026 : aide de 5 000 € au plus, sous 250 salariés et jusqu'au niveau 4 seulement.
+- Permis A1, A2, B1, B ou BE par le CPF, sans être inscrit à France Travail : depuis le 21/02/2026, un tiers (employeur, OPCO, région, État) doit payer au moins 100 €.
+- Permis A1, A2, B1, B ou BE : le CPF ne paie jamais plus de 900 €, quel que soit le solde du compte.
+- Employeur qui cofinance ce permis : il peut verser plus de 100 €, jusqu'à couvrir tout le reste du prix.
+- Prix de ce permis au-delà des 900 € et de la part de l'employeur : le salarié paie le surplus.
+- Permis C, D et leurs variantes par le CPF : ni plafond de 900 €, ni cofinancement obligatoire.
+- Contrat d'apprentissage signé depuis le 01/09/2026 : la prise en charge suit le référentiel de France compétences, que la branche peut moduler de 30 % en plus ou en moins.
+- Contrat d'apprentissage signé avant le 01/09/2026 : il garde son ancien niveau de prise en charge.
+
+## Les pièges
+
+- Contrat d'apprentissage qui débute : il part à l'OPCO, avec la convention de formation du CFA, au plus tard 5 jours ouvrables après le début.
+- Contrat d'apprentissage non transmis à l'OPCO dans les 6 mois après sa signature : l'aide à l'embauche est perdue.
+- Fin de ces 6 mois un samedi, un dimanche ou un jour férié : la limite est le dernier jour ouvré qui précède.
+- OPCO muet 20 jours après réception du contrat d'apprentissage et de la convention : son silence vaut refus, d'où l'intérêt de le relancer avant.
+- Prise en charge annoncée au CFA : rien n'est acquis sans accord exprès de l'OPCO.
+- Avance de frais : la trésorerie doit couvrir toute la facture TTC jusqu'au remboursement.
+- Avance de frais chez AKTO : le remboursement se limite au hors taxe ou au forfait.
+- TVA avancée chez AKTO : elle ne se récupère que si l'entreprise y a droit.
+- Organisme certifié Qualiopi : sans certificat pour la catégorie d'action visée, pas de financement.
+- OPCO deviné d'après le métier : c'est la convention collective (IDCC) qui le fixe, l'activité principale ne compte qu'à défaut.
+- Demande chez AKTO : elle se fait 30 jours calendaires avant le démarrage.
+- Organisme qui monte le dossier : la demande et la trésorerie restent à la charge de l'entreprise.
+- Plan des moins de 50 salariés : l'OPCO peut fixer un plafond annuel par entreprise.
+- Moins de 11 salariés chez OPCO Mobilités, plan 2026 : plafond annuel de 1 500 € HT, hors salaires et frais annexes.
+
+## Ce qu'on oublie de lui dire
+
+- Heures de formation du plan : elles se paient comme du travail, et l'OPCO ne rembourse pas toujours ce salaire.
+- Formation non obligatoire hors temps de travail : pas de salaire à maintenir, mais l'accord écrit du salarié est exigé, dans une limite d'heures.
+- Apprenti reconnu travailleur handicapé : l'aide monte jusqu'à 6 000 €.
+- Aide à l'embauche d'un apprenti : elle est versée chaque mois, pour la première année seulement.
+- Contrat d'apprentissage de moins d'un an, ou rompu avant un an : l'aide est réduite au prorata.
+- Aide déjà touchée pour le même apprenti et la même certification : pas de seconde aide.
+- Apprenti de niveau 6 ou plus, contrat signé depuis le 01/07/2025 : l'employeur verse 750 € au CFA.
+- Rupture de ce contrat dans les 45 premiers jours : les 750 € sont ramenés à 50 %, au prorata.
+- Services de l'automobile, entreprise à jour de ses contributions : le programme ProPulsion (2026-2028) peut payer 100 % du coût pédagogique, dans la limite de plafonds, pour les salariés seulement. Le dirigeant non salarié n'y a pas droit.
+- Session ProPulsion : aucune demande à l'OPCO, mais l'éligibilité est à faire confirmer par l'organisme.
+- Moins de 11 salariés : la contribution formation est de 0,55 % de la masse salariale.
+- 11 salariés et plus : la contribution formation est de 1 % de la masse salariale.
+- Salariés en CDD : la contribution formation augmente de 1 % de leurs salaires.
+- Taxe d'apprentissage : 0,68 % de la masse salariale, mais 0,44 % en Alsace-Moselle.
+- Dossier de demande : convention, programme, devis et attestation Qualiopi.
+- OPCO inconnu : il se trouve avec l'IDCC sur le site « Quel est mon OPCO ».
+
+---
+
+## La méthode complète
 
 # Faire financer une formation par l'OPCO
 
@@ -50,7 +144,7 @@ début ; les niveaux de prise en charge ont changé pour les contrats conclus de
 | Transmission du contrat d'apprentissage | au plus tard 5 jours ouvrables après le début de son exécution, avec la convention de formation conclue avec le CFA | C. trav. D6224-1 (en vigueur depuis le 01/01/2020) |
 | Niveaux de prise en charge (apprentissage) | pour les contrats conclus depuis le 01/09/2026 : référentiel unique de France compétences, fixé par les branches (modulation de ±30 %), valeur de carence du décret n° 2026-832 à défaut ; niveau moyen pondéré 7 735 € ; les contrats antérieurs gardent leur niveau | décret n° 2026-832 du 29/08/2026 ; France compétences (27/09/2026) |
 | Participation de l'employeur (apprentissage) | 750 € versés au CFA pour un diplôme de niveau 6 ou plus, contrats conclus depuis le 01/07/2025 ; 50 % au prorata en cas de rupture dans les 45 premiers jours | décret n° 2025-585 du 27/06/2025 (27/09/2026) |
-| Aide à l'embauche d'un apprenti (première année) | contrats conclus du 08/03/2026 au 31/12/2026 : moins de 250 salariés, 5 000 € (niveau 3 ou 4), 4 500 € (niveau 5), 2 000 € (niveau 6 ou 7) ; 250 salariés et plus, 2 000 €, 1 500 €, 750 € (sous condition de quota d'alternants justifié sous 8 mois) ; jusqu'à 6 000 € pour un apprenti reconnu travailleur handicapé ; contrat transmis à l'OPCO dans les 6 mois. Contrats conclus du 01/11/2025 au 07/03/2026 : aide unique de 5 000 € au plus (moins de 250 salariés, jusqu'au niveau 4). Valable pour les contrats conclus jusqu'au 31/12/2026 (et qui débutent avant le 01/01/2027) ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle | C. trav. D6243-1 et D6243-2 (07/10/2026) ; décret n° 2026-168 du 06/03/2026 (27/09/2026) |
+| Aide à l'embauche d'un apprenti (première année) | contrats conclus du 08/03/2026 au 31/12/2026 : moins de 250 salariés, 5 000 € (niveau 3 ou 4), 4 500 € (niveau 5), 2 000 € (niveau 6 ou 7) ; 250 salariés et plus, 2 000 €, 1 500 €, 750 € (sous condition de quota d'alternants justifié sous 8 mois) ; jusqu'à 6 000 € pour un apprenti reconnu travailleur handicapé ; aide perdue si le contrat n'est pas transmis à l'OPCO dans les 6 mois qui suivent sa conclusion (l'obligation de transmission reste de 5 jours ouvrables après le début). Contrats conclus du 01/11/2025 au 07/03/2026 : aide unique de 5 000 € au plus (moins de 250 salariés, jusqu'au niveau 4). Valable pour les contrats conclus jusqu'au 31/12/2026 (et qui débutent avant le 01/01/2027) ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle | C. trav. D6243-1 et D6243-2 (07/10/2026) ; décret n° 2026-168 du 06/03/2026 (27/09/2026) |
 | CPF : reste à charge du salarié | 150 € par formation depuis le 02/04/2026 (103,20 € du 01/01 au 01/04/2026) ; aucun reste à charge pour un demandeur d'emploi, en cas d'abondement de l'employeur, avec le compte professionnel de prévention ou une incapacité permanente d'au moins 10 % | décret n° 2026-234 du 30/03/2026 (sources professionnelles concordantes relevées le 27/09/2026) |
 | Contribution à la formation professionnelle | 0,55 % de la masse salariale brute sous 11 salariés, 1 % à partir de 11 (effectif moyen de l'année précédente) ; plus 1 % sur les salaires des CDD ; collectée par l'Urssaf chaque mois en DSN | C. trav. L6331-1 et suivants ; Service-Public F22570 (27/09/2026) |
 | Taxe d'apprentissage | 0,68 % de la masse salariale (0,59 % + solde de 0,09 %) ; 0,44 % en Alsace-Moselle | loi de finances pour 2026, art. 135 ; page Urssaf (27/09/2026) |
@@ -67,12 +161,24 @@ début ; les niveaux de prise en charge ont changé pour les contrats conclus de
   année.
 - Salarié qui mobilise son CPF sans abondement de l'employeur : 150 € à sa charge.
 
-**Toute règle à date d'effet se dit relativement au jour de la demande, jamais de mémoire.**
+**Toute règle à date d'effet se dit relativement au jour de la demande.**
 L'outil expose `fin_subrogation` : `entre_en_vigueur_le`, `en_vigueur_le_jour_de_la_demande`
 (vrai ou faux), `jours_avant_effet` et `formulation`. Si `en_vigueur_le_jour_de_la_demande`
 est `false`, dire « à partir du 01/10/2026 (dans N jours) », au futur, et ne jamais écrire
-« depuis le 1er octobre » ; s'il est `true`, dire « depuis le … ». Reprendre la
-`formulation` de l'outil et la ligne « pas encore en vigueur » de `prudence`.
+« depuis le 1er octobre » ; s'il est `true`, dire « depuis le … ». La
+`formulation` de l'outil et la ligne « pas encore en vigueur » de `prudence` donnent cet état.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Services de l'automobile (OPCO Mobilités) : le programme de branche ProPulsion (2026-2028) prend en charge 100 % des coûts pédagogiques des actions éligibles, dans la limite de plafonds, pour les seuls salariés d'une entreprise à jour de ses contributions auprès d'OPCO Mobilités, avec priorité aux moins de 50 salariés et sans demande de prise en charge à adresser à l'OPCO, les organismes retenus par marché transmettant eux-mêmes les justificatifs ([communiqué Mobilians du 12/03/2026](https://www.mobilians.fr/presse/communiques-de-presse/propulsion-le-nouveau-programme-triennal-de-formation-continue-au-service-des-entreprises-des-services-de-l-automobile/), lu le 25/12/2026). Selon l'organisme Mobipolis, le plafond est de 65 € HT de l'heure en maintenance de véhicules légers, commerce et middle management et de 75 € HT en carrosserie-peinture, dans la limite des fonds disponibles, et l'habilitation électrique et la climatisation ne sont financées que sous 11 salariés ([page Mobipolis](https://www.mobipolis.fr/vous-etes/entreprise/financer-une-formation-continue), lu le 25/12/2026) ; ces montants restent à confirmer auprès d'OPCO Mobilités. Seuls les coûts pédagogiques sont visés.
+- Propreté (AKTO) : les actions non prioritaires financées par la contribution conventionnelle sont réservées aux entreprises de 11 salariés et plus, à jour de la contribution conventionnelle (masse salariale 2025, versée en 2026), pour une formation d'au moins 3,5 heures, dans la limite des fonds disponibles, avec un coût pédagogique plafonné à 2 800 € par jour en intra pour 5 à 12 stagiaires ([règles AKTO propreté](https://www.akto.fr/regles-de-prise-en-charge-proprete/), mises à jour le 16/12/2026, lu le 25/12/2026). Le budget 2026 géré par l'entreprise est utilisable jusqu'au 31/12/2026, y compris pour une formation de 2027 démarrant au plus tard le 15/01/2027, et le solde non utilisé bascule au 01/01/2027 vers le budget des actions prioritaires. Les demandes reçues depuis le 01/12/2026 sont imputées sur le budget 2027, sans garantie d'imputation sur 2026 ([Fédération des entreprises de propreté](https://www.monde-proprete.com/demandes-conventionnelle), lu le 25/12/2026).
+- OPCO Mobilités, plan de développement des compétences des moins de 50 salariés, actions débutant en 2026 : plafond annuel par entreprise de 1 500 € HT sous 11 salariés, 1 800 € de 11 à 19, 2 100 € de 20 à 29, 2 400 € de 30 à 39 et 2 700 € de 40 à 49, sur les seuls coûts pédagogiques (hors salaires et frais annexes) et dans la limite des fonds disponibles ([page OPCO Mobilités](https://www.opcomobilites.fr/dispositifs-formation/le-plan-de-developpement-des-competences/?branche=29&region=metropolitan_all), affichée pour les grossistes en boissons ; mêmes montants pour les services de l'automobile sur la [page Mobipolis](https://www.mobipolis.fr/vous-etes/entreprise/financer-une-formation-continue), lu le 25/12/2026). Des modalités propres à chaque branche et région peuvent s'appliquer, et aucune règle 2027 n'y figure. Les demandes s'y envoient au fur et à mesure de la réalisation des actions, au plus tard le 31/12/2026, ou le 15/01/2027 si la formation débute entre le 15 et le 31/12/2026 : la page n'impose pas de dépôt avant le début, ce qui reste une exception à vérifier auprès de l'OPCO.
+- En avance de frais chez AKTO, l'entreprise paie à l'organisme la facture TTC et AKTO lui rembourse le montant hors taxe ou le forfait : la TVA éventuelle n'est pas remboursée par l'OPCO, sa récupération relève de l'entreprise selon ses propres droits à déduction ([page AKTO](https://www.akto.fr/facturation-electronique-tva/), mise à jour le 26/11/2026 ; [Fédération des entreprises de propreté](https://www.monde-proprete.com/subrogation-formation), lu le 25/12/2026). Pour la propreté, AKTO annonce aussi un remboursement hors taxe des coûts salariaux, des frais annexes et de la fonction tutorale à partir du 15/01/2027 ([règles AKTO propreté](https://www.akto.fr/regles-de-prise-en-charge-proprete/), lu le 25/12/2026). La règle d'un autre OPCO se vérifie sur son site.
+- La formation suivie dans le cadre du plan est du temps de travail effectif, avec maintien du salaire par l'entreprise, qu'elle conditionne l'exercice de l'activité ([C. trav. L6321-2](https://code.travail.gouv.fr/code-du-travail/l6321-2)) ou non ([C. trav. L6321-6](https://code.travail.gouv.fr/code-du-travail/l6321-6), lu le 25/12/2026) : ce salaire s'ajoute au coût de la formation. Seule exception, pour les formations non obligatoires : elles peuvent se dérouler hors temps de travail, sans maintien du salaire, toujours avec l'accord écrit du salarié. La limite est fixée par un accord collectif ou, à défaut, à 30 heures par an et par salarié ou 2 % du forfait. Le salarié peut revenir sur son accord ; sans accord collectif, il a 8 jours pour le faire ([Service-Public F11267](https://www.service-public.gouv.fr/particuliers/vosdroits/F11267), vérifié le 13/03/2026, lu le 25/12/2026).
+- Aide à l'embauche d'un apprenti : le contrat se transmet à l'OPCO dans les 5 jours ouvrables qui suivent le début de son exécution ([C. trav. D6224-1](https://code.travail.gouv.fr/code-du-travail/d6224-1)). Les 6 mois sont seulement la limite pour garder l'aide : ils courent à partir de la conclusion (signature) du contrat, non du début du travail ; si l'échéance tombe un samedi, un dimanche ou un jour férié, transmettre au plus tard le dernier jour ouvré qui précède ([C. trav. D6243-2](https://code.travail.gouv.fr/code-du-travail/d6243-2) ; [Service-Public F23556](https://entreprendre.service-public.gouv.fr/vosdroits/F23556), vérifié le 22/07/2026, lu le 25/12/2026). Les montants sont des maximums dus pour la seule première année, versés chaque mois dans la limite de 12 mois et proratisés si le contrat dure moins d'un an ou est rompu avant. L'aide n'est pas due si l'employeur a déjà touché une aide à l'embauche pour le même apprenti et la même certification.
+- Contrat d'apprentissage, quel que soit l'OPCO : il statue sur la prise en charge dans les 20 jours qui suivent la réception de l'ensemble des documents (contrat et convention de formation), et son silence à l'issue de ce délai vaut refus, non accord ([C. trav. R6224-3](https://code.travail.gouv.fr/code-du-travail/r6224-3) ; [Service-Public F2918](https://www.service-public.gouv.fr/particuliers/vosdroits/F2918), vérifié le 01/12/2026, lu le 25/12/2026). Relancer l'OPCO avant l'échéance et ne rien annoncer comme acquis au CFA sans accord exprès.
+- CPF et permis du groupe léger (A1, A2, B1, B, BE), depuis le 21/02/2026 (décret n° 2026-127 du 24/02/2026) : une personne qui n'est pas demandeur d'emploi inscrit à France Travail ne peut mobiliser son CPF que si un tiers (employeur, OPCO, région, État) finance au moins 100 €, et le CPF ne paie jamais plus de 900 €, quel que soit le solde du compte ([Service-Public A17164](https://www.service-public.gouv.fr/particuliers/actualites/A17164), lu le 25/12/2026). Ce plafond ne vise que les droits CPF et non les cofinancements : l'employeur peut verser plus de 100 €, jusqu'à couvrir tout le reste du prix, et ce qui dépasse 900 € plus sa part reste à la charge du salarié ([Service-Public F10705](https://www.service-public.gouv.fr/particuliers/vosdroits/F10705), vérifié le 27/06/2026, lu le 25/12/2026). Les permis du groupe lourd (C, D et leurs variantes) ne sont soumis ni au plafond ni au cofinancement.
+- Permis financé par le CPF : le titulaire remet à l'école de conduite une attestation sur l'honneur que le permis sert un projet professionnel ou sécurise son parcours, et qu'il ne fait l'objet d'aucune suspension ni interdiction de le solliciter. Pour un permis du groupe léger autre que le BE, il ne doit détenir aucun permis en cours de validité en France, ce que l'école puis la Caisse des dépôts contrôlent ([C. trav. D6323-8](https://code.travail.gouv.fr/code-du-travail/d6323-8), lu le 25/12/2026). L'école doit être agréée et certifiée Qualiopi.
 
 ## Pièges fréquents
 
@@ -96,20 +202,10 @@ La personne peut ignorer la méthode, en changer, sauter une étape ou revenir e
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (texte et date de
-   relevé, comme dans le tableau des valeurs ci-dessus).
+1. Toute règle ou tout chiffre affirmé s'appuie sur une **source datée** (texte et date de relevé, comme dans le tableau des valeurs ci-dessus).
 2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
 3. **Prévenir** quand une règle vient de changer ou va changer à une date connue (aides à
    l'apprentissage connues jusqu'au 31/12/2026).
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -133,14 +229,14 @@ prise en charge, la participation et l'aide) et `travailleur_handicape`, pour le
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« qui paie l'organisme ? ») | Répondre directement, avec la règle et sa source | `opco_financement` |
-| Objectif précis (« prépare ma demande ») | Conditions, calendrier, paiement, reste à charge, dans cet ordre | `opco_financement` |
+| Question simple (« qui paie l'organisme ? ») | La règle et sa source | `opco_financement` |
+| Objectif précis (« prépare ma demande ») | Conditions, calendrier, paiement, reste à charge | `opco_financement` |
 | Suivre une méthode | Dérouler le précontrôle au rythme de la personne | `opco_financement` |
 | Explorer (« comment marche un OPCO ? ») | Conversation libre, faits justes | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et la méthode restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et la méthode restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

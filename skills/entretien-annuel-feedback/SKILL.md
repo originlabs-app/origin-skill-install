@@ -4,19 +4,107 @@ description: "Entretien annuel, objectifs et retours à un salarié. Méthode pr
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Faits reprochés jamais dits au salarié : première conversation, avec écoute et sans menace.
+- Faits reprochés déjà dits : rappel formel écrit, avec un point d'étape daté.
+- Attente jamais écrite : elle se fixe d'abord, sans reproche rétroactif.
+- Règle appliquée différemment selon les salariés : cela se corrige avant tout reproche.
+- Augmentation demandée avec offre écrite ou départ annoncé : le coût du remplacement entre dans le calcul.
+- Augmentation demandée sans offre ni départ annoncé : seuls comptent le travail fourni, la marge et l'équité.
+- Augmentation demandée, collègues au même poste : le coût pour tous, comparé au budget restant, mène à oui, plus tard, ou non avec date de réexamen.
+- Objectif à fixer : la base est ce que le salarié fait aujourd'hui, sur six mois au moins et par type de tâche.
+- Base très inférieure à la cible : l'objectif monte par paliers.
+- Base déjà supérieure à la cible : il faut relever la cible ou changer de mesure.
+- Augmentations au mérite, ou décision à justifier un jour : il faut garder un bilan annuel écrit et daté, avec ou sans note.
+- Ni mérite ni décision à justifier : des points courts réguliers et un écrit des faits suffisent.
+- Rythme des points : l'intervalle maximal est le délai au bout duquel une dérive coûte cher.
+- Moyenne qui mélange plusieurs types de clients ou de dossiers : il faut un chiffre par segment.
+
+## Ce qui vient de changer
+
+- Prime de partage de la valeur en France, moins de 50 salariés, salarié sous 3 SMIC : versée au plus tard le 31/12/2026, elle est exonérée d'impôt dans les mêmes limites que pour les cotisations (3 000 € ou 6 000 €).
+- Même prime versée en 2027 : l'exonération d'impôt et son plafond attendent encore, au 25/12/2026, la publication de la loi votée le 18/12/2026 et du décret.
+- Même prime en 2027, moins de 50 salariés, salarié sous 3 SMIC : exonération d'impôt prévue jusqu'au 31/12/2027, si loi et décret paraissent.
+- Même prime en 2027, 50 salariés ou plus, salarié sous 3 SMIC : exonération d'impôt prévue du 01/01 au 30/06/2027, si loi et décret paraissent.
+- Salaire proche du SMIC en France : le minimum est de 1 897,35 € brut par mois à 35 heures depuis le 01/12/2026.
+- Augmentation demandée par un salarié payé sous le SMIC ou sous le minimum de sa convention : une partie de la hausse lui est déjà due.
+
+## Les pièges
+
+- Faute d'un salarié en France : l'employeur a 2 mois, dès qu'il en a connaissance, pour engager des poursuites disciplinaires, sauf poursuites pénales engagées dans ce délai.
+- Entretien annuel prévu après ces 2 mois : l'attendre fait perdre le droit de sanctionner un fait isolé.
+- Faute connue depuis plus de 2 mois : elle reste invocable seulement si le même comportement fautif s'est poursuivi (retards répétés).
+- Compte rendu d'entretien annuel, en France, avec griefs précis et ordre de changer sans délai : il peut être requalifié en avertissement.
+- Compte rendu requalifié en avertissement : les mêmes faits ne peuvent plus fonder un licenciement ; seule une nouvelle faute permet une nouvelle sanction.
+- Comportement fautif à traiter : il faut un écrit disciplinaire distinct du compte rendu annuel.
+- Avertissement dans une entreprise qui a un règlement intérieur : il n'est applicable que si ce règlement le prévoit.
+- Hausse sous 3 SMIC en France : la réduction de cotisations perdue la rend bien plus chère que selon la fiche de paie.
+- Coût réel d'une hausse sous 3 SMIC en France : écart entre deux coûts annuels simulés en paie, avant et après, primes comprises.
+- Prime de partage de la valeur à la place d'une augmentation : c'est interdit.
+- Prime de partage de la valeur modulée : seuls critères admis, rémunération, classification, ancienneté, présence effective sur l'année écoulée, durée de travail au contrat.
+- Prime de partage de la valeur modulée selon la présence : les congés de maternité, de paternité, de naissance, d'adoption et d'éducation ne peuvent pas la réduire.
+- Autre prime annuelle, salarié arrivé en cours d'année en France : le prorata dépend de la nature de la prime et de ce que prévoient le contrat, l'accord collectif, l'usage ou l'engagement de l'employeur.
+- Un seul salarié à récompenser pour son mérite : par le salaire ou une prime ordinaire, soumise à cotisations et à l'impôt.
+- Prime sur un chiffre : il lui faut une mesure de contrôle qu'on ne peut pas améliorer en trichant sur la première.
+- Prime liée à des réclamations rares : un nombre maximal de réclamations fondées sur douze mois glissants, ou une part collective, tient mieux.
+- Chiffre d'un concurrent : ce n'est pas une cible, car on ignore quels actes il compte.
+
+## Ce qu'on oublie de lui dire
+
+- Avertissement en France : la loi n'impose pas d'entretien préalable, mais la convention collective ou le règlement intérieur peut en imposer un.
+- Forme de l'avertissement : écrit motivé par les faits datés, remis en main propre contre décharge ou envoyé en recommandé avec accusé de réception.
+- Avertissement déjà donné : ces mêmes faits ne peuvent plus être sanctionnés.
+- Nouvelle faute : l'employeur peut invoquer une sanction de moins de 3 ans.
+- Remarques seulement orales : ce ne sont pas des sanctions, un avertissement reste possible.
+- Entretien de parcours professionnel en France : obligatoire dans l'année qui suit l'embauche, puis tous les 4 ans.
+- Salarié de 45 ans ou proche de 60 ans : entretien de parcours professionnel dans les 2 mois après la visite médicale de mi-carrière, et dans les 2 ans avant ses 60 ans.
+- Retour de maternité, de congé parental ou d'arrêt longue maladie notamment : l'entretien de parcours professionnel est à proposer si aucun n'a eu lieu dans les 12 mois précédant la reprise.
+- Entretien annuel déjà tenu : il ne remplace pas l'entretien de parcours professionnel, qui a son propre compte rendu.
+- Prime de partage de la valeur en France : exonérée de cotisations jusqu'à 3 000 € par an et par salarié, 6 000 € avec un accord d'intéressement, ou de participation si l'entreprise n'y est pas obligée.
+- Coût annuel d'une hausse, sauf en France sous 3 SMIC : hausse mensuelle brute × (coût employeur / brut, lu sur la fiche de paie) × nombre de salaires par an.
+- Départ réel à éviter : coût annuel de la hausse / coût du remplacement donne la baisse du risque de départ à obtenir chaque année.
+- Coût du remplacement : recrutement, poste vide (marge perdue moins salaire économisé), montée en charge et encadrement.
+- Augmentation refusée : il faut une date de réexamen et les chiffres qui la déclencheraient.
+- Budget trop court : formation, titre, horaires, télétravail ou prime ponctuelle restent négociables.
+- Salaire demandé pendant le bilan : la demande se note, la réponse vient à une date annoncée.
+- Bilan annuel : il faut 5 à 8 faits datés par salarié, bons et mauvais, de toute l'année, avec la consigne de l'époque.
+- Commande exceptionnelle non récurrente : l'ôter de la base de l'objectif et écrire avant la période si et comment une autre comptera.
+
+---
+
+## La méthode complète
 
 # Entretien annuel, objectifs et retours à un salarié
 
 Préparer un entretien sur des faits datés, écrire des objectifs qu'on peut mesurer, juger un résultat chiffré, dire à quelqu'un que ça ne va pas, répondre à une demande d'augmentation. Fiche relue le 18/11/2026.
 
-Quand **ne pas** l'utiliser : toute question de droit du travail (entretien obligatoire ou non, procédure, sanction, rupture) dépend du pays, de la convention et du contrat. Le dire en une phrase (« dans beaucoup de pays une obligation d'entretien ou de procédure existe : vérifiez-la avant, auprès de l'administration du travail ou d'un conseil »), sans en citer le contenu. Licenciement en France : fiche `licenciement-employeur-fr`.
+Quand **ne pas** l'utiliser : toute question de droit du travail (entretien obligatoire ou non, procédure, sanction, rupture) dépend du pays, de la convention et du contrat. Phrase modèle pour renvoyer le dirigeant à cette vérification : « dans beaucoup de pays une obligation d'entretien ou de procédure existe : vérifiez-la avant, auprès de l'administration du travail ou d'un conseil »), sans en citer le contenu. Licenciement en France : fiche `licenciement-employeur-fr`.
 
 ## Comment répondre
 
-1. **D'abord la réponse complète d'un bon praticien**, à sa longueur normale, dans le métier du dirigeant : les points de la situation type plus bas, avec les outils prêts à l'emploi (phrase à dire, déroulé minuté, grille, courrier ou message écrit en entier, premier pas daté). Jamais de plafond de mots, jamais de réponse réduite à une question ou à un calcul.
-2. **Ensuite seulement ce que la fiche ajoute** : le calcul sur les chiffres donnés, le contrôle de cohérence, le test écrit d'avance, puis **une** question à la fin, celle dont la réponse change le plus la décision. Une réponse qui n'est qu'une série de questions est ratée.
-3. **Les chiffres de la question d'abord** : quand le dirigeant a donné ses chiffres, la fiche les exploite jusqu'au bout et tranche (voir règle 2). Les cas simples n'appellent ni table de statistiques ni auteur.
+1. **Ce que couvre un bon praticien**, dans le métier du dirigeant : les points de la situation type plus bas, et les outils qui existent pour elle (phrase à dire, déroulé minuté, grille, courrier ou message, premier pas daté).
+2. **Ce que la fiche ajoute** : le calcul sur les chiffres donnés, le contrôle de cohérence, le test écrit d'avance.
+3. Les cas simples n'appellent ni table de statistiques ni auteur.
 
 ## Situations types : ce qu'une réponse complète couvre
 
@@ -51,7 +139,7 @@ Outils : phrase d'annonce, fiche d'objectif d'une page (résultat, mesure et sou
 1. Relire l'objectif mot pour mot : « inférieur à 1,2 % » n'est pas tenu à 1,2 %. Distinguer l'objectif de l'année du niveau atteint en fin d'année.
 2. Contrôle de cohérence avant tout calcul : une valeur datée après aujourd'hui, un total qui ne colle pas, une période incomplète sont signalés tout de suite comme provisoires ou à corriger, et le jugement est écrit « à confirmer ».
 3. Trois chiffres, jamais un : le total (incidents sur occasions de toute la période), la tendance (premier et dernier trimestres), le niveau de fin de période. Une moyenne simple de taux mensuels trompe quand les volumes changent : pondérer par les volumes.
-4. Conclure en deux phrases honnêtes : ce qui est tenu, ce qui ne l'est pas, ce qui a changé en cours d'année.
+4. Conclusion honnête : ce qui est tenu, ce qui ne l'est pas, ce qui a changé en cours d'année.
 5. Chercher la cause avant la personne : outils, volumes, consignes, fournisseurs.
 6. Reconnaître ce qui a été fait en plus (remplacement, formation d'un collègue) et dire ce que l'entreprise en fait ; si rien n'a été décidé, le présenter comme non décidé, jamais comme un choix du dirigeant.
 7. Un dire tardif ou indirect (« on m'a dit en mars ») se traite comme un fait à vérifier : dater, donner la version de la personne, ne pas l'inscrire comme grief.
@@ -61,7 +149,7 @@ Outils : phrase d'annonce, fiche d'objectif d'une page (résultat, mesure et sou
 Outils : tableau trois chiffres, phrase de restitution, objectif suivant avec seuils.
 
 **D. Recadrer un salarié (retards, qualité, comportement).**
-1. Premier fait décisif : a-t-on déjà parlé de ce sujet, quand, et qu'a répondu le salarié ? Dérouler les deux voies : première conversation (écoute, pas de menace) ou rappel formel (écrit, point daté, conséquence à venir selon le droit local).
+1. Premier fait décisif : a-t-on déjà parlé de ce sujet, quand, et qu'a répondu le salarié ? Deux voies : première conversation (écoute, pas de menace) ou rappel formel (écrit, point daté, conséquence à venir selon le droit local).
 2. Lister les faits datés (dates réelles du dirigeant, jamais celles de l'exemple), leur conséquence concrète (client, équipe, marge).
 3. Commencer par ce qui a changé et ce qui était bon avant, sans flatterie.
 4. Entretien en tête à tête, à l'écart des autres, au calme, à une date annoncée.
@@ -77,7 +165,7 @@ Outils : phrase d'ouverture complète, message d'invitation neutre, trame de com
 **E. Répondre à une demande d'augmentation.**
 1. Ne pas décider à chaud : accuser réception, annoncer une date de réponse.
 2. Le travail fourni depuis la dernière hausse : faits datés, résultats, changement de poste.
-3. Le coût réel pour l'entreprise : hausse annuelle au coût employeur lu sur la fiche de paie, part dans l'enveloppe d'augmentations, effet sur la marge du poste. Dire dans quelle base (brut ou coût employeur) chaque pourcentage est donné.
+3. Le coût réel pour l'entreprise : hausse annuelle au coût employeur (lu sur la fiche de paie, ou en France sous 3 SMIC tiré de deux simulations de paie sur l'année, primes comprises, avant et après), part dans l'enveloppe d'augmentations, effet sur la marge du poste. Dire dans quelle base (brut ou coût employeur) chaque pourcentage est donné.
 4. Équité interne : ce que touchent les collègues au même poste, ce que coûterait la même hausse pour eux.
 5. Prix de marché : seulement des offres écrites vues par le salarié ou une statistique officielle datée ; une offre affichée est un prix demandé, pas un prix payé.
 6. Le risque de départ se juge sur une offre écrite ou un départ annoncé, pas sur une impression.
@@ -99,10 +187,8 @@ Outils : trame de point, modèle de trace.
 
 ## Défauts de l'assistant seul que la fiche corrige
 
-Chaque règle est un comportement à avoir ; elle s'ajoute à la réponse complète, elle ne la remplace pas.
-
-1. **Aucun chiffre inventé.** Ni coût, ni taux de charges, ni palier de progression (« +10 % au premier semestre »), ni salaire de marché, ni répartition « par hypothèse ». Un fait manquant donne la formule, le chiffre à sortir et au plus le sens de variation. Quand le dirigeant a donné son propre chiffre (coût total du salarié), s'en servir.
-2. **Décider quand les données le permettent.** Si le fait décisif est donné, la réponse tranche : montant ou décision, repli, date de réexamen. Si le fait décisif manque, la réponse donne une décision chiffrée par cas (« si..., alors ... ; si..., alors ... ») et pose la question à la fin ; rien de tranché dans le titre ou la première phrase avant lui.
+1. **Aucun chiffre inventé.** Ni coût, ni taux de charges, ni palier de progression (« +10 % au premier semestre »), ni salaire de marché, ni répartition « par hypothèse ». Un fait manquant donne la formule, le chiffre à sortir et au plus le sens de variation.
+2. **Décider quand les données le permettent.** Une décision complète comprend : montant ou décision, repli, date de réexamen. Si le fait décisif manque, la décision se donne chiffrée par cas (« si..., alors ... ; si..., alors ... ») et rien n'est tranché tant que ce fait n'est pas connu.
 3. **Cohérence d'abord.** Avant tout calcul, relire dates, périodes, unités et inégalités strictes ; signaler tout ce qui est impossible ou provisoire (voir C2). Vérifier que chaque pourcentage est donné sur la même base.
 4. **Des faits, pas des décisions déguisées.** Ne pas écrire que le dirigeant a « décidé » ce qu'il n'a fait que constater ; ne pas écrire « il aurait fallu » sur ce qui n'a pas été demandé.
 5. **Petit échantillon : donner l'incertitude et la décision qui en découle.** Table plus bas. Jamais de classement de deux personnes sur un écart qui peut venir du hasard ; proposer un indicateur qui tient (douze mois glissants, nombre absolu plafonné, part collective).
@@ -110,10 +196,10 @@ Chaque règle est un comportement à avoir ; elle s'ajoute à la réponse compl�
 7. **Un contrôle de qualité à côté de tout objectif de volume.**
 8. **Pas de formules obscures.** Dire « ce qui n'est pas mesuré ne sera pas jugé » seulement avec l'exemple de la chose non mesurée.
 9. **Pas de dates d'exemple présentées comme des faits.** Mettre « vos dates » ou les marquer clairement comme à remplacer.
-10. **Auteurs : presque jamais.** Les noms et dates de la fiche servent à l'assistant. Dans la réponse, nommer un auteur seulement si leur désaccord change la décision (garder ou supprimer l'entretien annuel, lier une prime à un objectif chiffré) ; sinon donner la conséquence pratique sans nom ni date.
-11. **Pas de droit du travail**, hormis la phrase d'avertissement du début ; les repères de pratique (durée, délai de compte rendu) se disent comme tels.
+10. **Auteurs.** Leur désaccord change la décision dans deux cas (garder ou supprimer l'entretien annuel, lier une prime à un objectif chiffré) ; ailleurs, c'est la conséquence pratique qui sert.
+11. **Pas de règle de droit du travail** : il dépend du pays, de la convention et du contrat, et le dirigeant le fait vérifier auprès de l'administration du travail ou d'un conseil ; les repères de pratique (durée, délai de compte rendu) sont présentés comme tels, pas comme des règles de droit.
 
-## Les faits à demander (une seule question, la plus décisive)
+## Les faits à demander
 
 | Situation | Fait décisif | Ce que la réponse change |
 | --- | --- | --- |
@@ -126,7 +212,7 @@ Chaque règle est un comportement à avoir ; elle s'ajoute à la réponse compl�
 
 ## Ordre des calculs d'une augmentation
 
-1. Hausse mensuelle brute × (coût employeur total / salaire brut, lu sur la fiche de paie ou donné) × nombre de salaires versés par an = coût annuel pour l'entreprise. Si le dirigeant donne déjà le coût total du salarié, appliquer le pourcentage à ce total.
+1. Sans allègement de cotisations dégressif : hausse mensuelle brute × (coût employeur total / salaire brut, lu sur la fiche de paie ou donné) × nombre de salaires versés par an = coût annuel pour l'entreprise ; en France sous 3 SMIC, ce produit sous-estime le coût : prendre l'écart entre deux coûts annuels simulés en paie, primes comprises, avant et après la hausse. Si le dirigeant donne déjà le coût total du salarié, appliquer le pourcentage à ce total, sauf en France sous 3 SMIC, où il faut ces deux simulations annuelles.
 2. Rapporter ce coût à l'enveloppe d'augmentations, en disant la base (brut ou chargé), et à la marge que le poste permet.
 3. Équité interne : la même hausse pour chaque collègue de même poste, au total.
 4. Remplacement, **seulement s'il y a un risque de départ réel** (offre écrite, départ annoncé) : recrutement + mois de poste vide × (marge du poste − coût employeur mensuel économisé) + mois de montée en charge × marge du poste × part non produite + heures d'encadrement × coût horaire. Seuil : coût annuel de la hausse / coût du remplacement = baisse du risque de départ que la hausse doit obtenir pour se payer ; refait chaque année. Exemple (chiffres fictifs, vérifiés par script) : hausse de 250 par mois, coût employeur 1,40 fois le brut, 12 salaires : 4 200 par an ; remplacement : 3 000 de recrutement + 1,5 mois vide × (5 000 − 3 500) = 2 250 + 4 mois à mi-régime × 5 000 × 0,5 = 10 000 + 40 heures d'encadrement à 45 = 1 800, soit 17 050 ; seuil 24,6 %. Sans offre ni départ annoncé, ce risque ne s'estime pas : la décision se prend sur le travail fourni, la marge et l'équité.
@@ -163,13 +249,13 @@ Taux = k incidents sur n occasions comparables. Intervalle de Wilson à 95 % :
 | Vente | Rendez-vous tenus, devis signés, délai de décision | Cycle de vente complet | Objectif signé sur une durée plus courte que le cycle (peu de devis ouverts à l'échéance) |
 | Logistique, produit livré | Erreurs de préparation, délai, retours | Lignes préparées par heure | Reprocher une rupture de stock ou un fournisseur (erreurs groupées sur un produit) |
 
-## Chercher en ligne (au plus trois faits)
+## Chercher en ligne
 
-Seulement : (a) un salaire public pour **ce métier précis, dans cette zone**, tiré d'une statistique officielle datée (institut de statistique, organisation professionnelle), avec médiane, échantillon, année et périmètre ; (b) quelques offres d'emploi comparables, datées, comme prix demandé ; (c) le barème ou l'accord de branche que le dirigeant cite, ouvert lui-même. Interdit : fourchettes de blogs ou de sites de recrutement sans méthode ni date, extrait de résultat de recherche sans ouvrir la page. Une donnée trouvée se donne avec source, date et ce qu'elle vaut (une indication, pas la valeur de cette personne). Si rien de daté n'est trouvé, le dire.
+La recherche en ligne ne sert qu'à trouver : (a) un salaire public pour **ce métier précis, dans cette zone**, tiré d'une statistique officielle datée (institut de statistique, organisation professionnelle), avec médiane, échantillon, année et périmètre ; (b) quelques offres d'emploi comparables, datées, comme prix demandé ; (c) le barème ou l'accord de branche que le dirigeant cite, ouvert lui-même. Ne prouvent rien : fourchettes de blogs ou de sites de recrutement sans méthode ni date, extrait de résultat de recherche sans ouvrir la page. Une donnée trouvée se donne avec source, date et ce qu'elle vaut (une indication, pas la valeur de cette personne). Si rien de daté n'est trouvé, le dire.
 
 ## Le point d'étape (test écrit d'avance)
 
-À la fin de tout recadrage, objectif ou réponse à une demande d'augmentation :
+Un recadrage, un objectif ou une réponse à une demande d'augmentation se juge par un test écrit d'avance :
 
 1. **Hypothèse** : « si ces moyens sont donnés, tel résultat sera atteint à telle date ».
 2. **Geste observable** : une livraison faite, un devis signé, un délai relevé, un client rappelé. Jamais « je ferai un effort ».
@@ -180,11 +266,24 @@ Seulement : (a) un salaire public pour **ce métier précis, dans cette zone**, 
 
 ## Désaccords qui changent la décision
 
-Détail des lectures : [Recherche lue et désaccords](references/recherche-et-desaccords.md). À montrer seulement si la personne prend l'une de ces décisions ou demande ce que dit la recherche.
+Détail des lectures : [Recherche lue et désaccords](references/recherche-et-desaccords.md). Utile quand la personne prend l'une de ces décisions ou demande ce que dit la recherche.
 
 - **Garder l'entretien annuel ou passer à des points fréquents.** Conséquence : si les augmentations se décident au mérite ou si une décision devra être justifiée, garder un bilan annuel écrit et daté, avec ou sans note ; sinon, des points courts réguliers et un écrit des faits suffisent. Fait décisif : comment se décident aujourd'hui les augmentations.
 - **Objectifs chiffrés liés à une prime.** Les deux camps de la recherche reconnaissent les écueils (attention réduite à ce qui est mesuré, triche, motivation propre réduite) et divergent sur leur ampleur. Conséquence : adjoindre à l'objectif une mesure de contrôle qu'on ne peut pas améliorer en trichant sur la première, et nommer ce qui n'est pas mesuré.
 - **Retour de performance** : un retour améliore la performance en moyenne mais la dégrade dans plus d'un tiers des cas, surtout quand il vise la personne. Conséquence : parler du fait, donner la bonne façon de faire ou l'évolution du chiffre. Règle de prudence, pas promesse.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- En France, pour un salaire inférieur à 3 SMIC, la réduction générale de cotisations patronales diminue quand le salaire monte : le coût réel d'une hausse est la hausse brute, plus les cotisations patronales sur cette hausse, plus la réduction perdue, et le rapport coût employeur / brut lu sur le bulletin le sous-estime. Cette réduction se calcule sur la rémunération brute de l'année, primes comprises : faire simuler par le gestionnaire de paie le coût total annuel avant et après la hausse, puis prendre l'écart. Ordre de grandeur avec la formule 2026 (moins de 50 salariés, 35 heures, 12 salaires, brut de 1 900 €) : environ 42 € de réduction perdue par mois pour 80 € de hausse et 77 € pour 150 €, avant les autres cotisations ; les paramètres 2027 n'ont pas pu être confirmés et sont à vérifier auprès de l'Urssaf ([Service-Public Entreprendre, F24542](https://entreprendre.service-public.gouv.fr/vosdroits/F24542), fiche vérifiée le 15/06/2026, lu le 25/12/2026).
+- En France, l'entretien de parcours professionnel est distinct de l'entretien annuel d'évaluation : il a lieu dans l'année qui suit l'embauche, puis tous les 4 ans (un accord d'entreprise ou de branche peut fixer une autre périodicité, sans dépasser 4 ans), et il doit aussi être proposé au salarié qui reprend son activité après certains congés ou absences (maternité, adoption, congé parental, proche aidant, congé sabbatique, arrêt longue maladie, fin de mandat syndical notamment) s'il n'en a eu aucun dans les 12 mois précédant la reprise ; il se déroule pendant le temps de travail, avec un document écrit dont le salarié reçoit copie et un état des lieux tous les 8 ans. Deux échéances s'ajoutent : un entretien dans les 2 mois qui suivent la visite médicale de mi-carrière (45 ans), un autre dans les 2 ans qui précèdent les 60 ans du salarié. Il ne porte pas sur l'évaluation du travail : prévoir un échange et un compte rendu distincts. Sous 50 salariés, l'employeur défaillant s'expose à des dommages et intérêts en cas de litige ; à partir de 50, il doit verser 3 000 € sur le compte personnel de formation du salarié qui, en 8 ans, n'a eu ni les entretiens prévus ni au moins une formation non obligatoire ([Code du travail, art. L6315-1](https://code.travail.gouv.fr/code-du-travail/l6315-1) ; [Service-Public, F32040](https://www.service-public.gouv.fr/particuliers/vosdroits/F32040), fiche vérifiée le 01/10/2026 ; lus le 25/12/2026).
+- En France, avant de répondre à une demande d'augmentation, comparer le salaire au SMIC, relevé au 01/12/2026 à 12,51 € brut de l'heure, soit 1 897,35 € brut par mois à 35 heures (décret n° 2026-1082 du 25/11/2026 ; 9,71 € de l'heure à Mayotte), et au minimum de la convention collective, qui s'applique s'il est plus élevé ; la prime d'ancienneté ne compte pas pour atteindre le SMIC. Payer moins que le SMIC expose à une amende de 1 500 €, appliquée autant de fois qu'il y a de salariés concernés, et à des dommages et intérêts. Montant à revérifier au 01/01/2027 et à chaque revalorisation ([Service-Public, F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), fiche vérifiée le 01/12/2026 ; [Code du travail, art. R3233-1](https://code.travail.gouv.fr/code-du-travail/r3233-1) ; lus le 25/12/2026).
+- En France, la prime ponctuelle peut être une prime de partage de la valeur, fixée par accord ou décision unilatérale : exonérée de cotisations sociales jusqu'à 3 000 € par an et par salarié (6 000 € avec un accord d'intéressement ; un accord de participation ne suffit que si l'entreprise n'est pas obligée d'en avoir un), deux primes par an au plus, sans pouvoir remplacer une augmentation ni une prime déjà due. Elle n'est exonérée d'impôt sur le revenu, dans les mêmes limites, que si elle est versée au plus tard le 31/12/2026, dans une entreprise de moins de 50 salariés, à un salarié gagnant moins de 3 SMIC, ou sinon si elle est placée sur un plan d'épargne salariale ou retraite ([Service-Public, F35235](https://www.service-public.gouv.fr/particuliers/vosdroits/F35235), fiche vérifiée le 01/12/2026, lu le 25/12/2026). Pour 2027, le projet de loi de financement de la Sécurité sociale (texte de nouvelle lecture, art. 7), adopté définitivement le 18/12/2026, prolonge l'exonération d'impôt, de CSG et de CRDS pour les salariés gagnant moins de 3 SMIC : primes versées jusqu'au 31/12/2027 dans les entreprises de moins de 50 salariés, du 01/01 au 30/06/2027 à partir de 50 salariés. Le plafond exonéré sera fixé par décret, au plus un quinzième du plafond annuel de la Sécurité sociale, doublé aux mêmes conditions d'intéressement ou de participation que le plafond de 6 000 €. La loi, déférée au Conseil constitutionnel le 21/12/2026, n'est pas promulguée au 25/12/2026 et le décret n'est pas paru : pour une prime versée en 2027, l'exonération et le plafond ne sont acquis qu'une fois la loi et le décret publiés ([Sénat, texte n° 281, art. 7](https://www.senat.fr/leg/pjl26-281.html) ; [Assemblée nationale, dossier](https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027) ; [Conseil constitutionnel](https://www.conseil-constitutionnel.fr/actualites) ; lus le 25/12/2026).
+- En France, un compte rendu d'entretien annuel qui énonce des griefs précis et somme le salarié de changer sans délai peut être requalifié en avertissement ; comme l'employeur ne peut pas sanctionner deux fois les mêmes faits, ces faits ne peuvent alors plus fonder un licenciement. Seule une nouvelle faute permet une nouvelle sanction. Le compte rendu d'évaluation reste donc un bilan avec des objectifs, et un comportement fautif se traite par un écrit disciplinaire distinct ([Cass. soc., 2 février 2022, n° 20-13.833, arrêt non publié au bulletin, point 5 reproduit par Legisocial](https://www.legisocial.fr/actualites-sociales/5141-entretien-annuel-reproches-constituent-avertissement.html) ; [Service-Public, F2234](https://www.service-public.gouv.fr/particuliers/vosdroits/F2234), fiche vérifiée le 20/11/2026 ; lus le 25/12/2026).
+- En France, l'employeur a 2 mois, à compter du jour où il a connaissance d'un fait fautif, pour engager des poursuites disciplinaires (sauf poursuites pénales engagées dans ce délai) : calculer la date limite de chaque fait, la comparer à la date de l'entretien prévu, et ne pas attendre cet entretien si elle tombe avant. Un fait de plus de 2 mois reste invocable seulement si le même comportement fautif s'est poursuivi (retards répétés, par exemple) ; un fait isolé d'une autre nature est perdu ([Service-Public, F2234](https://www.service-public.gouv.fr/particuliers/vosdroits/F2234), fiche vérifiée le 20/11/2026 ; [Code du travail, art. L1332-4](https://code.travail.gouv.fr/code-du-travail/l1332-4) ; lus le 25/12/2026).
+- En France, l'avertissement est une sanction mineure que la loi ne soumet pas à un entretien préalable (vérifier que la convention collective ou le règlement intérieur n'en imposent pas un). Si l'entreprise a un règlement intérieur, seules les sanctions qu'il prévoit sont applicables : vérifier que l'avertissement y figure. L'avertissement se donne par un écrit distinct de l'entretien annuel, motivé par les faits datés, remis en main propre contre décharge ou envoyé en recommandé avec accusé de réception. Les observations verbales ne sont pas des sanctions et ne l'empêchent pas. Il épuise le droit de sanctionner ces mêmes faits, mais en cas de nouvelle faute l'employeur peut invoquer une sanction de moins de 3 ans : c'est cet écrit, et non le compte rendu d'évaluation, qui constitue le dossier ([Service-Public, F2234](https://www.service-public.gouv.fr/particuliers/vosdroits/F2234), fiche vérifiée le 20/11/2026 ; Code du travail, art. [L1331-1](https://code.travail.gouv.fr/code-du-travail/l1331-1), [L1332-2](https://code.travail.gouv.fr/code-du-travail/l1332-2) et [L1332-5](https://code.travail.gouv.fr/code-du-travail/l1332-5) ; lus le 25/12/2026).
+- En France, l'entretien d'évaluation n'est pas imposé par la loi (une convention collective peut l'imposer), mais s'il existe, le salarié doit être informé des méthodes et techniques d'évaluation avant leur mise en place, et les critères doivent être précis, objectifs et vérifiables ; à partir de 50 salariés, le CSE est informé et consulté avant. Le salarié ne peut pas refuser l'entretien, mais il peut en contester le résultat devant le conseil de prud'hommes ([Service-Public, F31854](https://www.service-public.gouv.fr/particuliers/vosdroits/F31854), fiche vérifiée le 11/12/2026 ; [Code du travail, art. L1222-3](https://code.travail.gouv.fr/code-du-travail/l1222-3) ; lus le 25/12/2026).
+- En France, le montant de la prime de partage de la valeur est identique pour tous ou varie selon les seuls critères que la fiche officielle énumère : rémunération, niveau de classification, ancienneté, durée de présence effective sur l'année écoulée, durée de travail prévue au contrat. Les congés de maternité, de paternité et d'accueil de l'enfant, supplémentaire de naissance, d'adoption et d'éducation comptent comme du travail effectif : ils ne peuvent pas réduire la prime. Le mérite ou la qualité du travail d'une personne n'y figure pas : récompenser un seul salarié parce qu'il travaille mieux passe par le salaire ou par une prime ordinaire, soumise à cotisations et à l'impôt ([Service-Public, F35235](https://www.service-public.gouv.fr/particuliers/vosdroits/F35235), fiche vérifiée le 01/12/2026, lu le 25/12/2026 ; critères à reconfirmer au Bulletin officiel de la Sécurité sociale, non accessible ce jour).
+- Quand la période de référence contient une commande exceptionnelle (un dossier très supérieur aux autres, que le salarié ne peut pas reproduire à volonté), calculer la base avec et sans elle, et tirer la cible de la base sans elle, sauf si l'historique montre qu'un dossier de cette taille revient presque chaque année. Écrire dans la fiche d'objectif, avant le début de la période, ce qui définit un dossier exceptionnel (montant ou part du total) et son sort s'il en arrive un : compté en entier, plafonné ou suivi à part (raisonnement de méthode, sans source). En France, si le contrat de travail prévoit la prime et son calcul, plafonner ou exclure ce dossier modifie la rémunération et exige l'accord du salarié ([Service-Public, F2339](https://www.service-public.gouv.fr/particuliers/vosdroits/F2339), lu le 25/12/2026).
 
 ## Pièges fréquents
 
@@ -201,16 +300,8 @@ Détail des lectures : [Recherche lue et désaccords](references/recherche-et-de
 1. Un chiffre public vient avec sa **source datée** (« relevé le JJ/MM/AAAA, à reconfirmer avant d'agir ») ; un calcul sur les chiffres de la personne n'a besoin d'aucune source, sa formule suffit.
 2. **Ne jamais inventer** : un fait manquant donne une question et la formule, pas une valeur.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
-4. Récapitulatifs, lettres et comptes rendus rédigés sont des projets à relire, jamais « prêts à signer ». Cette fiche présente une méthode et des sources nommées et datées à relire avant de décider.
+4. Récapitulatifs, lettres et comptes rendus rédigés sont des projets à relire, jamais « prêts à signer ».
 
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Quand l'utiliser
 
@@ -220,14 +311,14 @@ Détail des lectures : [Recherche lue et désaccords](references/recherche-et-de
 - Un salarié demande une augmentation, ou un dirigeant veut en proposer une.
 - On se demande tous les combien faire un point.
 
-Quand **ne pas** l'utiliser : toute question de droit du travail (entretien obligatoire ou non, procédure, sanction, rupture du contrat) dépend du pays, de la convention et du contrat : le dire et faire vérifier le droit local. Pour un licenciement en France : fiche `licenciement-employeur-fr`, qui n'est pas répétée ici. Un salaire à fixer pour une embauche, une facture, une paie : autres fiches.
+Quand **ne pas** l'utiliser : toute question de droit du travail (entretien obligatoire ou non, procédure, sanction, rupture du contrat) dépend du pays, de la convention et du contrat : le droit local est à faire vérifier par le dirigeant, auprès de l'administration du travail ou d'un conseil. Pour un licenciement en France : fiche `licenciement-employeur-fr`, qui n'est pas répétée ici. Un salaire à fixer pour une embauche, une facture, une paie : autres fiches.
 
 ## Quatre usages
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« comment préparer un entretien annuel ? ») | La réponse complète d'un bon praticien d'abord (situations types en tête de fiche), puis le fait décisif à demander et le calcul sur ses chiffres | aucun |
-| Objectif précis (« il demande 250 de plus, voici mes chiffres ») | Faire le calcul complet, rendre la réponse conditionnelle au risque de départ, poser la question qui manque | aucun |
+| Question simple (« comment préparer un entretien annuel ? ») | Situations types en tête de fiche, fait décisif, calcul sur ses chiffres | aucun |
+| Objectif précis (« il demande 250 de plus, voici mes chiffres ») | Calcul complet ; la réponse dépend du risque de départ | aucun |
 | Suivre une méthode (« guide-moi pour recadrer ») | Proposer les cinq éléments ; la personne choisit le rythme | aucun |
 | Explorer (« les entretiens annuels servent-ils à quelque chose ? ») | Conversation libre, désaccords d'auteurs montrés avec leur conséquence | aucun |
 

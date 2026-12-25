@@ -19,7 +19,7 @@ Questions à se poser, pas des mots à matcher :
 - Au tour suivant seulement : une suite a-t-elle été convenue, ouverte, refusée ?
 - Les personnes habilitées sont-elles d'accord sur ce rendez-vous ?
 
-Le client répond en faits. Ensuite seulement, le LLM ouvre une fiche.
+Le client répond en faits. Ensuite seulement, l'assistant ouvre une fiche.
 
 ## 3. Ouvrir une école parce que le trou du dossier l'appelle
 

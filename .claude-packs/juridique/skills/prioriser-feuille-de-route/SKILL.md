@@ -4,7 +4,103 @@ description: "Savoir quoi construire en premier. Méthode professionnelle, avec 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Exigence d'un gros client, condition écrite : le chantier se place par sa date de début au plus tard (échéance moins durée moins marge).
+- Simple souhait d'un client, besoin de lui seul, sans date : projet facturé, pas une priorité du produit.
+- Demande d'un client, même besoin chez d'autres : une version générique s'intègre au produit.
+- Client lourd (son revenu / revenu total) : ce risque se réduit tout de suite, en gagnant d'autres clients.
+- Absence connue avant l'échéance (congé, autre mission de celui qui fait le travail) : ces mois ne comptent pas, le départ s'avance d'autant.
+- Deux dates de départ possibles : les comparer montre si le chantier finit avant l'absence, et la marge qui reste.
+- Marge avant une échéance : elle se chiffre en durée d'essais avec quelques clients.
+- Obligation face à des demandes : leur nombre ne décide pas, l'obligation touche aussi ceux qui n'ont rien demandé.
+- Obligation ou demandes, à comparer : demandeurs × revenu par client, et revenu de tous les clients que l'obligation peut toucher.
+- Revenu total que l'obligation peut toucher : c'est un maximum exposé, pas une perte certaine.
+- Équipement vital souvent en panne : le coût d'un arrêt (activité perdue × marge) se compare à un remplacement ciblé, avant tout projet de croissance.
+- Plusieurs envies pour un même budget : le gain annuel divisé par le coût les départage, avec le délai de retour, pas le gain absolu.
+- Dirigeant débordé : la capacité est son temps réel en demi-journées, après interruptions relevées pendant deux semaines.
+- Incendies nés d'un manque (recrutement, procédure) : le projet qui les réduit passe d'abord.
+- Incendies sans manque à l'origine : le projet au plus fort effet passe d'abord.
+- Équipe réellement libre : l'heure interne est déjà payée.
+- Équipe pleine : l'heure interne vaut le prix de vente moins le coût, pas le salaire seul.
+- Attente qui coûte autant chaque semaine : les chantiers se classent par coût du retard divisé par la durée.
+- Attente sans coût, puis perte brutale à une date (contrat, salon, loi) : seule compte la date de début au plus tard.
+- Chantier sans valeur seul, dont un autre dépend : les deux se chiffrent ensemble.
+- Peu d'options, un seul décideur, décision réversible : le jugement suffit, le score vérifie.
+
+## Ce qui vient de changer
+
+- Ventes non exonérées de TVA entre entreprises assujetties établies en France : PME et micro-entreprises, franchise en base comprise, émettent leurs factures en électronique à partir du 1er septembre 2027.
+- Facture électronique obligatoire non émise : 50 € par facture, dans la limite de 15 000 € par an.
+- Défaut d'émission, première infraction en quatre ans, réparée spontanément ou dans les 30 jours suivant la demande de l'administration : pas d'amende.
+- Achat d'un logiciel de devis, de facturation ou de gestion : sa compatibilité se vérifie avant.
+- Changement de logiciel de devis, de facturation ou de gestion : recevoir les factures électroniques est obligatoire depuis le 1er septembre 2026 ; pour l'émission, la date de début au plus tard se calcule depuis le 1er septembre 2027.
+- Logiciel de facturation à développer : la plateforme agréée par l'État où le raccorder se choisit avant de coder.
+- Facture envoyée par le logiciel seul : cela ne suffit pas, il faut une plateforme agréée ou une solution raccordée à l'une d'elles.
+- Effort d'un logiciel de facturation à développer : il se réestime une fois la plateforme choisie, raccordement compris.
+- Apprenti débutant en 2027, moins de 250 salariés, diplôme jusqu'au bac : aide de 5 000 € au plus, la première année seulement.
+- Apprenti en situation de handicap : cette aide monte à 6 000 € au plus.
+- Apprenti débutant en 2027 outre-mer : l'aide de 5 000 € au plus va jusqu'à bac+2.
+- Apprenti au-dessus du bac (de bac+2 outre-mer), début en 2027 : rien à budgéter sans nouveau texte.
+- Apprenti au-dessus du bac (de bac+2 outre-mer), aide exceptionnelle : contrat débutant avant le 1er janvier 2027 seulement.
+
+## Les pièges
+
+- « Le score RICE verra le gros client » : il compte pour 1 en portée et son chantier est noté très bas, même s'il pèse un cinquième du revenu.
+- « Une échéance proche passe d'abord » : un chantier à date butoir n'est urgent qu'à partir de sa date de début au plus tard.
+- « Une petite erreur d'effort se rattrape » : un effort sous-estimé de moitié double le score et fait déborder un plan sans marge.
+- « Le meilleur ordre donne le meilleur plan » : il peut être sans marge, quand une combinaison un peu moins bien classée en garde.
+- « Le plan qui coûte le moins en retard est le bon » : accepter un petit retard peut protéger un gros contrat.
+- « Améliorer le parcours d'achat juste avant la pointe » : à ce moment, c'est un risque, pas un gain.
+- « Les prospects ont trouvé ça intéressant » : seul compte un geste observable, paiement ou devis signé.
+- « Zéro oui sur 10 personnes, personne n'en veut » : la part réelle de oui peut atteindre environ 26 % (formule exacte à 95 %).
+- « Interroger les clients actuels suffit » : ceux qui sont partis ou n'ont pas acheté manquent à l'appel.
+- « La dette technique est un sujet à part » : elle se chiffre en probabilité de panne × coût, dans la même liste que le reste.
+- « La confiance est un détail » : dans RICE, passer de 50 % à 80 % multiplie le score par 1,6.
+
+## Ce qu'on oublie de lui dire
+
+- Gros client qui menace de partir : l'appel se passe dans les deux jours ouvrés, avant tout écrit.
+- Condition ou souhait, doute : « Est-ce une condition pour continuer après le [date], ou un souhait ? », à confirmer par écrit.
+- Contrat déjà signé avec un gros client : ses pénalités et niveaux de service peuvent peser sur la réponse.
+- Oui à une condition d'un client : il se monnaie par un paiement ou un avenant.
+- Oui à une condition, par écrit : durée d'engagement, propriété du travail gardée, cahier des charges avec recette, maintenance chiffrée.
+- Exigence d'un gros client : un pilote ou une première version courte peut servir de réponse.
+- Aide ou financement : il se vérifie avant d'engager la dépense.
+- Fermeture pour travaux ou équipement : activité perdue × marge s'ajoute au budget, car absent du devis.
+- Période de fermeture pour travaux : elle se choisit selon l'activité perdue.
+- Budget d'un projet : abonnements, entretien, personnel et fonds de roulement y manquent souvent.
+- Plan retenu : il se teste avec une durée allongée de moitié et un gain réduit de moitié.
+- Refonte pour se protéger : vérifier que les sauvegardes se restaurent coûte souvent bien moins.
+- Pari risqué : le critère d'arrêt et le budget en semaines se fixent d'avance.
+- Nouveau projet : il en remplace un autre.
+- Projet écarté : il va dans une liste « plus tard » avec une date de revue.
+- Feuille de route montrée à des investisseurs ou clients : seul un engagement ferme porte une date, le reste est un ordre de priorité.
+- Client refusé : une date réaliste ou un confrère de confiance garde la relation.
+- Client refusé, relance promise : sa date se note à l'agenda.
+
+---
+
+## La méthode complète
 
 # Savoir quoi construire en premier
 
@@ -13,9 +109,9 @@ Il n'y a pas de calcul servi par un outil : les opérations se font dans la rép
 
 ## Question ouverte : la réponse complète d'un bon praticien
 
-Une question ouverte ou vague (peu ou pas de chiffres, « comment je choisis ? », « je fais quoi d'abord ? », « comment je m'y prends ? », « écris-moi les messages ») se traite en deux temps, dans cet ordre : **1. la réponse complète qu'un bon praticien du métier de la personne donnerait**, à sa longueur normale, avec ses outils prêts à l'emploi ; **2. puis, en plus, ce que cette fiche apporte** : le fait décisif à demander et, si des chiffres existent, le calcul sur ses chiffres. Le second temps s'ajoute au premier, il ne le remplace jamais et ne le raccourcit pas. Aucun plafond de mots. La méthode chiffrée complète ne démarre que lorsque les chiffres sont là. Tout est dit dans le métier et avec les mots de la personne (un imprimeur parle de machines et de commandes, une menuisière de chantiers et de semaines d'atelier), jamais en jargon de méthode.
+Une question ouverte ou vague (peu ou pas de chiffres, « comment je choisis ? », « je fais quoi d'abord ? », « comment je m'y prends ? », « écris-moi les messages ») relève d'abord du savoir d'un bon praticien du métier de la personne ; la méthode chiffrée ne démarre que lorsque les chiffres sont là. Un imprimeur parle de machines et de commandes, une menuisière de chantiers et de semaines d'atelier.
 
-Les situations types ci-dessous donnent, pour chacune, ce qu'une réponse complète couvre et les outils à fournir. Prendre celle qui ressemble le plus à la question, couvrir ses points qui s'appliquent au métier, et ne pas inventer de chiffre pour les remplir (formule et donnée à sortir, voir le contrat).
+Les situations types ci-dessous réunissent, pour chacune, ce qui compte et les outils utiles. Un chiffre absent se remplace par la formule et la donnée à sortir.
 
 ### Situation 1 : beaucoup de projets, on ne peut pas tout faire
 
@@ -30,7 +126,7 @@ Points couverts :
 - Limiter les projets menés en même temps à ce que l'équipe tient, chacun avec un responsable et une date de fin.
 - Écrire une liste « plus tard » avec une date de revue, pour que les écartés ne reviennent pas dans la tête chaque semaine.
 - Prévoir un point de revue régulier et une règle d'entrée d'un nouveau projet (il remplace quelque chose).
-- Une ligne sur les aides ou financements : quoi vérifier, auprès de qui, et vérifier avant d'engager la dépense.
+- Aides ou financements : quoi vérifier, auprès de qui, et vérifier avant d'engager la dépense.
 
 Outils : une grille à remplir (une ligne par projet : problème, gain, effort en jours, euros, certitude, date butoir ou non, dépendance) ; une phrase type de décision (« Ce trimestre nous menons X et Y parce que... ; Z est reporté au [date de revue] ») ; premier pas daté (lister les projets en problèmes et dire lesquels ont une date butoir, cette semaine).
 
@@ -45,9 +141,9 @@ Points couverts :
 - Prévoir le cas où le chantier dérape : que fait-on si l'effort augmente de moitié.
 - Décider de la prise de parole : appeler le client avant d'écrire, lui poser les questions, proposer un pilote ou une première version courte.
 - Prévoir la réduction de l'exposition : un plan pour gagner d'autres clients.
-- Un mot sur le contrat existant (engagements, pénalités) à relire avant de répondre.
+- Contrat existant (engagements, pénalités) à relire avant de répondre.
 
-Outils : phrase type pour obtenir l'information (« Cette fonction est-elle une condition pour continuer avec nous après le [date], ou un souhait ? Pouvez-vous me le confirmer par écrit ? ») ; modèle de message au client rédigé en entier ; contre-proposition type (version pilote, durée d'engagement, tarif) ; premier pas daté (appel au client dans les deux jours ouvrés).
+Outils : phrase type pour obtenir l'information (« Cette fonction est-elle une condition pour continuer avec nous après le [date], ou un souhait ? Pouvez-vous me le confirmer par écrit ? ») ; modèle de message au client ; contre-proposition type (version pilote, durée d'engagement, tarif) ; premier pas daté (appel au client dans les deux jours ouvrés).
 
 ### Situation 3 : un budget annuel, plusieurs envies d'investissement
 
@@ -56,7 +152,7 @@ Points couverts :
 - Poser le budget réel, la réserve, et ce qui est repoussé, poste par poste.
 - Pour chaque envie, la formule du retour : gain annuel sur coût, et délai de retour ; comparer le retour par euro, pas le gain absolu.
 - Pour un équipement vital, comparer le coût d'un arrêt (activité perdue fois marge) au coût d'un remplacement ciblé, après un diagnostic.
-- Vérifier la réglementation propre à chaque envie, en une ligne, auprès de la bonne autorité, avant de dépenser.
+- Vérifier la réglementation propre à chaque envie, auprès de la bonne autorité, avant de dépenser.
 - Regarder le calendrier : saison, période de pointe, nombre de semaines réellement restantes dans l'année.
 - Demander des devis, et tester à petit prix ce qui peut l'être.
 - Regarder les coûts récurrents cachés (abonnements, entretien, personnel).
@@ -84,35 +180,31 @@ Outils : fiche de relevé des interruptions (date, demandeur, sujet, durée, év
 ### Situation 5 : écrire des messages pour dire oui, non ou pas maintenant
 
 Points couverts :
-- Choisir qui prend le créneau sur des critères dits : date qui ne peut pas attendre (sécurité, emménagement, vente), marge par semaine de capacité, relation avec le client, saison. Si le choix n'est pas fait, faire un choix par défaut explicite et modifiable.
-- Écrire tous les messages en entier, avec les noms, les chantiers et les dates réelles ; le fait manquant devient une hypothèse en tête.
+- Choisir qui prend le créneau sur des critères dits : date qui ne peut pas attendre (sécurité, emménagement, vente), marge par semaine de capacité, relation avec le client, saison.
+- Un message utile porte les noms, les chantiers et les dates réelles.
 - Le oui donne une date de visite ou de début, pas une promesse de délai avant d'avoir vu les lieux.
 - Chaque non explique la raison simple (carnet plein), propose une date réaliste ou une alternative (un confrère de confiance), et garde la porte ouverte.
 - Ne jamais promettre un créneau qu'on ne tiendra pas.
 - Suggérer d'appeler d'abord le client le plus important ou le plus sensible avant d'écrire.
-- Un mot sur le devis : le proposer quand même pour fixer le prix, si c'est utile.
+- Devis : le proposer quand même pour fixer le prix, si c'est utile.
 - Noter dans l'agenda la date de relance promise.
 
-Outils : les trois messages rédigés en entier, avec les noms et dates réels de la personne (par exemple : « Bonjour [prénom], merci de votre confiance pour la terrasse. Mon carnet est complet jusqu'au [date]. Je peux passer chez vous le [jour] pour un devis et vous réserver un début de chantier à partir du [date] ; si votre date est plus proche, je peux vous recommander un confrère. ») ; premier pas daté (appeler le client le plus sensible aujourd'hui, envoyer les trois messages demain).
+Outils : message type (« Bonjour [prénom], merci de votre confiance pour la terrasse. Mon carnet est complet jusqu'au [date]. Je peux passer chez vous le [jour] pour un devis et vous réserver un début de chantier à partir du [date] ; si votre date est plus proche, je peux vous recommander un confrère. ») ; premier pas daté (appeler le client le plus sensible aujourd'hui, envoyer les trois messages demain).
 
 ## Forme de la réponse
 
-- **Répondre à la question posée, dans son ampleur.** D'abord ce que la personne demande (la formule, le classement, le oui ou non, les messages), avec tout ce qu'un bon praticien y mettrait ; la méthode de la fiche s'ajoute ensuite. Une définition (« c'est quoi RICE ? ») donne la formule, les échelles et un piège ; un oui ou non (« je fais la demande de mon gros client d'abord ? ») répond en tête, avec la condition qui le fait basculer et ce qu'il faut couvrir (situation 2).
-- **Chiffres posés ligne par ligne**, pour que la personne les refasse : capacité, effort, marge, scores.
-- **Hypothèses en une ligne** : ce qui n'a pas été donné et que l'on suppose. Une cause ou une explication sur les clients est toujours une hypothèse (voir plus bas).
-- **Une seule question, à la fin**, celle dont la réponse change la décision. Tout le reste est donné sans l'attendre.
-- **Terminer par un test écrit d'avance** quand la décision repose sur une hypothèse : le geste observable (un paiement, un devis signé, pas une intention), la mesure, la durée, et les trois issues (continuer, arrêter, un second tour qui ne change qu'une variable), avec leurs seuils tirés de ses chiffres. Un test sur moins d'une dizaine de personnes dit son incertitude : zéro réussite sur 10 laisse une borne haute d'environ 26 % (formule exacte à 95 %), pas « personne ne veut ».
-- **Aucun nom d'auteur, aucune date de billet, aucune citation** dans la réponse, sauf si la personne les demande ou si l'attribution change ce qu'elle va faire. Les méthodes se nomment (RICE, coût du retard), pas leurs inventeurs. Ne pas parler de « la fiche » : dire « ma méthode ».
+- **Un calcul se vérifie** quand la personne peut le refaire : capacité, effort, marge, scores.
+- **Hypothèses** : ce qui n'a pas été donné et que l'on suppose. Une cause ou une explication sur les clients est toujours une hypothèse (voir plus bas).
+- **Une décision qui repose sur une hypothèse se juge par un test écrit d'avance** : le geste observable (un paiement, un devis signé, pas une intention), la mesure, la durée, et les trois issues (continuer, arrêter, un second tour qui ne change qu'une variable), avec leurs seuils tirés de ses chiffres. Un test sur moins d'une dizaine de personnes dit son incertitude : zéro réussite sur 10 laisse une borne haute d'environ 26 % (formule exacte à 95 %), pas « personne ne veut ».
 
 ## Règles de rédaction
 
-- **Question ouverte** : la réponse complète d'abord, puis l'ajout de la fiche (voir en tête). Pour l'ajout : un ordre de départ dit « par défaut » avec l'hypothèse qui le porte, les deux ou trois chiffres à sortir de ses livres avec leur formule en une ligne, ce qu'on fera selon ces chiffres, et la question décisive à la fin.
-- **Question chiffrée** : marche à suivre complète plus bas. Une combinaison évidemment dominée ou hors budget se nomme en une ligne.
-- **Demande de livrable** (écrire des messages, un plan, une liste) : livrer le livrable entier, rédigé, avec les noms, les chantiers et les dates réelles de la personne ; jamais un gabarit à crochets. Le fait manquant devient une hypothèse écrite en tête (« je pars de... »), pas une raison de ne rien écrire.
-- **Aucun jargon de méthode** devant un dirigeant seul : dire « combien chaque jour de travail rapporte », « la date où il faut commencer au plus tard », pas RICE, WSJF ni coût du retard, sauf s'il les emploie ou les demande.
-- **Financement, droit, fiscalité** : une ligne qui dit quoi vérifier et auprès de qui, sans chiffres ni plafonds non vérifiés.
+- **Question ouverte** : sans chiffres, un ordre de départ « par défaut » ne vaut que par l'hypothèse qui le porte ; deux ou trois chiffres à sortir de ses livres, avec leur formule, disent ce qu'on fera ensuite.
+- **Question chiffrée** : marche à suivre plus bas. Une combinaison évidemment dominée ou hors budget se nomme comme écartée, sans être détaillée.
+- **RICE, WSJF et coût du retard en mots courants** devant un dirigeant seul, sauf s'il les emploie ou les demande : « combien chaque jour de travail rapporte », « la date où il faut commencer au plus tard ».
+- **Financement, droit, fiscalité** : dire quoi vérifier et auprès de qui ; aucun chiffre ni plafond non vérifié.
 - **Un seul critère de décision du début à la fin** : si l'on classe par rendement par euro, on recommande par rendement par euro, et un écart avec un autre critère (gain net, délai de retour) se dit et se chiffre au lieu de changer de critère en route. Comparer toujours le retour par euro dépensé (ou par jour de travail) avant de choisir ce qui passe en premier ; un projet à bon rendement n'est pas écarté parce que son gain absolu est modeste.
-- **Rester dans le budget donné.** Ne pas proposer crédit ni dépassement pour faire entrer un plan ; une combinaison hors budget se montre une fois, chiffrée, comme refusée. Tenir compte de la date du jour : une période « de cette année » ou « avant fin décembre » se compte en semaines réelles restantes.
+- **Rester dans le budget donné.** Ne pas proposer crédit ni dépassement pour faire entrer un plan. Tenir compte de la date du jour : une période « de cette année » ou « avant fin décembre » se compte en semaines réelles restantes.
 
 ## Blocs par nature d'activité
 
@@ -126,7 +218,7 @@ Avant de répondre, identifier la nature de l'activité et utiliser **son** unit
 
 ## Repères d'auteurs et de chiffres : jamais hors de leur champ
 
-Un seuil, un ratio ou une règle vient avec le type d'activité où il vaut, ou ne se donne pas. Interdit : appliquer à un commerce, un atelier ou un cabinet un repère né dans le logiciel (échelles de RICE, points relatifs de WSJF, parts de dette technique), citer un « taux habituel », un « bon pourcentage » de concentration client ou de remplissage, ou une durée « standard » sans source ouverte et datée. À la place : la formule, et la donnée que la personne sort de ses propres chiffres. Un seuil se dérive en une ligne de ses chiffres (point mort, capacité, coût) ou n'existe pas.
+Un seuil, un ratio ou une règle vient avec le type d'activité où il vaut, ou ne se donne pas. Piège : appliquer à un commerce, un atelier ou un cabinet un repère né dans le logiciel (échelles de RICE, points relatifs de WSJF, parts de dette technique), citer un « taux habituel », un « bon pourcentage » de concentration client ou de remplissage, ou une durée « standard » sans source ouverte et datée. À la place : la formule, et la donnée que la personne sort de ses propres chiffres. Un seuil se dérive de ses chiffres (point mort, capacité, coût) ou n'existe pas.
 
 ## Quand l'utiliser
 
@@ -139,25 +231,25 @@ Quand **ne pas** l'utiliser : ne pas savoir encore ce que l'on vend ni à qui (f
 
 ## Marche à suivre quand il y a des chantiers chiffrés
 
-À suivre dans cet ordre dès que la personne donne une capacité et des efforts. Sans chiffres, passer directement à la méthode (voir plus bas) et demander les chiffres à la fin.
+À suivre dans cet ordre dès que la personne donne une capacité et des efforts. Sans chiffres, passer directement à la méthode (voir plus bas).
 
 1. **Fixer la capacité donnée.** Si le goulot est la personne elle-même (dirigeant débordé), la capacité est son temps réel en jours ou demi-journées, après interruptions ; le relever deux semaines avant de s'engager.  C'est la limite. Si une part est déjà réservée (maintenance, corrections), la déduire et le dire : « 9 moins 1,5 = 7,5 disponibles ». Si la personne n'en parle pas, ne pas inventer de part de maintenance : le signaler en hypothèse.
 2. **Repérer le fait décisif.** Y a-t-il une date qui fait mal (renouvellement, salon, loi) ? Une exigence d'un client est-elle une condition de signature ou de renouvellement, ou un souhait ? Si ce fait manque et peut changer le choix, appliquer la règle « fait décisif manquant » plus bas avant de recommander.
 3. **Noter chaque chantier** (RICE par défaut, coût du retard divisé par la durée quand une date compte) pour avoir un ordre de départ. Cet ordre n'est pas la réponse.
 4. **Énumérer les combinaisons qui tiennent dans la capacité donnée et les chiffrer toutes.** Pour chacune, trois chiffres : la capacité consommée, la marge restante, la valeur attendue (ce qu'elle rapporte ou évite, en euros si les données le permettent, sinon en clients touchés ou prospects débloqués, sans inventer de taux). Écrire la liste complète, y compris la combinaison qui laisse de la marge et celle qui écarte le gros client : ne jamais ne chiffrer que celle que l'on préfère. Avec trois ou quatre chantiers, la liste est courte ; avec davantage, énumérer les combinaisons qui diffèrent sur le point en débat et dire lesquelles ont été laissées de côté.
-5. **Seulement alors, recommander**, en une phrase, avec ce qui la ferait changer. Une combinaison à zéro marge se dit fragile ; celle qui laisse de la marge se compare à elle chiffres en main.
+5. **Seulement alors, recommander**, avec ce qui la ferait changer. Une combinaison à zéro marge se dit fragile ; celle qui laisse de la marge se compare à elle chiffres en main.
 6. **Ne jamais dépasser la capacité donnée sans le dire et le chiffrer.** Si le plan recommandé déborde (par exemple un chantier qui se prolonge au-delà de la période, un développeur qui y passe plus que sa part), écrire de combien, ce que ça prend à qui, et ce qu'on retire en échange. Un calendrier qui suppose en silence plus de temps que la capacité donnée est une erreur.
 
 ## Fait décisif manquant : ne pas trancher
 
-Cette règle sert quand un fait que la personne peut obtenir change le choix **et** que se tromper coûte cher (une exigence est-elle une condition ? à quelle date le client décide-t-il ? les techniciens sont-ils libres ?). Elle ne sert jamais à ne rien proposer : une réponse qui refuse de classer, sans plan ni budget par poste, est un échec. Quand le fait manquant est de moindre portée, ou que le budget et les postes sont connus, donner un ordre « par défaut » chiffré (budget par poste, réserve, ce qui est repoussé), nommer le fait qui le renverserait et poser la question à la fin.
+Cette règle sert quand un fait que la personne peut obtenir change le choix **et** que se tromper coûte cher (une exigence est-elle une condition ? à quelle date le client décide-t-il ? les techniciens sont-ils libres ?). Quand le fait manquant est de moindre portée, ou que le budget et les postes sont connus, donner un ordre « par défaut » chiffré (budget par poste, réserve, ce qui est repoussé) et nommer le fait qui le renverserait.
 
 Quand le fait pèse lourd :
 
-1. **Ne pas annoncer « je choisis X » ni « tout de suite » avant de connaître ce fait**, mais donner dès les deux plans (ci-dessous) : la personne repart toujours avec quelque chose d'utilisable.
+1. **Ne pas annoncer « je choisis X » ni « tout de suite » avant de connaître ce fait**.
 2. **Donner la décision pour chaque cas**, chacune chiffrée comme à l'étape 4 : « si c'est une condition : plan 1 (chiffres) ; si c'est un souhait : plan 2 (chiffres) ».
 3. **Dire ce qui est sûr dans les deux cas** (par exemple une action qui ne coûte rien et ne ferme aucune porte), et ce qui doit attendre la réponse.
-4. **Poser la question qui tranche, à la fin**, avec la façon de l'obtenir (la demander au client, par écrit si possible) et le délai à ne pas dépasser, calculé quand une date existe.
+4. **Poser la question qui tranche**, avec la façon de l'obtenir (la demander au client, par écrit si possible) et le délai à ne pas dépasser, calculé quand une date existe.
 
 ## Une cause, une hypothèse sur les clients : un test
 
@@ -165,7 +257,7 @@ Ce que les clients veulent, pourquoi un prospect a refusé, pourquoi des demande
 
 ## Les faits à rassembler
 
-Rendre tout de suite ce que l'on peut avec ce que la personne a dit, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse **une seule** question, celle qui change la décision.
+Les faits qui pèsent sur le choix :
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -192,6 +284,17 @@ Rendre tout de suite ce que l'on peut avec ce que la personne a dit, dire l'hypo
 - **Kano et arbre opportunités-solutions** : ne classent pas les chantiers, ils disent ce qui compte pour le client et quelles hypothèses tester avant tout score.
 
 **Quelle méthode, quand.** Peu d'idées, un seul décideur, une décision réversible : le jugement suffit, un score ne sert qu'à vérifier. Beaucoup d'idées comparables : RICE. Des expériences rapides : ICE défini par écrit. Des chantiers où le temps compte : coût du retard divisé par la durée. Ne pas savoir ce que les clients veulent : Kano ou l'arbre, avant tout score. Dans tous les cas, le score donne un ordre de départ, puis les combinaisons chiffrées décident. Détail : [Choisir sa méthode en cinq questions](references/choisir-sa-methode.md).
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Un projet de logiciel de devis, de facturation ou de gestion est un chantier à date butoir : les PME et micro-entreprises assujetties à la TVA et établies en France (métropole, Guadeloupe, Martinique, La Réunion), y compris en franchise en base comme les micro-entrepreneurs, doivent émettre leurs factures électroniques via une plateforme agréée à partir du 1er septembre 2027 pour leurs ventes non exonérées de TVA à d'autres entreprises assujetties établies en France, et doivent déjà pouvoir en recevoir depuis le 1er septembre 2026. Les ventes aux particuliers ou à l'étranger ne passent pas par la facture électronique, mais l'entreprise peut devoir, selon l'opération, transmettre leurs données à l'administration, au même calendrier ; le défaut d'émission coûte 50 € par facture, dans la limite de 15 000 € par an, sauf première infraction en quatre ans réparée spontanément ou dans les 30 jours suivant la demande de l'administration. La compatibilité du logiciel se vérifie avant l'achat ([Service-Public Entreprendre, actualité A15683, mise à jour le 27 février 2026](https://entreprendre.service-public.gouv.fr/actualites/A15683) et [fiche F23208, vérifiée le 7 août 2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23208), lu le 25/12/2026).
+- Atelier bois de 1 à 49 salariés : l'assurance maladie subventionne le captage des poussières de bois (capteurs, réseau d'aspiration, dépoussiéreur ; l'achat des machines ne figure pas dans les dépenses financées) à 70 % du montant HT, avec 25 000 € au plus sur 2023-2028 et un investissement d'au moins 715 € HT. L'audit préalable, objet d'une subvention distincte, n'est obligatoire que pour une demande portant sur une partie de l'installation. Pour une installation complète, une demande distincte se dépose pour chaque partie (capteur, réseau, dépoussiéreur). Il faut relever du régime général, être à jour de ses cotisations, avoir un document unique mis à jour depuis moins d'un an et ne pas avoir eu de contrat de prévention en cours ou dans les deux années précédentes. La demande se dépose avec les devis sur net-entreprises.fr, la caisse confirme la réservation sous 2 mois au maximum, les bons de commande sont à transmettre dans les 2 mois suivant cette confirmation pour valider définitivement la réservation, les factures et le rapport de vérification de l'installation, établi par un organisme accrédité, agréé ou compétent, indépendant du fournisseur et de l'installateur, sont à envoyer dans les 6 mois suivant cette confirmation, et le budget étant limité, les demandes sont traitées par ordre d'arrivée ([ameli.fr, fiche capteur du 12 mars 2026](https://www.ameli.fr/entreprise/sante-travail/prevention/aides-financieres/subventions-1-50-salaries/subventions-risques-chimiques/captage-poussieres-de-bois-reduire-les-risques-lies-l-inhalation-de-poussieres-de-bois/captage-poussieres-de-bois-capteur) et [ameli.fr, aides risques chimiques du 22 janvier 2026](https://www.ameli.fr/entreprise/sante-travail/risques/risques-chimiques/aides-financieres), lu le 25/12/2026).
+- Embauche d'un apprenti dans une entreprise de moins de 250 salariés : l'aide unique est de 5 000 € au plus (6 000 € pour un apprenti en situation de handicap) pour un diplôme de niveau bac au maximum, versée pour la seule première année, au prorata de la durée du contrat, sans condition de date de contrat. Outre-mer (Guadeloupe, Guyane, Martinique, Mayotte, La Réunion, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon), elle va jusqu'à bac+2 (article L. 6522-4 du code du travail). Au-dessus, l'aide exceptionnelle (4 500 € à bac+2 en métropole, 2 000 € jusqu'à bac+5) exige un contrat conclu à partir du 8 mars 2026 et débutant avant le 1er janvier 2027 (décret n° 2026-168 du 6 mars 2026) : pour un contrat débutant en 2027, rien n'est à budgéter au-dessus du bac, ou au-dessus de bac+2 outre-mer, tant qu'aucun nouveau texte n'est paru. Le contrat doit être transmis à l'OPCO au plus tard 6 mois après sa conclusion ([Service-Public Entreprendre, F23556, vérifié le 22 juillet 2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23556) et [DEETS Martinique, page du 20 mars 2026](https://martinique.deets.gouv.fr/Aide-exceptionnelle-pour-les-contrats-d-apprentissage), lu le 25/12/2026).
+- Fonction qui suit des salariés (pointage, géolocalisation) : les règles se cadrent avant de chiffrer l'effort. Pour les véhicules, la CNIL n'admet la géolocalisation pour suivre le temps de travail que si aucun autre moyen ne le permet, même moins efficace selon le Conseil d'État, et l'exclut si un autre dispositif existe déjà (une badgeuse, par exemple) ; elle l'interdit aussi hors temps de travail et pour un salarié libre d'organiser ses déplacements, et exige l'information de chaque salarié ainsi que l'information ou la consultation des représentants du personnel avant toute décision d'installer. Un pointage sans localisation est donc une première version plus simple à proposer ; la fiche CNIL, datée du 30 mai 2023, est signalée en cours de mise à jour ([CNIL, géolocalisation des véhicules des salariés](https://www.cnil.fr/fr/la-geolocalisation-des-vehicules-des-salaries) et [Conseil d'État, 15 décembre 2017, n° 403776](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2017-12-15/403776), lu le 25/12/2026).
+- La date de début au plus tard se compte à rebours depuis l'échéance en ne retenant que les mois réellement travaillés : une absence connue de la personne qui fait le travail (congé, autre mission) se saute et recule le départ d'autant. La marge se chiffre en durée d'essais avec quelques clients avant l'échéance. Comparer deux dates de départ montre si le chantier peut finir avant l'absence et quelle marge reste dans chaque cas.
+- Un chantier demandé par des clients et un chantier imposé par une obligation ne se comparent pas au nombre de demandes reçues : une obligation touche aussi les clients qui n'ont rien demandé. Mettre en face le revenu des seuls demandeurs (nombre de demandeurs x revenu par client) et le revenu de tous les clients que l'obligation peut concerner. Ce second montant est un maximum exposé, pas une perte certaine.
+- Celui qui développe ou fait développer un logiciel de facturation choisit avant de coder la plateforme agréée par l'État à laquelle le raccorder. La facture électronique est émise, transmise et reçue par une plateforme agréée, directement ou au travers d'une solution compatible raccordée à l'une d'elles ; un envoi par le logiciel seul ne suffit donc pas. L'effort se réestime une fois ce partenaire choisi, car le raccordement fait partie du chantier ([Service-Public Entreprendre, fiche F23208, vérifiée le 7 août 2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23208) et [actualité A15683, mise à jour le 27 février 2026](https://entreprendre.service-public.gouv.fr/actualites/A15683), lu le 25/12/2026).
+- Un gain annoncé par le vendeur de l'outil n'est pas une mesure : il se décote. Plutôt qu'une décote arbitraire, calculer le gain en dessous duquel l'ordre bascule (score du projet classé juste après x durée du projet, quand le score est le gain divisé par la durée), puis la marge d'erreur tolérée : (gain annoncé moins seuil) / gain annoncé. Au-dessus du seuil l'ordre tient, en dessous le projet suivant passe devant.
 
 ## Pièges fréquents
 
@@ -222,25 +325,16 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (4 règles fixes)
 
-1. **Ne jamais inventer** : pas de chiffre d'entreprise, de taux de conversion, de probabilité de départ, de statistique de dépassement ni de citation d'auteur. Les chiffres de l'exemple sont des hypothèses d'école, dites comme telles ; un fait manquant donne une hypothèse dite et une question.
+1. **Ne jamais inventer** : pas de chiffre d'entreprise, de taux de conversion, de probabilité de départ, de statistique de dépassement ni de citation d'auteur. Les chiffres de l'exemple sont des hypothèses d'école, dites comme telles ; un fait manquant donne une hypothèse dite.
 2. **Pas de repère présenté comme une règle** : aucune « règle du quart », aucune part de maintenance ou durée « habituelle » sans source ; la part de la personne, ou une hypothèse dite telle.
 3. **Capacité respectée** : toute combinaison recommandée tient dans la capacité donnée, ou le dépassement est dit et chiffré.
-4. **Prévenir** quand une règle vient de changer. Une attribution (auteur, page, date) ne se donne que si elle change la décision ou si la personne la demande, avec sa date de publication et la mention « non relue » si c'est le cas ; jamais une mention de lecture qui n'a pas eu lieu.
+4. **Prévenir** quand une règle vient de changer. Une attribution (auteur, page, date) porte sa date de publication et la mention « non relue » si c'est le cas ; jamais une mention de lecture qui n'a pas eu lieu.
 
 Un contrat avec un client peut contenir des engagements (livraison, pénalités, niveau de service) qui pèsent sur le choix : les lire, et vérifier le droit du pays pour toute question de recours ou de rupture ; la fiche ne donne pas de règle de droit. Pour la France, une question sur les conditions générales de vente relève de la fiche `cgv-conformes-fr`.
 
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
-
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit. Un score classe des estimations. Répondre d'abord avec ce que l'on a, marquer chaque hypothèse « à confirmer », puis poser **la** question décisive ; une réponse vide est un échec.
+Fiche sans calcul dédié : la méthode suffit. Un score classe des estimations.
 Ordre de la question décisive : le fait qui change le choix (condition ou souhait, date butoir), le résultat visé, le nombre de clients touchés, l'effort, la capacité.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
@@ -253,10 +347,10 @@ Après un tri abouti, **noter**, sauf réglage contraire, ce que la personne a d
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« c'est quoi RICE ? », « ICE ou RICE ? ») | Répondre d'abord avec la formule, les échelles et le piège principal, proposer d'appliquer à sa liste | mémoire en lecture si disponible |
-| Objectif précis (« voici mes sept chantiers, par où commencer ? ») | Marche à suivre : capacité, fait décisif, combinaisons chiffrées, recommandation, une question | `originskill_memoire_lire` |
+| Question simple (« c'est quoi RICE ? », « ICE ou RICE ? ») | La formule, les échelles et le piège principal, applicables à sa liste | mémoire en lecture si disponible |
+| Objectif précis (« voici mes sept chantiers, par où commencer ? ») | Marche à suivre : capacité, fait décisif, combinaisons chiffrées, recommandation | `originskill_memoire_lire` |
 | Suivre une méthode (« guide-moi pas à pas ») | Proposer l'une des trois méthodes ; la personne choisit le rythme | selon l'étape |
-| Explorer (« les scores ou l'intuition ? ») | Conversation libre, sans trancher à sa place ; les auteurs seulement si on les demande | aucun |
+| Explorer (« les scores ou l'intuition ? ») | Conversation libre, sans trancher à sa place | aucun |
 
 ## Sans abonnement
 
@@ -269,7 +363,7 @@ La fiche ne produit aucun fichier : classement, tableau et feuille de route sont
 ## Ce qui n'est pas relevé
 
 Les livres et articles originaux de plusieurs auteurs ne sont pas lus (liste dans [Désaccords des auteurs et des sources](references/divergences-des-sources.md)) ; d'autres méthodes (MoSCoW, valeur contre complexité, Buy a Feature) ; les études comparant la qualité des décisions selon la méthode (aucune méthode n'est présentée comme prouvée meilleure) ; les ordres de grandeur de dépassement de chantiers ou de part de maintenance ; la planification technique d'une équipe ; les conseils juridiques sur les engagements envers un client.
-Pour chacun, le dire et orienter vers un conseil adapté quand l'enjeu le justifie.
+Pour chacun, dire qu'il n'est pas relevé ; un conseil adapté prend le relais quand l'enjeu le justifie.
 
 ## Annexes
 

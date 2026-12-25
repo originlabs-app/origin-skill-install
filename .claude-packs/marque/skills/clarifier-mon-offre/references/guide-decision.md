@@ -17,7 +17,7 @@ Questions à se poser, pas des mots à matcher :
 - Qui serait perdu si l'offre disparaissait ?
 - Les décideurs de l'entreprise sont-ils d'accord, ou y a-t-il un conflit de fond ?
 
-Le client répond en faits. Ensuite seulement, le LLM ouvre une fiche.
+Le client répond en faits. Ensuite seulement, l'assistant ouvre une fiche.
 
 ## 3. Ouvrir une école parce que le trou du dossier l'appelle
 
@@ -28,7 +28,7 @@ Exemples de **jugement**, pas de règles :
 - La demande porte sur la cause à raconter : Sinek éclaire la communication ; il ne choisit pas le buyer. Le dire.
 - Le public n'est qu'une démographie : Christensen (circonstances) ou Ulwick (job + outcomes) selon que l'on a besoin d'un récit ou d'une enquête, cette dernière hors exécution.
 - Le fondateur tranche au ressenti : Forleo = caution, demander une preuve.
-- L'hypothèse est déjà bornée et l'on veut la suite : Amarsy / Bostelaar / Blank, playbook de test.
+- L'hypothèse est déjà bornée et l'on veut la suite : Amarsy / Bostelaar / Blank, méthode de test.
 
 Si plusieurs fiches éclairent, les laisser **côte à côte** dans l'analyse. Dans la réponse, ne nommer un auteur que si le désaccord change la décision, en une ligne avec sa conséquence. Pas de vainqueur cosmétique.
 

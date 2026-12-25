@@ -4,7 +4,95 @@ description: "Suis-je concerné par la facture électronique, et quand ?. Métho
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Entreprise établie en France et assujettie à la TVA : elle est concernée par la réforme, quelle que soit sa taille.
+- ETI ou grande entreprise : émission électronique et e-reporting sont obligatoires depuis le 1er septembre 2026 (loi n° 2023-1322, article 91).
+- PME ou micro-entreprise hors groupe TVA : émission et e-reporting deviennent obligatoires le 1er septembre 2027 (même loi, arrêté du 27/07/2026).
+- Effectif de 250 à 4 999 personnes sur le dernier exercice clos avant le 1er janvier 2025 : l'émission est déjà obligatoire, même sans connaître le chiffre d'affaires.
+- Moins de 250 personnes, mais plus de 50 M€ de chiffre d'affaires et plus de 43 M€ de bilan : l'entreprise n'est plus une PME et doit déjà émettre, si ce dépassement se lit sur le dernier exercice clos avant le 1er janvier 2025 (décret n° 2008-1354, article 3 ; FAQ impots.gouv du 01/09/2026).
+- Moins de 250 personnes et au plus un de ces deux plafonds dépassé : l'entreprise est PME ou micro et émet au 1er septembre 2027.
+- Société membre d'un groupe TVA (assujetti unique, CGI, article 256 C), même petite : elle doit émettre depuis le 1er septembre 2026 (décret n° 2022-1299, article 3, lu sur une reproduction).
+- E-reporting d'un groupe TVA : il est dû depuis le 1er septembre 2026 (BOFiP du 30/09/2026).
+- Filiale d'un groupe sans groupe TVA : la taille se juge sur la société seule, par son SIREN ; 40 personnes dans un groupe de 6 000 comptent pour 40 (FAQ impots.gouv du 01/09/2026).
+- Taille à mesurer : l'exercice qui compte est le dernier clos avant le 1er janvier 2025.
+- Entreprise sans exercice clos avant le 1er janvier 2025 : son premier exercice clos ensuite fixe sa catégorie.
+- Ventes exonérées de TVA (CGI, articles 261 à 261 E, des soins par exemple) : ni facture électronique ni e-reporting pour elles, même après le 1er septembre 2027 (BOFiP du 30/09/2026).
+- Professionnel exonéré qui réalise aussi une prestation soumise à TVA : cette prestation suit la règle générale, à la date de sa catégorie.
+- Professionnel exonéré, même s'il n'a que des patients : il doit pouvoir recevoir les factures de ses fournisseurs par une plateforme agréée depuis le 1er septembre 2026 (Service-Public).
+- Franchise en base de TVA : ce n'est pas une de ces exonérations, l'entreprise reste assujettie et concernée par la réforme.
+- Franchise en base, date d'émission et de e-reporting : celle de la catégorie, soit le 1er septembre 2027 pour une micro ou une PME.
+- Entreprise établie hors de France, outre-mer, groupe TVA ou opérations internationales complexes : la règle générale ne suffit pas, le dossier relève aussi de l'expert-comptable.
+
+## Ce qui vient de changer
+
+- Toute entreprise concernée, micro et franchise comprises : pouvoir recevoir des factures électroniques est obligatoire depuis le 1er septembre 2026 (CGI, article 289 bis).
+- Mise en demeure faute de plateforme agréée pour recevoir : se mettre en règle dans les 3 mois évite l'amende (loi n° 2026-103, article 123).
+- Première mise en demeure sans effet après 3 mois : l'amende est de 500 €.
+- Nouvelle mise en demeure sans effet après 3 mois : l'amende est de 1 000 €, encourue à nouveau tous les trois mois jusqu'à régularisation.
+- Retard en 2026 : le ministère a annoncé qu'aucune sanction ne serait appliquée cette année-là, pour aucune entreprise (communiqué du 01/09/2026).
+- Retard qui se prolonge en 2027 : l'annonce du ministère ne promet rien pour cette année-là.
+- Absence de sanction en 2026 : ce n'est pas un report, la réception reste obligatoire.
+- PME ou micro-entreprise qui espère un report : un décret peut repousser l'émission et le e-reporting, au plus tard au 1er décembre 2027.
+- Décret de report : aucun n'avait été trouvé au Journal officiel le 04/10/2026, le 1er septembre 2027 reste applicable.
+- Date différente lue ailleurs : le calendrier a déjà été reporté une fois, les dates antérieures à ce report sont périmées.
+
+## Les pièges
+
+- Client public (État, collectivité) : la facture passe déjà par Chorus Pro, micro-entreprises comprises depuis le 1er janvier 2020 (ordonnance n° 2014-697).
+- Dépôt sur Chorus Pro : il est gratuit.
+- Factures envoyées en PDF par e-mail : ce ne sont pas des factures électroniques.
+- Dès l'obligation d'émettre (1er septembre 2027 pour une PME ou une micro) : la facture part en format structuré par une plateforme agréée.
+- Ventes à des particuliers : elles relèvent du e-reporting à la même date que l'émission, sauf les ventes exonérées de TVA (CGI, articles 261 à 261 E).
+- Service situé en France acheté à un fournisseur assujetti non établi en France (logiciel en ligne d'un éditeur étranger, par exemple) : l'acheteur doit un e-reporting, à la date de sa catégorie.
+- Biens achetés à un fournisseur assujetti non établi en France : l'acheteur doit aussi un e-reporting pour une acquisition intracommunautaire ou une livraison imposable en France, à la date de sa catégorie.
+- Importations : elles sont exclues de ce e-reporting des achats.
+- Professionnel exonéré qui achète à l'étranger : l'exclusion vise ses ventes, pas ses achats, qui peuvent donc exiger un e-reporting.
+- Acheteur exonéré : le BOFiP ne prévoit rien de propre à son cas.
+- Forte croissance cette année : l'exercice en cours ne change pas la catégorie, seul l'exercice de référence compte.
+- Moins de 10 personnes : l'entreprise n'est micro que si son chiffre d'affaires ou son bilan ne dépasse pas 2 M€.
+- Hésitation entre micro et PME : les dates sont les mêmes, la réponse ne change rien au calendrier.
+
+## Ce qu'on oublie de lui dire
+
+- Aucune plateforme choisie : la première démarche est d'en choisir une agréée pour recevoir, même pour un micro-entrepreneur.
+- Avant de s'engager avec un prestataire : vérifier qu'il figure sur la liste des plateformes agréées immatriculées.
+- Solution dite « compatible » : vérifier qu'elle est raccordée à une plateforme agréée.
+- Peur de se tromper de plateforme : le choix n'est pas définitif, on peut en changer à tout moment (Service-Public).
+- Changement de plateforme : la nouvelle effectue les démarches.
+- Ancienne plateforme qui refuse le départ : elle ne peut s'y opposer que dans des cas limités.
+- Échéance d'émission à préparer : selon ses opérations, l'entreprise doit envoyer des factures électroniques, transmettre le e-reporting, ou les deux. Ventes aux seuls particuliers : pas de facture électronique à émettre.
+- E-reporting à préparer : il couvre aussi les opérations internationales et, quand la TVA est due à l'encaissement (prestations de services surtout), les données de paiement, sauf autoliquidation.
+- Client de l'Union européenne : son numéro de TVA se vérifie sur le site VIES.
+- Vérification faite dans VIES : la preuve à conserver comprend la date, l'heure et le résultat.
+- Pays en panne dans VIES : le numéro reste « non vérifié », ce qui ne vaut pas validation.
+- Envie d'une réponse de l'administration : impots.gouv propose le questionnaire « La facturation électronique, qu'est-ce que ça change pour moi ? ».
+- Groupe qui raisonne en effectif consolidé : la FAQ « J'approfondis la facturation électronique », sur impots.gouv, est la référence à montrer.
+- Budget 2027 : adopté le 18/12/2026, non promulgué au 25/12/2026 ; facture électronique : PME et micros émettent toujours au 01/09/2027.
+- Plateforme de réception : due depuis le 01/09/2026, pas au 31/12/2026 ; amende seulement après mise en demeure de 3 mois sans effet.
+
+---
+
+## La méthode complète
 
 # Suis-je concerné par la facture électronique, et quand ?
 
@@ -18,16 +106,18 @@ license: CC-BY-4.0
 Quand **ne pas** l'utiliser : bâtir le plan de préparation, choisir une plateforme, adapter les
 logiciels (fiche `facturation-electronique-2026`) ; vérifier une facture précise (fiche
 `facture-conforme-fr`) ; entreprise établie hors de France, outre-mer, groupe TVA ou opérations
-internationales complexes : donner la règle générale, dire qu'elle ne suffit pas, et orienter
-vers l'expert-comptable.
+internationales complexes : la règle générale ne suffit pas, le cas relève aussi de
+l'expert-comptable.
 
 ## Connaissances du métier
 
 Sont concernées les entreprises **établies en France et assujetties à la TVA**, franchise en base
 comprise ; un micro-entrepreneur relève de la catégorie micro. Le calendrier distingue deux
 obligations. **Recevoir** : toutes les entreprises concernées, à la même date, quelle que soit
-leur taille. **Émettre** des factures électroniques et transmettre le **e-reporting** (ventes aux
-particuliers, opérations internationales, données de paiement) : d'abord les grandes entreprises
+leur taille. **Émettre** des factures électroniques (ventes à des clients assujettis
+établis en France) et transmettre le **e-reporting** (ventes aux particuliers, opérations
+internationales, données de paiement quand la TVA est due à l'encaissement, sauf autoliquidation),
+selon les opérations de l'entreprise : d'abord les grandes entreprises
 et les ETI, ensuite les PME et les micro-entreprises.
 
 Les dates en vigueur, avec leur source (valeurs relevées, valables tant qu'aucun texte ne les
@@ -41,16 +131,18 @@ change ; ensuite, la nouvelle date est dans l'outil ou sur la source officielle)
 
 La loi permet à un décret de repousser la date des PME et des micro-entreprises, **au plus tard
 au 1er décembre 2027** ; aucun décret de ce genre n'a été trouvé au Journal officiel à la
-recherche du 04/10/2026. Le dire en une ligne, sans en faire une incertitude sur la date.
+recherche du 04/10/2026. La date du 1er septembre 2027 reste donc celle qui s'applique.
 
 Les seuils des catégories (décret n° 2008-1354, article 3, relu le 07/10/2026) : **micro**,
 moins de 10 personnes et chiffre d'affaires ou total de bilan d'au plus 2 M€ ; **PME**, moins de
 250 personnes et chiffre d'affaires d'au plus 50 M€ ou total de bilan d'au plus 43 M€ ; **ETI**,
 moins de 5 000 personnes et chiffre d'affaires d'au plus 1,5 Md€ ou total de bilan d'au plus
-2 Md€ ; au-delà, grande entreprise. Micro et PME ont les mêmes dates : quand l'entreprise est
+2 Md€ ; au-delà, grande entreprise. Pour ce calendrier, un seul exercice compte : le dernier clos
+avant le 1er janvier 2025 ou, à défaut, le premier clos ensuite. Un dépassement sur cet exercice
+suffit (impots.gouv, FAQ « J'approfondis la facturation électronique », mise à jour du 01/09/2026). Micro et PME ont les mêmes dates : quand l'entreprise est
 petite, la catégorie exacte ne change rien au calendrier.
 
-Avec ou sans outil, **donner toujours la date de réception** : c'est l'obligation déjà en
+La **date de réception** se donne toujours, avec ou sans outil : c'est l'obligation déjà en
 vigueur pour tout le monde, et la première chose à faire (choisir une plateforme agréée pour
 recevoir). L'outil `reforme_calendrier` refait le calcul sur les chiffres de l'entreprise, donne
 les jours restants et ce qui s'applique à une autre date.
@@ -66,6 +158,17 @@ reste indicative : l'outil la signale « à confirmer ».
 Un PDF envoyé par e-mail n'est pas une facture électronique : une fois l'obligation d'émettre
 arrivée, la facture part en format structuré par une plateforme agréée.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Groupe TVA (assujetti unique de l'article 256 C du CGI) : pour le e-reporting des données de transaction et de paiement, le BOFiP range l'assujetti unique avec les grandes entreprises et les ETI, soit une obligation en vigueur depuis le 1er septembre 2026 ; l'échéance du 1er septembre 2027 n'y est citée que pour les PME et les micro-entreprises ([BOI-TVA-DECLA-20-30-60 du 30/09/2026](https://bofip.impots.gouv.fr/bofip/13901-PGP.html/identifiant=BOI-TVA-DECLA-20-30-60-20260930) et [ACTU-2026-00145 du 30/09/2026](https://bofip.impots.gouv.fr/bofip/15176-PGP.html/ACTU-2026-00145), lu le 25/12/2026). Ces commentaires ne portent pas sur l'émission des factures électroniques. Pour l'émission, le décret n° 2022-1299 du 07/10/2022 (article 3, réécrit par le décret n° 2024-266 du 25/03/2024) ne reporte la date au 1er septembre 2027 que pour les PME et les micro-entreprises qui ne sont pas membres d'un assujetti unique. Une société membre d'un groupe TVA, même petite, doit donc émettre depuis le 1er septembre 2026 (décret lu le 25/12/2026 sur une reproduction, Légifrance étant inaccessible). Appartenir à un groupe de sociétés sans avoir constitué de groupe TVA ne change rien : la taille se juge toujours sur la société seule.
+- Sanction pour la réception, selon Service-Public : l'assujetti qui n'a pas de plateforme agréée pour recevoir ses factures est d'abord mis en demeure de se conformer dans un délai de 3 mois ; à défaut, une amende de 500 € est prononcée, puis, après une nouvelle mise en demeure de 3 mois restée sans effet, une amende de 1 000 €, encourue à nouveau tous les trois mois tant que la situation n'est pas régularisée ([Service-Public, actualité A18802 du 20/02/2026](https://entreprendre.service-public.gouv.fr/actualites/A18802), qui cite la loi n° 2026-103 du 19/02/2026, article 123, lu le 25/12/2026). La page vise l'« assujetti », sans seuil de taille. Le Gouvernement a par ailleurs annoncé qu'aucune sanction ne serait appliquée en 2026 ([communiqué du 01/09/2026](https://presse.economie.gouv.fr/la-facturation-demarre-aujourdhui-priorite-a-laccompagnement-des-entreprises/), lu le 25/12/2026).
+- Clients publics : les factures adressées aux personnes publiques (par exemple l'État ou une collectivité) doivent déjà être transmises sous forme dématérialisée, par Chorus Pro, solution mutualisée et gratuite ; la dernière étape de ce calendrier progressif, celle des micro-entreprises, date du 1er janvier 2020 (ordonnance n° 2014-697 du 26/06/2014 ; [collectivites-locales.gouv.fr, « La facturation électronique »](https://www.collectivites-locales.gouv.fr/commande-publique/facturation-electronique), lu le 25/12/2026). Cette obligation est antérieure à la réforme entre entreprises et ne dépend pas de l'échéance du 1er septembre 2027.
+- Le ministère a annoncé qu'aucune sanction ne serait appliquée en 2026, pour aucune entreprise ([communiqué n° 980 du 01/09/2026](https://presse.economie.gouv.fr/la-facturation-demarre-aujourdhui-priorite-a-laccompagnement-des-entreprises/) ; principe repris dans la [réponse ministérielle à la question n° 17870, publiée le 06/10/2026](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17870), lu le 25/12/2026). C'est un engagement de l'administration, pas un report : l'obligation de recevoir court depuis le 1er septembre 2026, et le communiqué ne promet rien pour 2027.
+- Activité exonérée de TVA (articles 261 à 261 E du CGI : soins, par exemple) : ces opérations ne donnent pas lieu à facturation (a du 1 du I de l'article 289 du CGI) et sont exclues de la transmission des données de transaction, donc ni facture électronique à émettre ni e-reporting pour elles, y compris après le 1er septembre 2027 ; une prestation soumise à TVA réalisée par le même professionnel suit la règle générale, et la franchise en base n'est pas une de ces exonérations ([BOI-TVA-DECLA-20-30-50-10 du 30/09/2026, § 20](https://bofip.impots.gouv.fr/bofip/13898-PGP.html/identifiant=BOI-TVA-DECLA-20-30-50-10-20260930), lu le 25/12/2026). Cette exclusion porte sur les ventes, pas sur les achats. Certains achats faits à un fournisseur assujetti non établi en France donnent lieu à e-reporting par l'acheteur, à la date de sa catégorie : acquisitions intracommunautaires de biens, livraisons de biens imposables en France, prestations de services situées en France (un logiciel en ligne acheté à un éditeur étranger, par exemple). Les importations en sont exclues (même BOFiP, § 60). Le BOFiP ne dit rien de propre à l'acheteur exonéré : son § 20 exclut des opérations, pas des personnes. Par ailleurs, Service-Public pose l'obligation de pouvoir recevoir et de choisir une plateforme agréée pour toutes les entreprises depuis le 1er septembre 2026, sans exception pour les activités exonérées, si bien qu'un professionnel qui n'a que des patients doit quand même s'équiper pour recevoir les factures de ses fournisseurs ([Service-Public, actualité A18953 du 02/09/2026](https://entreprendre.service-public.gouv.fr/actualites/A18953), lu le 25/12/2026).
+- Le choix d'une plateforme agréée n'est pas définitif : il est possible d'en changer à tout moment, la nouvelle plateforme effectue les démarches pour enregistrer le changement et l'ancienne ne peut s'y opposer que dans des cas limités. Avant de s'engager, vérifier que le prestataire figure sur la liste des plateformes agréées immatriculées, ou que sa solution, dite compatible, est raccordée à une plateforme agréée ([Service-Public, fiche F39785, vérifiée le 07/08/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F39785), lu le 25/12/2026).
+- Loi de finances pour 2027 : considérée comme adoptée le 18/12/2026, elle a été déférée au Conseil constitutionnel les 21 et 23/12/2026 et n'était pas promulguée au 25/12/2026 ([Assemblée nationale, dossier législatif du PLF 2027](https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027), lu le 25/12/2026). Tant qu'elle n'est pas promulguée et publiée au Journal officiel, elle ne change rien au calendrier de la facture électronique : recevoir depuis le 1er septembre 2026 pour toutes les entreprises concernées, émettre depuis cette même date pour les grandes entreprises et les ETI, au 1er septembre 2027 pour les PME et les micro-entreprises. Après sa publication, c'est le texte paru au Journal officiel, éventuellement censuré en partie, qui fait foi.
+- Le 31 décembre 2026 n'est pas une date limite pour choisir une plateforme agréée : toute entreprise concernée doit pouvoir recevoir depuis le 1er septembre 2026, et celle qui n'a pas de plateforme est déjà en retard. Cette date marque seulement la fin de l'année pour laquelle le ministère a annoncé l'absence de sanction ([communiqué n° 980 du 01/09/2026](https://presse.economie.gouv.fr/la-facturation-demarre-aujourdhui-priorite-a-laccompagnement-des-entreprises/), lu le 25/12/2026). L'amende pour défaut de plateforme de réception ne tombe pas pour autant automatiquement au 1er janvier 2027 : elle suppose une mise en demeure restée sans effet pendant 3 mois ([Service-Public, actualité A18802](https://entreprendre.service-public.gouv.fr/actualites/A18802), lu le 25/12/2026).
+
 ## Pièges fréquents
 
 - **« Je suis trop petit pour être concerné. »** Faux dès que l'entreprise est assujettie à la
@@ -80,21 +183,20 @@ arrivée, la facture part en format structuré par une plateforme agréée.
 - **Confondre les deux dates.** Recevoir n'est pas émettre : une PME peut devoir déjà recevoir
   sans devoir encore émettre.
 - **Répondre avec une date retenue de mémoire.** Le calendrier a déjà été reporté une fois :
-  citer les dates du tableau ci-dessus ou celles de l'outil, avec leur source, jamais une date
-  lue ailleurs sans source.
+  les dates à jour se lisent dans le tableau ci-dessus, dans l'outil ou à la source officielle.
 - **Taire la date de réception par prudence.** « Peut-être déjà passée » ne sert à rien : elle est
   passée depuis le 1er septembre 2026, et l'entreprise doit déjà pouvoir recevoir.
 
 ## Méthode proposée (jamais imposée)
 
-**Diagnostic en trois questions**, dans cet ordre, en s'arrêtant dès que l'outil conclut :
+**Diagnostic en trois questions** (l'outil peut conclure avant la dernière) :
 1. L'entreprise est-elle établie en France et assujettie à la TVA (franchise comprise) ? Quand
    la personne parle d'une entreprise qui facture ses clients depuis la France (société ou
    entrepreneur individuel), le supposer en le disant.
 2. Connaît-elle sa catégorie ? Sinon : effectif, puis chiffre d'affaires ou total de bilan du
    dernier exercice clos avant le 1er janvier 2025.
 3. Seulement si la personne parle d'une autre date qu'aujourd'hui (« et en mars 2027 ? ») :
-   la passer à l'outil ; sinon, ne pas la demander.
+   la passer à l'outil ; sinon, la date du jour suffit.
 
 La personne peut répondre dans le désordre, donner tout d'un coup ou s'arrêter à la première
 question : l'outil dit ce qui manque. L'administration propose aussi son propre questionnaire
@@ -106,15 +208,6 @@ proposer à qui veut une réponse de l'administration elle-même.
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent).
 2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -130,7 +223,7 @@ TVA n'est pas ne pas être assujetti), `etabli_en_france`, `taille` (micro, pme,
 est connue, sinon `effectif` et `chiffre_affaires` ou `total_bilan` du dernier exercice clos avant
 le 1er janvier 2025, et `date` (AAAA-MM-JJ) pour une autre date qu'aujourd'hui. `taille` prime sur
 les chiffres. Les chiffres sont ceux de la société seule, jamais du groupe, et de l'exercice de
-référence : le rappeler avant de les demander.
+référence.
 
 Lire la réponse :
 - `resultat.concerne` et les deux dates (`reception`, `emission_et_e_reporting`) : la réponse
@@ -141,18 +234,18 @@ Lire la réponse :
 - `taille: micro_ou_pme` : effectif de moins de 10 personnes sans chiffres ; micro-entreprise et
   PME ont la même date d'émission (1er septembre 2027). Pour dire laquelle des deux, demander le
   chiffre d'affaires ou le total de bilan ; cela n'a aucun effet sur les dates.
-- `manquant` : poser la question, une à la fois ; ne jamais supposer une catégorie.
+- `manquant` : ce qui manque à l'outil pour conclure ; une catégorie ne se suppose pas.
 - `prudence` : une catégorie calculée est à confirmer ; une règle qui vient de changer est à
   signaler une fois. Une ligne qui parle d'un relevé à refaire concerne la mise à jour de nos
-  sources, pas la personne : ne pas la lui répéter.
+  sources, pas la personne.
 
 ## Quatre usages
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« suis-je concerné ? ») | Répondre court : oui ou non, puis les deux dates avec leur source, en deux ou trois lignes | `reforme_calendrier` |
+| Question simple (« suis-je concerné ? ») | Oui ou non, et les deux dates avec leur source | `reforme_calendrier` |
 | Objectif précis (« PME de 12 personnes, quelle date pour émettre ? ») | Donner la date, les jours restants et ce qui s'applique déjà | `reforme_calendrier` |
-| Suivre une méthode (« fais-moi le diagnostic ») | Les trois questions, dans l'ordre, arrêt dès que l'outil conclut | `reforme_calendrier` |
+| Suivre une méthode (« fais-moi le diagnostic ») | Les trois questions, jusqu'à ce que l'outil conclue | `reforme_calendrier` |
 | Explorer (« pourquoi deux dates ? ») | Conversation libre, faits justes et sourcés | outil seulement s'il aide |
 
 ## Et ensuite
@@ -160,7 +253,7 @@ Lire la réponse :
 Le diagnostic s'arrête à « concerné, et quand ». Pour la suite, deux fiches de l'ensemble
 Facturation et fiscalité : `facturation-electronique-2026` (plan de préparation, plateforme,
 formats, nouvelles mentions, e-reporting) et `facture-conforme-fr` (contrôler une facture mention
-par mention). Les proposer une fois, sans insister, quand la personne demande « que dois-je faire ? ».
+par mention). Elles répondent à « que dois-je faire ? ».
 
 ## Sans abonnement
 

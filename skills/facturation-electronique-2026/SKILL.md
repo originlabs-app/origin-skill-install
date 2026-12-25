@@ -4,7 +4,96 @@ description: "Préparer mon entreprise à la facture électronique. Méthode pro
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Entreprise assujettie à la TVA en France, toutes tailles : elle doit pouvoir recevoir des factures électroniques depuis le 01/09/2026.
+- 250 salariés ou plus, même avec un petit chiffre d'affaires : pas une PME, émission obligatoire depuis le 01/09/2026.
+- Moins de 250 salariés, et chiffre d'affaires d'au plus 50 M€ ou bilan d'au plus 43 M€ : PME ou micro, émission obligatoire le 01/09/2027.
+- Moins de 250 salariés, mais plus de 50 M€ de chiffre d'affaires et plus de 43 M€ de bilan : émission obligatoire depuis le 01/09/2026.
+- Taille à établir : seul compte le dernier exercice clos avant le 01/01/2025, pas l'exercice en cours.
+- Société sans exercice clos avant le 01/01/2025 : sa taille se juge sur le premier clos ensuite.
+- Groupe : la taille se juge société par société, donc les dates d'émission peuvent différer.
+- Ventes à des entreprises assujetties établies en France : facture électronique par une plateforme agréée.
+- Ventes à des particuliers, à des non-assujettis ou à des clients hors de France, Union européenne comprise : pas de facture électronique, mais des données à transmettre à l'administration (e-reporting) dès sa date d'émission.
+- Achats à des fournisseurs établis hors de France : leurs données sont aussi à transmettre.
+- TVA due à l'encaissement, surtout pour les services : données de paiement aussi à transmettre.
+- Autoliquidation : aucune donnée de paiement à transmettre.
+- Option pour la TVA d'après les débits : données de paiement dues seulement si la TVA reste exigible à l'encaissement (acompte encaissé avant la facture, par exemple) ; par tolérance, pas de sanction si elles manquent.
+- PME ou micro dont un client exige une facture électronique avant le 01/09/2027 : il ne peut pas l'imposer (déduction du calendrier), sauf contrat signé fixant un format.
+- PME ou micro non payée faute de facture électronique avant le 01/09/2027 : ce motif ne permet pas au client de payer plus tard, sauf contrat signé imposant ce format.
+- PME ou micro qui espère un report : un décret peut repousser l'émission au 01/12/2027 au plus tard, mais aucun n'avait été trouvé au 04/10/2026.
+
+## Ce qui vient de changer
+
+- Facture non émise en électronique alors que c'est obligatoire : amende de 50 € par facture, au plus 15 000 € par année civile.
+- Transmissions de données manquantes : 500 € d'amende chacune, montant confirmé jusqu'au 31/12/2026 seulement ; un retour à 250 € au 01/01/2027 n'est ni confirmé ni écarté.
+- Plusieurs transmissions manquantes : plafond par année civile de 15 000 € pour les transactions, et séparément de 15 000 € pour les paiements.
+- Aucune plateforme agréée pour recevoir, micro-entrepreneur compris : amende de 500 €, seulement après une mise en demeure de 3 mois restée sans effet.
+- Toujours sans plateforme après 500 € d'amende : nouvelle mise en demeure de 3 mois, puis 1 000 € tous les trois mois jusqu'à régularisation.
+- Retard en 2026 : le ministère a promis qu'aucune sanction ne serait prononcée avant la fin de 2026, mais les obligations restent dues.
+- Retard qui se poursuit en 2027 : aucune prolongation de cette tolérance n'avait été trouvée au 25/12/2026.
+- Régime simplifié de TVA : il disparaît le 01/01/2027 et l'entreprise passe au réel normal.
+- Régime simplifié avec exercice décalé : passage au réel normal seulement après la clôture de l'exercice 2026/2027.
+- Exploitant agricole au régime simplifié : cette suppression ne le concerne pas.
+- Sortie du régime simplifié : le nouveau régime est à signaler à sa plateforme.
+- Franchise en base, factures à compter du 01/01/2027 : la mention devient « TVA non applicable, article L.233-3 du Code des impositions des biens et des services (CIBS) ».
+- Ancienne mention « art. 293 B du CGI » : elle reste admise jusqu'au 30/06/2028.
+- Émission devenue obligatoire : la facture porte aussi le SIREN du client, l'adresse de livraison si elle diffère, la nature de l'opération (biens, services ou les deux) et l'option pour les débits.
+- Factures dont le délai de conservation fiscale expire après le 01/01/2027 : à compter de cette date, elles se gardent 10 ans au lieu de 6.
+
+## Les pièges
+
+- Franchise en base de TVA, micro-entrepreneur compris : la réforme s'applique, avec réception obligatoire depuis le 01/09/2026.
+- Ventes uniquement à des particuliers : il faut quand même pouvoir recevoir les factures de ses fournisseurs.
+- PDF simple envoyé par e-mail une fois l'émission obligatoire : il ne compte pas, il faut un fichier UBL, CII ou Factur-X (PDF avec données).
+- Logiciel « compatible » : il doit encore être raccordé à une plateforme agréée.
+- PME ou micro, PDF avant le 01/09/2027 : la facture est régulière si le client l'accepte, même tacitement, par exemple en la payant.
+- Client d'une PME ou micro qui refuse le PDF avant le 01/09/2027 : il peut seulement demander une facture papier, dans un délai raisonnable.
+- E-reporting au réel normal mensuel : trois envois des ventes par mois, chacun dans les dix jours suivant la période, donc à automatiser.
+- E-reporting au réel normal trimestriel : un envoi des ventes par mois, et non par trimestre, dans les dix jours qui suivent.
+- E-reporting en franchise en base : un envoi des ventes par bimestre civil, entre le 25 et la fin du mois suivant.
+- Plusieurs logiciels de facturation : laisser un éditeur piloter la mise en conformité est risqué.
+- Choix de la plateforme : on peut en prendre une pour recevoir et une autre pour émettre.
+
+## Ce qu'on oublie de lui dire
+
+- Facture impayée par un client professionnel : les pénalités courent dès le lendemain de la date de règlement indiquée, sans rappel ni mise en demeure.
+- Aucun taux de pénalité écrit (facture ou conditions de vente) : 12,40 % par an au 2e semestre 2026, 12,90 % au 1er semestre 2027.
+- Taux de pénalité écrit : il s'applique, sans descendre sous 8,25 % au 2e semestre 2026, 9,99 % au 1er semestre 2027.
+- Aucun taux écrit, jours de retard après le 31/12/2026 : taux refixé au 01/01/2027, à relire.
+- Facture professionnelle impayée à l'échéance, même en partie : 40 € de frais de recouvrement, une fois par facture, sans TVA, pour les actes de commerce seulement (achat-revente, par exemple).
+- Bail commercial ou location avec option d'achat : pas d'indemnité de 40 €.
+- Frais de recouvrement au-delà de 40 € : ils se réclament sur justificatifs.
+- Taux de pénalité et indemnité de 40 € : obligatoires dans les conditions de vente et sur chaque facture, amende jusqu'à 75 000 € (entreprise individuelle) ; société : 2 M€ (conditions de vente) ou 375 000 € (facture).
+- Première infraction de l'année civile et des trois précédentes, facture ou transmission : pas d'amende si elle est réparée spontanément ou dans les 30 jours suivant la première demande de l'administration.
+- Clients professionnels : le SIREN de chacun est à collecter avant la date d'émission.
+- Ventes aux particuliers : la caisse ou le logiciel doit produire des totaux par jour, catégorie d'opération et taux de TVA, sans le nom des clients.
+- Plateforme choisie : l'inscription de l'entreprise se vérifie dans l'annuaire de la facturation électronique.
+- Prestataire qui se dit agréé : son statut se contrôle sur la liste officielle d'impots.gouv.fr.
+- Doute sur sa situation : diagnostic officiel en 4 questions sur impots.gouv.fr.
+
+---
+
+## La méthode complète
 
 # Préparer mon entreprise à la facture électronique
 
@@ -17,8 +106,8 @@ license: CC-BY-4.0
 
 Quand **ne pas** l'utiliser : contrôler une facture donnée (fiche `facture-conforme-fr`) ;
 choisir un logiciel ou une plateforme à la place de la personne (on donne les critères et la
-liste officielle, pas un nom) ; opérations internationales complexes ou outre-mer (le dire et
-orienter vers l'expert-comptable).
+liste officielle, pas un nom) ; opérations internationales complexes ou outre-mer (non traitées
+ici : textes officiels, et expert-comptable pour trancher).
 
 ## Connaissances du métier
 
@@ -33,9 +122,7 @@ doivent pouvoir recevoir à la première échéance ; l'obligation d'émettre et
 arrive plus tôt pour les grandes entreprises et les ETI, plus tard pour les PME et les
 micro-entreprises. La taille se juge par entité juridique, sur le dernier exercice clos avant
 le 1er janvier 2025. Les entreprises en franchise en base sont concernées. Un
-micro-entrepreneur relève de la catégorie micro. Quand la personne parle d'une société qui
-facture ses clients, on peut supposer qu'elle est assujettie et établie en France, en le
-disant, plutôt que de le demander, et rappeler cette réserve.
+micro-entrepreneur relève de la catégorie micro. Quand la personne parle d'une société qui facture ses clients, son assujettissement à la TVA et son établissement en France sont une hypothèse de travail vraisemblable, non un fait vérifié : la conclusion ne vaut que si cette hypothèse est exacte.
 
 Un PDF envoyé par e-mail n'est pas une facture électronique. Les formats admis sont des
 formats structurés ou mixtes. Le choix de la plateforme est libre, parmi une liste officielle ;
@@ -58,9 +145,9 @@ de l'entreprise (01/09/2026 ou 01/09/2027).
 | Catégories | micro : moins de 10 salariés et chiffre d'affaires ou total de bilan d'au plus 2 000 000 € ; PME : moins de 250 salariés et chiffre d'affaires d'au plus 50 000 000 € ou bilan d'au plus 43 000 000 € ; ETI : moins de 5 000 salariés et chiffre d'affaires d'au plus 1 500 000 000 € ou bilan d'au plus 2 000 000 000 € ; au-delà, grande entreprise | décret n° 2008-1354, art. 3 (07/10/2026) |
 | Entreprises concernées | établies en France et assujetties à la TVA, franchise en base comprise | page DGFiP « Je découvre la facturation électronique » mise à jour le 26/05/2026 (28/08/2026) |
 | Formats admis | UBL, CII ou Factur-X ; un PDF simple envoyé par e-mail ne suffit pas | même page DGFiP (28/08/2026) |
-| e-reporting des transactions | ventes aux particuliers, opérations avec des non-assujettis, opérations hors Union européenne | CGI art. 290 (version du 21/02/2026) |
-| e-reporting des paiements | obligatoire, sauf option pour les débits ou autoliquidation | CGI art. 290 A (version du 21/02/2026) |
-| Amendes | 50 € par facture non émise en électronique, plafond 15 000 € par année civile ; 500 € par transmission de données manquante ; pour les factures émises à compter du 01/09/2026. Pas d'amende pour une première infraction de l'année et des trois précédentes réparée spontanément ou dans les 30 jours d'une demande de l'administration. Les montants de 15 € et 250 € encore cités ici ou là sont ceux d'avant la loi de finances pour 2026. Le plafond annuel du e-reporting et le montant après mise en demeure ne sont pas chiffrés ici : les lire à l'article 1737 du CGI | CGI art. 1737 ; Service-Public, actualité du 20/02/2026 (29/09/2026) |
+| e-reporting des transactions | ventes aux particuliers et aux non-assujettis, et opérations avec des entreprises établies hors de France, Union européenne comprise (livraisons, services et achats) | CGI art. 290 (version du 21/02/2026) |
+| e-reporting des paiements | opérations dont la TVA est due à l'encaissement, donc surtout les prestations de services, sauf autoliquidation. Avec l'option pour les débits, seules restent visées les opérations dont la TVA reste exigible à l'encaissement (acompte encaissé avant la facture, par exemple) ; par tolérance, leur non-transmission n'est pas sanctionnée | CGI art. 290 A (version du 21/02/2026) ; BOI-TVA-DECLA-20-30-60 du 30/09/2026, § 30 et 40 (25/12/2026) |
+| Amendes | 50 € par facture non émise en électronique, plafond 15 000 € par année civile ; 500 € par transmission de données manquante ; depuis le 01/09/2026 pour les grandes entreprises et ETI, à partir du 01/09/2027 pour les PME et micro-entreprises. Pas d'amende pour une première infraction de l'année civile et des trois précédentes réparée spontanément ou dans les 30 jours suivant la première demande de l'administration. Les montants de 15 € et 250 € encore cités ici ou là sont ceux d'avant la loi de finances pour 2026 ; pour les transmissions, 500 € n'est confirmé que jusqu'au 31/12/2026, et un retour à 250 € au 01/01/2027 n'est ni confirmé ni écarté. Les amendes de e-reporting sont plafonnées, par année civile, à 15 000 € pour les données de transaction et à 15 000 € pour les données de paiement (CGI art. 1788 D, I et II, et non art. 1737) ; sans plateforme agréée de réception, l'amende est de 500 € après une mise en demeure de 3 mois restée sans effet, puis de 1 000 € tous les trois mois tant que le manquement dure | CGI art. 1737 ; Service-Public, actualité du 20/02/2026 (29/09/2026) |
 
 **Bascule annoncée au 01/01/2027.** Les articles 289 bis, 290 et 290 A du CGI sont repris dans
 le code des impositions sur les biens et services (CIBS, articles L215-39, L216-36, L216-47
@@ -85,20 +172,31 @@ relue le 04/10/2026).
 - Une ETI qui envoie 400 factures en PDF en 2026 après le 01/09/2026 : 400 × 50 € =
   20 000 €, ramenés au plafond de 15 000 € pour l'année civile.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Absence de plateforme agréée pour recevoir les factures : l'administration met d'abord l'entreprise en demeure de se conformer sous 3 mois ; à défaut, amende de 500 €, puis nouvelle mise en demeure de 3 mois et amende de 1 000 €, encourue à nouveau tous les trois mois tant que la situation n'est pas régularisée. Aucune amende n'est donc prononcée sans mise en demeure restée sans effet, et la règle vaut pour toute entreprise tenue de recevoir, micro-entrepreneurs et franchise en base compris ([Service-Public, actualité du 20/02/2026](https://entreprendre.service-public.gouv.fr/actualites/A18802), qui cite la loi n° 2026-103 du 19/02/2026, art. 123 ; lu le 25/12/2026).
+- Tolérance de démarrage : le ministère a annoncé qu'aucune sanction ne serait prononcée, pour aucune entreprise, avant la fin de l'année 2026 ([communiqué n° 1103 du 09/10/2026](https://presse.economie.gouv.fr/facturation-electronique-le-premier-comite-dresse-le-bilan-du-deploiement-et-engage-la-preparation-de-2027/) et [communiqué n° 980 du 01/09/2026](https://presse.economie.gouv.fr/la-facturation-demarre-aujourdhui-priorite-a-laccompagnement-des-entreprises/), lus le 25/12/2026). C'est un engagement de l'administration et non une règle de loi : les obligations, leurs dates et les montants des amendes ne changent pas. Aucun communiqué ni texte officiel prolongeant cette tolérance après le 31/12/2026 n'a été trouvé au 25/12/2026.
+- Rythme du e-reporting des ventes : au réel normal mensuel, trois envois par mois (du 1er au 10, du 11 au 20, du 21 à la fin du mois) ; au réel normal trimestriel, un envoi par mois ; dans les deux cas dans les dix jours qui suivent la période ; en franchise en base, un envoi par bimestre civil, entre le 25 et la fin du mois suivant, et aucun envoi pour une période sans opération ([BOI-TVA-DECLA-20-30-50-30 du 30/09/2026](https://bofip.impots.gouv.fr/bofip/13900-PGP.html/identifiant=BOI-TVA-DECLA-20-30-50-30-20260930), lu le 25/12/2026). Données de paiement, quand elles sont dues : un envoi par mois au réel normal, dans les dix jours suivant la fin du mois, et un par bimestre civil en franchise, entre le 25 et la fin du mois suivant ([BOI-TVA-DECLA-20-30-60 du 30/09/2026](https://bofip.impots.gouv.fr/bofip/13901-PGP.html/identifiant=BOI-TVA-DECLA-20-30-60-20260930), lu le 25/12/2026). Le régime simplifié de TVA est supprimé au 01/01/2027, sauf pour les exploitants agricoles : ses entreprises passent au réel normal dès janvier 2027, ou après la clôture de l'exercice 2026/2027 si l'exercice est décalé, trimestriel si le chiffre d'affaires est inférieur à 1 M€ l'année précédente et à 1,1 M€ l'année en cours, mensuel au-delà, et doivent signaler leur nouveau régime à leur plateforme (loi de finances pour 2025, art. 38 ; [Service-Public, actualité du 03/12/2026](https://entreprendre.service-public.gouv.fr/actualites/A19171), lu le 25/12/2026).
+- Amende de e-reporting : 500 € par transmission manquante de données de transaction ou de paiement, au lieu de 250 €, le total des amendes d'une même année civile ne pouvant pas dépasser 15 000 € pour les données de transaction et 15 000 € pour les données de paiement ; pas d'amende pour une première infraction commise au cours de l'année civile en cours et des trois années précédentes, si elle est réparée spontanément ou dans les trente jours suivant une première demande de l'administration ([Service-Public, actualité du 20/02/2026](https://entreprendre.service-public.gouv.fr/actualites/A18802), lu le 25/12/2026). Cette sanction relève de l'article 1788 D du CGI et non de l'article 1737 : le BOFiP vise le II de l'article 1788 D pour les données de paiement ([BOI-TVA-DECLA-20-30-60 du 30/09/2026](https://bofip.impots.gouv.fr/bofip/13901-PGP.html/identifiant=BOI-TVA-DECLA-20-30-60-20260930), lu le 25/12/2026). Le plafond se compte séparément pour les transactions (I de l'article 1788 D) et pour les paiements (II du même article). Le montant de 500 € n'est confirmé que jusqu'au 31/12/2026 : la version de l'article 1788 D applicable au 01/01/2027 afficherait 250 €, plafond inchangé, mais cette version future n'a pas été relue.
+- Ventes aux particuliers et aux autres non-assujettis : les données de transaction sont globalisées par jour. On transmet le SIREN du vendeur, la date, la devise, la catégorie d'opération (livraisons de biens, prestations de services, régimes particuliers) et, par taux de TVA, la base hors taxe et la TVA correspondante ; l'identité du client n'est pas demandée. La caisse ou le logiciel doit donc savoir produire ces totaux journaliers ([BOI-TVA-DECLA-20-30-50-20 du 30/09/2026, § 50 et 60](https://bofip.impots.gouv.fr/bofip/13899-PGP.html/identifiant=BOI-TVA-DECLA-20-30-50-20-20260930), lu le 25/12/2026).
+- L'obligation de recevoir qui pèse sur le client depuis le 01/09/2026 ne crée aucune obligation d'émettre pour un fournisseur PME ou micro-entreprise avant sa propre échéance du 01/09/2027 : d'ici là, sa facture papier reste régulière, et sa facture PDF aussi si le client l'accepte, même tacitement, par exemple en la payant. Le client ne peut ni exiger une facture électronique par plateforme agréée, ni différer le paiement pour ce seul motif. S'il n'a pas accepté le PDF, il peut seulement demander une facture papier, dans un délai raisonnable ([BOFiP, BOI-TVA-DECLA-30-20-30-10, § 180 et 190](https://bofip.impots.gouv.fr/bofip/8862-PGP.html), version du 07/02/2018 toujours en vigueur, lu le 25/12/2026). Pour le calendrier, voir ([Service-Public, actualité du 02/09/2026](https://entreprendre.service-public.gouv.fr/actualites/A18953), lu le 25/12/2026). C'est une déduction du calendrier, la page ne traite pas ce cas en toutes lettres ; elle ne vaut pas si le fournisseur est une ETI ou une grande entreprise, ni si un contrat signé entre les parties impose un format.
+- Facture impayée entre professionnels : les pénalités de retard courent dès le lendemain de la date de règlement portée sur la facture, sans rappel ni mise en demeure, au taux écrit sur la facture ou dans les conditions de vente (jamais moins de 3 fois le taux d'intérêt légal, soit 8,25 % au 2e semestre 2026 et 9,99 % au 1er semestre 2027) ; à défaut, au taux de la BCE majoré de 10 points, soit 12,40 % par an au 2e semestre 2026 (12,15 % au 1er semestre) et 12,90 % pour les jours de retard du 1er janvier au 30 juin 2027. Calcul : montant impayé × taux × jours de retard / 365. S'y ajoute une indemnité forfaitaire de recouvrement de 40 €, due une seule fois par facture impayée à l'échéance, même en cas de paiement partiel, et non soumise à la TVA ; des frais supérieurs se réclament sur justificatifs. Cette indemnité ne vaut que pour les actes de commerce (l'achat-revente, par exemple) ; elle ne s'applique ni aux baux commerciaux ni à la location avec option d'achat. Écrire ce taux et cette indemnité est obligatoire dans les conditions de vente et sur chaque facture : leur absence expose une entreprise individuelle à une amende pouvant atteindre 75 000 €. Pour une société, le plafond est de 2 millions € si l'oubli est dans les conditions de vente, et de 375 000 € s'il est sur la facture ([Service-Public, fiche F23208](https://entreprendre.service-public.gouv.fr/vosdroits/F23208), lue le 25/12/2026 ; [Service-Public, fiche F23211](https://entreprendre.service-public.gouv.fr/vosdroits/F23211), vérifiée le 07/08/2026 ; taux et plancher recoupés sur [Bpifrance Création](https://bpifrance-creation.fr/boiteaoutils/taux-penalites-retard) et, pour le taux légal de 2,75 %, sur [Service-Public, actualité A15398](https://www.service-public.gouv.fr/entreprendre/actualites/A15398) ; lu le 25/12/2026).
+- Le choix d'une plateforme agréée n'est pas définitif : l'entreprise peut en changer à tout moment, et les nouvelles informations sont enregistrées dans l'annuaire dans un délai maximal de 15 jours ouvrables, compté à partir de l'accord de l'ancienne plateforme ou de la fin du délai dont elle dispose pour s'y opposer, opposition possible dans des cas limités seulement ([Service-Public, fiche F39785](https://entreprendre.service-public.gouv.fr/vosdroits/F39785), vérifiée le 07/08/2026, lu le 25/12/2026). Une fois rattachée, l'entreprise consulte l'annuaire pour vérifier que sa plateforme de réception y figure et en conserve une trace datée : c'est la preuve de sa régularisation si l'administration l'a mise en demeure de se doter d'une plateforme.
+
 ## Pièges fréquents
 
 - **Croire qu'on n'est pas concerné parce qu'on est petit.** Toutes les entreprises
   assujetties doivent pouvoir recevoir dès la première échéance, micro-entreprises comprises.
 - **Calculer la taille sur le groupe ou sur l'exercice en cours.** Elle se juge par entité, au
   1er janvier 2025 (dernier exercice clos avant cette date). Les chiffres donnés par la
-  personne donnent une catégorie indicative, à confirmer.
+  personne ne donnent qu'une catégorie indicative, à confirmer.
 - **Confondre solution compatible et plateforme agréée.** Seules les plateformes de la liste
   officielle sont agréées ; un logiciel compatible doit s'y raccorder.
 - **Oublier le e-reporting** des ventes aux particuliers et des opérations internationales.
 - **Attendre la date d'émission pour s'y mettre.** Le choix de plateforme et la mise à jour
   des mentions prennent du temps, surtout avec plusieurs logiciels.
-- **Citer les anciennes amendes** (15 € par facture, 250 € par transmission) : depuis les
-  factures émises le 01/09/2026, c'est 50 € (plafond 15 000 € par an) et 500 €.
+- **Citer les anciennes amendes** (15 € par facture, 250 € par transmission) : dès que
+  l'entreprise doit émettre (01/09/2026 ou 01/09/2027 selon sa taille), c'est 50 € (plafond 15 000 € par an) et 500 € ; pour les transmissions, 500 € n'est confirmé que jusqu'au 31/12/2026.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -112,23 +210,12 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (texte et date de
+1. Chaque règle et chaque chiffre affirmé a sa **source datée** (texte et date de
    relevé, comme dans le tableau des valeurs ci-dessus).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+2. **Rien d'inventé** : ce qui manque ou reste incertain est signalé comme tel.
 3. **Prévenir** quand une règle vient de changer ou va changer à une date connue (bascule du
    01/01/2027 ci-dessus).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -147,14 +234,14 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« suis-je concerné, et quand ? ») | Répondre directement : dates, avec leur source ; demander la taille seulement si l'outil ne peut pas conclure | `reforme_calendrier` |
-| Objectif précis (« nous sommes une PME de 12 personnes, que faire avant l'échéance ? ») | Dater l'échéance, puis donner les actions dans l'ordre utile | `reforme_calendrier` |
+| Question simple (« suis-je concerné, et quand ? ») | La date de réception est la même pour toutes les tailles ; seule la date d'émission dépend de la catégorie | `reforme_calendrier` |
+| Objectif précis (« nous sommes une PME de 12 personnes, que faire avant l'échéance ? ») | L'échéance datée et les actions qui y préparent | `reforme_calendrier` |
 | Suivre une méthode (« accompagne-moi pour préparer la réforme ») | Proposer les cinq chantiers ; la personne choisit par où commencer | selon le chantier |
 | Explorer (« c'est quoi le e-reporting ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

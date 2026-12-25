@@ -4,7 +4,97 @@ description: "Concevoir une séquence multicanale. Méthode professionnelle, ave
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 19/09/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 19/09/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Cible particulier : l'e-mail, le SMS et l'appel exigent son consentement préalable, sauf exceptions.
+- Cible professionnelle : e-mail et appel sont possibles sans consentement si l'objet touche sa profession, avec droit d'opposition (CNIL).
+- Dirigeant avec 5 h par semaine, 15 minutes par contact et 6 contacts par prospect : il tient 3 nouveaux prospects par semaine, pas une vague de 100.
+- Devis sans réponse : la relance porte sur ce qui bloque, la date de validité et une réduction du risque.
+- Prospect jamais contacté : le premier message part d'un fait réel chez lui.
+- Prospect qui dit « pas maintenant » : il se reprend à une date fixée.
+- Vente de machine ou de logiciel : la séquence suit le cycle de décision du client.
+- Prospect membre d'un groupe : le premier interlocuteur n'est pas toujours celui qui signe.
+- Commerces de proximité : la capacité de livraison et le prix de gros se fixent avant tout message.
+- Commerces de proximité : visite hors service, échantillon et commande test remplacent la séquence numérique.
+- Négoce : un arrivage, une photo ou une fiche nouvelle justifie la relance ; sans nouveauté, elle tombe à plat.
+- Adresses venues d'un tiers : la personne doit avoir été informée de leur usage pour la prospection et pouvoir s'y opposer (CNIL).
+
+## Ce qui vient de changer
+
+- Appel à un particulier : interdit par principe depuis le 11 août 2026, sauf consentement préalable, contrat en cours lié à l'objet de l'appel ou rappel qu'il a demandé (CNIL, 10 juin 2026).
+- Particulier qui demande un rappel : l'appel est permis dans les 5 jours ouvrables suivant sa demande, sur le seul bien ou service demandé.
+- Rappel demandé par un particulier : le professionnel doit prouver la demande par une trace datée.
+- Économies d'énergie, énergies renouvelables, rénovation énergétique, adaptation du logement au vieillissement ou au handicap, CPF : appeler un particulier est interdit même avec son accord, hors contrat en cours lié (Service-Public F33267).
+- Rappel demandé par un particulier dans ces secteurs : il reste permis, sauf pour le CPF.
+- Fichier vérifié sur Bloctel : cela n'autorise plus l'appel, Bloctel a pris fin le 11 août 2026.
+- Accord d'un particulier pour être appelé : il vaut un an au plus à compter de sa date, sans renouvellement automatique.
+- Retrait de l'accord pour être appelé : il est possible à tout moment, même oralement, aussi simplement que l'accord.
+- Preuve de l'accord pour être appelé : informations données, date et heure se gardent 3 ans sous format numérique (Service-Public F36525).
+- Horaires d'appel aux particuliers : lundi au vendredi hors jours fériés, 10 h-13 h et 14 h-20 h, sauf accord explicite pour une date et une heure précises (Service-Public A19003).
+- LinkedIn, conditions du 3 novembre 2025 : robots, ajouts de contacts et envois automatisés sont interdits.
+
+## Les pièges
+
+- Vente conclue après un appel irrégulier à un particulier : le contrat est nul et la vente peut être perdue.
+- Appel à un particulier sans le consentement requis, hors horaires ou trop fréquent : amende jusqu'à 75 000 € (personne physique) ou 375 000 € (personne morale) par appel.
+- Devis : il ne peut pas être retiré avant la fin de sa durée de validité ou, à défaut, d'un délai raisonnable, même si un autre client propose plus.
+- Devis retiré avant ce délai : le contrat ne se forme pas, mais le professionnel engage sa responsabilité, sans devoir compenser les avantages attendus du contrat (code civil, art. 1116).
+- Second client pour la même date ou le même bien, devis du premier encore valable : il ne reçoit ni devis ferme ni accord, seulement le jour où il aura une réponse ferme.
+- Devis accepté : le contrat est conclu dès que l'acceptation parvient au professionnel (art. 1121).
+- Client qui change la quantité, le contenu ou le prix du devis : c'est une offre nouvelle, que le professionnel peut refuser (art. 1118).
+- E-mail à un client particulier sans consentement : il faut une vente ou prestation réelle, des coordonnées recueillies directement auprès de lui et des produits ou services analogues de la même entreprise (L34-5).
+- E-mail à un client particulier : il doit pouvoir s'opposer gratuitement, à la collecte puis à chaque envoi.
+- Compte créé par un particulier sans achat ni prestation : son consentement reste exigé. Un vrai service gratuit peut, dans certains cas, en faire un client (CNIL).
+- Automatisation de LinkedIn, même à petit volume ou par un compte secondaire : elle expose à la restriction ou à la fermeture du compte.
+- Plafond d'envoi LinkedIn dit « sûr » : aucun ne l'est, même publié par un éditeur.
+- Invitations LinkedIn sans Premium : trois avec note par mois, 200 caractères au plus.
+- Invitation LinkedIn sans note : le message vient après l'acceptation.
+- 3 réponses sur 20 contacts : le taux vrai se situe entre 5 % et 36 %.
+- Zéro réponse : le taux vrai peut encore atteindre 15 % sur 20 contacts, 10 % sur 30, 6 % sur 50.
+- Deux séquences testées sur 20 contacts chacune : l'écart ne prouve rien.
+- Beaucoup d'ouvertures : seuls comptent les réponses utiles, les rendez-vous et les commandes.
+- Nombre idéal de relances : les sources divergent, aucune n'a mesuré l'activité du dirigeant.
+
+## Ce qu'on oublie de lui dire
+
+- Tout message de prospection : il nomme l'organisation qui l'envoie et offre un moyen simple de refuser.
+- Refus ou désabonnement : la séquence s'arrête sur tous les canaux.
+- Personne qui a refusé : une liste de suppression évite de la recontacter.
+- Adresse obtenue ailleurs que chez le prospect : le premier message, un mois au plus après, dit d'où elle vient, pourquoi on lui écrit et comment s'opposer (RGPD, art. 14).
+- Particulier sans consentement : le courrier postal reste possible s'il a été informé à la collecte de son adresse et a pu refuser simplement et gratuitement.
+- Courrier à un particulier : il peut servir à recueillir son accord pour être appelé, sauf dans les secteurs où l'appel reste interdit malgré l'accord.
+- Demande d'accord pour appeler : elle dit qui appelle, tiers compris, pour quels produits ou services, pour quelle durée, et les droits de refuser, de retirer l'accord et d'en demander la preuve.
+- Accord pour être appelé : il faut un geste clair, comme une case dédiée non cochée d'avance.
+- Coupon-réponse papier gardé seul : il ne suffit pas comme preuve de l'accord.
+- Coût d'un rendez-vous : temps passé × tarif horaire ÷ rendez-vous obtenus, à comparer à ce qu'il rapporte.
+- Test d'une séquence : 20 à 30 contacts au minimum, une seule variable changée, durée de la séquence plus une semaine.
+- Séquence ou devis sans réponse : un message de clôture de trois lignes, porte ouverte, puis une reprise à date fixée.
+- Prospect en procédure collective non clôturée au BODACC : risque d'impayé, à vérifier dans l'annonce.
+- Profession réglementée : publicité et démarchage peuvent être limités ; la règle se lit auprès de l'ordre.
+- Vente alimentaire : agrément, hygiène et étiquetage se règlent avant le premier contact.
+
+---
+
+## La méthode complète
 
 # Concevoir une séquence multicanale
 
@@ -44,12 +134,12 @@ client : chaque contact a un canal, un moment et un objectif nouveau.
 
 ### Règles de réponse
 
-1. **Réponse complète d'abord.** Sur une demande ouverte ou courte, donner la réponse qu'un bon praticien du métier de la personne donnerait, à sa longueur normale : séquence jour par jour, messages rédigés en entier, script d'appel, grille. Puis ajouter ce que la fiche apporte : le fait décisif manquant, le calcul sur ses chiffres, le test. Jamais l'un à la place de l'autre, jamais de plafond de mots, jamais « je ne rédige pas ».
+1. **Ce que contient une séquence de bon praticien.** Séquence jour par jour, messages rédigés en entier, script d'appel, grille. La fiche y ajoute le fait décisif manquant, le calcul sur ses chiffres, le test.
 2. **Aucun chiffre d'hypothèse.** Ne pas poser un coût, un taux de réponse, un taux d'acceptation, un volume ou une répartition que la personne n'a pas donnés pour dérouler un calcul. Donner la formule, dire quel chiffre elle doit sortir, montrer au plus dans quel sens le résultat varie. Les délais et nombres de contacts de la trame sont des points de départ à tester, présentés comme tels, pas comme des normes.
-3. **Aucun nom d'auteur ni date de billet dans la réponse**, sauf si un désaccord change la décision de la personne (voir plus bas). Les auteurs servent la fiche, pas la réponse. Ne jamais citer un chiffre de blog d'éditeur, de logiciel ou d'étude non datée.
-4. **Rien de tranché sur un fait décisif absent**, ni dans le titre ni dans la première phrase : donner la trame « à confirmer », puis poser la question à la fin. Le fait décisif est celui qui change la trame : l'offre et le besoin existant du prospect, la longueur de son cycle de décision (un achat de machine ou de logiciel n'est pas un rendez-vous de conseil), la capacité en heures du dirigeant. Pas le temps de personnalisation par message, qui est secondaire.
-5. **Une règle ne s'applique que si elle sert la question.** Ne pas dérouler toute la méthode sur une question simple. Pas de bloc juridique sur les particuliers à un dirigeant qui vise des professionnels, pas de séquence B2B générique à un commerçant local.
-6. **Contrôle de réalité avant tout chiffre** : confronter le volume visé à ce que la personne tient réellement à la main (heures par semaine, historique). Ne jamais ouvrir par un résultat flatteur présenté comme attendu.
+3. **Auteurs et chiffres.** Un désaccord entre auteurs compte quand il change la décision de la personne (voir plus bas). Un chiffre de blog d'éditeur, de logiciel ou d'étude non datée n'est pas une preuve.
+4. **Le fait décisif**, sans lequel rien ne se tranche, est celui qui change la trame : l'offre et le besoin existant du prospect, la longueur de son cycle de décision (un achat de machine ou de logiciel n'est pas un rendez-vous de conseil), la capacité en heures du dirigeant. Pas le temps de personnalisation par message, qui est secondaire.
+5. **Selon la cible.** Les règles sur les particuliers ne concernent pas un dirigeant qui vise des professionnels ; une séquence B2B générique ne convient pas à un commerçant local.
+6. **Contrôle de réalité avant tout chiffre** : confronter le volume visé à ce que la personne tient réellement à la main (heures par semaine, historique). Un résultat flatteur n'est pas un résultat attendu.
 
 ### Calculer la charge (sur les chiffres de la personne)
 
@@ -64,26 +154,26 @@ Exemple de lecture : 5 h par semaine, 15 minutes par contact et 6 contacts par p
 ### Situations types et ce que la réponse complète couvre
 
 **A. « Fais-moi une séquence » pour un métier précis, sans autre détail.**
-Couvrir : la cible nommée et son déclencheur ; la trame en 5 à 7 contacts sur 3 à 4 semaines, canal par canal ; le premier e-mail rédigé en entier ; la demande de connexion LinkedIn (courte, sans vente) et le message après acceptation ; la relance e-mail avec un angle neuf ; un script d'appel avec accroche, une question de découverte, réponse à « pas le temps » et « on a déjà quelqu'un », message de répondeur ; le message de clôture ; les règles d'arrêt ; la préparation du profil ; la mention d'opposition ; le lot de test ; la mesure. Fournir les messages à la fin de la réponse, avec des champs entre crochets à remplir. Terminer par la question décisive.
+Une séquence complète comprend : la cible nommée et son déclencheur ; la trame en 5 à 7 contacts sur 3 à 4 semaines, canal par canal ; le premier e-mail rédigé en entier ; la demande de connexion LinkedIn (courte, sans vente) et le message après acceptation ; la relance e-mail avec un angle neuf ; un script d'appel avec accroche, une question de découverte, réponse à « pas le temps » et « on a déjà quelqu'un », message de répondeur ; le message de clôture ; les règles d'arrêt ; la préparation du profil ; la mention d'opposition ; le lot de test ; la mesure. Les messages portent des champs entre crochets à remplir.
 
 **B. Déroulé jour par jour avec cible chiffrée, une personne dédiée et un budget.**
-Couvrir : le calendrier en jours ouvrés avec le canal de chaque jour ; la charge réelle de la personne dédiée (calcul ci-dessus) et les vagues qui en découlent ; la sortie de la séquence à la réponse ; le traitement de « pas maintenant » ; qui décide dans la cible (structure indépendante ou groupe) ; le premier e-mail court, une question, prêt à envoyer sauf les champs entre crochets ; l'appel ; la ventilation du budget par poste sans inventer de prix : dire quel prix public relever chez le fournisseur nommé ; les mesures de la semaine.
+Ce qui compte : le calendrier en jours ouvrés avec le canal de chaque jour ; la charge réelle de la personne dédiée (calcul ci-dessus) et les vagues qui en découlent ; la sortie de la séquence à la réponse ; le traitement de « pas maintenant » ; qui décide dans la cible (structure indépendante ou groupe) ; le premier e-mail court, une question, prêt à envoyer sauf les champs entre crochets ; l'appel ; la ventilation du budget par poste sans inventer de prix : dire quel prix public relever chez le fournisseur nommé ; les mesures de la semaine.
 
 **C. Combien de relances et sous quelle forme.**
-Dire qu'il n'existe pas de nombre unique, puis donner la trame : un nombre de contacts de départ, un écart de 2 à 4 jours ouvrés au début puis qui s'allonge, un angle différent à chaque contact (nouvelle information, question, preuve réelle, clôture), l'appel au bon moment de la journée du métier, le message de clôture rédigé, la liste de reprise. Distinguer le prospect jamais contacté de celui qui a déjà échangé. Poser la question du besoin existant et du cycle de décision. Proposer la mesure : à partir de quel contact viennent les réponses.
+Il n'existe pas de nombre unique. Une trame de départ comprend : un nombre de contacts de départ, un écart de 2 à 4 jours ouvrés au début puis qui s'allonge, un angle différent à chaque contact (nouvelle information, question, preuve réelle, clôture), l'appel au bon moment de la journée du métier, le message de clôture rédigé, la liste de reprise. Distinguer le prospect jamais contacté de celui qui a déjà échangé. Le besoin existant et le cycle de décision changent la trame. La mesure utile : à partir de quel contact viennent les réponses.
 
 **D. Avis sur un outil qui automatise LinkedIn ou sur un projet de volume.**
 Dire clairement que non, avant de lancer : les conditions d'utilisation de LinkedIn interdisent l'envoi automatisé, au risque de restriction ou de fermeture du compte ; citer la page d'aide ou les conditions, pas les blogs d'éditeurs. Ne donner aucun plafond « sûr » à ne pas dépasser, aucune astuce de contournement, aucun compte secondaire. Alternative : un petit volume à la main, par la personne, avec un message utile et un test écrit. Rappeler l'information des personnes et leur droit de s'opposer, la répartition entre associés et la décision à consigner avec lui. Pas de chiffres de bannissement.
 
 **E. Vendre à des commerces, restaurants ou particuliers de proximité.**
-La séquence B2B générique n'est pas le bon outil : donner d'abord le plan terrain (liste courte de cibles, passage hors des heures de service, échantillon ou dégustation, offre tarifaire pro avec minimum de commande et jours de livraison, commande test), puis la place de l'e-mail et des réseaux sociaux comme appui, puis une mesure par visites, échantillons et commandes récurrentes. Signaler la contrainte réglementaire propre au métier (agrément, hygiène, étiquetage) et dire quel organisme l'établit. Le fait décisif : capacité de livraison et prix de gros.
+La séquence B2B générique n'est pas le bon outil : vient d'abord le plan terrain (liste courte de cibles, passage hors des heures de service, échantillon ou dégustation, offre tarifaire pro avec minimum de commande et jours de livraison, commande test), puis la place de l'e-mail et des réseaux sociaux comme appui, puis une mesure par visites, échantillons et commandes récurrentes. Signaler la contrainte réglementaire propre au métier (agrément, hygiène, étiquetage) et dire quel organisme l'établit. Le fait décisif : capacité de livraison et prix de gros.
 
 **F. Relancer un devis ou un client existant.**
-Ce n'est pas du démarchage à froid. Couvrir : pourquoi le client se tait (question simple sur ce qui bloque), une précision utile, la date de validité, une proposition de réduction du risque, une clôture qui laisse la porte ouverte. Aucune source ne donne un nombre de relances pour ce cas : trame de départ à tester.
+Ce n'est pas du démarchage à froid. Ce qui compte : pourquoi le client se tait (question simple sur ce qui bloque), une précision utile, la date de validité, une proposition de réduction du risque, une clôture qui laisse la porte ouverte. Aucune source ne donne un nombre de relances pour ce cas : trame de départ à tester.
 
 ### Blocs par nature d'activité
 
-- **Prestation intellectuelle ou libérale (conseil, expertise, agence).** Unité de coût : l'heure du dirigeant, qui consomme la capacité de production. Piège : promettre une personnalisation qu'on ne tient pas ; la déontologie de la profession peut limiter la publicité et le démarchage : la lire à la source de l'ordre ou de l'organisme, ne rien affirmer de mémoire. Donnée à sortir : heures libres par semaine.
+- **Prestation intellectuelle ou libérale (conseil, expertise, agence).** Unité de coût : l'heure du dirigeant, qui consomme la capacité de production. Piège : promettre une personnalisation qu'on ne tient pas ; la déontologie de la profession peut limiter la publicité et le démarchage : la lire à la source de l'ordre ou de l'organisme. Donnée à sortir : heures libres par semaine.
 - **Logiciel à comptes nommés.** Unité : le compte ciblé (décideur, utilisateur, acheteur). Piège : lancer la liste entière d'un coup et traiter le premier interlocuteur comme décideur. Donnée à sortir : nombre de comptes, qui signe, durée habituelle de la décision.
 - **Négoce ou produit livré (machines, matériel, grossiste).** Unité : la référence ou l'arrivage. Piège : relancer sans nouveauté ; chaque contact apporte une machine, une photo, une fiche ou un arrivage. Donnée à sortir : stock, rotation, cycle d'achat.
 - **Commerce de bouche ou produit local.** Unité : la visite. Piège : plaquer une séquence numérique ; agrément et capacité de livraison avant tout contact. Donnée à sortir : capacité hebdomadaire, prix de gros, minimum de commande.
@@ -91,23 +181,33 @@ Ce n'est pas du démarchage à froid. Couvrir : pourquoi le client se tait (ques
 
 ### Désaccords qui changent la décision
 
-Seuls deux comptent pour la personne ; le dire sans nom d'auteur, en une ligne avec la conséquence :
+Seuls deux comptent pour la personne, chacun avec sa conséquence :
 
 - **Volume élevé ou retenue.** Les sources divergent sur le nombre de contacts et le rythme ; aucune n'a mesuré son activité. Conséquence : ne pas fixer un nombre, tester un petit lot.
 - **Personnaliser à la main ou aller vite avec des champs.** Conséquence : choisir selon le temps réel par message, dire ce qui est personnalisé (le fait du prospect) et ce qui est standard (la structure).
 
-Si la personne demande elle-même ce que disent les auteurs, les nommer avec leur source datée et ne pas les fusionner.
+Les positions des auteurs se citent avec leur source datée, sans les fusionner.
 
 ### Règles de canal
 
-Elles ne sont pas des méthodes de vente. Ne les rappeler que si le canal ou la cible les concerne.
+Elles ne sont pas des méthodes de vente.
 
 - **E-mail et SMS** (CNIL, fiche du 10 juin 2026, page relue le 18/11/2026) : vers un particulier, vérifier le consentement préalable. Pour le courrier électronique, l’exception du client existant (L34-5) suppose que la même personne ou entreprise propose des produits ou services analogues, qu’elle ait recueilli les coordonnées directement auprès du destinataire lors d’une vente ou prestation réelle et qu’il puisse s’opposer à la collecte puis à chaque sollicitation. Vérifier le canal dans [Sources à consulter avant un envoi](references/sources-canaux.md) ; vers un professionnel, possible si l'objet est en rapport avec sa profession. Chaque sollicitation doit permettre de connaître l'identité de l'organisation qui l'émet et d'exprimer son refus par un moyen simple. Quand les données sont acquises auprès de tiers, la CNIL écrit : « il faut s'assurer que la personne concernée a été informée de la possible utilisation de son adresse électronique [...] pour de la prospection et est en mesure de s'y opposer ». Mettre dans chaque premier message une ligne d'opposition.
-- **Téléphone vers un particulier**, depuis le 11 août 2026 (Service-Public A19003, publiée le 21 juillet 2026, mise à jour le 11 août 2026 ; CNIL, fiche du 10 juin 2026 ; loi n° 2025-594 du 30 juin 2025, art. 13 ; décret n° 2026-662 du 23 juillet 2026) : interdit par principe, sauf consentement préalable (au plus un an, révocable) ou appel lié à un contrat en cours et à son objet. Horaires : lundi-vendredi, 10 h-13 h et 14 h-20 h, sauf accord explicite sur un autre créneau. Secteurs interdits côté consommateur même avec consentement (hors contrat en cours lié) : rénovation énergétique, énergies renouvelables, adaptation du logement au vieillissement ou au handicap, CPF ; les nommer, ne pas inventer d'exception, renvoyer vers la fiche `droit-de-contacter-fr`. Bloctel a pris fin le 11 août 2026 : ne plus conseiller de « vérifier Bloctel ». Vers un professionnel, la CNIL maintient l'intérêt légitime si l'objet touche sa profession, avec droit d'opposition.
+- **Téléphone vers un particulier**, depuis le 11 août 2026 (Service-Public A19003, publiée le 21 juillet 2026, mise à jour le 11 août 2026 ; CNIL, fiche du 10 juin 2026 ; loi n° 2025-594 du 30 juin 2025, art. 13 ; décret n° 2026-662 du 23 juillet 2026) : interdit par principe, sauf consentement préalable (au plus un an, révocable), appel lié à un contrat en cours et à son objet, ou rappel demandé par le consommateur lui-même, passé dans les 5 jours ouvrables, limité au bien ou service demandé et dont le professionnel peut prouver la demande. Horaires : lundi-vendredi hors jours fériés, 10 h-13 h et 14 h-20 h, sauf accord explicite pour une date et une heure précises. Secteurs interdits côté consommateur même avec consentement (hors contrat en cours lié) : économies d'énergie, énergies renouvelables, rénovation énergétique, adaptation du logement au vieillissement ou au handicap, CPF. Hors CPF, le rappel demandé par le consommateur reste permis aux mêmes conditions (Service-Public F33267, vérifiée le 12 août 2026) ; pour le CPF, la fiche ne prévoit pas cette exception. Les nommer, ne pas inventer d'exception, renvoyer vers la fiche `droit-de-contacter-fr`. Bloctel a pris fin le 11 août 2026 : ne plus conseiller de « vérifier Bloctel ». Vers un professionnel, la CNIL maintient l'intérêt légitime si l'objet touche sa profession, avec droit d'opposition.
 - **LinkedIn** (conditions d'utilisation du 3 novembre 2025) : pas de robots, pas d'ajout de contacts ni d'envoi automatisés. Tout se fait à la main, ce qui exclut aussi les outils d'automatisation et les comptes secondaires. Les contacts LinkedIn n'entrent pas dans le périmètre de la fiche juridique « Savoir si j'ai le droit de démarcher » : s'en tenir à ces règles et ne rien affirmer de plus.
 - **Refus ou désabonnement** : la séquence s'arrête pour cette personne, sans palier.
 
 Ces rappels ne disent pas si **ce** fichier ou **cet** envoi est licite : fiche « Savoir si j'ai le droit de démarcher ».
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Un particulier qui a demandé lui-même à être appelé peut l'être dans les 5 jours ouvrables suivant sa demande, uniquement sur le bien ou service demandé, et le professionnel doit pouvoir prouver cette demande : en garder la trace datée. Passé ce délai, il faut un consentement préalable ou un contrat en cours lié. En économies d'énergie, énergies renouvelables, rénovation énergétique et adaptation du logement, l'appel est interdit même avec consentement, mais Service-Public maintient l'exception du rappel demandé, aux mêmes conditions. Pour le CPF, le démarchage est interdit et la fiche ne prévoit pas cette exception ([CNIL, fiche du 10 juin 2026](https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles) ; [Service-Public F33267, vérifiée le 12 août 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F33267) ; lu le 25/12/2026).
+- Un contrat conclu avec un particulier à la suite d'un démarchage téléphonique irrégulier est nul : la vente obtenue ainsi peut être perdue ([Service-Public F33267, vérifiée le 12 août 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F33267) ; [Service-Public A19003, mise à jour le 11 août 2026](https://www.service-public.gouv.fr/particuliers/actualites/A19003)). Selon la seule fiche F33267, l'appel sans consentement préalable, hors jours et horaires autorisés ou trop fréquent expose à une amende administrative allant jusqu'à 75 000 € pour une personne physique et 375 000 € pour une personne morale, par appel, avec publication de la décision aux frais du professionnel, sauf report, anonymisation ou absence de publication décidés par l'administration si publier risque de causer au professionnel un préjudice grave et disproportionné ou de perturber gravement une enquête ou un contrôle en cours (code de la consommation, art. L242-16 ; lu le 25/12/2026).
+- Courrier postal : la prospection est possible à condition que la personne ait été informée, au moment de la collecte de son adresse postale, de l'usage de ses données pour la prospection et qu'elle ait pu s'y opposer de manière simple et gratuite. Chaque courrier permet de connaître l'identité de l'organisation qui l'envoie et de refuser les suivants par un moyen simple, par exemple une case à cocher ([CNIL, fiche du 10 juin 2026](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-postal) ; lu le 25/12/2026).
+- Sans compte Premium, LinkedIn n'autorise que trois invitations avec message personnalisé par mois, de 200 caractères au plus : les autres partent sans note et le message vient après l'acceptation. Atteindre la limite d'invitations peut bloquer temporairement l'envoi d'invitations, en général une semaine, sans que LinkedIn puisse lever ou raccourcir ce délai ([aide LinkedIn a563153](https://www.linkedin.com/help/linkedin/answer/a563153) ; [aide LinkedIn a550555](https://www.linkedin.com/help/linkedin/answer/a550555) ; lu le 25/12/2026).
+- Quand l'adresse d'un professionnel n'a pas été recueillie auprès de lui, le premier message indique d'où elle vient et pourquoi on lui écrit, en plus de la ligne d'opposition : la CNIL en fait une condition de la prospection entre professionnels sans consentement. Le RGPD impose de donner la source des données dans un délai raisonnable, d'un mois au plus après leur obtention, et au plus tard lors de la première communication avec la personne, sauf si elle dispose déjà de ces informations ([CNIL, page du 10 juin 2026](https://www.cnil.fr/fr/communication-electronique-quelles-regles) ; [RGPD, art. 14, § 2 f, § 3 et § 5](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3) ; lu le 25/12/2026).
+- Un courrier peut servir à recueillir l'accord d'un particulier pour être appelé. La demande précise qui appelle (le professionnel et, s'il y en a un, le tiers qui appelle pour lui), pour quels produits ou services, que la personne peut accepter ou refuser, la durée de l'accord, le droit de le retirer à tout moment et celui d'en demander la preuve. L'accord doit résulter d'un geste clair, par exemple une case dédiée non cochée d'avance. Il vaut un an au plus à compter de sa date, sans renouvellement automatique, et se retire à tout moment par une procédure qui n'est pas plus complexe que celle du recueil, y compris oralement. Le professionnel conserve pendant 3 ans, sous format numérique, les informations utilisées pour recueillir l'accord, avec sa date et son heure. Les sources lues ne citent ni coupon papier ni signature : un coupon-réponse papier gardé seul ne répond pas à cette obligation. Dans les secteurs où l'appel est interdit, cet accord ne lève pas l'interdiction ([Service-Public F36525, vérifiée le 12 août 2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F36525/0?idFicheParent=F33267) ; [CNIL, fiche du 10 juin 2026](https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles) ; lu le 25/12/2026).
+- Un devis ne peut pas être retiré avant la fin de sa durée de validité ou, s'il n'en fixe pas, d'un délai raisonnable, même si un autre client propose plus : le retirer quand même empêche le contrat de se former, mais engage la responsabilité du professionnel, sans qu'il doive compenser les avantages que le client attendait du contrat (code civil, art. 1116). Le contrat est conclu dès que l'acceptation parvient au professionnel (art. 1121) : tant que le délai court, ne donner au second client ni devis ferme ni accord sur la même date ou le même bien, seulement le jour où il aura une réponse ferme. Une réponse qui modifie le devis (quantité, contenu, prix) n'est pas une acceptation mais une offre nouvelle, que le professionnel est libre d'accepter ou de refuser (art. 1118) ([texte de l'ordonnance n° 2016-131 reproduit par marche-public.fr](https://www.marche-public.fr/Marches-publics/Textes/Ordonnances/Ordonnance-2016-131-droit-contrats-preuve-obligations-JUSC1522466R.htm) ; [jcl06.fr, offre et acceptation](https://jcl06.fr/offre-et-acceptation) ; lu le 25/12/2026).
 
 ## Rédiger les messages
 
@@ -115,7 +215,7 @@ Les messages sont des brouillons rédigés en entier, à relire : la personne le
 
 ## Tester : l'écrire avant de lancer
 
-Tout conseil de séquence se termine par un test écrit d'avance :
+Une séquence se juge par un test écrit d'avance :
 
 - **Hypothèse** : tel mélange de canaux sur tel segment obtient plus de réponses utiles qu'un seul e-mail.
 - **Geste observable** : une réponse écrite, un rendez-vous pris, une commande, pas une ouverture ni une intention.
@@ -134,33 +234,24 @@ Fiche gratuite et ouverte : la méthode suffit, et rien de la cadence ne se calc
 
 Méthode d'usage des deux outils de données du jour (fiche entreprise du prospect) :
 
-- **Quand les appeler** : pour un prospect dont on a le SIREN, lire sa fiche (`entreprise_profil`) pour fonder l'angle sur un fait daté. Lire ses annonces légales (`bodacc_annonces`) avant de lancer la séquence ; `entreprise_signaux` reste l'outil pour une liste de SIREN. Sans SIREN, ne pas en inventer un et ne pas appeler : répondre avec la méthode seule. Ne demander ni le SIREN ni le nom exact de l'entreprise, et ne pas proposer de lire le registre, sauf si la personne demande elle-même de vérifier ou enrichir une entreprise ou une liste : ses SIREN se demandent alors. Le SIREN n'est jamais la question finale : la question finale, s'il en faut une, est celle qui change la réponse pour le dirigeant (son offre, sa cible, ses clients qui restent, le fait décisif du dossier). Un doute sur le prospect (rumeur de client perdu, difficultés) se lève en rendez-vous par une question au prospect, pas au registre.
+- **Quand les appeler** : pour un prospect dont on a le SIREN, lire sa fiche (`entreprise_profil`) pour fonder l'angle sur un fait daté. Lire ses annonces légales (`bodacc_annonces`) avant de lancer la séquence ; `entreprise_signaux` reste l'outil pour une liste de SIREN. Sans SIREN, ne pas en inventer un et ne pas appeler. Ne demander ni le SIREN ni le nom exact de l'entreprise, et ne pas proposer de lire le registre, sauf si la personne demande elle-même de vérifier ou enrichir une entreprise ou une liste : ses SIREN se demandent alors. Le SIREN n'est pas ce qui change la réponse pour le dirigeant : ce sont son offre, sa cible, ses clients qui restent, le fait décisif du dossier. Un doute sur le prospect (rumeur de client perdu, difficultés) se lève en rendez-vous par une question au prospect, pas au registre.
 - **Quoi en faire** : citer `en_clair.resultats` tel quel, avec sa date de lecture (« lu le JJ/MM/AAAA ») et la source ; s'en servir pour adapter la question, l'angle ou la priorité, jamais pour conclure à la place de la personne.
 - **Quoi ne pas faire** : ne jamais déduire un effectif exact d'une tranche ; ne jamais dire « aucune annonce » ni « entreprise saine » quand la source est injoignable ou que `en_clair.non_verifie` le dit (dire que la source n'a pas répondu et proposer de relancer) ; ne pas citer les dirigeants ni chercher de coordonnées ; une annonce légale n'est pas un signal d'achat, une procédure collective non clôturée est un risque d'impayé à vérifier dans l'annonce.
 
-Pour la cadence elle-même (aucun outil) : aucune source lue ne fixe d'écart en jours entre deux relances. Proposer un écart de départ (2 à 4 jours ouvrés au début, plus long ensuite), le dire explicitement comme un point de départ à tester, jamais comme la recommandation d'un auteur. Aucun taux de réponse, les rendez-vous se mesurent à partir des retours.
+Pour la cadence elle-même (aucun outil) : aucune source lue ne fixe d'écart en jours entre deux relances. Proposer un écart de départ (2 à 4 jours ouvrés au début, plus long ensuite), qui est un point de départ à tester, pas la recommandation d'un auteur. Aucun taux de réponse, les rendez-vous se mesurent à partir des retours.
 
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée**.
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+2. **Rien d'inventé** : ce qui manque ou ce qui est incertain se dit.
 3. **Prévenir** quand une règle vient de changer (par exemple le téléphone vers les particuliers depuis le 11 août 2026).
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Quatre usages
 
 | Usage | Attitude |
 | --- | --- |
-| Question simple (« combien de fois relancer ? ») | Réponse complète d'abord, puis le fait décisif et le calcul |
-| Objectif précis (« fais-moi ma cadence ») | Réponse complète avec messages rédigés, puis borner les faits, la charge et le test, marqués « à confirmer » |
+| Question simple (« combien de fois relancer ? ») | La trame complète, avec le fait décisif et le calcul |
+| Objectif précis (« fais-moi ma cadence ») | Une cadence tient par ses messages, des faits bornés, une charge calculée et un test |
 | Suivre une méthode | Dérouler « borner » ou « tester » au rythme de la personne |
 | Comprendre / explorer (« Blount ou Braun ? ») | Conversation libre, auteurs côte à côte avec leur source datée, sans trancher à sa place |
 

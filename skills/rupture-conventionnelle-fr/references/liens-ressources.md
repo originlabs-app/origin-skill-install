@@ -47,7 +47,7 @@ justificatifs d'ancienneté, Cerfa n°14598*01 (convention de rupture).
 - Légifrance - Code de la sécurité sociale L.137-12 (contribution patronale spécifique):
   https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282399
 - Légifrance - Code de la sécurité sociale L.242-1 (assiette sociale):
-  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038836902
+  https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053282401
 - economie.gouv - changements entreprises 2026 (PASS, contribution 40 %):
   https://www.economie.gouv.fr/entreprises/entreprises-ce-qui-change-au-1er-janvier-2026-0
 - Ministère du Travail: https://travail-emploi.gouv.fr
@@ -58,14 +58,14 @@ justificatifs d'ancienneté, Cerfa n°14598*01 (convention de rupture).
 ## Cas particuliers et cas hors périmètre
 
 - **Salarié protégé** (représentant du personnel): procédure d'**AUTORISATION** de
-  l'inspection du travail, PAS d'homologation -> hors périmètre, orienter vers un juriste.
-- **Période protégée** (congé maternité, AT/MP): jurisprudence spécifique -> escalade.
-- **CDD, démission, licenciement, rupture conventionnelle COLLECTIVE**: hors périmètre ->
+  l'inspection du travail, pas d'homologation ; hors du sujet de cette fiche, consulter un juriste.
+- **Période protégée** (congé maternité, AT/MP): jurisprudence spécifique ; consulter un juriste.
+- **CDD, démission, licenciement, rupture conventionnelle COLLECTIVE**: hors du sujet de cette fiche :
   consulter la fiche ou la procédure dédiée.
 
 ## Règle d'usage
 
-Une affirmation du skill = une source officielle citée et datée. Les faits périssables
+Chaque affirmation porte une source officielle citée et datée. Les faits périssables
 (barème, prorata, délais, dépôt TeleRC, majoration IDCC) sont re-vérifiés en ligne avant
 toute réponse. Le taux de contribution patronale et les plafonds 2026
 sont aussi des faits périssables.

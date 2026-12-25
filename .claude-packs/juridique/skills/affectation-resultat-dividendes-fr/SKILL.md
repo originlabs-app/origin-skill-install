@@ -4,7 +4,92 @@ description: "Affecter le résultat et distribuer des dividendes. Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Gérant majoritaire de SARL ou d'EURL à l'IS : les dividendes du foyer au-delà de 10 % de son capital, de ses primes et de ses comptes courants supportent les cotisations sociales.
+- Gérance minoritaire ou égalitaire, président de SAS ou de SASU : 0 € de cotisations sociales sur les dividendes.
+- Gérant à 50 % dont le conjoint détient 20 % : il est majoritaire, car les parts du foyer comptent comme les siennes (CSS L311-3, 11°).
+- Deux cogérants à 30 % chacun : la gérance est majoritaire, car leurs parts s'additionnent.
+- Gérant unique à 50 %, sans autre part au foyer : il est égalitaire.
+- Associé personne physique résidente qui veut 20 000 € nets : il faut voter environ 29 155 € (net ÷ 0,686), hors part du gérant majoritaire soumise aux cotisations.
+- Associé personne physique résidente, hors gérant majoritaire : 20 000 € votés lui laissent 13 720 €.
+- Société à l'impôt sur le revenu : ce schéma de dividende ne s'applique pas.
+- Bénéfice annoncé avant impôt : l'IS se retire avant de calculer réserve légale et dividende, au taux normal de 25 %.
+- Société sous conditions de chiffre d'affaires et de capital : l'IS est de 15 % jusqu'à 42 500 € de bénéfice pour un exercice de douze mois (plafond au prorata pour une autre durée), 25 % au-delà.
+- Pertes antérieures : elles réduisent le distribuable et la base de la réserve légale.
+- Réserve légale sous 10 % du capital : la dotation est d'au moins 5 % du bénéfice net des pertes antérieures, limitée au reste à doter (C. com. L232-10).
+- Réserve légale déjà à 10 % du capital : la dotation est nulle.
+- Report à nouveau : seule l'assemblée qui approuve les comptes de l'exercice suivant peut le distribuer, sous peine d'annulation (Cass. com., 12 février 2025).
+- Réserves libres : une assemblée peut les distribuer en nommant les postes prélevés.
+- Dividende voté puis payé plus tard : la date de paiement réelle fixe le taux et l'échéance de la 2777, pas le vote.
+- Revenu fiscal de référence de l'avant-dernière année sous 50 000 € (personne seule) ou 75 000 € (couple en imposition commune) : l'associé peut demander la dispense des 12,8 %.
+- Associé société : ni prélèvement de 31,4 %, ni 2777.
+- Associé non-résident : retenue à la source, avec un taux à vérifier dans la convention fiscale.
+
+## Ce qui vient de changer
+- Dividende payé depuis le 01/01/2026 à une personne physique résidente : le prélèvement est de 31,4 %, dont 18,6 % de prélèvements sociaux.
+- Dividende payé en 2025 : le prélèvement reste de 30 %.
+- Décision sociale irrégulière, depuis le 1er octobre 2025 : le juge n'annule que s'il y a un grief, une influence sur la décision et des conséquences non excessives pour la société (C. civ. 1844-12-1).
+
+## Les pièges
+- Dividende inscrit au compte courant non bloqué de l'associé : cela vaut paiement pour l'impôt, dû au titre de l'année de l'inscription, même si rien n'est retiré.
+- Dividende inscrit au compte courant non bloqué d'une personne physique résidente : la société doit quand même décaisser les 31,4 % avec la 2777, dans les quinze premiers jours du mois suivant.
+- Même inscription, avec dispense des 12,8 % demandée à temps : la société ne décaisse que les 18,6 %.
+- Montant à inscrire au compte courant : seul le net, après prélèvements, est crédité.
+- Dividende laissé en compte courant pour ménager la trésorerie : vérifier d'abord que l'argent restant, prélèvements payés, couvre salaires et charges.
+- Inscription en compte courant pour tenir le délai de neuf mois : aucune source officielle ouverte ne confirme qu'elle suffit, à faire confirmer avant le terme.
+- Gérant majoritaire : les 18,6 % ne portent que sur la part sous le seuil de 10 % ; les retenir sur tout le dividende fait payer deux fois.
+- Dividende dans la limite du distribuable : il ne doit pas faire descendre les capitaux propres sous le capital augmenté des réserves indisponibles (C. com. L232-11).
+- Avance en attendant le vote, en SARL ou EURL : un emprunt ou découvert consenti à un gérant ou associé personne physique est nul (C. com. L223-21).
+- Acompte avant l'approbation des comptes : il exige un bilan certifié par un commissaire aux comptes (C. com. L232-12).
+- Plafond de l'acompte : le bénéfice constaté après pertes antérieures et dotations obligatoires, report bénéficiaire compris.
+- Versement au-delà du distribuable, ou acompte sans bilan certifié : c'est un dividende fictif (C. com. L232-12).
+- Délai de neuf mois dépassé : le dividende voté reste dû et se paie sans délai.
+- Dividende voté irrégulièrement : il reste dû tant qu'un juge n'a pas annulé la décision ; consulter un avocat avant le versement.
+- Dispense des 12,8 % obtenue : l'impôt reste dû avec la déclaration de revenus, donc le net final ne change pas.
+- Dispense des 12,8 % obtenue : la société doit quand même déposer la 2777.
+- Seuil de 10 % du gérant majoritaire, comptes courants : la notice Urssaf des revenus 2026 retient le solde moyen annuel.
+- Seuil de 10 % du gérant majoritaire, capital : la même notice le prend au dernier jour de l'exercice précédant la distribution.
+- SAS aux statuts muets sur la réserve légale : elle est obligatoire quand même.
+
+## Ce qu'on oublie de lui dire
+- Dividende voté : il se paie au plus tard neuf mois après la clôture, soit le 30/09/2026 pour une clôture au 31/12/2025 (C. com. L232-13).
+- Dividende payé à une personne physique résidente : la 2777 se déclare et se paie au plus tard le 15 du mois suivant.
+- Clôture au 30/06/2026 : payer au plus tard le 30/03/2027, car la lecture au 31/03/2027 est discutable.
+- Délai de neuf mois intenable : la prolongation se demande en justice avant son terme.
+- Besoin d'argent avant l'approbation des comptes : l'associé peut demander à tout moment, sans vote, le remboursement de son compte courant, dans la limite du solde créditeur, sauf clause, blocage ou procédure collective. La société ne peut pas refuser, mais elle peut demander jusqu'à 2 ans de délai.
+- Dividende prévu l'année suivante : l'attestation de dispense des 12,8 % se remet à la société au plus tard le 30 novembre précédant l'année du paiement (CGI 242 quater).
+- Dividende payé en janvier 2027 : l'attestation devait être remise au plus tard le 30/11/2026, sur le revenu de 2025.
+- Vote du dividende en SARL, EURL, SA ou SASU : les comptes s'approuvent d'abord, dans les six mois après la clôture.
+- Vote du dividende en SAS à plusieurs associés : les comptes s'approuvent d'abord, dans le délai des statuts.
+- Dividende payé à une personne physique : la société dépose l'IFU (formulaire 2561) au plus tard le 15 février de l'année suivante.
+- Associé sans dispense et peu imposé : la part des 12,8 % qui dépasse l'impôt dû est remboursée après la déclaration de revenus.
+- Associé peu imposé : l'option pour le barème (case 2OP) ouvre un abattement de 40 % sur le dividende.
+- Option pour le barème : elle est globale, donc à comparer avec les 12,8 % sur tous les revenus concernés.
+- Résolution d'affectation d'une société à l'IS : elle rappelle les dividendes des trois exercices précédents, éligibles ou non à l'abattement de 40 % (CGI 243 bis).
+- 2777 déposée en retard : 10 % des sommes dues (40 % sans dépôt 30 jours après mise en demeure), 5 % de plus sans paiement intégral joint, et 0,20 % par mois dès le mois suivant l'échéance.
+
+---
+
+## La méthode complète
 
 # Affecter le résultat et distribuer des dividendes
 
@@ -19,14 +104,11 @@ license: CC-BY-4.0
 
 Quand **ne pas** l'utiliser : conseil de rémunération (arbitrage salaire et dividendes),
 distribution de réserves exceptionnelle
-complexe, SCI (pas de réserve légale : l'affectation suit les statuts). Orienter vers
-l'expert-comptable en le disant. La fiche explique les conditions de l'acompte sur
-dividendes. Pour en calculer le montant, adressez-vous à l'expert-comptable.
+complexe, SCI (pas de réserve légale : l'affectation suit les statuts). Ces sujets relèvent de l'expert-comptable. Les conditions de l'acompte sur dividendes sont exposées plus bas ; le calcul de son montant relève de l'expert-comptable.
 
 ## Rendre la réponse (à lire en premier)
 
-- **Dater par rapport au jour de la question.** Toute échéance est située : passée, du jour,
-  ou dans N jours. Avant de dire un délai dépassé, le recompter (date de l'acte moins le
+- **Dater par rapport au jour de la question.** Avant de dire un délai dépassé, le recompter (date de l'acte moins le
   délai, comparée au jour de la question) ; s'il ne l'est pas, ne pas le dire.
 - **Un délai « au moins N jours avant »** : donner la date limite (date de l'acte moins N
   jours) et conseiller d'agir un ou deux jours plus tôt, ce qui couvre aussi le décompte en
@@ -35,15 +117,10 @@ dividendes. Pour en calculer le montant, adressez-vous à l'expert-comptable.
   réuni le quorum (ou, en SARL pour les décisions ordinaires, la majorité de plus de la
   moitié des parts). Quorum atteint et majorité manquée : la résolution est rejetée ; pour
   revoter, convoquer une nouvelle assemblée dans les formes de la première.
-- **Conclure.** Donner la réponse, ses chiffres et ses dates, puis ce qui la changerait.
-  « À confirmer » ne s'écrit que sur un point non relevé, avec la lecture la plus probable.
-- **Ne parler ni de la fiche ni d'un outil** dans la réponse : dire la règle et sa source
-  (article, date de relevé).
 - **Régime fiscal de la société** : un dividende suppose une société à l'impôt sur les
-  sociétés. Si la question ne le dit pas, l'écrire comme hypothèse (« en supposant la
-  société à l'IS ») et dire ce qui change sinon. Une EURL dont l'associé unique est une
+  sociétés. Une EURL dont l'associé unique est une
   personne physique, une SNC ou une SCI relèvent par défaut de l'impôt sur le revenu, sauf
-  option (à confirmer : non relevé ici).
+  option (lecture la plus probable, non relevée ici).
 
 Repères clés (détail et sources plus bas) :
 
@@ -98,6 +175,17 @@ Une fois votés, les dividendes doivent être mis en paiement dans un délai lé
 de la clôture. Pour des associés personnes physiques, la société prélève et déclare l'impôt
 et les prélèvements sociaux, puis remet un imprimé fiscal unique l'année suivante.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Le résultat à affecter est un bénéfice après impôt sur les sociétés : d'un bénéfice annoncé avant impôt, l'IS se retire d'abord, à 25 %, ou à 15 % sur la part allant jusqu'à 42 500 € par période de douze mois (plafond réduit au prorata si l'exercice est plus court) quand le chiffre d'affaires ne dépasse pas 10 M€ et que le capital est entièrement libéré et détenu de manière continue à 75 % au moins par des personnes physiques, directement ou par une société remplissant elle-même les conditions. Exemple : 42 000 € de bénéfice imposable, 6 300 € d'IS, 35 700 € à affecter avant pertes antérieures et réserve légale ; l'IS se calcule sur le résultat fiscal, qui peut différer du résultat comptable. Sources : [Service-Public Entreprendre, F23575](https://entreprendre.service-public.gouv.fr/vosdroits/F23575) (page vérifiée le 17/02/2026) et [BOFiP BOI-IS-LIQ-20-20](https://bofip.impots.gouv.fr/bofip/2065-PGP.html/identifiant=BOI-IS-LIQ-20-20-20230621), lus le 25/12/2026 ; la loi de finances pour 2027, adoptée le 18/12/2026, n'était pas promulguée à cette date.
+- Un compte courant d'associé créditeur est une créance sur la société, remboursable à tout moment sans vote de dividende, sauf clause des statuts, convention de blocage ou décision unanime des associés : la société ne peut pas refuser, même en difficulté, mais elle peut demander des délais de paiement limités à 2 ans, et une procédure collective arrête tout remboursement (créance à déclarer). Le remboursement ne dépasse jamais le solde créditeur : le compte débiteur est interdit aux dirigeants et associés personnes physiques de SARL (C. com. L223-21) ainsi qu'aux administrateurs, directeurs généraux et présidents de SA et de SAS (C. com. L227-12 pour la SAS). Source : [Service-Public Entreprendre, F32966](https://entreprendre.service-public.gouv.fr/vosdroits/F32966), page vérifiée le 16/10/2026, lu le 25/12/2026.
+- Sans dispense, les 12,8 % retenus au paiement ne sont pas perdus : c'est un acompte qui s'impute sur l'impôt sur le revenu de l'année du paiement, et l'excédent est remboursé à l'associé après sa déclaration de revenus. Un foyer peu imposé a donc intérêt à comparer le taux fixe de 12,8 % et l'option globale pour le barème (case 2OP de la déclaration 2042, abattement de 40 %) ; les 18,6 % de prélèvements sociaux ne sont pas un acompte et restent acquis. Source : [Service-Public Entreprendre, F32963](https://entreprendre.service-public.gouv.fr/vosdroits/F32963), page vérifiée le 21/02/2026, lu le 25/12/2026.
+- Pour un dividende payé depuis le 01/01/2026 à une personne physique résidente, la société retient 31,4 % du montant brut (12,8 % + 18,6 %) : l'associé reçoit 68,6 % de la somme votée, soit 13 720 € pour 20 000 € votés, et il faut voter environ 29 155 € (net voulu ÷ 0,686) pour en recevoir 20 000 €, si le distribuable le permet. Avec la dispense des 12,8 %, il reçoit 81,4 % au paiement (environ 24 570 € votés pour 20 000 € reçus), mais l'impôt reste dû avec la déclaration de revenus (environ 3 145 € au taux de 12,8 %), si bien que le net final retombe à environ 16 855 €. Ce calcul ne vaut pas pour la part du dividende d'un gérant majoritaire soumise aux cotisations sociales (calcul à partir des taux de [Service-Public Entreprendre, F32963](https://entreprendre.service-public.gouv.fr/vosdroits/F32963), page vérifiée le 21/02/2026, lu le 25/12/2026).
+- La prolongation du délai de neuf mois s'obtient par ordonnance du président du tribunal de commerce statuant sur requête, à la demande des gérants, du conseil d'administration ou du directoire selon la forme sociale ([C. com. R232-18, lu dans une reproduction](https://french-business-law.com/rench-legislation-art/article-r232-18-of-the-french-commercial-code) le 25/12/2026, Légifrance étant inaccessible ce jour-là : texte officiel à rouvrir avant d'agir). La requête expose les motifs, le plus souvent une trésorerie temporairement insuffisante, et la date demandée ; le juge est libre d'accorder ou de refuser, et mieux vaut la déposer avant le terme du délai ([commentaire d'avocat](https://penilletavocat.com/delai-paiement-dividendes), lu le 25/12/2026).
+- Inscrire la part de chaque associé au crédit de son compte courant non bloqué vaut paiement pour l'impôt, même si rien n'est retiré et même si le retrait est volontairement différé pour ménager la trésorerie : le dividende est imposé au titre de l'année de l'inscription ([BOFiP BOI-RPPM-RCM-20-10-10](https://bofip.impots.gouv.fr/bofip/820-PGP.html), [BOI-RPPM-RCM-10-20-20-10, § 50](https://bofip.impots.gouv.fr/bofip/2362-PGP.html/identifiant=BOI-RPPM-RCM-10-20-20-10-20120912) et [BOI-IR-BASE-10-10-10-40, § 100 à 130](https://bofip.impots.gouv.fr/bofip/3392-PGP.html/identifiant=BOI-IR-BASE-10-10-10-40-20120912), lus le 25/12/2026). Pour un associé personne physique résidente, la société doit donc quand même décaisser les 31,4 % avec la 2777 dans les quinze premiers jours du mois qui suit l'inscription, ou seulement les 18,6 % si l'associé a demandé à temps la dispense des 12,8 %, et seul le net est crédité ([BOFiP BOI-RPPM-RCM-30-20-50](https://bofip.impots.gouv.fr/bofip/7080-PGP.html) et [Service-Public Entreprendre, F32963](https://entreprendre.service-public.gouv.fr/vosdroits/F32963), lus le 25/12/2026) : vérifier avant de choisir cette voie que la trésorerie restante couvre salaires et charges. L'accord de l'associé est une précaution relevée chez un avocat seulement, et aucune source officielle ouverte ne confirme que cette inscription vaut mise en paiement dans le délai de neuf mois de L232-13 : à faire confirmer.
+- Un dividende laissé en compte courant devient remboursable à tout moment si rien n'est prévu : pour protéger la trésorerie, fixer la date de retrait dans les statuts, dans une convention de blocage signée entre la société et l'associé ou par décision unanime des associés ([Service-Public Entreprendre, F32966](https://entreprendre.service-public.gouv.fr/vosdroits/F32966), page vérifiée le 16/10/2026, lu le 25/12/2026). Différer volontairement le retrait ne retarde pas l'imposition du dividende inscrit. Un blocage du compte ou une clause d'indisponibilité peut la retarder, mais l'administration ne l'admet pas toujours, par exemple quand le dirigeant bloque la somme pour garantir un emprunt de la société : à faire confirmer par l'expert-comptable ([BOFiP BOI-IR-BASE-10-10-10-40, § 120 à 140](https://bofip.impots.gouv.fr/bofip/3392-PGP.html/identifiant=BOI-IR-BASE-10-10-10-40-20120912), lu le 25/12/2026).
+- Une 2777 déposée après le 15 du mois qui suit le paiement du dividende coûte une majoration de 10 % des prélèvements dus (40 % si elle n'est toujours pas déposée trente jours après réception d'une mise en demeure), plus 5 % si le paiement intégral ne l'accompagne pas ; déposée à temps mais payée en retard, elle coûte seulement les 5 %. S'y ajoute dans tous les cas l'intérêt de retard de 0,20 % par mois, compté du premier jour du mois qui suit l'échéance au dernier jour du mois du paiement : payer avant la fin du mois de l'échéance évite donc l'intérêt, pas les majorations. Exemple : 6 280 € de prélèvements dus le 15 septembre, déclarés et payés ensemble le 20 octobre sans mise en demeure : 628 € de majoration et 12,56 € d'intérêt. La société déclare et verse sous sa responsabilité : ne pas retenir ces pénalités sur le dividende de l'associé sans l'avis de l'expert-comptable. Elles ne sont pas déductibles du résultat fiscal de la société. Sources : CGI art. 1727, 1728 et 1731 ; [BOFiP BOI-RPPM-RCM-30-20-50, § 70 et 200 à 220](https://bofip.impots.gouv.fr/bofip/7080-PGP.html), [BOI-CF-INF-10-10-20, § 60](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-10-20), [BOI-CF-INF-10-20-10, § 20](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-20-10), [BOI-CF-INF-10-30, § 140 à 180](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-30) et [BOI-BIC-CHG-60-20-20, § 30 et 50](https://bofip.impots.gouv.fr/doctrine/BOI-BIC-CHG-60-20-20), lus le 25/12/2026.
+
 ## Les valeurs, avec leur source et leur date
 
 | Point | Valeur | Source |
@@ -106,8 +194,8 @@ et les prélèvements sociaux, puis remet un imprimé fiscal unique l'année sui
 | Bénéfice distribuable | bénéfice de l'exercice − pertes antérieures − dotations aux réserves légale et statutaires + report bénéficiaire ; des réserves libres peuvent s'y ajouter sur décision expresse qui nomme les postes ; après distribution, les capitaux propres ne doivent pas descendre sous le capital augmenté des réserves que la loi ou les statuts interdisent de distribuer | C. com. L232-11, relevé le 07/10/2026 |
 | Mise en paiement | au plus tard 9 mois après la clôture, sauf prolongation par décision de justice | C. com. L232-13, relevé le 07/10/2026 |
 | Prélèvement forfaitaire unique (associé personne physique résidente) | 31,4 % pour les dividendes payés depuis le 01/01/2026 : 12,8 % d'impôt sur le revenu + 18,6 % de prélèvements sociaux ; pour ceux payés en 2025, 30 % (12,8 % + 17,2 %). Le taux se lit à la date de mise en paiement. Option globale pour le barème : abattement de 40 % | CGI art. 200 A, page impots.gouv « Les revenus mobiliers » relevée le 13/07/2026 |
-| Prélèvement à la source au paiement | la société retient 12,8 % (acompte d'impôt) et 18,6 % (prélèvements sociaux) ; dispense des 12,8 % pour un associé dont le revenu fiscal de référence est sous 50 000 € (personne seule) ou 75 000 € (couple soumis à une imposition commune), sur demande faite au plus tard le 30 novembre de l'année précédant le paiement : l'associé remet à la société ou à l'établissement qui paie les dividendes une attestation sur l'honneur, et le revenu regardé est celui de l'avant-dernière année (pour un dividende payé en janvier 2027 : attestation remise au plus tard le 30/11/2026, revenu fiscal de référence de 2025). Le dire dès qu'une distribution est prévue pour l'année suivante, sans attendre la question | CGI art. 117 quater, I, 1 et art. 242 quater (lus le 19/11/2026) ; page impots.gouv relevée le 13/07/2026 ; BOFiP BOI-RPPM-RCM-30-20-10 relevé le 14/07/2026 |
-| Résolution d'affectation : rappel des dividendes (société à l'impôt sur les sociétés) | les rapports présentés et les projets de résolution d'affectation mentionnent le montant des dividendes mis en distribution au titre des trois exercices précédents, et pour ces exercices le montant des revenus distribués éligibles à l'abattement de 40 % et celui des revenus non éligibles, par catégorie de parts ou d'actions. Demander ces montants avant de rédiger la résolution ; s'il n'y a eu aucune distribution, l'écrire (précaution : le texte ne prévoit pas ce cas). SCI à l'impôt sur le revenu : les textes lus ne disent pas si la mention s'impose, ne pas l'affirmer | CGI art. 243 bis ; art. 158, 3, 2° (lus le 19/11/2026) |
+| Prélèvement à la source au paiement | la société retient 12,8 % (acompte d'impôt) et 18,6 % (prélèvements sociaux) ; dispense des 12,8 % pour un associé dont le revenu fiscal de référence est sous 50 000 € (personne seule) ou 75 000 € (couple soumis à une imposition commune), sur demande faite au plus tard le 30 novembre de l'année précédant le paiement : l'associé remet à la société ou à l'établissement qui paie les dividendes une attestation sur l'honneur, et le revenu regardé est celui de l'avant-dernière année (pour un dividende payé en janvier 2027 : attestation remise au plus tard le 30/11/2026, revenu fiscal de référence de 2025). Cette date tombe avant l'année du paiement : elle compte dès qu'une distribution est prévue pour l'année suivante | CGI art. 117 quater, I, 1 et art. 242 quater (lus le 19/11/2026) ; page impots.gouv relevée le 13/07/2026 ; BOFiP BOI-RPPM-RCM-30-20-10 relevé le 14/07/2026 |
+| Résolution d'affectation : rappel des dividendes (société à l'impôt sur les sociétés) | les rapports présentés et les projets de résolution d'affectation mentionnent le montant des dividendes mis en distribution au titre des trois exercices précédents, et pour ces exercices le montant des revenus distribués éligibles à l'abattement de 40 % et celui des revenus non éligibles, par catégorie de parts ou d'actions. Demander ces montants avant de rédiger la résolution ; s'il n'y a eu aucune distribution, l'écrire (précaution : le texte ne prévoit pas ce cas). SCI à l'impôt sur le revenu : les textes lus ne disent pas si la mention s'impose | CGI art. 243 bis ; art. 158, 3, 2° (lus le 19/11/2026) |
 | Déclaration 2777-SD | télédéclarée et payée au plus tard le 15 du mois qui suit la mise en paiement | CGI art. 117 quater, page impots.gouv du formulaire 2777-SD relevée le 08/07/2026 |
 | IFU (formulaire 2561) | au plus tard le 15 février de l'année qui suit le paiement (report au jour ouvré suivant possible : à vérifier à chaque campagne) | CGI art. 242 ter, page impots.gouv tiers déclarants relevée le 08/07/2026 |
 | Gérant majoritaire de SARL ou d'EURL (société à l'impôt sur les sociétés) | cotisations sociales sur la part des dividendes (du gérant, de son conjoint ou partenaire de Pacs et de ses enfants mineurs non émancipés) qui dépasse 10 % d'un montant fait du capital social et des primes d'émission qu'ils détiennent en pleine propriété ou en usufruit et des sommes inscrites dans leurs comptes courants d'associés : c'est le texte. La notice Urssaf des revenus 2026 (lue le 13/07/2026, injoignable le 19/11/2026) retient le solde moyen annuel de ces comptes et apprécie le capital au dernier jour de l'exercice qui précède la distribution. La gérance est majoritaire quand les gérants détiennent ensemble plus de la moitié du capital, les parts que le conjoint, le partenaire de Pacs et les enfants mineurs non émancipés de chaque gérant ont en pleine propriété ou en usufruit comptant comme les siennes : un gérant unique à 50 % dont le conjoint détient 20 % est majoritaire ; deux cogérants à 30 % chacun le sont aussi (60 % à eux deux) ; un gérant unique à 50 % sans autre part dans son foyer est égalitaire | CSS art. L136-3, II, 2° (auquel renvoie L131-6) et L311-3, 11° (lus le 19/11/2026 ; le 11° est identique dans la version applicable au 01/01/2027) ; notice Urssaf des revenus 2026 relevée le 13/07/2026 |
@@ -123,46 +211,43 @@ la loi interdit de distribuer pour le plancher de L232-11.
 **Délai de neuf mois.** Clôture au 31/12/2025 : mise en paiement au plus tard le
 30/09/2026. Quand la clôture tombe le dernier jour d'un mois plus court que le mois
 d'arrivée, deux lectures existent : au même quantième (clôture au 30/06/2026 : 30/03/2027)
-ou au dernier jour du mois d'arrivée (31/03/2027, lecture usuelle de « fin de mois »). Donner
-les deux dates, et conseiller de payer avant la plus tôt. Quand le jour n'existe pas dans le
+ou au dernier jour du mois d'arrivée (31/03/2027, lecture usuelle de « fin de mois »). Payer
+avant la plus tôt des deux dates couvre les deux lectures. Quand le jour n'existe pas dans le
 mois d'arrivée, on prend le dernier jour de ce mois (clôture au 31/05/2026 : 28/02/2027).
 
 **Délai de neuf mois dépassé : le dividende reste payable.** L232-13 fixe une date limite de
 mise en paiement ; il ne fait pas disparaître le dividende voté, qui reste dû aux associés.
 Ne jamais conclure « trop tard pour payer » ni conseiller d'attendre : payer sans délai, et,
 si le délai n'est pas encore passé mais ne pourra pas être tenu, demander avant son terme la
-prolongation par décision de justice (seule voie que l'article prévoit). Les suites d'un
-retard (intérêts réclamés par un associé, responsabilité du dirigeant) relèvent de règles non
-relevées ici : les nommer comme risque, à confirmer. Le retard ne change ni le taux du
+prolongation par décision de justice (seule voie que l'article prévoit). Un
+retard peut exposer à des intérêts réclamés par un associé et à la responsabilité du dirigeant : ce sont des risques, dont les règles ne sont pas relevées ici. Le retard ne change ni le taux du
 prélèvement (celui de la date de paiement réelle) ni l'échéance de la 2777 (le 15 du mois qui
 suit ce paiement).
 
-**Conclure quand les chiffres sont là.** Si la question donne capital, réserves, report et
-résultat, calculer les capitaux propres et conclure sur le plancher de L232-11 au lieu de
-demander un chiffre qu'on peut déduire.
+**Conclure quand les chiffres sont là.** Capital, réserves, report et résultat
+suffisent à calculer les capitaux propres et à vérifier le plancher de L232-11.
 
 **Gérant majoritaire : deux prélèvements qui ne se cumulent pas.** La part des dividendes
 soumise aux cotisations sociales ne supporte pas les prélèvements sociaux des revenus du
 capital : seule la part sous le seuil de 10 % les supporte (notice Urssaf des revenus 2026,
 relevée le 13/07/2026). La société ne retient donc les 18,6 % que sur la part sous le
 seuil ; retenir 18,6 % sur tout le dividende fait payer deux fois. L'acompte d'impôt de
-12,8 % porte, lui, sur l'ensemble du dividende (à confirmer : non relevé pour ce cas).
+12,8 % porte, lui, sur l'ensemble du dividende (lecture la plus probable).
 Exemple : dividende de 30 000 € au foyer du gérant, capital, primes et comptes courants du
 foyer 20 000 € : seuil 2 000 € ; 28 000 € soumis aux cotisations ; prélèvements sociaux
-18,6 % × 2 000 = 372 € ; acompte d'impôt 12,8 % × 30 000 = 3 840 € (à confirmer).
+18,6 % × 2 000 = 372 € ; acompte d'impôt 12,8 % × 30 000 = 3 840 €.
 
 **La règle des 10 % du gérant majoritaire, sans inversion.** Seuil = 10 % × (capital,
 primes d'émission et solde moyen des comptes courants détenus par le foyer). La part des
 dividendes **au-dessus** du seuil supporte les cotisations sociales ; la part **en dessous**
-n'en supporte pas et ne supporte que les prélèvements sociaux. Écrire la phrase dans ce sens,
-puis le calcul : soumis aux cotisations = dividendes du foyer − seuil.
+n'en supporte pas et ne supporte que les prélèvements sociaux. Calcul : soumis aux cotisations = dividendes du foyer − seuil.
 
 **Qui est concerné par les cotisations sur dividendes.** Seuls les gérants d'une SARL à
 gérance majoritaire (ou l'associé unique gérant d'EURL), avec leur foyer. Ne sont pas
 concernés les gérants d'une gérance minoritaire ou égalitaire (tous les gérants ensemble,
 avec leur foyer, à 50 % ou moins du capital), ni le président ou le directeur général d'une
-SAS ou d'une SASU : leurs dividendes ne supportent que l'impôt et les prélèvements sociaux. Quand on ne sait pas si le gérant est
-majoritaire, chiffrer les deux cas (0 € de cotisations s'il ne l'est pas).
+SAS ou d'une SASU : leurs dividendes ne supportent que l'impôt et les prélèvements sociaux. Gérance majoritaire ou non inconnue :
+les deux cas se chiffrent (0 € de cotisations si le gérant n'est pas majoritaire).
 
 **La dispense des 12,8 % n'est pas une exonération.** Le prélèvement de 12,8 % est un
 acompte d'impôt sur le revenu : la dispense évite l'avance de trésorerie, l'impôt reste dû
@@ -171,9 +256,8 @@ avec abattement de 40 %). Les prélèvements sociaux restent retenus, et la 2777
 déposer.
 
 **Distribuer trop.** Un dividende versé au-delà du bénéfice distribuable, ou un acompte sans
-bilan certifié, est un dividende fictif (L232-12, lu le 04/12/2026). Les conséquences
-(restitution par les associés, responsabilité pénale des dirigeants) relèvent d'articles non
-relevés ici : les nommer comme risque, à confirmer avant d'agir.
+bilan certifié, est un dividende fictif (L232-12, lu le 04/12/2026). Il peut exposer à la
+restitution par les associés et à la responsabilité pénale des dirigeants : ce sont des risques, dont les articles ne sont pas relevés ici et qui restent à confirmer avant d'agir.
 
 Aucun changement de ces règles n'est annoncé à la date des relevés ; le taux du prélèvement
 forfaitaire unique a changé le 01/01/2026 (30 % avant, 31,4 % depuis) : un dividende payé en
@@ -245,35 +329,18 @@ La personne peut ignorer la méthode, en changer, sauter une étape ou revenir e
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (article et date de
    relevé, comme dans le tableau des valeurs ci-dessus).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+2. **Rien d'inventé** : ce qui manque ou ce qui est incertain se dit.
 3. **Prévenir** quand une règle vient de changer ou va changer à une date connue.
 
 En pratique, pour un dirigeant sans conseil :
 
-- **Affirmer ce qui est au tableau, sans « à vérifier »** ; réserver « à confirmer » aux
-  points non relevés, et même alors donner la lecture la plus probable avec ses chiffres.
-- **Rappeler l'échéance d'approbation** quand elle conditionne le vote du dividende : six
+- **L'échéance d'approbation** conditionne le vote du dividende : six
   mois après la clôture en SARL, EURL, SA et SASU ; délai des statuts en SAS à plusieurs
   associés (fiche `ag-annuelle-fr`).
-- **Montrer le calcul poste par poste** avec ses montants (dotation, distribuable, retenues,
-  dates), même quand la question est simple : un exemple chiffré sur ses propres données vaut
-  mieux qu'une règle en mots.
-- **Aller jusqu'au bout de la chaîne** quand un dividende est payé à une personne physique :
+- **La chaîne d'un dividende payé à une personne physique** :
   montant retenu (et la part qui échappe aux 18,6 % pour un gérant majoritaire), 2777 avec sa
   date, IFU avec sa date, net perçu.
-- **Parler au dirigeant, pas de la documentation** : citer l'article et sa date de relevé,
-  jamais « la fiche » ; ce qui n'est pas relevé se dit en une ligne, sans section dédiée.
-- **Ne renvoyer à l'expert-comptable qu'après avoir donné le calcul** : dire ce que le
-  dirigeant peut vérifier lui-même (bilan, statuts, registre), puis ce qui mérite relecture.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
+- Le dirigeant peut vérifier lui-même le bilan, les statuts et le registre.
 
 ## Outils (description ouverte)
 
@@ -299,14 +366,14 @@ signalée dans `prudence`. Réponse sous la forme unique `resultat` / `regles` /
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« c'est quoi la réserve légale ? ») | Répondre directement, avec la règle et sa source | aucun, ou `affectation_resultat` |
-| Objectif précis (« combien puis-je distribuer ? ») | Demander les montants utiles, faire le calcul, donner le calendrier | `affectation_resultat` |
+| Question simple (« c'est quoi la réserve légale ? ») | La règle et sa source suffisent | aucun, ou `affectation_resultat` |
+| Objectif précis (« combien puis-je distribuer ? ») | Le calcul part des montants utiles et mène au calendrier | `affectation_resultat` |
 | Suivre une méthode | Dérouler la cascade au rythme de la personne | `affectation_resultat` |
 | Explorer (« pourquoi une réserve légale ? ») | Conversation libre, faits justes | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et la méthode restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et la méthode restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

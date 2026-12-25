@@ -14,5 +14,5 @@ Une question n'est posée que si la réponse change le résultat, jamais en têt
 | TVA | La TVA est-elle récupérable pour votre entreprise ? | Tous les montants (hors taxes ou toutes taxes comprises). |
 | Véhicule | Que disent le genre, la catégorie et la carrosserie de la carte grise, combien de places assises et de rangs, quel taux d'émission de dioxyde de carbone ? Quel est le poids total autorisé en charge ? | Les plafonds de l'article 39-4, la TVA, les déductions pour énergie propre. |
 | Contenu de la location | Que comprend le loyer (entretien, assurance, remplacement) et combien coûterait le même service si vous achetiez ? | La comparaison des options. |
-| Bénéfice | Quel est votre bénéfice avant et après la charge étudiée, le capital est-il entièrement libéré et détenu à 75 % par des personnes physiques ? | La tranche d'impôt à 15 % ou 25 %. |
+| Bénéfice | Quel est votre bénéfice avant et après la charge étudiée, le capital est-il entièrement libéré et détenu à 75 % par des personnes physiques, directement ou par une société qui remplit les mêmes conditions ? | La tranche d'impôt à 15 % ou 25 %. |
 | Prix d'option | L'option d'achat est-elle faible par rapport à la valeur du bien ? | Le risque de fraction de loyers non déductible. |

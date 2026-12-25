@@ -4,7 +4,99 @@ description: "Faire voter les associés et préparer le procès-verbal. Méthode
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Décision ordinaire de SARL, dont nommer ou révoquer un gérant : plus de la moitié de toutes les parts à la première consultation (L223-29).
+- Décision ordinaire de SARL, et elle seule, en seconde consultation : la majorité des votes émis suffit, sauf clause contraire.
+- SARL créée après le 03/08/2005, modification des statuts : deux tiers des parts présentes ou représentées, ou plus si les statuts l'exigent, jamais l'unanimité (L223-30).
+- SARL créée après le 03/08/2005, quorum de ce vote : un quart des parts à la première convocation, un cinquième à la seconde, ou plus si les statuts l'exigent.
+- SARL créée avant le 03/08/2005 et restée à l'ancien régime, modification des statuts : trois quarts de toutes les parts, sans quorum (L223-30, à confirmer).
+- Gérant de SARL nommé dans les statuts : le remplacer relève aussi de la majorité ordinaire, second vote compris, sauf statuts plus exigeants.
+- Gérant nommé hors des statuts : son remplacement relève de la majorité ordinaire.
+- SAS à plusieurs associés : seule la clause exacte des statuts donne forme, quorum et majorité (L227-9).
+- SASU ou EURL : l'associé unique décide par écrit, sans convocation, quorum ni vote.
+- Clause « voix exprimées » : les abstentions ne comptent pas.
+- Clause « présentes ou représentées » : les abstentions comptent dans la base.
+- Clause « toutes les voix » : les absents comptent aussi dans la base.
+- Seuil « plus de la moitié » : 50 sur 100 échoue, il faut 51.
+- Seuil « au moins deux tiers » ou « trois quarts » : l'égalité exacte suffit.
+- Quorum manqué, ou majorité ordinaire manquée en SARL : une seconde consultation s'ouvre.
+- Quorum atteint et majorité manquée, hors décision ordinaire de SARL : résolution rejetée ; revoter exige une nouvelle assemblée.
+- Nouveau gérant de SARL au-delà de 50 % du capital : il est majoritaire, donc travailleur indépendant.
+- Gérant de SARL avec conjoint, partenaire de Pacs ou enfants mineurs associés : leurs parts s'ajoutent aux siennes pour ces 50 %.
+- Plusieurs gérants de SARL : chacun est majoritaire dès que les cogérants ont ensemble plus de la moitié des parts.
+- Gérant de SARL minoritaire, égalitaire ou non associé : il est assimilé-salarié au régime général, sans assurance chômage.
+- Gérant rémunéré devenant assimilé-salarié : paie et déclarations sociales se préparent avec le comptable avant le premier versement.
+- Pacte d'associés : il peut ajouter ses clauses de décision, d'agrément ou de préemption.
+
+## Ce qui vient de changer
+
+- Clause de SAS sous la majorité des voix exprimées : depuis l'arrêt du 15/11/2024, elle ne peut pas faire adopter une décision (Cass., ass. plén., n° 23-16.670).
+- Décision prise depuis le 01/10/2025 et contestée : le juge contrôle en plus le grief du demandeur, l'incidence sur le sens de la décision et l'absence de conséquences excessives pour la société (C. civ. 1844-12-1).
+- Action en nullité : deux ans au lieu de trois (C. civ. 1844-14) ; décision d'avant le 01/10/2025 : deux ans depuis cette date, trois ans au plus depuis la décision.
+- SARL sans assemblée : L223-27, version du 14/09/2024, ouvre d'autres modalités, sous conditions à lire dans l'article.
+
+## Les pièges
+
+- Associé de SARL mal convoqué : le juge peut annuler l'assemblée seulement si l'irrégularité l'a privé de son droit de participer et a pu influer sur le résultat (Cass. com., 29/05/2024, n° 21-21.559).
+- Associé de SARL mal convoqué : le risque d'annulation se mesure en refaisant le calcul avec son vote contre.
+- SARL créée après le 03/08/2005, vote refait aux deux tiers : les parts de l'associé mal convoqué entrent aussi dans la base.
+- SARL, convocation irrégulière, avant annonce légale et déclaration : on peut reconvoquer tous les associés par lettre recommandée et revoter, au plus tôt 15 jours après l'envoi, jour d'envoi non compté, ou plus tard si les statuts l'exigent.
+- SARL, convocation irrégulière, autre solution avant ces formalités : se réunir sans reconvoquer, tous présents ou représentés ; l'action en nullité pour ce motif n'est alors pas recevable. Résolutions et rapport du gérant doivent quand même avoir été envoyés 15 jours avant.
+- SARL réunie sans reconvoquer, tous présents ou représentés : le PV le constate pour chaque associé avec ses parts, pouvoirs annexés.
+- PV à antidater : interdit, il porte la date et le lieu réels de la réunion (R223-24).
+- Démission ou date d'effet antérieure au vote : elle se rappelle dans la résolution avec sa propre date.
+- Augmentation de capital en argent, capital de départ pas entièrement versé : opération impossible, et nulle en SARL (L223-7) ; le solde se verse avant de convoquer.
+- Seconde consultation en SARL : nouvelle réunion, convoquée au moins 15 jours avant, dans les mêmes formes.
+- Convocation de SARL par courriel : valable si l'associé l'a acceptée par écrit au moins 20 jours avant l'assemblée ; sinon, lettre recommandée (R223-20).
+- Convocation en SAS : le délai vient des statuts, pas des 15 jours de la SARL.
+- PV qui dit « adoptée » : sans la majorité requise, la décision ne l'est pas.
+- Consultation écrite en SAS : possible seulement si les statuts l'ouvrent.
+- Ancien PV repris comme modèle : siège, capital, date et voix sont souvent périmés.
+
+## Ce qu'on oublie de lui dire
+
+- Convocation en SARL, même par courriel : date limite, l'assemblée moins 15 jours ; un ou deux jours plus tôt par sécurité.
+- Décision prise, même par un associé unique : elle s'inscrit au registre, oubli courant (R223-26 en SARL et EURL).
+- Transfert de siège de SAS ou SASU : un mois après la décision pour publier l'annonce légale et déclarer au guichet des formalités.
+- Siège de SAS ou SASU transféré dans le ressort d'un autre tribunal : deux avis et liste signée des sièges successifs.
+- Siège de SAS ou SASU transféré vers un autre tribunal : déclaration des bénéficiaires effectifs à refaire.
+- Augmentation en argent dans une SAS : droit préférentiel des associés, ouvert au moins 5 jours de bourse, sauf clôture anticipée.
+- Actions de SAS souscrites en argent : un quart du nominal au moins et toute la prime d'émission se versent aussitôt.
+- Fonds d'une augmentation de SAS : dépôt en banque ou chez un notaire sous 8 jours.
+- Augmentation en argent dans une SAS qui a des salariés : consulter aussi les associés sur une souscription réservée aux adhérents du plan d'épargne d'entreprise.
+- Augmentation votée en SAS : l'annonce légale paraît dans le mois de la décision.
+- Décision manquée : le vote ou le mandat d'un absent peut la faire passer lors d'un nouveau vote.
+- Registre de SARL ou d'EURL : coté et paraphé sur papier, ou électronique avec signature avancée et horodatage.
+- PV d'assemblée de SARL : il mentionne aussi documents et rapports soumis, résumé des débats et incident technique à distance (R223-24).
+- Consultation écrite en SARL : la réponse de chaque associé s'annexe au PV.
+- Statuts modifiés : la résolution cite l'article et sa nouvelle rédaction.
+- Total des voix du PV : il doit correspondre au capital réparti.
+- SAS, révocation du président associé par les associés : il vote, ses voix comptent ; une clause l'en privant est très fragile.
+- SAS, révocation d'un dirigeant : pacte ou décision même unanime complète les statuts sans y déroger ; pour déroger, les modifier.
+
+---
+
+## La méthode complète
 
 # Faire voter les associés et préparer le procès-verbal
 
@@ -42,19 +134,15 @@ Si les statuts sont ambigus ou muets sur un point décisif, le dire et faire qua
   réuni le quorum (ou, en SARL pour les décisions ordinaires, la majorité de plus de la
   moitié des parts). Quorum atteint et majorité manquée : la résolution est rejetée ; pour
   revoter, convoquer une nouvelle assemblée dans les formes de la première.
-- **Conclure.** Donner la réponse, ses chiffres et ses dates, puis ce qui la changerait.
-  « À confirmer » ne s'écrit que sur un point non relevé, avec la lecture la plus probable.
-- **Ne parler ni de la fiche ni d'un outil** dans la réponse : dire la règle et sa source
-  (article, date de relevé).
 
-Repères clés en SARL (détail plus bas ; majorités à confirmer sur l'article, non relu ici) :
+Repères clés en SARL (détail plus bas ; majorités en lecture courante, le texte de l'article fait foi) :
 
 - Décisions ordinaires (nommer, révoquer un gérant) : plus de la moitié de toutes les parts,
   puis majorité des votes émis en seconde consultation ; des statuts plus exigeants
   s'appliquent ; le gérant associé vote.
 - Modifier les statuts, SARL créée après le 03/08/2005 : deux tiers des parts des associés
   présents ou représentés ; quorum d'un quart des parts sur première convocation, d'un
-  cinquième sur seconde. SARL d'avant et restée à l'ancien régime : trois quarts de toutes
+  cinquième sur seconde ; les statuts peuvent exiger plus, sans imposer l'unanimité. SARL d'avant et restée à l'ancien régime : trois quarts de toutes
   les parts, sans quorum. Incorporation de réserves : au moins la moitié des parts.
 - Convocation : au moins 15 jours avant, par lettre recommandée, ou par courriel accepté par
   écrit au moins 20 jours avant. En SAS, tout cela vient des statuts : les lire.
@@ -66,8 +154,8 @@ est écrite et répertoriée au registre des décisions. Le plus courant : oubli
 répertorier, sous prétexte que « c'est moi qui décide ».
 
 **En SAS, lire les statuts et respecter la majorité minimale.** La forme des décisions collectives, le quorum et la majorité sont
-fixés par les statuts ; sans eux, ces éléments ne se déterminent pas, et il ne faut jamais importer de
-mémoire les règles de la SA ou de la SARL (par exemple quinze jours de convocation). Une seule limite
+fixés par les statuts ; sans eux, ces éléments ne se déterminent pas, et les règles de la SA ou de la SARL
+(par exemple quinze jours de convocation) ne s'y transposent pas. Une seule limite
 relevée : une clause ne peut pas permettre d'adopter une décision sans la majorité des voix exprimées
 (Cass., ass. plén., 15/11/2024, n° 23-16.670, point 13 relu le 14/12/2026). L'outil demande
 donc la clause lue dans les statuts ; sans elle, il rend tous les cas usuels.
@@ -79,13 +167,12 @@ relève de cette majorité et lesquelles exigent une majorité renforcée. L'out
 la règle ordinaire en référence, tous les cas, et calcule exactement dès qu'on lui donne la majorité lue
 dans l'article de ce type de décision ou dans les statuts.
 
-**SARL : la lecture courante par type de décision, à confirmer.** Faute de relevé, ne pas
-laisser le dirigeant sans repère : donner la lecture courante avec ses chiffres, dite « à
-confirmer sur l'article, non relu ici », calculer le vote dessus et conclure. Quand un fait de
+**SARL : la lecture courante par type de décision.** Cette lecture n'est pas relevée : l'article n'a pas été relu ici. Elle donne au dirigeant un repère chiffré et le vote se calcule sur elle ;
+le texte de l'article, à lire sur Légifrance, fait foi. Quand un fait de
 la question désigne le régime (date de création de la société, clause des statuts citée),
 trancher sur ce régime au lieu de laisser deux lectures ouvertes.
 
-| Décision en SARL | Lecture courante (à confirmer) | Article à lire |
+| Décision en SARL | Lecture courante | Article à lire |
 | --- | --- | --- |
 | Nommer un gérant | conditions des décisions ordinaires (L223-29) : plus de la moitié de toutes les parts, puis majorité des votes émis en seconde consultation, sauf clause contraire | C. com. L223-18 |
 | Révoquer un gérant | mêmes conditions, sauf statuts qui exigent une majorité plus forte (la clause plus forte s'applique) ; le gérant associé vote ; sans juste motif, il peut obtenir des dommages-intérêts ; tout associé peut aussi demander au tribunal sa révocation pour cause légitime | C. com. L223-25 |
@@ -95,8 +182,11 @@ trancher sur ce régime au lieu de laisser deux lectures ouvertes.
 | Augmenter les engagements des associés, changer la nationalité | unanimité | C. com. L223-30 |
 | Transférer le siège en France | le gérant peut le décider sur tout le territoire, sous réserve de ratification par les associés aux conditions de L223-29 ; sinon, modification des statuts votée par les associés | C. com. L223-18 |
 
-Quand un gérant désigné dans les statuts est remplacé, sa nomination modifie aussi les
-statuts : le dire, et calculer sur les deux lectures (ordinaire et renforcée).
+Remplacer un gérant de SARL nommé dans les statuts suit la même règle : plus de la moitié de toutes
+les parts au premier vote ; à défaut, majorité des votes émis au second. Les statuts peuvent exiger
+plus ou écarter le second vote. Dès sa révocation, la mention de son nom est sans effet ; les associés
+peuvent la supprimer à plus de la moitié de toutes les parts, sans y être obligés
+([Service-Public, F36173](https://entreprendre.service-public.gouv.fr/vosdroits/F36173), lu le 25/12/2026).
 
 **Seconde consultation en SARL.** Si la première n'atteint pas plus de la moitié de toutes
 les parts, la seconde est une nouvelle réunion, convoquée dans les mêmes formes : au moins
@@ -123,9 +213,22 @@ quarts » ne l'est pas : à l'égalité exacte, la décision passe.
 décisions (R.223-26) : coté et paraphé sur papier, ou électronique avec signature avancée et horodatage.
 En SAS, établi conformément aux statuts, il retrace les décisions, les votes et les incidents pertinents ; les
 décisions sont répertoriées au registre des procès-verbaux de la société (Service-Public, F36625) ;
-R.225-106 (SA) ne s'y applique pas directement. La liste des mentions de R.223-24 n'est pas relevée article
-par article : les mentions de trame (société, date et lieu, associés et voix, résolution, résultat du
-vote, signature) sont d'usage et à confirmer sur le texte.
+R.225-106 (SA) ne s'y applique pas directement. Les mentions de R.223-24 sont relevées : date et lieu, nom, prénoms et qualité du président de séance, associés présents, réputés présents ou représentés avec leurs parts, documents et rapports soumis, résumé des débats, texte des résolutions mises aux voix, résultat des votes, incident technique de visioconférence s'il a perturbé la séance, signature du ou des gérants et, s'il y en a un, du président de séance ; en consultation écrite, le PV le mentionne et chaque réponse y est annexée (Service-Public, F36714, lu le 25/12/2026). En SAS, les mentions de trame restent d'usage et suivent les statuts.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Augmentation de capital en numéraire (SARL, EURL, SAS, SASU) : le capital de départ doit d'abord être intégralement libéré, c'est-à-dire que tous les apports en argent promis ont été versés ; cette condition ne vaut pas pour une augmentation par apport en nature. En SARL, la règle est prévue à peine de nullité de l'opération (C. com. L223-7) ; en SAS, elle vient de L225-131, applicable par renvoi de L227-1. S'il reste un solde, le faire verser avant de convoquer ([Service-Public, F36607](https://www.service-public.gouv.fr/entreprendre/vosdroits/F36607), page vérifiée par ses auteurs le 01/01/2024, lu le 25/12/2026).
+- Transfert de siège d'une SAS ou SASU dans le ressort du même tribunal : dans le mois de la décision, publier un avis dans un support d'annonces légales du lieu du siège et déclarer le transfert au guichet des formalités des entreprises, avec l'acte de décision, les statuts mis à jour et datés, un justificatif de jouissance des nouveaux locaux et l'attestation de parution ([Service-Public, F36267, même ressort](https://entreprendre.service-public.gouv.fr/vosdroits/F36267/0_0?idFicheParent=F31479), page vérifiée par ses auteurs le 05/09/2025, lu le 25/12/2026 ; C. com. R123-66). Vers un autre ressort : deux avis (lieu de l'ancien siège et lieu du nouveau), la liste des sièges successifs depuis l'immatriculation signée par le représentant légal, et une nouvelle déclaration des bénéficiaires effectifs, obligatoire dans ce cas ([Service-Public, F36267, autre ressort](https://entreprendre.service-public.gouv.fr/vosdroits/F36267/0_1?idFicheParent=F31479), lu le 25/12/2026 ; C. com. R210-11). Dans le même ressort, cette déclaration n'est à refaire que si la situation des bénéficiaires change (identité, adresse personnelle, répartition du capital ou contrôle), par exemple quand le siège est au domicile du dirigeant qui déménage ; ne pas la mettre à jour expose la société à la radiation.
+- SAS et SASU, augmentation de capital en numéraire : les associés ont un droit préférentiel de souscription, qu'ils peuvent exercer, vendre ou abandonner ; le délai pour l'exercer ne peut pas être inférieur à 5 jours de bourse à compter de l'ouverture de la souscription ; il est clos par anticipation dès que tous les droits de souscription à titre irréductible ont été exercés, ou dès que l'augmentation a été intégralement souscrite après renonciation individuelle des associés qui n'ont pas souscrit (C. com. L225-141, applicable par L227-1). Les actions nouvelles sont libérées, à la souscription, d'au moins un quart de leur valeur nominale et, s'il y en a une, de la totalité de la prime d'émission ; le solde du nominal est versé en une ou plusieurs fois dans les 5 ans du jour où l'augmentation est devenue définitive (L225-144) ; les fonds sont déposés chez un notaire ou à la banque dans les 8 jours de leur réception. Si la société a des salariés, les associés doivent aussi être consultés sur une souscription réservée aux salariés adhérents d'un plan d'épargne d'entreprise. L'annonce légale paraît dans le mois de la décision, puis la modification est déclarée au guichet des formalités des entreprises ([Service-Public, F36607](https://www.service-public.gouv.fr/entreprendre/vosdroits/F36607), page vérifiée par ses auteurs le 01/01/2024, lu le 25/12/2026).
+- Le PV d'assemblée de SARL indique : la date et le lieu ; les nom, prénoms et qualité du président de séance (en pratique le gérant) ; les associés présents, réputés présents à distance ou représentés, avec les parts de chacun ; les documents et rapports soumis à l'assemblée ; un résumé des débats ; le texte des résolutions mises aux voix ; le résultat des votes ; et, s'il y en a eu un, l'incident technique de visioconférence qui a perturbé la séance (C. com. R223-24 ; [Service-Public, F36714](https://entreprendre.service-public.gouv.fr/vosdroits/F36714), page vérifiée par ses auteurs le 10/10/2024, lu le 25/12/2026). Il est établi et signé par le ou les gérants et, s'il y en a un, par le président de séance. En consultation écrite, le PV le mentionne et la réponse de chaque associé y est annexée.
+- En SARL, une assemblée irrégulièrement convoquée peut être annulée par le juge, mais ce n'est pas automatique : il faut que l'irrégularité ait privé l'associé de son droit d'y prendre part et qu'elle ait été de nature à influer sur le résultat (Cass. com., 29/05/2024, n° 21-21.559, [CREDA](https://www.cci-paris-idf.fr/fr/prospective/creda/convocation-AG-irreguliere-nullite), lu le 25/12/2026). Pour les décisions prises depuis le 01/10/2025, le juge contrôle en plus le grief du demandeur, l'incidence sur le sens de la décision et l'absence de conséquences excessives pour la société (C. civ. 1844-12-1). L'action se prescrit par deux ans au lieu de trois (C. civ. 1844-14). Pour une décision prise avant le 01/10/2025, ces deux ans courent depuis cette date, sans dépasser trois ans depuis la décision ([CREDA, réforme des nullités](https://www.cci-paris-idf.fr/fr/prospective/creda/reforme-nullite-droit-societes), lu le 25/12/2026). Pour mesurer le risque, refaire le calcul comme si l'associé mal convoqué était venu voter contre. Modification des statuts en SARL créée après le 03/08/2005 : ses parts entrent alors dans la base des deux tiers des présents ou représentés. Décision ordinaire, comme un changement de gérant : la base est déjà toutes les parts.
+- Une décision de SARL votée sur convocation irrégulière se sécurise de deux façons avant toute annonce légale et déclaration : soit reconvoquer tous les associés par lettre recommandée et revoter (réunion au plus tôt 15 jours après l'envoi, le jour d'envoi ne comptant pas, sauf délai plus long des statuts), soit tenir la réunion sans reconvoquer, avec tous les associés présents ou représentés, car l'action en nullité pour convocation irrégulière n'est alors pas recevable ([CCI Paris IdF](https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/comment-convoquer-une-assemblee-dassocies-de-sarl), lu le 25/12/2026). Dans les deux cas, le texte des résolutions, le rapport du gérant et, s'il y en a un, celui du commissaire aux comptes doivent avoir été envoyés aux associés 15 jours avant la réunion et tenus à leur disposition au siège (même page). Dans le second cas, le procès-verbal constate la présence ou la représentation de chaque associé avec ses parts, et les pouvoirs y sont annexés.
+- Changement d'objet social d'une SARL : dans le mois de la décision, publier un avis dans un support d'annonces légales et déclarer la modification au guichet des formalités des entreprises, avec le procès-verbal de la décision, les statuts mis à jour, datés et certifiés conformes par le représentant légal, et l'attestation de parution ([Service-Public, F36182](https://entreprendre.service-public.gouv.fr/vosdroits/F36182), page vérifiée par ses auteurs le 01/01/2024, lu le 25/12/2026). Le fisc y voit une cessation d'activité si l'ajout, l'abandon ou le transfert d'une activité fait varier de plus de 50 %, en hausse ou en baisse, le chiffre d'affaires, ou à la fois l'effectif moyen et l'actif immobilisé brut. On compare l'exercice du changement d'objet, ou le suivant, à l'exercice qui précède ce changement. Les bénéfices non encore taxés sont alors imposés aussitôt et la déclaration de résultats est due sous 60 jours. À l'impôt sur les sociétés, les déficits antérieurs se déduisent encore de ces bénéfices ; le reste est perdu, sauf agrément demandé avant le changement (même fiche).
+- Changement de gérant de SARL : l'annonce légale et la déclaration au guichet des formalités des entreprises se font chacune dans le délai d'un mois, avec le procès-verbal nommant les dirigeants entrant et sortant, l'attestation de parution, les statuts mis à jour s'ils sont modifiés, une pièce d'identité du nouveau gérant, sa déclaration sur l'honneur de non-condamnation signée et son attestation de filiation ([Service-Public, F36173](https://entreprendre.service-public.gouv.fr/vosdroits/F36173), page vérifiée par ses auteurs le 05/09/2025, lu le 25/12/2026). La fiche ne précise pas le point de départ du mois : quand l'ancien gérant a cessé ses fonctions avant la décision qui le remplace, compter par prudence depuis cette cessation et lancer les formalités dès la signature. Le changement de gérant n'oblige pas à lui seul à refaire la déclaration des bénéficiaires effectifs. Elle est à refaire dans les 30 jours si les bénéficiaires changent : un associé change, ou l'ancien gérant était déclaré bénéficiaire comme représentant légal, faute d'associé détenant plus de 25 % du capital ou des droits de vote ou exerçant le contrôle ([Service-Public, F36703](https://entreprendre.service-public.gouv.fr/vosdroits/F36703), page vérifiée par ses auteurs le 10/11/2026, lu le 25/12/2026).
+- Le procès-verbal porte la date et le lieu réels de la réunion (C. com. R223-24 ; [Service-Public, F36714](https://entreprendre.service-public.gouv.fr/vosdroits/F36714), lu le 25/12/2026) : on ne le date jamais d'un jour où aucune réunion ne s'est tenue, même si la personne le demande pour faire coïncider les dates. Un fait antérieur (démission remise, fonctions cessées, date d'effet voulue) se rappelle dans le texte de la résolution avec sa propre date, le procès-verbal gardant celle du vote.
+- Nommer un nouveau gérant de SARL peut changer le régime social de la gérance : le gérant est majoritaire, donc travailleur indépendant, s'il détient plus de 50 % du capital en comptant les parts de son conjoint ou partenaire de Pacs et de ses enfants mineurs, et s'il y a plusieurs gérants, chacun est majoritaire dès que les cogérants détiennent ensemble plus de la moitié des parts ; minoritaire ou égalitaire (50 % ou moins), ou non associé, il est assimilé-salarié au régime général, sans assurance chômage ([Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/structures-juridiques/entreprendre-a-plusieurs/sarl-societe-a-responsabilite-limitee) ; [justice.fr](https://www.justice.fr/fiche/cotisations-sociales-societe-responsabilite-limitee-sarl-faut-savoir), lus le 25/12/2026). Refaire ce calcul à chaque changement de gérant et, si le régime bascule vers l'assimilé-salarié et que le gérant est rémunéré, prévoir avec le comptable le bulletin de paie et les déclarations sociales avant le premier versement.
+- SAS, révocation du président associé par décision collective : il peut voter sur sa propre révocation et ses voix comptent comme celles de tout associé, sur la base de majorité fixée par les statuts (C. civ. 1844). Une clause des statuts qui le prive de ce vote est très fragile : pour l'exclusion d'un associé, la Cour de cassation l'a réputée non écrite, le reste de la clause restant applicable (Cass. com., 29/05/2024, n° 22-13.158, [Lexbase](https://www.lexbase.fr/article-juridique/114021669-jurisprudence-exclusion-dassocie-de-sas-precisions-quant-au-droit-de-vote-de-lassocie-a-exclure), lu le 25/12/2026) ; l'arrêt ne porte pas sur la révocation, mais il se fonde sur le même article 1844. Exception : si les statuts confient la révocation à un autre organe que la collectivité des associés (comité, associé désigné, société mère), il n'y a pas de vote des associés et les statuts peuvent écarter le président du vote de cet organe (C. com. L227-5 ; [Penillet Avocat](https://penilletavocat.com/revocation-president-sas), lu le 25/12/2026).
+- En SAS, les modalités de révocation des dirigeants se lisent dans les statuts : un pacte, une lettre ou une décision des associés, même unanime, peut les compléter mais pas y déroger (C. com. L227-1 et L227-5 ; Cass. com., 12/10/2022, n° 21-15.382, [CREDA, pacte](https://www.cci-paris-idf.fr/fr/prospective/creda/SAS-pacte-actionnaires), et 09/07/2025, n° 24-10.428, [CREDA, révocation](https://www.cci-paris-idf.fr/fr/prospective/creda/revocation-dirigeant-sas), lus le 25/12/2026). Pour changer la règle, modifier les statuts. Exception : l'indemnité de révocation que des associés ont personnellement promise au dirigeant dans un pacte les engage, même si les statuts prévoient une révocation sans indemnité ; elle est à leur charge, pas à celle de la SAS (Cass. com., 09/07/2025, n° 23-21.160, même page CREDA, révocation). L'associé qui révoque en violation du pacte s'expose aussi à des dommages-intérêts envers le dirigeant, même si celui-ci n'a pas signé le pacte (C. civ. 1240 ; Cass. com., 18/09/2024, n° 22-23.075, même page CREDA, pacte).
 
 ## Pièges fréquents
 
@@ -155,38 +258,14 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (l'outil la donne).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain, en particulier la majorité de
+2. **Rien d'inventé** : ce qui manque ou reste incertain se dit, en particulier la majorité de
    chaque type de décision en SARL, les statuts en SAS et les formalités de publicité.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` de l'outil).
 
-En pratique, pour un dirigeant sans conseil :
-
-- **Affirmer ce qui est relevé, sans « à vérifier »** ; réserver « à confirmer » aux points
-  non relevés, et même alors donner la lecture la plus probable, son calcul et la conclusion
-  qui en découle, puis ce qui la changerait.
-- **Donner le projet rédigé**, pas seulement la liste des mentions, dès que la personne
-  demande comment faire : décision de l'associé unique ou procès-verbal court, à relire
-  (trame : [Trame : procès-verbal ou décision de l'associé unique](references/trame-pv-et-decision.md)).
-- **Donner les dates concrètes** : date limite de convocation, date au plus tôt d'une seconde
-  consultation, écart à la date du jour.
-- **Formalités** : dire où elles se font en principe (le guichet unique des formalités
-  d'entreprises, formalites.entreprises.gouv.fr, pour les modifications d'une société : à
-  confirmer pour le type de décision) et ce qui reste à vérifier (annonce légale, pièces,
-  délai), sans liste inventée.
-- **Parler au dirigeant, pas de la documentation** : citer l'article et sa date de relevé,
-  jamais « la fiche » ; ce qui n'est pas relevé se dit en une ligne.
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes
-quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
+- **Formalités** : elles se font en principe au guichet unique des formalités
+  d'entreprises, formalites.entreprises.gouv.fr, pour les modifications d'une société (point non
+  relevé pour chaque type de décision) ; annonce légale, pièces et délai dépendent du type de
+  décision et restent à vérifier : aucune liste inventée.
 
 ## Outils (description ouverte)
 
@@ -207,14 +286,14 @@ n'est tranchée que si tous les cas concordent.
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« qui décide en SASU ? ») | Répondre avec la règle et sa source, sans questionnaire | aucun ou `decision_associes` |
-| Objectif précis (« nomme M. X président, voici les voix ») | Calculer, dire le mode, remplir le projet de PV, lister ce qui manque | `decision_associes`, `article_texte` |
+| Question simple (« qui décide en SASU ? ») | La règle et sa source suffisent | aucun ou `decision_associes` |
+| Objectif précis (« nomme M. X président, voici les voix ») | Calcul du vote et mode de décision ; le projet de PV se remplit avec les faits et les voix donnés ; ce qui manque est listé | `decision_associes`, `article_texte` |
 | Suivre une méthode (« guide-moi ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi une majorité renforcée ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 
@@ -228,13 +307,13 @@ signe, ne dépose et n'envoie rien.
 
 Majorité légale et quorum propres à chaque type de décision en SARL (nomination et révocation du gérant,
 modification des statuts, transfert de siège, changement de dénomination ou d'objet, augmentation de capital) ;
-conditions de la consultation écrite et de l'acte unanime en SARL ; liste des mentions de R.223-24 ; règles propres à la SASU pour les décisions autres que les comptes annuels ;
+conditions de la consultation écrite et de l'acte unanime en SARL ; règles propres à la SASU pour les décisions autres que les comptes annuels ;
 règles d'acceptation, d'incompatibilité et d'inscription d'un dirigeant ; règles de libération, de
 constatation et de souscription d'une augmentation de capital ; formalités de publicité, de dépôt au greffe
 et de modification du registre, pièces, délais et frais pour chacun des types de décision (seul le guichet
 unique des formalités d'entreprises est relevé, comme guichet officiel du dépôt des comptes) ; conventions
-réglementées liées à la décision. Pour chacun, lire le texte (`article_texte`) ou les statuts avant de
-conclure, et le dire au client.
+réglementées liées à la décision. Pour chacun, la règle se lit dans le texte (`article_texte`) ou
+dans les statuts.
 
 ## Annexes
 

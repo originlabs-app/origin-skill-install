@@ -4,7 +4,106 @@ description: "Tableau de bord mensuel du dirigeant. Méthode professionnelle, av
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Ventes en baisse, dans la plage habituelle du même mois de l'an passé, à jours d'ouverture égaux : rien à décider.
+- Ventes hors plage habituelle : l'écart se décompose par prix, volume et canal, puis se vérifie dans le carnet.
+- Poste à supprimer, baisse comparable l'an passé au même moment : c'est la saison, la capacité se garde.
+- Poste à supprimer, an passé stable ou en hausse au même moment : la baisse est une vraie alerte.
+- Trésorerie « saine », mais solde utilisable sous le seuil d'alerte : la discussion avec la banque s'ouvre ce mois-ci.
+- Seuil d'alerte de trésorerie : décaissements mensuels × mois pour obtenir un financement ; 38 000 × 3 = 114 000.
+- Seuil d'alerte des ventes (point mort) : charges fixes mensuelles ÷ taux de marge sur coûts variables ; 12 500 ÷ 35 % = 35 714.
+- Créances qui grimpent chez un seul client : le bon geste est une relance ciblée.
+- Créances qui grimpent chez plusieurs clients : conditions de paiement et trésorerie sont à revoir.
+- Ventes qui montent moins vite que les prix sur un an, à mélange constant : le volume baisse.
+- Marge qui bouge, mélange des ventes stable : la cause est dans les prix ou les coûts.
+- Marge qui bouge, mélange des ventes changé : le point mort se recalcule.
+- Publicité : chaque nouveau client coûte, sauf si le rachat des clients d'il y a six mois ou un an dépasse le seuil.
+- Seuil de rachat : (coût d'un client supplémentaire − marge de la première commande) ÷ marge d'une commande suivante ; (50 − 18) ÷ 24 = 1,33.
+- Historique de 13 à 23 mois : un écart à l'an passé se lit, mais rien ne dit s'il est habituel.
+
+## Ce qui vient de changer
+
+- Injonction de payer rendue depuis le 1er septembre 2026 : l'ordonnance se signifie au débiteur dans les 3 mois de sa date, contre 6 mois avant. Somme accordée en partie : signifier fait perdre le reste.
+- Facture en retard au 2e semestre 2026 : le taux de référence des pénalités est de 12,40 % ; il passe à 12,90 % au 1er semestre 2027.
+- Nouveau semestre, 1er janvier ou 1er juillet : ce taux se relit, BCE (2,90 % depuis le 23/12/2026) plus 10 points.
+- Activité partielle, cas général, salarié payé du Smic à 16,50 € brut de l'heure, Smic du 1er décembre 2026 : 1,33 € par heure chômée reste à l'employeur, hors complément conventionnel.
+
+## Les pièges
+
+- CDD « pour voir » si un poste durable tient : motif illégal, le juge peut en faire un CDI avec au moins 1 mois de salaire d'indemnité.
+- CDI rompu pendant l'essai car le poste n'est pas rentable : la rupture peut être jugée abusive, l'essai juge les compétences.
+- Embauche à mi-temps : le minimum est en principe de 24 heures par semaine, à vérifier avant de chiffrer.
+- Embauche sous 24 heures : possible par accord de branche étendu, autre dérogation légale ou demande écrite du salarié (contraintes personnelles, cumul atteignant 24 heures, études avant 26 ans).
+- Ventes à +10 % grâce à un canal à 20 % de marge, quand celui à 40 % recule : la marge peut rester à 14 000 et le point mort passer de 35 714 à 39 286.
+- Ventes qui montent, clients payant moitié à 30 jours, moitié à 60 : 42 000 peuvent rentrer le mois où 48 000 sont facturés.
+- Coût d'un nouveau client : hausse de publicité ÷ hausse du nombre de nouveaux clients ; 3 000 ÷ 60 = 50.
+- Prix à +5 % avec 20 % de marge : la marge en argent tient jusqu'à 20 % de ventes en moins.
+- Coût matière calculé sans les pertes ni les offerts : il est faux.
+- Chantier : les heures réelles face aux devisées alertent avant le chiffre d'affaires.
+- Activité saisonnière : une plage unique alerte à tort en décembre et laisse passer un mauvais octobre.
+- 3 annulations sur 14 : le vrai taux est entre 7,6 % et 47,6 % ; hausse probable seulement si le taux habituel est sous 7,6 %.
+- Plage habituelle sans saison : moyenne ± 2,66 × écart moyen d'un mois au suivant, pas l'écart-type.
+
+## Ce qu'on oublie de lui dire
+
+- Facture impayée entre professionnels : pénalités dès le lendemain de la date de règlement, sans rappel ni mise en demeure.
+- Montant des pénalités : somme TTC due × taux des conditions générales de vente × jours de retard ÷ 365.
+- Taux de ces conditions : jamais moins de 3 fois l'intérêt légal : 8,25 % jusqu'au 31/12/2026, 9,99 % au 1er semestre 2027.
+- Acte de commerce payé en retard, même avec un paiement partiel : 40 € d'indemnité par facture, une seule fois, sans TVA.
+- Bail commercial ou location avec option d'achat : l'indemnité de 40 € n'est pas due.
+- Recouvrement à plus de 40 € : complément possible sur justificatifs.
+- Conditions générales de vente : pénalités et indemnité doivent y figurer.
+- Facture : le taux des pénalités et l'indemnité de 40 € doivent aussi y figurer.
+- Impayé après mise en demeure : injonction de payer possible si la créance est certaine, liquide, exigible et non prescrite.
+- Injonction entre commerçants ou entre artisans, pour acte de commerce ou bail commercial (bailleur contre locataire) : tribunal de commerce.
+- Injonction devant ce tribunal : 33,47 € de greffe à payer dans les 15 jours de la requête.
+- Alsace-Moselle, mêmes cas : chambre commerciale du tribunal judiciaire, sans frais de greffe.
+- Injonction dans les autres cas : tribunal judiciaire, sans frais de greffe.
+- Ordonnance remise en personne : le débiteur a 1 mois dès la signification pour faire opposition.
+- Ordonnance non remise en personne : ce mois court dès le premier acte signifié en personne, à défaut dès la première saisie.
+- Retards multiples : les relances suivent l'ordre des montants échus.
+- Deuxième relance : une semaine après la première, avec un appel le même jour.
+- Solde en banque : acomptes pour travaux à venir, TVA à reverser et fournisseurs dus s'en retirent.
+- Plan sur 13 semaines : il se remplit à la date probable de paiement, pas avec le chiffre d'affaires.
+- Première semaine sous le seuil de trésorerie : c'est la date avant laquelle agir.
+- Banque inquiète : mieux vaut l'appeler avant elle, avec plan, créances échues et actions engagées.
+- Prochains devis : acomptes et facturation par étapes réduisent l'avance faite aux clients.
+- Creux passager : l'activité partielle, demandée et autorisée avant de réduire les heures, peut éviter de supprimer un poste.
+- Sinistre, intempéries exceptionnelles, autre circonstance exceptionnelle : cette demande reste possible dans les 30 jours qui suivent.
+- Demande d'activité partielle : réponse sous 15 jours calendaires, et le silence vaut accord.
+- Suppression de poste : indemnités, recrutement futur, extras ou intérim en pointe s'ajoutent.
+- Équipe trop nombreuse un moment : heures, formation et congés sont plus réversibles qu'un départ.
+- Embauche, suppression ou investissement : le seuil de retour en arrière, tiré de ses chiffres, s'écrit avant.
+- Essai d'une décision : il dure au moins un cycle de facturation ou d'achat.
+- Résultat d'un essai : il se juge sur des commandes payées ou des virements reçus.
+- Réservations : face aux mêmes semaines de l'an passé, elles peuvent prévenir avant les ventes.
+- Carnet en semaines : travaux signés non réalisés ÷ capacité hebdomadaire.
+- Changement de logiciel ou passage de l'encaissé au facturé : l'historique repart de zéro.
+- PPV, moins de 50 salariés, paie sous 3 Smic : exonérée d'impôt (3 000 ou 6 000 €) en 2026 ; 2027 voté, non promulgué au 24/12.
+
+---
+
+## La méthode complète
 
 # Tableau de bord mensuel du dirigeant
 
@@ -12,15 +111,14 @@ Une seule tâche : donner au dirigeant quelques chiffres à relever chaque mois,
 
 ## Comment répondre
 
-1. **D'abord la réponse complète d'un bon praticien, dans le métier du dirigeant, à la longueur normale ; ensuite seulement ce que cette méthode ajoute** (le fait décisif à demander, le calcul sur ses chiffres, le test écrit d'avance). Ne jamais remplacer l'un par l'autre, ne jamais raccourcir pour faire place à la méthode. Les listes de « Situations types » disent ce que la réponse complète couvre.
-2. **Ne pas plaquer toute la méthode sur une question simple.** Question courte ou vague : réponse complète de la situation type. Chiffres collés : lecture de ces chiffres. Plage normale, intervalle ou signaux statistiques seulement si le mois à juger les demande.
-3. **Tout ce qui se calcule avec ce que le dirigeant a donné se calcule entièrement et juste** (marge, point mort, trésorerie, variation, volume), avant de demander quoi que ce soit.
+1. **Ce que cette méthode apporte** : le fait décisif, le calcul sur ses chiffres, le test écrit d'avance, et les points qui comptent dans chaque situation (« Situations types »).
+2. **Plage normale, intervalle et signaux statistiques** servent à juger un mois précis, quand ce mois les demande.
+3. **Tout ce qui se calcule avec ce que le dirigeant a donné se calcule entièrement et juste** (marge, point mort, trésorerie, variation, volume).
 4. **Aucun chiffre posé « par hypothèse »** : ni coût, ni taux, ni répartition, ni charges « plausibles », ni objectif en euros ou en jours. Le chiffre absent s'écrit comme formule, on dit où le trouver dans ses comptes, on montre au plus le sens de variation. Exemple d'illustration autorisé seulement s'il est annoncé comme tel et ne sert à aucune conclusion.
-5. **Aucun verdict avant le fait décisif, mais jamais de flou** : donner la lecture dans chaque cas (« si X : ... ; si Y : ... »), ce qui est déjà établi par ses chiffres, et la décision qui ne risque rien en attendant. Ne jamais minimiser un signal visible (« rien ne montre un problème ») ni l'alarmer sans base.
-6. **Un mot qui désigne plusieurs métiers** (brasserie, atelier, agence, cabinet) : poser la question, et traiter chaque cas dans la réponse au lieu d'en deviner un.
-7. **Langage de dirigeant** : « plage habituelle de vos mois », jamais un nom de graphique, d'auteur ou de date de billet dans la réponse. Un auteur n'est nommé que si leur désaccord change sa décision (voir la fin). Dire « ma méthode », jamais « la fiche ».
+5. **Tant que le fait décisif manque, aucun verdict n'est fondé** : la lecture se fait dans chaque cas (« si X : ... ; si Y : ... »), ses chiffres établissent déjà une partie de cette lecture, et une décision qui ne risque rien peut se prendre en attendant. Ne jamais minimiser un signal visible (« rien ne montre un problème ») ni l'alarmer sans base.
+6. **Un mot qui désigne plusieurs métiers** (brasserie, atelier, agence, cabinet) ne se devine pas : les indicateurs changent avec le métier.
+7. **Langage de dirigeant** : « plage habituelle de vos mois » lui parle plus qu'un nom de graphique.
 8. **Pas de règle de durée ou de seuil inventée.** « Deux ans de recul », « 13 mois », « 3 mois de trésorerie » : seulement comme conséquence dite (« pour comparer à l'an passé, il faut l'an passé »), jamais comme norme.
-9. **Une seule question finale**, la plus décisive.
 
 ## Les fondamentaux à ne jamais oublier
 
@@ -36,10 +134,10 @@ Une seule tâche : donner au dirigeant quelques chiffres à relever chaque mois,
 
 ## Situations types : la réponse complète à fournir
 
-Chaque liste est ce qu'une bonne réponse couvre en première partie. Les outils écrits en entier sont dans [Outils prêts à l'emploi](references/outils-prets.md).
+Chaque liste réunit les points qui comptent dans la situation. Les outils écrits en entier sont dans [Outils prêts à l'emploi](references/outils-prets.md).
 
 **A. « Quels indicateurs suivre chaque mois ? » (aucun chiffre collé)**
-1. Demander ou couvrir la nature d'activité ; en cas d'ambiguïté, traiter chaque cas.
+1. La nature d'activité, qui change les indicateurs.
 2. Au plus six mesures, chacune distincte, rangées par décision (vendre, marger, encaisser, tenir la capacité, payer l'équipe, garder le client).
 3. Pour chacune : formule exacte, où la lire dans ses comptes, seuil dérivé de ses chiffres, décision si le seuil est franchi.
 4. Au moins un indicateur qui prévient (carnet, devis, réservations, créances qui vieillissent) à côté de ceux qui constatent.
@@ -108,7 +206,7 @@ Outils : tableau par segment, formule du seuil de rachat.
 4. Décaissements mensuels : à sortir des relevés ; tant qu'ils manquent, formule et trois cas (charges fixes sous, égales ou au-dessus de la marge brute), sans chiffre posé.
 5. Solde utilisable en mois de décaissements, comparé au délai dont il a besoin pour réagir.
 6. Particularités de son métier (acomptes, jalons, délais administratifs, saison).
-7. Plan 13 semaines : à proposer et à décrire, c'est l'outil central.
+7. Plan 13 semaines : c'est l'outil central.
 8. Les trois signaux à suivre : solde utilisable, créances échues, carnet signé.
 9. Gestes datés de la semaine.
 10. Fait décisif : les décaissements mensuels moyens.
@@ -126,12 +224,12 @@ Outils : grille 13 semaines, tableau de cas.
 
 ## Règles de la méthode
 
-1. **Réalité d'abord.** Placer le chiffre dans le passé du dirigeant (même mois, série, capacité, trésorerie) avant tout jugement. Jamais « c'est dans la norme » en ouverture.
+1. **Réalité d'abord.** Placer le chiffre dans le passé du dirigeant (même mois, série, capacité, trésorerie) avant tout jugement. « C'est dans la norme » ne veut rien dire sans ce passé.
 2. **Aucun repère de marché, aucun seuil posé.** Chaque seuil se dérive en une ligne de ses chiffres (point mort = charges fixes ÷ taux de marge ; trésorerie = décaissements mensuels × délai de réaction ; capacité ; plage de sa série) ou il est supprimé. Un repère d'auteur se donne avec son activité d'origine et l'interdiction de l'appliquer ailleurs.
 3. **Un indicateur, une décision.** Sans « s'il franchit son seuil, je fais ceci », il quitte le tableau. Le plafond de six est un choix pratique.
 4. **Une moyenne peut cacher deux segments.** Décomposer avant de conclure.
 5. **Petits nombres : l'incertitude, pas de conclusion.** Un taux sur peu de cas se donne avec son intervalle de Wilson à 95 % ; zéro cas sur n : jusqu'à 3/n possible ; un comptage se lit avec sa plage. Tables : [Lire une variation d'un mois à l'autre](references/lire-une-variation.md).
-6. **Toute alerte finit par une décision et un test écrit d'avance.**
+6. **Une alerte sert à décider, et la décision se juge par un test écrit d'avance.**
 
 Exemple à deux segments (commerce, charges fixes 12 500) :
 
@@ -186,15 +284,25 @@ Pour chaque décision : hypothèse ; geste observable (un virement reçu, une co
 
 ## Recherche en ligne
 
-Au plus trois faits valent une recherche, jamais pour fixer un seuil : un profil saisonnier du secteur publié par l'institut statistique national ou une fédération ; le calendrier officiel des jours fériés ; le délai de paiement légal du pays. Dater chaque donnée. Ne pas conclure sur un extrait de recherche ni sur un blog de « benchmarks » : ouvrir la page ou dire « non relevé ».
+Seuls trois faits valent une recherche (un seuil, lui, se dérive de ses propres chiffres) : un profil saisonnier du secteur publié par l'institut statistique national ou une fédération ; le calendrier officiel des jours fériés ; le délai de paiement légal du pays. Dater chaque donnée. Un extrait de recherche ou un blog de « benchmarks » ne suffit pas pour conclure : le chiffre se lit sur la page ouverte, sinon il est « non relevé ».
 
 ## Les auteurs ne disent pas la même chose
 
-Cités seulement si l'écart change la décision.
+Leur écart compte quand il change la décision.
 
 - **Plage calculée ou feeling.** Wheeler : calculer, sinon on enquête sur du bruit. Bryar (ancien d'Amazon, cité par Chin) : à force de regarder, on sent la saison. Conséquence : avec un ou deux ans d'historique, ce recul manque, on calcule.
 - **Chaque jour ou chaque mois.** Coffey (HubSpot, page de Skok) : chaque jour. Conséquence : seulement si le volume d'un jour peut montrer un écart ; à 2 commandes par jour, on lit au mois.
 - **Financier ou opérationnel.** Kaplan et Norton : les mesures financières donnent de faux signaux, les opérationnelles pilotent le futur ; Chin : ces leviers se découvrent en les essayant. Conséquence : un indicateur qui prévient reste une hypothèse tant qu'il n'a pas précédé le résultat chez lui.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- France, creux d'activité : avant de supprimer un poste, examiner l'activité partielle (baisse de l'horaire hebdomadaire ou fermeture temporaire de tout ou partie de l'établissement), ouverte notamment pour conjoncture économique ou difficultés d'approvisionnement. La demande se fait en ligne et l'autorisation s'attend avant de réduire les heures (demande dans les 30 jours qui suivent seulement en cas de sinistre, d'intempéries exceptionnelles ou d'autre circonstance exceptionnelle ; avis préalable du CSE à partir de 50 salariés) ; l'administration a 15 jours calendaires pour répondre et son silence vaut accord. L'autorisation couvre 3 mois au plus, renouvelable dans la limite de 6 mois sur 12 (en cas de sinistre ou d'intempéries de caractère exceptionnel : 6 mois au plus, renouvelable), et l'employeur s'engage, dès la première demande, à maintenir les salariés dans l'emploi pendant l'activité partielle. S'il y a déjà eu recours dans les 36 mois précédents, l'administration fixe d'autres engagements, par exemple un maintien dans l'emploi plus long ou des formations. Un employeur qui ne respecte pas ses engagements peut devoir rembourser l'aide ([Service-Public Entreprendre, F23503](https://entreprendre.service-public.gouv.fr/vosdroits/F23503), vérifié le 01/12/2026 ; Code du travail, [art. R5122-4](https://code.travail.gouv.fr/code-du-travail/r5122-4) et [art. R5122-9](https://code.travail.gouv.fr/code-du-travail/r5122-9) ; lu le 25/12/2026).
+- France, activité partielle, cas général, avec le Smic à 12,51 € brut de l'heure en vigueur depuis le 1er décembre 2026 : l'employeur verse au salarié 60 % du brut par heure chômée (minimum 9,90 €, sauf apprentis et contrats de professionnalisation payés sous le Smic, indemnisés au pourcentage du Smic qui leur est applicable ; maximum 33,78 €) et reçoit de l'État 36 % du brut (minimum 8,57 €, sauf apprentis, contrats de professionnalisation, VRP, journalistes pigistes en collaboration régulière et salariés payés sous le Smic ; maximum 20,27 €), dans la limite de 1 000 heures par an et par salarié. Reste à charge par heure chômée, par calcul : 9,90 − 8,57 = 1,33 € du Smic jusqu'à 16,50 € brut de l'heure, puis 60 % du brut moins 8,57 € jusqu'à environ 23,81 €, puis 24 % du brut jusqu'à environ 56,30 €, hors complément prévu par la convention collective ; ces montants suivent le Smic et se relisent à chaque revalorisation. L'allocation est remboursée sur demande mensuelle en ligne, à déposer dans les 6 mois qui suivent la fin de la période autorisée : inscrire l'avance dans le plan sur 13 semaines ([Service-Public Entreprendre, F23503](https://entreprendre.service-public.gouv.fr/vosdroits/F23503) et [Service-Public, F13898](https://www.service-public.gouv.fr/particuliers/vosdroits/F13898), vérifiés le 01/12/2026 ; [Code du travail, art. D5122-13](https://code.travail.gouv.fr/code-du-travail/d5122-13) ; [Smic, F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300) ; lu le 25/12/2026).
+- France, embauche à l'essai : un CDD exige un motif prévu par la loi (accroissement temporaire d'activité, remplacement, emploi saisonnier, etc.) et ne peut pas pourvoir durablement un emploi lié à l'activité normale et permanente ; « je veux d'abord essayer » n'est pas un motif, et le juge saisi par le salarié peut requalifier le contrat en CDI, avec une indemnité d'au moins 1 mois de salaire, en plus des sommes dues si le contrat est rompu. Pour un pic réel et daté, l'accroissement temporaire est possible, 18 mois au plus sauf durée différente prévue par une convention ou un accord de branche étendu (un accord d'entreprise ne suffit pas). Pour un besoin durable, c'est un CDI, dont la période d'essai sert à évaluer les compétences du salarié et non la rentabilité du poste : la rompre pour un motif sans lien avec ses compétences peut être jugé abusif ([Service-Public, F36](https://www.service-public.gouv.fr/particuliers/vosdroits/F36), vérifié le 21/08/2026 ; [justice.fr, fiche « cas cdd requalifié cdi »](https://www.justice.fr/fiche/cas-cdd-requalifie-cdi), mise à jour du 10/04/2026 ; Code du travail, [art. L1242-8](https://code.travail.gouv.fr/code-du-travail/l1242-8), [art. L1242-8-1](https://code.travail.gouv.fr/code-du-travail/l1242-8-1) et [art. L1245-2](https://code.travail.gouv.fr/code-du-travail/l1245-2) ; [Service-Public, F1643](https://www.service-public.gouv.fr/particuliers/vosdroits/F1643), vérifié le 12/08/2026 ; lu le 25/12/2026).
+- France, embauche à temps partiel : avant de calculer le coût, vérifier la durée. Le minimum est de 24 heures par semaine (104 heures par mois), sauf convention ou accord de branche étendu prévoyant moins, demande écrite et argumentée du salarié (contraintes personnelles, cumul d'activités pour atteindre au moins 24 heures au total, ou études avant 26 ans, que l'employeur ne peut alors pas refuser), contrat de 7 jours au plus ou remplacement d'un salarié absent. Lire la convention collective, puis refaire le calcul « avec / sans la décision » sur la durée réellement permise ([Service-Public, F32428](https://www.service-public.gouv.fr/particuliers/vosdroits/F32428), vérifié le 19/11/2026 ; Code du travail, [art. L3123-7](https://code.travail.gouv.fr/code-du-travail/l3123-7) et [art. L3123-27](https://code.travail.gouv.fr/code-du-travail/l3123-27) ; lu le 25/12/2026).
+- France, facture impayée entre professionnels : les pénalités de retard courent dès le lendemain de la date de règlement portée sur la facture, sans rappel ni mise en demeure, au taux des conditions générales de vente, qui ne peut pas être inférieur à 3 fois le taux d'intérêt légal (8,25 % au 2e semestre 2026, 9,99 % au 1er semestre 2027) ; le taux de référence est le taux de refinancement de la BCE au 1er janvier ou au 1er juillet, majoré de 10 points, soit 12,15 % au 1er semestre 2026 , 12,40 % au 2e semestre 2026 et 12,90 % au 1er semestre 2027 (la BCE est passée à 2,90 % le 23/12/2026), à relire à chaque semestre. Calcul : montant TTC dû × taux × jours de retard ÷ 365. S'y ajoute, pour les actes de commerce seulement (pas pour un bail commercial ni une location avec option d'achat), une indemnité forfaitaire de 40 € par facture payée en retard, due une seule fois et non par jour, due même en cas de paiement partiel, non soumise à la TVA, avec complément possible sur justificatifs si les frais de recouvrement dépassent 40 € ; le taux des pénalités et l'indemnité doivent figurer dans les conditions générales de vente et sur la facture ([Service-Public Entreprendre, F23211](https://entreprendre.service-public.gouv.fr/vosdroits/F23211), vérifié le 07/08/2026 ; [F31808](https://entreprendre.service-public.gouv.fr/vosdroits/F31808), vérifié le 11/08/2026 ; [BCE, taux directeurs](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) ; lu le 25/12/2026).
+- France, facture toujours impayée après relance et mise en demeure : le créancier peut demander une injonction de payer si la créance est certaine, liquide, exigible et non prescrite. Entre commerçants ou entre artisans, pour une créance née d'un acte de commerce ou pour les sommes qu'un bailleur réclame à son locataire dans un bail commercial, elle se dépose au tribunal de commerce (ou tribunal des activités économiques), avec 33,47 € de frais de greffe à payer dans les 15 jours qui suivent la requête ; en Alsace-Moselle, à la chambre commerciale du tribunal judiciaire, sans frais de greffe. Dans les autres cas, au tribunal judiciaire, sans frais de greffe. Si le juge n'accorde qu'une partie de la somme, faire signifier l'ordonnance fait perdre le droit de réclamer le reste ; pour le réclamer, il faut renoncer à l'ordonnance et engager une procédure judiciaire classique. L'ordonnance acceptée doit être signifiée au débiteur dans les 3 mois de sa date si elle a été rendue depuis le 1er septembre 2026 (6 mois avant), et le débiteur a 1 mois à compter de la signification pour faire opposition, ou, si elle ne lui a pas été remise en personne, à compter du premier acte qui lui est signifié en personne ou, à défaut, de la première mesure d'exécution qui bloque ses biens, par exemple une saisie ([Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156), vérifié le 19/12/2026 ; [Service-Public, F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746), vérifié le 01/09/2026 ; lu le 25/12/2026).
+- France, prime de partage de la valeur quand la trésorerie est juste : deux primes au plus par année civile, payables en une ou plusieurs fois, dans la limite d'un versement par trimestre et au cours de la même année civile. Verser moins maintenant puis un complément plus tard est donc permis, mais au plus tard le 31 décembre : un versement en janvier 2027 relève d'une prime 2027. La prime ne peut remplacer ni une augmentation ni une prime déjà due. Elle est exonérée de cotisations sociales jusqu'à 3 000 € par salarié et par année civile (6 000 € avec un accord d'intéressement ou de participation, sous conditions). Dans la même limite, elle est exonérée d'impôt sur le revenu si l'entreprise a moins de 50 salariés, si le salarié a gagné moins de 3 fois le Smic annuel sur les 12 mois précédents et si le versement a lieu au plus tard le 31 décembre 2026 ; à défaut, seule la part placée sur un plan d'épargne salariale ou retraite échappe à l'impôt. Pour 2027, la loi de financement de la sécurité sociale adoptée le 18 décembre 2026 prolonge cette exonération d'impôt sous 3 Smic jusqu'au 31 décembre 2027 sous 50 salariés, et l'ouvre jusqu'au 30 juin 2027 à partir de 50 salariés, mais elle n'était pas promulguée au 24/12/2026 : ne promettre une prime 2027 sans impôt qu'après sa publication au Journal officiel. Inscrire chaque versement dans le plan sur 13 semaines ([Service-Public Entreprendre, F35235](https://entreprendre.service-public.gouv.fr/vosdroits/F35235), vérifié le 01/12/2026 ; [Capstan Avocats, adoption définitive des PLF et PLFSS 2027](https://www.capstan.fr/articles/3198-adoption-definitive-des-plf-et-plfss-2027-les-mesures-cles-a-retenir/) ; lu le 25/12/2026).
 
 ## Contrat de réponse
 
@@ -203,15 +311,6 @@ Cités seulement si l'écart change la décision.
 3. **Prévenir** quand une règle vient de changer.
 
 Aucun calcul n'est servi par un outil : les calculs se refont à la main sous ses yeux. Si la mémoire d'entreprise est disponible, y lire la nature d'activité et les chiffres validés ; après le rituel, noter, sauf réglage contraire, les chiffres et décisions donnés par la personne, avec leur origine. Ne jamais y noter de donnée de santé ni de secret. Aucun fichier produit, rien d'envoyé.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Quand l'utiliser
 
@@ -225,10 +324,10 @@ Quand **ne pas** l'utiliser : plan de trésorerie sur un an (`tresorerie-12-mois
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quels chiffres suivre ? ») | La réponse complète d'un bon praticien d'abord (situations types en tête de fiche), puis le fait décisif à demander et le calcul sur ses chiffres | aucun |
+| Question simple (« quels chiffres suivre ? ») | Situations types, fait décisif, calcul sur ses chiffres | aucun |
 | Objectif précis (« voici mes chiffres du mois ») | Réalité, saison, plage, segments, décision par alerte | aucun |
 | Suivre une méthode (« guide-moi ») | Procédure en étapes, rituel, test écrit | aucun |
-| Explorer (« Wheeler ou Kaplan et Norton ? ») | Voix côte à côte, sans trancher | aucun |
+| Explorer (« Wheeler ou Kaplan et Norton ? ») | Voix côte à côte | aucun |
 
 ## Ce qui n'est pas relevé
 

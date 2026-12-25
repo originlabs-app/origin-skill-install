@@ -4,7 +4,103 @@ description: "Licencier un salarié en CDI (côté employeur). Méthode professi
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 27/07/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 27/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Faits fautifs connus depuis plus de deux mois : plus de sanction pour ces seuls faits, sauf poursuites pénales engagées dans ce délai.
+- Salarié protégé : aucun licenciement sans accord de l'inspection du travail.
+- Arrêt pour accident du travail ou maladie professionnelle : rupture nulle, sauf faute grave ou motif étranger rendant le maintien impossible.
+- Moins de 8 mois d'ancienneté à l'envoi de la lettre : aucune indemnité légale, même si le préavis fait franchir le seuil.
+- Dès 8 mois, hors faute grave : indemnité légale de 1/4 de mois de salaire par année jusqu'à 10 ans, 1/3 au-delà.
+- Montant de l'indemnité : l'ancienneté court jusqu'au dernier jour du préavis, même dispensé.
+- Préavis travaillé : payé par le salaire habituel, sans indemnité de préavis en plus.
+- Salarié inapte ni reclassé ni licencié un mois après l'examen médical : salaire de l'ancien emploi dû, même sans travail, jusqu'au reclassement ou à la notification du licenciement.
+- Inapte, premier mois après l'examen : aucun salaire dû, sauf convention contraire.
+- Inapte, fin du premier mois proche : les 5 jours ouvrables avant l'entretien et les 2 avant l'envoi de la lettre restent dus.
+- Inaptitude non professionnelle : licenciement possible seulement sans emploi adapté à proposer, après refus d'un emploi conforme à l'avis médical et soumis au CSE s'il existe, ou avec dispense dans l'avis médical.
+- Inaptitude non professionnelle : seules dispensent de reclassement les mentions « tout maintien du salarié dans un emploi serait gravement préjudiciable à sa santé » ou « son état de santé fait obstacle à tout reclassement dans un emploi », ou une formule équivalente.
+- Avis avec dispense de reclassement : la lettre énonce l'inaptitude et cette mention.
+- Avis sans dispense de reclassement : l'employeur écrit au salarié les motifs qui empêchent son reclassement.
+- Inaptitude professionnelle : indemnité légale doublée, sans condition d'ancienneté.
+- Inaptitude professionnelle : une indemnité égale au préavis s'ajoute.
+- Inaptitude non professionnelle : préavis non payé, mais compté dans l'ancienneté.
+- Mise à pied conservatoire sans faute grave ou lourde retenue : son salaire est dû, en plus du préavis et de l'indemnité.
+- Mise à pied impayée sans faute grave ou lourde : elle vaut sanction et en interdit une autre pour ces faits.
+- Avertissement déjà donné : les mêmes faits ne peuvent plus être sanctionnés.
+- Insuffisance professionnelle : les délais disciplinaires (deux mois, un mois) ne s'appliquent pas.
+- Maladie ordinaire : licenciement possible pour une autre cause réelle et sérieuse, jamais pour la maladie.
+- Absences maladie longues ou répétées : licenciement possible si elles désorganisent l'entreprise et imposent un remplacement définitif en CDI.
+- Arrêt maladie non professionnelle : sa durée ne compte ni pour les 8 mois ni pour le montant, sauf convention plus favorable.
+- Arrêt maladie ou temps partiel thérapeutique : le salaire de référence se calcule sur les 12 ou 3 mois d'avant.
+- Aucun représentant du personnel : la convocation mentionne le conseiller du salarié et les adresses de la mairie et de l'inspection du travail.
+- Motif économique : baisse d'activité significative dès un trimestre sous 11 salariés, deux consécutifs de 11 à 49, trois de 50 à 299, quatre dès 300.
+- Temps plein puis partiel, ou l'inverse : indemnité par période, sur le salaire de référence actuel converti à chaque durée.
+- CDD poursuivi sans interruption en CDI, apprentissage ou stage de plus de deux mois suivi d'une embauche : la durée compte dans l'ancienneté, 8 mois compris.
+
+## Ce qui vient de changer
+- Depuis le 23/12/2026 : l'« attestation France Travail » s'appelle « document d'assurance chômage ».
+- Dès le 01/07/2027 : l'employeur devra dire au salarié comment obtenir ce document.
+- Indemnité versée jusqu'au 31/12/2026 : sa part non imposable est exonérée de cotisations jusqu'à 96 120 € ; en 2027, 97 800 €.
+
+## Les pièges
+- Entretien préalable : il a lieu après cinq jours ouvrables pleins suivant la présentation de la convocation.
+- Cinquième jour ouvrable un samedi : le délai glisse au lundi, entretien prudemment le mardi.
+- Insuffisance professionnelle sans traces d'alertes, d'accompagnement et de formation : licenciement contestable.
+- Faute grave : les congés payés non pris restent dus.
+- Abandon de poste : la présomption de démission, après mise en demeure, est une voie distincte du licenciement.
+- Mise en demeure pour abandon de poste : au moins 15 jours calendaires dès la première présentation, même si le pli n'est pas retiré.
+- Abandon de poste sans mise en demeure : le contrat reste en cours, suspendu et sans salaire.
+- Prime annuelle versée hors des trois derniers mois : un douzième s'ajoute à chacun de ces trois mois.
+- Salarié absent à l'entretien : la procédure peut continuer.
+- Salarié absent à l'entretien : cela ne peut pas lui être reproché.
+
+## Ce qu'on oublie de lui dire
+- Rupture notifiée : le salarié a 12 mois pour la contester.
+- Exécution du contrat : 2 ans pour agir, dès le jour où les faits sont connus ou auraient dû l'être.
+- Salaires réclamés : le salarié a 3 ans pour agir.
+- Discrimination ou harcèlement moral : 5 ans pour agir.
+- Licenciement sans cause réelle et sérieuse, à 5 ans d'ancienneté : 3 à 6 mois de salaire brut.
+- Sans cause réelle et sérieuse à 5 ans, sous 11 salariés : minimum de 1,5 mois.
+- Licenciement en représailles d'une plainte ou d'une action en justice : risque de nullité, hors barème.
+- Convention collective plus favorable (préavis, indemnité) : elle s'applique.
+- Motif disciplinaire : la lettre part au plus tard un mois après le jour fixé pour l'entretien.
+- Lettre aux motifs trop courts : l'employeur peut les préciser dans les 15 jours de la notification.
+- Motif économique : offres de reclassement écrites et précises avant tout licenciement.
+- Motif économique, moins de 1 000 salariés : contrat de sécurisation professionnelle (CSP) proposé à l'entretien ou, si la procédure n'en prévoit pas, après la dernière réunion du CSE.
+- CSP non proposé : 2 mois de salaire brut à payer, 3 si le salarié y adhère ensuite via France Travail.
+- CSP proposé : le salarié a 21 jours calendaires pour répondre.
+- CSP accepté dès un an d'ancienneté : préavis versé à France Travail, 3 mois de salaire au plus, cotisations en plus.
+- Lettre économique : envoi au plus tôt 7 jours ouvrables après l'entretien, 15 pour un cadre.
+- CSP accepté : pas de lettre de licenciement, mais motif économique remis par écrit au plus tard à l'acceptation.
+- Lettre économique : elle mentionne la priorité de réembauche d'un an.
+- Lettre économique envoyée : administration informée par écrit sous 8 jours.
+- Reçu pour solde de tout compte signé : le salarié peut le dénoncer pendant 6 mois.
+- Salarié qui ne vient plus, contrat non rompu : CDD de remplacement possible, sauf grève.
+- CDD de remplacement : écrit avec motif, nom et qualification de l'absent.
+- CDD de remplacement : transmis sous 2 jours ouvrables, sinon amende de 3 750 €.
+- CSP en 2027 (moins de 1 000 salariés) : à proposer ; règles agréées jusqu'au 31/12/2026, arrêté sur l'avenant n° 12 à vérifier.
+- Licenciement économique, même d'un seul salarié : critères d'ordre à appliquer, sauf si aucun choix n'est à faire dans sa catégorie.
+
+---
+
+## La méthode complète
 
 # Licencier un salarié en CDI (côté employeur)
 
@@ -26,10 +122,10 @@ accident du travail, un contexte de harcèlement ou de discrimination, un licenc
 
 ## Ce qu'une réponse complète contient
 
-Selon la question, couvrir ces rubriques, chacune par la règle donnée plus bas :
+Repères du sujet, selon la question :
 
 - **Conditions** : le motif (personnel, disciplinaire, économique), l'ancienneté et l'effectif, et ce qui change le terrain : salarié protégé, arrêt de travail, grossesse, convention collective.
-- **Délai et point de départ** : convocation, entretien au plus tôt, lettre au plus tôt et au plus tard, préavis ; en disciplinaire, les deux mois qui courent depuis le jour où l'employeur a connu les faits. Cette date est le fait décisif : quand elle manque, la poser en question et donner la règle pour chaque cas.
+- **Délai et point de départ** : convocation, entretien au plus tôt, lettre au plus tôt et au plus tard, préavis ; en disciplinaire, les deux mois qui courent depuis le jour où l'employeur a connu les faits. Cette date est le fait décisif.
 - **Montant** : indemnité légale et préavis, comparés à la convention collective.
 - **Démarche** : qui envoie quoi, par quel moyen, avec quelles mentions ; quand appeler un avocat.
 - **Exception** : faits connus depuis plus de deux mois (poursuites pénales dans ce délai), salarié protégé, accident du travail, faute grave non retenue.
@@ -40,11 +136,7 @@ Selon la question, couvrir ces rubriques, chacune par la règle donnée plus bas
 Valeurs du Code du travail en vigueur (liens : [Liens et ressources](references/liens-ressources.md)), sauf mention contraire. La convention collective prévoit souvent un préavis ou une indemnité plus
 élevés : le montant le plus favorable s'applique, il reste à lire pour chaque dossier.
 
-**Règle de méthode : rien de mémoire.** Une règle, un taux, un délai, un palier de préavis ou une clause de
-convention collective que cette fiche ne donne pas ne s'avance pas de mémoire : le lire sur la source
-officielle (Légifrance, Service-Public, texte de la convention) ou le dire ouvertement comme non vérifié.
-Une décision de justice ne se cite que si elle figure dans cette fiche ou si la page officielle ouverte la
-donne.
+Une règle, un taux, un délai, un palier de préavis ou une clause de convention collective que cette fiche ne donne pas ne s'avance pas de mémoire : il se lit à la source officielle (Légifrance, Service-Public, texte de la convention) ; à défaut, il reste non vérifié. Une décision de justice ne se cite que si elle figure dans cette fiche ou si la page officielle ouverte la donne.
 
 **Ordre des calculs, à suivre dans cet ordre pour toute question « combien » ou « quelle date »** :
 
@@ -90,7 +182,7 @@ fériés ; le jour de départ ne compte pas) :
 4. En disciplinaire, la sanction intervient au moins **2 jours ouvrables** et au plus **un mois** après
    le jour fixé pour l'entretien (L1332-2). Si le dernier jour du délai d'un mois tombe un samedi,
    un dimanche ou un jour férié ou chômé, l'échéance est reportée au premier jour ouvrable suivant
-   (R1332-3). Donner la date limite légale et, si elle diffère, la date avant report. Conseiller d’envoyer
+   (R1332-3). La date limite légale et la date avant report peuvent donc différer ; le plus sûr est d’envoyer
    la notification au plus tard le dernier jour ouvré qui précède l’échéance calculée sans report. Passé le délai
    légal, ces faits ne peuvent plus être sanctionnés. Si l’échéance tombe un vendredi férié, le calcul
    donne le lundi suivant hors jour férié, alors qu’une lecture à la lettre pourrait retenir le samedi,
@@ -101,8 +193,7 @@ fériés ; le jour de départ ne compte pas) :
    deux vocabulaires.
 
 **Préavis**, hors faute grave (L1234-1) : moins de 6 mois d'ancienneté, durée fixée par la loi, la convention,
-le contrat ou l'usage (la fiche ne donne pas de durée : la lire dans la convention collective ou le contrat,
-sans la citer de mémoire) ; de **6 mois à moins de 2 ans**, **un mois** ; **2 ans et plus**, **deux mois**. Il
+le contrat ou l'usage (elle se lit dans la convention collective ou le contrat) ; de **6 mois à moins de 2 ans**, **un mois** ; **2 ans et plus**, **deux mois**. Il
 court de la première présentation de la lettre. **Exécuté, il est payé normalement** (salaire habituel) ;
 c'est l'indemnité compensatrice qui remplace le salaire s'il est dispensé. Dispensé par l'employeur, il est payé (indemnité égale aux
 salaires et avantages, congés payés compris, L1234-5) et la date de fin du contrat ne change pas (L1234-4).
@@ -118,8 +209,8 @@ exemple), ou quand des **absences prolongées ou répétées désorganisent l'en
 avocat se consulte avant tout acte. **Entretien et absence** : le salarié n'est pas obligé de venir à
 l'entretien, son absence ne peut pas lui être reprochée et l'employeur peut poursuivre la procédure
 (Service-Public F2839, vérifié le 11/05/2026). Qu'une convocation puisse partir pendant
-l'arrêt, et l'usage de proposer un report ou des observations écrites : à confirmer, aucune page
-officielle lue ne le dit.
+l'arrêt, et l'usage de proposer un report ou des observations écrites : les pages
+Service-Public citées ici ne le précisent pas.
 
 **Indemnité légale de licenciement**, due après **8 mois** d'ancienneté ininterrompue **à la date d'envoi
 de la lettre**, sauf faute grave (L1234-9 ; Service-Public F987). Deux anciennetés
@@ -151,7 +242,7 @@ sans elle, il la demande dès que l'ancienneté de fin de préavis est proche du
   3 ans à temps plein puis 2 ans à mi-temps, salaire de référence à mi-temps 1 000 € (soit 2 000 € à temps
   plein) : (2 000 × 1/4 × 3) + (1 000 × 1/4 × 2) = 2 000 €. Exception donnée par la même page : le
   salarié à temps plein licencié pendant un congé parental à temps partiel est indemnisé sur son salaire
-  à temps plein. L'outil ne fait pas ce calcul par période : le faire à la main et le dire ;
+  à temps plein. L'outil ne fait pas ce calcul par période : il se fait à la main ;
 - **inaptitude d'origine professionnelle** : indemnité spéciale égale au **double** de l'indemnité légale,
   versée **sans condition d'ancienneté** (le seuil de 8 mois ne joue pas), plus une indemnité égale au
   préavis (L1226-14) ; inaptitude non professionnelle : préavis ni exécuté ni
@@ -160,7 +251,7 @@ sans elle, il la demande dès que l'ancienneté de fin de préavis est proche du
 **Cotisations sur l'indemnité** : exonération de la seule part non imposable à l'impôt sur le revenu
 (Code général des impôts, art. 80 duodecies), dans la limite de **2 PASS**, indemnité supérieure à
 **10 PASS** entièrement soumise (Code de la sécurité sociale, L242-1). PASS 2026 : **48 060 €** (arrêté du
-22/12/2025), soit 96 120 € et 480 600 € ; valable jusqu'au 31/12/2026 ; ensuite, la
+22/12/2025), soit 96 120 € et 480 600 € en 2026, 97 800 € et 489 000 € en 2027 ; ensuite, la
 nouvelle valeur est dans le service ou sur la source officielle. La part exonérée exacte se fait valider
 par la paie.
 
@@ -171,7 +262,7 @@ pour le salarié, d'après les informations transmises par l'employeur, qui en r
 l'obtenir ; il le remettra encore lui-même si ces informations sont incomplètes ou inexactes, ou s'il n'est pas tenu à la
 déclaration de fin de contrat ([décret n° 2026-1214 du 21/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108), art. 1 et 2).
 Le salarié peut contester la rupture pendant **12 mois** à compter
-de la notification (L1471-1). **À répondre à toute question « combien dois-je verser »** : indemnité de
+de la notification (L1471-1). **Ce que l'employeur verse et remet à la rupture** : indemnité de
 licenciement (si le seuil est franchi), préavis payé ou indemnité compensatrice (jamais en faute grave),
 **indemnité compensatrice de congés payés pour les congés non pris, due quelle que soit la cause de la
 rupture, faute grave comprise** (L3141-28), prorata des primes et du 13e mois selon le contrat, puis les
@@ -185,8 +276,8 @@ préavis est due au salarié (Service-Public F24660).
 
 **Salarié qui ne vient plus (abandon de poste).** Deux voies distinctes : le licenciement (procédure
 ci-dessus) ou la **présomption de démission** (L1237-1-1, R1237-13 ; Service-Public
-F31209, vérifié le 06/08/2026). Ne pas orienter vers la faute grave « dès demain » avant d'avoir présenté les
-deux, ni sans avoir vérifié que l'absence n'est pas justifiée (arrêt, mandat protégé, droit de retrait, grève,
+F31209, vérifié le 06/08/2026). Une faute grave « dès demain » est risquée tant qu'on n'a pas comparé les
+deux et vérifié que l'absence n'est pas justifiée (arrêt, mandat protégé, droit de retrait, grève,
 instruction contraire à une réglementation, modification du contrat refusée). Étapes de la présomption :
 (1) **mise en demeure** de justifier l'absence et de reprendre le poste, par lettre recommandée (avec avis de
 réception) ou remise en main propre contre décharge, qui fixe un délai et **informe des conséquences** d'une
@@ -203,7 +294,7 @@ Ni période d'essai ni CDD. L'employeur peut aussi ne pas mettre en demeure : le
 cours et suspendu, et c'est dans ce cas seulement qu'aucun document de fin de contrat n'est remis
 (Service-Public F31209). Un salarié qui reprend sans justifier peut être sanctionné pour absence
 injustifiée. Le préavis dû ou non dans ce cas, et la qualification de la rupture si l'employeur licencie en
-parallèle, ne se tranchent pas avec les pages lues : à dire comme incertain.
+parallèle, restent incertains : les pages officielles citées ici ne les tranchent pas.
 
 **Licenciement pour motif économique d'un seul salarié (petite entreprise).** Le motif, sa preuve et le
 reclassement sont des conditions de fond (L1233-3, L1233-4) : la baisse du chiffre
@@ -211,7 +302,7 @@ d'affaires ou des commandes est **significative** dès que sa durée, comparée 
 précédente, atteint **un trimestre** (moins de 11 salariés), **deux trimestres consécutifs** (11 à 49),
 **trois** (50 à 299), **quatre** (300 et plus) ; la loi ne fixe aucun pourcentage de baisse, et d'autres
 éléments (pertes d'exploitation, trésorerie, EBE, mutation technologique, sauvegarde de la compétitivité,
-cessation d'activité) peuvent aussi caractériser le motif. Avant de répondre « oui » ou « non », demander :
+cessation d'activité) peuvent aussi caractériser le motif. Les faits qui décident :
 effectif, trimestres concernés et chiffres comparés au même trimestre de l'an dernier, résultat et
 trésorerie, emploi supprimé ou transformé, ancienneté, postes de reclassement possibles, statut du salarié ;
 renvoyer au comptable pour chiffrer. Procédure (Service-Public Entreprendre F24648 (https://entreprendre.service-public.gouv.fr/vosdroits/F24648), vérifié le 03/04/2026) :
@@ -219,7 +310,7 @@ critères d'ordre de licenciement, **recherche de reclassement** avec offres éc
 convocation à l'entretien (mêmes mentions que ci-dessus, **5 jours ouvrables** avant l'entretien, L1233-11),
 **proposition du contrat de sécurisation professionnelle** à l'entretien (entreprise de moins de 1 000
 salariés ; délai de réflexion de **21 jours calendaires** à compter du lendemain de la remise du document ;
-sans réponse ou refus, le licenciement est notifié), lettre de licenciement expédiée au plus tôt **7 jours
+sans réponse ou refus, le licenciement est notifié ; si le salarié accepte, le contrat est rompu à la fin de ce délai, sans lettre de licenciement, mais le motif économique lui est remis par écrit au plus tard à l'acceptation et la priorité de réembauche lui est aussi indiquée par écrit), lettre de licenciement expédiée au plus tôt **7 jours
 ouvrables après l'entretien** (**15** pour un cadre, L1233-15), avec le motif économique, la mention de la
 **priorité de réembauche d'un an** (L1233-16, L1233-45) et du CSP si la réponse n'est pas donnée, puis
 **information écrite de l'autorité administrative dans les 8 jours** de l'envoi de la lettre (D1233-3).
@@ -250,6 +341,21 @@ Un licenciement économique « de façade », un poste aussitôt recréé ou un 
   retenu ; 2 133,33 × 4 × 1/4 = **2 133,33 €**.
 - *Sanction disciplinaire.* Entretien le 30/01/2026 : un mois mène au samedi 28/02/2026 (pas de 30 février), reporté au lundi 02/03/2026 (R1332-3) ; envoyer au plus tard le vendredi 27/02.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Remplacer le salarié qui ne vient plus : tant que son contrat n'est pas rompu, l'employeur peut embaucher en CDD pour remplacement d'un salarié absent ([L1242-2, 1°](https://code.travail.gouv.fr/code-du-travail/l1242-2)), sauf si l'absent est en grève ([L1242-6](https://code.travail.gouv.fr/code-du-travail/l1242-6)), par un écrit qui donne le motif précis, le nom et la qualification de la personne remplacée et, sans date de fin précise, une durée minimale, le contrat prenant alors fin avec l'absence ([L1242-12](https://code.travail.gouv.fr/code-du-travail/l1242-12), [L1242-7](https://code.travail.gouv.fr/code-du-travail/l1242-7)). Sans écrit ou sans motif précis, le CDD est réputé à durée indéterminée. Il est transmis au salarié au plus tard dans les 2 jours ouvrables suivant l'embauche ([L1242-13](https://code.travail.gouv.fr/code-du-travail/l1242-13)) : un retard ne suffit pas à le requalifier, mais ouvre droit à une indemnité d'un mois de salaire au plus ([L1245-1](https://code.travail.gouv.fr/code-du-travail/l1245-1)) et expose à une amende de 3 750 €, portée à 7 500 € et six mois d'emprisonnement en cas de récidive ([L1248-7](https://code.travail.gouv.fr/code-du-travail/l1248-7) ; [Service-Public F34](https://www.service-public.gouv.fr/particuliers/vosdroits/F34), vérifié le 21/08/2026), lu le 25/12/2026.
+- Ce qui a précédé le CDI dans l'entreprise peut compter dans l'ancienneté, pour le seuil de 8 mois comme pour le montant : le CDD dont la relation de travail s'est poursuivie sans interruption après le terme ([L1243-11](https://code.travail.gouv.fr/code-du-travail/l1243-11)), la durée de l'apprentissage si l'embauche a suivi dans la même entreprise ([L6222-16](https://code.travail.gouv.fr/code-du-travail/l6222-16)), celle d'un stage de plus de deux mois à l'issue duquel l'entreprise a embauché le stagiaire ([L1221-24](https://code.travail.gouv.fr/code-du-travail/l1221-24)), et, pour un intérimaire embauché après une mission, les seules missions effectuées dans l'entreprise au cours des trois mois précédant le recrutement ([L1251-38](https://code.travail.gouv.fr/code-du-travail/l1251-38)). La convention collective peut être plus favorable ([Service-Public F371](https://www.service-public.gouv.fr/particuliers/vosdroits/F371), vérifié le 24/07/2026), lu le 25/12/2026.
+- Insuffisance professionnelle : l'employeur assure l'adaptation des salariés à leur poste de travail et veille au maintien de leur capacité à occuper un emploi ([L6321-1](https://code.travail.gouv.fr/code-du-travail/l6321-1), lu le 25/12/2026). Un dossier sans faits datés ni traces d'alertes, d'accompagnement et de formation expose donc à une contestation, à faire évaluer par un avocat avant la convocation. L'article ne fixe lui-même aucune sanction.
+- Le délai de 12 mois vise la contestation de la rupture. Une action sur l'exécution du contrat se prescrit par 2 ans à compter du jour où celui qui agit a connu ou aurait dû connaître les faits. Ces deux délais ne s'appliquent ni aux demandes de salaire, ni aux actions fondées sur une discrimination ou un harcèlement moral ou sexuel, ni à la réparation d'un dommage corporel causé à l'occasion de l'exécution du contrat ([L1471-1](https://code.travail.gouv.fr/code-du-travail/l1471-1)). Le salaire se réclame pendant 3 ans à compter du jour où le salarié a connu ou aurait dû connaître les faits, et la demande peut porter sur les 3 années précédant ce jour ou, si le contrat est rompu, sur les 3 années précédant la rupture ([L3245-1](https://code.travail.gouv.fr/code-du-travail/l3245-1)). L'action pour discrimination se prescrit par 5 ans à compter de sa révélation ([L1134-5](https://code.travail.gouv.fr/code-du-travail/l1134-5)), et celle pour harcèlement moral par 5 ans à compter des derniers faits ([Service-Public F2354](https://www.service-public.gouv.fr/particuliers/vosdroits/F2354), vérifié le 31/10/2025), lu le 25/12/2026.
+- Contrat de sécurisation professionnelle non proposé : l'employeur qui devait le proposer verse une contribution de 2 mois de salaire brut, portée à 3 mois si le salarié y adhère ensuite sur proposition de France Travail, qui fixe le montant et le recouvre ([L1233-66](https://code.travail.gouv.fr/code-du-travail/l1233-66), lu le 25/12/2026). La remise du document d'information et du bulletin d'acceptation à l'entretien gagne à être datée et signée, pour garder la preuve de la proposition. Quand il n'y a pas d'entretien préalable (au moins 10 licenciements sur 30 jours avec un CSE, [L1233-38](https://code.travail.gouv.fr/code-du-travail/l1233-38), lu le 25/12/2026), le contrat se propose à l'issue de la dernière réunion des représentants du personnel, après validation ou homologation s'il y a un plan de sauvegarde de l'emploi.
+- Inaptitude : si, un mois après l'examen médical où le médecin du travail a constaté l'inaptitude, le salarié n'est ni reclassé ni licencié, l'employeur lui verse dès l'expiration de ce délai le salaire de l'emploi qu'il occupait, même sans travail ; pendant ce premier mois, aucun salaire n'est dû, sauf disposition conventionnelle contraire ([L1226-4](https://code.travail.gouv.fr/code-du-travail/l1226-4) ; [Service-Public F726](https://www.service-public.gouv.fr/particuliers/vosdroits/F726), vérifié le 23/05/2025), lu le 25/12/2026. Cette échéance se calcule en premier : la convocation, les 5 jours ouvrables avant l'entretien et les 2 jours ouvrables avant l'envoi de la lettre ([L1232-6](https://code.travail.gouv.fr/code-du-travail/l1232-6)) restent dus, et chaque jour entre la fin du mois et le reclassement ou la notification du licenciement se paie en salaire, à chiffrer au prorata.
+- Inaptitude non professionnelle : l'employeur ne peut licencier que s'il justifie de l'impossibilité de proposer un emploi adapté, du refus par le salarié d'un emploi proposé selon les indications du médecin du travail et après avis du comité social et économique (CSE) s'il existe, ou d'une mention expresse de l'avis du médecin du travail selon laquelle tout maintien du salarié dans un emploi serait gravement préjudiciable à sa santé ou son état de santé fait obstacle à tout reclassement dans un emploi ([L1226-2-1](https://code.travail.gouv.fr/code-du-travail/l1226-2-1) ; [Service-Public F726](https://www.service-public.gouv.fr/particuliers/vosdroits/F726), vérifié le 23/05/2025), lu le 25/12/2026. Seule l'une de ces deux formules, ou une formule équivalente qui exclut tout reclassement, écrite sur l'avis, dispense de chercher un poste (Cour de cassation, chambre sociale, 12 février 2025, [n° 23-22.612](https://www.legifrance.gouv.fr/juri/id/JURITEXT000051243741)) : la lettre énonce alors l'inaptitude et cette mention, et la procédure de licenciement pour motif personnel reste due. Sans mention, l'employeur fait connaître par écrit au salarié les motifs qui s'opposent à son reclassement.
+- Arrêt pour maladie non professionnelle et indemnité légale : la suspension du contrat ne rompt pas l'ancienneté, mais sa durée n'y entre pas, pour le seuil de 8 mois comme pour le montant, sauf convention collective plus favorable ([L1234-11](https://code.travail.gouv.fr/code-du-travail/l1234-11) ; [justice.fr](https://www.justice.fr/fiche/calculer-anciennete-salarie-montant-indemnite-licenciement)), lu le 25/12/2026. Le salaire de référence se calcule sur les 12 ou les 3 derniers mois précédant l'arrêt ou le temps partiel thérapeutique, jamais sur les mois d'absence ([Service-Public F987](https://www.service-public.gouv.fr/particuliers/vosdroits/F987), vérifié le 20/11/2026).
+- Inaptitude non professionnelle : le contrat est rompu à la date de notification du licenciement, sans attendre la fin d'un préavis théorique, et le solde ainsi que les documents de fin de contrat s'établissent à cette date. Aucune indemnité compensatrice de préavis n'est due, par dérogation à L1234-5, mais la durée du préavis s'ajoute à l'ancienneté pour chiffrer l'indemnité de licenciement ([L1226-4](https://code.travail.gouv.fr/code-du-travail/l1226-4) ; [justice.fr](https://www.justice.fr/fiche/calculer-anciennete-salarie-montant-indemnite-licenciement)), lu le 25/12/2026. La convention collective reste à lire sur le préavis.
+- Mise à pied conservatoire non payée : seul le licenciement fondé sur une faute grave ou lourde dispense l'employeur de payer le salaire de cette période (Cour de cassation, chambre sociale, 18 décembre 2013, n° 12-18.548, extrait lu sur [Legisocial](https://www.legisocial.fr/jurisprudences-sociales/425-quand-une-mise-pied-conservatoire-nest-pas-suivie-dun-licenciement-pour-faute-grave-ou-lourde.html), arrêt à relire sur Légifrance), lu le 25/12/2026. Le [modèle officiel de lettre](https://code.travail.gouv.fr/modeles-de-courriers/lettre-de-licenciement-pour-motif-disciplinaire) ne prévoit la période non rémunérée que dans son option faute grave ou lourde. Si la faute grave n'est pas retenue, le salaire de toute la mise à pied s'ajoute au préavis et à l'indemnité de licenciement dans la comparaison des coûts ; d'après le même arrêt, une mise à pied restée impayée sans faute grave vaut sanction disciplinaire et interdit de sanctionner une seconde fois les mêmes faits.
+- Contrat de sécurisation professionnelle (CSP) en 2027 : l'obligation de le proposer reste dans la loi pour les entreprises de moins de 1 000 salariés ([L1233-66](https://code.travail.gouv.fr/code-du-travail/l1233-66)), mais ses modalités (délai de réflexion, durée, allocation) ne sont agréées que jusqu'au 31/12/2026 (avenant n° 11 du 25/11/2025, [Capstan](https://www.capstan.fr/articles/2865/)). L'avenant n° 12 du 24/11/2026 les prolonge jusqu'au 31/12/2028 sous réserve d'un arrêté d'agrément, seulement envisagé dans l'avis paru au Journal officiel du 16/12/2026 ([Tripalio](https://presse.tripalio.fr/avis-dagrement-dun-avenant-a-la-convention-relative-au-contrat-de-securisation-professionnelle/)). Pour une remise du document en 2027, vérifier que cet arrêté a paru ; à défaut d'accord agréé, un décret en Conseil d'État fixe les modalités ([L1233-68](https://code.travail.gouv.fr/code-du-travail/l1233-68)), lu le 25/12/2026.
+- Critères d'ordre : ils s'appliquent même au licenciement économique d'un seul salarié, dès qu'il faut choisir entre plusieurs salariés de la même catégorie professionnelle ([L1233-7](https://code.travail.gouv.fr/code-du-travail/l1233-7)). Exception : aucun ordre à établir s'il n'y a pas de choix à faire, parce que tous les emplois de la catégorie sont supprimés ([justice.fr](https://www.justice.fr/fiche/choisis-salaries-licenciement-economique), mis à jour le 21/01/2025) ou que le salarié y est seul ([WebLex](https://www.weblex.fr/fiches-conseils/licenciement-economique-ordre-critere)) ; la catégorie se juge sur les fonctions réelles et la formation, pas sur l'intitulé du poste. Si aucune convention ni aucun accord ne fixe ces critères, l'employeur les définit lui-même. Pour un licenciement collectif (dès 2 salariés), il consulte d'abord le comité social et économique s'il existe. Il prend en compte notamment les charges de famille (en particulier des parents isolés), l'ancienneté, les difficultés de réinsertion (handicap, âge) et les qualités professionnelles ; il peut en privilégier un s'il tient compte de tous les autres ([L1233-5](https://code.travail.gouv.fr/code-du-travail/l1233-5)). Le salarié peut demander les critères retenus dans les 10 jours suivant son départ effectif, et l'employeur répond dans les 10 jours suivant la présentation ou la remise de cette demande, chaque fois par lettre recommandée avec avis de réception ou remise contre récépissé ([R1233-1](https://code.travail.gouv.fr/code-du-travail/r1233-1)). Le non-respect des critères expose à l'amende des contraventions de 4e classe ([R1238-1](https://code.travail.gouv.fr/code-du-travail/r1238-1)) et à des dommages-intérêts si le salarié démontre un préjudice ([ministère du Travail](https://code.travail.gouv.fr/fiche-ministere-travail/lordre-des-licenciements), mis à jour le 03/01/2025), lu le 25/12/2026.
+
 ## Pièges fréquents
 
 - **Décider avant l'entretien** : la lettre de convocation ne doit pas annoncer la décision.
@@ -269,7 +375,6 @@ Un licenciement économique « de façade », un poste aussitôt recréé ou un 
   temps plein puis 2 ans à 80 %, salaire de référence actuel 1 600 € à 80 %, soit 1 600 / 0,8 = 2 000 € à
   temps plein : (2 000 × 1/4 × 4) + (1 600 × 1/4 × 2) = 2 000 + 800 = **2 800 €**. Faux : 1 600 € sur les
   6 ans (2 400 €), ou le salaire de l'époque à temps plein à la place des 2 000 €.
-- **Avancer de mémoire** un palier de préavis conventionnel, un taux, un délai ou un arrêt.
 - **Licencier pour faute grave un salarié qui ne vient plus** sans avoir regardé la procédure d'abandon de
   poste (section suivante) ni vérifié qu'il n'est pas en arrêt ou protégé.
 
@@ -286,10 +391,8 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** ([Liens et ressources](references/liens-ressources.md)) et la date de sa version, jamais une date de lecture posée par l'assistant (« consulté le ») ; la mention « vérifié le » d'une page Service-Public est sa date de version et se garde ; une date de relevé ou de vérification rendue par un outil se cite accolée à son lien ; ni un numéro d'arrêt ou d'accord sans lien (les outils donnent la source).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain. Une règle, un taux, un calendrier,
-   un palier conventionnel ou un arrêt que la fiche ne donne pas ne s'avance pas de mémoire : indiquer où le
-   lire (article, page officielle, texte de la convention) ou le marquer « non vérifié ».
+1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** ([Liens et ressources](references/liens-ressources.md)), numéro d'arrêt ou d'accord compris (les outils donnent la source), et la date de sa version ; une date de lecture posée par l'assistant (« consulté le ») n'est pas une date de version ; la mention « vérifié le » d'une page Service-Public est sa date de version et se garde ; une date de relevé ou de vérification rendue par un outil se cite accolée à son lien.
+2. **Ne jamais inventer** : ce que la fiche ne donne pas se lit à la source officielle.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
 
 Avant de répondre, **refaire chaque calcul** (durées, dates, montants) et vérifier que les chiffres de la
@@ -297,22 +400,11 @@ réponse sont cohérents entre eux et avec ceux donnés par la personne (effecti
 l'indemnité, le préavis et les délais, s'appuyer sur l'outil de chiffrage, sauf le calcul par période
 temps plein / temps partiel, qui se fait à la main.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
 **Si les outils de l'abonnement sont branchés dans la conversation**, l'exécution exacte est servie par le connecteur, avec le service de calcul pour les ressources humaines, commun aux
-fiches `contrat-travail-fr`, `rupture-periode-essai-fr` et `rupture-conventionnelle-fr`. Sinon, calculer les dates et montants dans la réponse avec les règles de la fiche, dire l'hypothèse retenue, et ne jamais écrire qu'un outil ou un service de calcul est indisponible.
+fiches `contrat-travail-fr`, `rupture-periode-essai-fr` et `rupture-conventionnelle-fr`. Sinon, calculer les dates et montants dans la réponse avec les règles de la fiche.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
@@ -320,7 +412,7 @@ fiches `contrat-travail-fr`, `rupture-periode-essai-fr` et `rupture-conventionne
 | `delais_rh_calculer` (`licenciement`) | Entretien au plus tôt, envoi de la lettre au plus tôt, limite de la sanction disciplinaire, préavis et sa fin, limite de contestation | Une date de convocation ou d'entretien est connue |
 | `indemnites_calculer` (`indemnite_legale`, `preavis`) | Seuil de 8 mois à l'envoi de la lettre (`date_envoi_lettre`), ancienneté (jusqu'à `date_fin_contrat`, **dernier jour du préavis inclus**), salaire de référence, indemnité légale (doublée en cas d'inaptitude professionnelle), indemnité de préavis | Les salaires sont connus |
 | `convention_collective` (nom servi : `originskill_convention_collective`) | Retrouver la convention collective de l'employeur (IDCC) et lire le texte daté de la clause d'indemnité de licenciement ou de préavis (`theme`), pour comparer avec le Code du travail. IDCC lu en direct (DSN, en retard de plusieurs mois) ou fourni par le client ; intitulé et texte ne sortent qu'une fois vérifiés par la veille sur KALI, sinon IDCC, lien KALI et manquant, jamais devinés | Une clause conventionnelle s'applique ou peut s'appliquer, ou le client ne sait pas quelle convention le lie |
-| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, renvoyer vers le texte de la convention sur Légifrance (liste des IDCC) sans citer d'article de mémoire.** |
+| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le texte de la convention se lit sur Légifrance (liste des IDCC).** |
 | `parametres_sociaux` (nom servi : `originskill_parametres_sociaux`) | Lire le SMIC et le plafond de la Sécurité sociale (PASS) à la date de la rupture, et chiffrer 2 ou 10 PASS (`multiples_pass`) pour les seuils de cotisations sur l'indemnité. Seule une valeur vérifiée sort un chiffre (SMIC 2026 et PASS 2026, avec la date de vérification que rend l'outil) ; une valeur non vérifiée sort en manquant avec le lien officiel, sans chiffre ; ne rend ni taux de cotisation ni coût employeur | Un seuil ou un plancher exprimé en SMIC ou en PASS doit être chiffré |
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /
@@ -338,7 +430,7 @@ le rôle de l'avocat.
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir ; le dire ainsi, jamais comme un service indisponible.
+Les connaissances, les pièges et les méthodes restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir.
 
 ## Documents
 

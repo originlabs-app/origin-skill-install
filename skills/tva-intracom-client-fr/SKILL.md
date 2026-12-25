@@ -4,7 +4,107 @@ description: "Facturer un client professionnel d'un autre pays de l'Union europ�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Biens expédiés de France vers un autre État membre : facture sans TVA française si le client a donné, avant le départ, un numéro de TVA d'un autre État membre, actif dans VIES le jour de l'opération.
+- Numéro de TVA non valide : TVA française en principe, même si le client se dit professionnel.
+- Biens restés en France ou transport non prouvé : TVA française due, même avec un numéro valide.
+- Service à un professionnel de l'Union : en règle générale, facture sans TVA française, mention « Autoliquidation », TVA due par le client dans son pays.
+- Service rattaché à un immeuble en France (travaux, architecte, agence, hôtel) : TVA française, même pour un client étranger.
+- Restauration sur place, accès à un salon ou à un spectacle en France : TVA française, même pour un client étranger.
+- Transport de passagers : TVA française sur la distance parcourue en France.
+- Véhicule remis en France pour une location de trente jours au plus : TVA française.
+- VIES ou pays en panne : rien n'est tranché ; relancer plus tard, ou obtenir une attestation d'assujettissement du fisc du client.
+- Client particulier de l'Union : TVA française en principe, régime des ventes à distance à examiner.
+- Sous-traitant de travaux en France pour une entreprise assujettie : facture hors taxe, mention « Autoliquidation », TVA payée par le donneur d'ordre.
+- Sous-traitant en franchise en base : pas d'autoliquidation, mention « TVA non applicable, article 293 B du CGI ».
+- Travaux en France facturés en direct au client final : TVA française sur la facture.
+- Nettoyage, location d'engins ou études sous contrat séparé des travaux : facture avec TVA.
+- Nettoyage, engins ou études dans le contrat des travaux sous-traités : autoliquidation pour le tout.
+- Maintenance sous-traitée limitée à l'intervention, pièces facturées à part : facture avec TVA.
+- Vendeur en franchise en base : pas d'exonération des livraisons intracommunautaires.
+- Acheteur sans activité réelle, ce que le vendeur ne pouvait ignorer : exonération perdue.
+
+## Ce qui vient de changer
+
+- Facture ou pièce fiscale dont le délai de conservation expire après le 1er janvier 2027 : ce délai passe de six à dix ans le 01/01/2027.
+- Règles de TVA : elles passent du CGI au CIBS à droit constant le 01/01/2027, et non plus le 01/09/2026.
+- Mention « art. 262 ter I du CGI » : admise jusqu'au 30/06/2028, son numéro pourra ensuite changer.
+- Facturation électronique : le report du CIBS ne change pas son calendrier, 01/09/2026 et 01/09/2027.
+- Facture entre professionnels dès le 01/01/2027 : échéance, pénalités de retard et indemnité de 40 € restent obligatoires.
+
+## Les pièges
+
+- État récapitulatif absent ou incomplet : l'exonération tombe, sauf manquement justifié auprès de l'administration.
+- Numéro de TVA demandé au moment de facturer : trop tard, l'acheteur doit l'avoir communiqué avant le départ des biens, sinon la TVA est due en principe.
+- Preuve du numéro reçu à temps : courriel ou bon de commande daté, à garder.
+- Numéro déjà vérifié : son statut peut changer, à revérifier si la livraison ou la facture est décalée.
+- Acheteur qui envoie son transporteur : transport présumé avec sa déclaration écrite et deux preuves concordantes, de deux parties indépendantes entre elles, du vendeur et de l'acheteur : deux documents de transport (CMR signée, facture du transporteur), ou un seul avec l'assurance ou la preuve bancaire du paiement du transport. S'il transporte lui-même : aucune présomption.
+- Déclaration écrite de cet acheteur : à recevoir au plus tard le 10 du mois suivant la livraison.
+- Présomption non remplie : le transport se prouve encore par tout moyen.
+- Enlèvement en France : sans preuve immédiate du transport, le vendeur choisit le régime sous sa responsabilité.
+- Client régulier qui enlève en France : obtenir à chaque livraison sa confirmation de réception dans l'autre État, ou copie des documents de transport ou d'assurance.
+- Client occasionnel qui enlève en France : réunir avant la livraison pièce d'identité, justificatif d'établissement et certificat d'immatriculation du véhicule.
+- Client occasionnel, justificatifs insuffisants, par exemple en paiement comptant : facturer la TVA.
+- Client occasionnel, justificatifs attendus : le vendeur peut se faire remettre en garantie une somme égale à la TVA.
+- Livraison avec son propre véhicule : faire signer à l'arrivée une confirmation de réception et apposer le cachet de l'acheteur sur un double de la facture.
+- CA3 déposée : l'état récapitulatif (biens) et la déclaration européenne de services (DES) restent à transmettre aux douanes.
+- Service taxé en France ou exonéré dans le pays du client : pas de DES.
+- Livraison de biens exonérée : référence de l'exonération sur la facture, pas « Autoliquidation ».
+- Facture jusqu'à 150 € HT : aucune dispense de mentions pour une livraison exonérée.
+- Acompte sur une livraison exonérée : aucune obligation de le facturer.
+- Livraison exonérée dans la CA3 : ligne F2.
+- Service non imposable en France dans la CA3 : ligne E2.
+
+## Ce qu'on oublie de lui dire
+
+- État récapitulatif ou DES : dépôt sur pro.douane.gouv.fr dans les dix jours ouvrables suivant le mois où la TVA est devenue exigible.
+- Date limite exacte : la douane la publie mois par mois.
+- Dépôt anticipé : impossible avant le premier jour du mois suivant.
+- État récapitulatif oublié : le déposer et justifier le manquement avant de refacturer avec TVA.
+- État récapitulatif ou DES en retard : déposer sans attendre, l'amende est de 750 €.
+- Déclaration non déposée dans les trente jours d'une mise en demeure : amende de 1 500 €.
+- Erreur ou oubli dans l'une de ces déclarations : 15 € chacun, 1 500 € au plus.
+- Service de faible montant : DES due dès le premier euro.
+- Acompte sur un service : DES du mois de l'encaissement.
+- Solde d'un service : DES du mois de l'exécution.
+- Livraison exonérée ou service autoliquidé : facture au plus tard le 15 du mois suivant le fait générateur.
+- Plusieurs opérations du mois pour un client : une facture périodique suffit, au plus tard à la fin du mois.
+- Preuve VIES : saisir son propre numéro de TVA donne un numéro de consultation, à garder avec date, heure et résultat.
+- Consultation VIES oubliée : la refaire et la noter comme faite après coup, elle ne vaut pas pour le jour de la vente.
+- Nom rendu par VIES : à rapprocher de celui du client.
+- Nom non publié par VIES : un autre document établit l'identité.
+- TVA française due, client ayant droit à déduction dans son pays : remboursement, dans la limite de ce droit, sur le portail de son pays, au plus tard le 30 septembre de l'année suivante.
+- Même client, voiture de tourisme louée ou hébergement de ses salariés : TVA française non remboursable.
+- Client établi en France ou y devant la TVA sur ses opérations : pas de remboursement, il la déduit en France.
+- TVA facturée par erreur : facture rectificative, après renonciation du client au remboursement par courrier postal et justificatif du service.
+- TVA déjà remboursée au client : facture rectificative interdite.
+- Facture dans une autre monnaie : admise si la TVA est déterminée en euros.
+- Facture en langue étrangère : admise, traduction exigible en contrôle.
+- Livraison intracom : état récapitulatif du mois de la facture, hors facture d'acompte, ou du mois suivant la livraison si aucune facture avant le 15 de ce mois.
+
+---
+
+## La méthode complète
 
 # Facturer un client professionnel d'un autre pays de l'Union européenne
 
@@ -27,29 +127,27 @@ Pour les ventes à distance à des particuliers dans l’Union européenne, cons
 Quand **ne pas** l'utiliser : client hors de l'Union (exportation), vente à un particulier de
 l'Union (régime des ventes à distance et guichet unique, non couvert), vendeur en franchise en
 base, transfert de stocks entre États membres, opération triangulaire, régimes de marge,
-transport de moyens neufs : le dire et orienter vers l'expert-comptable. Le calcul complet de la
+transport de moyens neufs : ces règles ne sont pas dans cette fiche, elles se lisent à la source officielle ou se voient avec l'expert-comptable. Le calcul complet de la
 CA3 relève de `tva-ca3-fr`, le contrôle d'une facture mention par mention de `facture-conforme-fr`.
 
 ## Le client : un fait de profil
 
-Trois faits décident de tout. Les connaître, sinon donner la réponse pour chaque cas et poser la
-question en fin de réponse.
+Trois faits décident de tout.
 
 - **Le client est-il un professionnel** (il a un numéro de TVA) ou un particulier ?
 - **Son numéro de TVA est-il actif aujourd'hui ?** Seul VIES répond, en direct.
-- **Que vend-on** : des biens expédiés hors de France vers son pays, ou un service ?
+- **Que vend-on** : des biens expédiés de France vers un autre État membre, ou un service ?
 
-Une réponse générale peut être donnée tout de suite, avec ses exceptions, avant même de connaître
-ces faits (voir le tableau des cas ci-dessous).
+Le tableau des cas ci-dessous donne la facturation selon ces faits.
 
 ## Connaissances du métier
 
-**La réponse courte.** Vente de biens à un professionnel de l'Union dont le numéro est actif, les
-biens partant de France vers son pays : c'est une livraison intracommunautaire exonérée (article
+**La réponse courte.** Vente de biens à un professionnel de l'Union qui a communiqué, avant le départ,
+un numéro de TVA actif d'un autre État membre, les biens partant de France vers un autre État membre : c'est une livraison intracommunautaire exonérée (article
 262 ter I du CGI), facturée sans TVA, avec le numéro de TVA des deux parties et la référence de
 l'exonération. Vente d'un service à un professionnel de l'Union : en règle générale le client est
 redevable de la TVA dans son pays, la facture porte la mention « Autoliquidation » et le numéro de
-TVA du client. **Le pays du client ne suffit pas : demander d'abord la nature du service.** Restent taxés
+TVA du client. **Le pays du client ne suffit pas : c'est la nature du service qui décide.** Restent taxés
 en France, même pour un client allemand ([article 259 A du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048835181), lu le
 22/12/2026) : un service rattaché à un immeuble situé en France (travaux, architecte, agence, hôtel),
 la restauration sur place en France, l'accès à un salon ou à un spectacle en France, le transport de
@@ -62,14 +160,13 @@ et heure, résultat, numéro de consultation). Le statut vaut à l'instant de la
 pour toujours. **L'exonération tombe aussi si l'état récapitulatif n'est pas déposé ou est incomplet**,
 sauf à justifier le manquement auprès de l'administration ([262 ter I du CGI](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051764907), lu le 22/12/2026) ; elle ne vaut
 ni pour un vendeur en franchise en base, ni si le vendeur ne pouvait ignorer que l'acheteur n'avait
-pas d'activité réelle. La liste officielle des preuves de transport n'est pas relevée ici : la lire
-en direct avant de l'affirmer.
+pas d'activité réelle. La liste des preuves de transport donnée par le BOFiP n'est pas exhaustive et s'apprécie au cas par cas ([BOI-TVA-CHAMP-30-20-10, § 50](https://bofip.impots.gouv.fr/bofip/697-PGP.html), lu le 25/12/2026).
 
 **Selon ce que l'on sait :**
 
 | Client | Numéro de TVA | Vente | Facturation |
 | --- | --- | --- | --- |
-| Professionnel de l'Union | Actif (VIES « valide ») | Biens expédiés vers son pays | Livraison exonérée, sans TVA : numéros de TVA des deux parties, référence de l'exonération, preuve du transport |
+| Professionnel de l'Union | Actif (VIES « valide »), délivré par un autre État membre et communiqué avant le départ | Biens expédiés vers un autre État membre | Livraison exonérée, sans TVA : numéros de TVA des deux parties, référence de l'exonération, preuve du transport |
 | Professionnel de l'Union | Actif | Service | Sans TVA française en règle générale : « Autoliquidation », numéro de TVA du client ; qualification du lieu de la prestation à confirmer |
 | Professionnel de l'Union | Non valide | Biens ou service | Ne pas facturer hors TVA sur cette base : vérifier la saisie, demander confirmation au client, refaire la consultation |
 | Professionnel de l'Union | Non vérifié (VIES ou pays en panne) | Biens ou service | Ne pas conclure : relancer plus tard, ou demander l'attestation d'assujettissement du client |
@@ -81,7 +178,7 @@ pièces à Beta GmbH (Berlin, TVA DE811128135). Sa consultation VIES rend « val
 de consultation si Alpha donne son propre numéro de TVA. La facture, au plus tard le 15/10/2026,
 porte 1 000 EUR HT, TVA 0, les deux numéros de TVA et « Exonération de TVA, livraison
 intracommunautaire, art. 262 ter I du CGI ». Dans la CA3, ces 1 000 EUR vont en ligne F2, hors
-des lignes de taux et de la TVA brute (le mois de CA3 qui les porte n'est pas relevé ici : à confirmer). Si VIES avait répondu « non valide » et que la vente avait
+des lignes de taux et de la TVA brute (le mois de CA3 qui les porte n'est pas relevé ici ; il se lit à la source officielle). Si VIES avait répondu « non valide » et que la vente avait
 été facturée avec TVA au taux normal (20 %), la facture aurait porté 1 000 EUR HT + 200 EUR de TVA
 (ligne 08 de la CA3).
 
@@ -127,7 +224,7 @@ facturer les acomptes ne s'applique pas à une livraison intracommunautaire exon
   facturent avec 1 000 EUR de TVA à 20 %, ligne 08, sans E2 ni DES. Une vente facturée avec TVA
   (numéro non valide, particulier) va dans la ligne de son taux (20 % : ligne 08). Le mois de CA3 où se déclare
   une livraison intracommunautaire (son exigibilité) et l'effet d'une facture émise en retard sur l'exonération
-  ne sont pas relevés : ne pas les affirmer, les faire confirmer.
+  ne sont pas relevés ici : ils se lisent à la source officielle (Légifrance, BOFiP).
 - À ne pas confondre : l'**achat** de biens à un fournisseur de l'Union est une acquisition
   intracommunautaire (base en B2, TVA aussi en ligne 17, déduction en ligne 19 ou 20) ; l'achat
   d'un service à un prestataire non établi en France s'autoliquide en A3 (articles 259-1 et 283-2 du
@@ -135,7 +232,7 @@ facturer les acomptes ne s'applique pas à une livraison intracommunautaire exon
 - Conservation des pièces : six ans pour les factures et pièces fiscales jusqu'au 31/12/2026, dix ans à compter du 01/01/2027
   pour les documents dont le délai de conservation expire après le 1er janvier 2027 (Livre des procédures fiscales L102 B,
   les deux versions lues le 04/10/2026 ; nota : loi n° 2026-534 du 25/06/2026, art. 36), dix ans pour les documents comptables (Code de commerce
-  L123-22). La durée de conservation de la preuve VIES elle-même n'est pas confirmée : la vérifier.
+  L123-22). La durée de conservation de la preuve VIES elle-même n'est pas confirmée : elle reste à vérifier à la source officielle.
 
 **Vigilance : la TVA est recodifiée.** À compter du 01/01/2027 (et non du 01/09/2026 : report par l'ordonnance
 n° 2026-671 du 27/07/2026, art. 17), les règles de TVA sont dans le code des impositions sur les biens
@@ -143,9 +240,21 @@ et services (CIBS), à droit constant, et non plus dans le CGI ; d'ici là, ce s
 qui s'appliquent. Les anciennes références du CGI restent admises jusqu'au 30/06/2028 (ordonnance
 n° 2025-1247 du 17/12/2025, art. 46, dans sa rédaction de 2026-671, texte lu le 03/10/2026 ; doctrine
 BOFiP du 18/02/2026, antérieure au report). Les articles
-cités ici (262 ter, 289, 242 nonies A, 259-1, 283-2) sont des références CGI : à dire comme telles,
+cités ici (262 ter, 289, 242 nonies A, 259-1, 283-2) sont des références CGI,
 et la mention « art. 262 ter I du CGI » d'une facture pourra devoir changer de numéro. Les nouveaux
-numéros ne sont pas relevés : ne jamais les deviner, les lire en direct.
+numéros ne sont pas relevés : ils ne se devinent pas, ils se lisent en direct sur Légifrance.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Travaux sur un immeuble situé en France : la TVA française est facturée au client final, mais le sous-traitant établi en France qui travaille pour un donneur d'ordre assujetti facture hors taxe avec la mention « Autoliquidation », et le donneur d'ordre acquitte la TVA française. Exception : le sous-traitant en franchise en base n'autoliquide pas et sa facture porte « TVA non applicable, article 293 B du CGI » (CGI, art. 283, 2 nonies ; [BOI-TVA-DECLA-10-10-20, § 531 à 538](https://bofip.impots.gouv.fr/bofip/3218-PGP.html), version du 09/09/2026, lu le 25/12/2026). Sont visés les travaux de construction, de réparation, d'entretien, de transformation et de démolition, et le nettoyage qui en est l'accessoire dans le même contrat ; restent facturés avec TVA, s'ils font l'objet d'un contrat distinct, le nettoyage, la location d'engins ou de matériel de chantier, les études et la livraison de matériaux. Dans le même contrat que des travaux visés, le tout est autoliquidé. Un contrat de maintenance n'est autoliquidé que s'il prolonge des travaux visés ou prévoit des remplacements de pièces au-delà des menues fournitures ; s'il ne prévoit que l'intervention, pièces facturées à part, il se facture avec TVA ([BOI-RES-TVA-000269](https://bofip.impots.gouv.fr/bofip/15082-PGP.html), lu le 25/12/2026). Le BOFiP vise un donneur d'ordre « assujetti à la TVA en France » et ne traite pas le donneur d'ordre étranger sans numéro de TVA français : ce cas reste à faire confirmer.
+- Quand l'acheteur transporte les biens avec son propre véhicule, la présomption de transport ne joue pas, selon les notes explicatives de la Commission européenne. Quand il les fait transporter par un tiers, elle suppose deux preuves non contradictoires (deux documents de transport, comme une CMR signée et la facture du transporteur, ou un seul avec une assurance ou une preuve bancaire du paiement du transport) émanant de deux parties indépendantes l'une de l'autre, du vendeur et de l'acheteur, plus une déclaration écrite de l'acheteur reçue au plus tard le 10 du mois suivant la livraison ([règlement UE n° 282/2011, art. 45 bis](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32018R1912) ; [BOI-TVA-CHAMP-30-20-10, § 90](https://bofip.impots.gouv.fr/bofip/697-PGP.html), version du 01/07/2026, lu le 25/12/2026). Sans cette présomption, que l'administration peut d'ailleurs réfuter, le vendeur peut encore prouver le transport par tout moyen, par exemple par une confirmation écrite de réception (§ 40 à 80).
+- Le vendeur prouve par tout moyen que les biens ont quitté la France. La liste du BOFiP n'est pas exhaustive : document de transport (CMR), facture du transporteur, assurance du transport international, contrat, correspondance, bon de commande indiquant l'expédition vers un autre État membre, bon de livraison ou d'enlèvement, confirmation écrite de réception dans l'autre État, double de la facture portant le cachet de l'acheteur, avis de règlement d'une banque étrangère ; l'ensemble s'apprécie au cas par cas, et sans justificatifs suffisants la vente est soumise à la TVA ([BOI-TVA-CHAMP-30-20-10, § 50](https://bofip.impots.gouv.fr/bofip/697-PGP.html), version du 01/07/2026, lu le 25/12/2026). Le BOFiP ne vise pas expressément la livraison avec le véhicule du vendeur : plusieurs pièces de la liste restent alors à sa portée, d'abord la confirmation écrite de réception et le double de la facture portant le cachet de l'acheteur, mais aussi le bon de commande, le bon de livraison, la correspondance et l'avis de règlement d'une banque étrangère.
+- L'exonération suppose que l'acheteur ait communiqué au vendeur son numéro de TVA valide d'un autre État membre, selon le BOFiP avant le début de l'expédition ou du transport ; à défaut, la livraison est soumise à la TVA ([BOI-TVA-CHAMP-30-20-10, § 100](https://bofip.impots.gouv.fr/bofip/697-PGP.html), version du 01/07/2026, lu le 25/12/2026 ; [directive 2006/112/CE, art. 138](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32018L1910), qui exige la communication sans en fixer le moment). Si l'acheteur établit ensuite qu'il agissait comme assujetti et communique un numéro délivré par l'État de destination, sans indice de fraude ou d'abus, le vendeur rectifie la facture (CGI, art. 289, I, 5). Un numéro absent de la facture fait présumer qu'il n'a pas été communiqué : le vendeur doit alors prouver qu'il l'avait reçu, valide, au moment de la livraison (§ 110).
+- Un professionnel d'un autre État membre à qui la TVA française est facturée à bon droit, et qui réalise dans son pays des opérations ouvrant droit à déduction, peut en demander le remboursement sur le portail électronique de son pays, au plus tard le 30 septembre de l'année civile suivante. S'il réalise aussi des opérations sans droit à déduction, seule la part de TVA liée aux opérations ouvrant droit à déduction est remboursée. Seuils : minimum 50 € pour une année civile ou son solde, 400 € pour une période de trois mois à moins d'un an, copie des factures à partir de 1 000 € de base (250 € pour le carburant) ([BOI-TVA-DED-50-20-30-20, § 50, 60 et 100 à 140](https://bofip.impots.gouv.fr/bofip/1430-PGP.html), lu le 25/12/2026 ; [directive 2008/9/CE, art. 7, 10, 15 et 17](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32008L0009)). Cette voie lui est fermée s'il a en France son siège, un établissement stable ou des opérations imposables, hors transports exonérés et opérations dont son client acquitte la TVA ; il déduit alors la TVA dans les conditions de droit commun ([BOI-TVA-DED-50-20-30-10, § 30 à 130](https://bofip.impots.gouv.fr/bofip/1431-PGP.html), lu le 25/12/2026). Une TVA facturée par erreur n'est pas remboursée par cette procédure : elle se corrige par une facture rectificative du vendeur. Le client doit d'abord renoncer au remboursement par courrier postal au service de remboursement, et le vendeur rectifie au vu du justificatif que ce service délivre. Si la TVA a déjà été remboursée au client, la facture rectificative n'est pas autorisée (BOI-TVA-DED-50-20-30-20, § 20 à 40).
+- La DES est due dès le premier euro et se rattache au mois où la TVA est devenue exigible chez le client : encaissement pour un acompte, exécution du service pour le solde. Un acompte encaissé un mois avant celui de l'exécution donne donc deux DES, chacune avec sa propre échéance ; un paiement fait après l'exécution n'en ajoute aucune ([BOI-TVA-DECLA-20-20-40, § 150 et 230](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-20-20-40), version du 16/02/2022 ; [fiche DES de la douane](https://www.douane.gouv.fr/fiche/la-declaration-europeenne-de-services-des), lus le 25/12/2026). La douane publie les dates limites mois par mois, communes à l'état récapitulatif et à la DES, et une déclaration ne se dépose pas avant le premier jour du mois suivant ([calendrier de la douane](https://www.douane.gouv.fr/fiche/calendrier-des-declarations-relatives-letat-recapitulatif-tva-et-aux-des), lu le 25/12/2026) ; une DES en retard se dépose sans attendre. L'amende est de 750 €. Elle passe à 1 500 € seulement si la DES n'est pas déposée dans les trente jours d'une mise en demeure ([BOI-CF-INF-20-20, § 60](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-20-20), version du 16/06/2021, lu le 25/12/2026).
+- Quand l'acheteur enlève lui-même les biens en France, le vendeur n'a pas la preuve du transport au moment de la livraison et choisit le régime sous sa responsabilité. Avec un client régulier, il obtient pour chaque livraison une confirmation de réception dans l'autre État ou une copie des documents de transport ou d'assurance. Avec un client occasionnel, il prend ses garanties avant la livraison (pièce d'identité, justificatif d'établissement, certificat d'immatriculation du véhicule), peut se faire remettre en garantie une somme égale à la TVA dans l'attente des justificatifs (le BOFiP n'en fixe pas les modalités de restitution), et facture la TVA s'il estime ses justificatifs insuffisants, par exemple en cas de paiement comptant ([BOI-TVA-CHAMP-30-20-10, § 60 à 80](https://bofip.impots.gouv.fr/bofip/697-PGP.html), version du 01/07/2026, lu le 25/12/2026).
+- Une livraison intracommunautaire exonérée s'inscrit dans l'état récapitulatif du mois où la facture est émise, et non du mois où les biens partent ; si aucune facture n'est émise avant le 15 du mois qui suit la livraison, elle s'inscrit dans celui de ce mois suivant ([BOI-TVA-DECLA-20-20-40, § 90](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-20-20-40), version du 16/02/2022, lu le 25/12/2026). Exemple : biens livrés le 10 septembre, facture du 25 septembre, état de septembre à déposer en octobre ; facture du 5 octobre, état d'octobre à déposer en novembre. Exception : une facture émise avant la livraison vaut facture d'acompte et ne fixe pas le mois, mais celle émise dès l'expédition peut être retenue ([BOI-TVA-BASE-20-30, § 30 et 60](https://bofip.impots.gouv.fr/bofip/241-PGP.html), version du 12/09/2012, lu le 25/12/2026).
+- Ce remboursement ne couvre pas la TVA exclue du droit à déduction en France : dépenses de logement ou d'hébergement des dirigeants et salariés, dépenses liées aux véhicules conçus pour le transport de personnes ou à usage mixte, donc en principe la location d'une voiture de tourisme, sauf cas particuliers comme le transport public de voyageurs ([BOI-TVA-DED-50-20-30-20, § 10](https://bofip.impots.gouv.fr/bofip/1430-PGP.html), version du 12/09/2012, lu le 25/12/2026).
 
 ## Pièges fréquents
 
@@ -153,14 +262,13 @@ numéros ne sont pas relevés : ne jamais les deviner, les lire en direct.
   ancienne facture peut être devenu inactif. Vérifier à la date de l'opération, conserver le
   résultat, refaire la consultation si la livraison ou la facture est décalée.
 - **Croire qu'un numéro « valide » suffit.** Il conditionne l'exonération, il ne la prouve pas :
-  les biens doivent aussi avoir quitté la France pour le pays du client.
+  les biens doivent aussi avoir quitté la France pour un autre État membre.
 - **Client particulier.** Sans numéro de TVA, pas d'exonération ; un client qui se dit
   professionnel mais dont le numéro est refusé reste traité comme non identifié. La vente à un
   particulier relève aussi de la transmission des données de transaction (article 290 du CGI,
   relevé le 20/07/2026), au calendrier de la taille de l'entreprise.
 - **Preuve du transport absente.** Facture, bon de livraison signé, document du transporteur,
-  échanges avec le client : les réunir dans le dossier de la vente. La liste officielle des
-  preuves acceptées n'est pas relevée ici : la confirmer sur source officielle.
+  échanges avec le client : les réunir dans le dossier de la vente. La liste du BOFiP (document de transport, facture du transporteur, assurance, bon de commande, bon de livraison ou d'enlèvement, confirmation écrite de réception, double de facture portant le cachet de l'acheteur, avis de règlement d'une banque étrangère) n'est pas exhaustive ([BOI-TVA-CHAMP-30-20-10, § 50](https://bofip.impots.gouv.fr/bofip/697-PGP.html), lu le 25/12/2026).
 - **Oublier la référence d'exonération** ou l'un des deux numéros de TVA : la dispense de
   certaines mentions pour une facture de 150 EUR HT ou moins ne s'applique pas à une livraison
   intracommunautaire exonérée (annexe II du CGI, article 242 nonies A, II).
@@ -190,22 +298,9 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent ;
    pour les mentions et le délai, l'annexe des règles relevées).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain (article non relevé,
-   échéance de la DES, preuves de transport).
+2. **Ne jamais inventer**.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils ; recodification de
    la TVA au CIBS).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -214,7 +309,7 @@ L'exécution exacte est servie par le connecteur, avec les services de calcul po
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
 | `vies_tva` (nom servi : `originskill_vies_tva`) | Interroger VIES (Commission européenne) en direct : le numéro de TVA du client est-il actif à l'instant T ? Statut valide, non valide ou non vérifié, date et heure de consultation, source, nom et adresse quand le pays les publie, numéro de consultation si le numéro de TVA du vendeur est donné ; un pays en panne sort en non vérifié, jamais en oui deviné | Avant de facturer sans TVA, et à chaque nouveau client de l'Union. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, demander au client de vérifier le numéro sur le site de VIES (ec.europa.eu/taxation_customs/vies) et de conserver la preuve (date, heure, résultat), sans le déclarer valide de mémoire.** |
-| `taux_change_bce` (nom servi : `originskill_taux_change_bce`) | Lire le taux de change de référence de la BCE d'une devise contre l'euro (dernier taux publié, ou celui d'un jour passé), avec sa source et la date réelle de consultation, et convertir un montant au centième ; il ne dit pas la règle de conversion d'une facture ou d'une TVA | Une devise étrangère entre dans la facture ou le plan. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, demander le taux au client ou le lui faire lire sur le site de la BCE, sans en citer un de mémoire.** |
+| `taux_change_bce` (nom servi : `originskill_taux_change_bce`) | Lire le taux de change de référence de la BCE d'une devise contre l'euro (dernier taux publié, ou celui d'un jour passé), avec sa source et la date réelle de consultation, et convertir un montant au centième ; il ne dit pas la règle de conversion d'une facture ou d'une TVA | Une devise étrangère entre dans la facture ou le plan. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le taux se lit sur le site de la BCE, pas de mémoire.** |
 | `facture_verifier` (nom servi : `originskill_facture_verifier`) | Contrôler une facture mention par mention (présente, absente, invalide, à confirmer) et refaire les totaux ; ne connaît pas la référence d'exonération ni le numéro de TVA d'un client étranger : ces points se contrôlent avec les mentions de la fiche | Un projet de facture est à relire |
 | `tva_ca3` (nom servi : `originskill_tva_ca3`) | Calculer la CA3 du mois : ventes par taux, autoliquidations, TVA brute et déductible, TVA due ; une vente à taux 0 sort en « opérations sans TVA » | Les montants du mois sont connus et il faut voir l'effet de la vente sur la CA3 |
 | `article_texte` (nom servi : `originskill_article_texte`) | Lire en direct sur Légifrance le texte d'un article à la date du jour, avec sa version en vigueur | Une condition précise d'un article non relevé est en jeu (262 ter, articles de l'état récapitulatif ou de la DES) |
@@ -231,7 +326,7 @@ Entrées de `tva_ca3` pour voir l'effet d'une vente : `regime`, `periode`, `vent
 `totaux`, `mentions`) et `contexte` (`client_professionnel`, `vendeur_societe`,
 `franchise_en_base`, `autoliquidation`).
 
-Lire la réponse : `manquant` devient la question à poser ; `prudence` se dit une fois (relevé
+Lire la réponse : `manquant` liste ce qui manque à l'outil ; `prudence` signale ses réserves (relevé
 ancien, règle en cours de changement, preuve à conserver) ; le statut VIES se cite avec sa date et
 son heure. Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` /
 `prudence` / `garanti`.
@@ -240,19 +335,19 @@ son heure. Chaque outil répond sous la forme unique `resultat` / `regles` / `ma
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« puis-je facturer sans TVA à un client belge ? ») | Répondre directement avec la règle, ses conditions et sa source, puis dire ce qui reste à vérifier | `vies_tva` si un numéro est donné |
-| Objectif précis (« vérifie ce numéro et prépare la facture ») | Vérifier le numéro tout de suite, puis donner les mentions et le délai | `vies_tva`, puis `facture_verifier` |
+| Question simple (« puis-je facturer sans TVA à un client belge ? ») | La règle et ses conditions | `vies_tva` si un numéro est donné |
+| Objectif précis (« vérifie ce numéro et prépare la facture ») | Le numéro se vérifie avant de facturer ; les mentions et le délai en dépendent | `vies_tva`, puis `facture_verifier` |
 | Suivre une méthode (« guide-moi pour ma revue mensuelle ») | Proposer une des deux méthodes ; la personne choisit le rythme | selon l'étape |
-| Explorer (« quelle différence entre livraison et service ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
+| Explorer (« quelle différence entre livraison et service ? ») | Les connaissances du métier ci-dessus | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La consultation VIES elle-même reste une lecture en direct, à dater.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : ce degré de vérification ne se renforce ni ne s'affaiblit. La consultation VIES elle-même reste une lecture en direct, à dater.
 
 ## Documents
 
 Facture, courrier au client pour obtenir une attestation d'assujettissement, note de dossier de
-vente : toujours un **projet à relire**, jamais « prêt à envoyer ». Le modèle de la personne
+vente : un **projet à relire** par la personne avant l'envoi. Le modèle de la personne
 rédige à partir des mentions ci-dessus ; chaque mention porte la règle qui la fonde et sa source ;
 ce qui n'est pas relevé reste signalé. La fiche ne produit aucun fichier et ne dépose aucune
 déclaration.

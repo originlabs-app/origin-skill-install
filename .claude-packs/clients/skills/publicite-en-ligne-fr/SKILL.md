@@ -4,7 +4,106 @@ description: "Lancer une publicité en ligne rentable et conforme. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 18/11/2026 et le 23/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 18/11/2026 et le 25/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Vente à 100 € HT, 40 € de marge : au-delà de 40 € de publicité, la première vente perd de l'argent.
+- Marge de 40 %, ventes comptées TTC par la régie (TVA à 20 %) : le ROAS d'équilibre passe de 2,5 à 3.
+- Marge de 33 % : un ROAS de 3 ne rapporte rien.
+- Rachats constatés, 3 achats par client à 40 € de marge : le plafond monte à 120 € par client acquis.
+- Devis, 250 € par demande et 1 000 € de marge par client signé : il faut signer 25 % des demandes pour ne rien perdre.
+- Pixel ou reciblage sur le site : consentement du visiteur obligatoire avant tout dépôt (art. 82, loi Informatique et Libertés).
+- Campagne sans résultat, recherches achetées hors sujet : le ciblage et les exclusions sont en cause.
+- Campagne sans résultat, recherches pertinentes : la page, le délai de réponse ou la signature sont en cause.
+- Zéro signature sur 3 demandes : le taux réel peut encore atteindre 63 %.
+- Zéro signature sur 30 demandes : le taux réel peut encore atteindre 9,5 %.
+- Moins de 15 conversions sur 30 jours : trop peu pour le ROAS cible de Google, la campagne se pilote à la main sur la marge.
+
+## Ce qui vient de changer
+
+- Influenceur, 1 000 € HT ou plus sur une même année pour un même objectif promotionnel : contrat écrit obligatoire depuis le 01/01/2026, sinon il est nul (loi n° 2023-451, non relue).
+- Nuits, repas ou produits offerts en échange de prestations d'influence : leur valeur compte dans le seuil de 1 000 € HT.
+- Influenceur, sous ce seuil annuel de 1 000 € HT : l'écrit n'est pas obligatoire.
+- Contrat d'influenceur obligatoire, les parties : identité, adresses postale et électronique, pays de résidence fiscale, sinon annulable.
+- Même contrat, l'échange : missions, rémunération ou son calcul, valeur et conditions des avantages en nature, sinon annulable.
+- Même contrat, droits et obligations de chacun : à écrire, dont la réutilisation des contenus, sinon annulable.
+- Même contrat, public visé en France : droit français prévu, sinon annulable.
+- Accord par messages avec un influenceur, écrit obligatoire : insuffisant sans les mentions exigées.
+- Acompte à un influenceur, écrit obligatoire : par prudence, ne rien verser avant la signature.
+- Post d'influenceur à but commercial : mention « Publicité », « Collaboration commerciale » ou équivalente, claire et lisible, sauf si ce but ressort déjà du contexte.
+- Post d'influenceur sans mention, intention commerciale non évidente : c'est une pratique trompeuse.
+- Dommage à un tiers dans l'exécution du contrat d'influenceur : annonceur, influenceur et agent sont solidairement responsables.
+- Contrat avec un influenceur : l'annonceur a intérêt à y rendre la mention publicitaire obligatoire.
+- Soldes d'hiver 2027, en ligne partout, en magasin sauf dates locales : du 6 janvier à 8 h au 9 février inclus.
+- Soldes d'hiver 2027 en magasin, en Meurthe-et-Moselle, Meuse, Moselle, Vosges et Guadeloupe : du 2 janvier au 5 février inclus (fin calculée).
+- Mot « soldes » employé pour une autre promotion : amende de 15 000 € pour un entrepreneur individuel, 75 000 € pour une société.
+- Annonce de soldes avant l'ouverture : permise, avec leur date de début et la nature des produits soldés.
+- Produit en vente depuis moins d'un mois au début des soldes : le solder expose à 15 000 € ou 75 000 € d'amende.
+- Produit soldé : le réapprovisionner expose à 15 000 € ou 75 000 € d'amende.
+- Annonces Google diffusées en France : supplément de 3 % à partir du 01/01/2027, contre 2 % avant.
+- Pratique trompeuse, peine de base : deux ans de prison et 300 000 € d'amende.
+- Pratique trompeuse commise par un service de communication au public en ligne : cinq ans et 750 000 €, version du 12/05/2024 (L132-2).
+- Pratique trompeuse, autre plafond d'amende : 10 % du chiffre d'affaires moyen ou 50 % des dépenses de publicité.
+- Prix barré : la référence est le prix le plus bas pratiqué envers tous les consommateurs dans les 30 jours avant la réduction (L112-1-1).
+- Prix barré 120 €, affiché 80 €, plus bas des 30 jours à 100 € : la réduction est de 20 %, pas de 33,33 %.
+- Réductions successives : la référence reste le prix d'avant la première.
+- Produits périssables, comparaison avec d'autres professionnels : la règle du prix barré a des exceptions.
+- Avis faux, modifiés, ou dits d'acheteurs réels sans vérification : trompeur en toutes circonstances.
+- CPA cible de Google sans historique : il peut démarrer, les 30 conversions sur 30 jours sont un conseil pour le juger.
+
+## Les pièges
+
+- ROAS affiché par la régie : ce n'est pas le gain, une partie des ventes serait venue sans publicité.
+- Prix choc sans pouvoir fournir une quantité raisonnable : trompeur en toutes circonstances.
+- Fausse limite de temps sur une offre : trompeur en toutes circonstances.
+- Panier moyen TTC, boutique qui facture la TVA : la TVA se retire avant de fixer le coût maximal par commande.
+- Visiteur qui continue à naviguer ou accepte les CGV : ce n'est pas un consentement, il faut une action positive.
+- Bandeau cookies : refuser doit être aussi simple qu'accepter (CNIL, 29/09/2020).
+- Concurrent sans bandeau : cela montre son risque, pas une permission.
+- CPA cible réglé trop bas : il fait renoncer à des clics qui auraient converti.
+- Conversions en baisse : les refus de traceurs cachent des ventes, la publicité ne marche pas forcément moins.
+- Abonnement, beaucoup de démos : seul l'abonné payant compte.
+- Prix comparé à celui d'un concurrent : permis sous conditions, sans tromperie, dénigrement ni confusion.
+- Droit légal présenté comme un avantage : trompeur en toutes circonstances.
+
+## Ce qu'on oublie de lui dire
+
+- Franchise de TVA, en métropole : 100 € HT de publicité coûtent 120 €, car la TVA à 20 % ne se récupère pas.
+- Facture de Google Ireland sans TVA, même en franchise : l'entreprise déclare et paie cette TVA elle-même.
+- Compte géré par Google Ireland, même en franchise : numéro de TVA intracommunautaire à demander.
+- Prix maximal d'un clic : marge × taux de conversion, soit 1,60 € pour 40 € de marge et 4 % de conversion.
+- Frais fixes de campagne : 1 500 € de publicité et 500 € de frais demandent 50 ventes à 40 € de marge.
+- Avant le premier euro : le plafond de perte et le critère d'arrêt se fixent par écrit.
+- Appels manqués pendant les heures de diffusion : publicité payée pour rien.
+- Ventes que la plateforme ne voit pas : code promo, numéro dédié et question « comment nous avez-vous connus ? » les retrouvent.
+- Test du pixel en navigation privée, onglet Réseau : aucune requête vers la régie avant le choix, ni après un refus.
+- Preuve du consentement, due par l'entreprise : captures horodatées de chaque version du bandeau et journal de l'outil.
+- Article ou post financé par l'entreprise : il doit le dire clairement.
+- Annonce avec prix et caractéristiques : elle donne aussi identité, adresse, prix TTC et frais de livraison.
+- Publicité comparative : les preuves doivent pouvoir être produites dans un bref délai.
+- Demande d'avis : Google interdit de ne solliciter que les clients les plus contents.
+
+---
+
+## La méthode complète
 
 # Lancer une publicité en ligne rentable et conforme
 
@@ -24,25 +123,24 @@ les secteurs encadrés comme la santé, l'alcool, les jeux d'argent ou la financ
 
 ## Réponse complète d'abord
 
-Sur une question ouverte ou courte, donner d'abord la réponse complète qu'un bon praticien du métier de la personne donnerait, à sa longueur normale, en nommant son métier (bougies, cabinet, garage, logiciel...) ; puis ajouter ce que la fiche apporte : le calcul sur ses chiffres et, à la fin, le fait décisif à demander. Ne jamais remplacer l'un par l'autre, ne pas raccourcir, ne pas ouvrir par « oui, ce budget suffit » ni par un chiffre présenté comme attendu. Les outils prêts à fournir sont dans [Outils prêts à l'emploi](references/outils-prets.md) (messages rédigés, grille de suivi, plan de test).
+Sans les chiffres de la personne, rien ne permet de dire qu'un budget suffit ni quel résultat attendre. Les outils prêts à fournir sont dans [Outils prêts à l'emploi](references/outils-prets.md) (messages rédigés, grille de suivi, plan de test).
 
-**Lancer une première campagne (budget donné).** Couvrir : une seule plateforme à la fois, choisie par ce que fait le client (il cherche : recherche Google ; il découvre : réseaux sociaux) et le dire ; suivi des achats, appels ou demandes installé avant le premier euro ; objectif de campagne = l'action qui rapporte, pas le clic ; zone réelle, heures d'ouverture quand le client appelle ; deux ou trois annonces à un message chacune ; page d'arrivée qui répond à l'annonce ; mots précis et mots exclus en recherche, reciblage des visiteurs en réseaux sociaux ; rien à modifier avant d'avoir assez de données ; budget quotidien plafonné ; bandeau de consentement avant tout pixel ; canaux gratuits en parallèle (fiche d'établissement Google, avis, clients existants).
+**Lancer une première campagne (budget donné).** Ce qui compte : une seule plateforme à la fois, choisie par ce que fait le client (il cherche : recherche Google ; il découvre : réseaux sociaux) ; suivi des achats, appels ou demandes installé avant le premier euro ; objectif de campagne = l'action qui rapporte, pas le clic ; zone réelle, heures d'ouverture quand le client appelle ; deux ou trois annonces à un message chacune ; page d'arrivée qui répond à l'annonce ; mots précis et mots exclus en recherche, reciblage des visiteurs en réseaux sociaux ; rien à modifier avant d'avoir assez de données ; budget quotidien plafonné ; bandeau de consentement avant tout pixel ; canaux gratuits en parallèle (fiche d'établissement Google, avis, clients existants).
 
-**Une campagne qui ne rapporte rien ou peu.** Couvrir : chiffrer le coût par demande ou par vente réel ; dire qu'un petit nombre ne prouve rien (table plus bas) ; vérifier le suivi d'abord (conversions comptées en double, appels non suivis) ; rapport des termes de recherche et exclusions ; type de campagne, zone (présence ou intérêt), horaires ; page d'arrivée et formulaire (précision sur le prix, preuve, mobile) ; qualité des demandes reçues ; délai réel de réponse ; où le parcours casse entre demande et signature ; canaux alternatifs (recommandations, fiche Google) ; plafond de dépense et critère d'arrêt écrits avant de continuer.
+**Une campagne qui ne rapporte rien ou peu.** Ce qui compte : chiffrer le coût par demande ou par vente réel ; dire qu'un petit nombre ne prouve rien (table plus bas) ; vérifier le suivi d'abord (conversions comptées en double, appels non suivis) ; rapport des termes de recherche et exclusions ; type de campagne, zone (présence ou intérêt), horaires ; page d'arrivée et formulaire (précision sur le prix, preuve, mobile) ; qualité des demandes reçues ; délai réel de réponse ; où le parcours casse entre demande et signature ; canaux alternatifs (recommandations, fiche Google) ; plafond de dépense et critère d'arrêt écrits avant de continuer.
 
-**Est-ce rentable ?** Couvrir : marge et non chiffre d'affaires ; seuil de ROAS = inverse du taux de marge ; coût par vente comparé à la marge, et à celle de la relation seulement si les rachats sont constatés ; hors taxes ou toutes taxes comprises, du même côté ; ventes que la plateforme ne voit pas (code promo, numéro dédié, question « comment nous avez-vous connus ? », recoupement avec la caisse ou la comptabilité) ; double comptage entre plateformes ; refus des traceurs qui fait sous-compter ; nouveaux clients et clients existants séparés ; marque et acquisition séparées ; durée d'observation (un cycle d'achat entier, et assez de ventes) ; tableau mensuel ; aucun ratio universel (type « LTV / CAC supérieur à 3 ») : le seuil vient de sa marge et du délai pour récupérer le coût, vu de sa trésorerie.
+**Est-ce rentable ?** Ce qui compte : marge et non chiffre d'affaires ; seuil de ROAS = inverse du taux de marge ; coût par vente comparé à la marge, et à celle de la relation seulement si les rachats sont constatés ; hors taxes ou toutes taxes comprises, du même côté ; ventes que la plateforme ne voit pas (code promo, numéro dédié, question « comment nous avez-vous connus ? », recoupement avec la caisse ou la comptabilité) ; double comptage entre plateformes ; refus des traceurs qui fait sous-compter ; nouveaux clients et clients existants séparés ; marque et acquisition séparées ; durée d'observation (un cycle d'achat entier, et assez de ventes) ; tableau mensuel ; aucun ratio universel (type « LTV / CAC supérieur à 3 ») : le seuil vient de sa marge et du délai pour récupérer le coût, vu de sa trésorerie.
 
-**Choisir la plateforme.** Couvrir : l'intention (recherche, découverte, ciblage par fonction) ; le type de client et le prix ; une seule plateforme tant que le volume est petit ; coût maximal d'un client = marge × durée de relation constatée ; ce qui compte comme vente (abonnement payé, pas démo) ; cycle de décision et reciblage ; contenu d'appui (page par métier, comparatif, avis) ; canaux hors publicité (prescripteurs, partenaires, référencement) ; consentement aux traceurs.
+**Choisir la plateforme.** Ce qui compte : l'intention (recherche, découverte, ciblage par fonction) ; le type de client et le prix ; une seule plateforme tant que le volume est petit ; coût maximal d'un client = marge × durée de relation constatée ; ce qui compte comme vente (abonnement payé, pas démo) ; cycle de décision et reciblage ; contenu d'appui (page par métier, comparatif, avis) ; canaux hors publicité (prescripteurs, partenaires, référencement) ; consentement aux traceurs.
 
-**Conformité (pixel, bandeau, annonce).** Couvrir : oui, consentement préalable pour un pixel publicitaire ; rien ne part avant le choix, à tester en navigation privée onglet Réseau ; refuser aussi simple qu'accepter ; poursuivre la navigation ou accepter des conditions générales n'est pas un accord ; retrait aussi simple ; preuve du consentement conservée ; le concurrent sans bandeau est un risque, pas une preuve ; effet sur la mesure (conversions sous-comptées) ; puis l'annonce (identification de la publicité, prix de référence, avis) ; ce qui n'est pas relevé (allégations environnementales, secteurs encadrés) se dit et se renvoie à un professionnel.
+**Conformité (pixel, bandeau, annonce).** Ce qui compte : oui, consentement préalable pour un pixel publicitaire ; rien ne part avant le choix, à tester en navigation privée onglet Réseau ; refuser aussi simple qu'accepter ; poursuivre la navigation ou accepter des conditions générales n'est pas un accord ; retrait aussi simple ; preuve du consentement conservée ; le concurrent sans bandeau est un risque, pas une preuve ; effet sur la mesure (conversions sous-comptées) ; puis l'annonce (identification de la publicité, prix de référence, avis) ; les allégations environnementales et les secteurs encadrés ne sont pas relevés par la fiche : ils sont signalés comme tels et relèvent d'un professionnel.
 
 ## Règles propres de la fiche
 
-- **Aucun chiffre d'hypothèse.** Ni panier, ni marge, ni coût par clic, ni taux de conversion, ni répartition de budget posés « par hypothèse » pour dérouler un calcul : la formule, le chiffre à sortir et d'où, au plus le sens de variation. Seul l'exemple « prix 100 €, coût 60 € » sert d'illustration et se dit exemple.
-- **Aucun repère de marché.** Pas de coût par clic, de coût par contact, de coût d'acquisition ni de répartition tirés de blogs, d'agences ou de moyennes internationales. Les faits qui valent une recherche, trois au plus : le coût par clic estimé par l'outil de planification du compte lui-même, les prix publics des alternatives que la personne nomme, la page officielle d'une règle de droit (cnil.fr, economie.gouv.fr, Légifrance) avec sa date. Ne jamais conclure sur un extrait de recherche ni une source secondaire.
-- **Aucun nom d'auteur, aucune date de billet** dans la réponse, sauf si leur désaccord change la décision de la personne.
-- **Les seuils de conversions de Google** (15 et 30 sur 30 jours) ne se citent que si la question porte sur les enchères automatiques, comme « d'après la page d'aide de Google, sans date, à relire dans le compte », jamais comme une règle générale. Sans valeur de vente suivie (devis, abonnement), raisonner en coût par acquisition, pas en ROAS.
-- **Comparer des grandeurs de même nature** : un coût se compare à une marge, jamais à un chiffre d'affaires. Formules à écrire en toutes lettres : coût maximal par vente signée = marge par client signé x taux de signature ; taux de signature minimal = coût par demande / marge par client signé (250 € par demande et 1 000 € de marge : 25 %).
+- **Aucun chiffre d'hypothèse.** Ni panier, ni marge, ni coût par clic, ni taux de conversion, ni répartition de budget posés « par hypothèse » pour dérouler un calcul : la formule, le chiffre à sortir et d'où, au plus le sens de variation. Le seul chiffre d'illustration admis est l'exemple « prix 100 €, coût 60 € », qui reste un exemple et non un chiffre de la personne.
+- **Aucun repère de marché.** Un coût par clic, un coût par contact, un coût d'acquisition ou une répartition tirés de blogs, d'agences ou de moyennes internationales ne disent pas ce que paiera la personne et ne servent pas de repère. Les seuls faits qui valent une recherche : le coût par clic estimé par l'outil de planification du compte lui-même, les prix publics des alternatives que la personne nomme, la page officielle d'une règle de droit (cnil.fr, economie.gouv.fr, Légifrance) avec sa date. Un extrait de recherche ou une source secondaire ne suffit pas pour conclure.
+- **Les seuils de conversions de Google** (15 et 30 sur 30 jours) ne valent que pour une question sur les enchères automatiques, d'après la page d'aide de Google, sans date, à relire dans le compte ; ce n'est pas une règle générale. Sans valeur de vente suivie (devis, abonnement), raisonner en coût par acquisition, pas en ROAS.
+- **Comparer des grandeurs de même nature** : un coût se compare à une marge, jamais à un chiffre d'affaires. Formules : coût maximal par vente signée = marge par client signé x taux de signature ; taux de signature minimal = coût par demande / marge par client signé (250 € par demande et 1 000 € de marge : 25 %).
 - **Peu de données, pas de verdict.** Zéro résultat sur n essais : le taux réel peut encore monter jusqu'à la borne ci-dessous (unilatérale à 95 %, calcul exact).
 
 | Essais sans résultat | 3 | 5 | 10 | 20 | 30 | 50 | 100 |
@@ -50,9 +148,8 @@ Sur une question ouverte ou courte, donner d'abord la réponse complète qu'un b
 | Taux réel possible jusqu'à | 63 % | 45 % | 26 % | 14 % | 9,5 % | 5,8 % | 3 % |
 
   Exemple : trois demandes sans signature sont compatibles avec un taux de signature de 30 % dans 34 % des cas (0,7 x 0,7 x 0,7).
-- **Cohérence.** Annoncer une répartition du budget seulement si la réponse la fait.
-- **Se terminer par un test écrit d'avance** (modèle dans [Outils prêts à l'emploi](references/outils-prets.md)) : hypothèse, geste observable (un paiement, un devis signé, un appel qualifié, jamais un clic), mesure, durée, plafond de dépense en euros, et les trois issues avec leurs seuils tirés de ses chiffres : continuer si le coût par geste reste sous le plafond calculé ; arrêter si le plafond de dépense est atteint ou si le coût mesuré dépasse la marge sur assez de gestes ; second tour qui ne change qu'une variable.
-- **Le fait décisif en fin de réponse**, celui qui départage les causes (en diagnostic : les termes de recherche réellement achetés ; en lancement : la marge par vente), jamais avant la réponse complète.
+- **Une campagne se juge par un test écrit d'avance** (modèle dans [Outils prêts à l'emploi](references/outils-prets.md)) : hypothèse, geste observable (un paiement, un devis signé, un appel qualifié, jamais un clic), mesure, durée, plafond de dépense en euros, et les trois issues avec leurs seuils tirés de ses chiffres : continuer si le coût par geste reste sous le plafond calculé ; arrêter si le plafond de dépense est atteint ou si le coût mesuré dépasse la marge sur assez de gestes ; second tour qui ne change qu'une variable.
+- **Le fait décisif** est celui qui départage les causes (en diagnostic : les termes de recherche réellement achetés ; en lancement : la marge par vente).
 
 ## Par nature d'activité
 
@@ -65,7 +162,7 @@ Sur une question ouverte ou courte, donner d'abord la réponse complète qu'un b
 
 ## Les faits du calcul
 
-Calculer avec ce que la personne a donné. Pour chaque fait absent, donner la formule et dire quel chiffre sortir et d'où, sans poser de valeur à sa place ; poser en fin de réponse la question qui change le résultat, une seule.
+Calculer avec ce que la personne a donné. Pour chaque fait absent, donner la formule et dire quel chiffre sortir et d'où, sans poser de valeur à sa place.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -79,7 +176,7 @@ Calculer avec ce que la personne a donné. Pour chaque fait absent, donner la fo
 ## Connaissances du métier
 
 **La réponse courte.** Une publicité est rentable tant que ce qu'elle coûte par vente reste sous la marge qu'une vente laisse (ou sous celle de toute la relation avec le client, s'il rachète). Le retour sur dépense publicitaire (ROAS), selon Google, est la valeur des conversions divisée par ce que la publicité a coûté ;
-le ROAS qui ne fait ni gagner ni perdre est l'inverse du taux de marge. Avant diffusion, l'annonce doit être reconnaissable comme publicité, ne pas induire en erreur, et respecter les règles propres aux comparaisons, aux promotions et aux prix barrés (articles ci-dessous, à n'évoquer que si la question touche l'annonce elle-même).
+le ROAS qui ne fait ni gagner ni perdre est l'inverse du taux de marge. Avant diffusion, l'annonce doit être reconnaissable comme publicité, ne pas induire en erreur, et respecter les règles propres aux comparaisons, aux promotions et aux prix barrés (articles ci-dessous).
 
 **Ce que le calcul apporte que l'assistant seul ne donne pas.** Prix 100 € hors taxes, coût 60 €.
 
@@ -90,9 +187,9 @@ le ROAS qui ne fait ni gagner ni perdre est l'inverse du taux de marge. Avant di
 - *Google Ads.* 10 ventes en 30 jours sont sous les 15 conversions que Google demande pour les enchères au ROAS cible (et sous les 30 qu'il recommande pour le CPA cible) : le budget par jour qui y arriverait est de 15 € pour 15 conversions, 30 € pour 30, au CPA de 30 €.
 - *Le prix barré.* Annoncé 80 €, barré 120 €, prix le plus bas des 30 derniers jours 100 € : la réduction affichée est de 33,33 %, la réduction calculée sur le prix antérieur que le texte désigne est de 20 %, et le prix barré dépasse de 20 € ce prix antérieur.
 
-**Traceurs et pixels publicitaires (CNIL, page « Cookies et traceurs : que dit la loi ? », 29/09/2020).** À évoquer dès qu'un plan de publicité installe un pixel, une balise ou un reciblage sur le site de la personne, même si elle ne le demande pas. Les cookies de publicité personnalisée et les pixels invisibles demandent un consentement préalable (article 82 de la loi Informatique et Libertés) : tant que la personne n'a pas choisi, rien n'est déposé ni lu. Le consentement est une action positive, éclairée ; accepter et refuser doivent être aussi simples ; on peut le retirer aussi simplement qu'on l'a donné ; l'acceptation de conditions générales n'est pas un consentement valable ; chacun doit pouvoir prouver qu'il l'a recueilli (captures horodatées de chaque version, journal de l'outil de recueil). Dire sans montant d'amende. Les règles des autres traceurs et la mesure d'audience exemptée sont à lire sur cnil.fr.
+**Traceurs et pixels publicitaires (CNIL, page « Cookies et traceurs : que dit la loi ? », 29/09/2020).** À évoquer dès qu'un plan de publicité installe un pixel, une balise ou un reciblage sur le site de la personne, même si elle ne le demande pas. Les cookies de publicité personnalisée et les pixels invisibles demandent un consentement préalable (article 82 de la loi Informatique et Libertés) : tant que la personne n'a pas choisi, rien n'est déposé ni lu. Le consentement est une action positive, éclairée ; accepter et refuser doivent être aussi simples ; on peut le retirer aussi simplement qu'on l'a donné ; l'acceptation de conditions générales n'est pas un consentement valable ; chacun doit pouvoir prouver qu'il l'a recueilli (captures horodatées de chaque version, journal de l'outil de recueil). Aucun montant d'amende n'est relevé pour ces règles. Les règles des autres traceurs et la mesure d'audience exemptée sont à lire sur cnil.fr.
 
-**Ce que dit le droit (Code de la consommation).** À n'évoquer que si la question porte sur le contenu d'une annonce (comparaison, offre limitée, avis, prix barré, contenu payé) ou sur les sanctions. Une question de rentabilité (coût par vente, ROAS, budget) n'appelle ni ces articles ni les peines : ne pas les ajouter. Le calcul n'en juge jamais l'application à une annonce précise.
+**Ce que dit le droit (Code de la consommation).** Ces articles visent le contenu d'une annonce (comparaison, offre limitée, avis, prix barré, contenu payé) et les sanctions, pas la rentabilité (coût par vente, ROAS, budget). Le calcul n'en juge jamais l'application à une annonce précise.
 
 | Sujet | Article (version lue) | Ce que dit le texte, en nos mots |
 | --- | --- | --- |
@@ -104,11 +201,18 @@ le ROAS qui ne fait ni gagner ni perdre est l'inverse du taux de marge. Avant di
 | Réduction de prix | L112-1-1 (2022-05-28) | Toute annonce de réduction indique le prix antérieur, le plus bas pratiqué envers tous les consommateurs dans les 30 jours précédant la réduction (celui d'avant la première en cas de réductions successives) ; exceptions pour les produits périssables et la comparaison avec d'autres professionnels |
 | Sanctions | L132-1 (2016-07-01), L132-2 (2024-05-12) | Délit constitué dès que la pratique est menée ou produit ses effets en France ; deux ans d'emprisonnement et 300 000 € d'amende, jusqu'à 10 % du chiffre d'affaires moyen ou 50 % des dépenses de publicité ; cinq ans et 750 000 € quand elle est commise par un service de communication au public en ligne |
 
-Les dates entre parenthèses sont celles d'entrée en vigueur de la version relevée, non une garantie qu'elle reste la dernière. Une relecture reste à faire avant d'agir.
+Les dates entre parenthèses sont celles d'entrée en vigueur de la version relevée, non une garantie qu'elle reste la dernière.
 
-**Où ils divergent (au service de la personne, jamais cités par leur nom dans la réponse sauf si cela change sa décision).** Les guides de Google et de LinkedIn poussent à fixer une cible et à laisser l'enchère automatique opérer, ce qui demande un volume de conversions qu'un petit budget n'atteint pas toujours : avec peu de ventes, piloter à la main sur la marge. Un auteur reconnu (Avinash Kaushik) juge sur le profit ajouté, pas sur le ROAS que la régie s'attribue : ne pas prendre le ROAS affiché pour un bénéfice. Les travaux sur la marque (Binet et Field) portent sur de grandes campagnes primées, pas sur de petits budgets : ne pas en tirer de répartition. Le détail des pages lues et non lues est dans [Désaccords des auteurs et des sources](references/divergences-des-sources.md). Le calcul donne le seuil en marge et le nombre de conversions que Google demande ; il ne mesure ni l'incrémentalité ni l'effet de marque.
+**Où ils divergent.** Les guides de Google et de LinkedIn poussent à fixer une cible et à laisser l'enchère automatique opérer, ce qui demande un volume de conversions qu'un petit budget n'atteint pas toujours : avec peu de ventes, piloter à la main sur la marge. Un auteur reconnu (Avinash Kaushik) juge sur le profit ajouté, pas sur le ROAS que la régie s'attribue : ne pas prendre le ROAS affiché pour un bénéfice. Les travaux sur la marque (Binet et Field) portent sur de grandes campagnes primées, pas sur de petits budgets : ne pas en tirer de répartition. Le détail des pages lues et non lues est dans [Désaccords des auteurs et des sources](references/divergences-des-sources.md). Le calcul donne le seuil en marge et le nombre de conversions que Google demande ; il ne mesure ni l'incrémentalité ni l'effet de marque.
 
 **Le chiffre ne tranche pas seul.** Un ROAS de 3 attribué par la régie ne dit pas ce qui se serait vendu sans la publicité. Un CPA estimé sur peu de clics bouge beaucoup. Et un calcul de rentabilité ne dit rien de la conformité de l'annonce.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- En franchise en base de TVA, la TVA payée sur la publicité ne se déduit pas : en France métropolitaine, à 20 %, 100 € de publicité hors taxes coûtent 120 €, et c'est ce montant qui se compare à la marge ([justice.fr](https://www.justice.fr/fiche/tva-applicable-echanges-prestations-services-union-europeenne), mise à jour le 02/12/2025 ; [Service-Public, F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746), vérifiée le 01/01/2026 ; lu le 25/12/2026). Un compte Google Ads géré par Google France SARL est facturé avec TVA ; géré par Google Ireland Limited, il est facturé sans TVA (sauf « usage non commercial éligible ») et l'entreprise, même en franchise, doit demander un numéro de TVA intracommunautaire, puis déclarer et payer elle-même cette TVA ([aide Google Ads, « Taxes dans votre pays »](https://support.google.com/google-ads/answer/2375370?hl=fr), lu le 25/12/2026). Pour les annonces diffusées en France, Google ajoute des coûts d'exploitation liés à la réglementation de 3 % à partir du 01/01/2027, contre 2 % avant, qui s'ajoutent au budget du compte et supportent les taxes applicables ([aide Google Ads, « Suppléments dans certaines juridictions »](https://support.google.com/google-ads/answer/9750227?hl=fr), lu le 25/12/2026).
+- Soldes d'hiver 2027 : du mercredi 6 janvier à 8 h au mardi 9 février inclus, cinq semaines par exception (arrêté du 22/12/2026), dates valables pour toute vente en ligne, quel que soit le siège de l'entreprise ; en magasin, début le 2 janvier en Meurthe-et-Moselle, Meuse, Moselle, Vosges et Guadeloupe, pour cinq semaines aussi, soit jusqu'au 5 février inclus (calcul, la source ne donne pas la date de fin), et d'autres dates à La Réunion, Saint-Pierre-et-Miquelon, Saint-Barthélemy et Saint-Martin ([entreprises.gouv.fr](https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-soldes), mise à jour le 23/12/2026 ; [Service-Public, actualité A17952](https://www.service-public.gouv.fr/particuliers/actualites/A17952) ; lu le 25/12/2026). Le mot « soldes » et ses dérivés sont interdits dans une annonce qui ne se rapporte pas à de vrais soldes, tenus pendant ces périodes (annoncer à l'avance ses soldes à venir n'est pas visé ; cette publicité doit indiquer leur date de début et la nature des produits soldés) : amende de 15 000 € pour un entrepreneur individuel et de 75 000 € pour une société, montants de la [fiche Service-Public F24037](https://www.service-public.gouv.fr/particuliers/vosdroits/F24037) vérifiée le 21/01/2026, article L310-5 du Code de commerce (lu le 25/12/2026). Seuls les produits proposés à la vente depuis au moins un mois avant le début peuvent être soldés, sans réapprovisionnement, sous la même amende (même fiche).
+- Depuis le 01/01/2026, le contrat entre un annonceur et un influenceur doit être écrit, sous peine de nullité, quand la somme des rémunérations versées et de la valeur des avantages en nature (nuits, repas ou produits offerts compris) accordés en échange de prestations d'influence, sur une même année et pour un même objectif promotionnel, atteint ou dépasse 1 000 € hors taxes. Seul un total inférieur à ce seuil dispense d'écrit, selon la fiche Bpifrance ; l'actualité Service-Public écrit « dépasse ». À 1 000 € exactement, le contrat s'écrit. Article 8 de la loi n° 2023-451 et décret n° 2025-1137 du 28/11/2025 non relus sur Légifrance ([Service-Public, actualité A18674](https://entreprendre.service-public.gouv.fr/actualites/A18674), publiée le 03/12/2025 ; [Bpifrance Création, fiche « Influenceur »](https://bpifrance-creation.fr/activites-reglementees/influenceur), mise à jour le 23/06/2026 ; lu le 25/12/2026). Le contrat doit porter, sous risque d'annulation, l'identité, les adresses postale et électronique et le pays de résidence fiscale des parties, la nature des missions, la rémunération ou son mode de calcul, la valeur et les conditions d'attribution des avantages en nature, les droits et obligations de chacun (dont la propriété intellectuelle, donc la réutilisation des contenus) et l'application du droit français quand le public visé est en France : un échange de messages sans ces mentions n'y satisfait pas. La loi n'interdit pas un acompte avant la signature, mais il est prudent de ne rien verser avant.
+- Un contenu d'influence commerciale doit afficher son intention commerciale de façon claire, lisible et compréhensible sur tout support, par la mention « Publicité » ou « Collaboration commerciale » ou par une mention équivalente adaptée au support, sauf si cette intention ressort déjà du contexte. Hors cette exception, l'absence de mention constitue une pratique commerciale trompeuse. L'annonceur, son éventuel mandataire, l'influenceur et son agent sont solidairement responsables des dommages causés aux tiers dans l'exécution du contrat : l'annonceur a donc intérêt à faire de cette mention une obligation écrite du contrat ([Bpifrance Création, fiche « Influenceur »](https://bpifrance-creation.fr/activites-reglementees/influenceur), mise à jour le 23/06/2026, lu le 25/12/2026 ; articles 5-2 et 8 de la loi n° 2023-451 du 09/06/2023 non relus sur Légifrance).
 
 ## Pièges fréquents
 
@@ -133,22 +237,9 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : le droit vient du calcul avec l'article et la date de sa version ; les guides et les auteurs avec leur page et leur date de publication quand elle est connue ; ce qui n'a pas pu être relu le dit, jamais une mention de vérification.
-2. **Ne jamais inventer** : ne jamais produire un coût par clic, un taux de conversion, une marge ou un prix que la personne n'a pas donné ; ne jamais dire qu'une annonce est licite ; donner la formule et le chiffre à sortir faute de fait, et dire ce qui n'est pas relevé.
+1. Toute règle ou tout chiffre affirmé a sa **source datée** : le droit vient du calcul, avec l'article et la date de la version relevée ; les guides et les auteurs ont leur page et leur date de publication quand elle est connue ; une source qui n'a pas pu être relue est « non relue », et rien n'est présenté comme vérifié.
+2. **Rien d'inventé** : ni coût par clic, ni taux de conversion, ni marge, ni prix que la personne n'a pas donné ; faute de fait, la formule et le chiffre à sortir ; une annonce n'est jamais dite licite ; ce qui n'est pas relevé est signalé comme tel.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Dates dans la réponse.** Pour une règle, donner sa date (version en vigueur, publication de la source), jamais une date de lecture : ne pas écrire « lu le JJ/MM/AAAA », « relu le », « consulté le » ni « j'ai lu » à propos des sources de la fiche, sauf si la personne demande quand elles ont été relues. Une source qui n'a pas pu être relue se dit « non relue ».
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -175,24 +266,24 @@ Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« une publicité doit-elle être signalée ? », « c'est quoi un ROAS ? ») | Réponse complète d'abord (règle avec sa date, ou définition et fondamentaux du métier), puis le fait décisif et le calcul | `publicite_rentabilite_calculer` si des chiffres sont donnés |
-| Objectif précis (« je vends 100 € avec 40 € de marge, quel budget pour 50 ventes à 1,20 € le clic et 4 % de conversion ? ») | Appeler l'outil tout de suite, rendre la réponse d'abord (CPA maximal, budget), puis le détail et les hypothèses | `publicite_rentabilite_calculer` |
+| Question simple (« une publicité doit-elle être signalée ? », « c'est quoi un ROAS ? ») | Règle avec sa date, ou définition et fondamentaux du métier ; calcul si des chiffres sont donnés | `publicite_rentabilite_calculer` si des chiffres sont donnés |
+| Objectif précis (« je vends 100 € avec 40 € de marge, quel budget pour 50 ventes à 1,20 € le clic et 4 % de conversion ? ») | Appeler l'outil tout de suite : il donne le CPA maximal, le budget, le détail et les hypothèses | `publicite_rentabilite_calculer` |
 | Suivre une méthode (« guide-moi pour lancer ma première campagne ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« vaut-il mieux faire de la marque ou de la performance ? ») | Conversation libre, voix des experts côte à côte, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
-Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun fichier, aucune annonce rédigée et aucun plan média. Si la personne veut un récapitulatif, le LLM l'écrit dans sa réponse à partir des résultats du calcul ;
+Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun fichier, aucune annonce rédigée et aucun plan média. Si la personne veut un récapitulatif, l'assistant l'écrit dans sa réponse à partir des résultats du calcul ;
 il ne prétend jamais avoir créé un fichier ni validé une annonce.
 
 ## Ce qui n'est pas relevé
 
 L'article 20 de la loi pour la confiance dans l'économie numérique (identification de toute publicité en ligne), non lu : l'identification de la publicité repose ici sur les articles L121-2, L121-3 et L121-4 ; le ciblage publicitaire et les données personnelles au-delà des traceurs (registre, durées) ; les allégations environnementales et la transparence des avis au-delà de L121-4 ; les secteurs encadrés (santé, alcool, jeux d'argent, finance) ;
-les politiques de contenu des régies ; les budgets minimaux de Meta et de LinkedIn ; la jurisprudence ; le rapport de Binet et Field et les écrits de Kaushik au-delà de la page citée ; l'influence commerciale, les jeux-concours détaillés et le droit à l'image ; l'incrémentalité réelle d'une campagne. Pour chacun, le dire et orienter vers un avocat ou un service juridique avant toute diffusion.
+les politiques de contenu des régies ; les budgets minimaux de Meta et de LinkedIn ; la jurisprudence ; le rapport de Binet et Field et les écrits de Kaushik au-delà de la page citée ; l'influence commerciale au-delà du contrat écrit et de la mention publicitaire relevés dans « À connaître aussi », les jeux-concours détaillés et le droit à l'image ; l'incrémentalité réelle d'une campagne. Ces points sont hors du champ de la fiche : ils sont signalés comme non relevés et relèvent d'un avocat ou d'un service juridique avant toute diffusion.
 
 ## Annexes
 

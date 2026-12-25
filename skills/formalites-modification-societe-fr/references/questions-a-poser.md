@@ -12,4 +12,4 @@ Une question n'est posée que si la réponse change la règle ou le résultat, j
 | Libération du capital existant | Le capital actuel est-il entièrement libéré ? | Condition d'une augmentation en numéraire |
 | Valeur d'une part | Quelle est la valeur réelle d'une part (capitaux propres divisés par le nombre de parts) ? | Prime d'émission à prévoir pour ne pas favoriser l'entrant |
 | Motif de la réduction de capital | La réduction vient-elle de pertes, ou rembourse-t-elle des associés ? | Pertes : pas d'opposition ni de remboursement. Sinon opposition des créanciers (SARL un mois, SAS 20 jours) |
-| Changement d'objet | Le changement modifie-t-il de plus de 50 % le chiffre d'affaires, les effectifs ou les immobilisations ? | Oui : traité comme une cessation d'activité sur le plan fiscal |
+| Changement d'objet | Le changement modifie-t-il de plus de 50 % le chiffre d'affaires, ou à la fois l'effectif moyen et le montant brut des immobilisations ? | Oui : traité comme une cessation d'activité sur le plan fiscal |

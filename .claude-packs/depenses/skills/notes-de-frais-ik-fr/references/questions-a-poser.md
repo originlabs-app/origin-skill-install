@@ -28,4 +28,4 @@ si le statut est inconnu, c'est lui.
 
 - Faut-il verser des indemnités kilométriques ou rembourser les frais réels du véhicule : la méthode 2 chiffre la comparaison, le choix reste à la personne et à son expert-comptable.
 - Faut-il verser un forfait ou rembourser sur justificatifs : les deux existent ; la fiche montre ce que chacun exonère.
-- Qu'écrire dans un règlement interne de notes de frais : le LLM rédige à partir des règles citées ; la personne décide.
+- Qu'écrire dans un règlement interne de notes de frais : l'assistant rédige à partir des règles citées ; la personne décide.

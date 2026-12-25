@@ -4,7 +4,97 @@ description: "Augmenter ses prix. Méthode professionnelle, avec ses pièges et 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Prix déjà convenu (contrat, devis accepté, accord verbal) : il ne monte que par une clause ou un accord écrit ; sinon l'ancien prix continue.
+- Clause de révision : seule sa formule s'applique, pas la hausse du fournisseur ; au-delà, il faut un avenant signé.
+- Révision déjà appliquée : repartir du mauvais prix ou indice la compte deux fois.
+- Vente à venir, ou devis non signé à validité passée : le nouveau tarif est libre.
+- Particulier engagé pour une durée fixe : le prix tient jusqu'au terme.
+- Particulier sans engagement : hausse possible si le contrat la prévoit et si le client est averti à temps pour résilier.
+- Client professionnel ancien, relation rompue sans préavis écrit suffisant : il faut réparer ; le préavis se proportionne à l'ancienneté.
+- Client professionnel ancien, forte hausse soudaine sans ce préavis : elle peut valoir rupture partielle, à réparer aussi.
+- Gros client dont le départ efface le résultat : sa hausse se négocie à part.
+- Devis signé par un particulier en présence du professionnel hors de ses locaux, même s'il a demandé la visite : aucun paiement pendant 7 jours (sauf exceptions), sinon 2 ans de prison, 150 000 € d'amende et contrat non valable. Commencer avant la fin de la rétractation : sur sa demande expresse écrite, sinon il ne doit rien s'il se rétracte.
+- Réparation urgente demandée par le client chez lui : paiement immédiat permis, pour les seuls pièces et travaux strictement nécessaires.
+- Somme versée par un particulier, contrat muet : elle est présumée arrhes ; le professionnel qui renonce rend le double.
+- Acompte d'un particulier : le professionnel qui renonce peut devoir des dommages et intérêts.
+- Transport routier de marchandises : la révision selon le coût de l'énergie s'impose au client, même à « prix ferme » ou s'il refuse.
+- Cette révision du transport : la part carburant seule, à la hausse comme à la baisse.
+- Transport routier, contrat muet sur le carburant : les indices et pondérations du CNR pour ce carburant et ce véhicule s'appliquent par défaut (selon un député, non repris par le ministre).
+- Supplément carburant du transport : appliquer l'indice et la part gazole convenus ; à défaut, prix de base × part gazole × (indice CNR de la période du transport ÷ indice à la date du contrat − 1).
+- Transport, surplus au-delà de cette formule : il se négocie.
+- Contrat déficitaire conclu depuis le 01/10/2016 : un changement imprévisible qui rend l'exécution excessivement onéreuse permet de demander à renégocier (Code civil, art. 1195).
+- Contrat conclu avant le 01/10/2016 : pas d'imprévision.
+- Contrat qui écarte l'article 1195 ou met le risque de coût à la charge du vendeur : pas d'imprévision.
+
+## Ce qui vient de changer
+- Rupture brutale : l'article L442-1 du Code de commerce a changé le 20/08/2026 (loi n° 2026-796) ; les commentaires antérieurs visent l'ancien texte.
+- Client qui se soustrait à la révision carburant du transport : amende de 15 000 €.
+- Amende carburant du transport : une proposition de loi du 13/11/2026 veut la rendre administrative ; le texte en vigueur fait foi.
+- Clause « tarifs modifiables à tout moment » avec un consommateur : interdite, elle ne lie pas le client.
+- Clause interdite avec un consommateur : amende jusqu'à 15 000 € (personne physique) ou 75 000 € (société) depuis le 28/05/2022.
+
+## Les pièges
+- « Il a payé, donc il accepte » : ni le paiement ni le silence ne valent accord sur un nouveau prix.
+- « La reconduction tacite ou les nouvelles CGV font entrer le nouveau prix » : non, il faut une clause ou un avenant signé.
+- « Un mois de prévenance suffit entre professionnels » : c'est un usage ; aucun délai légal n'existe pour les ventes à venir.
+- « Il faut 18 mois de préavis » : 18 mois respectés protègent d'une rupture brutale, sans être un minimum.
+- « L'imprévision autorise à suspendre » : non, l'exécution continue pendant la renégociation.
+- « Coûts +10 %, donc prix +10 % » : cela garde le taux de marge ; pour garder la marge en euros, la hausse vaut surcoût ÷ ventes.
+- « L'INSEE admet l'indice des prix à la consommation d'ensemble » : il reste interdit, comme le SMIC.
+- « Tout indice de salaires est interdit » : non, celui d'un secteur ou le minimum de branche est admis.
+- « Le syndicat peut diffuser un barème indicatif » : c'est une entente, sanctionnable aussi pour l'organisme.
+- « Se taire en réunion protège » : non, il faut sortir et faire noter l'heure au compte rendu.
+- « Même prix que le confrère, donc entente » : non, si la décision est prise seul.
+- « Toute part gazole convient » : celle d'un porteur régional est bien plus faible que celle d'un ensemble longue distance.
+
+## Ce qu'on oublie de lui dire
+- Reconduction tacite, particulier ou non-professionnel : information écrite entre 3 mois et 1 mois avant la date limite de refus.
+- Information absente ou hors délai : le client résilie gratuitement à tout moment après la reconduction.
+- Client qui résilie ainsi : ce qu'il a payé de la résiliation à la prochaine reconduction est remboursé sous 30 jours, puis porte intérêt au taux légal.
+- Information de reconduction, forme : lettre nominative ou courriel dédié, date limite de refus encadrée ; affiche, newsletter ou facture ne suffisent pas.
+- Information de reconduction envoyée : la preuve se garde pour chaque client.
+- Entente sur les prix : jusqu'à 10 % du chiffre d'affaires mondial hors taxes.
+- Hausse voulue avant le terme : un même courrier peut demander l'accord pour cette date et, à défaut, pour l'échéance.
+- Courrier qui ne vise que l'échéance : il perd la hausse mensuelle × les mois d'écart.
+- Copropriété, contrat au-dessus du seuil voté : le syndic doit d'abord consulter le conseil syndical.
+- Copropriété, vote en assemblée : convocation au moins 21 jours calendaires avant, sauf urgence ou règlement plus long ; compter dès le lendemain de l'envoi électronique ou de la première présentation du recommandé postal, ou dès le jour de la remise contre émargement.
+- Copropriété, dates de réponse et d'effet : elles se calent sur la réunion qui décide, donnée par le syndic.
+- CGV existantes refusées à un client professionnel : jusqu'à 15 000 € (entreprise individuelle) ou 75 000 € (société).
+- Prix de revente minimum imposé : amende de 15 000 € ; un prix conseillé ou maximum reste permis.
+- Promotion dans les 30 jours après la hausse : le prix barré est le plus bas des 30 derniers jours, donc l'ancien prix.
+- Remise retirée en même temps qu'une hausse : la hausse réelle est (1 + hausse) ÷ (1 − remise) − 1.
+- Tarifs entre professionnels : ils peuvent différer par catégories de clients clairement identifiées.
+- Clause d'indexation : réputée non écrite si la période de variation de l'indice dépasse l'intervalle entre deux révisions.
+- Prix fixés d'avance en euros par année (100 ; 103 ; 106,09) : ce n'est pas une indexation.
+- Facture de transport routier : la part carburant figure en pied, en montant ou en pourcentage.
+- Supplément carburant d'un mois : il ne se fige pas avant la publication de l'indice de ce mois.
+- Transporteur face à un refus : il peut saisir le service concurrence de la DREETS ou le Médiateur des entreprises.
+- Litige entre entreprises : le Médiateur des entreprises est gratuit, confidentiel et saisi en ligne.
+- Prix de revente minimum imposé : amende jusqu'à 15 000 € (personne physique), 75 000 € (société) ; prix seulement conseillé permis.
+
+---
+
+## La méthode complète
 
 # Augmenter ses prix
 
@@ -22,10 +112,10 @@ Quand **ne pas** l'utiliser : fixer un prix de départ (`prix-et-marge`) ; palie
 
 ## Par situation : les points à ne pas oublier
 
-Règle, condition, délai et point de départ, lien, puis **le fait à demander**. Détail : [Règles détaillées (France)](references/regles-detaillees.md).
+Chaque situation donne la règle, sa condition, son délai et son point de départ, son lien et **le fait qui décide**. Détail : [Règles détaillées (France)](references/regles-detaillees.md).
 
 **1. « Mes coûts ont monté : de combien augmenter, combien de clients puis-je perdre ? »**
-- Prix libres pour les ventes à venir ([Service-Public Entreprendre F34344, vérifié le 02/07/2024](https://entreprendre.service-public.gouv.fr/vosdroits/F34344?profil=tout)). Faire tous les calculs de la section 1 sur les chiffres donnés, opérations visibles : surcoût en euros, hausse qui le couvre, résultat après hausse, puis les **trois seuils** de ventes perdues.
+- Prix libres pour les ventes à venir ([Service-Public Entreprendre F34344, vérifié le 02/07/2024](https://entreprendre.service-public.gouv.fr/vosdroits/F34344?profil=tout)). Calculs utiles (section 1), sur les chiffres donnés : surcoût en euros, hausse qui le couvre, résultat après hausse, puis les **trois seuils** de ventes perdues.
 - Isoler les gros clients : ce que coûte le départ d'un seul. Avant d'annoncer : qui a un prix convenu (situations 2 à 6). Jamais de taux de départ « habituel ».
 - Fait à demander : quels clients ont un contrat ou un devis en cours, et ce qu'il dit du prix.
 
@@ -37,8 +127,8 @@ Règle, condition, délai et point de départ, lien, puis **le fait à demander*
 - Fait à demander : ce que le devis dit de la révision du prix.
 
 **3. Contrat en cours avec clause de révision ou d'indexation**
-- Appliquer la formule, rien de plus : nouveau prix = prix d'origine × (part fixe + part révisable × indice nouveau ÷ indice de départ) ; montrer chaque étape et l'écart avec la hausse souhaitée. Aller au-delà demande un avenant signé.
-- Vérifier le prix et l'indice de départ (ne pas compter deux fois une révision passée) et la date de l'indice ; ne pas mettre en doute sans les avoir lus les indices que donne la personne.
+- Appliquer la formule, rien de plus : nouveau prix = prix d'origine × (part fixe + part révisable × indice nouveau ÷ indice de départ) ; l'écart avec la hausse souhaitée se chiffre. Aller au-delà demande un avenant signé.
+- Vérifier le prix et l'indice de départ (ne pas compter deux fois une révision passée) et la date de l'indice ; les indices que donne la personne ne se mettent pas en doute tant qu'ils n'ont pas été lus à la source.
 - Interdit : indexer sur le SMIC, le niveau général des prix ou des salaires, ou un indice sans relation directe avec l'objet du contrat ou l'activité d'une partie ([Code monétaire et financier, article L112-2, version du 19/05/2011](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024039949)). Admis : indice de coût de la main-d'œuvre d'un secteur, salaire minimum de branche ([réponse ministérielle n° 6135, JO du 06/06/2023](https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE6135.pdf)).
 - Clause réputée non écrite si la période de variation de l'indice dépasse la durée entre deux révisions ([article L112-1, version du 10/01/2009](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020096520)).
 - Fait à demander : le texte exact de la clause et le dernier prix révisé.
@@ -48,7 +138,7 @@ Règle, condition, délai et point de départ, lien, puis **le fait à demander*
 - **Imprévision** : si un changement imprévisible à la signature rend l'exécution excessivement onéreuse pour une partie qui n'en avait pas accepté le risque, elle peut demander une renégociation **en continuant d'exécuter** ; en cas d'échec, fin d'un commun accord ou juge, qui peut réviser ou mettre fin ([Code civil, article 1195, version du 01/10/2016](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000032041302/2016-10-01)). Limites : le contrat peut écarter l'article ; une variation normale des coûts ne suffit pas ; aucun seuil chiffré.
 - Calculer : perte par unité × volume × mois restants ; hausse qui ramène à zéro (coût ÷ prix − 1).
 - Geste : lettre datée et chiffrée, proposition, date de réponse, livraisons maintenues ; sinon le Médiateur des entreprises, gratuit ([justice.fr, 27/11/2024](https://www.justice.fr/fiche/prevenir-resoudre-litiges-commerciaux-grace-mediateur-entreprises)) ; avocat.
-- **Règle de métier d'abord** : certains secteurs ont un texte qui révise le prix malgré un « prix ferme » (transport routier de marchandises pour le carburant : Code des transports, articles L3222-1 et suivants, non relus ici, source à vérifier). Le chercher à la source, avec sa sanction et le service de l'État à saisir ; dire non relevé le délai pour réclamer un rattrapage.
+- **Règle de métier d'abord** : certains secteurs ont un texte qui révise le prix malgré un « prix ferme » (transport routier de marchandises pour le carburant : Code des transports, article L3222-1, révision de plein droit si le contrat mentionne les charges de carburant retenues pour établir le prix ; articles suivants non relus ici). Il se lit à la source officielle, avec sa sanction, le service de l'État à saisir et le délai pour réclamer un rattrapage.
 - Fait à demander : la date du contrat, et s'il écarte l'imprévision ou met le risque de coût à votre charge.
 
 **5. Client professionnel ancien, sans prix convenu**
@@ -74,8 +164,8 @@ Règle, condition, délai et point de départ, lien, puis **le fait à demander*
 
 **8. Écrire la clause des prochains contrats**
 - Indice lié à l'activité, source et série nommées, part fixe, valeur et date de l'indice de départ, périodicité, hausse comme baisse ([INSEE, « Indexer un contrat », 17/04/2024](https://insee.fr/fr/information/1300606)) ; formule : prix d'origine × indice à la révision ÷ indice de départ ([Bpifrance Création, février 2026](https://bpifrance-creation.fr/encyclopedie/piloter-lentreprise/relations-commerciales/relations-contractuelles-hausse-du-prix)). Un indice disparu est remplacé par le plus proche ([Code civil, article 1167, version du 01/10/2016](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000032041120/2016-10-01)). Indice des prix à la consommation d'ensemble : exclu (situation 3), quoi qu'en laisse penser la page de l'INSEE.
-- **Plancher ou hausse minimale garantie** (« au moins 3 % par an ») : aucun texte lu ne le tranche ; le dire risqué, sans le déclarer nul ni valable. **L'autre voie, à proposer chaque fois** : des prix fixés d'avance par année, écrits en euros (100 ; 103 ; 106,09), qui ne sont pas une indexation.
-- Ne citer ni valeur ni numéro de série d'indice non lus : nommer le type d'indice, exemple chiffré **dit fictif**.
+- **Plancher ou hausse minimale garantie** (« au moins 3 % par an ») : aucun texte lu ne le tranche ; clause risquée, ni nulle ni valable à coup sûr. **L'autre voie** : des prix fixés d'avance par année, écrits en euros (100 ; 103 ; 106,09), qui ne sont pas une indexation.
+- La valeur et le numéro de série d'un indice ne se citent que lus à la source officielle ; à défaut, seul le type d'indice est nommé, et tout exemple chiffré est **dit fictif**.
 - **Contrats déjà signés** : la nouvelle clause n'y entre que par avenant signé ; ni la reconduction tacite, ni l'envoi de nouvelles CGV, ni une mention sur facture ne suffisent. Relever pour chacun l'échéance et la date limite de préavis : c'est là que le nouveau modèle se propose.
 
 **9. Prix différents selon les clients, remise supprimée, barème demandé**
@@ -85,8 +175,8 @@ Règle, condition, délai et point de départ, lien, puis **le fait à demander*
 - Fait à demander : les CGV existent-elles par écrit, et la remise y figure-t-elle ?
 
 **10. Imposer un prix de revente à ses revendeurs**
-- Interdit : imposer, directement ou indirectement, un prix de revente ou une marge **minimum** ; amende de 15 000 € ([Code de commerce, article L442-6, version en vigueur depuis le 26/04/2019](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414237/2020-12-09) ; montant pour une société : source à vérifier). L'accord avec un revendeur peut aussi être poursuivi comme entente (situation 7 ; non relu, à confirmer). « Indirectement » : cesser de livrer, réduire les remises, faire pression.
-- Permis : un prix conseillé ou maximum, non imposé en pratique ; choisir ses revendeurs sur des critères écrits sans rapport avec leur prix. Exceptions : non relevées, avocat.
+- Interdit : imposer, directement ou indirectement, un prix de revente ou une marge **minimum** ; amende de 15 000 € ([Code de commerce, article L442-6, version en vigueur depuis le 26/04/2019](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414237/2020-12-09) ; pour une société, jusqu'à 75 000 € (5 fois plus), cumulable avec l'amende du dirigeant : Code pénal, articles 131-38 et 121-2, [Service-Public Entreprendre F39890, vérifié le 03/12/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F39890)). L'accord avec un revendeur peut aussi être poursuivi comme entente (situation 7 ; point non relu). « Indirectement » : cesser de livrer, réduire les remises, faire pression.
+- Permis : un prix conseillé ou maximum, non imposé en pratique ; choisir ses revendeurs sur des critères écrits sans rapport avec leur prix. Exceptions : à voir avec un avocat.
 - Fait à demander : avez-vous d'autres reproches que le prix contre ces revendeurs ?
 
 **11. Réduire la quantité au lieu d'augmenter le prix**
@@ -96,8 +186,6 @@ Règle, condition, délai et point de départ, lien, puis **le fait à demander*
 
 ## Les faits qui changent la réponse
 
-Répondre avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le plus la réponse, une seule d'abord.
-
 | Fait | Pourquoi il compte |
 | --- | --- |
 | Client professionnel, particulier ou non-professionnel ? | Le particulier est protégé. |
@@ -106,7 +194,7 @@ Répondre avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait abse
 
 ## Connaissances du métier
 
-**Ce qu'une réponse complète contient.** (1) Si le prix peut être changé, et à quelle condition ; (2) les calculs complets ; (3) la forme de hausse ; (4) le calendrier : annonce, effet, point de départ de chaque délai ; (5) ce qu'il faut dire, à qui, et quoi faire en cas de refus ; (6) l'exception ou le piège ; (7) la clause des prochains contrats ; (8) quand passer la main à un avocat. Une rubrique sans règle relevée se dit « source à vérifier ».
+**Ce qu'une hausse de prix met en jeu, selon le cas.** (1) Si le prix peut être changé, et à quelle condition ; (2) les calculs ; (3) la forme de hausse ; (4) le calendrier : annonce, effet, point de départ de chaque délai ; (5) ce qu'il faut dire, à qui, et quoi faire en cas de refus ; (6) l'exception ou le piège ; (7) la clause des prochains contrats ; (8) quand passer la main à un avocat.
 
 ### 1. Les calculs, à faire en entier
 
@@ -119,13 +207,23 @@ Arithmétique de gestion, sans source officielle. Notations : ventes V, coûts v
 
 Exemple (chiffres fictifs) : V = 200 000 €, coûts variables 100 000 € qui prennent 10 %, donc C = 110 000 €, F = 80 000 €, ancien résultat 20 000 €. Surcoût 10 000 €, couvert par +5 %. Avec h = 5 % : M = 210 000 − 110 000 = 100 000 €, résultat 20 000 €. Seuils : aussi bien que sans hausse, 5 ÷ (45 + 5) = 10 % ; résultat d'avant, 1 − 100 000 ÷ 100 000 = 0 % ; perte, 1 − 80 000 ÷ 100 000 = 20 %.
 
-À dire : frais fixes supposés inchangés ; volume, pas nombre de clients ; seuils, pas prévisions. Chiffre manquant : la formule, l'exemple dit exemple, puis la question.
+Ces calculs supposent les frais fixes inchangés ; ils comptent en volume, pas en nombre de clients ; ce sont des seuils, pas des prévisions.
 
 ### 2. Forme, annonce, marchés publics, hors de France
 
 **Forme** ([Méthode : préparer la hausse](references/methode-preparer-la-hausse.md)) : générale ; par offre ou par groupe de clients, sur un critère explicable ; nouveaux clients d'abord ; ligne séparée et temporaire (énergie, transport) ; moins de contenu, jamais en cachette. **Annonce** ([Méthode : annoncer la hausse et la tenir](references/methode-annoncer-la-hausse.md)) : clients importants de vive voix, puis un écrit à chacun ; tarifs, devis types et CGV mis à jour ; départs suivis contre les seuils. Objection : échanger plutôt que céder (prix maintenu contre une durée, un volume) ; ne jamais invoquer les prix des concurrents.
 
-Marché public : lire la clause de prix du marché, s'adresser à l'acheteur. Hors de France : méthode valable partout, règles non relevées.
+Marché public : lire la clause de prix du marché, s'adresser à l'acheteur. Hors de France : méthode valable partout, règles du pays à lire à leur source officielle.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Devis signé par un particulier hors des locaux du professionnel, en présence des deux (chez le client, sur son lieu de travail), même si le client a lui-même demandé la visite : le professionnel ne peut recevoir aucun paiement ni contrepartie (acompte, chèque, autorisation de prélèvement) avant 7 jours à compter de la conclusion du contrat. Un paiement reçu trop tôt rend le contrat non valable. Ne pas respecter ce délai de paiement expose à 2 ans de prison et 150 000 € d'amende. La prestation, elle, peut commencer avant la fin du délai de rétractation (14 jours en principe) si le client le demande expressément, sur papier ou support durable, et reconnaît qu'il perdra son droit de rétractation une fois le contrat entièrement exécuté. Sans cette demande, il ne doit rien s'il se rétracte ([Code de la consommation, article L221-25, version du 28/05/2022](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563179)). Service-Public et justice.fr écrivent encore que toute prestation est interdite pendant 7 jours : l'article L242-7 ne le prévoit plus depuis le 23/02/2017. Exceptions, pour le paiement : abonnement à un journal d'information politique, services à la personne fournis par un organisme agréé, contrat conclu lors d'une réunion organisée par le vendeur chez lui ou chez un client, travaux d'entretien ou de réparation à réaliser en urgence au domicile du client à sa demande expresse, dans la seule limite des pièces de rechange et travaux strictement nécessaires pour répondre à l'urgence. Le client qui a lui-même demandé la visite est couvert : le contrat hors établissement est celui conclu en présence des deux parties hors du lieu où le professionnel exerce habituellement, « y compris à la suite d'une sollicitation ou d'une offre faite par le consommateur » ([Code de la consommation, article L221-1, version du 28/05/2022](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563164)). Les deux pages ci-après ne le précisent pas ; autres textes de référence : articles L221-10 et L242-7 ([Service-Public F23224, vérifié le 11/08/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F23224?lang=fr) ; [justice.fr, mis à jour le 01/01/2026](https://www.justice.fr/fiche/demarchage-domicile-regles-respecter)), lu le 25/12/2026.
+- Client copropriété : le syndic doit consulter le conseil syndical avant de conclure un contrat ou un marché qui dépasse le seuil voté en assemblée générale ([Service-Public F2610, vérifié le 25/09/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F2610)). Si la hausse doit passer en assemblée, celle-ci se tient au moins 1 fois par an et sa convocation est notifiée au moins 21 jours calendaires avant, délai compté à partir du lendemain de la première présentation de la lettre recommandée ou de l'envoi électronique, ou du jour de la remise contre émargement, sauf urgence ou délai plus long prévu par le règlement de copropriété ([Service-Public F2615, vérifié le 18/02/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F2615?lang=fr) ; [justice.fr, mis à jour le 18/02/2026](https://www.justice.fr/fiche/convocation-assemblee-generale-coproprietaires)), lu le 25/12/2026. Demander au syndic qui doit décider et la date de la prochaine réunion, puis caler dessus l'envoi, la date de réponse et la date d'effet.
+- Un prix qui tient jusqu'au terme peut changer plus tôt si le client l'accepte par écrit : le courrier peut donc demander l'accord pour la date souhaitée et, à défaut, proposer le nouveau prix pour l'échéance, l'ancien prix restant appliqué tant que le client n'a pas accepté. Enjeu de la première date : hausse mensuelle × nombre de mois entre cette date et l'échéance (raisonnement de gestion, sans source officielle, posé le 25/12/2026). Le repli sur l'échéance demande lui aussi une clause ou un accord, et le respect du préavis.
+- Transport routier de marchandises : la révision du prix selon le coût de l'énergie (Code des transports, articles L3222-1 et L3222-2) est obligatoire et s'impose à tous les cocontractants, donc malgré un « prix ferme » ou le refus du client ; elle ne porte que sur la part carburant, joue à la hausse comme à la baisse, et cette part figure en pied de facture, en montant ou en pourcentage ([ministère chargé des transports, communiqué sur le guide du 26/11/2026](https://www.ecologie.gouv.fr/presse/plan-daction-carburants-publication-du-guide-reference-lindexation-prix-du-transport-routier) ; [DREETS Centre-Val de Loire, mise à jour le 18/11/2026](https://centre-val-de-loire.dreets.gouv.fr/Transport-routier-de-marchandises-controle-de-l-indexation-des-prix-du)), lu le 25/12/2026. Le client qui s'y soustrait encourt une amende de 15 000 € (article L3242-3, cité par la [question écrite n° 746, réponse au JO du 11/02/2025](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE746) ; article non rouvert sur Légifrance) ; une [proposition de loi déposée au Sénat le 13/11/2026](https://www.senat.fr/leg/ppl26-171.html) veut en faire une amende administrative, donc relire le texte en vigueur avant de citer le montant. Le transporteur peut saisir le service concurrence de la DREETS ou le Médiateur des entreprises.
+- Transport routier, contrat muet sur le carburant : s'appliquent par défaut les indices et pondérations du Comité national routier (CNR), le transporteur retenant ceux qui correspondent à son carburant et à son véhicule ([question écrite n° 746, JO du 08/10/2024, rappel du député que la réponse ministérielle ne reprend pas](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE746)), lu le 25/12/2026. Supplément = prix de base × part gazole du profil × (indice gazole CNR de la période du transport ÷ indice de la date du contrat − 1) ; la part gazole d'un porteur en régional est nettement plus faible que celle d'un ensemble articulé en longue distance, et prendre la seconde pour le premier surestime le supplément. Part et indices se lisent sur cnr.fr (site non ouvert ce jour, aucune valeur citée ici) ; ce qui dépasse le résultat de la formule se négocie et ne s'impose pas à ce titre, et le supplément d'un mois ne se fige pas avant la publication de son indice.
+- Reconduction tacite avec un consommateur ou un non-professionnel : l'information se fait « par lettre nominative ou courrier électronique dédiés », avec la date limite de refus dans un encadré apparent ([INC, 28/08/2019, citant l'article L215-1](https://www.inc-conso.fr/content/reconduction-tacite-du-contrat)), lu le 25/12/2026 ; une affiche, une ligne de newsletter ou une mention sur facture ne remplit donc pas cette condition, et la preuve d'envoi se garde pour chaque client. Si l'information manque ou part hors délai et que le client résilie, les sommes versées pour la période allant de la résiliation à la prochaine reconduction sont remboursées sous 30 jours, puis augmentées de l'intérêt au taux légal ([Service-Public F33991, vérifié le 20/03/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F33991) ; article L215-1 non rouvert sur Légifrance), lu le 25/12/2026.
+- Prix de revente ou marge minimum imposé : l'amende va jusqu'à 15 000 € pour une personne physique (dirigeant auteur ou complice, entrepreneur individuel) et jusqu'à 75 000 € pour une société (5 fois plus) ; les deux peuvent se cumuler (Code de commerce, article L442-6 ; Code pénal, articles 131-38 et 121-2 ; règle générale du quintuple et du cumul : [Service-Public Entreprendre F39890, vérifié le 03/12/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F39890)), lu le 25/12/2026.
 
 ## Pièges fréquents
 
@@ -142,30 +240,19 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, jamais une date de lecture (« consultée le ») (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) ni un nom de
-   circulaire sans lien ; ce qui n'est pas relu en ligne le dit (« source à vérifier ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; jamais de valeur implicite, un fait manquant donne une question.
+1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, sans nom de circulaire sans lien ; la seule date de lecture admise est la date de relevé ou de vérification rendue par un outil, accolée au lien officiel ; ce qui n'a pas été relu en ligne ne porte aucune mention de vérification.
+2. **Ne jamais inventer** : ni fait, ni chiffre, ni règle.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-Dans chaque réponse, en plus :
+Propre à ce sujet :
 
-- **La fiche vient en plus** : répondre d'abord, en entier, à la question posée ; chercher soi-même à la source officielle la règle du secteur si la fiche ne la donne pas ; ne pas ouvrir sur un sujet voisin.
-- **Faire les calculs en entier**, opération visible : surcoût, hausse nécessaire, résultat, seuils, montants par mois et par an, par client quand il s'agit d'annoncer.
-- **Aucune décision de justice, valeur d'indice ou montant cités avec une date ou un numéro non lus à la source** : écrire « les tribunaux jugent en général que…, à confirmer par un avocat ».
+- **La règle propre à un secteur**, si la fiche ne la donne pas, se lit à la source officielle.
+- **Une hausse se juge sur des chiffres** : surcoût, hausse nécessaire, résultat, seuils, montants par mois et par an, par client quand il s'agit d'annoncer.
+- **Une décision de justice, une valeur d'indice ou un montant** ne se citent avec une date ou un numéro que s'ils ont été lus à la source ; à défaut, la formule est « les tribunaux jugent en général que…, à confirmer par un avocat ».
 - **Répondre au besoin** : si la voie demandée est interdite ou risquée, donner celle qui atteint le même but.
 - **Calculer les dates limites** : jour exact et jour de la semaine ; ne reporter un dernier jour tombant un samedi, un dimanche ou un jour férié que si la règle lue le prévoit, sinon conseiller d'agir le dernier jour ouvré d'avant.
-- **Nommer la source officielle** de chaque règle, avec son lien ; **signaler une page périmée ou contredite**.
+- **Une page officielle périmée ou contredite** se signale.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
@@ -180,7 +267,7 @@ La fiche ne consomme aucun fait de la mémoire d'entreprise. Sauf réglage contr
 | Usage | Attitude |
 | --- | --- |
 | Question simple (« puis-je augmenter un devis signé ? ») | La règle, sa condition, son exception, son lien |
-| Objectif précis (« mes coûts ont pris 8 % ») | Tous les calculs, puis la forme et le calendrier |
+| Objectif précis (« mes coûts ont pris 8 % ») | Ce qui compte : les calculs, la forme de la hausse, le calendrier |
 | Suivre une méthode | Proposer l'une des méthodes ; la personne choisit le rythme |
 | Explorer | Conversation libre, faits justes, sans trancher à sa place |
 
@@ -196,7 +283,7 @@ La fiche ne produit aucun fichier et n'envoie rien. Lettre, clause ou tableau s'
 
 - Code de la consommation, articles R212-2 à R212-4 (R212-4 lu à travers l'INC) et durée du « délai raisonnable ».
 - Nombre de mois de préavis dû à un client ancien ; déséquilibre significatif ; sort d'une clause à plancher.
-- Prix de revente imposé : amende d'une société, exceptions. Règles de secteur (transport, alimentaire, loyers) ; indices par métier.
+- Prix de revente imposé : exceptions. Règles de secteur (transport, alimentaire, loyers) ; indices par métier.
 - Exception d'inexécution, force majeure, travaux à forfait : avocat. Taux de clients perdus après une hausse : aucune source fiable.
 
 ## Annexes

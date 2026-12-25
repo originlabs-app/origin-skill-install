@@ -4,7 +4,93 @@ description: "Réussir le démarrage d'un nouveau client. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Client consommateur, devis ou contrat sans date ni délai d'exécution : prestation ou vente, vous devez exécuter au plus tard 30 jours après la conclusion du contrat.
+- Date ou délai convenu, même au-delà de 30 jours : le retard ne commence qu'à cette échéance.
+- Résultat retardé par le client (pièces, accès, décisions) : exigez-les plus en amont.
+- Démarrages promis : si nouveaux clients × heures par client dépasse les heures disponibles, la promesse ne tient pas.
+- Client qui part avant ou après la première échéance payée : le coût du départ et le moment d'agir ne sont pas les mêmes.
+- Premier résultat daté et défini par les mots du client : la part qui l'atteint a un sens.
+- Premier résultat réduit à une connexion ou à un profil rempli : la part est très haute et ne dit rien.
+- Réussite de 64 % au total : elle peut cacher 52 % chez les petits comptes et 88 % chez les grands, et l'action ne vise alors que les petits.
+- Appel de démarrage long : selon la marge du segment, il peut se payer sur un grand compte et pas sur un petit.
+- Abonnement : un client gardé vaut sa marge mensuelle hors taxe × les mois restants observés chez vos clients.
+- Prestation ponctuelle : un client gardé vaut la marge du contrat sauvé, plus celle des rachats observés.
+- Test visant 10 points d'écart : il faut des centaines de clients par groupe.
+- Test visant un passage de 60 % à 80 % : il faut 82 clients par groupe.
+- Quelques arrivées par mois : seul un changement fort sur un résultat proche se démontre, par exemple de 30 % à 80 % avec 15 clients par groupe.
+
+## Ce qui vient de changer
+- Appel commercial à un consommateur, sans contrat en cours ou sans lien avec son contrat : consentement préalable obligatoire depuis le 11 août 2026.
+- Client sous contrat en cours : appel permis sans ce consentement s'il a un rapport avec l'objet du contrat, comme l'aide au démarrage.
+- Rénovation énergétique, adaptation du logement à la perte d'autonomie ou CPF : démarchage téléphonique interdit, même avec consentement.
+- Contrat conclu après un appel non conforme : il n'est pas valable.
+- Consentement contesté : c'est au professionnel de le prouver.
+- Consentement à être appelé : il exige un acte positif clair.
+- Consentement déjà donné : il vaut un an au plus.
+- Personne qui ne veut plus être appelée : elle peut retirer son consentement à tout moment.
+- Horaires de démarchage : du lundi au vendredi, de 10 h à 13 h et de 14 h à 20 h, jamais les jours fériés.
+- Appel accepté par la personne à une date et une heure précises : il est permis hors de ces horaires.
+
+## Les pièges
+- Retard d'exécution : le consommateur peut exiger par écrit l'exécution dans un délai supplémentaire raisonnable.
+- Délai supplémentaire expiré sans exécution : il peut annuler par lettre recommandée ou par écrit durable, courriel compris.
+- Refus d'exécuter, ou date essentielle du contrat dépassée : le consommateur peut annuler sans délai supplémentaire.
+- Annulation pour retard : toutes les sommes versées se remboursent au plus tard 14 jours calendaires après.
+- Remboursement plus de 14 jours après l'annulation : la somme est majorée de plein droit de 10 %, puis 20 %, puis 50 % selon le retard.
+- Majoration à chiffrer : les sources se contredisent sur les seuils en jours, à lire dans l'article L. 241-4 du code de la consommation en vigueur.
+- Appel de lancement fait : le client n'est démarré qu'à l'événement attendu, comme une livraison validée et non simplement envoyée.
+- Clients qui atteignent le résultat et restent : les plus motivés font les deux, et seul un groupe de comparaison prouve l'effet.
+- Client arrivé il y a 40 jours : il fausse un taux à 90 jours, car il n'est pas encore observable.
+- Chiffres meilleurs qu'avant : une saison, un canal ou une nouvelle offre peuvent expliquer tout l'écart.
+- Même raison donnée par tous les clients partis : elle ne compte que si elle les sépare des clients restés, par exemple plus de reports avant la première séance.
+- Zéro départ sur 20 clients : le vrai taux peut atteindre 13,9 % (borne exacte à 95 %).
+- Réussite de 35 sur 50 contre 26 sur 50 : l'effet n'est pas démontré, l'intervalle de l'écart va de -1,1 à 35,3 points.
+- Délai moyen : il ignore ceux qui n'arrivent jamais au résultat ; médiane, délai des trois quarts et part jamais arrivée disent plus.
+- Ratio de trois entre valeur client et coût d'acquisition : il vient du logiciel par abonnement et ne plafonne pas un démarrage.
+
+## Ce qu'on oublie de lui dire
+- Devis à un consommateur : écrivez une date ou un délai tenable, accepté par le client.
+- Fourniture et installation de matériel : un délai pour la livraison, un autre pour l'installation, jamais un délai global.
+- Mise en demeure reçue : exécutez avant l'échéance fixée, ou obtenez l'accord écrit du client sur une autre date.
+- Service à la personne jugé trop cher : avec l'avance immédiate du crédit d'impôt, le client est prélevé de 100 € au lieu d'avancer 200 €.
+- Avance immédiate, côté entreprise : il faut être habilité par l'Urssaf et inscrire le client.
+- Client inscrit à l'avance immédiate : elle ne joue qu'après l'activation de son compte en ligne.
+- Garde d'enfants de moins de 6 ans, bénéficiaires de l'APA ou de la PCH : pas encore d'avance immédiate, accès prévu au plus tard le 1er septembre 2027.
+- Seuil de rentabilité d'une action : coût par client ÷ valeur d'un client gardé donne la part de clients à garder en plus.
+- Seuil de rentabilité en points de réussite : divisez-le par l'écart de départs entre clients sans résultat et clients avec résultat.
+- Appel coûtant 57 pour un client valant 360 : il faudrait 87 points de réussite en plus, impossible en partant de 52 %.
+- Coût complet du démarrage : il comprend préparation, pièces à réclamer, rendez-vous manqués, essais non convertis et premiers envois ratés.
+- Segment qui ne peut pas payer l'accompagnement dont il a besoin : monter le prix, changer l'offre ou ne plus le servir, le choix vous revient.
+- Fin de lancement : deux questions repèrent les clients fragiles, ce qui les inquiète dans leur part du travail, puis s'ils sont sûrs de pouvoir la faire.
+- Quatre arrivées par mois : un test à 15 clients par groupe prend 7,5 mois.
+- Petit test : il se lit sur ce que l'action vise, comme des pièces complètes à 7 jours, pas sur les départs.
+- Groupe de comparaison : l'alternance stricte par ordre d'arrivée suffit, après tirage au sort pour le premier client.
+- Résiliation ou rétractation : règles non relevées ici, à vérifier auprès d'un professionnel local.
+- Valeur d'un client gardé : un client sauvé peut partir plus tôt que les autres ; s'il reste moitié moins, le seuil de rentabilité double.
+
+---
+
+## La méthode complète
 
 # Réussir le démarrage d'un nouveau client
 
@@ -14,12 +100,9 @@ Il n'y a pas d'outil de calcul : les formules sont simples et se refont dans la 
 
 ## Forme de la réponse
 
-- **Répondre directement** à ce qui est demandé (le délai, la part, le coût, le test), avec le calcul posé : le calcul, les cas, le test, la question ; pas de cours général sur l'accueil des clients.
-- **Rien de tranché avant le fait décisif**, ni dans le titre ni dans la première phrase : pas de « votre démarrage est le problème », pas de « il faut un appel de lancement ». On commence par ce que les chiffres donnent, on énumère les cas, on pose la question à la fin (règle 6).
-- **Hypothèses en une ligne** : ce qui n'a pas été donné et que l'on suppose, chaque hypothèse chiffrée marquée « hypothèse ».
-- **Une seule question, à la fin**, après les cas chiffrés.
-- **Pas de nom d'auteur, de date de publication ni de livre dans la réponse**, sauf si la personne demande qui dit quoi. Une idée utile se dit comme une idée, avec le calcul chez la personne.
-- **Ne pas parler de « la fiche »** au client : dire « ma méthode », « le calcul que je propose ».
+- Des départs précoces ne prouvent à eux seuls ni « votre démarrage est le problème », ni « il faut un appel de lancement » : cela dépend du fait décisif (règle 6).
+- Une valeur supposée, que la personne n'a pas donnée, se marque « hypothèse ».
+- Une idée utile vaut par le calcul chez la personne ; les noms d'auteurs sont dans les annexes.
 
 ## Quand l'utiliser
 
@@ -35,7 +118,7 @@ Calcule dans la conversation, ne produit aucun fichier.
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser la question qui change le résultat.
+Ces faits changent le résultat du calcul ; un fait absent n'y entre que comme hypothèse.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -53,19 +136,19 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 
 Chaque règle répond à une faute que l'assistant fait quand on ne le guide pas sur ce sujet.
 
-1. **Aucun repère extérieur ni taux « normal ».** Ne pas donner de délai « habituel » jusqu'au premier résultat, de part « typique » de départs dans les 90 jours, de taux d'activation « de référence », ni de ratio d'un autre métier. Les chiffres de blogs et d'éditeurs de logiciels sur ce sujet sont des statistiques de seconde main, souvent recopiées sans origine : ne pas les citer. Si la personne demande « est-ce normal ? », répondre avec ses propres cohortes passées et dire qu'aucune référence extérieure n'est donnée ici. Les seuls nombres admis sont ceux de la personne, ceux que l'on calcule à partir d'eux, et les hypothèses de calcul marquées comme telles. Les courbes d'applications mobiles grand public (perte de 77 % à 80 % des utilisateurs en quelques jours) ne sont un repère ni pour une entreprise de services, ni pour une agence, un commerce ou un logiciel professionnel : ne jamais les citer comme « normal ».
+1. **Aucun repère extérieur ni taux « normal ».** Un délai « habituel » jusqu'au premier résultat, une part « typique » de départs dans les 90 jours, un taux d'activation « de référence » ou un ratio d'un autre métier ne se donnent pas : ils ne disent rien des clients de la personne. Les chiffres de blogs et d'éditeurs de logiciels sur ce sujet sont des statistiques de seconde main, souvent recopiées sans origine : elles ne se citent pas. « Est-ce normal ? » se juge sur ses propres cohortes passées, et aucune référence extérieure n'est donnée ici. Les seuls nombres admis sont ceux de la personne, ceux que l'on calcule à partir d'eux, et les hypothèses de calcul marquées comme telles. Les courbes d'applications mobiles grand public (perte de 77 % à 80 % des utilisateurs en quelques jours) ne sont un repère ni pour une entreprise de services, ni pour une agence, un commerce ou un logiciel professionnel : ne jamais les citer comme « normal ».
 2. **Tout seuil se dérive en une ligne à partir des chiffres de la personne, ou se supprime.** Le délai d'alerte : le premier palier de délai où, dans ses cohortes passées, les clients qui n'ont pas encore leur résultat partent plus que ceux qui l'ont, avec un intervalle d'écart qui exclut zéro (règle 7). Faute d'historique : le délai promis au client à la vente, et à défaut aucun seuil, on note les délais des premiers clients. Le seuil de succès d'un test : l'écart d'équilibre, coût divisé par valeur d'un client gardé, converti dans l'unité mesurée (étape 6). Le plafond de dépense : le gain attendu divisé par le nombre de clients. Jamais « 30 jours », « 80 % » ni « 40 euros » parce que cela paraît raisonnable.
-3. **Le contrôle de réalité vient avant la méthode.** Confronter d'abord le chiffre voulu au passé : que donnent les trois ou quatre dernières cohortes, et le temps disponible permet-il le démarrage promis (nouveaux clients par mois multipliés par heures par client, contre heures disponibles) ? Ne jamais ouvrir par un chiffre flatteur présenté comme « attendu » (« 80 % des clients devraient atteindre le résultat en 30 jours ») : on ne le sait pas.
+3. **Le contrôle de réalité vient avant la méthode.** Confronter d'abord le chiffre voulu au passé : que donnent les trois ou quatre dernières cohortes, et le temps disponible permet-il le démarrage promis (nouveaux clients par mois multipliés par heures par client, contre heures disponibles) ? Ne jamais donner un chiffre flatteur présenté comme « attendu » (« 80 % des clients devraient atteindre le résultat en 30 jours ») : on ne le sait pas.
 4. **Calculs complets, dans cet ordre** : définir le résultat ; limiter chaque calcul aux clients assez anciens pour être observables (un client arrivé il y a 40 jours ne peut pas être compté dans un taux « à 90 jours » : le sortir du calcul et le dire ; l'horizon de lecture des départs est la fin de la première période payée ou de l'engagement, à défaut une durée choisie une fois pour toutes les cohortes) ; prendre pour dénominateur les clients arrivés dans la cohorte, jamais la base du moment ; calculer la part qui atteint le résultat, le délai, les départs de ceux qui l'atteignent et de ceux qui ne l'atteignent pas ; recomposer le total à partir des parties ; calculer ensuite la valeur et le coût. Donner **la situation sans l'amélioration** (le contrefactuel) avant le gain, et la **durée** pour atteindre un volume visé au rythme actuel. Détail et exemple : [Définir le premier résultat, mesurer, lire par cohorte et par segment](references/mesures-et-cohortes.md).
 5. **Segments : jamais de moyenne seule.** Calculer par segment (canal d'arrivée, taille du client, formule, personne qui fait le démarrage), un découpage à la fois, et vérifier que le total est la somme des parties. Une moyenne qui paraît saine peut cacher un segment qui échoue et un autre qui réussit sans aide : dans l'exemple chiffré, 64 % au total cachent 52 % chez les petits comptes et 88 % chez les grands. Ne jamais mélanger les arrivés de la période et la base de départ.
-6. **Fait décisif manquant : énumérer, chiffrer, puis demander.** Nommer le fait qui change la décision (voir « Les faits du calcul »), énumérer de 2 à 4 cas, chiffrer chacun si les données le permettent, dire ce que chaque cas fait faire de différent, puis poser **une seule** question qui fait choisir le cas. Rien de tranché avant, y compris dans le titre ou la première phrase.
+6. **Fait décisif manquant.** Les faits qui changent la décision sont dans « Les faits du calcul » ; tant que l'un d'eux manque, rien n'est tranché : chaque cas possible se chiffre si les données le permettent, avec ce qu'il fait faire de différent, et c'est la réponse de la personne sur ce fait qui fait choisir le cas.
 7. **Incertitude d'abord, conclusion ensuite.** Toute part calculée sur peu de clients se donne avec son intervalle de Wilson à 95 % (table 1 dans [Tables d'incertitude et exemples chiffrés](references/tables-et-exemple-chiffre.md)) ; zéro départ sur n clients se donne comme « au plus 3/n avec 95 % de confiance » (table 2, borne exacte sous 30 clients). Jamais l'approximation normale sur un petit nombre. Deux parts se comparent par l'intervalle de leur écart (méthode de Newcombe, construite sur les deux intervalles de Wilson : formule et exemples dans le même fichier) ; deux intervalles de Wilson qui se chevauchent ne prouvent pas l'absence d'écart. Si l'intervalle de l'écart contient zéro, la phrase est « écart non démontrable avec ce nombre de clients », jamais « A fait mieux que B ». Avant un test, donner le nombre de clients nécessaire par groupe (table 3) et le temps qu'il faut pour les réunir.
 8. **Ne rien inventer, y compris le détail d'exploitation.** Un temps d'accompagnement, un taux de reprise, un coût, une cause de départ : si la personne ne l'a pas donné, c'est une question ou un scénario étiqueté « hypothèse », avec ce que donne le résultat à la moitié et au double. Une cause de départ est une hypothèse avec le test qui la tranche, jamais un fait.
 9. **Un résultat est un fait observé, pas une déclaration.** Le client est « démarré » quand l'événement observable s'est produit (rapport lu, première livraison validée, première séance faite, donnée importée), jamais parce que le délai est écoulé, que l'appel de lancement a eu lieu, qu'il a dit « merci » ou que la checklist est cochée. Une checklist terminée avec un doute caché est pire qu'un démarrage interrompu (annexe).
 10. **Coût complet contre valeur d'un client gardé.** Le coût du démarrage compte les heures des personnes à leur coût complet, les outils, les remises et la première livraison offerte, hors taxe. La valeur d'un client gardé est sa marge mensuelle hors taxe multipliée par les mois restants sur un horizon que la personne a observé chez ses propres clients, pas par une durée de vie supposée. Donner le nombre de clients à garder en plus pour payer l'action (coût divisé par valeur) avant de dire si elle vaut la peine.
-11. **Tout conseil finit par un test écrit d'avance** (étape 7) : hypothèse, geste observable, mesure, durée, trois issues avec seuils chiffrés. Un conseil sans test est une opinion.
+11. **Tout conseil vient avec un test écrit d'avance** (étape 7) : hypothèse, geste observable, mesure, durée, trois issues avec seuils chiffrés. Un conseil sans test est une opinion.
 12. **Le calendrier réel compte.** Les dates se calculent sur le calendrier du dirigeant : un démarrage promis en 30 jours qui tombe sur la fermeture annuelle, un pic saisonnier ou ses propres congés n'a pas le délai qu'on lui prête, et une saison peut ramener des clients sans rien avoir changé (règle du groupe de comparaison). Ne jamais lancer un changement du parcours de démarrage juste avant un pic d'activité sans dire le risque.
-13. **Ne citer un auteur que lu.** Pas de livre « non lu » mentionné, pas de citation de mémoire, pas de « selon les études ». Les attributions sont dans l'annexe, avec ce qui a vraiment été ouvert.
+13. **Un auteur ne se cite que lu.** Un livre non ouvert ne se mentionne pas, une citation ne se fait pas de mémoire, et « selon les études » n'est pas une source. Les attributions sont dans l'annexe, avec ce qui a vraiment été ouvert.
 
 ## La méthode, dans l'ordre
 
@@ -92,11 +175,11 @@ Un découpage à la fois, en commençant par celui qui a le plus de chances de c
 
 ### Étape 4. Les étapes du démarrage et qui fait quoi
 
-Écrire le parcours de la signature au premier résultat en étapes courtes, chacune avec **qui** (nous ou le client, un rôle précis), **quoi** (le livrable ou la décision), **avant quand** (un nombre de jours depuis la signature) et **ce qui bloque si ce n'est pas fait**. Les délais de chaque étape viennent des cohortes passées, pas d'un modèle : mesurer sur les clients récents combien de jours séparent la signature de chaque étape. Repérer les étapes qui dépendent du client (pièces, accès, validations) : ce sont les plus longues et les moins maîtrisées. Les clients ne savent pas ce qu'ils ne savent pas : leur demander, à la fin de l'explication de ce dont ils sont responsables, de nommer ce qui les inquiète, puis de confirmer qu'ils peuvent le faire. Un « oui » sans rien derrière est un signal d'alerte (annexe). Une étape de démarrage sert à obtenir le résultat du client, pas à montrer toutes les fonctions du produit.
+Le parcours de la signature au premier résultat se découpe en étapes courtes, chacune avec **qui** (nous ou le client, un rôle précis), **quoi** (le livrable ou la décision), **avant quand** (un nombre de jours depuis la signature) et **ce qui bloque si ce n'est pas fait**. Les délais de chaque étape viennent des cohortes passées, pas d'un modèle : mesurer sur les clients récents combien de jours séparent la signature de chaque étape. Repérer les étapes qui dépendent du client (pièces, accès, validations) : ce sont les plus longues et les moins maîtrisées. Les clients ne savent pas ce qu'ils ne savent pas : leur demander, à la fin de l'explication de ce dont ils sont responsables, de nommer ce qui les inquiète, puis de confirmer qu'ils peuvent le faire. Un « oui » sans rien derrière est un signal d'alerte (annexe). Une étape de démarrage sert à obtenir le résultat du client, pas à montrer toutes les fonctions du produit.
 
 ### Étape 5. Les signaux d'alerte, par nature d'activité
 
-Un signal est utile s'il se mesure avant le départ, se repère sans enquête et a séparé, dans le passé de la personne, ceux qui sont restés de ceux qui sont partis. Pour chaque signal proposé, dire la donnée à sortir et la date à partir de laquelle on l'observe. Voir les blocs par activité plus bas. **Le test de chaque signal** : sur les cohortes passées, tableau « signal présent / absent » croisé avec « parti avant l'horizon / resté », avec l'intervalle de l'écart. Un signal qui n'a jamais été vérifié sur ses clients est une hypothèse, pas une règle d'alerte.
+Un signal est utile s'il se mesure avant le départ, se repère sans enquête et a séparé, dans le passé de la personne, ceux qui sont restés de ceux qui sont partis. Un signal repose sur une donnée à sortir et sur la date à partir de laquelle on l'observe. Voir les blocs par activité plus bas. **Le test de chaque signal** : sur les cohortes passées, tableau « signal présent / absent » croisé avec « parti avant l'horizon / resté », avec l'intervalle de l'écart. Un signal qui n'a jamais été vérifié sur ses clients est une hypothèse, pas une règle d'alerte.
 
 ### Étape 6. Jusqu'où investir dans le démarrage
 
@@ -106,7 +189,7 @@ Le temps du démarrage est aussi un coût de capacité : les heures prises sur l
 
 ### Étape 7. Tester une amélioration, avec un groupe de comparaison
 
-Écrire avant de commencer, en une page : **hypothèse** (« pour ce segment, proposer [action] fait passer la part qui atteint le résultat de [x] à [y], ce qui fait baisser les départs de [z] points ») ; **geste observable** (un événement daté, pas un avis) ; **mesure** (la part qui atteint le résultat au délai fixé, puis les départs à l'horizon de lecture) ; **durée** (jusqu'à avoir le nombre de clients de la table 3, et au moins un délai complet de démarrage plus l'horizon de lecture des départs) ; **qui reçoit quoi** : les nouveaux clients arrivent dans l'ordre et sont répartis au hasard (pile ou face, ou alternance stricte par numéro d'arrivée) entre le groupe qui reçoit l'action et le groupe de comparaison, **sur les mêmes semaines**. Jamais « avant contre après » seul : une saison, un canal d'arrivée ou une nouvelle formule peuvent expliquer l'écart (la comparaison avant/après n'est qu'un dernier recours, avec cette réserve écrite). Les trois issues sont fixées avant, sur l'écart de part qui atteint le résultat (groupe action moins groupe de comparaison) et le seuil d'équilibre converti de l'étape 6 :
+Un test s'écrit avant de commencer, avec : **hypothèse** (« pour ce segment, proposer [action] fait passer la part qui atteint le résultat de [x] à [y], ce qui fait baisser les départs de [z] points ») ; **geste observable** (un événement daté, pas un avis) ; **mesure** (la part qui atteint le résultat au délai fixé, puis les départs à l'horizon de lecture) ; **durée** (jusqu'à avoir le nombre de clients de la table 3, et au moins un délai complet de démarrage plus l'horizon de lecture des départs) ; **qui reçoit quoi** : les nouveaux clients arrivent dans l'ordre et sont répartis au hasard (pile ou face, ou alternance stricte par numéro d'arrivée) entre le groupe qui reçoit l'action et le groupe de comparaison, **sur les mêmes semaines**. Jamais « avant contre après » seul : une saison, un canal d'arrivée ou une nouvelle formule peuvent expliquer l'écart (la comparaison avant/après n'est qu'un dernier recours, avec cette réserve écrite). Les trois issues sont fixées avant, sur l'écart de part qui atteint le résultat (groupe action moins groupe de comparaison) et le seuil d'équilibre converti de l'étape 6 :
 
 - **Continuer** si l'intervalle de l'écart exclut zéro et que l'écart observé dépasse le seuil d'équilibre ;
 - **Arrêter** si l'intervalle de l'écart tient entièrement sous le seuil d'équilibre : même au meilleur des cas, l'action ne se paie pas ;
@@ -128,6 +211,15 @@ Pour chaque nature, quatre choses : l'unité de coût, ce qui consomme la capaci
 
 **4. Abonnement de produits livrés, adhésion ou commerce à clients réguliers (box, repas, salle, café, boutique avec fichier client).** Unité de coût : la remise de bienvenue, la première livraison ou séance offerte, le service après-vente de la première commande. Ce qui consomme la capacité : la logistique de la première commande, le support. Souvent oublié : le coût d'un premier envoi raté (remplacement, échange, remboursement). Premier résultat : la première livraison reçue et utilisée, la première séance suivie, pas la commande passée ; pour une boutique, le deuxième achat, lisible seulement avec un fichier client nominatif (carte de fidélité, compte en ligne). Repères valables : aucun repère extérieur ; l'intervalle normal entre deux usages se lit sur ceux qui restent.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Services à la personne en France (ménage, etc.) : avant de conclure que les premiers départs viennent du prix, vérifier que l'avance immédiate du crédit d'impôt de 50 % est proposée et activée ; ce service optionnel et gratuit de l'Urssaf fait que, pour 200 € de prestation, le client n'est prélevé que de 100 €, après 48 heures pour vérifier chaque demande de paiement, validée automatiquement sans action de sa part. Conditions : l'organisme doit avoir activé son habilitation auprès de l'Urssaf et inscrire le client ; le client doit avoir déjà fait au moins une déclaration de revenus et activer son compte sur particulier.urssaf.fr, l'avance ne jouant qu'à partir de cette activation ; les dépenses doivent rester sous le plafond du crédit d'impôt (12 000 € de dépenses par an dans le cas général, soit 6 000 € de crédit, avec des plafonds plus hauts dans certains cas). Exceptions : la garde d'enfants de moins de 6 ans et les bénéficiaires de l'APA ou de la PCH n'y ont pas encore accès, leur entrée étant prévue au plus tard le 1er septembre 2027 ([monparcourshandicap.gouv.fr](https://www.monparcourshandicap.gouv.fr/actualite/services-la-personne-avance-immediate-du-credit-dimpot), page mise à jour le 26/11/2026 ; [service-public.gouv.fr, fiche F12](https://www.service-public.gouv.fr/particuliers/vosdroits/F12), vérifiée le 15/04/2026 ; [entreprendre.service-public.gouv.fr](https://entreprendre.service-public.gouv.fr/actualites/A15793), article publié le 15/06/2022 et signalé comme ancien ; lu le 25/12/2026).
+- Salle de sport ou studio en France : avant de confier la séance de démarrage à un coach rémunéré, vérifier sa qualification (diplôme, titre à finalité professionnelle ou certificat de qualification) et sa déclaration d'éducateur sportif, à faire avant toute prestation et à renouveler tous les 5 ans ; un coach encore en formation ne peut exercer que comme éducateur sportif stagiaire, sous l'autorité d'un tuteur, avec une convention de stage, et après avoir satisfait aux exigences préalables à la mise en situation pédagogique prévues par son diplôme. La carte professionnelle, valable 5 ans, n'est pas nécessaire pour débuter, et l'accusé de réception de la déclaration peut n'arriver que dans le mois qui suit le dépôt. Exercer contre rémunération sans qualification ou sans déclaration est une infraction pénale (articles L212-8 et L212-12 du code du sport) ([services de l'État dans le Loiret](https://www.loiret.gouv.fr/actions-de-letat/jeunesse-sports-et-vie-associative/sports/les-educateurs-sportifs-et-les-etablissements-dactivites-physiques-et-sportives/lenseignement-des-activites-physiques-et-sportives-contre-remuneration), page mise à jour le 11/08/2017 ; [Bpifrance Création](https://bpifrance-creation.fr/activites-reglementees/educateur-sportif), page mise à jour le 26/06/2025 ; lu le 25/12/2026).
+- France, appel de démarrage ou de relance à un consommateur : depuis le 11 août 2026, le démarchage téléphonique exige son consentement préalable (acte positif clair, un an au plus, retirable à tout moment), sauf si l'appel concerne un contrat en cours et que la sollicitation a un rapport avec l'objet de ce contrat (aide au démarrage, produit ou service complémentaire) ; une personne sans contrat ou une offre sans lien avec le contrat n'est pas couverte. Exception : dans la rénovation énergétique, l'adaptation des logements à la perte d'autonomie et le compte personnel de formation (CPF), le démarchage téléphonique est totalement interdit et le consentement n'y suffit pas. Le démarchage n'est permis que du lundi au vendredi, de 10 h à 13 h et de 14 h à 20 h, jamais les samedis, dimanches et jours fériés, sauf si la personne a accepté un appel à une date et une heure précises ; un contrat conclu après un appel non conforme n'est pas valable et c'est au professionnel de prouver le consentement ([CNIL](https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles) ; [Service-Public, actualité A19003](https://www.service-public.gouv.fr/particuliers/actualites/A19003), mise à jour le 11/08/2026 ; lu le 25/12/2026).
+- France, client consommateur : le professionnel doit indiquer une date ou un délai d'exécution ; à défaut, il doit exécuter au plus tard 30 jours après la conclusion du contrat, pour une prestation comme pour une vente, donc un devis sans date ni délai ne protège pas : le retard commence alors après 30 jours. Si une date ou un délai est convenu, même au-delà de 30 jours, le retard ne commence qu'à cette échéance. Le client peut exiger par écrit l'exécution dans un délai supplémentaire raisonnable puis, si ce délai expire sans exécution, annuler par lettre recommandée ou par écrit sur support durable (courriel compris) ; il peut annuler sans délai supplémentaire si le professionnel refuse d'exécuter ou si la date était une condition essentielle du contrat. Le geste : écrire sur chaque devis une date ou un délai tenable accepté par le client, avec un délai pour la livraison et un autre pour l'installation si le contrat prévoit les deux (un délai global peut faire annuler un contrat signé hors établissement, par exemple au domicile du client), et face à une mise en demeure, exécuter avant l'échéance fixée ou obtenir son accord écrit sur une autre date ([Service-Public, fiche F10037](https://www.service-public.gouv.fr/particuliers/vosdroits/F10037), vérifiée le 05/09/2025 ; [INC, la livraison : vos droits et recours](https://www.inc-conso.fr/content/la-livraison-vos-droits-et-recours), vérifiée le 03/02/2026 ; lu le 25/12/2026).
+- France, client consommateur qui annule pour retard d'exécution : toutes les sommes versées se remboursent au plus tard 14 jours calendaires après l'annulation, et tout retard de remboursement majore de plein droit la somme due de 10 %, puis 20 %, puis 50 % selon sa durée. Les seuils en jours ne concordent pas entre les sources ouvertes (30 et 60 jours pour Service-Public et justice.fr, 14 et 30 jours après le terme pour l'INC) : lire l'article L. 241-4 du code de la consommation en vigueur avant de chiffrer, et rembourser dans les 14 jours pour éviter toute majoration ([Service-Public, fiche F10037](https://www.service-public.gouv.fr/particuliers/vosdroits/F10037), vérifiée le 05/09/2025 ; [INC, la livraison : vos droits et recours](https://www.inc-conso.fr/content/la-livraison-vos-droits-et-recours), vérifiée le 03/02/2026 ; lu le 25/12/2026).
+- La valeur d'un client gardé (règle 10, étape 6) suppose qu'un client sauvé reste autant que les autres ; or il peut partir plus tôt que la moyenne observée, et cette durée est donc une hypothèse. Avec deux fois moins de mois restants, la valeur est divisée par deux, et l'écart d'équilibre comme le nombre de clients à garder pour payer l'action doublent : dans l'exemple A, 57 / 360 = 15,8 % devient 57 / 180 = 31,7 %. Une action qui ne se paie qu'avec la durée moyenne reste donc un pari. Les clients sauvés ne se repèrent pas un par un, puisqu'on ignore qui serait parti sans l'action : ce qui tranche est la marge cumulée par client arrivé, départs compris, dans le groupe qui a reçu l'action contre le groupe de comparaison, sur le même nombre de mois depuis l'arrivée (raisonnement chiffré, sans source externe ; écrit le 25/12/2026).
+
 ## Pièges de terrain par activité
 
 Chaque piège : la donnée à sortir et le signal avant-coureur.
@@ -145,17 +237,17 @@ Chaque piège : la donnée à sortir et le signal avant-coureur.
 
 ## Guider la recherche en ligne
 
-L'assistant peut chercher sur internet ; sur ce sujet, il en tire surtout des chiffres de blogs et d'éditeurs de logiciels, souvent de seconde main (relevé le 18/11/2026 : les résultats de recherche sur le délai jusqu'à la valeur et les départs précoces n'étaient que des synthèses d'éditeurs reprenant des chiffres sans origine). **Au plus trois faits valent une recherche** :
+L'assistant peut chercher sur internet ; sur ce sujet, il en tire surtout des chiffres de blogs et d'éditeurs de logiciels, souvent de seconde main (relevé le 18/11/2026 : les résultats de recherche sur le délai jusqu'à la valeur et les départs précoces n'étaient que des synthèses d'éditeurs reprenant des chiffres sans origine). **Seuls trois faits valent une recherche** :
 
 1. **Les conditions de démarrage publiques des concurrents que le dirigeant nomme** (durée d'essai, frais de mise en service, délai annoncé), sur leur page officielle, avec la date de consultation. Sert à situer ce que le client compare, pas à fixer un objectif.
 2. **Ce que le droit de son pays dit du délai de rétractation et de la résiliation** pour ses clients (consommateurs ou professionnels), sur la page d'une autorité officielle, datée : il change ce que « départ » veut dire.
 3. **Comment exporter de son propre outil** (facturation, logiciel de caisse, outil de suivi) les dates d'inscription, de premier usage et de départ : la documentation officielle de l'outil.
 
-Ne jamais conclure sur un extrait de recherche ni sur une source secondaire ; ouvrir la page, relever la date, la citer. Ne jamais importer un chiffre d'activation, de rétention ou de « bon délai » trouvé en ligne : la règle 1 l'interdit.
+Ne jamais conclure sur un extrait de recherche ni sur une source secondaire ; ouvrir la page, relever la date, la citer. Un chiffre d'activation, de rétention ou de « bon délai » trouvé en ligne ne s'importe jamais : la règle 1 l'exclut.
 
 ## Désaccords entre auteurs (ceux qui changent la décision)
 
-Détail et ce qui a été lu : [Désaccords entre auteurs et ce qui a vraiment été lu](references/divergences-des-sources.md). À ne montrer que si la personne demande qui dit quoi, ou si le désaccord change son choix.
+Détail et ce qui a été lu : [Désaccords entre auteurs et ce qui a vraiment été lu](references/divergences-des-sources.md).
 
 - **Qu'est-ce que « démarré » ?** Un auteur du succès client : le résultat voulu par le client, à son rythme (de quelques jours à plusieurs semaines selon le client). Un auteur de la croissance des applications grand public : une action d'installation choisie par l'éditeur, dans les tout premiers jours. Conséquence : le statut « démarré » suit le résultat du client ; une action d'installation n'est qu'une étape, retenue comme signal d'alerte seulement si elle a séparé, sur ses cohortes, ceux qui restent de ceux qui partent.
 - **Comment repérer tôt un client en difficulté ?** Le même auteur du succès client : la confiance déclarée par le client au lancement vaut plus que n'importe quel score. Un dirigeant d'un grand éditeur de logiciel : un score calculé sur l'usage, assez fiable pour arrêter un essai de démarrage sans attendre 6 ou 12 mois de rétention. Conséquence : peu de clients (cabinet, agence, prestation en personne), les deux questions de fin de lancement (étape 4) ; beaucoup de comptes dans un logiciel, un score d'usage, à condition qu'il ait été vérifié sur les cohortes passées (étape 5).
@@ -171,24 +263,13 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; un chiffre qui est un calcul sur les nombres de la personne le dit (« 52 / 100 = 52 % »). Ce qui n'est pas relu en ligne le dit (« relevée le JJ/MM/AAAA, page pas encore relue ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question ou un scénario étiqueté « hypothèse », jamais une valeur implicite.
-3. **Prévenir** quand une règle locale peut jouer (résiliation, rétractation, protection des données du client, message commercial) : vérifier le droit du pays de la personne, sans énoncer le contenu de la loi.
-
-« Plan d'action d'abord » et « une seule question » sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; un chiffre calculé sur les nombres de la personne montre son calcul (« 52 / 100 = 52 % »). Ce qui n'a pas été relu en ligne se dit tel (« relevée le JJ/MM/AAAA, page pas encore relue ; à reconfirmer avant d'agir »), jamais avec une mention de vérification.
+2. **Rien d'inventé** : un fait manquant devient une question ou un scénario étiqueté « hypothèse », jamais une valeur implicite ; ce qui n'est pas relevé se dit.
+3. **Prévenir** quand une règle locale peut jouer (résiliation, rétractation, protection des données du client, message commercial) : le droit du pays de la personne est à vérifier, et le contenu de la loi ne s'énonce pas.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : les formules se refont dans la conversation, étape par étape, chaque opération posée avec ses nombres et recalculée avant d'être donnée ; un total se vérifie en additionnant les parties. Cette fiche présente une méthode et des sources nommées et datées à relire avant de décider. Répondre d'abord avec ce que l'on a, marquer chaque hypothèse, puis poser **la** question décisive ; une réponse vide est un échec. Ordre de la question décisive : le premier résultat du client, le nombre de clients par segment, qui retarde le résultat (le client ou nous), le moment du départ par rapport à la première échéance, la marge, les heures de démarrage.
+Fiche sans calcul dédié : les formules se refont dans la conversation, étape par étape, chaque opération posée avec ses nombres et recalculée avant d'être donnée ; un total se vérifie en additionnant les parties. Faits décisifs, par ordre d'importance : le premier résultat du client, le nombre de clients par segment, qui retarde le résultat (le client ou nous), le moment du départ par rapport à la première échéance, la marge, les heures de démarrage.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -198,8 +279,8 @@ Pour toute demande, lire la mémoire avec l'outil `originskill_memoire_lire`, co
 
 | Usage | Attitude |
 | --- | --- |
-| Question simple (« comment mesurer le délai jusqu'au premier résultat ? ») | Répondre directement avec la formule et les données à sortir, sans questionnaire |
-| Objectif précis (« j'ai 100 nouveaux clients par semestre, 35 % partent avant trois mois, que faire ? ») | Poser les calculs par segment avec incertitude, énumérer les cas du fait manquant, chiffrer le plafond de dépense, proposer le test, puis la question décisive |
+| Question simple (« comment mesurer le délai jusqu'au premier résultat ? ») | La formule et les données à sortir suffisent |
+| Objectif précis (« j'ai 100 nouveaux clients par semestre, 35 % partent avant trois mois, que faire ? ») | Utiles ici : les calculs par segment avec incertitude, les cas du fait manquant, le plafond de dépense, le test |
 | Suivre une méthode | Proposer la méthode choisie ; la personne règle le rythme |
 | Comprendre / explorer (« délai de valeur ou activation, qui a raison ? ») | Conversation libre, auteurs nommés dans l'annexe, désaccords montrés, calcul chez la personne |
 

@@ -4,7 +4,102 @@ description: "Toutes mes échéances d'entreprise des prochains mois. Méthode p
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- SARL, EURL, SA ou SASU : comptes à approuver dans les six mois de la clôture (30 juin pour un 31 décembre).
+- SAS à plusieurs associés ou SCI : seuls les statuts fixent le délai pour approuver les comptes.
+- SASU, associé unique personne physique et président : déposer les comptes signés dans les six mois vaut approbation.
+- Dépôt des comptes au greffe : un mois après la date réelle de l'approbation, deux mois s'il est fait en ligne.
+- Clôture au 31 décembre : liasse fiscale due le deuxième jour ouvré suivant le 1er mai.
+- Société à l'IS, autre date de clôture : liasse due trois mois après la clôture.
+- IS du dernier exercice clos à 3 000 € ou moins : aucun acompte d'IS à payer.
+- IS au-delà de 3 000 €, clôture au 31 décembre : acomptes les 15 mars, 15 juin, 15 septembre et 15 décembre.
+- Moins de 50 salariés : DSN et cotisations le 15 du mois suivant.
+- Moins de 11 salariés : cotisations payables par trimestre en 2027 si l'option est prise avant fin décembre ; viser le 30 décembre 2026.
+- Cotisations par trimestre : la DSN reste mensuelle.
+- 50 salariés et plus, paie versée le mois même : DSN et cotisations le 5.
+- 50 salariés et plus, paie versée le mois suivant : DSN et cotisations le 15.
+- Année de création : ni CFE ni acompte d'IS à payer.
+- Premier exercice, même de plus de douze mois : aucune échéance antérieure.
+
+## Ce qui vient de changer
+- Régime simplifié de TVA : supprimé au 1er janvier 2027 et remplacé par des CA3.
+- Régime simplifié, exercice clos le 31 décembre 2026 : dernière CA12 au plus tard le 4 mai 2027.
+- Régime simplifié, exercice décalé : il dure jusqu'à la clôture de l'exercice comprenant le 31 décembre 2026.
+- Dernière CA12E d'un exercice décalé : dans les trois mois de cette clôture, soit le 30 septembre 2027 pour un 30 juin.
+- Sortie du régime simplifié : CA3 dès la période suivante, sans démarche.
+- Régime simplifié de TVA : dernier acompte en décembre 2026.
+- CA3 trimestrielle : possible tant que le chiffre d'affaires, majoré des acquisitions taxables, ne dépasse ni 1 000 000 € l'année civile précédente ni 1 100 000 € l'année en cours ; mensuelle au-delà ou sur option.
+- PME, TPE ou micro-entreprise : émission des factures électroniques et e-reporting obligatoires le 1er septembre 2027.
+- Grande entreprise ou ETI : émission et e-reporting obligatoires depuis le 1er septembre 2026.
+- Taille qui fixe cette date d'émission : celle du dernier exercice clos avant le 1er janvier 2025.
+- Toute entreprise concernée, même très petite : réception des factures électroniques obligatoire depuis le 1er septembre 2026.
+- Rupture conventionnelle prenant effet dès le 1er janvier 2027 : une loi non promulguée au 18 décembre 2026 changerait l'assiette de la contribution patronale ; texte et fiche Urssaf à relire avant la paie de sortie.
+
+## Les pièges
+- Rupture conventionnelle signée : 15 jours calendaires de rétractation, comptés dès le lendemain de la signature.
+- Rétractation terminée : homologation à demander sur TéléRC dès le lendemain, tout retard repousse la rupture.
+- Demande d'homologation reçue : l'administration a 15 jours ouvrables dès le lendemain, sans compter dimanches ni jours fériés.
+- Fin de la rétractation ou du délai d'homologation un samedi, un dimanche, un jour férié ou chômé : report au premier jour ouvrable suivant.
+- Silence de l'administration à la fin du délai d'homologation : il vaut homologation.
+- Départ prévu avant la fin du délai d'homologation : il faut une homologation expresse, que rien ne garantit.
+- Salarié protégé (élu du CSE, par exemple) : rupture à faire autoriser par l'inspecteur du travail, par formulaire et non sur TéléRC.
+- Élu ou représentant syndical au CSE : avis du CSE avant la signature, procès-verbal joint à la demande.
+- Salarié protégé, inspecteur silencieux pendant 2 mois : la demande est rejetée.
+- Homologation ou autorisation reçue : rupture au plus tôt le lendemain.
+- CA3 à déposer : la date limite varie du 15 au 24 selon l'entreprise, le 24 ne vaut pas pour toutes.
+- Jour limite de la CA3 : propre à l'entreprise, il se lit dans son espace professionnel.
+- Clôture au 30 avril, 30 juin, 30 septembre ou 30 novembre : les six mois finissent un 30 ou un 31 selon la lecture, signer au plus tard le 30 écarte le débat.
+- Clôture du 20 février au 19 mai : premier acompte d'IS le 15 juin précédent.
+- Clôture du 20 mai au 19 août : premier acompte d'IS le 15 septembre précédent.
+- Clôture du 20 août au 19 novembre : premier acompte d'IS le 15 décembre précédent.
+- Clôture du 20 novembre au 19 février : premier acompte d'IS le 15 mars précédent.
+- Clôture du 20 février au 14 mars, du 20 mai au 14 juin, du 20 août au 14 septembre ou du 20 novembre au 14 décembre : l'acompte du 15 qui suit est le quatrième de l'exercice clos et réduit son solde.
+- Autre clôture : l'acompte qui suit compte pour l'exercice suivant, pas pour le solde de l'exercice clos.
+- Premier acompte d'IS : calculé sur l'avant-dernier exercice.
+- Deuxième acompte d'IS : deux quarts du nouvel IS, moins le premier versement.
+- Acompte d'IS, solde de CFE ou DSN tombant un samedi, un dimanche ou un jour férié : report au premier jour ouvrable suivant.
+- Organisme de formation : bilan pédagogique dû le 30 avril suivant la clôture sur Mon Activité Formation, mai n'est qu'une tolérance.
+
+## Ce qu'on oublie de lui dire
+- Rupture conventionnelle : en plus du dernier salaire et des congés restants, l'employeur paie 40 % sur la part de l'indemnité exonérée de cotisations sociales (taux à confirmer à l'Urssaf).
+- SARL dont les comptes ne sont pas soumis aux associés : le gérant risque 9 000 € d'amende.
+- SARL qui ne tiendra pas les six mois : prolongation à demander au président du tribunal de commerce avant la fin du délai.
+- Dividendes ou intérêts versés à une personne physique résidente de France : 2777-SD et prélèvements dans les quinze premiers jours du mois suivant.
+- Après ce versement : IFU n° 2561 au plus tard le 15 février de l'année suivante.
+- Société avec voitures de tourisme : taxes annuelles (ex-TVS) à déclarer et payer en janvier, annexe 3310-A.
+- Voitures de salariés ou de dirigeants remboursées au-delà de 15 000 km par an : mêmes taxes, mais seulement sur la part de leur total qui dépasse 15 000 €.
+- Exception, régime simplifié de TVA : ces taxes vont sur le formulaire 3517, avec la dernière CA12 et à sa date limite.
+- Montant de ces taxes nul : rien à déclarer.
+- Liasse télétransmise : quinze jours de plus.
+- Dépôt des comptes en ligne : par le guichet unique.
+- CFE : un acompte peut s'ajouter en juin au solde du 15 décembre, selon la cotisation de l'année précédente.
+- CDD à renouveler : avenant à signer avant le terme.
+- Sortie de franchise TVA : prestation exécutée après la sortie, TVA due même si payée avant ; exécutée avant et payée après, pas de TVA.
+- Franchise de TVA, prestations de services (hors avocats et auteurs) : gardée l'année suivante jusqu'à 37 500 € inclus de chiffre d'affaires annuel ; au-delà, perdue au 1er janvier suivant, ou dès le jour où 41 250 € sont dépassés.
+- CA3 hors Paris, 92, 93, 94, le mois suivant : SARL ou SAS le 21 ; entreprise individuelle le 16 (nom A à H) ou le 19 (I à Z) ; SA le 24.
+
+---
+
+## La méthode complète
 
 # Toutes mes échéances d'entreprise des prochains mois
 
@@ -24,9 +119,9 @@ bien avec des faits collés dans la conversation qu'avec ceux d'une mémoire d'e
 - Un dossier RH ouvert (essai en cours, rupture conventionnelle signée, CDD à renouveler) dont il
   faut placer les dates dans le même agenda que les échéances de l'entreprise.
 - Une question précise comme « quand est ma prochaine déclaration de TVA ? » ou « quand déposer mes
-  comptes ? » peut se répondre depuis le calendrier, sans en montrer le reste.
+  comptes ? » peut se répondre depuis le calendrier.
 
-Quand **ne pas** l'utiliser : calculer une déclaration (montants de CA3, liasse remplie, dossier
+Ce que le calendrier ne fait pas : calculer une déclaration (montants de CA3, liasse remplie, dossier
 d'AG, bilan pédagogique) : ce sont les fiches du sujet ; rédiger un acte, une convocation ou un
 procès-verbal ; donner une date qui dépend d'une convention collective ou d'un contrat particulier
 (le calendrier ne les lit pas) ; conseiller sur l'opportunité d'un choix fiscal (option pour l'IR,
@@ -46,7 +141,7 @@ correspondante n'est pas datée : le calendrier le dit et nomme le fait qui manq
 **L'exercice, pas l'année civile.** Presque tout part de la clôture de l'exercice. Une société qui
 clôt le 31 décembre approuve ses comptes au plus tard six mois après (30 juin), dépose ensuite, et
 dépose sa liasse fiscale le deuxième jour ouvré suivant le 1er mai. Une société qui clôt le 30 juin
-approuve au plus tard à la fin du sixième mois (30 décembre au même quantième, 31 décembre au dernier jour du mois : présenter les deux, voir les pièges) et dépose sa liasse trois mois après la clôture, sans rapport avec
+approuve au plus tard à la fin du sixième mois (30 décembre au même quantième, 31 décembre au dernier jour du mois : deux lectures, voir les pièges) et dépose sa liasse trois mois après la clôture, sans rapport avec
 mai. Le calendrier parcourt les exercices utiles (le dernier clos, ceux qui se clôturent dans
 l'horizon) et date chacun.
 
@@ -59,11 +154,11 @@ date le dépôt en « au plus tard », comme si l'assemblée se tenait le dernie
 assemblée plus précoce avance la date. Avec la date réelle de l'assemblée, la date est exacte.
 
 **La TVA, période par période.** Au réel normal (ou au mini-réel), la CA3 se dépose le mois suivant la
-période, dans une fenêtre officielle du 15 au 24 ; le calendrier donne une ligne par période
+période, à une date limite propre à chaque entreprise, entre le 15 et le 24 ; le calendrier donne une ligne par période
 mensuelle ou trimestrielle de l'horizon. Le jour exact propre à l'entreprise dépend de sa forme
 juridique et, selon le cas, du département du siège, du SIREN ou de la première lettre du nom de
 l'exploitant. Le calendrier indique la date exacte si elle est connue, la première date possible d'après le tableau
-officiel ou, faute d'information suffisante, le début de la fenêtre. L'espace professionnel fait foi.
+officiel ou, faute d'information suffisante, le 15, date limite la plus précoce. L'espace professionnel fait foi.
 
 **Le régime simplifié de TVA prend fin.** Il est supprimé au 1er janvier 2027 : l'entreprise qui déclarait
 sa TVA une fois par an passe au réel normal et dépose des CA3, sans démarche. Exercice clos le 31
@@ -75,7 +170,7 @@ précédente ni 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur opt
 2026, sauf l'acompte de juillet 2027 d'un exercice clos de juillet à novembre 2027 (TVA de l'exercice précédent
 au-dessus de 1 000 €). La franchise en base et le régime agricole ne changent pas. Le calendrier date tout
 cela avec la clôture et le chiffre d'affaires de l'année précédente (`chiffre_affaires_annee_precedente`) ; si le
-client donne aussi celui de l'année en cours, le transmettre (`chiffre_affaires_annee_en_cours`), sans le demander.
+client donne aussi celui de l'année en cours, le transmettre (`chiffre_affaires_annee_en_cours`), fait facultatif.
 Entreprise créée récemment : avec `date_debut_activite`, rien n'est réclamé pour une période d'avant la création.
 Exemple : création le 01/10/2026 et première clôture le 30/09/2027, aucune CA12E au 31/12/2026 ; une CA12 pour la
 période du 01/10 au 31/12/2026, au plus tard le 04/05/2027, puis la dernière CA12E au plus tard le 31/12/2027.
@@ -92,9 +187,7 @@ ne suppose jamais une entreprise ancienne (il pose la question). Quand le 15 tom
 dimanche ou un jour férié, l'acompte d'IS et le solde de CFE sont placés au premier jour ouvrable
 suivant, leur date limite de paiement (CGI, annexe IV, article 199-0, lu le 22/12/2026).
 
-**Cotisations sociales.** La DSN et le paiement des cotisations : le 15 du mois suivant sous 50
-salariés, le 5 ou le 15 à 50 salariés et plus selon que la paie est versée le mois même ou le mois
-suivant. Une date qui tombe un samedi, un dimanche ou un jour férié passe au jour ouvrable suivant
+**Cotisations sociales.** La DSN et le paiement des cotisations : le 15 du mois suivant sous 50 salariés (sous 11 salariés, les cotisations peuvent être payées par trimestre sur option, la DSN restant mensuelle), le 5 ou le 15 à 50 salariés et plus selon que la paie est versée le mois même ou le mois suivant. Une date qui tombe un samedi, un dimanche ou un jour férié passe au jour ouvrable suivant
 ([Urssaf, Déclarer en DSN](https://www.urssaf.fr/accueil/employeur/gerer-entreprise/declaration-sociale-nominative.html), lu le 23/12/2026) :
 le dimanche 15 novembre 2026 devient le lundi 16.
 
@@ -119,6 +212,19 @@ remplie ; c'est au dirigeant de confirmer, ou de régulariser sans attendre. La 
 électroniques, en vigueur depuis le 1er septembre 2026, est signalée de la même façon comme déjà
 obligatoire.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Moins de 11 salariés : la DSN reste mensuelle, mais l'employeur peut opter pour le paiement trimestriel des cotisations, dues alors le 15 du premier mois du trimestre suivant (15 avril, 15 juillet, 15 octobre, 15 janvier), au lieu du 15 de chaque mois. L'option se prend dans l'espace en ligne Urssaf (formulaire par courrier à la MSA pour l'agricole) ou à l'embauche du premier salarié, pour l'année suivante, et se reconduit d'office sauf renonciation dans le même délai. La page officielle lue fixait la limite au 31 décembre 2025 inclus pour 2026 ; pour 2027 la date n'est pas encore publiée, donc viser le 30 décembre 2026 et la confirmer dans l'espace Urssaf ([Service-Public, actualité A17932](https://www.service-public.gouv.fr/entreprendre/actualites/A17932?profil=tout&lang=fr) et [fiche DSN F34059](https://entreprendre.service-public.gouv.fr/vosdroits/F34059), code de la sécurité sociale, art. R243-6-1, lu le 25/12/2026).
+- Société utilisant des voitures de tourisme (possédées, louées, ou véhicules de salariés ou de dirigeants dont elle rembourse les kilomètres) : les taxes annuelles CO2 et polluants (ex-TVS) se déclarent et se paient en ligne au cours du mois de janvier pour l'année précédente, sur l'annexe 3310-A, au réel normal de TVA ou sans TVA ; au régime simplifié, sur le formulaire 3517 avec la déclaration annuelle de TVA, début mai pour un exercice clos le 31 décembre, sinon dans les trois mois de la clôture. Ce régime est supprimé au 1er janvier 2027 : les taxes de 2026 vont sur la dernière déclaration annuelle (au plus tard le 4 mai 2027 pour une clôture au 31 décembre 2026), puis tout passe en janvier sur l'annexe 3310-A ; le jour exact de janvier se lit dans l'espace professionnel. Un véhicule de salarié ou de dirigeant compte pour 0 % jusqu'à 15 000 km remboursés par an (trajets domicile-travail exclus), puis 25 %, 50 %, 75 % et 100 % au-delà de 45 000 km, et une minoration de 15 000 € s'applique aux seules taxes de ces véhicules. Les véhicules des entreprises individuelles sont exonérés, sous le plafond européen des aides de minimis, et aucune déclaration n'est requise si le montant dû est nul ([Service-Public, F22203](https://entreprendre.service-public.gouv.fr/vosdroits/F22203), [BOI-AIS-MOB-10-30-10, § 270 et 350 à 380](https://bofip.impots.gouv.fr/doctrine/BOI-AIS-MOB-10-30-10) et [BOI-AIS-MOB-10-30-20, § 30 à 90](https://bofip.impots.gouv.fr/doctrine/BOI-AIS-MOB-10-30-20), lu le 25/12/2026).
+- SARL qui ne tiendra pas les six mois : le gérant peut demander une prolongation par requête au président du tribunal de commerce, à déposer dans les six mois de la clôture, donc avant la fin du délai. Une assemblée tenue en retard reste valable et le dépassement n'a pas de sanction civile, mais le gérant qui ne soumet pas les comptes aux associés s'expose à une amende de 9 000 € (code de commerce, art. L241-5). Les comptes, le texte des résolutions et le rapport de gestion sont envoyés aux associés au moins 15 jours avant l'assemblée. Les microentreprises et les petites entreprises sont dispensées de rapport de gestion, sauf exceptions, dont la gestion de titres de participation (code de commerce, art. L232-1, IV) ([Service-Public, F36714](https://entreprendre.service-public.gouv.fr/vosdroits/F36714), page vérifiée le 10/10/2024, et [CCI Paris Île-de-France, assemblée annuelle de SARL](https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/lassemblee-ordinaire-annuelle-dans-les-sarl), lu le 25/12/2026).
+- Société qui verse des dividendes ou des intérêts à des personnes physiques résidentes de France : déclaration 2777-SD en ligne et paiement des prélèvements dans les quinze premiers jours du mois qui suit le versement ([BOI-RPPM-RCM-30-20-50, § 10](https://bofip.impots.gouv.fr/bofip/7080-PGP.html/identifiant=BOI-RPPM-RCM-30-20-50-20191220) et [Service-Public, F32963](https://entreprendre.service-public.gouv.fr/vosdroits/F32963)). Elle dépose ensuite l'IFU n° 2561 avant le 16 février de l'année suivante, soit au plus tard le 15 février, en tant qu'établissement payeur, c'est-à-dire débiteur des revenus ou personne qui en assure le paiement ([BOI-RPPM-PVBMI-40-30-10](https://bofip.impots.gouv.fr/bofip/3694-PGP.html/identifiant=BOI-RPPM-PVBMI-40-30-10-20230621), lu le 25/12/2026). Le jour exact de l'année se lit au calendrier fiscal d'impots.gouv.fr.
+- Rupture conventionnelle : le délai de rétractation de 15 jours calendaires part du lendemain de la signature et, s'il finit un samedi, un dimanche, un jour férié ou chômé, il est prolongé jusqu'au premier jour ouvrable suivant ; la demande d'homologation s'envoie par TéléRC au plus tôt le lendemain de la fin de ce délai, et chaque jour d'attente repousse d'autant la rupture. L'administration a 15 jours ouvrables à partir du lendemain de la réception (tous les jours sauf dimanches et jours fériés, avec le même report en fin de délai), son silence vaut homologation et la rupture intervient au plus tôt le lendemain de l'homologation : une date de départ antérieure à la fin de ce délai suppose une homologation expresse, que rien ne garantit. Exception, le salarié protégé (élu du CSE, par exemple) : l'inspecteur du travail doit autoriser la rupture, la demande se fait par formulaire et non par TéléRC, son silence pendant 2 mois vaut rejet, et la rupture intervient au plus tôt le lendemain de l'autorisation. Pour un élu ou un représentant syndical au CSE, le CSE est consulté avant la signature et son procès-verbal est joint à la demande ([Service-Public, F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030) et [code du travail, art. L1237-14](https://code.travail.gouv.fr/code-du-travail/l1237-14), lu le 25/12/2026).
+- Au coût d'une rupture conventionnelle s'ajoute, pour l'employeur, une contribution patronale de 40 % sur la part de l'indemnité exonérée de cotisations sociales, en plus du dernier salaire et des congés payés restants ([Service-Public, F31539](https://www.service-public.gouv.fr/particuliers/vosdroits/F31539), page vérifiée le 09/12/2026 ; taux à confirmer sur le site de l'Urssaf, lu le 25/12/2026). La loi de financement de la Sécurité sociale pour 2027, considérée comme adoptée le 18/12/2026 et déférée au Conseil constitutionnel, n'était pas promulguée à cette date et modifierait, selon les commentaires du texte adopté, l'assiette de cette contribution pour les ruptures prenant effet à compter du 1er janvier 2027 : relire le texte publié et la fiche Urssaf avant d'établir la paie de sortie ([Assemblée nationale, dossier PLFSS 2027](https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027), lu le 25/12/2026).
+- Exercice décalé : les quatre acomptes d'IS restent aux 15 mars, 15 juin, 15 septembre et 15 décembre, mais leur rang dépend de la clôture (du 20 février au 19 mai : premier acompte le 15 juin précédent ; du 20 mai au 19 août : le 15 septembre ; du 20 août au 19 novembre : le 15 décembre ; du 20 novembre au 19 février : le 15 mars). Le quatrième acompte peut donc tomber après la clôture. Si elle se situe du 20 février au 14 mars, du 20 mai au 14 juin, du 20 août au 14 septembre ou du 20 novembre au 14 décembre, l'acompte du 15 qui suit est le quatrième de l'exercice clos et se déduit de son solde (clôture au 31 août : acompte du 15 septembre). Sinon, l'acompte payé après la clôture est le premier de l'exercice suivant et ne se déduit pas du solde de l'exercice clos. Chaque acompte vaut le quart de l'IS de référence, arrondi à l'euro le plus proche ; le premier, calculé sur l'avant-dernier exercice, est régularisé à l'échéance du deuxième, qui vaut alors deux quarts du nouvel IS moins le premier versement ([Service-Public, F23575](https://entreprendre.service-public.gouv.fr/vosdroits/F23575) et [BOI-IS-DECLA-20-10](https://bofip.impots.gouv.fr/bofip/3558-PGP.html), lu le 25/12/2026).
+- Le solde d'IS (impôt de l'exercice moins les acomptes de ce même exercice) se télépaie avec le relevé de solde n° 2572 au plus tard le 15 du quatrième mois qui suit la clôture ; pour une clôture au 31 décembre, ou sans exercice clos dans l'année, c'est le 15 mai de l'année suivante. Un paiement tardif entraîne une majoration de 5 % des sommes non réglées, à laquelle s'ajoute l'intérêt de retard ([Service-Public, F23575](https://entreprendre.service-public.gouv.fr/vosdroits/F23575), [BOI-IS-DECLA-20-20, § 10, 80 et 150](https://bofip.impots.gouv.fr/bofip/3560-PGP.html) et [BOI-CF-INF-10-30, § 160](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-30), lu le 25/12/2026).
+- Sortie de la franchise en base de TVA (au 1er janvier qui suit le dépassement du seuil de base, ou dès le jour du dépassement du seuil majoré ; pour les prestations de services, hors avocats et auteurs : 37 500 € et 41 250 €) : c'est la date d'exécution de la prestation ou de livraison du bien qui compte, pas celle du paiement. Exécutée après la sortie, l'opération est soumise à la TVA même si elle a été payée d'avance ; exécutée avant et encaissée après, elle ne l'est pas. Exception : une prestation à décomptes ou encaissements successifs à terme échu (abonnement payé en fin de période, par exemple) est réputée effectuée à la fin de chaque période, donc une période qui se termine après la sortie est soumise à la TVA. Un abonnement payé d'avance ne relève pas de cette exception. En cas de sortie en cours d'année, des factures rectificatives sont à remettre aux clients assujettis pour les opérations effectuées depuis le dépassement, acomptes compris ([BOI-TVA-DECLA-40-10-20, § 140, 160 et 170](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-40-10-20), [BOI-TVA-BASE-20-20, § 10](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-BASE-20-20) et [Service-Public, F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746), CGI, art. 269 et 293 B, lu le 25/12/2026).
+- Jour limite de dépôt et de paiement de la CA3, le mois qui suit la période (mois ou trimestre). Société autre que SA (SARL, EURL, SAS, SASU, SCI) : le 21 ; à Paris et dans les départements 92, 93 et 94, le 19, le 20 ou le 21 selon les deux premiers chiffres du SIREN (00 à 68, 69 à 78, 79 à 99). Entreprise individuelle, selon la première lettre du nom de l'exploitant : le 16 (A à H) ou le 19 (I à Z) ; à Paris et dans les départements 92, 93 et 94, le 15 (A à H) ou le 17 (I à Z). SA : le 24 ; à Paris et dans les départements 92, 93 et 94, le 23 si le SIREN commence par 00 à 74. Associations et autres redevables : le 24. Une date qui tombe un samedi, un dimanche ou un jour férié passe au premier jour ouvrable suivant. L'espace professionnel fait foi ([BOI-TVA-DECLA-20-20-10-10, § 200 et 220](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-20-20-10-10), CGI, annexe IV, art. 39, qui renvoie au code des impositions sur les biens et services, lu le 25/12/2026).
+
 ## Pièges fréquents
 
 - **La clôture décalée.** Croire que tout se passe au 30 juin et en mai : avec une clôture au 30 juin
@@ -140,7 +246,7 @@ obligatoire.
   d'IS cette année-là. Le calendrier ne date donc ni l'une ni l'autre sans la date de début d'activité.
 - **Le dépôt « au plus tard ».** Prendre la date de dépôt calculée depuis le dernier jour du délai
   d'approbation pour la date réelle : si l'assemblée se tient plus tôt, le dépôt est dû plus tôt.
-- **La borne basse de la CA3.** Lire le 15 du mois comme le jour de dépôt : c'est le début de la fenêtre.
+- **La date limite de la CA3.** Prendre le 15 ou le 24 pour la date de tous : chaque entreprise a la sienne, dès le 15 pour certaines entreprises individuelles.
   Le tableau peut donner une première date possible plus tardive. Confirmer le jour dans l'espace professionnel.
 - **La SAS sans statuts sous la main.** Sans le délai des statuts, ni l'assemblée ni le dépôt ne sont
   datés : c'est un fait à aller lire, pas un défaut du calendrier.
@@ -151,9 +257,9 @@ obligatoire.
 
 ## Méthodes proposées (jamais imposées)
 
-1. **Le calendrier en quatre temps** : rassembler les faits (quelques lignes, pas un formulaire), calculer
-   le calendrier, traiter d'abord ce qui est à venir puis ce qui est passé à vérifier, puis poser la ou les
-   questions qui feraient sortir les dates manquantes. Détails : [Méthode : le calendrier en quatre temps](references/methode-calendrier-quatre-temps.md).
+1. **Le calendrier en quatre temps** : rassembler les faits, calculer
+   le calendrier, traiter ce qui est à venir et ce qui est passé à vérifier, chercher les faits
+   qui feraient sortir les dates manquantes. Détails : [Méthode : le calendrier en quatre temps](references/methode-calendrier-quatre-temps.md).
 2. **La revue du lundi** : chaque semaine ou chaque mois, relire les trente prochains jours, les dates
    passées à vérifier et les faits qui ont pu changer ; à faire tourner seul avec la mémoire d'entreprise.
    Détails : [Méthode : la revue du lundi (ou du début de mois)](references/methode-revue-du-lundi.md).
@@ -163,20 +269,8 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain, en particulier le fait qui empêche une date.
+2. **Rien d'inventé** : ce qui manque ou ce qui est incertain est dit, en particulier le fait qui empêche une date.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -215,7 +309,7 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 `garanti`. Une entrée que l'outil ne comprend pas est dite dans `manquant` : la corriger, ne jamais la laisser passer.
 
 **Exemple.** SARL qui clôt au 31/12, TVA au réel normal, mensuelle, jour de dépôt 19, 12 salariés,
-consultée le 29/09/2026 sur six mois : CA3 les 19 octobre, 19 novembre, 19 décembre, 19 janvier, 19
+consultée le 29/09/2026 sur six mois : CA3 les 19 octobre, 19 novembre, 19 décembre (un samedi, donc reporté au lundi 21), 19 janvier, 19
 février et 19 mars ; DSN le 15 de chaque mois d'octobre à mars, sauf le lundi 16 en novembre ; solde de CFE et acompte d'IS le 15
 décembre ; acompte d'IS le 15 mars. À vérifier, dépassées pour l'exercice 2025 : liasse (5 et 20 mai
 2026), assemblée (30 juin), dépôt au plus tard (30 août). Trois entreprises calculées en entier :
@@ -245,14 +339,14 @@ Ne jamais y noter de donnée de santé ni de secret.
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quelle est ma prochaine CA3 ? ») | Répondre avec la date et sa source, sans montrer tout le calendrier | `calendrier_obligations` si plusieurs faits jouent, sinon l'outil du sujet |
-| Objectif précis (« mes échéances des six prochains mois ») | Calculer le calendrier avec les faits déjà connus, puis dire la ou les questions qui font bouger les dates | `calendrier_obligations` |
+| Question simple (« quelle est ma prochaine CA3 ? ») | La date de cette échéance et sa source | `calendrier_obligations` si plusieurs faits jouent, sinon l'outil du sujet |
+| Objectif précis (« mes échéances des six prochains mois ») | Le calendrier se calcule avec les faits déjà connus ; un fait manquant peut faire bouger les dates | `calendrier_obligations` |
 | Suivre une méthode (« fais-moi une revue mensuelle ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | `calendrier_obligations`, `originskill_echeances`, `originskill_brief` |
 | Explorer (« pourquoi la liasse n'est pas en mai pour moi ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise, les échéances qu’elle calcule et le brief du lundi sont réservés aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise, les échéances qu’elle calcule et le brief du lundi sont réservés aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Ce qui n'est pas relevé
 
@@ -260,7 +354,7 @@ Les acomptes d'IS d'un exercice qui ne suit pas l'année civile ; l'acompte
 de CFE de juin ; le jour exact de dépôt de la CA3 d'une entreprise ; le cycle Qualiopi ; les échéances
 propres à une convention collective, à un contrat ou à un groupe de sociétés ; l'option pour l'IR d'une
 société de capitaux. Pour chacun, lire le texte (`article_texte`), l'espace professionnel ou les statuts
-avant de conclure, et le dire au client.
+avant de conclure.
 
 ## Annexes
 

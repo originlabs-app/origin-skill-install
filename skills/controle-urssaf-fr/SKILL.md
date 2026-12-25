@@ -4,7 +4,101 @@ description: "Préparer et traverser un contrôle URSSAF. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Lettre d'observations reçue : 30 jours dès réception pour répondre.
+- Prolongation à 60 jours : l'Urssaf doit recevoir la demande avant la fin des 30 jours.
+- Prolongation demandée à temps, Urssaf silencieuse : acceptée, sauf cas exclus.
+- Mise en demeure reçue : un mois pour payer.
+- Mise en demeure, même déjà payée : 2 mois dès réception pour saisir la commission de recours amiable.
+- Contrainte reçue : 15 jours pour faire opposition, directement au tribunal et jamais à la commission.
+- Total redressé sous le plafond annuel en vigueur à la notification, de bonne foi : pas de majoration initiale de 5 %.
+- Total égal ou supérieur à ce plafond : 5 % s'ajoutent.
+- Réitération, abus de droit, travail dissimulé ou obstacle : 5 % dus quel que soit le montant.
+- Mise en demeure payée dans les 30 jours de son émission, et non de sa réception : majoration complémentaire de 0,1 % par mois au lieu de 0,2 %.
+- Paiement rapide après réitération, abus de droit, travail dissimulé ou obstacle : le taux reste à 0,2 %.
+- Année la plus ancienne, employeur, hors travail dissimulé : prescrite si aucune lettre d'observations n'est reçue au plus tard le 31 décembre de la troisième année qui suit.
+- Année prescrite mais redressée : à contester par écrit dès la réponse.
+- Année la plus ancienne, indépendant : les 3 ans partent du 30 juin de l'année suivante.
+- Avis de contrôle reçu : il n'arrête pas la prescription ; seule la lettre reçue la suspend.
+- Lettre reçue à temps : le délai restant reprend après la période contradictoire ; la mise en demeure doit partir avant son terme.
+- Travail dissimulé constaté par procès-verbal : contrôle et prescription sur 5 ans au lieu de 3.
+- Moins de 20 salariés ou indépendant : 3 mois au plus de la première visite (ou du début sur pièces) à l'envoi de la lettre, prolongeables une fois.
+- 3 mois dépassés sans prolongation ni exception : à soulever dans la réponse, la période antérieure à l'avis ne peut plus être recontrôlée.
+- 20 salariés et plus, ou groupe atteignant 20 : aucune limite de durée.
+- Erreur ou observation pour l'avenir notifiée il y a moins de 6 ans et répétée : +10 % sur cette part du redressement.
+- Trésorerie insuffisante : échéancier de 12 mois au plus, si DSN transmises et cotisations salariales payées.
+
+## Ce qui vient de changer
+- Plafond annuel, redressement notifié en 2026 : 48 060 € ; en 2027 : 48 900 €.
+- Plafond annuel, redressement notifié en 2027 : 48 900 €.
+- Travail dissimulé, procédure engagée avant le 01/06/2026 : majoration de 25 ou 40 %.
+- Travail dissimulé, procédure engagée du 01/06/2026 au 31/12/2026 : 35 ou 50 %.
+- Travail dissimulé, procédure engagée dès le 01/01/2027 : 35 ou 50 %, et 60 % en bande organisée.
+- Récidive de travail dissimulé dans les 5 ans : 45 ou 60 %, jusqu'à 70 % pour une procédure engagée dès le 01/01/2027.
+- Travail dissimulé, tout payé ou plan accepté dans les 30 jours de la mise en demeure, hors récidive : 10 points de moins.
+- Même cas, procédure engagée dès le 01/01/2027 : 20 points de moins.
+- Contrainte pour travail illégal décernée dès le 01/01/2027 : exécutoire après 2 jours calendaires malgré l'opposition, pour les seules sommes redressées à ce titre.
+- Donneur d'ordre solidaire, contrôle engagé dès le 25/12/2026 : pas de majoration si tout est payé ou un plan accepté dans les 30 jours de la mise en demeure.
+
+## Les pièges
+- Abus de droit, constat de travail dissimulé, marchandage, prêt illicite de main-d'œuvre ou étranger sans titre : pas de prolongation, réponse reçue dans les 30 jours.
+- Quelques jours restants sur les 30 : une première réponse chef par chef doit arriver à temps avec la demande de prolongation.
+- Réponse de l'agent : elle clôt l'échange ; l'essentiel doit être dans le premier envoi.
+- Échéance un week-end ou un jour férié : report non acquis, le 30e ou le 60e jour reste la date limite.
+- Contestation en cours : les majorations de retard continuent de courir.
+- Bonne foi sous le plafond : la majoration complémentaire reste due.
+- Remise de la majoration complémentaire : seulement si cotisations payées dans les 30 jours de leur échéance ou événement irrésistible et extérieur.
+- Majoration pour travail dissimulé : aucune remise possible.
+- Bons d'achat et cadeaux : exonérés si le total annuel par salarié ne dépasse pas 200 € en 2026, 204 € en 2027.
+- Total dépassé : chaque bon reste exonéré s'il a un événement reconnu, un usage fixé par l'employeur et un montant dans ce seuil par événement, bon et cadeau du même événement additionnés.
+- Événements reconnus : Noël, mariage ou Pacs, naissance ou adoption, retraite, fête des mères et des pères, Sainte-Catherine ou Saint-Nicolas, rentrée scolaire des enfants de moins de 26 ans.
+- Bons de Noël : un seuil pour le salarié et un par enfant de 16 ans au plus dans l'année.
+- Total dépassé, bon sans événement reconnu : soumis en entier, sans effet sur les autres.
+- Point déjà contrôlé sans observation : redressement exclu si l'Urssaf avait jugé en connaissance de cause et si droit et faits n'ont pas changé.
+- Mêmes livres et bulletins déjà consultés : cela ne suffit pas, le cotisant doit prouver que l'Urssaf pouvait juger la pratique.
+- Documents remis plus de 15 jours après réception de la demande, ou visite reportée par le dirigeant : la limite de 3 mois ne joue plus.
+- Avis de contrôle reçu : le rescrit social est fermé.
+
+## Ce qu'on oublie de lui dire
+- Réponse argumentée chef par chef : l'agent doit motiver tout ce qu'il maintient.
+- Pratique examinée sans observation : la faire ajouter à la liste des documents consultés.
+- Accord tacite à prouver : ancienne lettre et sa liste, pièces d'époque, échanges avec l'inspecteur.
+- Bons contrôlés : garder facture ou spécimen montrant enseignes ou rayons, date de remise, bénéficiaires.
+- Mise en demeure envoyée plus de 2 mois après la période contradictoire : pas de majoration complémentaire sur l'intervalle, sauf abus de droit, non-mise en conformité, obstacle ou travail dissimulé.
+- Attestation de vigilance malgré un impayé : délivrée si plan respecté, recours contentieux sur le montant, ou seules majorations dues.
+- Attestation après verbalisation pour travail dissimulé : cotisations dues à payer d'abord.
+- Majorations, pénalités, extrapolation, avantages en nature ou frais difficiles à évaluer : transaction possible, sauf travail dissimulé ou manœuvres dilatoires.
+- Commission saisie : transaction suspendue.
+- Commission muette 2 mois : rejet implicite, le tribunal judiciaire peut être saisi.
+- Décision sans délais ni voies de recours : les 2 mois ne sont pas opposables.
+- Extrapolation proposée : 15 jours pour s'y opposer par écrit.
+- Extrapolation appliquée : 30 jours dès réception de la lettre pour annoncer son propre calcul.
+- Dette fiscale ou sociale difficile à payer, même une seule : plan possible par la CCSF si déclarations déposées et part salariale payée ; son accord suspend les poursuites.
+- Obstacle au contrôle : jusqu'à 7 500 € par salarié, 750 000 € au total.
+- Solde en sa faveur : remboursement sous un mois au plus.
+
+---
+
+## La méthode complète
 
 # Préparer et traverser un contrôle URSSAF
 
@@ -22,8 +116,6 @@ Quand **ne pas** l'utiliser : recalculer une fiche de paie (`controle-fiche-de-p
 
 ## Les faits qui décident
 
-Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord.
-
 | Fait | Pourquoi il compte |
 | --- | --- |
 | Où en est-on : avis reçu, contrôle en cours, lettre d'observations reçue, mise en demeure reçue | Chaque étape a ses délais propres (30 jours avant la visite, 30 puis 60 jours pour répondre, un mois pour payer, 2 mois pour la commission de recours amiable) ; la date de réception de chaque courrier lance l'horloge |
@@ -31,9 +123,9 @@ Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, pui
 | Effectif (moins de 20 salariés, moins de 11 salariés) et appartenance à un groupe | Moins de 20 : durée du contrôle limitée à 3 mois ; moins de 11 : contrôle possible sur pièces dans les locaux de l'Urssaf |
 | Employeur ou travailleur indépendant ; régime général ou agricole | Les années contrôlées, le départ de la prescription et la durée changent |
 | Montant redressé, par année, et total comparé au plafond annuel de la Sécurité sociale | Sous le plafond : pas de majoration initiale de 5 %, sauf abus de droit, réitération, travail dissimulé ou obstacle ; à partir du plafond, elle s'applique |
-| Travail dissimulé, abus de droit, obstacle au contrôle, ou erreur déjà relevée lors d'un contrôle précédent | Ces quatre cas écartent le droit à l'erreur et ajoutent des majorations propres ; travail dissimulé, obstacle et abus de droit lèvent aussi la limite de 3 mois, et le travail dissimulé supprime la prolongation à 60 jours |
+| Travail dissimulé, abus de droit, obstacle au contrôle, ou erreur déjà relevée lors d'un contrôle précédent | Ces quatre cas écartent le droit à l'erreur et ajoutent des majorations propres ; travail dissimulé, obstacle et abus de droit lèvent aussi la limite de 3 mois, et le travail dissimulé comme l'abus de droit suppriment la prolongation à 60 jours |
 | Date d'engagement de la procédure de contrôle | La majoration pour travail dissimulé dépend de cette date : avant le 01/06/2026, à partir du 01/06/2026, puis à partir du 01/01/2027 |
-| Le dirigeant a-t-il déjà été contrôlé, et sur quels points ? | Un point vérifié sans observation lors d'un contrôle précédent ne peut pas être redressé (accord tacite) ; une erreur déjà notée coûte 10 % de plus |
+| Le dirigeant a-t-il déjà été contrôlé, et sur quels points ? | Un point vérifié sans observation lors d'un contrôle précédent ne peut pas être redressé (accord tacite) si l'Urssaf s'était prononcée en connaissance de cause et si ni les règles ni la situation n'ont changé ; une erreur notifiée il y a moins de 6 ans et répétée ajoute 10 % sur cette part du redressement |
 | Le dirigeant peut-il payer tout de suite ? | Paiement dans les 30 jours de la mise en demeure : majoration complémentaire réduite de moitié ; difficultés : délai de paiement jusqu'à 12 mois |
 
 ## Connaissances du métier
@@ -63,7 +155,7 @@ Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, pui
 ### Durée du contrôle
 
 - **Moins de 20 salariés et travailleurs indépendants** : 3 mois au plus, du début effectif du contrôle (première visite, ou début des opérations sur pièces annoncé dans l'avis) à la date d'**envoi** de la lettre d'observations (L243-13, R243-59-6-A). Prolongeable **une fois**, à la demande expresse du cotisant ou de l'organisme ; le texte ne fixe pas la durée de la prolongation.
-- **La limite de 3 mois ne s'applique pas** si, pendant la période, sont établis : travail dissimulé, obstacle au contrôle, abus de droit, comptabilité insuffisante ou documents inexploitables ou transmis plus de 15 jours après la demande de l'agent, ou report d'une visite à la demande du cotisant ; ni aux entreprises d'un groupe dont l'effectif atteint 20 salariés (L243-13).
+- **La limite de 3 mois ne s'applique pas** si, pendant la période, sont établis : travail dissimulé, obstacle au contrôle, abus de droit, comptabilité insuffisante ou documents inexploitables ou transmis plus de 15 jours après la réception de la demande de l'agent, ou report d'une visite à la demande du cotisant ; ni aux entreprises d'un groupe dont l'effectif atteint 20 salariés (L243-13).
 - **Si le délai est dépassé**, les opérations de contrôle prennent fin : l'agent informe le cotisant par courrier des manquements constatés, et aucun nouveau contrôle ne peut porter sur tout ou partie de la période antérieure à l'avis (R243-59-6). Une lettre d'observations envoyée après ce délai se conteste : le dire dans la réponse, sans laisser passer les 30 jours.
 - **20 salariés et plus** : pas de limite légale ; la charte donne, à titre indicatif, au minimum 1 à 2 mois.
 
@@ -71,7 +163,7 @@ Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, pui
 
 1. **Entretien de fin d'investigations** : avant la lettre d'observations, l'agent doit proposer au cotisant ou à son représentant légal un entretien pour présenter les constats susceptibles d'observation ou de redressement. Pas d'entretien obligatoire en cas de travail dissimulé ni d'obstacle (R243-59, II ; charte).
 2. **Lettre d'observations** : datée et signée par au moins un agent (depuis le 28/12/2025, décret 2025-1338). Elle mentionne l'objet du contrôle, les documents consultés, la période vérifiée, la date de fin du contrôle, les observations **motivées par chef de redressement** (droit et faits, assiettes, mode de calcul, montant, majorations et pénalités envisagées) et la possibilité de se faire assister. Elle peut aussi contenir des **observations pour l'avenir** sans redressement. Une pénalité d'abus de droit exige la contresignature du directeur (R243-59, III).
-3. **Période contradictoire** : elle commence à la **réception** de la lettre. Délai de réponse : **30 jours**, porté à **60 jours** sur demande reçue avant la fin des 30 jours ; à défaut de réponse de l'organisme, la prolongation est réputée acceptée. Pas de prolongation en cas de constat de travail dissimulé, marchandage, prêt illicite de main-d'œuvre ou emploi d'étranger sans titre (R243-59, III ; L243-7-1 A ; charte BOSS).
+3. **Période contradictoire** : elle commence à la **réception** de la lettre. Délai de réponse : **30 jours**, porté à **60 jours** sur demande reçue avant la fin des 30 jours ; à défaut de réponse de l'organisme, la prolongation est réputée acceptée. Pas de prolongation en cas de procédure d'abus de droit, ni en cas de constat de travail dissimulé, marchandage, prêt illicite de main-d'œuvre ou emploi d'étranger sans titre (R243-59, III ; L243-7-1 A ; charte BOSS).
 4. **Contenu de la réponse** : précisions, compléments, ajout de documents à la liste des documents consultés, preuve des corrections faites pendant le contrôle et des sommes payées (R243-59, III).
 5. **Réponse de l'agent** : si le cotisant répond à temps, l'agent doit répondre ; chaque observation circonstanciée reçoit une réponse motivée qui détaille, par motif, les montants abandonnés et ceux maintenus. Cette réponse clôt la période contradictoire et n'ouvre pas de nouvel échange (R243-59, III ; charte).
 6. **Issue** : confirmation d'observations pour l'avenir, mise en demeure si des sommes sont dues, notification de crédit si le solde est en faveur du cotisant (remboursement dans un mois maximum, R243-59, IV).
@@ -80,7 +172,7 @@ Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, pui
 
 | Étape | Délai exact | Point de départ | Source |
 | --- | --- | --- | --- |
-| Paiement de la mise en demeure | dans le mois (charte BOSS ; R243-19 pour les majorations) ; la page urssaf.fr « Le contrôle Urssaf » dit 30 jours : retenir 30 jours | réception de la mise en demeure | charte BOSS ; urssaf.fr |
+| Paiement de la mise en demeure | un mois (L244-2 ; charte BOSS ; R243-19 pour les majorations) | réception de la mise en demeure | charte BOSS ; urssaf.fr |
 | Majoration complémentaire réduite de 0,2 % à 0,1 % | paiement dans les 30 jours | émission de la mise en demeure | R243-17 ; charte |
 | Saisine de la commission de recours amiable (CRA) | 2 mois | réception de la mise en demeure ou de la décision confirmant les observations pour l'avenir | R142-1 ; charte BOSS ; urssaf.fr |
 | Réponse de la CRA | 2 mois ; au-delà, rejet implicite et possibilité de saisir le tribunal sans attendre | réception de la réclamation, ou des pièces envoyées après elle | R142-6 ; charte BOSS |
@@ -127,7 +219,7 @@ S'y ajoutent : le redressement sur 5 années civiles et l'année en cours, la ma
 | --- | --- | --- | --- |
 | **Droit à l'erreur** (pas de majoration initiale de 5 %) | Déclarations faites de bonne foi, pas d'abus de droit, de travail dissimulé, d'obstacle ni de défaut de mise en conformité ; en contrôle : montant redressé sous le plafond annuel ; la majoration complémentaire reste due. Hors contrôle : pas de retard de paiement dans les 24 derniers mois, pénalités sous le plafond mensuel, paiement sous 30 jours | Se vérifie sur la lettre d'observations et la mise en demeure | urssaf.fr « Demander une remise de majorations de retard » |
 | **Remise gracieuse des majorations de retard** | Cotisations payées en totalité ou plan d'apurement souscrit ; déclarations à jour ; recours gracieux motivé auprès du directeur (causes du retard). Se demande dans l'espace en ligne ; première réponse sous 48 heures (espace en ligne) ou 15 jours. Limites du texte : la majoration complémentaire ne se remet que si les cotisations ont été payées dans les 30 jours de leur échéance, ou en cas d'événement irrésistible et extérieur, donc rarement après un redressement ; aucune remise des majorations de réitération, d'abus de droit, de travail dissimulé ni de la pénalité d'obstacle | Après paiement ; décision du directeur, ou de la CRA au-dessus d'un seuil fixé par arrêté | urssaf.fr, mise à jour le 05/02/2026 ; R243-20 |
-| **Délai de paiement** | Échéancier de 12 mois au maximum ; DSN transmises et totalité des cotisations salariales payées ; garanties appréciées par le directeur ; une mise en demeure n'annule pas l'accord de délai. Possible de demander en même temps la remise des majorations | Espace en ligne ; réponse sous 48 heures ou 15 jours | urssaf.fr, mise à jour le 23/03/2026 ; R243-21 |
+| **Délai de paiement** | Échéancier de 12 mois au maximum ; DSN transmises et totalité des cotisations salariales payées ; garanties appréciées par le directeur ; une mise en demeure n'annule pas l'accord de délai. La remise des majorations peut être demandée en même temps, mais elle n'est examinée qu'une fois les cotisations payées ou le plan souscrit ; avec un plan, elle n'est acquise que s'il est respecté (R243-20) | Espace en ligne ; réponse sous 48 heures ou 15 jours | urssaf.fr, mise à jour le 23/03/2026 ; R243-21 |
 | **Transaction** | Le directeur peut transiger tant que les sommes ne sont pas définitives, sur 4 ans au maximum, uniquement sur les majorations et pénalités, l'évaluation difficile de certains éléments d'assiette (avantages en nature ou en argent, frais professionnels) et les redressements par extrapolation ou forfait ; exclue pour le travail dissimulé et les manœuvres dilatoires ; suspendue dès que la CRA est saisie sur ces chefs, jusqu'à sa décision, puis possible seulement une fois le tribunal saisi | Demande au directeur de l'Urssaf | L243-6-5 |
 | **Accord tacite** sur une pratique déjà contrôlée | Un redressement ne peut porter sur un élément vérifié lors d'un contrôle précédent sans observation si l'organisme a pu se prononcer en connaissance de cause (au vu des documents consultés) et si les circonstances de droit et de fait n'ont pas changé. **La preuve incombe au cotisant** (liste des documents consultés dans l'ancienne lettre). Pas applicable en cas de réponses incomplètes ou inexactes, fraude, travail dissimulé | À invoquer dans la réponse à la lettre d'observations | R243-59-7 ; charte BOSS |
 | **Rescrit social** | Question précise sur une situation circonstanciée ; réponse opposable tant que la situation et la loi ne changent pas ; silence de plus de 3 mois = pas de redressement sur ce point entre la fin du délai et la réponse. **Impossible une fois l'avis de contrôle notifié** | À faire avant tout contrôle | urssaf.fr, mis à jour le 22/05/2026 ; L243-6-3 |
@@ -135,6 +227,16 @@ S'y ajoutent : le redressement sur 5 années civiles et l'année en cours, la ma
 | **Contrôle à la demande** | L'entreprise peut demander à être contrôlée sur des points précis ; erreurs régularisées sans sanction si bonne foi | Espace en ligne | urssaf.fr « Le contrôle Urssaf » |
 
 Le conseil du cotisant à retenir : demander l'ajout à la liste des documents consultés de tout ce qui a été examiné sans observation, car c'est la seule preuve d'un accord tacite pour le contrôle suivant.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Attestation de vigilance de l'entreprise redressée : ses clients l'exigent pour tout contrat d'au moins 5 000 € HT (montant global de la prestation, même payée en plusieurs fois), et elle vaut 6 mois. Selon Service-Public, l'Urssaf la délivre malgré un impayé si un plan d'apurement est souscrit et respecté, si le montant des cotisations est contesté par recours contentieux, ou si seules les majorations et pénalités restent dues ; la page ne cite pas la saisine de la commission de recours amiable parmi ces cas. Après verbalisation pour travail dissimulé transmise au procureur, elle n'est délivrée qu'une fois les cotisations correspondantes payées ([Service-Public, F31422](https://entreprendre.service-public.gouv.fr/vosdroits/F31422), page vérifiée le 06/07/2026, lu le 25/12/2026).
+- Difficulté à payer une ou plusieurs dettes fiscales ou sociales : l'entreprise peut saisir, gratuitement et de façon confidentielle, la commission des chefs de services financiers (CCSF) de son département pour un plan de règlement. C'est l'accord du plan, pris à l'unanimité, et non la seule saisine, qui suspend les poursuites des créanciers publics. Conditions : déclarations fiscales et sociales déposées et part salariale des cotisations payée ; sans réponse 2 mois après réception du dossier, la demande est rejetée ([justice.fr](https://www.justice.fr/fiche/obtenir-delais-paiement-aupres-commission-chefs-services-financiers-ccsf), mise à jour le 27/11/2024 ; [Service-Public, F38326](https://entreprendre.service-public.gouv.fr/vosdroits/F38326), vérifiée le 22/07/2026 ; lu le 25/12/2026).
+- À la réception d'une lettre d'observations, une entreprise de moins de 20 salariés ou un travailleur indépendant, hors groupe atteignant 20, compare la date de la première visite (ou du début annoncé des opérations sur pièces) à la date d'envoi de la lettre, et non à sa réception (L243-13 et R243-59-6-A, relevés le 18/11/2026). Au-delà de 3 mois, il vérifie qu'il n'y a eu ni prolongation, possible une fois à la demande expresse du cotisant ou de l'organisme, ni exception établie pendant le contrôle : travail dissimulé, obstacle, abus de droit, comptabilité insuffisante, documents inexploitables ou transmis plus de 15 jours après la réception de la demande, visite reportée à sa demande ([Service-Public, A16227](https://entreprendre.service-public.gouv.fr/actualites/A16227), actualité du 04/01/2023 signalée comme ancienne par le site, lu le 25/12/2026). Si rien ne l'explique, le dépassement est un moyen à soulever dans la réponse, en plus des arguments de fond et dans le délai de réponse (30 jours, 60 si la prolongation a été demandée à temps).
+- Quand il ne reste que quelques jours sur les 30, la demande de prolongation part par le moyen le plus rapide qui prouve la date de réception, accompagnée d'une première réponse argumentée chef par chef. Cette réponse ne couvre pas une arrivée tardive, puisqu'elle voyage avec la demande : elle couvre le cas où la prolongation est exclue (procédure d'abus de droit, ou constat de travail dissimulé, de marchandage, de prêt illicite de main-d'œuvre ou d'emploi d'étranger sans titre) ou refusée, et les deux doivent parvenir à l'Urssaf avant la fin des 30 jours. Elle contient d'emblée les arguments principaux et annonce les pièces à venir, car la réponse de l'agent clôt la période contradictoire et peut partir avant le complément, même si la prolongation est acquise (raisonnement tiré de R243-59, III et de L243-7-1 A).
+- Année la plus ancienne d'un contrôle : ses cotisations se prescrivent le 31 décembre de la troisième année qui suit (employeur ; 30 juin de l'année suivante comme point de départ pour un travailleur indépendant). En cas de travail dissimulé constaté par procès-verbal, le délai passe à 5 ans et les échéances de 3 ans citées ici ne s'appliquent pas. L'avis de contrôle n'arrête pas ce délai : seules le font la réception de la lettre d'observations, qui le suspend jusqu'à la fin de la période contradictoire, et l'envoi de la mise en demeure, qui l'interrompt ([Service-Public, F21209](https://entreprendre.service-public.gouv.fr/vosdroits/F21209), vérifiée le 04/11/2025, lu le 25/12/2026). Si aucune lettre d'observations n'a été reçue au plus tard ce 31 décembre (pour un indépendant, au plus tard le 30 juin de la quatrième année qui suit), l'année est prescrite et se conteste par écrit dès la réponse à la lettre ; si elle l'a été, le délai reprend pour sa durée restante quand la période contradictoire se clôt, et la date d'envoi de la mise en demeure se recalcule.
+- Bons d'achat et cadeaux : exonérés si leur total sur l'année civile ne dépasse pas, par salarié, 5 % du plafond mensuel de la Sécurité sociale (200 € en 2026, 204 € en 2027) ; ce seuil n'est pas une franchise. Au-delà, bons et cadeaux s'examinent événement par événement, leurs montants additionnés pour un même événement, et restent exonérés s'ils réunissent trois conditions : événement reconnu (Noël, mariage ou Pacs, naissance ou adoption, retraite, fête des mères et des pères, Sainte-Catherine ou Saint-Nicolas, rentrée scolaire pour les enfants de moins de 26 ans), usage ou nature déterminé par l'employeur, montant non disproportionné, soit au plus le même seuil par événement, compté à Noël pour le salarié et pour chaque enfant de 16 ans au plus dans l'année civile ([Service-Public, A17879](https://entreprendre.service-public.gouv.fr/actualites/A17879), mise à jour le 10/12/2026, lu le 25/12/2026). Un bon sans événement de cette liste (vacances d'été par exemple) est alors soumis pour tout son montant, sans faire perdre l'exonération des autres ; pièces à garder : facture ou spécimen du bon montrant enseignes ou rayons, date de remise, liste des bénéficiaires.
+- Accord tacite : l'absence d'observation au contrôle précédent ne suffit pas, ni le fait que l'inspecteur ait alors consulté les mêmes livres, bulletins de paie et contrats de travail. Le cotisant doit prouver que l'Urssaf avait les moyens de se prononcer en toute connaissance de cause sur la pratique elle-même (Cass. 2e civ., 22/09/2022, n° 21-11.277, publié au Bulletin, lu dans [le commentaire de Voltaire Avocats](https://www.voltaire-avocats.com/fr/accord-tacite-en-matiere-de-controle-urssaf-une-preuve-difficile-a-apporter/) le 25/12/2026 ; texte officiel à relire sur Judilibre, inaccessible ce jour). Autre condition : ni les règles ni la situation de l'entreprise n'ont changé depuis ce contrôle (R243-59-7). Pièces à joindre : l'ancienne lettre d'observations avec sa liste de documents consultés, les pièces de l'époque propres à cette pratique (factures, décisions d'attribution) et les échanges avec l'inspecteur qui en parlent.
 
 ## Les points le plus souvent redressés et la pièce à préparer
 
@@ -156,11 +258,11 @@ L'Urssaf ne publie pas de classement détaillé des motifs de redressement (non 
 
 | Sujet | Ancienne règle | Nouvelle règle | Date d'effet | Source |
 | --- | --- | --- | --- | --- |
-| Durée du contrôle limitée à 3 mois | moins de 10 salariés (moins de 20 à titre expérimental depuis 2018) ; 4 exceptions | moins de 20 salariés ; exceptions ajoutées : documents remis plus de 15 jours après la demande, report de visite demandé par le cotisant | 01/01/2023 (loi 2022-1616, art. 6) | L243-13, versions 2015 et 2023 |
+| Durée du contrôle limitée à 3 mois | moins de 10 salariés (moins de 20 à titre expérimental depuis 2018) ; 4 exceptions | moins de 20 salariés ; exceptions ajoutées : documents remis plus de 15 jours après la réception de la demande, report de visite demandé par le cotisant | 01/01/2023 (loi 2022-1616, art. 6) | L243-13, versions 2015 et 2023 |
 | Avis de contrôle | 15 jours avant la première visite (version 2020 à 2023 lue) | **30 jours** | 14/04/2023 (décret 2023-262 du 12/04/2023) | R243-59, I |
 | Entretien de fin de contrôle | pas prévu | proposé avant la lettre d'observations, sauf travail dissimulé ou obstacle | contrôles engagés à compter du 01/05/2023 (décret 2023-262, art. 4) | R243-59, II |
 | Remboursement d'un solde créditeur | 4 mois maximum | 1 mois maximum après notification | contrôles engagés à compter du 01/05/2023 (décret 2023-262, art. 4) | R243-59, IV |
-| Période contradictoire | 30 jours, portés à 60 sur demande (depuis 2020, décret 2019-1050) | même délai, mais la demande doit être reçue avant la fin des 30 jours, et la prolongation est exclue en cas de travail dissimulé, marchandage, prêt illicite de main-d'œuvre ou emploi d'étranger sans titre | observations notifiées à compter du 01/01/2024 (loi 2023-1250, art. 5) | L243-7-1 A |
+| Période contradictoire | 30 jours, portés à 60 sur demande (depuis 2020, décret 2019-1050) | même délai, mais la demande doit être reçue avant la fin des 30 jours, et la prolongation, déjà exclue en cas de procédure d'abus de droit, l'est aussi en cas de travail dissimulé, marchandage, prêt illicite de main-d'œuvre ou emploi d'étranger sans titre | observations notifiées à compter du 01/01/2024 (loi 2023-1250, art. 5) | L243-7-1 A |
 | Lettre d'observations | signée par les agents ; contresignature du directeur pour l'abus de droit prévue ailleurs (R243-60-3, abrogé) | signée par au moins un agent ; contresignature du directeur inscrite dans R243-59 | 28/12/2025 (décret 2025-1338, art. 1 et 4) | R243-59, III |
 | Corrections d'anomalies de la DSN | non prévu | l'Urssaf peut corriger les données déclarées après la période contradictoire (décret en Conseil d'État) | 31/12/2025 (loi 2025-1403, art. 5) | L243-7-8 |
 | Travail dissimulé : majoration | 25 % ou 40 % | 35 % ou 50 % | procédures engagées à compter du 01/06/2026 | L243-7-7 (loi 2025-1403, art. 44) |
@@ -173,7 +275,7 @@ L'Urssaf ne publie pas de classement détaillé des motifs de redressement (non 
 
 ## Pièges fréquents
 
-- **Laisser passer les 30 jours de la période contradictoire.** Les délais courent de la réception ; la demande de prolongation à 60 jours doit être reçue par l'Urssaf avant la fin des 30 jours (envoi par un moyen qui date la réception), et la prolongation est exclue en cas de constat de travail dissimulé, marchandage, prêt illicite de main-d'œuvre ou emploi d'étranger sans titre.
+- **Laisser passer les 30 jours de la période contradictoire.** Les délais courent de la réception ; la demande de prolongation à 60 jours doit être reçue par l'Urssaf avant la fin des 30 jours (envoi par un moyen qui date la réception), et la prolongation est exclue en cas de procédure d'abus de droit ou de constat de travail dissimulé, marchandage, prêt illicite de main-d'œuvre ou emploi d'étranger sans titre.
 - **Croire que payer clôt l'affaire.** Payer n'empêche pas de contester devant la CRA dans les 2 mois, et contester n'arrête pas les majorations.
 - **Ne pas faire corriger la liste des documents consultés.** Elle prouve ce qui a été examiné sans observation : c'est la base de l'accord tacite au contrôle suivant.
 - **Modifier ses déclarations en cours de contrôle sans le dire.** Le redressement est calculé sur les déclarations à la date de l'avis ; une correction doit être justifiée, avec preuve du paiement, dans la réponse.
@@ -182,7 +284,7 @@ L'Urssaf ne publie pas de classement détaillé des motifs de redressement (non 
 - **Compter sur la remise de toutes les majorations.** La majoration complémentaire ne se remet que si les cotisations ont été payées dans les 30 jours de leur échéance ou en cas d'événement irrésistible et extérieur (R243-20) ; les majorations propres (réitération, abus de droit, travail dissimulé, obstacle) ne se remettent jamais.
 - **Laisser passer les 30 jours qui suivent une lettre d'observations fondée sur une extrapolation** sans dire si l'on veut recalculer soi-même les sommes sur toute la population.
 - **Appliquer les taux de travail dissimulé trouvés sur un blog ou sur l'ancienne charte.** Trois régimes se succèdent en 2026 et 2027 : relire L243-7-7 à la date d'engagement de la procédure.
-- **Confondre « pour l'avenir » et « redressement ».** Une observation pour l'avenir ne coûte rien aujourd'hui, mais ne pas s'y conformer expose à la majoration de réitération de 10 % au contrôle suivant.
+- **Confondre « pour l'avenir » et « redressement ».** Une observation pour l'avenir ne coûte rien aujourd'hui, mais ne pas s'y conformer expose à la majoration de réitération de 10 % si le même manquement est de nouveau relevé moins de 6 ans après.
 
 ## Où lire chaque valeur qui bouge
 
@@ -202,24 +304,14 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'est pas relu en ligne le dit (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question.
-3. **Prévenir** quand une règle vient de changer : avis passé à 30 jours et entretien de fin de contrôle (2023), prolongation de la période contradictoire encadrée (2024), signature de la lettre d'observations (fin 2025), majorations de travail dissimulé (procédures engagées à partir du 01/06/2026, puis du 01/01/2027), réduction pour paiement rapide (25/12/2026), contrainte pour travail illégal exécutoire après 2 jours (01/01/2027), flagrance sociale (contrôles engagés à partir du 01/01/2027).
+1. Toute règle ou tout chiffre affirmé repose sur sa **source datée** ; ce qui n'a pas été relu en ligne n'est jamais présenté comme vérifié (relevé le 18/11/2026, texte officiel à reconfirmer avant d'agir).
+2. **Ne jamais inventer** un fait, un chiffre ou une règle : une valeur absente d'ici se lit à la source officielle.
+3. **Prévenir** quand une règle vient de changer (tableau « Les règles qui ont changé »).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit. Les majorations se posent une à une dans la réponse, comme dans l'exemple, avec le plafond et les taux relus à la source. Le montant définitif est celui de la mise en demeure et du calcul de l'Urssaf après paiement complet. Quand un fait manque (date de réception, montant par année), donner la trame des délais et la fourchette, puis poser la question décisive.
+Fiche sans calcul dédié : la méthode suffit. Les majorations se posent une à une dans la réponse, comme dans l'exemple, avec le plafond et les taux relus à la source. Le montant définitif est celui de la mise en demeure et du calcul de l'Urssaf après paiement complet. La date de réception commande le calendrier ; le montant par année commande le calcul des majorations.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -229,10 +321,10 @@ Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par c
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« combien de temps pour répondre à la lettre d'observations ? ») | Répondre d'abord avec la règle, le point de départ du délai et sa source, proposer d'établir le calendrier ensuite | aucun |
-| Objectif précis (« voici ma lettre d'observations, aide-moi à répondre ») | Poser le calendrier daté, trier les chefs de redressement, proposer le plan de réponse, hypothèses dites | aucun |
+| Question simple (« combien de temps pour répondre à la lettre d'observations ? ») | La règle, le point de départ du délai et sa source ; un calendrier daté peut s'établir à partir de la date de réception | aucun |
+| Objectif précis (« voici ma lettre d'observations, aide-moi à répondre ») | Calendrier daté, tri des chefs de redressement, réponse à la lettre | aucun |
 | Suivre une méthode (« guide-moi pour préparer le contrôle ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | aucun |
-| Explorer (« est-ce que je peux contester ? ») | Conversation libre, faits justes, sans trancher à sa place | aucun |
+| Explorer (« est-ce que je peux contester ? ») | Conversation libre, faits justes | aucun |
 
 ## Sans abonnement
 
@@ -240,13 +332,14 @@ Les connaissances, les pièges, les méthodes, l'exemple chiffré et les questio
 
 ## Documents
 
-La fiche ne produit aucun fichier. Si la personne veut une trame de réponse à la lettre d'observations ou une demande de remise, le LLM l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à envoyer ».
+La fiche ne produit aucun fichier. Si la personne veut une trame de réponse à la lettre d'observations ou une demande de remise, l'assistant l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à envoyer ».
 
 ## Ce qui n'est pas relevé
 
 - Régime agricole (MSA) : mêmes grandes règles dans la charte, non détaillé ici.
 - Décret fixant la date d'application de l'article 77 de la loi du 25/06/2026 (troisième régime de travail dissimulé) : aucun trouvé au 22/12/2026 ; la loi fixe elle-même la date limite du 01/01/2027.
-- Article L133-4-2 (annulation des exonérations) et arrêté fixant le seuil de compétence de la CRA pour les remises : non lus ; dire « non relevé ».
+- Article L133-4-2 : annulation des exonérations en cas de travail illégal ; elle n'est que partielle si la dissimulation résulte uniquement d'une requalification de travailleurs indépendants (L8221-6, II) ou reste limitée (plafond fixé par décret, au plus 10 % de l'activité), sauf mineur soumis à l'obligation scolaire, personne vulnérable ou dépendante, ou bande organisée.
+- Arrêté fixant le seuil de compétence de la CRA pour les remises : non lu ; il se lit sur Légifrance.
 - Durée de la prolongation des 3 mois du contrôle : le texte ne la fixe pas.
 - Barèmes exacts de frais et d'avantages en nature, seuils de dividendes des dirigeants : à lire sur BOSS, non relevés.
 - Quand un avocat en droit social devient nécessaire : travail dissimulé ou abus de droit allégué (majorations de 35 à 70 % et risque pénal), redressement par extrapolation contesté, irrégularité de procédure à plaider (avis sans preuve de réception, lettre non signée, délais dépassés), contentieux devant le tribunal.

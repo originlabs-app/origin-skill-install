@@ -4,7 +4,103 @@ description: "Augmenter mon chiffre d'affaires. Méthode professionnelle, avec s
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Prix relevé de 10 % à volume égal, sur 120 000 € de chiffre d'affaires à 40 % de marge : +12 000 € de marge.
+- Clients, achats ou panier en hausse de 10 %, sur 120 000 € de chiffre d'affaires à 40 % de marge : +4 800 € de marge chacun.
+- Prix relevé de 5 % à 40 % de marge : la marge en euros monte tant que la perte de volume reste sous 11,11 %.
+- Prix relevé de 5 % à 20 % de marge : la perte de volume supportable va jusqu'à 20 %.
+- Franchise de TVA, services, plus de 41 250 € dans l'année : TVA due dès la date du dépassement.
+- Franchise de TVA, services, plus de 37 500 € sans dépasser 41 250 € : TVA due au 1er janvier suivant.
+- Franchise de TVA, ventes ou hébergement, plus de 93 500 € dans l'année : TVA due dès la date du dépassement.
+- Franchise de TVA, ventes ou hébergement, plus de 85 000 € sans dépasser 93 500 € : TVA due au 1er janvier suivant.
+- Franchise de TVA, année de création : les deux seuils sont réduits au prorata des jours d'activité sur 365.
+- Franchise de TVA, activité saisonnière ou intermittente, année de création : les seuils ne sont pas réduits.
+- Services créés un 12 juin : le seuil majoré de TVA tombe à 22 942 €.
+- Ventes ou hébergement créés un 12 juin : le seuil majoré de TVA tombe à 52 001 €.
+- Sortie de franchise, vente à des particuliers à prix inchangé : à 20 % de TVA, la recette par vente baisse de 16,67 %.
+- Sortie de franchise, recette par vente à des particuliers à conserver : à 20 % de TVA, 100 € deviennent 120 € TTC.
+- Montant TTC : la marge se calcule sur le hors taxes, soit 50 € pour 60 € payés à 20 % de TVA.
+- Taux de marge inconnu : seul le chiffre d'affaires se chiffre, et le prix ne se compare plus aux autres leviers.
+- Vente en ligne : la marge d'une commande se compte après expédition et frais de paiement.
+- Panier grossi par un prix relevé, à coûts constants : tout le gain va en marge.
+- Panier grossi par davantage de ventes : seule la part de marge reste.
+- Charges fixes de 30 000 € et marge de 48 000 € : 5 % de prix en plus à volume égal portent le résultat de 18 000 € à 24 000 €.
+- Charges fixes inconnues : le calcul s'arrête à la marge.
+- Conversion en hausse de 5 points sur 400 prospects : 20 clients de plus.
+- Prospects ou clients nouveaux inconnus : la conversion ne se chiffre pas.
+- Clients du début de période ou taux de rétention inconnus : la rétention ne se chiffre pas.
+
+## Ce qui vient de changer
+
+- Soldes d'hiver 2027, cas général : du 6 janvier au 9 février inclus, 5 semaines au lieu de 4 (arrêté du 22/12/2026).
+- Soldes d'hiver en magasin en Meurthe-et-Moselle, Meuse, Moselle, Vosges ou Guadeloupe : du 2 janvier au 5 février 2027 (fin calculée, non publiée).
+- Soldes d'hiver en magasin outre-mer : plusieurs territoires ont d'autres dates.
+- Franchise de TVA en 2027 : les seuils cités sont ceux de 2026, la loi de finances pour 2027, non lue, peut les modifier.
+- Services à la personne, dépenses de 2027 : la loi de finances pour 2027, non lue, peut modifier le crédit d'impôt de 50 %.
+
+## Les pièges
+
+- Remise annoncée à des particuliers, en pourcentage ou en prix barré : le prix antérieur à indiquer est le plus bas des 30 jours précédents.
+- Baisses de prix progressives, sans interruption, dans une même campagne : le prix d'avant la première baisse peut rester le prix barré.
+- Prix remonté entre deux réductions : le prix barré redevient le plus bas des 30 jours précédents, promotion précédente comprise.
+- Remise fictive : c'est un délit, jusqu'à 300 000 € d'amende, ou 1 500 000 € pour une société.
+- Remise fictive annoncée en ligne : l'amende de 300 000 € passe à 750 000 €.
+- Mot « soldes » hors des dates légales : amende de 15 000 € (entrepreneur individuel) ou 75 000 € (société).
+- Remise de 10 % à 40 % de marge : il faut 33,33 % de ventes en plus pour garder la même marge.
+- Sortie de franchise de TVA : le gain compare l'ancien chiffre d'affaires sans TVA au nouveau hors TVA, jamais aux sommes payées par les clients.
+- Faible marge et hausse de prix : la perte de volume supportable est plus large, pas plus étroite : hausse / (marge + hausse).
+- Perte supportable de 11,11 % de volume, avec 200 clients : c'est 22 clients, pas 11.
+- Classement des leviers à variation égale : il ignore l'effort, le délai et le risque, donc le premier n'est pas forcément le plus facile.
+- Plusieurs leviers à la fois : +10 % de clients, +10 % d'achats et +5 % de prix sur 120 000 € donnent +32 460 € de chiffre d'affaires, et non 30 000 €.
+- Rétention de 70 % sur 180 clients : 10 points de plus font 18 clients, 10 % de plus n'en font que 12,6.
+- Taux de rétention : il porte sur les clients du début de période qui ont racheté, pas sur les clients actifs.
+- « 5 % de clients retenus en plus doublent presque les profits » : cela vient de quelques cas de services de 1990, pas d'une loi.
+- « 1 % de prix = 8 % de résultat d'exploitation » : c'est la moyenne du S&P 1500 (McKinsey, 2003), pas celle d'une petite entreprise.
+
+## Ce qu'on oublie de lui dire
+
+- Prix relevé de 5 % et 5 % de clients perdus, à 40 % de marge : le chiffre d'affaires passe de 120 000 € à 119 700 €, mais la marge monte de 48 000 € à 51 300 €.
+- Prix relevé de 10 % et 5 % de clients perdus, à 40 % de marge : la marge monte de 48 000 € à 57 000 €.
+- Hausse de prix envisagée : la perte réelle de clients ne se découvre qu'en testant.
+- Hausse de prix à tester : elle peut viser les seuls nouveaux clients, puis se recalculer avec le résultat observé.
+- Sortie de franchise de TVA : la TVA payée sur les achats professionnels devient déductible.
+- Entreprise déclarée services à la personne, client particulier à son domicile : 50 % de crédit d'impôt, aides reçues déduites, donc une hausse de 88 € lui en coûte 44 sous le plafond.
+- Services à domicile, tous confondus : le crédit d'impôt s'arrête en général à 12 000 € de dépenses par an et par foyer.
+- Dans ces 12 000 € : 5 000 € au plus pour le jardinage, 3 000 € pour l'assistance informatique, 500 € pour le petit bricolage (2 heures au plus par intervention).
+- Service à la personne payé en espèces : la facture n'est pas acceptée pour le crédit d'impôt.
+- SMS promotionnel à un particulier : son accord préalable est obligatoire.
+- SMS à un particulier déjà acheteur, pour un produit similaire de la même entreprise : la loi n'exige pas d'accord si, prévenu dès la collecte de son numéro, il a pu refuser et ne l'a pas fait ; la charte professionnelle af2m en demande un, sans citer d'exception.
+- Tout SMS promotionnel : il doit permettre de refuser la suite, par le mot STOP.
+- Clients +10 %, achats +10 % et prix +5 % ensemble, sur 120 000 € à 40 % de marge : 17 340 € de marge en plus, contre 15 600 € pris un à un.
+- Vente d'un achat complémentaire : elle peut s'essayer sur une partie des clients avant d'être généralisée.
+- Alternative à une remise : des bonus ajoutés à l'offre (Alex Hormozi, résumé de tiers, 2025).
+- Base de calcul à réunir : clients ayant acheté, achats par client et panier moyen hors taxes sur douze mois suffisent.
+- Nombre de clients, achats ou panier manquant : il se déduit du chiffre d'affaires et des deux autres.
+- Publicité postale aux clients : sans accord préalable, si informés et libres de refuser dès la collecte, puis à chaque envoi.
+
+---
+
+## La méthode complète
 
 # Augmenter mon chiffre d'affaires
 
@@ -26,7 +122,7 @@ clarifier d'abord ce qu'on vend (fiche `clarifier-mon-offre`) ; prévoir sa tré
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord.
+Le calcul se fait avec les faits connus ; un fait absent y est remplacé par une hypothèse, dite comme telle.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -49,7 +145,7 @@ des achats plus fréquents) et insiste sur leur combinaison : un seul levier agi
 - *La conversion et la rétention.* 5 points de conversion sur 400 prospects font 20 clients de plus (+12 000 € de chiffre d'affaires, +4 800 € de marge). 10 points de rétention sur 180 clients de début de période font 18 clients de plus (+10 800 €, +4 320 € de marge).
 - *Le résultat.* Avec 30 000 € de charges fixes, le résultat passe de 18 000 € à 24 000 € avec 5 % de prix.
 
-**Les experts ne disent pas la même chose.** La fiche les montre côte à côte ; elle ne tranche pas à la place de la personne. Pour chacun : ce qui a été lu, et ce qui ne l'a pas été.
+**Les experts ne disent pas la même chose.** La fiche les montre côte à côte ; elle ne tranche pas à la place de la personne.
 
 - *Jay Abraham : trois façons de croître, et les combiner.* Nombre de clients, valeur moyenne de la transaction, fréquence d'achat (ou valeur résiduelle de chaque client). Lu : sa page « Jay Abraham's Philosophy » (LinkedIn, 13/09/2018). Non lu : ses ouvrages.
 - *Frederick Reichheld et W. Earl Sasser, « Zero Defections » (Harvard Business Review, septembre 1990) : retenir.* Ils observent, sur des cas de services (la page lue cite une société de cartes de crédit), qu'une baisse du taux de perte de clients fait fortement monter les profits, jusqu'à presque les doubler en retenant 5 % de clients de plus. Lu : la page de présentation de Bain & Company. Non lu : l'article. Ordre de grandeur de quelques cas de services de 1990, pas une loi.
@@ -61,6 +157,19 @@ des achats plus fréquents) et insiste sur leur combinaison : un seul levier agi
 - *Ce que le calcul fait de ces divergences.* Il chiffre chaque levier à variation égale, sans dire lequel est le plus facile : l'effort, le délai et le risque restent à apprécier avec la personne.
 
 **Le chiffre ne tranche pas seul.** Un prix plus haut rapporte le plus de marge à variation égale, mais c'est aussi le levier dont on connaît le moins le coût caché : la perte de clients réelle ne se découvre qu'en testant. Un levier de volume paraît plus modeste mais plus sûr. La personne décide.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Annoncer une remise à des consommateurs est réglementé : toute annonce de réduction, en pourcentage comme en prix barré, indique la réduction et le prix antérieur, c'est-à-dire le prix le plus bas pratiqué au cours des 30 jours précédant la réduction, ou le prix d'avant la première baisse si les réductions se succèdent ([directive (UE) 2019/2161, art. 2](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32019L2161), transposée à l'article L. 112-1-1 du code de la consommation, version du 28/05/2022). En France, cette règle ne s'applique pas aux produits périssables menacés d'une altération rapide ; l'article ne prévoit en revanche aucune exception pour les produits vendus depuis moins de 30 jours. Sanctions selon [Entreprendre.Service-Public F34344](https://entreprendre.service-public.gouv.fr/vosdroits/F34344) (page vérifiée le 02/07/2024) : amende de 3 000 € (entrepreneur individuel) ou 15 000 € (société) pour un manquement à l'information sur les prix, et délit de pratique commerciale trompeuse pour une remise fictive, puni de 2 ans d'emprisonnement et 300 000 € d'amende (1 500 000 € pour une société). Ces peines montent à 3 ans si un contrat a suivi, et à 5 ans et 750 000 € si la pratique est commise en ligne ou sur un support numérique ([réponse ministérielle, Sénat](https://www.senat.fr/questions/base/2025/qSEQ250504636.html), 11/09/2025, qui ne donne pas le montant pour une société) ; lu le 25/12/2026.
+- Une promotion n'est pas un solde : hors périodes légales, le mot « soldes » est interdit (amende de 15 000 € pour un entrepreneur individuel, 75 000 € pour une société), un produit soldé doit avoir été proposé à la vente et payé au fournisseur depuis au moins un mois au début des soldes ([Institut national de la consommation](https://www.inc-conso.fr/content/promotions-et-soldes-une-difference?lang=en)), et la revente à perte, autorisée en soldes, reste interdite en promotion sauf exceptions ([Entreprendre.Service-Public F24037](https://entreprendre.service-public.gouv.fr/vosdroits/F24037), vérifiée le 21/01/2026). Soldes d'hiver 2027 : du mercredi 6 janvier à 8 h au mardi 9 février inclus, soit 5 semaines au lieu de 4 à titre exceptionnel (arrêté du 22/12/2026), en magasin comme en ligne. En magasin, les soldes commencent le samedi 2 janvier en Meurthe-et-Moselle, Meuse, Moselle, Vosges et Guadeloupe ; ils y durent aussi 5 semaines, soit une fin le vendredi 5 février inclus (date calculée, non publiée). Ils commencent à d'autres dates dans plusieurs territoires d'outre-mer ([Entreprendre.Service-Public A17952](https://entreprendre.service-public.gouv.fr/actualites/A17952) et [entreprises.gouv.fr](https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-soldes), mises à jour le 23/12/2026 ; lu le 25/12/2026).
+- Services à domicile (petits travaux de jardinage, par exemple) : si l'entreprise est déclarée services à la personne, le client particulier obtient pour son domicile un crédit d'impôt de 50 % de la dépense, aides reçues déduites, retenue dans la limite de 12 000 € par an et par foyer en général, tous services à domicile confondus, dont au plus 5 000 € pour le jardinage, 3 000 € pour l'assistance informatique et 500 € pour le petit bricolage (2 heures au plus par intervention), si bien qu'une hausse de 88 € lui en coûte 44 tant que ces plafonds ne sont pas atteints ; un client professionnel n'y a pas droit ([BOFiP BOI-IR-RICI-150-20](https://bofip.impots.gouv.fr/bofip/3968-PGP.html/identifiant=BOI-IR-RICI-150-20-20260812), 12/08/2026 ; [Service-Public F12](https://www.service-public.gouv.fr/particuliers/vosdroits/F12), vérifiée le 15/04/2026). Conditions côté entreprise : activité exclusive de services à la personne, ou dispense pour les micro-entrepreneurs et les entreprises de moins de 11 salariés dont c'est l'activité principale, les autres activités ne dépassant pas 30 % du chiffre d'affaires total de l'année civile précédente ; cette dispense impose une comptabilité séparée pour les services à la personne, sous peine de retrait de la déclaration ; facture acquittée autrement qu'en espèces (une facture payée en espèces n'est pas acceptée comme justificatif, selon Service-Public F12) et attestation annuelle remise au client avant le 31 mars ([BOFiP BOI-IR-RICI-150-10](https://bofip.impots.gouv.fr/bofip/3971-PGP.html/identifiant=BOI-IR-RICI-150-10-20260812), § 190 et 207, 12/08/2026). Ce taux est celui publié le 12/08/2026 ; la loi de finances pour 2027, non lue, peut le modifier pour les dépenses de 2027 (lu le 25/12/2026).
+- Relancer ses clients par SMS ou courriel promotionnel : un particulier doit avoir donné son accord avant le premier message ; cet accord peut être obtenu après la collecte de ses coordonnées. Exception : aucun accord n'est exigé d'un client qui a déjà acheté, pour des produits ou services similaires de la même entreprise, si, informé dès la collecte de ses coordonnées, il a pu refuser et ne l'a pas fait. Avec ou sans accord, chaque message doit permettre de refuser les suivants (mot-clé STOP pour un SMS). Un simple compte créé sans achat ne suffit pas ([CNIL](https://www.cnil.fr/fr/communication-electronique-quelles-regles)). Usage professionnel, pas une loi : la charte af2m demande un accord préalable pour tout SMS promotionnel, sans citer d'exception pour les clients existants, et un envoi non conforme peut être interrompu ; elle fixe l'envoi entre 8 h et 21 h 30, de préférence du lundi au samedi ([charte af2m](https://af2m.org/charte-business-messaging-2026-laf2m-renforce-les-regles-du-jeu/), applicable au 01/03/2026 ; lu le 25/12/2026).
+- Avant de chiffrer une hausse de prix ou de volume pour une entreprise en franchise en base de TVA, vérifier les seuils : 37 500 € de base et 41 250 € majoré pour les prestations de services, 85 000 € et 93 500 € pour les ventes et l'hébergement (seuils en vigueur en 2026 ; la loi de finances pour 2027, pas encore publiée, peut les modifier). Si le chiffre d'affaires de l'année dépasse le seuil de base sans dépasser le seuil majoré, la franchise reste acquise jusqu'au 31 décembre et la TVA est due à compter du 1er janvier suivant ; si le seuil majoré est dépassé, elle est due dès la date du dépassement. L'année de création, les deux seuils sont réduits au prorata des jours d'activité sur 365, sauf activité saisonnière ou intermittente : pour un début le 12 juin, le seuil majoré tombe à 22 942 € pour les prestations de services et à 52 001 € pour les ventes et l'hébergement ([Entreprendre.Service-Public F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746), vérifiée le 01/01/2026 ; [BOFiP BOI-TVA-DECLA-40-10-10](https://bofip.impots.gouv.fr/bofip/849-PGP.html), 01/07/2026 ; lu le 25/12/2026).
+- Quand une entreprise sort de la franchise de TVA et vend à des particuliers, qui ne récupèrent pas la TVA, la recette par vente devient le prix payé divisé par (1 + taux de TVA) : à prix inchangé et à 20 %, elle baisse de 16,67 %, et il faut multiplier l'ancien prix par 1,20 pour la conserver (100 € deviennent 120 € TTC). Le gain d'un projet se mesure donc en comparant le chiffre d'affaires d'avant, sans TVA, au chiffre d'affaires hors TVA d'après, jamais aux sommes payées par les clients. En contrepartie, la TVA payée sur les achats professionnels devient déductible.
+- Le prix annoncé à des particuliers s'exprime en euros toutes taxes comprises, jamais « hors taxes + TVA », et les prestations proposées au public font l'objet d'un affichage lisible de l'extérieur. Un manquement à l'information sur les prix expose à l'amende de 3 000 € (entrepreneur individuel) ou 15 000 € (société) déjà citée ([Service-Public F34344](https://www.service-public.gouv.fr/particuliers/vosdroits/F34344), vérifiée le 02/07/2024 ; lu le 25/12/2026).
+- À la sortie de la franchise de TVA, l'entreprise en informe son service des impôts des entreprises et lui demande un numéro de TVA intracommunautaire depuis son compte professionnel sur impots.gouv.fr. Ses factures indiquent alors le montant de la TVA, ainsi que ce numéro si leur total dépasse 150 € hors taxes ([Entreprendre.Service-Public F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746), vérifiée le 01/01/2026). La mention « TVA non applicable, art. 293 B du code général des impôts » est réservée aux vendeurs en franchise et n'a plus sa place sur une facture soumise à la TVA ([Entreprendre.Service-Public F31808](https://entreprendre.service-public.gouv.fr/vosdroits/F31808), vérifiée le 11/08/2026 ; lu le 25/12/2026).
+- L'exception des réductions successives, qui permet de garder comme prix antérieur le prix d'avant la première baisse, s'interprète strictement : elle ne vaut que si le prix baisse progressivement, sans interruption, au cours d'une même campagne. Si le prix est remonté entre deux réductions, la règle générale s'applique et le prix barré est le prix le plus bas des 30 jours précédents, promotion précédente comprise ([orientations de la Commission européenne sur l'article 6 bis de la directive 98/6/CE, section 4.3](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:52021XC1229(06)), du 29/12/2021 ; lu le 25/12/2026).
+- Relancer ses clients par courrier postal publicitaire ne demande pas leur accord préalable, même pour une offre sans rapport avec leurs achats passés (pour le SMS et le courriel, cette dispense se limite aux clients ayant déjà acheté des produits ou services similaires). Conditions : la personne a été informée de cet usage à la collecte de son adresse et a pu s'y opposer simplement et gratuitement (case à cocher, par exemple) ; chaque courrier identifie l'entreprise et permet de refuser facilement les suivants. Une personne qui s'oppose, à tout moment, ne doit plus recevoir de publicité ; une demande d'accès ou de rectification reçoit une réponse au plus tard sous un mois ([CNIL, la prospection commerciale par courrier postal](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-postal), page du 10/06/2026 ; [RGPD, articles 12 et 21](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3) ; lu le 25/12/2026).
 
 ## Pièges fréquents
 
@@ -87,21 +196,10 @@ Désaccords des auteurs : [Désaccords des auteurs et des sources](references/di
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les voix d'experts viennent du calcul avec leur source et la date de leur publication ; ce qui n'a pas pu être relu le dit, jamais une mention de vérification.
-2. **Ne jamais inventer** : ne jamais produire un nombre de clients, un panier, un taux de marge ou une perte de clients que la personne n'a pas donné ; dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé. L'effort d'un levier n'est jamais calculé.
+2. **Ne jamais inventer** : ne jamais produire un nombre de clients, un panier, un taux de marge ou une perte de clients que la personne n'a pas donné ; une hypothèse retenue faute de fait est dite comme telle, de même que ce qui n'est pas relevé. L'effort d'un levier n'est jamais calculé.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Dates dans la réponse.** Pour une règle, donner sa date (version en vigueur, publication de la source), jamais une date de lecture : ne pas écrire « lu le JJ/MM/AAAA », « relu le », « consulté le » ni « j'ai lu » à propos des sources de la fiche, sauf si la personne demande quand elles ont été relues. Une source qui n'a pas pu être relue se dit « non relue ».
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
+**Dates dans la réponse.** La date d'une règle est celle de sa version en vigueur ou de la publication de sa source, non la date de lecture notée dans la fiche, qui ne se donne que si la personne demande quand les sources ont été relues. Une source qui n'a pas pu être relue se dit « non relue ».
 
 ## Outils (description ouverte)
 
@@ -128,24 +226,24 @@ Ne pas annoncer ce qui est ou n'est pas enregistré (« je n'ai rien enregistré
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quels sont les leviers pour augmenter mon chiffre d'affaires ? ») | Répondre d'abord avec les trois facteurs du chiffre d'affaires (clients, achats, panier) et le prix, proposer de chiffrer ensuite | `leviers_ca_simuler` si des chiffres sont donnés |
-| Objectif précis (« 200 clients, 150 € de panier, 4 achats, 40 % de marge : et si j'augmente mes prix de 5 % ? ») | Appeler l'outil tout de suite, rendre la réponse d'abord (gain de marge, perte de volume supportée), puis le détail et les hypothèses | `leviers_ca_simuler` |
+| Question simple (« quels sont les leviers pour augmenter mon chiffre d'affaires ? ») | Les leviers sont les trois facteurs du chiffre d'affaires (clients, achats, panier) et le prix ; chacun peut se chiffrer sur les chiffres de la personne | `leviers_ca_simuler` si des chiffres sont donnés |
+| Objectif précis (« 200 clients, 150 € de panier, 4 achats, 40 % de marge : et si j'augmente mes prix de 5 % ? ») | Appeler l'outil tout de suite : il donne le gain de marge, la perte de volume supportée, le détail et les hypothèses | `leviers_ca_simuler` |
 | Suivre une méthode (« guide-moi pour choisir mes leviers ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
-| Explorer (« vaut-il mieux fidéliser ou chercher de nouveaux clients ? ») | Conversation libre, voix des experts côte à côte, sans trancher à sa place | outil seulement si des chiffres sont donnés |
+| Explorer (« vaut-il mieux fidéliser ou chercher de nouveaux clients ? ») | Les experts divergent sur ce point ; la personne décide | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
-Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun fichier ni plan d'action mis en page. Si la personne veut un récapitulatif, le LLM l'écrit dans sa réponse à partir des résultats du calcul ;
+Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun fichier ni plan d'action mis en page. Si la personne veut un récapitulatif, l'assistant l'écrit dans sa réponse à partir des résultats du calcul ;
 il ne prétend jamais avoir créé un fichier.
 
 ## Ce qui n'est pas relevé
 
 Les ouvrages et articles eux-mêmes (Abraham, Reichheld et Sasser, Sharp, Hormozi) ; l'élasticité réelle du prix de la personne et la perte de clients qu'une hausse provoquera ; l'effort, le délai et le risque de chaque levier ;
-la saisonnalité et la tendance ; la valeur d'un client actualisée ; l'effet des promotions sur la marge ; les parts de marché et les prix des concurrents (voir `analyse-concurrence-fr`). Pour chacun, le dire et orienter.
+la saisonnalité et la tendance ; la valeur d'un client actualisée ; l'effet des promotions sur la marge ; les parts de marché et les prix des concurrents (voir `analyse-concurrence-fr`).
 
 ## Annexes
 

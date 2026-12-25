@@ -44,7 +44,7 @@ Détail, conditions, autres aides et index officiel : `embauche-et-zones-2026`.
 
 | Aide | Montant | Délai et point de départ |
 | --- | --- | --- |
-| Apprenti, moins de 250 salariés, contrat conclu à partir du 8 mars 2026 | 5 000 € (diplôme de niveau bac au plus), 4 500 € (bac + 2), 2 000 € (au-delà, jusqu'à bac + 5) ; première année seulement | Contrat transmis à l'OPCO au plus tard 6 mois après sa conclusion ; rien d'autre à demander |
+| Apprenti, moins de 250 salariés, contrat conclu à partir du 8 mars 2026 | 5 000 € (diplôme de niveau bac au plus), 4 500 € (bac + 2), 2 000 € (au-delà, jusqu'à bac + 5) ; première année seulement | Contrat transmis à l'OPCO au plus tard 6 mois après sa conclusion pour garder l'aide (l'obligation, elle, est de 5 jours ouvrables après le début du contrat, D6224-1) ; rien d'autre à demander |
 | Apprenti en situation de handicap | 6 000 € au maximum | Idem |
 | Contrat de professionnalisation, demandeur d'emploi de 26 ans et plus | 2 000 € ; 4 000 € s'il a 45 ans ou plus | Demande sur France Travail Pro dans les 3 mois qui suivent le début du contrat |
 | Embauche en zone France ruralités revitalisation, 50 salariés au plus | Exonération de cotisations patronales 12 mois, totale jusqu'à 1,5 Smic | Cerfa n° 10791 dans les 30 jours à compter de la date d'effet du contrat |

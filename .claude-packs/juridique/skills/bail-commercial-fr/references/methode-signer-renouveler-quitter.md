@@ -35,4 +35,4 @@ Méthode sans auteur : c'est la lecture du Code de commerce (articles L145-1 et 
 2. **Si le bailleur refuse** : lire le congé (motifs, mention du délai de 2 ans). Sans motif grave, l'indemnité d'éviction est due ; le locataire reste jusqu'à son paiement.
 3. **Faire chiffrer l'indemnité** par un expert ou un avocat (valeur du fonds ou déplacement, accessoires). Saisir le tribunal avant 2 ans.
 4. **Loyer du renouvellement** : plafonné par l'ILC ou l'ILAT sauf déplafonnement ; faire le calcul avant d'accepter une hausse.
-5. **Bailleur qui se repent** : 15 jours après la décision fixant l'indemnité (art. L145-58).
+5. **Bailleur qui se repent** : jusqu'à 15 jours après que la décision fixant l'indemnité est passée en force de chose jugée, c'est-à-dire quand elle n'est plus susceptible d'appel ; un pourvoi en cassation ne repousse pas ce délai (art. L145-58).

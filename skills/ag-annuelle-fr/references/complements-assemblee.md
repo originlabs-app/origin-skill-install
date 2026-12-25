@@ -47,7 +47,7 @@ plus exigeants que la loi : les lire.
 
 | Point | Valeur | Source |
 | --- | --- | --- |
-| Associé unique personne physique, seul gérant d'EURL ou président de SASU | le dépôt au greffe des comptes signés dans les 6 mois de la clôture vaut approbation ; sinon, décision écrite de l'associé unique portée au registre des décisions (ni convocation, ni quorum, ni majorité) | C. com. L223-31 (version du 06/08/2008) ; L227-9 |
+| Associé unique personne physique, seul gérant d'EURL ou président de SASU | si l'associé unique est une personne physique et le seul dirigeant, le dépôt au greffe de l'inventaire et des comptes annuels signés dans les 6 mois de la clôture vaut approbation ; sinon, décision écrite de l'associé unique dans le même délai, portée au registre des décisions (ni convocation, ni quorum, ni majorité) | C. com. L223-31 (version du 06/08/2008) ; L227-9 |
 | Réserve légale (hors SCI) | au moins 5 % du bénéfice de l'exercice diminué des pertes antérieures, jusqu'à ce qu'elle atteigne 10 % du capital | C. com. L232-10 (version du 01/10/2025) |
 | Mise en paiement des dividendes | au plus tard 9 mois après la clôture, sauf prolongation par décision de justice | C. com. L232-13 |
 | Commissaire aux comptes (SARL, SAS, SA) | obligatoire si la société dépasse à la clôture 2 des 3 seuils : 5 000 000 € de total de bilan, 10 000 000 € de chiffre d'affaires HT, 50 salariés (exercices ouverts depuis le 01/01/2024) ; il est convoqué par lettre recommandée avec avis de réception au plus tard lors de la convocation des associés | C. com. D221-5 (version du 01/03/2024, relevé le 29/07/2026), L223-35, L227-9-1, L225-218 ; D821-185 |
@@ -148,7 +148,7 @@ quantième, ramené au dernier jour du mois quand ce jour n'existe pas) :
 - **Conclure sur une règle qui dépend d'une date sans la demander.** Date de création de la SARL
   (avant ou après le 4 août 2005), date de clôture, statuts : poser la question d'abord, puis
   donner les deux issues si elle manque.
-- **Mélanger les formes ou les articles voisins.** Délai de seconde convocation : 10 jours en SA, 6 en SARL ; dépôt des comptes : L232-23 pour une SA, L232-22 pour une SARL ; ne jamais transposer d'une forme à l'autre, ni répondre « le BALO ne vise que les sociétés cotées » sans avoir demandé si toutes les actions sont nominatives.
+- **Mélanger les formes ou les articles voisins.** Délai de seconde convocation : 10 jours en SA ; en SARL, 15 jours sur première comme sur seconde convocation, 8 jours seulement après le décès du gérant unique ([R223-20](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036665390), lu le 25/12/2026) ; dépôt des comptes : L232-23 pour une SA, L232-22 pour une SARL ; ne jamais transposer d'une forme à l'autre, ni répondre « le BALO ne vise que les sociétés cotées » sans avoir demandé si toutes les actions sont nominatives.
 - **Empiler plusieurs lectures d'une même règle.** Pour la date limite de régularisation de la perte de la moitié du capital ou pour un montant de réduction, donner la lecture retenue dans le tableau, la nommer, et dire ce qui reste à confirmer ; ne pas présenter deux ou trois dates ou montants concurrents.
 - **Avancer de mémoire.** Une règle, un taux, un délai ou un calendrier que cette fiche ne
   donne pas (acompte et dispense au titre des dividendes, abattement du barème, plafonds,

@@ -4,7 +4,119 @@ description: "Avis clients et visibilité locale. Méthode professionnelle, avec
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Diffamation ou injure publiques : l'action s'éteint 3 mois après la mise en ligne (publié le 15 octobre : 15 janvier).
+- Propos publics racistes ou discriminatoires : l'action s'éteint 1 an après la mise en ligne.
+- Fait précis (« il m'a volé ») : diffamation.
+- Insulte sans fait précis : injure.
+- Simple opinion (« travail bâclé, à fuir ») : ni la plateforme ni le juge ne la retirent.
+- Avis sincère d'un vrai client : il appelle réponse et réparation, pas un retrait.
+- Auteur jamais client : l'avis se signale sous ce motif exact.
+- Métier tenu au secret : la réponse ne confirme ni venue ni fait, même si l'avis est faux et signé.
+- Métier tenu au secret, annuaire avec avis : le secret appuie un retrait global, sans certitude de l'obtenir.
+- Exercice en nom propre, face aux annuaires : droits de rectification, d'opposition et d'effacement.
+- Société face à un annuaire : les pages de la CNIL sur ces droits ne la visent pas.
+- SMS avec offre à un déjà client, produits ou services similaires : pas d'accord préalable.
+- SMS avec offre après un simple devis : accord préalable obligatoire.
+- Société qui transfère son siège : annonce légale dans le mois de la décision.
+- Société qui transfère son siège : déclaration dans un délai d'un mois.
+- Siège qui sort du ressort du tribunal : deux annonces légales, ancien et nouveau lieu.
+- Entrepreneur individuel qui déménage : déclaration dans le mois suivant le changement (INPI seul, à reconfirmer).
+- Entrepreneur individuel qui déménage : nouveau Siret.
+- Entrepreneur individuel qui déménage : pas d'annonce légale.
+- Clients reçus sur place, chez Google : adresse affichée.
+- Déplacement chez les clients sans local, chez Google : une seule fiche, adresse masquée.
+- Fonds racheté, nom peu changé, chez Google : la fiche se modifie.
+- Fonds racheté, nom très changé, chez Google : ancienne fiche fermée, nouvelle créée.
+
+## Ce qui vient de changer
+
+- Pratique trompeuse, dont les faux avis : jusqu'à 2 ans et 300 000 € (L132-2, depuis le 12/05/2024).
+- Pratique trompeuse par un service en ligne : jusqu'à 5 ans et 750 000 €.
+- Pratique trompeuse : amende jusqu'à 10 % du chiffre d'affaires moyen annuel ou 50 % des dépenses engagées.
+- Créateur de contenu invité : mention « publicité », « collaboration commerciale » ou équivalente (depuis le 08/11/2024).
+- Avis affichés sur son site : articles D111-9 à D111-12 du Code de la consommation depuis le 09/07/2024 (anciens D111-16 à D111-19).
+- Avis douteux : la plateforme doit offrir un signalement motivé et gratuit (L111-7-2, depuis le 17/02/2024).
+
+## Les pièges
+
+- Signalement ou lettre recommandée envoyés : les 3 mois pour agir continuent de courir.
+- Salarié qui a vraiment consommé : son avis publié comme celui d'un client tombe sous la loi, selon notre lecture (L121-4) ; le juge qualifie.
+- Avis d'un salarié actuel ou ancien, parent, contractant ou conseil, chez Google : suppression possible, même s'il a consommé.
+- Avis de salarié ou de proche, chez Trustpilot : interdit.
+- Avis d'une personne liée à l'entreprise, déjà en ligne chez Google : son retrait rapide par l'auteur est prudent.
+- Nombre d'avis à solliciter fixé au personnel, chez Google : interdit.
+- Concours ou prime au salarié pour des avis, chez Google : non cités, à éviter par prudence.
+- Cadeau contre un avis, quelle que soit la note : contrepartie à signaler aux lecteurs (D111-10).
+- Cadeau contre un avis, chez Google et Trustpilot : interdit.
+- Avis demandés aux seuls clients contents : la DGCCRF cite ce tri parmi les pratiques trompeuses.
+- Avis demandés aux seuls clients contents, chez Google et Trustpilot : interdit.
+- « Retirez cet avis ou je vous poursuis », écrit sous l'avis : à écarter, même s'il est faux.
+- Avis illicite : la mise en demeure se fait en privé, après avis d'un avocat.
+- Réponse qui cite la commande : c'est divulguer des données personnelles.
+- Client dont on a divulgué les données : il peut en exiger la suppression, avec réponse sous un mois, puis saisir la CNIL.
+- Droit de réponse : procédure fermée là où l'on peut répondre soi-même sous le message.
+- Recours à l'Arcom : elle ne juge pas le bien-fondé des décisions des plateformes.
+- Domiciliation où l'on ne travaille pas, chez Google : pas de fiche, sinon suspension possible.
+- Nom de fiche gonflé de mots-clés, chez Google : suspension possible.
+- Déménagement, chez Google : la fiche existante se modifie.
+- Déménagement, guide Apple pour partenaires : l'ancien lieu est fermé, un nouveau créé.
+- Annuaire qui reprend des données publiques légalement accessibles : accord non requis.
+
+## Ce qu'on oublie de lui dire
+
+- Avis à contester : capture datée de l'avis, de son URL et du profil avant toute démarche.
+- Auteur inconnu : plainte contre X possible.
+- Avocat : la protection juridique peut le couvrir, si le contrat la prévoit.
+- Argent, bien ou service exigé pour retirer des avis négatifs, chez Google : formulaire d'extorsion pour marchands, sans délai annoncé.
+- Extorsion aux avis : Google demande de ne pas payer et de ne pas échanger avec l'auteur.
+- Formulaire d'extorsion Google : à envoyer vite, avec captures de tous les messages ; si possible, date, heure et coordonnées de l'expéditeur visibles.
+- Formulaire d'extorsion Google : liens des avis, noms, numéros ou profils des auteurs, dates des avis et de la première demande.
+- « Un rabais ou je vous accuse » : chantage possible, jusqu'à 5 ans et 75 000 €.
+- Signalement refusé : réclamation interne ouverte au moins six mois après la décision.
+- Réclamation interne rejetée : règlement extrajudiciaire possible, non contraignant.
+- Règlement extrajudiciaire favorable : la plateforme en paie les frais.
+- Refus de retrait chez Google : un seul recours.
+- Contenu signalé comme illicite alors qu'on le sait licite : 1 an et 15 000 €.
+- Fiche tenue par une agence, chez Google : restitution sous 7 jours ouvrés après la demande.
+- Fiche retenue contre de l'argent : Google l'interdit et propose un formulaire de plainte.
+- Demande d'accès à une fiche Google : le détenteur a 3 jours pour répondre.
+- Annuaire muet un mois après la demande : plainte à la CNIL.
+- Demande complexe, annoncée comme telle dans ce mois : l'annuaire a deux mois de plus.
+- Changement d'adresse : guichet des formalités des entreprises d'abord, car les annuaires recopient les registres.
+- Déménagement : fiches à revérifier, car des annuaires se recopient entre eux.
+- Déménagement chez Google : fiche à valider à nouveau, par l'une des méthodes que Google propose.
+- Validation chez Google : jusqu'à cinq jours ouvrés d'examen, parfois plus.
+- Doublons fusionnés chez Google : les avis sont réunis, les réponses peuvent être perdues.
+- Cession du fonds : le transfert de propriété de la fiche se prévoit dans l'acte.
+- Note tombée de 4,8 à 4,5 après une seule étoile : environ 12 avis seulement.
+- Peu d'avis : solliciter tous les vrais clients peut relever la note, sans promesse.
+- Demande d'avis à tous les clients, chez Google : permise sans tri, sans contrepartie et sans dissuader un avis négatif.
+- Demande d'avis, chez Google : ni note ou contenu suggérés, ni pression pour écrire sur place.
+
+---
+
+## La méthode complète
 
 # Avis clients et visibilité locale
 
@@ -20,7 +132,7 @@ Quand **ne pas** l'utiliser : référencement du site (`seo-contenu`) ; réseaux
 
 ## Par situation : les points à ne pas oublier
 
-Cette section suffit pour répondre. Ordre constant : **la loi d'abord, la règle de la plateforme ensuite** ; demander de quelles plateformes il s'agit, ne pas transposer la règle de l'une à l'autre. Détail : [Règles détaillées (fiche d'établissement, avis, retrait, annuaires)](references/regles-detaillees.md).
+**La loi s'applique quelle que soit la plateforme ; chaque plateforme y ajoute sa propre règle**, qui ne se transpose pas de l'une à l'autre : tout dépend donc aussi des plateformes en cause. Détail : [Règles détaillées (fiche d'établissement, avis, retrait, annuaires)](references/regles-detaillees.md).
 
 **1. Demander des avis : remise, salariés, proches, tri, SMS, créateur de contenu**
 - **Avis du dirigeant, de salariés, de proches** publiés comme des avis de clients : interdit par la loi, pas seulement par les plateformes : se présenter faussement comme un consommateur (21°), diffuser ou faire diffuser de faux avis (28°) ([Code de la consommation, article L121-4, en vigueur depuis le 28/05/2022](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563107)), même s'ils ont consommé (lecture de la fiche). **Acheter des avis**, même écrits par de « vrais comptes » : c'est en faire diffuser, mêmes peines.
@@ -29,11 +141,11 @@ Cette section suffit pour répondre. Ordre constant : **la loi d'abord, la règl
 - **Sanctions** (maximums) : 2 ans et 300 000 €, amende portée à 10 % du chiffre d'affaires moyen annuel ou 50 % des dépenses engagées ; 5 ans et 750 000 € par un service en ligne ([article L132-2, en vigueur depuis le 12/05/2024](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532070)).
 - **Par SMS ou courriel** : un message qui porte une offre est de la prospection : accord préalable, sauf personne **déjà cliente** (vente ou prestation réellement faite, pas un simple devis) et produits ou services similaires ; chaque message nomme l'expéditeur et offre un moyen simple de refuser ([CNIL, 10/06/2026](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel)). Amende, durée de conservation des numéros : non relevées.
 - **Créateur de contenu invité** : l'invitation est une contrepartie ; sans mention claire « publicité » ou « collaboration commerciale », pratique commerciale trompeuse ([loi n° 2023-451, article 5-2, en vigueur depuis le 08/11/2024](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050457275)). Des avis cinq étoiles convenus d'avance restent de faux avis.
-- **Ce qui est permis, à proposer chaque fois** : demander à tous les vrais clients, au même moment, par un lien ou un QR code et une phrase neutre, avis écrit par le client sur son appareil ; répondre à tous les avis. Donner l'ordre de grandeur (clients par semaine × part qui répond).
+- **Ce qui est permis** : demander à tous les vrais clients, au même moment, par un lien ou un QR code et une phrase neutre, avis écrit par le client sur son appareil ; répondre à tous les avis. Ordre de grandeur des avis à attendre : clients par semaine × part qui répond.
 - **Fait décisif** : les personnes sollicitées sont-elles de vrais clients, sans lien avec l'entreprise ?
 
 **2. Déménagement, changement de nom, fiches en double**
-- **D'abord les registres officiels**, que les annuaires recopient : [guichet des formalités des entreprises](https://formalites.entreprises.gouv.fr/). Entrepreneur individuel : pas d'annonce légale, nouveau Siret ([F36250, vérifiée le 01/01/2024](https://entreprendre.service-public.gouv.fr/vosdroits/F36250)). Société qui transfère son siège : annonce légale dans le mois de la décision, déclaration dans un délai d'un mois ([F31479, vérifiée le 05/09/2025](https://entreprendre.service-public.gouv.fr/vosdroits/F31479)) ; calculer la date.
+- **D'abord les registres officiels**, que les annuaires recopient : [guichet des formalités des entreprises](https://formalites.entreprises.gouv.fr/). Entrepreneur individuel : pas d'annonce légale, nouveau Siret ([F36250, vérifiée le 01/01/2024](https://entreprendre.service-public.gouv.fr/vosdroits/F36250)). Société qui transfère son siège : annonce légale dans le mois de la décision, deux avis (ancien et nouveau lieu) si le siège sort du ressort du tribunal, déclaration dans un délai d'un mois ([F31479, vérifiée le 05/09/2025](https://entreprendre.service-public.gouv.fr/vosdroits/F31479)) ; calculer la date.
 - **Puis ses propres supports, puis chaque plateforme** : recenser les fiches, **revendiquer la fiche existante au lieu d'en créer une**, garder celle qui porte les avis, faire fusionner ou signaler le doublon.
 - **Règles parfois contraires** : Google fait modifier l'adresse de la fiche existante et réunit les avis en cas de fusion ([aide, sans date](https://support.google.com/business/answer/12756178?hl=en)) ; le guide Apple pour partenaires fait fermer l'ancien lieu et en créer un (lien : [Règles détaillées (fiche d'établissement, avis, retrait, annuaires)](references/regles-detaillees.md)).
 - Mêmes informations partout ; annuaire où l'on n'a pas la main : voir 8. **Fait décisif** : la formalité est-elle faite, et où sont les doublons ?
@@ -51,7 +163,7 @@ Cette section suffit pour répondre. Ordre constant : **la loi d'abord, la règl
 - **Fait décisif** : reconnaît-on ce client et ce chantier ?
 
 **5. Métier tenu au secret (santé, avocat…)**
-- Ne confirmer ni la venue de la personne ni aucun fait, même si l'avis est faux et signé : réponse générale (« le secret professionnel nous interdit de commenter ; contactez le cabinet »). Règles de l'ordre : source à vérifier.
+- Ne confirmer ni la venue de la personne ni aucun fait, même si l'avis est faux et signé : réponse générale (« le secret professionnel nous interdit de commenter ; contactez le cabinet »). Les règles propres à chaque ordre se lisent à sa source officielle.
 - Aucune pièce du dossier envoyée à la plateforme. Retrait global de l'annuaire : voir 8. Trois mois : voir 6.
 
 **6. Faux avis, auteur inconnu, accusation fausse : faire retirer**
@@ -61,7 +173,7 @@ Cette section suffit pour répondre. Ordre constant : **la loi d'abord, la règl
 4. **Délai à ne pas manquer** : diffamation (fait précis qui atteint l'honneur) ou injure publiques : **3 mois à compter de la publication** ([Service-Public, 30/03/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F32079?lang=fr) ; [22/10/2025](https://www.service-public.gouv.fr/particuliers/actualites/A14112)), 1 an si le propos est raciste ou discriminatoire ; ni le signalement ni une lettre n'arrêtent ce délai. Calculer : même quantième trois mois plus tard (publié le 15 octobre : **15 janvier** ; annoncer cette date et le nombre de jours restants), viser un mois plus tôt ; fin de semaine ou jour férié : agir avant, aucun report lu. Auteur inconnu : plainte contre X. Avocat sans attendre.
 5. Droit de réponse par lettre recommandée : **fermé là où l'on peut répondre soi-même** sous le message (avis, groupe d'un réseau social) ([décret n° 2007-1527, article 1er](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000428279)). Signaler comme illicite un contenu que l'on sait licite est puni (1 an, 15 000 €).
 6. Réponse publique sobre, signée, qui énonce le fait vérifiable (« nous n'avons ni devis ni commande à ce nom ») sans rien révéler de la personne. L’éventuel retrait dépend de la décision de la plateforme.
-- Concurrent suspect (avis achetés, faux avis) : des indices ne sont pas des preuves ; signaler avis par avis, ne pas l'accuser en public (diffamation). Signalement d'un professionnel à la DGCCRF : source à vérifier.
+- Concurrent suspect (avis achetés, faux avis) : des indices ne sont pas des preuves ; signaler avis par avis, ne pas l'accuser en public (diffamation). Signalement d'un professionnel à la DGCCRF : la démarche se lit sur son site officiel.
 - **Fait décisif** : date de publication et texte exact.
 
 **7. « Je veux faire supprimer cet avis » (critique vague, sans fait précis)**
@@ -87,11 +199,9 @@ Cette section suffit pour répondre. Ordre constant : **la loi d'abord, la règl
 
 **12. « Un rabais, ou je mets une étoile »**
 - Ne pas céder, ne pas acheter son silence (voir 1). Le client garde le droit de publier un avis négatif sincère ; menacer de révéler ou d'imputer un fait portant atteinte à l'honneur ou à la considération pour obtenir de l'argent, un bien ou une renonciation peut relever du chantage : cinq ans d'emprisonnement et 75 000 € d'amende au plus ([Code pénal, article 312-10](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571659), lu le 22/12/2026). Le juge qualifie.
-- Garder le message ; répondre une fois, par écrit, sans marchandage, en l'invitant à écrire son reproche ; plainte possible, à proportionner (s'il insiste ou publie) ; solde à recouvrer à part (`relances-impayes-fr`), sans taux ni délai non lus. S'il publie : voir 6, sans évoquer en public la dette ni le message.
+- Garder le message ; répondre une fois, par écrit, sans marchandage, en l'invitant à écrire son reproche ; plainte possible, à proportionner (s'il insiste ou publie) ; solde à recouvrer à part (`relances-impayes-fr`) ; taux et délais se lisent à la source officielle. S'il publie : voir 6, sans évoquer en public la dette ni le message.
 
 ## Les faits qui changent la réponse
-
-Répondre avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le plus la réponse, une seule d'abord.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -103,11 +213,16 @@ Répondre avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait abse
 
 ## Connaissances du métier
 
-**Ce qu'une réponse complète contient.** Le geste à faire d'abord ; la règle de loi, sa condition, son exception ; la règle de la plateforme ; la démarche ; chaque délai et sa date calculée ; ce qu'il ne faut pas dire ; la voie loyale (solliciter tous les vrais clients) ; quand passer à l'avocat.
-
 **Qualifier, car le délai en dépend** : fait précis atteignant l'honneur (« il m'a volé ») : diffamation, 3 mois ; insulte sans fait : injure, 3 mois ; critique fausse des produits sans viser la personne : dénigrement (civil), délai non relevé. La frontière est le travail de l'avocat.
 
 **Règles propres aux plateformes lues** (chez elles seulement) : Google et Trustpilot interdisent contrepartie, tri des clients invités, avis de proches, de salariés ou contre un concurrent ; chez Google un seul recours après refus. Liens : [Règles détaillées (fiche d'établissement, avis, retrait, annuaires)](references/regles-detaillees.md).
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Chez Google, un établissement déjà validé qui déménage doit être validé à nouveau après le changement d'adresse, et les modifications sont examinées avant d'être appliquées ([aide Google, modifier sa fiche, page sans date](https://support.google.com/business/answer/3039617?hl=fr), lu le 25/12/2026). Cet examen prend en général 10 minutes, parfois jusqu'à 30 jours ([aide Google, examen des modifications, page sans date](https://support.google.com/business/answer/3038311?hl=fr), lu le 25/12/2026). Google détermine les méthodes de validation proposées ; si la fiche en affiche plusieurs, on peut en essayer une autre. L'examen de la validation prend jusqu'à cinq jours ouvrés, plus dans de rares cas ([aide Google, valider son établissement, page sans date](https://support.google.com/business/answer/7107242?hl=fr), lu le 25/12/2026). Si c'est une vidéo, elle est filmée en direct, dure au moins 30 secondes, en un seul enregistrement sans coupure ni montage, et montre l'emplacement (rue, numéro), le nom sur un support permanent et une preuve de gestion (caisse, réserve, espace réservé au personnel). Qui se déplace chez ses clients sans les recevoir montre aussi où il se trouve (rue ou repères proches), ses outils ou équipements et une preuve de gestion : par exemple, il déverrouille un véhicule au nom de l'entreprise ou montre une facture au nom inscrit sur la fiche. Refusée, elle peut être refaite, Google en indiquant les raisons ([aide Google, validation par vidéo, page sans date](https://support.google.com/business/answer/14271705?hl=fr), lu le 25/12/2026).
+- Entrepreneur individuel : la modification, dont le transfert d'établissement et l'adresse du domicile, se déclare dans un délai d'un mois suivant le changement ; le coût varie selon la nature de la modification et la page n'indique aucune sanction en cas de retard ([INPI, « Modifier son entreprise individuelle », publiée le 08/12/2021](https://www.inpi.fr/realiser-demarches/formalites-dentreprises/modifier-son-entreprise-individuelle), lu le 25/12/2026). Ce délai n'est lu que sur cette page : la [fiche F36250, vérifiée le 01/01/2024](https://entreprendre.service-public.gouv.fr/vosdroits/F36250) (lu le 25/12/2026) ne donne ni délai, ni coût, ni sanction, et le texte du Code de commerce n'a pas pu être relu : ce délai reste à reconfirmer avant d'agir.
+- Chez Google seulement : quand un tiers exige de l'argent, un bien ou un service pour retirer des avis négatifs, un formulaire de signalement d'extorsion réservé aux marchands existe, distinct du signalement d'un avis ; Google demande de ne pas payer et de ne pas échanger avec l'auteur, et n'annonce aucun délai d'examen ([aide Google, page sans date](https://support.google.com/business/answer/16404809?hl=fr), lu le 25/12/2026). Signaler rapidement. Y joindre des captures claires de tous les messages reçus (demande visible et, dans la mesure du possible, date, heure et coordonnées de l'expéditeur), les liens directs des avis, les noms, numéros ou profils des auteurs, la date d'apparition des avis et celle de la première demande.
+- Chez Google seulement : le conflit d'intérêts couvre l'emploi actuel ou ancien, une relation contractuelle ou de conseil et les liens familiaux, sans exception lue pour celui qui a vraiment consommé ; ces avis sont exposés à la suppression, et les faire retirer par leurs auteurs sans attendre est le geste prudent ([règles Google Maps, page sans date](https://support.google.com/contributionpolicy/answer/7400114?hl=fr), lu le 25/12/2026). La même page cite comme pratique interdite le marchand qui demande à son personnel de solliciter un certain nombre d'avis : tout objectif chiffré de ce type est à supprimer. Elle ne cite ni concours ni prime au salarié qui en rapporte le plus : les éviter relève de la prudence. Inviter tous les clients reste permis, sans tri, sans contrepartie et sans dissuader un avis négatif. Il ne faut ni influencer la note ou le contenu, ni pousser le client à écrire son avis sur place.
 
 ## Pièges fréquents
 
@@ -125,34 +240,15 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, jamais une date de lecture (« consultée le ») (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) ni un nom de
-   circulaire sans lien ; ce qui n'est pas relu en ligne le dit (« source à vérifier ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; jamais de valeur implicite, un fait manquant donne une question.
+1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication.
+2. **Ne jamais inventer** : aucune valeur implicite pour un fait que la personne n'a pas donné ; un taux, un délai de procédure, une adresse de service ou une décision de justice qui manque ici se lit sur une page officielle.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-Dans chaque réponse, en application de ces règles :
-
-- **Faire les calculs en entier** avec les chiffres donnés, détail visible (nombre d'avis derrière une note, rythme d'avis atteignable).
-- **Calculer chaque date limite** : jour exact, jour de la semaine et jours restants, depuis la date donnée (trois mois de la publication, un mois de la demande, six mois de la décision) ; annoncer l'échéance légale, puis la marge conseillée ; aucun report de fin de semaine lu : agir avant.
-- **Signaler une page officielle périmée ou contredite** quand la question en dépend : articles D111-16 à D111-19 renumérotés, pages de plateformes sans date.
-- **Rester sur la question posée** : rien sur la diffamation quand personne n'est accusé ; deux lignes et le renvoi pour une procédure voisine (recouvrement).
-- **La fiche vient en plus, pas à la place** : chercher aussi sur une source officielle ce qu'elle ne relève pas et répondre en entier ; ni décision de justice, ni taux, ni délai de procédure, ni adresse de service qui ne soit lu sur une page officielle.
-- **Démarche écrite conseillée : en donner le modèle**, complet (demande de retrait, courrier au prestataire, demande d'avis).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
+- **Dates limites** : elles se comptent depuis la date donnée (trois mois de la publication, un mois de la demande, six mois de la décision) ; l'échéance légale et la marge conseillée sont deux dates distinctes ; aucun report de fin de semaine lu : agir avant.
+- **Pages officielles périmées ou contredites** : articles D111-16 à D111-19 renumérotés, pages de plateformes sans date.
 
 
 **Neutralité.** Une plateforme n'est nommée que pour décrire sa règle, avec son lien ; ne jamais en conseiller une, ni un prestataire.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
@@ -166,10 +262,10 @@ La fiche ne consomme aucun fait de la mémoire d'entreprise. Sauf réglage contr
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Urgence (avis accusateur) | Preuve, signalement, date limite, avocat, puis une question | aucun |
+| Urgence (avis accusateur) | Preuve, signalement, date limite, avocat | aucun |
 | Question simple | Règle de loi, condition, exception, lien | aucun |
 | Suivre une méthode | La proposer ; la personne choisit le rythme | aucun |
-| Explorer | Conversation libre, faits justes, sans trancher | aucun |
+| Explorer | Conversation libre, faits justes | aucun |
 
 ## Sans abonnement
 
@@ -178,7 +274,7 @@ La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la
 
 ## Documents
 
-La fiche ne produit aucun fichier et n'envoie rien. Une réponse à un avis, une demande d'avis, un signalement : le LLM l'écrit dans sa réponse ;
+La fiche ne produit aucun fichier et n'envoie rien. Une réponse à un avis, une demande d'avis, un signalement : l'assistant l'écrit dans sa réponse ;
 il ne prétend jamais avoir créé un fichier ni publié quoi que ce soit. Un texte aidé reste un **projet à relire**, jamais « prêt à publier ».
 
 ## Ce qui n'est pas relevé

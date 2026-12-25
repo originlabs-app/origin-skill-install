@@ -4,13 +4,102 @@ description: "Facturer la TVA de mes ventes en Europe et déclarer au guichet un
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Plus de 10 000 € hors taxes de ventes à distance aux particuliers de l'Union l'an dernier, hors France : la TVA du pays du client est due dès la première vente de l'année (CGI, art. 259 D).
+- Ventes dans plusieurs pays de l'Union : le seuil de 10 000 € est unique, tous pays additionnés. 6 000 € en Allemagne et 5 000 € en Italie le dépassent.
+- 10 000 € ou moins l'an dernier, sans inscription au guichet unique (OSS) : la TVA française s'applique jusqu'au dépassement du seuil cette année.
+- Vente qui fait dépasser 10 000 € : elle est taxée en entier dans le pays du client, comme toutes les suivantes.
+- Vente espagnole de 2 800 € qui porte le cumul à 10 300 € : 588 € sont dus à l'Espagne (21 %).
+- Vendeur déjà inscrit au guichet unique : toutes ses ventes à distance aux particuliers des autres pays de l'Union y sont taxées, même sous 10 000 €, sauf franchise européenne obtenue pour le pays.
+- Vendeur établi en France, biens déjà dans l'Union vendus par une place de marché : c'est lui qui doit la TVA, pas la plateforme, sauf s'il est en franchise dans le pays qui taxe la vente.
+- Vente à distance par une place de marché, biens expédiés de France : elle compte dans le seuil de 10 000 €.
+- Biens importés d'un pays tiers en envois de 150 € au plus, vendus par une place de marché : la TVA est due par la plateforme.
+- Franchise en base, seuil dépassé, sans franchise européenne : la TVA du pays du client est due, soit 570 € pour 3 000 € vendus en Allemagne.
+- Franchise européenne obtenue pour le pays du client : aucune TVA n'est due dans ce pays.
+- Client entreprise avec un numéro de TVA valide : la vente sort du seuil.
+- Bien livré à une entreprise d'un autre pays de l'Union au numéro de TVA valide : c'est une livraison intracommunautaire.
+- Bien expédié de France vers un autre pays de l'Union par le vendeur ou pour son compte : la vente à un particulier compte dans le seuil.
+- Bien emporté en France par un client étranger, sans aide du vendeur pour le transport : la vente ne compte pas dans le seuil.
+- Services électroniques, de télécoms ou de radiodiffusion vendus à des particuliers : ils partagent le seuil de 10 000 € avec les biens.
+- Autres services vendus à des particuliers : ils restent en général taxés en France.
+- Établissements dans plusieurs pays de l'Union : le seuil ne s'applique plus.
+- Stock dans un autre pays : ses ventes à distance sont taxées dès le premier euro dans le pays d'arrivée, sauf franchise européenne. Ventes locales : voir un expert-comptable.
+- Produit à taux réduit : seule la liste officielle du pays du client dit le taux.
+- Vente en Italie, taux réduit : 4, 5 ou 10 % selon le produit.
+
+## Ce qui vient de changer
+
+- Vendeur en franchise en base : depuis le 1er janvier 2025, une franchise européenne peut dispenser de TVA à l'étranger, pays par pays.
+- Vente en Roumanie, taux normal : 21 % depuis le 01/08/2025, au lieu de 19 %.
+- Vente en Roumanie, taux réduit : 11 % depuis le 01/08/2025, au lieu de 5 et 9 %.
+- Vente en Estonie, taux normal : 24 % depuis le 01/07/2025, au lieu de 22 %.
+- Vente en Lituanie, taux réduit : 12 % depuis le 01/01/2026, au lieu de 9 %.
+- Vente en Autriche de certaines denrées : un taux de 4,9 % existe depuis le 01/07/2026.
+
+## Les pièges
+
+- Seuil dépassé sans inscription au guichet unique : s'inscrire au plus tard le 10 du mois suivant la première vente concernée. Plus tard, l'inscription ne vaut qu'au trimestre suivant : d'ici là, immatriculation à la TVA dans chaque pays de vente.
+- Demande d'inscription au guichet unique : elle prend effet le premier jour du trimestre civil suivant.
+- Première vente faite avant la prise d'effet de l'inscription : le guichet unique la couvre si l'administration a toutes les informations au plus tard le 10 du mois suivant la vente. Sinon, il faut s'immatriculer dans le pays du client.
+- Échéance un week-end ou un jour férié : aucun report. Le quatrième trimestre 2026 reste dû le dimanche 31 janvier 2027.
+- Paiement du guichet unique : seule compte l'arrivée des fonds sur le compte de l'administration.
+- Échéance du guichet unique : il faut déposer quelques jours ouvrés avant, puis virer aussitôt avec le numéro de référence reçu après le dépôt.
+- Solde négatif dans un pays : il ne se déduit jamais de la TVA due aux autres pays, à virer en entier.
+- Vente en Espagne au-dessus du seuil : la TVA espagnole est due même en franchise en France, car ce pays n'a pas de franchise.
+- Cumul à 10 000 € pile : le seuil n'est pas dépassé, la TVA reste française, sauf an dernier au-dessus du seuil ou inscription au guichet unique.
+- Ventes à des clients français : elles ne comptent ni dans le seuil ni au guichet unique.
+- Taux changé entre la vente et la déclaration : le taux du jour de la vente s'applique.
+- Calcul de la TVA à déclarer : l'arrondi au centime se fait sur la somme des bases, par pays, taux et trimestre.
+
+## Ce qu'on oublie de lui dire
+
+- Inscrit au guichet unique : déclaration et paiement sont dus au plus tard les 30 avril, 31 juillet, 31 octobre et 31 janvier.
+- Trimestre sans vente : une déclaration reste obligatoire tant qu'on est inscrit, néant s'il n'y a rien à corriger sur les trimestres passés.
+- Dépôt de la déclaration : il ouvre le premier jour du mois qui suit le trimestre.
+- Déclaration et paiement : ils se font en euros sur impots.gouv.fr, espace professionnel, rubrique Guichet unique TVA.
+- Remboursement, avoir ou erreur après le dépôt : l'ajustement se fait dans une déclaration ultérieure, avec le pays et le trimestre d'origine.
+- Ajustement au guichet unique : il reste possible trois ans à compter de la date limite de la déclaration d'origine.
+- Trop-versé déjà reversé au pays du client : ce pays le rembourse directement au vendeur ; il ne se déduit pas de la TVA française.
+- Inscription avant le dépassement : elle est facultative et évite de manquer le délai.
+- Inscription avant le dépassement, coût : la TVA étrangère est due dès le premier euro, sauf franchise européenne obtenue pour le pays.
+- Franchise en base sans numéro de TVA : il faut en demander un à l'administration avant le dépassement, car le guichet unique l'exige.
+- Franchise en base, seuil dépassé : le reste de l'activité peut rester en franchise en France.
+- Franchise européenne, condition générale : 100 000 € de ventes au plus dans toute l'Union, France comprise, cette année et l'année précédente. L'année de création, ce plafond est réduit selon la part de l'année qui reste.
+- Franchise européenne, condition par pays : les ventes dans le pays visé, cette année et l'an dernier (voire l'année d'avant), restent sous le plafond de ce pays, réduit de la même façon l'année de création.
+- Demande de franchise européenne : elle se fait d'abord à l'administration française, qui donne un numéro terminé par EX sous 35 jours ouvrables au plus.
+- Franchise européenne obtenue : une déclaration des ventes est due chaque trimestre.
+- Client professionnel : la preuve du contrôle VIES de son numéro se conserve, avec date, heure et résultat.
+- Guichet unique, 3 trimestres de suite non déclarés ou impayés (100 € ou plus) 10 jours après rappel : exclusion 2 ans, toute l'Union.
+
+---
+
+## La méthode complète
 
 # Facturer la TVA de mes ventes en Europe et déclarer au guichet unique
 
 Une seule tâche : dire à un dirigeant qui vend en ligne à des particuliers d'autres pays de l'Union européenne quelle TVA il doit facturer, à partir de quelle vente, combien il doit
 à chaque pays et quand le déclarer. Le calcul est exact ; savoir si un produit précis a droit à un taux réduit dans un pays reste à lire dans la liste officielle de ce pays.
-Fiche relue le 02/10/2026 ; chaque règle propre à la fiche est « relevée le 02/10/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir » ; les taux par pays sont relus le 22/12/2026.
+Règles propres à la fiche relevées le 02/10/2026, texte officiel pas encore relu, donc à reconfirmer ; taux par pays lus le 22/12/2026.
 
 ## Quand l'utiliser
 
@@ -26,7 +115,7 @@ des biens expédiés depuis un stock situé dans un autre pays ; des importation
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord.
+Chacun de ces faits peut changer le résultat du calcul.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -35,7 +124,7 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 | **Le type de client** : particulier ou entreprise avec numéro de TVA | Seules les ventes aux particuliers comptent dans le seuil. |
 | **Biens ou service électronique** | Les services numériques, de télécoms et de radiodiffusion suivent le même seuil ; les autres services restent en général taxés en France. |
 | **Le taux** : normal ou réduit, ou le taux exact | Le taux réduit dépend du produit et du pays. |
-| **L'inscription au guichet unique** (date) | Une fois inscrit, toutes vos ventes à l'étranger sont taxées dans le pays du client. |
+| **L'inscription au guichet unique** (date) | Une fois inscrit, toutes vos ventes à distance de biens et de services électroniques aux particuliers des autres pays de l'Union sont taxées dans le pays du client, sauf franchise européenne obtenue pour ce pays. |
 | **Plusieurs établissements dans l'Union, stock à l'étranger** | Le seuil ne s'applique plus, ou le cas sort du champ de la fiche : expert-comptable. |
 
 ## Connaissances du métier
@@ -54,11 +143,11 @@ la vente qui le dépasse et toutes les suivantes sont taxées dans le pays du cl
 - *Les clients en France ne comptent pas.* Une vente à un client français ne compte ni dans le seuil ni dans le guichet unique.
 - *Une année précédente au-dessus du seuil change tout.* Avec 12 000 € de ventes l'an dernier, une vente de 800 € à un client allemand en janvier est taxée en Allemagne : 152 € (19 %), à déclarer avant le 30 avril.
 - *La TVA se calcule par pays et par taux, pas vente par vente.* La TVA de chaque groupe (pays, taux, trimestre) est arrondie au centime sur la somme des bases, comme sur la déclaration.
-- *Une inscription au guichet unique rend tout taxable dans le pays du client*, même sous 10 000 €, et une déclaration est à déposer chaque trimestre, même sans vente (déclaration néant).
+- *Une inscription au guichet unique rend toutes les ventes à distance aux particuliers des autres pays de l'Union taxables dans le pays du client*, services électroniques compris, même sous 10 000 €, sauf franchise européenne obtenue pour ce pays. Une déclaration est à déposer chaque trimestre, même sans vente : elle est néant s'il n'y a rien à corriger sur les trimestres passés.
 
 **La déclaration du guichet unique.** Elle est trimestrielle : à déposer et à payer, en euros, au plus tard le dernier jour du mois qui suit la fin du trimestre : 30 avril, 31 juillet, 31 octobre, 31 janvier de l'année suivante.
 Le montant se donne pays par pays et taux par taux. Un résultat de recherche donnait le 30 juillet pour le deuxième trimestre : la fiche officielle du guichet unique (impots.gouv.fr, avril 2022, lue le 29/11/2026) donne le 31 juillet ;
-elle donne ces quatre dates et ne prévoit aucun report quand elles tombent un samedi, un dimanche ou un jour férié (le 31 octobre 2026 est un samedi, le 31 janvier 2027 un dimanche) : déposer et payer au plus tard la veille ouvrée ; l'outil rend la date avec le jour de la semaine et cette veille.
+elle donne ces quatre dates et ne prévoit aucun report quand elles tombent un samedi, un dimanche ou un jour férié (le 31 octobre 2026 est un samedi, le 31 janvier 2027 un dimanche) : déposer quelques jours ouvrés avant, puis ordonner aussitôt le virement avec le numéro de référence communiqué après le dépôt, car le paiement ne compte qu'à l'arrivée des fonds sur le compte de l'administration ; l'outil rend la date avec le jour de la semaine et la veille ouvrée.
 
 **Ce qui est relevé et ce qui ne l'est pas.** La fiche le dit dans [Points sur lesquels les sources ne concordent pas, ou ne sont pas relues](references/divergences-des-sources.md) : le délai d'inscription au guichet unique, le plafond de franchise de chaque pays.
 
@@ -68,16 +157,29 @@ elle donne ces quatre dates et ne prévoit aucun report quand elles tombent un s
 - *Certains taux sont réservés à un usage ou à un lieu*, et l'outil le dit. Grèce : 17 % seulement dans certaines îles de la mer Égée (24 % ailleurs), 4 % seulement pour des travaux d'accessibilité aux personnes handicapées ; une vente ordinaire à taux réduit y est à 6 ou 13 %. Estonie : 13 % pour l'hébergement.
 
 **La franchise en base.** Au-delà du seuil, la franchise française ne dispense pas de la TVA du pays du client pour ces ventes à distance ; le reste de l'activité peut rester en franchise.
-Depuis le 1er janvier 2025, une **franchise européenne** peut en dispenser, pays par pays ([BOFiP, BOI-TVA-DECLA-40-15](https://bofip.impots.gouv.fr/bofip/14624-PGP.html/identifiant=BOI-TVA-DECLA-40-15-20260701), version du 01/07/2026, lue le 23/12/2026) : ventes dans ce pays sous le plafond de ce pays,
-ventes dans toute l'Union, France comprise, de 100 000 € au plus cette année et l'année précédente, demande préalable à l'administration française, qui donne un numéro de TVA terminé par EX (35 jours ouvrables au plus), puis déclaration des ventes chaque trimestre.
-Exemple : 3 000 € vendus à un particulier allemand, seuil déjà dépassé l'an dernier : 570 € de TVA allemande, ou rien si la franchise européenne est obtenue pour l'Allemagne. **La question se pose avant d'annoncer un montant dû** ; l'outil la pose et ne garantit pas le montant sans la réponse.
+Depuis le 1er janvier 2025, une **franchise européenne** peut en dispenser, pays par pays ([BOFiP, BOI-TVA-DECLA-40-15](https://bofip.impots.gouv.fr/bofip/14624-PGP.html/identifiant=BOI-TVA-DECLA-40-15-20260701), version du 01/07/2026, lue le 23/12/2026) : ventes dans ce pays sous le plafond de ce pays cette année et l'année précédente, voire les deux années précédentes selon le pays,
+ventes dans toute l'Union, France comprise, de 100 000 € au plus cette année et l'année précédente (l'année de création, ces deux plafonds sont réduits selon la part de l'année qui reste), demande préalable à l'administration française, qui donne un numéro de TVA terminé par EX (35 jours ouvrables au plus), puis déclaration des ventes chaque trimestre.
+Exemple : 3 000 € vendus à un particulier allemand, seuil déjà dépassé l'an dernier : 570 € de TVA allemande, ou rien si la franchise européenne est obtenue pour l'Allemagne. **Le montant dû dépend de cette franchise** ; l'outil pose la question et ne garantit pas le montant sans la réponse.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- L'inscription au guichet unique (régime UE) prend effet le premier jour du trimestre civil qui suit la demande. Si la première vente relevant du régime a lieu avant, elle est couverte dès sa date, à condition de communiquer à l'administration toutes les informations d'inscription au plus tard le 10 du mois suivant (vente du 15 décembre 2026 : 10 janvier 2027, un dimanche, donc à faire au plus tard le vendredi 8 janvier 2027 par prudence) ; passé ce délai, selon la Commission européenne, la TVA de ces ventes se déclare directement dans chaque pays du client, après immatriculation. Références : [BOI-TVA-DECLA-20-20-60-20, § 50](https://bofip.impots.gouv.fr/bofip/13241-PGP.html) ; [Commission européenne, inscription au guichet unique](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/register-oss_en) ; lu le 25/12/2026.
+- La franchise européenne ne joue que dans un pays qui a transposé ce régime ([BOI-TVA-DECLA-40-15, § 10](https://bofip.impots.gouv.fr/bofip/14624-PGP.html/identifiant=BOI-TVA-DECLA-40-15-20260701)). L'Espagne n'a aucun seuil de franchise ([portail de l'administration espagnole](https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/empresas/impuestos/iva/tipos-exenciones), page mise à jour le 27/11/2026) : une fois le seuil de 10 000 € dépassé, la TVA espagnole est due même par un vendeur en franchise en France. Cette situation peut changer : la Commission européenne a saisi la Cour de justice le 19 mai 2026 pour défaut de transposition ([affaire C-504/26](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A62026CN0504)) ; lu le 25/12/2026.
+- Pour un bien, seule compte dans le seuil la vente expédiée ou transportée depuis la France, par le vendeur ou pour son compte, vers un autre pays de l'Union. Le bien remis en France à un client étranger qui l'emporte, ou qui organise seul son transport sans aucune aide du vendeur, n'est pas une vente à distance et suit le régime français (TVA française ou franchise). La vente reste à distance si le vendeur intervient même indirectement : il confie le colis à un transporteur, facture le port pour le reverser à un tiers, recommande un service de livraison ou met le client en relation avec un transporteur ([BOI-TVA-CHAMP-10-10-40-60, § 60](https://bofip.impots.gouv.fr/bofip/13230-PGP.html/identifiant=BOI-TVA-CHAMP-10-10-40-60-20230118) ; [règlement d'exécution (UE) n° 282/2011, art. 5 bis](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02011R0282-20220701) ; lu le 25/12/2026).
+- Le guichet unique (régime UE) s'utilise avec le numéro individuel de TVA attribué au préalable par l'administration (CGI, art. 286 ter). Un vendeur en franchise en base qui n'en a pas encore doit donc le demander à l'administration avant le dépassement, car la prise en compte de la première vente a une date limite, le 10 du mois suivant. Le formulaire n° 3563-SD cité par le même texte est intitulé pour le schéma non UE : ne pas compter dessus pour un vendeur établi en France ([BOI-TVA-DECLA-20-20-60-20, § 20 et 50](https://bofip.impots.gouv.fr/bofip/13241-PGP.html), lu le 25/12/2026).
+- La Commission européenne exclut expressément tout report de la date limite de dépôt qui tombe un week-end ou un jour férié : la déclaration du quatrième trimestre 2026 reste due le dimanche 31 janvier 2027. Le paiement se fait par virement, au moment du dépôt et au plus tard à cette même date. Il n'est réputé fait qu'à l'arrivée des fonds sur le compte de l'administration : déposer quelques jours ouvrés avant, par exemple le lundi 25 janvier 2027, puis ordonner aussitôt le virement avec le numéro de référence communiqué après le dépôt, pour que les fonds soient reçus au plus tard le vendredi 29 janvier 2027 ([Commission européenne, déclarer et payer au guichet unique](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/declare-and-pay-oss_en) ; [BOI-TVA-DECLA-20-20-60-20, § 160](https://bofip.impots.gouv.fr/bofip/13241-PGP.html) ; lu le 25/12/2026).
+- Vendre par une place de marché ne décharge pas de la TVA un vendeur établi en France : pour des biens déjà dans l'Union, la plateforme n'est réputée avoir acquis et livré le bien que si le vendeur n'est pas établi dans l'Union. Le vendeur reste donc redevable de la TVA. Ses ventes à distance expédiées de France comptent dans le seuil de 10 000 € : la TVA française s'applique sous le seuil, celle du pays du client au-delà ou s'il est inscrit au guichet unique. Celles expédiées d'un stock situé dans un autre pays de l'Union n'ont pas droit à ce seuil : la TVA du pays d'arrivée est due dès le premier euro. Si le vendeur bénéficie de la franchise dans le pays qui taxe la vente (franchise en base en France, franchise européenne ailleurs), il n'en facture pas, même inscrit au guichet unique. Seule exception, hors du champ de la fiche : les biens importés d'un pays tiers en envois de 150 € au plus, où la plateforme est redevable quel que soit le lieu d'établissement du vendeur ([BOI-TVA-CHAMP-10-10-40-60, § 150 à 180](https://bofip.impots.gouv.fr/bofip/13230-PGP.html/identifiant=BOI-TVA-CHAMP-10-10-40-60-20230118) ; [directive 2006/112/CE, art. 14 bis](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02006L0112-20250414) ; lu le 25/12/2026).
+- Une déclaration du guichet unique déjà déposée ne se modifie pas. Un remboursement au client, un avoir ou une erreur se régularise par un ajustement dans une déclaration ultérieure, qui indique le pays de consommation et le trimestre d'origine. L'ajustement reste possible pendant trois ans à compter de la date à laquelle la déclaration d'origine devait être déposée. Exception : après la déclaration finale (cessation, radiation, exclusion ou changement de pays d'identification), la correction s'adresse directement au pays de consommation ([BOI-TVA-DECLA-20-20-60-20, § 140 et 150](https://bofip.impots.gouv.fr/bofip/13241-PGP.html) ; [Commission européenne, déclarer et payer au guichet unique](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/declare-and-pay-oss_en) ; lu le 25/12/2026).
+- Au guichet unique, le solde se calcule pays par pays après corrections. Le solde négatif d'un pays ne se déduit jamais de la TVA due aux autres pays : le montant à virer est la somme des seuls soldes positifs, et le total de la déclaration ne peut pas être négatif. Le trop-versé d'une période déjà reversée au pays de consommation est remboursé directement au vendeur par l'administration de ce pays ; il ne se déduit pas non plus de la TVA française ([Commission européenne, déclarer et payer au guichet unique](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/declare-and-pay-oss_en) ; [règlement d'exécution (UE) n° 282/2011, art. 63](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02011R0282-20220701) ; lu le 25/12/2026).
+- La déclaration du guichet unique ne peut pas être déposée avant la fin du trimestre : le dépôt s'ouvre le premier jour du mois suivant. Le paiement se fait par virement portant le numéro de référence de la déclaration, communiqué après le dépôt. Il n'est réputé fait qu'à son arrivée sur le compte de l'administration : il faut donc déposer quelques jours ouvrés avant l'échéance, puis ordonner aussitôt le virement ([Commission européenne, déclarer et payer au guichet unique](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/declare-and-pay-oss_en) ; [BOI-TVA-DECLA-20-20-60-20, § 160](https://bofip.impots.gouv.fr/bofip/13241-PGP.html) ; lu le 25/12/2026).
+- Un vendeur inscrit au guichet unique (régime UE) en est exclu pour manquement systématique, notamment si, pour chacun des trois trimestres précédents, il a reçu un rappel et n'a pas, dans les dix jours de ce rappel, déposé la déclaration (même néant) ou payé toute la TVA déclarée, sauf si l'impayé est inférieur à 100 € pour chaque trimestre. Il l'est aussi s'il ne transmet pas ses registres par voie électronique dans le mois qui suit un rappel. L'exclusion prend effet le premier jour du trimestre civil qui suit la communication de la décision. Elle interdit tous les régimes du guichet unique, dans tous les États membres, pendant deux ans à compter de la fin du trimestre où elle est prononcée (décision communiquée le 10 février 2027 : exclusion du 1er avril 2027 au 31 mars 2029). S'inscrire dans un autre pays n'y change rien : la TVA due dans le pays d'un client se déclare alors directement dans ce pays, après immatriculation. Une exclusion pour simple arrêt des ventes concernées n'entraîne pas ces deux ans d'interdiction ([BOI-TVA-DECLA-20-20-60-20, § 80 et 90](https://bofip.impots.gouv.fr/bofip/13241-PGP.html) ; [Commission européenne, radiation et exclusion du guichet unique](https://vat-one-stop-shop.ec.europa.eu/one-stop-shop/deregistration-oss-exclusion_en) ; lu le 25/12/2026).
 
 ## Pièges fréquents
 
 - **Compter le seuil pays par pays.** Il est unique : 6 000 € en Allemagne et 5 000 € en Italie font 11 000 €, seuil dépassé.
 - **Compter les ventes à des entreprises ou à des clients français.** Ils sortent du seuil.
 - **Oublier l'année précédente.** Dépasser 10 000 € l'an dernier suffit pour que toute l'année en cours soit taxée dans le pays du client.
-- **Attendre la fin du trimestre pour s'inscrire.** Après le dépassement, sans inscription au guichet unique, il faut s'immatriculer à la TVA dans chaque pays de vente ; le délai exact pour s'inscrire n'est pas relevé : s'inscrire avant le dépassement.
+- **Attendre la fin du trimestre pour s'inscrire.** Après le dépassement, sans inscription au guichet unique, il faut s'immatriculer à la TVA dans chaque pays de vente ; l'inscription peut encore couvrir la vente qui franchit le seuil si l'administration est informée au plus tard le 10 du mois suivant cette vente (BOI-TVA-DECLA-20-20-60-20, § 50) : s'inscrire avant le dépassement.
 - **Appliquer le taux normal à tout.** Certains produits ont un taux réduit dans le pays du client ; l'outil ne choisit jamais ce taux à votre place.
 - **Oublier la déclaration d'un trimestre sans vente.** Une fois inscrit, elle reste à déposer.
 - **Croire la franchise en base protectrice à l'étranger.** Au-delà du seuil, la franchise française ne couvre pas la TVA du pays du client ; seule une franchise européenne demandée et obtenue pour ce pays en dispense.
@@ -96,21 +198,9 @@ Exemples chiffrés : [Exemples calculés](references/exemples-calcules.md). Ques
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout taux affirmé vient avec sa **source datée** : les règles et taux viennent du calcul avec leur source ; ce qui n'est pas relu en ligne le dit
-   (« relevée le 02/10/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait (total de l'an dernier, type de client, nature de la vente, taux) et ce qui n'est pas relevé (taux réduit d'un produit précis, devises, stock à l'étranger).
+1. Toute règle ou tout taux affirmé a sa **source datée** : ceux du calcul viennent avec leur source ; ce qui n'est pas relu en ligne est « relevé le 02/10/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir », jamais présenté comme vérifié.
+2. **Rien d'inventé** : un fait absent (total de l'an dernier, type de client, nature de la vente, taux) est remplacé par une hypothèse dite comme telle ; le taux réduit d'un produit précis, les devises et le stock à l'étranger ne sont pas relevés, et cela se dit.
 3. **Prévenir** quand une règle vient de changer ou qu'un point reste à confirmer (champ `prudence`).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -141,25 +231,25 @@ Sauf réglage contraire, ce que la personne affirme est noté automatiquement da
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« c'est quoi le guichet unique ? », « le seuil est-il par pays ? ») | Répondre d'abord avec la règle et sa source, proposer de chiffrer ensuite | `tva_oss_calculer` si des ventes sont données |
-| Objectif précis (« voici mes ventes, ai-je dépassé le seuil et que dois-je au 2e trimestre ? ») | Appeler l'outil tout de suite, rendre la réponse d'abord (seuil, TVA due, date limite), puis le détail et les hypothèses | `tva_oss_calculer` |
+| Question simple (« c'est quoi le guichet unique ? », « le seuil est-il par pays ? ») | La règle et sa source répondent à la question ; le calcul sert dès que des ventes sont connues | `tva_oss_calculer` si des ventes sont données |
+| Objectif précis (« voici mes ventes, ai-je dépassé le seuil et que dois-je au 2e trimestre ? ») | L'outil rend le seuil, la TVA due, la date limite, le détail et les hypothèses | `tva_oss_calculer` |
 | Suivre une méthode (« guide-moi pour m'inscrire et déclarer ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« vaut-il mieux s'inscrire dès le premier euro ? ») | Conversation libre, faits sourcés, sans trancher à sa place | outil seulement si des ventes sont données |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
-Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun fichier, aucune déclaration et aucun tableur. Si la personne veut un récapitulatif, le LLM l'écrit dans sa réponse à partir de `seuil`, `par_pays` et
+Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun fichier, aucune déclaration et aucun tableur. Si la personne veut un récapitulatif, l'assistant l'écrit dans sa réponse à partir de `seuil`, `par_pays` et
 `declaration_guichet_unique` ; il ne prétend jamais avoir créé un fichier ni déposé une déclaration.
 
 ## Ce qui n'est pas relevé
 
 Le taux réduit d'un produit précis dans un pays (liste officielle de chaque pays) ; la TVA française des ventes d'avant le franchissement ; la conversion des ventes en devises ; les ventes depuis un stock situé dans un autre pays ;
-les importations de petits colis venant de pays tiers ; les places de marché qui deviennent redevables de la TVA ; les majorations en cas de retard ; un report éventuel d'une échéance qui tombe un week-end (aucun n'est relevé) ; la correction d'une déclaration déjà déposée ;
-les règles de facturation propres à chaque pays. Pour chacun, le dire et orienter vers un expert-comptable quand l'enjeu le justifie.
+les importations de petits colis venant de pays tiers ; les places de marché qui deviennent redevables de la TVA ; les majorations en cas de retard ; la correction d'une déclaration déjà déposée ;
+les règles de facturation propres à chaque pays. Ces points sont hors du champ de la fiche, ce qui se dit à la personne ; un expert-comptable est utile quand l'enjeu le justifie.
 
 ## Annexes
 

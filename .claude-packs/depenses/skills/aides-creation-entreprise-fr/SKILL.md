@@ -4,7 +4,105 @@ description: "Quelles aides pour créer mon entreprise ?. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Demande d'Acre : à déposer à l'Urssaf dans les 60 jours qui suivent la date de début d'activité, et non l'immatriculation.
+- Acre refusée : l'ARCE est perdue aussi.
+- ARCE ou maintien de l'allocation : c'est l'un ou l'autre, à préparer avec le conseiller France Travail avant de créer.
+- Contrat de travail fini depuis le 01/07/2023 : l'ARCE vaut 60 % des droits restants, 45 % s'il a fini avant.
+- Entreprise créée avant la fin du contrat de travail qui ouvre l'ARE : pas d'ARCE, il faut créer après.
+- Allocation maintenue, contrat fini depuis le 01/04/2025 : elle s'arrête quand 60 % des droits restants à la création sont consommés.
+- Allocation maintenue, contrat fini avant le 01/04/2025 : elle dure jusqu'à épuisement des droits, à confirmer avec France Travail.
+- Rémunération pendant le maintien : 70 % du brut est retiré de l'allocation du mois, payée sur trente jours.
+- Rémunération dont 70 % atteignent trente allocations journalières : l'allocation du mois est nulle.
+- Rémunération après le choix de l'ARCE : elle ne réduit pas le capital.
+- Démission d'un CDI de droit privé pour créer (agents publics exclus) : elle ouvre l'ARE avec 1 300 jours travaillés continus sur 60 mois (1 825 à Mayotte) et un projet attesté par Transitions Pro.
+- Démission pour créer sans conseil en évolution professionnelle demandé avant : pas d'ARE.
+- Démission donnée avant la validation du projet par Transitions Pro : pas d'ARE.
+- Projet attesté par Transitions Pro : 6 mois dès la notification pour s'inscrire à France Travail et y demander l'ARE.
+- Au début d'activité, être indemnisé, inscrit à France Travail six mois sur dix-huit, au RSA ou à l'ASS, âgé de 18 à 25 ans ou bénéficiaire de la PreParE : une seule suffit pour l'Acre.
+- Salarié en CDI sans autre situation prévue par la loi : pas d'Acre.
+- Entreprise implantée en ZFRR, ZFRR+ ou quartier prioritaire (QPV) : l'Acre s'ouvre même à un salarié en CDI.
+- De 26 à 29 ans : l'âge n'ouvre l'Acre que si l'on est handicapé ou si l'on n'a pas assez travaillé pour avoir droit au chômage.
+- Acre obtenue dans les trois années précédentes : pas de nouvelle Acre.
+- Micro commencée avant le 01/07/2026 : avec l'Acre, cotisations à 50 % des taux habituels.
+- Hors micro ou en société, revenu jusqu'à 36 045 € en 2026, 36 675 € en 2027, seuil réduit au prorata si début en cours d'année : l'Acre retire 25 % des cotisations concernées pendant 12 mois.
+- Hors micro ou en société, revenu au-delà : l'Acre baisse, puis s'annule à 48 060 € (48 900 € en 2027), seuil réduit au prorata si début en cours d'année.
+- Créateur en société : l'Acre exige le contrôle effectif, par exemple plus de la moitié du capital dont 35 % en propre.
+
+## Ce qui vient de changer
+
+- Acre depuis le 01/01/2026 : seulement sur demande.
+- CDI à temps plein avant le second versement de l'ARCE : ce versement, la moitié de l'aide, est perdu (règle du 01/04/2025).
+- Scop créée ou reprise depuis le 01/09/2026 : le CDI à temps plein du créateur ou repreneur dans cette Scop préserve le second versement de l'ARCE.
+- CDD ou CDI à temps partiel avant le second versement de l'ARCE : il reste possible si l'activité créée continue.
+- Offre de CDI à temps plein : le signer et le commencer après le second versement de l'ARCE se négocie.
+- CDI à temps plein prévu autour du second versement de l'ARCE : la date d'appréciation n'est pas précisée ; par prudence, faire confirmer les dates par écrit par France Travail avant de signer.
+- Début d'activité en 2027 : une baisse du taux et de la durée de l'Acre est envisagée, sans chiffre ni date ; vérifier si un décret est paru.
+- Micro en vente, début depuis le 01/07/2026 : 9,3 % avec l'Acre, 12,3 % sans.
+- Micro en services, début depuis le 01/07/2026 : 15,9 % avec l'Acre, 21,2 % sans.
+- Micro en libéral non réglementé, début depuis le 01/07/2026 : 19,2 % avec l'Acre, 25,6 % sans.
+- Micro à la Cipav, début depuis le 01/07/2026 : 17,4 % avec l'Acre, 23,2 % sans.
+- Micro en vente : plafond de 203 100 € de chiffre d'affaires en 2026.
+- Micro en services ou en libéral : plafond de 83 600 € de chiffre d'affaires en 2026.
+
+## Les pièges
+
+- Second versement de l'ARCE attendu six mois après la création : il tombe six mois après le paiement du premier.
+- Capital de l'ARCE de 12 432 € : après 3 % de retraite complémentaire, environ 12 059 € sont versés en deux fois.
+- Micro qui compte douze mois d'Acre : elle finit avec le troisième trimestre civil suivant celui du début ; un départ le 1er février donne 11 mois.
+- Maintien qui « rapporte plus » : au plafond de 60 %, il a versé autant que le capital de l'ARCE avant retenue.
+- Micro avec allocation maintenue : les 70 % se calculent après abattement de 71 % en vente, 50 % en services, 34 % en libéral.
+- Micro en ZFRR simple : pas d'exonération d'impôt, le régime réel est exigé.
+- Micro en ZFRR+ : l'exonération d'impôt reste possible.
+
+## Ce qu'on oublie de lui dire
+
+- Second versement de l'ARCE : préparer un justificatif d'activité et l'attestation sur l'honneur de ne pas être en CDI à temps plein.
+- Année de création, micro compris : déclaration 1447-C-SD au service des impôts, sur papier avec preuve d'envoi, au plus tard le 31 décembre, même sans rien à payer.
+- CFE de l'année suivante : base réduite de moitié.
+- ARCE choisie : elle ne valide aucun trimestre de retraite de base.
+- Allocation maintenue : elle donne des périodes assimilées pour la retraite.
+- Activité arrêtée après une ARCE à 60 % versée en entier : 40 % des droits restent, soit 200 jours sur 500.
+- Reprise des droits après l'ARCE : elle attend un différé compté depuis le paiement du second versement.
+- ARCE à 60 %, activité arrêtée sans second versement : 70 % des droits resteraient (350 jours sur 500), solde et date de reprise à confirmer par écrit avec France Travail.
+- Contrôle de la société perdu avant deux ans : l'Acre est retirée et les cotisations sont réclamées.
+- Demande d'Acre en micro : formulaire, justificatif de création et pièce de la situation, par la messagerie du compte Urssaf.
+- Acre en micro, créateur indemnisé : joindre la notification d'ouverture de droits.
+- Acre en micro, ZFRR ou QPV : joindre le justificatif d'adresse de l'établissement.
+- Demande d'Acre hors micro : urssaf.fr, motif « Aide à la création d'activité ».
+- Demande d'Acre sans réponse de l'Urssaf sous 30 jours : elle est accordée.
+- Plafond de 60 % du maintien atteint, activité réelle sans rémunération ni dividendes : l'instance paritaire régionale peut accorder les 40 % restants.
+- Allocation maintenue : déclaration à France Travail chaque mois.
+- Président de SAS ou SASU, 20 000 € bruts sur 12 mois : l'Acre économise environ 1 810 €, société et dirigeant compris, à faire chiffrer par l'Urssaf.
+- Microcrédit de l'Adie, jusqu'à 15 000 € : à partir de 8,4 % d'intérêt, plus 6 % du montant emprunté.
+- Microcrédit de l'Adie, garantie : un proche garant pour 50 % du montant.
+- Prêt bancaire de création : la garantie Bpifrance se demande par la banque.
+- Démission pour créer : préavis fini et ARE demandée dans les 6 mois suivant la notification de l'attestation Transitions Pro.
+- Démission pour créer : Transitions Pro (région du domicile ou du travail) répond sous 2 mois ; attendre l'accord pour démissionner.
+
+---
+
+## La méthode complète
 
 # Quelles aides pour créer mon entreprise ?
 
@@ -34,7 +132,7 @@ conseil individuel d'un conseiller France Travail ou d'un expert-comptable, qui 
 
 ## Les faits qui décident
 
-Sans eux, donner les règles et les cas possibles, puis poser la question en fin de réponse.
+Chacun de ces faits peut changer la réponse.
 
 - **La date de début d'activité** (celle du justificatif de création du guichet unique) : elle fait courir le délai
   de 60 jours de l'Acre et décide du taux d'un micro-entrepreneur.
@@ -91,7 +189,7 @@ Ces valeurs sont lues à la source (voir « Références officielles lues ») ; 
 | Libérale non réglementée | 25,6 % | 19,2 % |
 | Libérale réglementée affiliée à la Cipav | 23,2 % | 17,4 % |
 
-Le taux inclut la formation professionnelle ; les taxes de chambre de commerce ou de métiers ne sont pas relevées ici : les citer sans chiffre.
+La contribution à la formation professionnelle s'ajoute à ce taux : 0,1 % du chiffre d'affaires pour la vente de marchandises et la fourniture de logement, 0,2 % pour les autres activités non artisanales (services commerciaux, activités libérales), 0,3 % pour une activité artisanale ([Code du travail, L6331-48](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044056633), lu le 25/12/2026). Le taux des taxes de chambre de commerce ou de métiers n'est pas relevé ici : il se lit sur la page officielle.
 Exemple : 3 000 € par mois de vente pendant 11 mois, soit 33 000 € : 33 000 × (12,3 % - 9,3 %) = 990 € d'économie.
 
 **Ordre des calculs de l'ARCE, puis de la comparaison avec le maintien** ([Unédic, ARCE](https://www.unedic.org/la-reglementation/fiches-thematiques/aide-la-reprise-ou-la-creation-dentreprise-arce) et
@@ -101,7 +199,7 @@ Exemple : 3 000 € par mois de vente pendant 11 mois, soit 33 000 € : 33 000 
    en réserve.
 2. **Capital avant retenue** : jours convertis × allocation journalière brute. C'est une étape, pas le chiffre à annoncer.
 3. **Retenue de 3 %** (retraites complémentaires), estimée sur ce capital comme le font l'Unédic et
-   service-public.gouv.fr : le montant après retenue s'annonce **en premier**, comme une estimation. Le règlement
+   service-public.gouv.fr : le montant après retenue est l'estimation de ce qui sera versé. Le règlement
    d'assurance chômage ([art. 19](https://www.unedic.org/la-reglementation/conventions-d-assurance-chomage/texte-consolide-du-reglement-general-annexe-a-la-convention-du-15-novembre-2024-4), lu le 29/11/2026) définit cette participation sur le salaire journalier de
    référence et l'impute sur l'allocation journalière : le montant notifié par France Travail fait foi.
 4. **Deux versements**, chacun la moitié du montant **après** retenue (exemple de l'Unédic : 12 432 €, puis 12 059 €,
@@ -118,9 +216,7 @@ Exemple : 3 000 € par mois de vente pendant 11 mois, soit 33 000 € : 33 000 
    l'activité elle-même peut valider ne sont pas chiffrés ici.
 
 **Début d'activité en 2027 ou après.** Les règles de 2027 ne sont pas publiées. Le calcul se fait quand même, à la main, avec les
-taux 2026 du tableau, annoncé en une phrase comme une hypothèse (« avec les taux 2026, reconduits sous réserve ») : jamais de
-refus de chiffrer, jamais de taux d'exemple inventé, jamais d'ouverture par « je ne peux pas vous donner de chiffre fiable ».
-Le résultat chiffré vient en premier, la réserve en une phrase après.
+taux 2026 du tableau, comme une hypothèse (« avec les taux 2026, reconduits sous réserve »).
 
 **Plafonds du régime micro en 2026** (service-public.gouv.fr, page à jour au 13/05/2026) : 203 100 € de chiffre d'affaires pour la
 vente de marchandises, 83 600 € pour les prestations de services et les professions libérales. Ne pas les intervertir.
@@ -130,7 +226,7 @@ restants à la création sont consommés), pas la somme « allocation + revenus 
 
 **Autre allègement du départ : la CFE** (cotisation foncière des entreprises, service-public.gouv.fr, page à jour au 02/04/2026) :
 exonération l'année de création (jusqu'au 31 décembre de cette année), base réduite de moitié l'année suivante, exonération aussi
-si le chiffre d'affaires de l'avant-dernière année n'a pas dépassé 5 000 €. À citer dans toute liste d'aides d'un créateur.
+si le chiffre d'affaires de l'avant-dernière année n'a pas dépassé 5 000 €. Cet allègement s'ajoute aux aides de tout créateur.
 
 ## Connaissances du métier
 
@@ -140,8 +236,7 @@ ouverte à tous et n'est plus totale ; l'**ARCE** verse d'un coup une part de se
 restants pour une fin de contrat depuis le 1er juillet 2023) et suppose d'avoir l'Acre ; le **maintien de l'ARE** garde
 l'allocation, diminuée de 70 % de la rémunération, jusqu'à 60 % des droits restants pour une fin de contrat depuis le
 1er avril 2025 ; pour une fin de contrat antérieure au 1er avril 2025, il n'y a pas de plafond de 60 % : le cumul dure
-jusqu'à épuisement des droits restants (règle d'avant la réforme, lue dans un extrait de la fiche Unédic non rouverte, à
-confirmer avec France Travail). L'ARCE et le maintien ne se cumulent pas.
+jusqu'à épuisement des droits restants (règle d'avant la réforme, lue dans un extrait de la fiche Unédic non rouverte, donc moins sûre que les autres : France Travail la confirme sur le dossier). L'ARCE et le maintien ne se cumulent pas.
 
 **L'Acre depuis le 1er janvier 2026 (loi de financement de la sécurité sociale pour 2026, article 23 ; décret
 n° 2026-69 du 6 février 2026).** État de chaque règle : lue le 19/11/2026 sur Légifrance (articles L131-6-4, D131-6-1,
@@ -152,7 +247,7 @@ D131-6-3, L5141-1, R5141-2) et sur service-public.gouv.fr (page de l'Acre à jou
 | Qui | Créateurs et repreneurs dans une situation de l'article L5141-1 du code du travail : 1° demandeur d'emploi indemnisé ; 2° non indemnisé inscrit six mois sur dix-huit ; 3° RSA ou ASS ; 4° personne de 18 ans à moins de 26 ans, sans autre condition ; 5° moins de 30 ans handicapée ou qui n'a pas assez travaillé pour ouvrir des droits au chômage (le handicap ouvre le droit jusqu'à 29 ans, pas au-delà) ; 6° salarié ou licencié d'une entreprise en sauvegarde, redressement ou liquidation judiciaire qui la reprend ; 7° contrat d'appui au projet d'entreprise (CAPE), si l'une des conditions 1° à 6° était remplie à sa signature ; 8° création ou reprise dans un quartier prioritaire de la politique de la ville (QPV) ; PreParE ; création ou reprise d'une entreprise implantée dans une commune en zone France ruralités revitalisation (ZFRR ou ZFRR+). Le CDI ne suffit pas ; la zone suffit, même pour un salarié. Avant : tous les créateurs | 01/01/2026 |
 | Demande | À l'Urssaf, au plus tard le soixantième jour qui suit la date d'ouverture de l'activité du justificatif de création (article D131-6-1, IV). Micro : formulaire de demande transmis par la messagerie du compte Urssaf avec le justificatif de création et la pièce de la situation (RSA ou ASS : attestation de la CAF ou de France Travail ; indemnisé : notification d'ouverture de droits ; 26 à moins de 30 ans non indemnisé : attestation sur l'honneur ; ZFRR ou QPV : justificatif d'adresse de l'établissement). Autres : urssaf.fr, motif « Aide à la création d'activité ». Plus automatique : jusqu'au 31/12/2025, aucune formalité pour les créateurs hors micro. L'Urssaf répond dans un délai de 30 jours ; sans réponse, l'Acre est considérée comme accordée. Le texte fixe le délai ; la conséquence exacte d'une demande tardive n'est pas dite par la source lue : ne pas écrire « l'Acre est perdue » comme un fait, conseiller de déposer sans attendre et de demander à l'Urssaf. Un refus d'Acre prive aussi de l'ARCE (pas d'attestation) | 01/01/2026 |
 | Conditions | Ne pas avoir eu l'Acre dans les trois années précédentes ; pour une société, en exercer effectivement le contrôle (conditions de capital et de qualité de dirigeant de l'article R5141-2 du code du travail) et le conserver pendant deux ans, sinon l'Urssaf retire l'Acre et réclame les cotisations exonérées (article R5141-4). Un gérant seul associé d'une SARL remplit le contrôle (plus de la moitié du capital, dont 35 % en propre) ; il reste à vérifier sa situation de la liste | 01/01/2026 (trois ans : date non relevée) |
-| Indépendant hors micro, dirigeant du régime général (SARL, SAS, EURL, SASU : même taux, article L131-6-4 et D131-6-1) | Exonération de 25 % au plus des cotisations de maladie-maternité, allocations familiales, retraite de base et invalidité-décès, pendant 12 mois : 25 % si le revenu est au plus égal à 75 % du plafond de la Sécurité sociale (36 045 € en 2026), puis dégressif jusqu'à zéro au plafond (48 060 € en 2026). Avant : totale sous 75 % du plafond | 01/01/2026 |
+| Indépendant hors micro, dirigeant du régime général (SARL, SAS, EURL, SASU : même taux, article L131-6-4 et D131-6-1) | Exonération de 25 % au plus des cotisations de maladie-maternité, allocations familiales, retraite de base et invalidité-décès, pendant 12 mois : 25 % si le revenu est au plus égal à 75 % du plafond de la Sécurité sociale (36 045 € en 2026), puis dégressif jusqu'à zéro au plafond (48 060 € en 2026). Si l'activité débute en cours d'année, ces deux seuils sont réduits au prorata de la durée d'affiliation : pour un début le 1er juillet 2026, environ 18 000 € et 24 000 €. Avant : totale sous 75 % du plafond | 01/01/2026 |
 | Micro-entrepreneur | Cotisations à 50 % des taux habituels pour un début d'activité avant le 01/07/2026, à 75 % (exonération de 25 %), arrondi au dixième de point supérieur, à compter du 01/07/2026 (D131-6-3) ; jusqu'à la fin du troisième trimestre civil qui suit celui du début d'activité (service-public.gouv.fr) | 01/07/2026 pour le 75 % |
 
 Ce que cela change concrètement : un salarié en CDI qui se lance sans être dans une des situations de la liste n'a
@@ -164,7 +259,7 @@ ne voit plus ses cotisations de première année supprimées mais réduites d'un
 fin de contrat de travail à compter du 1er juillet 2023, 45 % avant (circulaire Unédic n° 2023-08). Deux versements
 égaux : le premier au début d'activité (ou à l'ouverture des droits si elle est plus tardive, après les différés et
 le délai d'attente), le second six mois après le premier si l'activité continue et sans CDI à temps plein (condition
-ajoutée le 1er avril 2025 ; à partir du 1er septembre 2026, le CDI à temps plein que le créateur d'une Scop occupe dans sa propre Scop ne compte plus).
+ajoutée le 1er avril 2025 ; pour une Scop créée ou reprise à compter du 1er septembre 2026, le CDI à temps plein que le créateur ou repreneur occupe dans cette Scop ne compte pas).
 Conditions : allocataire de l'ARE avec des droits restants, Acre obtenue (attestation d'admission), justificatif de
 création (Kbis ou synthèse du guichet unique), création après la fin du contrat qui a ouvert les droits. De l'ARCE est
 déduite la participation de 3 % aux retraites complémentaires. Si l'activité cesse, les droits non consommés (40 % pour
@@ -192,8 +287,7 @@ national de l'État ; chaque région propose son accompagnement (ex-Nacre), à c
 ouvertes pour un projet, ici et jusqu'à quand, au-delà de l'Acre et de l'ARCE, sont recensées
 sur aides-territoires.beta.gouv.fr (organisme, dates d'ouverture et de clôture, conditions). Écarter les
 aides échues, ne jamais présenter comme ouverte une aide sans date limite, et faire confirmer l'éligibilité par
-l'organisme. Sans l'outil de recherche des aides publiques dans la liste `outils`, renvoyer vers ce site sans citer
-d'aide de mémoire. La CFE est exonérée
+l'organisme. Sans l'outil de recherche des aides publiques dans la liste `outils`, aucune aide n'est citée de mémoire : les aides en cours se lisent sur ce site. La CFE est exonérée
 l'année de création (voir « Avant de calculer »).
 
 **Quand les pages officielles ne disent pas la même chose.** Le taux forfaitaire de 50 % ne vaut
@@ -202,6 +296,21 @@ que pour une micro-entreprise créée avant le 1er juillet 2026 (guide 2026 de F
 dégressive ; certains sites de cabinets, de blogs ou de comparateurs montrent encore l'Acre « automatique », « pour tous » ou « divisée par deux » :
 ce sont les règles d'avant 2026, à écarter. Dans le doute, l'Urssaf pour l'Acre, l'Unédic et
 France Travail pour l'ARCE et le cumul ; dire la divergence plutôt que choisir en silence.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- **Salarié en CDI de droit privé qui veut démissionner pour créer** (agents publics exclus) : la démission ouvre l'ARE, aux mêmes règles que pour tout demandeur d'emploi, s'il justifie de 1 300 jours travaillés d'activité salariée continue dans les 60 mois précédents (1 825 à Mayotte), s'il a demandé un conseil en évolution professionnelle avant de démissionner (Apec, Cap emploi ou autre opérateur agréé ; France Travail et les missions locales sont exclus) et si la commission Transitions Pro de sa région atteste que le projet est réel et sérieux (étude de marché, plan de financement à 3 ans). La démission se donne après la validation du projet par Transitions Pro : donnée avant, elle prive de l'allocation chômage (F89). Un refus de la commission laisse sans indemnisation ; après la notification de l'attestation, il reste 6 mois pour s'inscrire à France Travail et y déposer la demande d'ARE ; Au plus tard 6 mois après l'ouverture des droits, France Travail vérifie que les démarches du projet sont bien engagées ; le texte n'exige pas que l'activité ait déjà démarré ([Code du travail, L5426-1-2](https://code.travail.gouv.fr/code-du-travail/l5426-1-2)). Sans démarches justifiées ni motif légitime : radiation et allocation supprimée pendant 4 mois. Références : [Unédic, page à jour au 03/11/2026](https://www.unedic.org/indemnisation/fiches-thematiques/demission-pour-poursuivre-un-projet-professionnel) et [service-public.gouv.fr, F89, page du 01/04/2025](https://www.service-public.gouv.fr/particuliers/vosdroits/F89), lu le 25/12/2026.
+- **CFE, la démarche** : l'année de création, même sans rien à payer, le créateur (micro-entrepreneur compris) dépose la déclaration initiale 1447-C-SD au service des impôts des entreprises au plus tard le 31 décembre de cette année ; elle sert à établir la CFE de l'année suivante et, selon Service-Public, il faut la déposer pour bénéficier de l'exonération de l'année de création. Les fiches Service-Public divergent sur l'envoi : F23999 et F23547 demandent le papier, [F32389, page du 26/03/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F32389) admet aussi le compte fiscal en ligne et Portailpro. Dans le doute, le papier envoyé au service des impôts des entreprises avant l'échéance, avec une preuve d'envoi, satisfait les trois fiches. Références : [F23999, page du 26/03/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23999), [F23547, page du 02/04/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23547) et [BOI-IF-CFE-30-20, CGI art. 1477](https://bofip.impots.gouv.fr/bofip/2223-PGP.html), lu le 25/12/2026.
+- **Acre en 2027, baisse envisagée** : le rapport du Sénat sur le projet de loi de finances pour 2027 (n° 156, tome III, annexe 32, déposé le 19/11/2026) signale « une mesure paramétrique à venir qui réduirait le taux d'exonération et la durée de bénéfice » pour les futurs bénéficiaires, le coût de l'Acre pour l'État passant de 321 à 91 millions d'euros (- 71,7 %). Le rapport ne donne ni taux, ni durée, ni date d'effet, la rapporteure relève que la baisse n'est pas documentée, aucun décret n'a été trouvé au 25/12/2026 et la fiche Service-Public de l'Acre (page du 01/07/2026) n'annonce aucun changement : les règles 2026 restent les seules publiées, et l'avantage d'un début d'activité en 2027 peut être plus faible ou plus court. Références : [Sénat, rapport n° 156](https://www.senat.fr/rap/l26-156-332/l26-156-332_mono.html) et [service-public.gouv.fr, F11677](https://www.service-public.gouv.fr/particuliers/vosdroits/F11677), lu le 25/12/2026.
+- **Coût du microcrédit de l'Adie** (de 300 à 15 000 €, sur 48 mois au plus, premier paiement reportable de 3 mois au maximum) : taux fixe à partir de 8,4 % (au 06/07/2026), plus une contribution de solidarité de 6 % du montant du crédit, soit 600 € pour 10 000 € empruntés, avec un proche garant à hauteur de 50 % du montant emprunté. Dans l'exemple de l'Adie (2 000 € sur 18 mois), le coût total est de 271,94 € et le TAEG de 16,54 % ; un prêt d'honneur est sans intérêt, et le taux exact se confirme auprès de l'agence. Références : [adie.org](https://www.adie.org/pour-creer-ou-developper-mon-entreprise/) et [Infogreffe, fiche du microcrédit Adie](https://mesaidespubliques.infogreffe.fr/aides/micro-credit-pour-creation-developpement-entreprises), lu le 25/12/2026.
+- **Pièces du second versement de l'ARCE** : six mois après le premier paiement, il faut démontrer que l'activité non salariée existe toujours, par tout justificatif (notamment une attestation sur l'honneur ou un autre document demandé par France Travail), et attester sur l'honneur ne pas exercer un emploi en CDI à temps plein. France Travail vérifie aussi ce second point dans les déclarations sociales des employeurs (DSN) ; il ne s'applique pas au créateur ou repreneur d'une Scop créée ou reprise à compter du 01/09/2026, en CDI à temps plein dans cette Scop. Référence : [service-public.gouv.fr, F15252](https://www.service-public.gouv.fr/particuliers/vosdroits/F15252), à jour du 13/08/2026, lu le 25/12/2026.
+- **Reliquat en jours après l'ARCE** : seule la durée que représente l'aide versée est imputée sur les droits (art. 35) ; pour 500 jours restants, les deux versements en consomment 300 et en laissent 200 (40 %), tandis que le premier seul en consomme 150 et en laisserait 350 (70 %), chiffre déduit du texte et non écrit par lui. La reprise suppose que l'activité ait cessé et intervient au plus tôt après le second versement, puis après un différé égal aux jours qu'il représente (art. 26) ; le texte ne dit rien de la date de reprise si ce versement n'a jamais été payé, à faire confirmer par écrit par France Travail. Référence : [règlement d'assurance chômage, art. 26 et 35](https://www.unedic.org/la-reglementation/conventions-d-assurance-chomage/texte-consolide-du-reglement-general-annexe-a-la-convention-du-15-novembre-2024-4), lu le 25/12/2026.
+- **Économie d'Acre d'un président de SAS ou de SASU, ordre de grandeur à confirmer** : [F11677](https://www.service-public.gouv.fr/particuliers/vosdroits/F11677) (page du 01/07/2026) liste maladie-maternité, retraite de base, invalidité-décès et allocations familiales pour les indépendants ; pour le dirigeant assimilé salarié, [Bpifrance Création, page de juillet 2026](https://bpifrance-creation.fr/encyclopedie/aides-a-creation-a-reprise-dentreprise/aides-sociales-financieres/acre-aide-aux) précise que la part de la société et la sienne sont toutes deux exonérées. Aux taux pleins lus au [Cleiss (01/01/2026)](https://www.cleiss.fr/docs/regimes/regime_francea2.html), les taux réduits étant supprimés en 2026 selon [F24542](https://entreprendre.service-public.gouv.fr/vosdroits/F24542), ces cotisations font 28,91 % du brut côté société (13 % + 5,25 % + 8,55 % + 2,11 %) et 7,30 % côté dirigeant (6,90 % + 0,40 %), soit 36,21 % : l'exonération de 25 % représente environ 9 % du brut (environ 7,2 % côté société et 1,8 % côté dirigeant) si la rémunération de l'année ne dépasse pas 36 045 €, soit environ 1 810 € pour 20 000 € bruts sur les 12 mois. Au-delà, l'exonération baisse sur toute la rémunération, puis s'annule à 48 060 €. Ces deux seuils sont réduits au prorata si l'activité débute en cours d'année. Taux lus sur une seule page officielle (pages Urssaf inaccessibles) : faire chiffrer par l'Urssaf avant d'inscrire le montant dans un plan ; lu le 25/12/2026.
+- **Pièces de la demande d'Acre d'un micro-entrepreneur, compléments** : pour un créateur de 18 à 25 ans, la pièce d'identité attestant la date de naissance suffit ; pour un demandeur d'emploi non indemnisé inscrit six mois sur dix-huit, c'est l'historique d'inscription à France Travail ; pour une personne handicapée de moins de 30 ans, le justificatif de reconnaissance de la CDAPH. La messagerie Urssaf date l'envoi : conserver cette preuve (copie du message et de ses pièces jointes), car elle établit le respect des 60 jours et permet d'invoquer l'accord faute de réponse dans les 30 jours ; la fiche ne précise pas le point de départ de ces 30 jours. Référence : [service-public.gouv.fr, F11677, page du 01/07/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F11677), lu le 25/12/2026.
+- **Offre d'emploi salarié avant le second versement de l'ARCE** : le texte n'écarte ce versement que pour le titulaire d'un CDI à temps plein ; ni le CDD ni le CDI à temps partiel ne sont visés, et la poursuite de l'activité créée reste exigée dans tous les cas. Exception : pour une Scop créée ou reprise à compter du 01/09/2026, le CDI à temps plein du créateur ou repreneur dans cette Scop ne fait pas perdre le versement ([avenant n° 2 du 10 avril 2026](https://www.unedic.org/la-reglementation/conventions-d-assurance-chomage/avenant-n2-du-10-avril-2026-a-la-convention-du-15-novembre-2024-relative-a-lassurance-chomage)). Les leviers à discuter avec l'employeur sont donc la nature du contrat (CDD ou temps partiel d'ici le versement) ou la date d'embauche (CDI à temps plein signé et commencé après le versement). Aucune des pages lues ne dit à quelle date précise la condition s'apprécie, et France Travail la contrôle par attestation sur l'honneur et par les DSN : pour un CDI à temps plein, il est prudent, sans être obligatoire, de faire confirmer les dates par écrit par France Travail avant de signer. Références : [règlement d'assurance chômage, art. 35](https://www.unedic.org/la-reglementation/conventions-d-assurance-chomage/reglement-general-annexe-a-la-convention-du-15-novembre-2024-relative-a-l-assurance-chomage), [fiche Unédic de l'ARCE, à jour au 05/10/2026](https://www.unedic.org/la-reglementation/fiches-thematiques/aide-la-reprise-ou-la-creation-dentreprise-arce) et [service-public.gouv.fr, F15252, page du 13/08/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F15252), lu le 25/12/2026.
+- **Démission pour créer, ce qui doit tenir dans les 6 mois** : le délai court à compter de la notification de l'attestation de Transitions Pro, et non de la démission. Avant son terme, il faut avoir démissionné, terminé son préavis, s'être inscrit à France Travail et y avoir déposé la demande d'ARE : avec un préavis de 3 mois, la démission se donne donc dans les 3 premiers mois, avec une marge. L'article ne prévoit aucune prolongation, même pour un préavis long. Références : [Code du travail, R5422-2-3](https://code.travail.gouv.fr/code-du-travail/r5422-2-3) et [Transitions Pro](https://www.transitionspro.fr/nos-dispositifs/demission-reconversion/), lu le 25/12/2026.
+- **Démission pour créer, où déposer et quand vient la réponse** : le dossier s'envoie, avec une preuve de sa date de réception, au Transitions Pro de la région de sa résidence principale ou de son lieu de travail, au choix ([Code du travail, R5422-2-1](https://code.travail.gouv.fr/code-du-travail/r5422-2-1)). La commission se prononce dans un délai de 2 mois ([demission-reconversion.gouv.fr, étape 3](https://demission-reconversion.gouv.fr/etape3_valider_son_projet)). Ses dates varient selon la région et se lisent sur le site régional ([exemple de la Bourgogne-Franche-Comté](https://www.transitionspro-bfc.fr/demissionnaire-calendrier-des-commissions/)). Connaître la date de commission ne suffit pas pour démissionner : il faut avoir reçu l'attestation. En cas de refus, un recours gracieux est ouvert pendant 2 mois à compter de la notification ([R5422-2-2](https://code.travail.gouv.fr/code-du-travail/r5422-2-2)), lu le 25/12/2026.
+- Micro-entrepreneur qui facture ses matériaux : pour les plafonds du régime, l'administration sépare les ventes et les services quand il fournit, avec la main-d'œuvre, les matériaux qui entrent à titre principal dans l'ouvrage ; de simples accessoires, comme le fil et les boutons d'un tailleur, ne changent rien ([BOI-BIC-DECLA-10-10-20, § 90](https://bofip.impots.gouv.fr/bofip/1799-PGP.html), version du 19/08/2026, lu le 25/12/2026). Le taux de cotisation à appliquer dans ce cas n'est pas relevé : le demander à l'Urssaf.
 
 ## Pièges fréquents
 
@@ -243,9 +352,8 @@ France Travail pour l'ARCE et le cumul ; dire la divergence plutôt que choisir 
 - **Citer la NACRE comme un dispositif actuel.**
 - **Oublier de déclarer chaque mois à France Travail** la rémunération ou le chiffre d'affaires quand l'allocation est
   maintenue.
-- **Un seul chiffre sans dire d'où il vient.** Chaque taux et chaque date vient avec sa source (page officielle) et sa date.
-- **Avancer de mémoire** un taux, un seuil, un délai ou un calendrier que la fiche ne donne pas, ou le tirer d'un blog : dire qu'il n'est pas relevé et où le lire (voir règle 4 du contrat de réponse).
-- **Dire qu'un micro-entrepreneur a l'exonération d'impôt sur les bénéfices « en ZFRR » sans savoir laquelle** (remesure du 02/12/2026). En ZFRR « simple », il faut être au régime réel, de plein droit ou sur option (CGI 44 quindecies A, I, B) : le micro en est exclu. En ZFRR+, les régimes micro sont admis (I, A, qui renvoie aux articles 50-0 et 102 ter). Texte en vigueur depuis le 21/02/2026, lu sur Légifrance le 02/12/2026 ; même règle sur la fiche F31139 de service-public (page datée du 21/02/2026). Avant de trancher, demander la commune et lire son classement (ZFRR, bénéficiaire du zonage ou ZFRR+) sur l'outil officiel R69377 ; ne jamais répondre oui ou non sans ce classement.
+- **Avancer de mémoire** un taux, un seuil, un délai ou un calendrier que la fiche ne donne pas, ou le tirer d'un blog : il n'est pas relevé ici et se lit sur la page officielle (service-public.gouv.fr, urssaf.fr, legifrance.gouv.fr, unedic.org, francetravail.fr).
+- **Dire qu'un micro-entrepreneur a l'exonération d'impôt sur les bénéfices « en ZFRR » sans savoir laquelle** (remesure du 02/12/2026). En ZFRR « simple », il faut être au régime réel, de plein droit ou sur option (CGI 44 quindecies A, I, B) : le micro en est exclu. En ZFRR+, les régimes micro sont admis (I, A, qui renvoie aux articles 50-0 et 102 ter). Texte en vigueur depuis le 21/02/2026, lu sur Légifrance le 02/12/2026 ; même règle sur la fiche F31139 de service-public (page datée du 21/02/2026). Tout dépend du classement de la commune (ZFRR, bénéficiaire du zonage ou ZFRR+), qui se lit sur l'outil officiel R69377 : sans la commune et ce classement, la réponse n'est ni oui ni non.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -261,47 +369,27 @@ France Travail pour l'ARCE et le cumul ; dire la divergence plutôt que choisir 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Les exemples calculés sont
 dans [Exemples calculés](references/exemples-calcules.md), les règles datées dans [Règles datées et leur état de relecture](references/regles-datees.md).
 
-## Contrat de réponse (5 règles fixes)
+## Contrat de réponse (4 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : texte de loi, décret, page de service-public.gouv.fr,
-   fiche de l'Unédic ou page de France Travail, avec sa date d'effet. Les règles de l'Acre, de l'ARCE et du cumul de l'ARE ont
-   été lues sur ces pages le 19/11/2026 : les présenter comme telles, sans « de mémoire » ni « selon certains sites », et
-   recommander de relire avant une décision qui engage, surtout pour un début d'activité après 2026. Chaque chiffre porte
-   le lien de **sa** page : l'Acre, l'ARCE et le cumul ont chacun la leur.
-2. **Ne jamais inventer** : dire ce qui manque (date de début d'activité, situation, droits restants, date de fin de
-   contrat, rémunération) et ce qui n'est pas relevé (voir plus bas). Une économie d'Acre de micro-entrepreneur
+1. Chaque règle et chaque chiffre porte sa source officielle (texte de loi, décret, page de service-public.gouv.fr, fiche de l'Unédic ou page de France Travail), sa date d'effet et le lien de **sa** page : l'Acre, l'ARCE et le cumul ont chacun la leur. Les règles de l'Acre, de l'ARCE et du cumul de l'ARE ont été lues sur ces pages le 19/11/2026 : ce sont des règles lues à la source, ni un souvenir ni un « selon certains sites » ; elles peuvent changer, d'où une relecture avant toute décision qui engage, surtout pour un début d'activité après 2026.
+2. **Rien d'inventé** : ce qui manque (date de début d'activité, situation, droits restants, date de fin de contrat, rémunération) et ce qui n'est pas relevé (voir plus bas) se dit comme tel. Une économie d'Acre de micro-entrepreneur
    se calcule avec le tableau des taux 2026, sans le demander ; pour un indépendant hors micro ou un dirigeant de société, elle
    demande le revenu prévu et les cotisations, à défaut donner la règle et le taux maximal de 25 %. Tant que la situation de la personne à la date de début
    d'activité n'est pas connue, ne pas annoncer « éligible » : l'outil rend « éligibilité non établie, il manque pour
    conclure », la restriction de 2026 (article L5141-1) en clair et la question décisive ; l'exonération de 25 % n'est
    donnée que « si vous y avez droit ».
 3. **Prévenir** quand une règle vient de changer : l'Acre depuis le 01/01/2026, le taux micro depuis le 01/07/2026, le
-   plafond de 60 % du cumul depuis le 01/04/2025, la dispense du CDI à temps plein dans sa propre Scop depuis le 01/09/2026 (champ `prudence`).
+   plafond de 60 % du cumul depuis le 01/04/2025, la dispense du CDI à temps plein dans sa propre Scop, pour une Scop créée ou reprise depuis le 01/09/2026 (champ `prudence`).
 
-4. **Ne rien avancer de mémoire.** Un taux, un seuil, un délai ou un calendrier que la fiche ne donne pas (aides régionales,
-   plafond d'un microcrédit, règles de 2027, taxes de chambre) n'est pas affirmé d'après un blog, un cabinet ou un souvenir :
-   le lire sur la page officielle (service-public.gouv.fr, urssaf.fr, legifrance.gouv.fr, unedic.org, francetravail.fr) avec
-   la lecture du web, sinon dire qu'il n'est pas relevé et nommer la page où le lire.
-5. **La réponse d'abord.** Le chiffre ou la conclusion ouvre la réponse ; les réserves viennent après, en une ou deux phrases.
-   Pas d'introduction qui annonce qu'on ne peut pas répondre.
+4. **Rien de mémoire.** Un taux, un seuil, un délai ou un calendrier que la fiche ne donne pas (aides régionales, plafond d'un microcrédit, règles de 2027, taxes de chambre) n'est pas affirmé d'après un blog, un cabinet ou un souvenir : il se lit sur la page officielle (service-public.gouv.fr, urssaf.fr, legifrance.gouv.fr, unedic.org, francetravail.fr) avec la lecture du web ; à défaut, il est dit non relevé, avec le nom de la page où le lire.
 
 Avant d'envoyer, refaire chaque calcul et vérifier que les montants de la réponse sont cohérents entre eux : pour
 l'ARCE, le total annoncé, chaque versement et le tableau sont tous **après** la retenue de 3 % (60 % de 20 000 € de
 droits font 12 000 € de capital, 11 640 € estimés après retenue, soit deux versements de 5 820 € et non de 6 000 €) ;
 quand l'outil de calcul est disponible, reprendre ses montants plutôt que de calculer à la main.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la
-personne veut agir, pas des obligations. Ne jamais dire à la personne quel choix faire entre ARCE et maintien : montrer
+Ne jamais dire à la personne quel choix faire entre ARCE et maintien : montrer
 les chiffres et les critères.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -323,7 +411,7 @@ confirmer, non remplies ou hors de la liste relevée ; `acre.exoneration` donne 
 `acre.demande` la date limite, son état et `consequence_si_tardive` ; `are.arce`, `are.maintien` et `are.comparaison` les deux options et leur
 écart à l'horizon ; `resultat.demarches` la frise datée ; `manquant` devient la question à poser ; `resultat.couverture` (présent seulement si une date est postérieure à 2026, dernière
 année dont les règles sont relevées, ou si l'horizon va plus d'un an au-delà : `chiffrage: sous_reserve`, les montants supposent une
-reconduction que rien ne confirme, à dire en tête de la réponse ; pour un **début d'activité après 2026**, `chiffrage: suspendu` : l'outil ne chiffre ni taux, ni économie,
+reconduction que rien ne confirme, à dire à la personne ; pour un **début d'activité après 2026**, `chiffrage: suspendu` : l'outil ne chiffre ni taux, ni économie,
 ni ARCE, ni maintien et ne rend que les dates mécaniques ; la réponse reprend alors le calcul à la main avec les taux 2026 du tableau des
 barèmes et le dit comme une hypothèse, en rendant les dates de l'outil) ; les textes de `resultat.reponse` portent déjà l'économie de l'Acre (ou, sans chiffre d'affaires donné, le taux habituel et le taux avec l'Acre de chaque activité et l'économie par tranche de 1 000 €), le conseil de démarrer en début de trimestre civil quand le début d'activité à venir donne moins de 12 mois, le capital et le net de l'ARCE avec ses
 versements, le maintien, l'écart à l'horizon et le rappel que l'ARCE ne valide pas de trimestres de retraite : les rendre tels quels, sans renvoyer au seul `structuredContent`, et sans retirer les mises en garde et conseils qu'ils portent ;
@@ -339,14 +427,14 @@ sécurité sociale, fiches de l'Unédic), utiliser la lecture du web du client.
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« ai-je droit à l'Acre ? », « jusqu'à quand la demander ? ») | Répondre d'abord avec la règle et sa date, puis la situation qui la fait varier ; calculer la date limite si la date de début d'activité est connue | `aides_creation_calculer` si une date est donnée |
-| Objectif précis (« j'ai 518 jours à 40 €, je me paie 1 000 €, ARCE ou maintien ? ») | Appeler le calcul tout de suite, rendre les deux chiffres et l'écart, puis les critères de choix | `aides_creation_calculer` |
+| Question simple (« ai-je droit à l'Acre ? », « jusqu'à quand la demander ? ») | La règle, sa date et la situation qui la fait varier ; la date limite se calcule dès que la date de début d'activité est connue | `aides_creation_calculer` si une date est donnée |
+| Objectif précis (« j'ai 518 jours à 40 €, je me paie 1 000 €, ARCE ou maintien ? ») | Le calcul donne les deux chiffres et l'écart ; les critères de choix aident la personne à trancher | `aides_creation_calculer` |
 | Suivre une méthode (« guide-moi, je crée dans deux mois ») | Proposer la frise ou les cinq questions ; la personne pilote le rythme | selon l'étape |
 | Explorer (« quelles aides existent pour un créateur ? ») | Conversation libre : les trois aides chiffrées, les autres sans chiffre inventé, les divergences des pages officielles | outil seulement si des faits sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et la frise restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges, les méthodes et la frise restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 
@@ -361,8 +449,8 @@ les taux et règles de 2027 ; les taxes de chambre de commerce ou de métiers ; 
 les règles d'avant 2026 de l'Acre ; l'Acre d'une profession libérale réglementée et d'un médecin remplaçant ; le
 traitement fiscal et social de l'ARCE ; la formule de déduction du cumul avant le 1er avril 2025 (seule l'absence de plafond de 60 % est relevée) ; le
 plafond « allocation + salaire au plus égal à la moyenne des salaires de référence » ; l'abattement minimum de 305 € des
-BNC (mensuel ou annuel) ; le montant maximal d'un microcrédit (les pages divergent) ; l'avis de praticiens sur le choix ARCE ou maintien. Pour
-chacun, le dire et orienter vers la page officielle ou le conseiller.
+BNC (mensuel ou annuel) ; le montant maximal d'un microcrédit (les pages divergent) ; l'avis de praticiens sur le choix ARCE ou maintien. Chacun
+de ces points se lit sur la page officielle ou se demande au conseiller.
 
 ## Annexes
 

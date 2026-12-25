@@ -4,7 +4,102 @@ description: "Amortir un achat : sur combien d'années, et combien par an. Méth
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Mobilier de bureau, de magasin ou de restaurant, ouverture ou renouvellement complet : il s'immobilise même si chaque meuble coûte moins de 500 € HT, sauf si l'ensemble reste sous 500 €.
+- Renouvellement courant de quelques meubles dans l'exercice : chaque meuble à 500 € HT ou moins peut passer en charges.
+- Matériel, outillage ou logiciel isolé à 500 € HT ou moins : il peut passer en charges.
+- Éléments qui forment un tout (poste de travail, écran, clavier) : le seuil de 500 € HT se lit sur le prix global.
+- Matériel acheté pour être donné en location : pas de tolérance de 500 €, il s'immobilise.
+- Véhicule, agencement ou installation : il s'immobilise quel que soit son prix.
+- Micro-BIC ou micro-BNC : l'achat ne se déduit pas et ne s'amortit pas, l'abattement forfaitaire en tient compte ; à la revente, la plus-value se calcule comme si le bien avait été amorti en linéaire.
+- Franchise en base de TVA : l'amortissement se calcule sur le prix TTC, soit 1 440 € pour un ordinateur à 1 200 € HT.
+- TVA de l'achat récupérable : l'amortissement se calcule sur le prix HT.
+- Voiture de tourisme à moins de 20 g/km de CO2 WLTP (carte grise) : amortissement déductible limité à 30 000 € TTC.
+- Voiture de tourisme de 20 g/km pile à moins de 50 g/km : amortissement déductible limité à 20 300 € TTC.
+- Voiture de tourisme de 50 à 160 g/km : amortissement déductible limité à 18 300 € TTC.
+- Voiture de tourisme au-delà de 160 g/km : amortissement déductible limité à 9 900 € TTC.
+- Camionnette N1 de moins de trois rangs de sièges, sans ancrages accessibles pour un troisième : un assujetti récupère la TVA.
+- Camionnette N1 de moins de trois rangs, sans ancrages accessibles pour un troisième : pas de plafond CO2.
+- Pick-up d'au moins deux rangs de sièges, strapontins non comptés : la TVA ne se récupère pas.
+- Pick-up d'au moins cinq places : le plafond CO2 s'applique, sauf usage exclusif pour des remontées mécaniques ou un domaine skiable.
+- Bien facturé avant d'être prêt à servir : l'amortissement linéaire part de la mise en service, pas de la facture.
+- Bien neuf de la liste de l'article 39 A du CGI (dont la micro-informatique), amorti sur 3 ans au moins : le dégressif est ouvert.
+- Bien d'occasion : seul le linéaire est possible.
+- Petite entreprise : elle peut retenir dans ses comptes la durée d'usage fiscale.
+- Entreprise qui n'est pas petite : elle amortit dans ses comptes sur la durée d'utilisation.
+
+## Ce qui vient de changer
+- Voiture de tourisme en 2027 : les plafonds et les bornes de CO2 restent ceux de 2026.
+- Petite entreprise : au dernier exercice clos, elle ne dépasse pas deux des trois seuils de 7 500 000 € de bilan, 15 000 000 € de chiffre d'affaires et 50 salariés.
+- Seuils de petite entreprise franchis, à la hausse ou à la baisse : la catégorie ne change qu'après deux exercices consécutifs.
+
+## Les pièges
+- Voiture de tourisme : la TVA ne se récupère pas, même pour un assujetti.
+- Voiture de tourisme à TVA non récupérable : l'amortissement se calcule sur le prix TTC.
+- Taxi, VTC ou auto-école, véhicule affecté exclusivement à cette activité soumise à la TVA : la TVA se récupère.
+- Voiture au-dessus du plafond : la comptabilité garde l'amortissement complet, seul le résultat fiscal réintègre l'écart.
+- Voiture de 32 000 € TTC à 110 g/km, amortie sur 5 ans : 2 740 € à réintégrer chaque année, 13 700 € au total.
+- Achat de 1 200 € HT sur 3 ans en linéaire, mis en service le 15/03/2026, clôture au 31/12 : quatre exercices, 317,78 €, 400 €, 400 € et 82,22 €.
+- Dégressif, commande passée avant la clôture : aucune annuité si le bien n'est pas fabriqué et nettement individualisé à la clôture.
+- Dégressif, bien individualisé mais pas livré à la clôture : garder une preuve du transfert de propriété, par exemple un écrit du fournisseur.
+- Dégressif, bien déjà fabriqué et individualisé : l'accord sur la chose et le prix vaut acquisition, même livré et payé après la clôture.
+- Dégressif, modèle de série : l'acquisition date le plus souvent de la livraison ou de la remise des documents représentatifs.
+- Dégressif, première annuité : elle se compte en mois entiers depuis le premier jour du mois d'acquisition.
+- Dégressif, exercice d'acquisition d'au moins 12 mois : il compte pour une année entière, le plan ne déborde pas.
+- Acomptes versés avant l'achèvement d'un matériel commandé : ils ne s'amortissent jamais.
+- Dégressif sans passage au linéaire en fin de plan : le reste se solde d'un coup au dernier exercice.
+- Voiture de tourisme ou mobilier de bureau : le dégressif est exclu.
+- Matériel de bureau : le taux de 10 à 20 % par an est indicatif.
+- Mobilier : le taux de 10 % par an est indicatif.
+- Véhicule automobile : le taux de 20 à 25 % par an est indicatif.
+
+## Ce qu'on oublie de lui dire
+- Micro-BNC, gros achat l'année N : l'option pour déduire frais réels et amortissements de N reste ouverte jusqu'au deuxième jour ouvré qui suit le 1er mai N+1.
+- Micro-BNC qui opte : le dépôt de la déclaration n° 2035 suffit, à condition de pouvoir déclarer son bénéfice exact et le justifier.
+- Micro-BIC qui veut être au réel en N : l'option s'exerce dans le délai de dépôt de la déclaration de résultats de N-1.
+- Micro-BIC créé en N : option pour le réel dès N encore possible en N+1, pendant le dépôt des déclarations de résultats.
+- Option pour sortir du micro : elle vaut un an et se reconduit seule.
+- Renoncer à l'option prise pour N : à notifier au plus tard au dépôt de la déclaration de résultats de N, sinon réel encore en N+1.
+- Sortie du micro par option : fin du micro-social et de ses cotisations sur le chiffre d'affaires.
+- Sortie du micro par option : le versement libératoire s'arrête aussi.
+- Revente d'une voiture plafonnée : la part d'amortissement jamais déduite compte quand même dans la plus-value.
+- Voiture de 25 000 € TTC plafonnée à 18 300 €, amortie de 15 000 € puis revendue 15 000 € : 5 000 € de plus-value à court terme.
+- Achat dans le seuil de 500 € HT : l'immobiliser reste un droit, pour lisser la dépense.
+- Ordinateur neuf à 1 200 € HT sur 3 ans, acquis et mis en service le 15/03/2026, clôture au 31/12 : 416,67 € en dégressif la première année, 98,89 € de plus qu'en linéaire.
+- Dégressif sur 3 à 4 ans : coefficient de 1,25.
+- Dégressif sur 5 à 6 ans : coefficient de 1,75.
+- Dégressif sur plus de 6 ans : coefficient de 2,25.
+- Livraison et installation d'un bien immobilisé : elles entrent dans son coût.
+- Honoraires, commissions et frais d'actes d'un achat : au choix, dans le coût ou en charges.
+- Choix pour les frais d'acquisition : il ne se fait pas achat par achat.
+- Frais de constitution passés en charges (méthode de référence) : ce choix est définitif.
+- Frais de constitution inscrits à l'actif : ils s'amortissent en 5 ans au plus.
+- Entreprise qui cesse d'être petite : elle peut garder le plan des biens déjà inscrits à son bilan.
+- Dégressif fiscal et linéaire comptable de même durée : l'écart annuel est un amortissement dérogatoire, inscrit au compte 145.
+- Voiture électrique ou hybride : batterie hors plafond CO2 si elle est identifiée à part sur la facture, inscrite à part à l'actif et amortie à part ; facture à demander ainsi avant l'achat.
+
+---
+
+## La méthode complète
 
 # Amortir un achat : sur combien d'années, et combien par an
 
@@ -33,8 +128,7 @@ l'amortissement dérogatoire né d'une durée fiscale plus courte, les subventio
 
 ## Les faits d'un achat
 
-Donner la décision et le plan avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse
-la question qui change le plus le résultat, une seule d'abord. **La durée n'est jamais devinée** : elle est celle de la personne. Sans durée, pour
+**La durée n'est jamais devinée** : elle est celle de la personne. Sans durée, pour
 les biens que le BOFiP cite (matériel, matériel de bureau et mobilier, véhicule de transport automobile, agencements et installations), l'outil rend des plans
 aux deux durées usuelles de la catégorie, donnés comme repères, et demande la durée retenue ; pour les autres (ordinateur, logiciel, manutention, petit équipement),
 aucune durée n'est avancée.
@@ -47,7 +141,7 @@ aucune durée n'est avancée.
 | Durée d'amortissement (en années) | Sans elle, pas de plan : c'est la question décisive. |
 | Date de clôture de l'exercice | Décale le prorata de la première année et la date de chaque dotation ; 31/12 par défaut, dit. |
 | Régime de TVA (franchise en base ou assujetti) | En franchise, la TVA non récupérable entre dans le coût amortissable. |
-| Régime d'imposition (micro, réel) | En micro-BIC, l'amortissement est sans effet. |
+| Régime d'imposition (micro, réel) | En micro-BIC, l'amortissement ne donne aucune déduction ; il ne compte qu'à la revente. |
 | Bien neuf ou d'occasion | Le dégressif est réservé aux biens neufs. |
 | Taux de CO2 (véhicule de tourisme) | Fixe le plafond d'amortissement déductible. |
 
@@ -55,7 +149,10 @@ aucune durée n'est avancée.
 
 **La réponse courte.** Un achat dont la valeur unitaire hors taxes n'excède pas **500 €** (matériels et outillages, matériels de
 bureau et mobiliers, logiciels) peut être passé directement en charges ; au-dessus, il s'immobilise et s'amortit (BOFiP,
-BOI-BIC-CHG-20-30-10, lu le 29/11/2026).
+BOI-BIC-CHG-20-30-10, relu le 25/12/2026).
+**Deux limites que l'on oublie.** Pour le mobilier de bureau, de magasin ou de restaurant, la tolérance vise le renouvellement courant, un petit nombre
+de meubles par exercice : l'équipement initial et le renouvellement complet s'immobilisent même si chaque meuble coûte moins de 500 €, sauf si
+l'ensemble reste sous 500 €. Et elle ne joue pas pour des biens dont l'utilisation est l'objet même de l'activité (du matériel donné en location, par exemple).
 C'est une faculté, pas une obligation, et le dépassement s'apprécie sur le prix global quand plusieurs éléments forment un tout
 (un poste de travail avec son écran et son clavier). Un véhicule, un agencement ou une installation ne sont pas dans ce seuil.
 
@@ -69,8 +166,8 @@ année, 13 700 € au total. Le plan exercice par exercice, chiffré ligne par l
 **Hors taxes ou toutes taxes comprises.** Un assujetti à la TVA récupère la TVA de son achat : la base amortissable est le prix hors
 taxes. En franchise en base, la TVA n'est pas récupérable : elle fait partie du coût d'acquisition et la base est le prix toutes taxes
 comprises (plan comptable général, règlement ANC 2014-03, version du 1er janvier 2026, art. 213-8 : le coût d'acquisition comprend les
-« taxes non récupérables », lu le 29/11/2026). La TVA sur un véhicule de tourisme n'est pas déductible non plus (BOFiP, BOI-TVA-DED-30-30-20,
-version du 02/07/2025, lu le 29/11/2026) : sa base est le prix TTC.
+« taxes non récupérables », lu le 29/11/2026). La TVA sur une voiture particulière et, plus largement, sur un véhicule conçu pour transporter des personnes ou à usage mixte n'est pas déductible non plus (BOFiP, BOI-TVA-DED-30-30-20,
+version du 23/07/2025, lu le 25/12/2026) : sa base est le prix TTC. Exception : pour un véhicule affecté exclusivement au transport public de voyageurs (taxi, VTC) ou à l'enseignement de la conduite, si cette activité est soumise à la TVA, la TVA est déductible et la base est le prix HT (même BOFiP, § 120 à 140 et 260 à 320).
 
 **Les frais autour de l'achat.** Ce qu'il faut payer pour mettre le bien en état de fonctionner (livraison, installation) entre dans son coût.
 Les droits de mutation, honoraires, commissions et frais d'actes liés à l'achat, et à part les frais externes de formation nécessaires à la
@@ -107,12 +204,12 @@ que le matériel industriel, la manutention et l'informatique.
 **Le véhicule de tourisme.** Un véhicule de tourisme n'est amortissable fiscalement que dans la limite d'un plafond qui dépend du
 taux d'émission de CO2 (cycle WLTP) : 30 000 € à moins de 20 g/km, 20 300 € de 20 à moins de 50 g/km, 18 300 € de 50 à 160 g/km,
 9 900 € au-dessus de 160 g/km ([CGI, article 39, 4, 1°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053542680), lu le 22/12/2026,
-mêmes montants et mêmes bornes en 2027 : à 20 g/km pile, le plafond est de 20 300 €). Le prix comparé au plafond est le prix TTC. La fraction du prix au-dessus du plafond
+mêmes montants et mêmes bornes en 2027 : à 20 g/km pile, le plafond est de 20 300 €). Le prix comparé au plafond est le prix TTC, équipements et accessoires compris, même livrés à part, sauf ceux qui fonctionnent de façon autonome ([BOFiP, BOI-BIC-AMT-20-40-50, § 130, version du 18/12/2019](https://bofip.impots.gouv.fr/bofip/4582-PGP.html), lu le 25/12/2026), et hors batterie d'un véhicule électrique ou hybride identifiée à part sur la facture, inscrite à part à l'actif et amortie à part (voir « À connaître aussi »). La fraction du prix au-dessus du plafond
 forme un amortissement non déductible, réintégré chaque année à hauteur de la même part de l'annuité : pour 32 000 € TTC et un
 plafond de 18 300 €, 42,8125 % de chaque annuité. Le plafond se lit sur le taux de CO2 de la carte grise ; la fiche ne le devine pas.
 
 **En micro-BIC, rien à amortir.** L'abattement forfaitaire est réputé tenir compte des amortissements (CGI, art. 50-0, lu le
-29/11/2026) : pas de charge à passer, pas de plan fiscal à tenir.
+29/11/2026) : pas de charge à passer, pas de plan fiscal à tenir chaque année. À la revente, la plus-value se calcule pourtant comme si le bien avait été amorti en linéaire ([BOFiP, BOI-BIC-PVMV-20-10, § 175, version du 02/11/2022](https://bofip.impots.gouv.fr/bofip/5769-PGP.html), lu le 25/12/2026).
 
 **Comptable et fiscal.** Le plan comptable général demande un plan d'amortissement fondé sur la durée d'utilité et le mode propres
 au bien, le linéaire à défaut de mode mieux adapté ; le fisc a ses règles (prorata, plafond des véhicules, dégressif). Quand les deux
@@ -124,6 +221,15 @@ du 145 par le crédit du 78725 (plan comptable général, art. 214-8 et 513-5, a
 et 557-561, lu le 11/12/2026). Le dégressif fiscal peut entraîner un amortissement dérogatoire. Une durée fiscale plus courte que la durée comptable peut aussi en entraîner un, y compris si le plan fiscal est linéaire (note de présentation du règlement ANC 2015-06, recueil p. 60). Si la durée d'utilisation comptable diffère de la durée fiscale,
 l'écart se calcule entre deux plans de durées différentes : l'outil, qui ne prend qu'une durée, ne le chiffre pas. Le dérogatoire né d'une durée fiscale plus courte que la durée d'utilisation n'est pas calculé.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- À la revente d'une voiture de tourisme plafonnée, la plus-value ou la moins-value se calcule en retenant tous les amortissements pratiqués, y compris la part non déductible réintégrée au-dessus du plafond : cette part n'est donc pas récupérée à la sortie ([BOFiP, BOI-BIC-AMT-20-40-50, § 140, version du 18/12/2019](https://bofip.impots.gouv.fr/bofip/4582-PGP.html) ; [BOI-BIC-PVMV-20-10, § 290 et 560, version du 02/11/2022](https://bofip.impots.gouv.fr/bofip/5769-PGP.html), lus le 25/12/2026). Exemple du BOFiP (§ 150) : voiture de 25 000 € TTC, plafond de 18 300 €, amortie sur 5 ans, 15 000 € d'amortissements retenus à la vente (trois annuités de 5 000 €, dont 1 340 € non déductibles chacune) ; vendue 15 000 €, elle donne 5 000 € de plus-value, entièrement à court terme.
+- Un utilitaire de catégorie N n'est en principe pas visé par l'exclusion de TVA, et sa base est alors le prix HT pour un assujetti ; l'exclusion revient à partir de deux rangs de places assises pour un pick-up ou un camion hors route, et de trois rangs pour une camionnette ou un autre véhicule N ; les strapontins ne comptent pas, mais un rang qu'une manipulation aisée permet d'ajouter (ancrages accessibles) compte ([BOFiP, BOI-TVA-DED-30-30-20, § 35 et 36, version du 23/07/2025](https://bofip.impots.gouv.fr/bofip/1192-PGP.html), lu le 25/12/2026). Le plafond lié au CO2 ne vise que les véhicules de tourisme : un N1 n'en est un que s'il s'agit d'une camionnette qui a, ou peut avoir après une manipulation aisée (ancrages accessibles), au moins trois rangs de places assises, d'un pick-up à au moins cinq places assises ou, s'il est immatriculé pour la première fois depuis le 01/01/2026, d'un camion hors route à au moins cinq places assises, sauf véhicule affecté exclusivement à l'exploitation de remontées mécaniques ou de domaines skiables ([BOI-AIS-MOB-10-10, § 100 à 145, version du 25/02/2026](https://bofip.impots.gouv.fr/bofip/13911-PGP.html), § 120 à 150 soumis à consultation publique jusqu'au 31/03/2026, lu le 25/12/2026). Les deux critères ne coïncident pas : un pick-up à deux rangs et moins de cinq places perd la TVA sans subir le plafond.
+- En micro-BNC (activité libérale) non plus, rien à amortir ni à déduire en plus : le bénéfice imposable est égal aux recettes diminuées d'un abattement forfaitaire pour frais de 34 %, avec un minimum de 305 €, réputé tenir compte des amortissements linéaires, et les charges réelles ne sont pas déduites ; à la revente d'un bien professionnel amortissable, la plus-value se calcule donc en retirant ces amortissements linéaires de sa valeur d'origine ([BOFiP, BOI-BNC-DECLA-20-20, § 20 et 80, version du 19/08/2026](https://bofip.impots.gouv.fr/doctrine/BOI-BNC-DECLA-20-20) ; [Service-Public, régime fiscal de la micro-entreprise, vérifié le 13/05/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23267), lus le 25/12/2026).
+- Un micro-BNC qui veut déduire ses frais réels et ses amortissements de l'année N peut opter pour la déclaration contrôlée jusqu'au deuxième jour ouvré qui suit le 1er mai N+1, par le simple dépôt de la déclaration n° 2035, à condition de pouvoir déclarer son bénéfice exact et le justifier : le choix peut donc se faire après la clôture, chiffres définitifs en main, alors qu'en micro-BIC l'option s'exerce dans le délai de dépôt de la déclaration de résultats de l'année qui précède celle où elle s'applique, sauf pour l'entreprise créée en N, qui peut opter en N+1, pendant la période de dépôt des déclarations de résultats, pour être au réel dès N ([BOFiP, BOI-BNC-DECLA-10-10, § 120 à 150, version du 27/12/2023](https://bofip.impots.gouv.fr/doctrine/BOI-BNC-DECLA-10-10) ; [Service-Public, vérifié le 13/05/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23267), lus le 25/12/2026). L'option vaut un an et se reconduit tacitement chaque année. Pour y renoncer, il faut le notifier à l'administration dans le délai de dépôt de la déclaration de résultats de l'année précédente : après une option pour N, au plus tard à la date de dépôt de la déclaration de N, sinon le réel s'applique encore en N+1 (même BOI-BNC-DECLA-10-10, § 150 ; même délai en micro-BIC, BOI-BIC-DECLA-10-30). L'option fait sortir du régime micro-fiscal, donc du micro-social (cotisations calculées sur le chiffre d'affaires) et du versement libératoire ([BOFiP, BOI-BIC-DECLA-10-40-30, § 90 à 160, version du 01/06/2018](https://bofip.impots.gouv.fr/doctrine/BOI-BIC-DECLA-10-40-30), lu le 25/12/2026) : comparer sur plusieurs années, pas sur un seul achat.
+- La date d'acquisition qui lance le dégressif est celle du transfert de propriété : l'accord sur la chose et le prix suffit, même avec une livraison et un paiement après la clôture, mais seulement si le bien est déjà fabriqué et nettement individualisé ; pour un modèle de série désigné par un genre, une marque ou un type, la propriété ne passe qu'à l'individualisation, le plus souvent à la livraison effective ou à la remise des titres ou documents représentatifs ([BOFiP, BOI-BIC-AMT-20-20-30, § 30 à 50, version du 12/09/2012](https://bofip.impots.gouv.fr/doctrine/BOI-BIC-AMT-20-20-30), lu le 25/12/2026). Une commande passée avant la clôture ne donne donc aucune annuité sur l'exercice si le bien n'est pas individualisé à cette date (garder un écrit du fournisseur qui le prouve), et les acomptes versés avant l'achèvement d'un matériel commandé ne peuvent en aucun cas être amortis (§ 70, énoncé à propos des matériels à longue fabrication, dont la propriété passe à la réception provisoire).
+- Voiture de tourisme électrique ou hybride : la batterie nécessaire à son fonctionnement (comme les équipements GPL ou GNV) ne compte pas dans le prix comparé au plafond lié au CO2, à condition d'être facturée séparément ou identifiée par une mention distincte lors de l'acquisition, inscrite distinctement à l'actif et amortie de façon autonome ; seul le coût du véhicule lui-même reste plafonné ([BOFiP, BOI-BIC-AMT-20-40-50, § 35, version du 18/12/2019](https://bofip.impots.gouv.fr/bofip/4582-PGP.html) ; [rescrit BOI-RES-BIC-000059, version du 09/03/2021](https://bofip.impots.gouv.fr/bofip/12107-PGP.html/identifiant=BOI-RES-BIC-000059-20210309), lus le 25/12/2026). Sans cette ventilation, le prix TTC entier, batterie comprise, se compare au plafond : demander au vendeur, avant la facturation, que le prix de la batterie figure à part. En location, le loyer de ces équipements est exclu de la même façon s'il est facturé à part ou mentionné distinctement (même BOI, § 240).
+
 ## Pièges fréquents
 
 - **Amortir ce qui peut passer en charge.** Un logiciel à 450 € HT n'a pas besoin de plan : le seuil de 500 € HT est une faculté
@@ -134,7 +240,7 @@ l'écart se calcule entre deux plans de durées différentes : l'outil, qui ne p
 - **Croire qu'un plan sur 3 ans a 3 exercices.** Avec un départ en cours d'année, il en a 4 : la première dotation est courte, la
   dernière est le reste.
 - **Mettre la TVA dans la base quand elle est récupérable, ou l'en oublier en franchise en base.** Assujetti : base hors taxes ;
-  franchise en base et véhicule de tourisme : base toutes taxes comprises.
+  franchise en base et véhicule de tourisme, hors taxi, VTC et auto-école : base toutes taxes comprises.
 - **Appliquer le dégressif à un bien qui n'y a pas droit** (véhicule de tourisme, bien d'occasion, mobilier, durée de moins de 3 ans).
 - **Oublier de passer au linéaire** sur les dernières années d'un plan dégressif : c'est une faculté ; sans elle, le reste se solde d'un coup au dernier exercice de la durée (BOFiP, BOI-BIC-AMT-20-20-30, § 240), ce qui charge fortement la dernière année.
 - **Amortir un véhicule de tourisme en entier.** La part au-dessus du plafond n'est pas déductible : à réintégrer chaque année.
@@ -166,17 +272,6 @@ changer, sauter une étape ou revenir en arrière. Exemples chiffrés : [Exemple
 2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait (clôture, TVA, bien neuf, CO2) et ce qui n'est pas relevé (durées
    d'usage de l'ordinateur, du logiciel et de la manutention, dérogatoire né d'une durée fiscale plus courte, crédit-bail).
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
-
-« Décision d'abord », « une seule question » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -219,19 +314,19 @@ Après un changement, confirmer seulement le fait qu'il touche ; les autres rest
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« 450 € de logiciel, charge ou immobilisation ? ») | Répondre d'abord (charge possible sous 500 € HT), puis la réserve et la question qui manque | `amortissement_plan` si un montant est donné |
-| Objectif précis (« voici l'achat, donne-moi le plan ») | Appeler le plan tout de suite, rendre d'abord la décision et la première dotation, puis le détail et les hypothèses | `amortissement_plan` |
+| Question simple (« 450 € de logiciel, charge ou immobilisation ? ») | Charge possible sous 500 € HT | `amortissement_plan` si un montant est donné |
+| Objectif précis (« voici l'achat, donne-moi le plan ») | Le plan donne la décision, la première dotation, le détail et les hypothèses | `amortissement_plan` |
 | Suivre une méthode (« guide-moi pour mon immobilisation ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« linéaire ou dégressif ? ») | Conversation libre, les deux plans côte à côte, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
 Le plan est rendu en chiffres dans la conversation : la fiche ne produit aucun tableur, aucun registre des immobilisations ni aucun fichier. Si la
-personne veut un tableau, le LLM l'écrit dans sa réponse à partir du plan chiffré, avec les hypothèses en légende ; il ne prétend jamais
+personne veut un tableau, l'assistant l'écrit dans sa réponse à partir du plan chiffré, avec les hypothèses en légende ; il ne prétend jamais
 avoir créé un fichier.
 
 ## Ce qui n'est pas relevé
@@ -240,7 +335,7 @@ Les durées d'usage du matériel informatique, des logiciels, de la manutention 
 location longue durée (loyers du véhicule compris) ; la décomposition d'un bien en composants ; les immeubles et agencements de locaux loués ;
 les amortissements exceptionnels ; les véhicules acquis avant 2021 (barème non relevé) ; les véhicules utilitaires et leurs règles propres ;
 la liste complète de l'article 39 A (seule une liste d'éligibilité prudente est retenue) ; le traitement d'une cession ou d'une mise au rebut
-(plus-value, dotation de sortie) ; la liasse fiscale et ses lignes de réintégration. Pour chacun, le dire et orienter vers le texte, le
+(plus-value, dotation de sortie) ; la liasse fiscale et ses lignes de réintégration. Ces points se lisent dans le texte officiel ou se voient avec le
 comptable ou un professionnel.
 
 ## Annexes

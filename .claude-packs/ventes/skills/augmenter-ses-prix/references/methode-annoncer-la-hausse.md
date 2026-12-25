@@ -31,7 +31,7 @@ Pour un client sous contrat sans clause de révision : « Notre contrat prévoit
 
 Échanges possibles : engagement de durée, volume, paiement plus rapide, prestation allégée, report de la date d'effet. Détail : fiche `repondre-aux-objections`.
 
-Promotion après une hausse (France) : le prix de référence d'une réduction est le prix pratiqué pendant au moins 30 jours avant (Service-Public Entreprendre, « Affichage des prix : règles à respecter », vérifié le 02/07/2024, https://entreprendre.service-public.gouv.fr/vosdroits/F34344?profil=tout).
+Promotion après une hausse (France) : le prix barré est le **prix le plus bas** pratiqué à l'égard de tous les consommateurs pendant les 30 derniers jours avant la réduction ([Code de la consommation, L112-1-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044549592), lu le 25/12/2026) : une promotion lancée moins de 30 jours après la hausse se calcule donc sur l'ancien prix (voir aussi Service-Public Entreprendre, « Affichage des prix : règles à respecter », vérifié le 02/07/2024, https://entreprendre.service-public.gouv.fr/vosdroits/F34344?profil=tout).
 
 Quand s'en écarter : hausse imposée par une clause d'indexation (on applique la clause et on envoie le calcul) ; client particulier sous contrat (les délais de la fiche priment).
 

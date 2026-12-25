@@ -4,23 +4,107 @@ description: "Fixer le prix d'un abonnement. Méthode professionnelle, avec ses 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Hausse avant l'échéance, particulier engagé pour une durée fixée (France) : la clause qui permet d'augmenter seul est abusive ; il faut l'accord du client.
+- Particulier engagé, prix lié à un cours, un indice ou un taux que le professionnel ne contrôle pas : la hausse avant l'échéance reste possible.
+- Hausse, particulier sans durée fixée (France) : elle passe si le contrat la prévoit et s'il est averti assez tôt pour pouvoir résilier.
+- Reconduction tacite, particulier (France) : le contrat repart à l'ancien prix, et son silence ne vaut pas accord pour une hausse.
+- Reconduction tacite, particulier, sans clause de révision valable (France) : le nouveau prix exige sa signature ou sa réponse écrite.
+- Hausse, client professionnel : elle suit le préavis et la date d'effet de la clause de révision.
+- Hausse, client professionnel, sans clause : elle attend l'échéance ou un avenant accepté.
+- Forfait de prestation : plancher = heures réelles x heure chargée + coûts directs ; 2 h x 50 € + 10 € = 110 €.
+- Marge visée de 40 % sur le prix : prix = plancher / 0,60, soit 183,33 € pour un plancher de 110 €.
+- Franchise de TVA (France), plus de 37 500 € en services ou 85 000 € en ventes (même à consommer sur place) ou hébergement, sous le seuil majoré : elle se perd au 1er janvier suivant.
+- Franchise de TVA (France), plus de 41 250 € en services ou 93 500 € en ventes (même à consommer sur place) ou hébergement (seuil majoré) : elle se perd le jour même du dépassement.
+- Franchise de TVA, année de création : ces seuils se réduisent au prorata des jours d'activité sur 365.
+- Fin de franchise, taux normal : garder le même revenu hors taxes demande l'ancien prix x 1,20 ; moins peut suffire pour garder la même marge, car la TVA des achats devient déductible.
+- Fin de franchise, taux normal, prix affiché inchangé : le revenu hors taxes tombe à ce prix / 1,20.
+- Prix donné TTC : la TVA sort avant tout calcul, sinon la marge et le point mort sont faux.
+- Départs de 30 % par an : ils font 2,9 % par mois ; lus comme mensuels, ils ramènent à tort la vie du client à 3,3 mois.
+- Salle ou studio qui ne couvre pas ses charges : adhérents nécessaires = charges fixes du mois / revenu HT par adhérent.
+- « 2 mois offerts » avec 3 % de départs par mois : un mensuel paie 10,2 mois sur 12, la remise ne coûte presque rien en revenu, mais environ 10 % de marge si servir le client coûte 30 % du prix.
+
+## Ce qui vient de changer
+- Régime simplifié de TVA (France) : il est supprimé au 1er janvier 2027, sauf pour les exploitants agricoles.
+- Sortie du régime simplifié, exercice en année civile : la première déclaration CA3 porte sur janvier ou le 1er trimestre 2027.
+- Sortie du régime simplifié, exercice décalé : la première CA3 porte sur le premier mois ou trimestre après la clôture de l'exercice 2026/2027.
+- Chiffre d'affaires plus acquisitions taxables sous 1 M€ l'année précédente et 1,1 M€ l'année en cours : CA3 trimestrielle ; au-delà, mensuelle.
+- Aucune donnée déclarative : la CA3 est trimestrielle par défaut.
+- TVA encaissée : ce n'est pas un revenu, elle se met de côté à chaque paiement jusqu'à la déclaration.
+
+## Les pièges
+- « Mon tarif horaire suffit pour le forfait » : le coût est l'heure chargée, avec salaire, charges, trajet et outils.
+- « Peu de départs le premier mois, la hausse est réussie » : des départs durablement plus nombreux peuvent détruire le gain.
+- Départs mensuels maximum après une hausse : départs avant x (1 - perte initiale) x nouvelle marge / ancienne marge.
+- « 3 départs sur 30, donc 10 % » : le vrai taux se situe entre 3,5 et 25,6 % (intervalle à 95 %).
+- Zéro départ sur 50 clients : un taux de 6 % reste possible.
+- « L'annuel payé d'avance sauve la trésorerie » : il l'améliore aujourd'hui, puis les recettes mensuelles manquent.
+- « 3 % de départs par mois font 36 % par an » : ils font 30,6 %.
+- « Valeur vie = prix / attrition » : sans la marge brute, un ratio réel de 2,1 s'affiche à 3,0.
+- « Un ratio de 3 pour 1 et un retour en 12 mois valent partout » : ces repères viennent du logiciel ; un artisan regarde sa marge par client après ses heures.
+
+## Ce qu'on oublie de lui dire
+- Service à durée fixée et reconduction tacite, vendu à un particulier ou à un non-professionnel comme un syndicat de copropriétaires (France) : rappel par lettre nominative ou courriel dédié du droit de refuser, entre 3 mois et 1 mois avant la date limite de refus.
+- Date limite de refus : échéance moins préavis ; le délai du rappel part de là, pas de l'échéance.
+- Rappel de reconduction : la date limite de refus y figure dans un encadré apparent.
+- Rappel oublié ou tardif : le client arrête sans frais ni préavis, à tout moment après la reconduction.
+- Arrêt faute de rappel : les sommes payées pour la période restante sont à rembourser sous 30 jours.
+- Rappel tardif : le courrier doit annoncer cet arrêt gratuit et ce remboursement.
+- Assurance, mutuelle, téléphonie, internet : ce rappel suit d'autres règles.
+- Perte de clients tolérable après une hausse : 1 - (ancien prix - coût) / (nouveau prix - coût) ; de 40 à 46 € avec 12 € de coût, 17,6 %.
+- Fin de franchise : tous les prix, abonnement et unité, se recalculent ensemble avant d'être imprimés ou annoncés.
+- Fin de franchise : prévenir le SIE et lui demander un numéro de TVA intracommunautaire ; les factures portent la TVA et ce numéro, et perdent la mention « TVA non applicable - article 293 B du CGI ».
+- Forfaits à perte : un relevé des heures sur trois mois, client par client, les révèle.
+- Métier saisonnier : ce relevé demande douze mois.
+- Message de hausse : une formule inférieure ou annuelle y offre une autre issue que le départ.
+- Nouveau forfait : il se teste d'abord sur trois à cinq clients existants ; les signatures comptent, pas les avis.
+- Jardinage chez un particulier, entreprise déclarée en services à la personne (France) : il récupère 50 %, jusqu'à 5 000 € de dépenses par an et par foyer, comprises dans le plafond de tous ses services à domicile (12 000 € en général).
+- Création, élagage, terrassement : exclus de ce crédit d'impôt.
+- Services à la personne : l'activité doit être exclusive, sauf, sous conditions, pour un micro-entrepreneur ou une entreprise de moins de 11 salariés.
+- Services à la personne, micro-entrepreneur ou moins de 11 salariés : autres activités admises jusqu'à 30 % du chiffre d'affaires total de l'année précédente, avec comptabilité séparée.
+- Crédit d'impôt, forfait lissé : la facture détaille quand même le temps passé.
+- Crédit d'impôt, acompte : aucun droit avant le règlement de la facture définitive.
+- Crédit d'impôt, mensualités payées d'avance : à faire valider par le service des impôts.
+- Urgences, restauration, reprise après incident : hors forfait, au tarif écrit.
+- Remise annuelle de 20 % : 9,6 mois encaissés ; gain de revenu la 1re année seulement si un abonné mensuel paie moins de mois en moyenne.
+- Contrat pro à durée fixe rompu par le client : seul le service rendu est dû ; le reste se prouve en préjudice, sauf indemnité prévue.
+
+---
+
+## La méthode complète
 
 # Fixer le prix d'un abonnement
 
 Une seule tâche : aider un dirigeant à passer de « je ne sais pas à quel prix vendre » à un prix, une façon de facturer, des paliers, une remise annuelle et une période d'essai, puis à vérifier par le calcul que l'économie tient (ce que rapporte un client, ce qu'il coûte à gagner, combien de temps il reste).
 Il n'y a pas de prix « juste » à calculer : la valeur pour le client et la façon de la mesurer relèvent de l'interprétation, que l'assistant mène avec la personne ; l'économie unitaire est de l'arithmétique, que l'assistant fait devant elle, étape par étape.
-Les auteurs ne s'accordent pas sur tout : leurs positions sont montrées côte à côte, chacune avec ce qui a été lu et ce qui ne l'a pas été.
+Les auteurs ne s'accordent pas sur tout : leurs positions sont montrées côte à côte.
 
 ## Question ouverte : la réponse complète d'un bon praticien
 
-Une question ouverte tient en une ou deux phrases, avec un métier et peu ou pas de chiffres (« combien facturer ? », « quelle logique pour mes formules ? », « je fais quoi ? », « rédige-moi le mail »). Sur ces questions, la réponse la plus complète et la plus outillée gagne : la personne repart avec de quoi agir cette semaine, pas avec un calcul seul.
+Une question ouverte tient en une ou deux phrases, avec un métier et peu ou pas de chiffres (« combien facturer ? », « quelle logique pour mes formules ? », « je fais quoi ? », « rédige-moi le mail »). Les six situations types ci-dessous réunissent ce qu'un bon praticien de chaque métier regarde ; celle qui s'applique est la plus proche de la question, deux si l'offre est mixte.
 
-**Règle d'addition, sans plafond de mots.**
-1. Reconnaître la situation type ci-dessous (la plus proche, deux si l'offre est mixte) et donner **d'abord la réponse complète d'un bon praticien de ce métier** : tous les points de la liste qui s'applique à elle, dans les mots de son métier, puis les outils prêts à l'emploi, rédigés en entier. Ne rien retirer parce que la réponse paraît longue ; ne pas la recentrer sur un calcul ; ne pas la remplacer par des questions.
-2. **Ajouter ensuite**, sous un court intertitre (« Pour la rendre exacte pour vous »), ce que la méthode de la fiche apporte : le fait décisif à demander (une seule question), le calcul avec ses chiffres si elle les a donnés, sinon la formule et le chiffre à sortir de ses comptes avec le sens de variation (jamais un chiffre posé par hypothèse pour dérouler un calcul), puis le test écrit d'avance.
-3. Ne pas ouvrir par un verdict que le fait décisif pourrait renverser. Toute formule ou tout prix de la réponse complète est donné soit comme formule de plancher, soit comparé au plancher de la même réponse : aucune formule ne passe sous son propre plancher, aucun montant n'est proposé sans le coût qui le porte.
-4. Aucun repère d'auteur ni de marché chiffré dans cette réponse ; les noms d'auteurs seulement quand leur désaccord change la décision.
+- Le calcul se fait avec les chiffres de la personne si elle les a donnés, sinon avec la formule et le chiffre à sortir de ses comptes, avec le sens de variation (jamais un chiffre posé par hypothèse pour dérouler un calcul).
+- Toute formule ou tout prix est donné soit comme formule de plancher, soit comparé au plancher de la même réponse : aucune formule ne passe sous son propre plancher, aucun montant n'est proposé sans le coût qui le porte.
+- Un désaccord entre auteurs n'intéresse la personne que quand il change sa décision.
 
 **Situation 1 : fixer le prix d'un forfait de service récurrent** (maintenance, entretien, conseil, dépannage, agence). Points :
 1. L'unité de coût est l'heure chargée (salaire, charges, trajet, outils), pas le prix de vente horaire ; plancher = heures réelles moyennes x heure chargée + coûts directs, prix = plancher / (1 - marge visée sur le prix).
@@ -107,14 +191,10 @@ Outils : (a) tableau prix x marge par envoi x seuil de perte ; (b) message type 
 
 ## Forme de la réponse
 
-- **Répondre directement.** D'abord ce que la personne demande (le prix, la comparaison, le oui ou non, le chiffre), la méthode ensuite, en quelques lignes. Une question de définition (« c'est quoi la valeur vie client ? ») donne la formule, un exemple de trois lignes et le piège principal, sans passage sur les auteurs.
-- **Question ouverte ou vague : la réponse complète d'abord, la méthode de la fiche en plus** (voir la section ci-dessus). Question avec chiffres : verdict, calculs par segment, puis test.
 - **Le métier d'abord.** Repérer la nature de l'activité (voir « Blocs par nature d'activité ») avant toute formule, et n'employer que les mesures de ce bloc. Un prestataire ne reçoit ni ratio de valeur vie sur coût d'acquisition ni citation de logiciel ; un restaurateur ou un maraîcher ne reçoit pas « par utilisateur ».
-- **Hypothèses en une ligne** : ce qui n'a pas été donné et que l'on suppose. Ne pas dresser la liste de tout ce que l'on ignore.
-- **Ne rien trancher avant le fait décisif.** Quand un fait change la décision (heures réellement passées par client, résiliations déjà observées, prix HT ou TTC), la première phrase ne dit ni « oui » ni « non » : elle donne le calcul par cas (« si c'est 1 h, ... ; si c'est 2 h, ... ») puis pose la question à la fin.
+- **Faits qui changent la décision** : heures réellement passées par client, résiliations déjà observées, prix HT ou TTC. Tant qu'un tel fait n'est pas connu, ni le oui ni le non ne se tranche : le calcul se fait par cas (« si c'est 1 h, ... ; si c'est 2 h, ... ») et ce fait reste à obtenir de la personne.
 - **Calculer devant la personne** : poser la formule, remplacer par ses chiffres, donner le résultat. Chaque prix proposé est comparé au plancher calculé dans la même réponse ; aucune proposition ne peut passer sous son propre plancher.
-- **Ne pas parler de « la fiche »** au client : dire « ma méthode » ou « les repères que je retiens ». Une seule phrase de limite si elle sert la personne.
-- **Auteurs : rarement.** Nommer un auteur seulement quand sa position change ce que la personne doit décider, en une phrase, au plus deux par réponse, et jamais hors de son champ (voir « Repères d'auteur et leur champ »). Une réponse à un dirigeant qui n'est pas dans le logiciel n'en contient en principe aucun.
+- **Auteurs : rarement.** Nommer un auteur seulement quand sa position change ce que la personne doit décider, et jamais hors de son champ (voir « Repères d'auteur et leur champ »). Une réponse à un dirigeant qui n'est pas dans le logiciel n'en contient en principe aucun.
 
 ## Quand l'utiliser
 
@@ -129,7 +209,7 @@ Quand **ne pas** l'utiliser : fixer le prix et la marge d'un produit ou d'une pr
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse **une seule** question, celle qui change le résultat.
+Les faits qui portent le résultat :
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -142,7 +222,7 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 
 ## Contrôle de réalité avant la méthode
 
-Avant tout prix ou toute hausse, confronter le chiffre au réel passé de la personne : combien de clients ou d'heures ses comptes montrent vraiment, ce que la capacité permet (heures, places, livraisons par semaine), ce que la trésorerie du mois supporte. Ne jamais ouvrir la réponse par un chiffre flatteur présenté comme « attendu » (« vos prix tiennent bien », « 89 € est un bon prix ») : le premier chiffre donné est le plancher ou le seuil, pas l'espoir. Les taux d'attrition ou de conversion absents sont supposés en ligne dite hypothèse, jamais présentés comme observés.
+Avant tout prix ou toute hausse, confronter le chiffre au réel passé de la personne : combien de clients ou d'heures ses comptes montrent vraiment, ce que la capacité permet (heures, places, livraisons par semaine), ce que la trésorerie du mois supporte. Un chiffre flatteur présenté comme « attendu » (« vos prix tiennent bien », « 89 € est un bon prix ») trompe : le chiffre qui compte est le plancher ou le seuil, pas l'espoir. Les taux d'attrition ou de conversion absents sont supposés en ligne dite hypothèse, jamais présentés comme observés.
 
 ## Blocs par nature d'activité
 
@@ -156,7 +236,7 @@ Choisir le bloc qui correspond, n'en appliquer qu'un (deux si l'offre est mixte)
 
 ## Recherche en ligne : trois faits au plus
 
-La recherche ne sert que si elle apporte l'un de ces faits, datés : (1) le prix public actuel des alternatives que la personne nomme, relevé sur leur page officielle ; (2) une donnée officielle utile à la décision (taux de TVA du produit, seuil de franchise), sur le site de l'administration du pays ; (3) la règle de modification ou de résiliation d'un contrat de ce type, sur une source officielle. Ne jamais conclure sur un extrait de moteur de recherche, un blog d'agence ou une fourchette de « marché » sans date ni périmètre : si on les cite, on dit qu'ils sont indicatifs et ne servent pas à fixer le prix. Ne pas ouvrir la réponse par la recherche, ni décrire la recherche dans la réponse. Pas de prénom ou d'information qui ne vient pas de la conversation.
+La recherche ne sert que si elle apporte l'un de ces faits, datés : (1) le prix public actuel des alternatives que la personne nomme, relevé sur leur page officielle ; (2) une donnée officielle utile à la décision (taux de TVA du produit, seuil de franchise), sur le site de l'administration du pays ; (3) la règle de modification ou de résiliation d'un contrat de ce type, sur une source officielle. Ne jamais conclure sur un extrait de moteur de recherche, un blog d'agence ou une fourchette de « marché » sans date ni périmètre : ils sont indicatifs et ne servent pas à fixer le prix. Pas de prénom ou d'information qui ne vient pas de la conversation.
 
 ## Repères d'auteur et leur champ
 
@@ -164,7 +244,7 @@ Les repères de la section « L'économie unitaire » (ratio de 3 pour 1, retour
 
 ## Tout conseil se termine par un test écrit d'avance
 
-Fermer la réponse par un test à quatre éléments, avec seuils chiffrés écrits avant de commencer : hypothèse (par exemple « 85 % des clients acceptent le nouveau prix »), geste observable (un paiement ou une signature, pas une intention ou un avis), durée et taille (par exemple 60 jours sur un lot de nouveaux clients ou de clients tirés au hasard), puis trois issues : continuer si le seuil est tenu, arrêter si le départ dépasse le seuil de perte tolérable, second tour qui ne change qu'une variable entre les deux.
+Un nouveau prix se juge par un test écrit d'avance, à quatre éléments, avec seuils chiffrés écrits avant de commencer : hypothèse (par exemple « 85 % des clients acceptent le nouveau prix »), geste observable (un paiement ou une signature, pas une intention ou un avis), durée et taille (par exemple 60 jours sur un lot de nouveaux clients ou de clients tirés au hasard), puis trois issues : continuer si le seuil est tenu, arrêter si le départ dépasse le seuil de perte tolérable, second tour qui ne change qu'une variable entre les deux.
 
 Seuils dérivés des chiffres de la personne, jamais inventés :
 - Perte immédiate tolérable après une hausse de p0 à p1 avec coût de servir c : 1 - (p0 - c) / (p1 - c). Exemple : de 40 à 46, coût 12 : 1 - 28/34 = 17,6 %.
@@ -174,7 +254,7 @@ Seuils dérivés des chiffres de la personne, jamais inventés :
 
 ## Connaissances du métier
 
-Cette section est la matière de fond : n'en prendre que ce que la question exige, et seulement les repères de l'auteur qui valent pour l'activité de la personne.
+Cette section est la matière de fond : les repères d'un auteur n'y servent que s'ils valent pour l'activité de la personne.
 
 **La réponse courte.** Le prix se pose en trois temps. (1) Partir de la valeur pour le client et de ce qu'il accepte de payer, par des conversations et, si l'on peut, une enquête ; les coûts donnent le plancher, les concurrents un repère, mais aucun des deux ne dit le prix. (2) Choisir la métrique de facturation, c'est-à-dire ce qui monte avec la valeur reçue, puis les formules (trois en général) et leur prix. (3) Vérifier que l'économie tient (pour un logiciel, avec les repères de Skok ci-dessous, qui sont ceux d'un auteur, pas des lois).
 
@@ -225,16 +305,29 @@ Repères de Skok : ratio supérieur à 3 (les meilleurs de 3 à 7 ou 8), délai 
 6. Lecture : avec la marge, le ratio est inférieur à 3 et le délai dépasse 12 mois ; l'économie ne tient pas selon les repères de Skok. Attrition mensuelle de 3 % = 1 - 0,97^12 = **30,6 % de clients perdus par an**, au-dessus du seuil de 2 % de Skok (qui porte sur le revenu).
 Leviers (chacun seul) : attrition à 2,1 % donne un ratio de 3,0 (56,70 / 0,021 = 2 700) ; coût d'acquisition réduit à 680,40 (-24,4 %) donne un retour de 12 mois ; hausse de 10 % des prix avec les mêmes coûts (89,10 de revenu, 64,80 de profit brut, 72,7 % de marge) donne un profit brut par client de +14,3 %, un retour de 13,9 mois, une valeur vie de 2 160 et un ratio de 2,4 si l'attrition reste à 3 %. La hausse ne fait plus gagner de valeur vie si l'attrition monte au-delà de 3,43 % (64,80 / 1 890). Détail et variantes : [Exemple chiffré complet : économie unitaire d'un abonnement](references/exemple-chiffre.md).
 
-**Remise annuelle, sur l'exemple.** La formule à 79 euros en annuel à « 2 mois offerts » coûte 790 euros d'avance (-16,7 %). Un abonné mensuel à 3 % d'attrition paie en moyenne (1 - 0,97^12) / 0,03 = **10,2 mois** sur la première année, soit 806 euros : la remise annuelle coûte donc à peu près ce que rapporte un mensuel sur un an, mais encaisse tout d'avance et sans risque de départ pendant l'année. Cela ne vaut que si l'attrition mensuelle est proche de 3 % ; à 1 %, le mensuel paie 11,4 mois et la remise devient plus chère.
+**Remise annuelle, sur l'exemple.** La formule à 79 euros en annuel à « 2 mois offerts » coûte 790 euros d'avance (-16,7 %). Un abonné mensuel à 3 % d'attrition paie en moyenne (1 - 0,97^12) / 0,03 = **10,2 mois** sur la première année, soit 806 euros : l'annuel rapporte donc presque autant de revenu qu'un mensuel sur un an, et encaisse tout d'avance ; un départ en cours d'année peut toutefois obliger à rembourser une partie, selon le contrat et la loi. En marge, l'écart est plus grand, car l'abonné annuel est servi 12 mois : environ 10 % de moins si servir le client coûte 30 % du prix. Ces écarts ne valent que si l'attrition mensuelle est proche de 3 % ; à 1 %, le mensuel paie 11,4 mois et la remise devient plus chère.
 
 **Augmenter le prix des clients existants.**
 Campbell : changer les prix souvent (au moins une fois par an, idéalement plus ; il cite une moyenne de 2,7 ans entre deux changements) ; accorder aux clients existants une remise « d'ancienneté » (environ six mois au prix ancien, affichée sur la facture) ; téléphoner quand la hausse dépasse 50 % ; éviter de le faire quand la satisfaction (NPS, CSAT) est mauvaise ; un message en cinq parties (rappel de la valeur, fonctions demandées livrées, lien entre hausse et valeur, remise d'ancienneté, offre d'aide). Il note que des départs suivent toute hausse, et qu'ils retombent souvent ensuite ; aucun pourcentage de départs causés par une hausse n'est donné dans les pages lues.
 Poyar : des clauses d'indexation (1 contrat B2B sur 3 selon son expérience, 5 à 8 % par an) évitent d'avoir à négocier chaque année.
 Simon (livre non lu, d'après des fiches de lecture de tiers) : le prix est le levier de profit le plus puissant parmi prix, volume et coût, et la direction doit s'en occuper.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- En France, face à un client consommateur engagé pour une durée déterminée (abonnement d'un an par exemple), une clause qui laisse le professionnel modifier seul le prix est abusive sans preuve contraire possible : il ne peut pas s'en servir pour augmenter avant l'échéance, sauf accord du client. Exception : un prix lié à un cours, un indice ou un taux que le professionnel ne contrôle pas (art. R. 212-3, lu dans les [textes de référence de la Commission des clauses abusives](https://www.clauses-abusives.fr/textes-de-reference/)). En durée indéterminée, la hausse est possible si le contrat prévoit que le professionnel peut modifier le prix et si le client est averti dans un délai raisonnable pour pouvoir résilier. Référence : code de la consommation, art. R. 212-1, 3° et R. 212-4, tels que cités par la [Commission des clauses abusives, recommandation n° 24-01, point 58](https://www.clauses-abusives.fr/recommandation/contrats-de-clubs-de-sport-a-caractere-lucratif/) ; articles non rouverts sur Légifrance, lu le 25/12/2026.
+- En France, pour que le client particulier garde son crédit d'impôt services à la personne, la facture indique les taux horaires ou le prix forfaitaire et aussi le décompte du temps passé ; l'attestation annuelle, remise avant le 31 mars de l'année suivant le paiement, donne la date et la durée de chaque intervention. Un acompte ne vaut pas paiement : seul compte le règlement définitif de la facture. Une mensualité lissée payée avant les passages risque donc d'être traitée comme un acompte ; le texte ne tranche pas ce cas, à faire valider par le service des impôts ou un expert-comptable. Références : [BOI-IR-RICI-150-20, § 50, 370 et 380, version du 12/08/2026](https://bofip.impots.gouv.fr/bofip/3968-PGP.html) ; code du travail, art. [D. 7233-1](https://code.travail.gouv.fr/code-du-travail/d7233-1) et [D. 7233-4](https://code.travail.gouv.fr/code-du-travail/d7233-4) ; lu le 25/12/2026.
+- En France, l'entretien courant du jardin d'un particulier ouvre au client un crédit d'impôt de 50 %, dans la limite de 5 000 € de dépenses de petit jardinage par an et par foyer, si l'entreprise est déclarée en services à la personne. Ces 5 000 € sont compris dans le plafond annuel de tous les services à domicile du foyer, 12 000 € en général : un client qui l'a déjà épuisé n'obtient rien de plus ([service-public.gouv.fr, fiche F12](https://www.service-public.gouv.fr/particuliers/vosdroits/F12), vérifiée le 15/04/2026). La taille des haies et des arbres et le débroussaillage sont inclus ; la vente de plantes ou de matériel, la conception et la réalisation de parcs paysagers, l'élagage et le terrassement sont exclus ([servicesalapersonne.gouv.fr](https://www.servicesalapersonne.gouv.fr/beneficier-des-sap/quelles-sont-activites-de-services-la-personne/petits-travaux-de-jardinage), mis à jour le 21/09/2026). L'activité doit en principe être exclusive ; en sont dispensés les entrepreneurs individuels au régime micro et les entreprises de moins de 11 salariés dont les services à la personne sont l'activité principale, si le reste ne dépasse pas 30 % du chiffre d'affaires total de l'année précédente, avec une comptabilité séparée ([BOI-IR-RICI-150-10, § 207, version du 12/08/2026](https://bofip.impots.gouv.fr/bofip/3971-PGP.html/identifiant=BOI-IR-RICI-150-10-20260812), lu le 25/12/2026).
+- En France, les petits travaux de jardinage chez les particuliers, débroussaillage compris, sont au taux normal de TVA de 20 %, même en services à la personne ; le taux normal est de 8,5 % en Guadeloupe, en Martinique et à La Réunion. Si le prestataire est soumis à la TVA, la mensualité annoncée au particulier est donc le prix hors taxes x 1,20, ou x 1,085 dans ces trois départements. Références : [Service-Public Entreprendre, fiche F31596](https://entreprendre.service-public.gouv.fr/vosdroits/F31596), vérifiée le 05/05/2026 ; [BOI-TVA-LIQ-20-20, § 530](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-LIQ-20-20), version du 05/06/2025 ; lu le 25/12/2026.
+- En France, pour une prestation de services à durée déterminée avec reconduction tacite vendue à un particulier ou à un non-professionnel, c'est-à-dire une personne morale qui n'agit pas à des fins professionnelles, comme un syndicat de copropriétaires (hors assurance, mutuelle, téléphonie et internet, qui ont leurs règles), le professionnel rappelle par écrit, par lettre nominative ou courriel dédié, le droit de ne pas reconduire au plus tôt 3 mois et au plus tard 1 mois avant la date limite de refus, avec cette date dans un encadré apparent. Ce délai se compte depuis la date limite de refus (échéance moins le préavis), pas depuis l'échéance. Sans ce rappel dans les délais, le client peut arrêter gratuitement à tout moment après la reconduction, le préavis ne lui est plus opposable, les sommes payées pour la période restante sont à rembourser sous 30 jours, et un courrier tardif doit le dire. Sources : [Service-Public, fiche F33991](https://www.service-public.gouv.fr/particuliers/vosdroits/F33991?lang=fr), vérifiée le 20/03/2026 ; code de la consommation, art. L. 215-1 et L. 215-3, tels que reproduits par l'[Institut national de la consommation](https://www.inc-conso.fr/content/reconduction-tacite-du-contrat) ; délai de 30 jours lu sur Service-Public seul, article non rouvert sur Légifrance ; lu le 25/12/2026.
+- En France, un contrat à reconduction tacite avec un particulier se renouvelle aux mêmes conditions que celles prévues à la signature, donc à l'ancien prix. L'échéance seule ne fait pas passer une hausse et le silence du client reconduit l'ancien tarif. Sans clause de révision valable, le nouveau prix demande un accord exprès du client, par signature ou réponse écrite. Source : [Service-Public, fiche F33991](https://www.service-public.gouv.fr/particuliers/vosdroits/F33991?lang=fr), vérifiée le 20/03/2026, lu le 25/12/2026.
+- En France, la franchise en base de TVA se perd au 1er janvier suivant l'année où le chiffre d'affaires dépasse le seuil de base (37 500 € en prestations de services ; 85 000 € en ventes, y compris à consommer sur place, et en hébergement), et dès le jour du dépassement si le seuil majoré est franchi (41 250 € ou 93 500 €). L'année de création, ces seuils se réduisent au prorata des jours d'activité sur 365. Tous les prix se recalculent alors ensemble avant d'être imprimés ou annoncés, abonnement et prix à l'unité : au taux normal, garder le même revenu hors taxes demande l'ancien prix x 1,20, et un prix affiché inchangé ne laisse que ce prix / 1,20 hors taxes. En contrepartie, la TVA des achats professionnels devient déductible : une hausse plus faible peut suffire à garder la même marge. L'entreprise prévient son service des impôts (SIE) et lui demande un numéro de TVA intracommunautaire. Les factures portent la TVA et ce numéro, et perdent la mention « TVA non applicable - article 293 B du CGI ». Sources : [BOI-TVA-DECLA-40-10-10](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-40-10-10), version du 01/07/2026 ; [Service-Public Entreprendre, fiche F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746), vérifiée le 01/01/2026 ; lu le 25/12/2026.
+- En France, le régime simplifié de TVA est supprimé au 1er janvier 2027 (article 38 de la loi de finances pour 2025). Les exploitants agricoles ne sont pas concernés. La première déclaration CA3 porte sur janvier ou le 1er trimestre 2027 ; en exercice décalé, sur le premier mois ou trimestre après la clôture de l'exercice 2026/2027. Si cette clôture tombe entre juillet et novembre 2027, l'acompte de juillet 2027 reste dû quand la TVA exigible de l'exercice précédent dépasse 1 000 €. La déclaration devient trimestrielle si le chiffre d'affaires, majoré des acquisitions taxables, reste inférieur à 1 M€ l'année précédente et à 1,1 M€ l'année en cours, mensuelle au-delà ; le trimestriel s'applique par défaut faute de données déclaratives. La TVA encaissée n'est pas du revenu : elle se met de côté à chaque paiement jusqu'à la déclaration. Source : [Service-Public Entreprendre, actualité A19171](https://entreprendre.service-public.gouv.fr/actualites/A19171), publiée le 03/12/2026, lu le 25/12/2026 ; l'[actualité d'impots.gouv.fr](https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027) était en maintenance et n'a pas pu être rouverte.
+- Une remise annuelle de r fait encaisser 12 x (1 - r) mois de prix mensuel (20 % : 9,6 mois ; 2 mois offerts : 10 mois). Un abonné mensuel paie en moyenne (1 - (1 - a)^12) / a mois la première année, pour une attrition mensuelle a supposée constante. La remise augmente le revenu de cette année seulement si l'attrition dépasse environ 4,2 % par mois pour 20 % de remise, ou 3,4 % pour 2 mois offerts. Si servir un client coûte, le seuil monte, car l'abonné annuel est servi 12 mois : avec un coût c, en part du prix mensuel, comparer 12 x (1 - r - c) / (1 - c) au nombre de mois payés par l'abonné mensuel. Exemple avec c = 30 % : environ 6,4 % de départs par mois pour 20 % de remise, 5,1 % pour 2 mois offerts. Sous le seuil, l'écart en euros par client est le prix payé pour la trésorerie d'avance.
+- En France, entre professionnels, un contrat à durée déterminée s'exécute jusqu'à son terme (code civil, art. 1212). Si le client le résilie avant, le prix n'est dû que pour les prestations réellement exécutées, même avec un forfait mensuel. Pour la période restante, le prestataire ne peut pas réclamer les mensualités comme un prix : il demande des dommages-intérêts en prouvant son préjudice, sauf si la rupture est justifiée par un manquement grave de sa part ou par la force majeure. Exception fréquente : si le contrat prévoit une indemnité de sortie, elle s'applique sans préjudice à prouver, mais le juge peut réduire celle qui sanctionne la rupture si elle est manifestement excessive (art. 1231-5). L'arrêt porte sur des mensualités impayées, pas sur un prix payé d'avance : l'offre annuelle écrit donc si l'arrêt en cours d'année est possible, ce qui est remboursé et l'indemnité conservée, clause à faire valider par un avocat. Sources : Cass. com., 13 mai 2026, n° 24-21.473, commenté par [Simon Associés](https://simonassocies.com/resiliation-anticipee-dun-contrat-de-prestation-a-duree-determinee-pas-dexigibilite-automatique-des-echeances-posterieures-a-la-rupture/), [Vivaldi Avocats](https://vivaldi-chronos.com/la-resiliation-anticipee-met-fin-a-la-contrepartie-du-prix/) et [Joshua Avocats](https://www.joshua-avocats.com/blog/resiliation-anticipee-dun-contrat-commercial-a-duree-determinee-le-prix-nest-du-quen-cas-dexecution-de-la-prestation) ; lu le 25/12/2026.
+
 ## Les auteurs ne disent pas la même chose
 
-Présenter les auteurs un par un, chacun sur sa ligne. Aucune phrase ne réunit plusieurs auteurs sur un point commun, sauf si une source lue le dit. Détail et sources : [Désaccords des auteurs et des sources](references/divergences-des-sources.md).
+Un point commun entre plusieurs auteurs ne s'affirme que si une source lue le dit. Détail et sources : [Désaccords des auteurs et des sources](references/divergences-des-sources.md).
 
 - **Par utilisateur ou à l'usage.** Campbell : par utilisateur est souvent la mauvaise métrique. Skok : un axe variable fait monter le revenu avec l'usage. Poyar (2021) : près de la moitié des éditeurs interrogés ont de l'usage, mais la facture imprévisible freine ; Poyar (2025) : corriger les sièges plutôt que les abandonner.
 - **Freemium ou non.** Campbell : seulement après 1 à 3 ans et avec une forte croissance. Poyar : l'essai convertit mieux, le freemium attire plus ; l'essai inversé dépasse l'opposition. Skok : travailler la conversion de l'essai.
@@ -263,26 +356,15 @@ La personne peut ignorer les méthodes, en changer ou sauter une étape. Désacc
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Un chiffre venu d'un auteur ou d'une page vient avec le **lien de sa page**, la date de sa publication et son champ de validité (voir « Repères d'auteur et leur champ ») ; ce qui n'est pas lu le dit (« livre non lu »), jamais une mention de lecture qui n'a pas eu lieu. Un chiffre d'auteur est un repère, jamais une loi. Un calcul sur les chiffres de la personne n'a pas besoin d'auteur : sa formule suffit.
-2. **Ne jamais inventer** : ni chiffre de marché, ni taux d'attrition « normal » par secteur, ni citation ; dire l'hypothèse retenue faute de fait.
+1. Un chiffre venu d'un auteur ou d'une page vient avec le **lien de sa page**, la date de sa publication et son champ de validité (voir « Repères d'auteur et leur champ ») ; une source non lue n'est jamais présentée comme lue (« livre non lu »). Un chiffre d'auteur est un repère, jamais une loi. Un calcul sur les chiffres de la personne n'a pas besoin d'auteur : sa formule suffit.
+2. **Ne jamais inventer** : ni chiffre de marché, ni taux d'attrition « normal » par secteur, ni citation ; ce qui remplace un fait absent est une hypothèse et se présente comme telle.
 3. **Prévenir** quand un repère est ancien ou vient d'un échantillon étroit.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Dates dans la réponse.** Donner la date de publication de la source quand on la connaît (Poyar avril 2026, Peak XV octobre 2021...) ; ne pas écrire « lu le JJ/MM/AAAA » ni « j'ai lu » à propos des sources, sauf si la personne demande quand elles ont été relues. Une source non lue se dit « non lue ».
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
+Exemples de dates de publication : Poyar avril 2026, Peak XV octobre 2021. Une source non lue se dit « non lue ».
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : les formules ci-dessus suffisent, l'assistant les applique devant la personne. Un prix recommandé est une hypothèse à tester, un ratio est un repère d'auteur. Quand un fait manque, rendre quand même la trame de calcul avec la formule et le chiffre à sortir marqué « à confirmer » (jamais un chiffre de résultat inventé pour dérouler le calcul ; un exemple de calcul étiqueté « exemple » reste permis), puis poser **la** question décisive. Ordre de la question : l'attrition (mensuelle ou annuelle ?), la marge brute, le coût d'acquisition complet, ce que paient les clients aujourd'hui, la métrique. Une réponse vide est un échec.
+Fiche sans calcul dédié : les formules ci-dessus suffisent, l'assistant les applique devant la personne. Un prix recommandé est une hypothèse à tester, un ratio est un repère d'auteur. Un chiffre de résultat ne s'invente jamais pour dérouler le calcul ; un exemple de calcul étiqueté « exemple » reste permis. Faits manquants qui pèsent le plus, dans l'ordre : l'attrition (mensuelle ou annuelle ?), la marge brute, le coût d'acquisition complet, ce que paient les clients aujourd'hui, la métrique.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -293,15 +375,15 @@ Après la séance, **noter**, sauf réglage contraire et seulement s'il y a quel
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« c'est quoi la valeur vie client ? », « essai gratuit ou freemium ? ») | Répondre d'abord avec la formule ou, si elle le demande, les voix des auteurs ; proposer d'appliquer ensuite à son cas | mémoire en lecture si disponible |
-| Question ouverte nommant un métier (« combien facturer mon abonnement ? ») | Réponse complète du bon praticien et ses outils, puis le fait décisif, la formule ou le calcul, le test écrit d'avance | mémoire en lecture si disponible |
-| Objectif précis (« voici mes chiffres, mon abonnement est-il rentable ? ») | Calculer tout de suite, rendre le verdict d'abord, puis le détail, les hypothèses et le levier le plus simple, puis la question décisive | `originskill_memoire_lire` |
+| Question simple (« c'est quoi la valeur vie client ? », « essai gratuit ou freemium ? ») | La formule ou, si la personne le demande, les voix des auteurs ; la formule peut ensuite s'appliquer à son cas | mémoire en lecture si disponible |
+| Question ouverte nommant un métier (« combien facturer mon abonnement ? ») | La situation type de son métier et ses outils, le fait décisif, la formule ou le calcul, le test écrit d'avance | mémoire en lecture si disponible |
+| Objectif précis (« voici mes chiffres, mon abonnement est-il rentable ? ») | Le calcul sur ses chiffres, le verdict, les hypothèses et le levier le plus simple | `originskill_memoire_lire` |
 | Suivre une méthode (« guide-moi pour fixer mes prix ») | Proposer l'une des deux méthodes ; la personne choisit le rythme ; reprendre où elle s'est arrêtée | selon l'étape |
 | Explorer (« Campbell ou Skok, qui a raison ? ») | Conversation libre, voix côte à côte, sans trancher à sa place | aucun |
 
 ## Sans abonnement
 
-Les formules, les pièges, les méthodes, les repères d'auteurs et les questions à poser restent utiles et suffisent pour le calcul. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : le dire seulement si la personne s'interroge sur ce que l'assistant retient, et proposer de rassembler les mêmes faits dans la conversation. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les formules, les pièges, les méthodes, les repères d'auteurs et les questions à poser restent utiles et suffisent pour le calcul. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif) : le dire seulement si la personne s'interroge sur ce que l'assistant retient, et proposer de rassembler les mêmes faits dans la conversation. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

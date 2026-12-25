@@ -1,6 +1,6 @@
 # Ressources BPF France
 
-Revue des sources: 2026-08-05. Re-verifier en ligne avant chaque dossier client.
+Sources relues le 05/08/2026. À revérifier en ligne avant chaque déclaration.
 
 ## Sources officielles
 
@@ -10,9 +10,9 @@ Revue des sources: 2026-08-05. Re-verifier en ligne avant chaque dossier client.
   https://www.formulaires.service-public.gouv.fr/gf/showFormulaireSignaletiqueConsulter.do?numCerfa=10443
 - Code du travail R6352-22 et R6352-23:
   https://www.legifrance.gouv.fr/codes/id/LEGISCTA000018522310
-- Code du travail article R6352-22 (contenu du bilan), ancre cite en sortie:
+- Code du travail article R6352-22 (contenu du bilan) :
   https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039355607
-- Code du travail article R6352-23 (envoi avant le 30 avril), ancre cite en sortie:
+- Code du travail article R6352-23 (envoi avant le 30 avril) :
   https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043766609
 - Code du travail R6352-19 à R6352-21:
   https://www.legifrance.gouv.fr/codes/id/LEGISCTA000018522324
@@ -22,11 +22,11 @@ Revue des sources: 2026-08-05. Re-verifier en ligne avant chaque dossier client.
 ## Points à vérifier en ligne
 
 - Numéro Cerfa et notice applicables.
-- Canal de dépôt MAF/EFP Connect et éventuelle indisponibilite.
+- Canal de dépôt MAF/EFP Connect et éventuelle indisponibilité.
 - Campagne BPF 2026: télétransmission MAF du 1er avril au 31 mai 2026; les campagnes suivantes restent à vérifier en ligne.
 - Rubriques des produits et ventilation des lignes.
 - Rubriques stagiaires, apprentis, heures, objectifs, spécialités et sous-traitance.
-- Seuils de commissaire aux comptes et données a retenir.
+- Seuils de commissaire aux comptes et données à retenir.
 - Conséquence d'absence de dépôt ou déclaration caduque.
 
 ## Hors périmètre

@@ -4,7 +4,99 @@ description: "Tester une idée avant de la lancer. Méthode professionnelle, ave
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 11/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Cible qui a déjà dépensé argent, temps ou bricolage face au problème : on peut tester l'offre.
+- Cible qui n'a rien tenté face au problème : urgence sans doute faible, on teste d'abord si le besoin existe.
+- Acheteurs proches ou collègues : même une précommande mesure d'abord la sympathie ; seuls les inconnus de la cible comptent.
+- Seuils écrits après le test : tout résultat devient un succès ; ils se fixent avant.
+- Seuil de succès : clients nécessaires divisés par personnes atteignables ; 20 sur 500 font 4 %, soit 8 paiements sur 200.
+- Seuil d'arrêt : le taux qui exigerait bien plus de contacts qu'on ne peut en atteindre ; pour 20 clients et 500 personnes, 1 %, car il en faudrait 2 000.
+- Résultat au seuil de succès ou au-dessus : lancer une première version, pas l'investissement complet.
+- Résultat au seuil d'arrêt ou au-dessous, après un test propre : abandonner cette offre.
+- Résultat entre les deux seuils : un seul second tour, une seule variable changée, seuils réécrits avant.
+- Taux attendu de quelques pour cent : il faut contacter 150 à 200 personnes pour le lire sérieusement.
+- Adresse électronique laissée : engagement faible.
+- Doute sur l'existence du problème : entretiens sur ce que les gens ont déjà vécu.
+- Doute sur l'achat à ce prix : pré-vente ou page avec bouton d'achat.
+- Doute sur la capacité à rendre le service : le faire à la main pour 3 à 5 clients.
+
+## Ce qui vient de changer
+
+- Services en franchise de TVA, plus de 41 250 € en 2026 : TVA due dès le jour du dépassement.
+- Services en franchise de TVA, plus de 37 500 € en 2026 sans dépasser 41 250 € : TVA à facturer à partir du 1er janvier suivant.
+- Ventes de biens, ventes à consommer sur place et hébergement en franchise de TVA en 2026 : mêmes règles, avec des seuils de 85 000 € et 93 500 €.
+- Entreprise créée en cours d'année : ces seuils baissent en proportion des jours restant jusqu'au 31 décembre, sauf activité saisonnière ou intermittente.
+- Services commencés le 12 juin 2026 : TVA due dès que l'on dépasse 22 942 €.
+- Ventes prévues en 2027 : les seuils de TVA ci-dessus valent pour 2026 et sont à revérifier.
+- Prix 2027 affiché après crédit d'impôt : le budget adopté le 18/12/2026 n'est pas encore promulgué ; règle à revérifier avant.
+- Entretiens à prévoir : 5 ou 6 par type de client au départ, puis d'autres tant que du neuf arrive (Rosala, 2021).
+
+## Les pièges
+
+- Argent des pré-ventes encaissé, rien de livré : il doit rester disponible et ne finance pas la fabrication sans réserve équivalente.
+- Vendeur qui renonce, somme versée d'avance sans mention au contrat : ce sont des arrhes, à rendre au double.
+- Pré-vente à des particuliers en France : la date ou le délai de livraison s'annonce avant la commande.
+- Pré-vente sans date annoncée ni autre accord avec l'acheteur : livraison due au plus tard 30 jours après chaque commande, à comparer au délai de fabrication.
+- Livraison impossible à temps : écrire aux acheteurs avant l'échéance et proposer le remboursement intégral ou une nouvelle date précise, acceptée par écrit.
+- Report ou bon d'achat proposé : l'acheteur peut le refuser.
+- Livraison en retard : l'acheteur peut l'exiger par écrit dans un délai supplémentaire raisonnable, puis annuler si rien n'arrive.
+- Vendeur qui refuse de livrer, ou date qui était une condition essentielle : l'acheteur peut annuler tout de suite.
+- Commande annulée pour défaut de livraison : tout l'argent versé est à rendre au plus tard 14 jours calendaires après l'annulation.
+- Remboursement en retard après cette annulation : la somme due augmente automatiquement, jusqu'à 50 % selon la durée (paliers à relire à l'article L. 241-4 du code de la consommation).
+- Seuil placé au taux espéré : avec un vrai taux de 4 %, on atteint 8 sur 200 dans 55 % des cas seulement, presque à pile ou face.
+- Seuil de 8 sur 200 atteint : un vrai taux de 2,5 % y arrive aussi dans 13 % des cas.
+- 2 ventes sur 50 : le vrai taux se situe plausiblement entre 0,5 % et 13,7 %.
+- 5 ventes sur 200 avec un seuil de 4 % : l'échec n'est pas prouvé, le vrai taux va plausiblement de 0,8 % à 5,7 %.
+- Zéro vente : un vrai taux reste possible jusqu'à 11,6 % sur 30 personnes, 3,6 % sur 100, 1,8 % sur 200.
+- Canal qui n'a rien donné : le message ou le canal peut être seul en cause, pas l'offre.
+- Abonnement ou vente régulière : seul le paiement répété montre que la clientèle tient, pas la pré-vente.
+- Groupe gagnant repéré après coup : 4 acheteurs sur 5 dans un groupe pesant 40 % de l'échantillon arrivent par hasard une fois sur onze ; à retester sur de nouvelles personnes.
+- Problème jamais cité en 5 entretiens au hasard : s'il touche 30 % du public, il est manqué dans 16,8 % des cas.
+
+## Ce qu'on oublie de lui dire
+
+- Métier réglementé, même pour un test payant : il faut une personne qualifiée dès le premier client.
+- Coiffure à domicile en France sans personne qualifiée pour la faire ou la contrôler : 7 500 € d'amende.
+- Service à la personne vendu à des particuliers en France : le client récupère en crédit d'impôt 50 % de ses dépenses, aides reçues déduites, seulement si l'entreprise est déclarée.
+- Crédit d'impôt non réglé avant le test : on teste le mauvais prix.
+- Crédit d'impôt, règles 2026 : dépenses retenues jusqu'à 12 000 € par an et par foyer en général, dont au plus 5 000 € pour les petits travaux de jardinage, 3 000 € pour l'assistance informatique et internet à domicile, 500 € pour le petit bricolage (2 heures au plus par intervention).
+- Test payant en franchise de TVA : ses recettes s'ajoutent au chiffre d'affaires de l'année et peuvent faire perdre la franchise.
+- Matériel acheté en franchise de TVA : la TVA n'est pas déductible, il coûte son prix toutes taxes.
+- Passage à la TVA proche : acheter après la date où l'on devient redevable, avec une facture mentionnant la TVA, permet en principe de la déduire en entier si le matériel ne sert qu'à des ventes soumises à la TVA.
+- Stock, ou matériel dont on prouve qu'il n'a jamais servi, livré avant ce passage : sa TVA se récupère sans réduction pour usage.
+- Franchise perdue en cours d'année : le matériel livré avant le 1er jour du mois du passage est traité comme déjà utilisé.
+- Matériel déjà utilisé avant ce passage : la TVA récupérable baisse selon l'usage ; à faire chiffrer avant de choisir la date d'achat.
+- Vente à distance encaissée avant livraison : règles de rétractation et de remboursement à vérifier avant le test.
+- Inconnus démarchés ou coordonnées collectées : règles de prospection et de protection des données à vérifier avant le test.
+- Pré-vente ouverte : l'acheteur doit savoir que l'offre est en préparation et qu'en cas de retard, il peut annuler et être remboursé si rien n'arrive après un délai supplémentaire raisonnable.
+- Page écrite avant le test : elle fixe aussi la date de fin, le nombre de contacts et la décision prévue pour chaque cas.
+- Service rendu à la main : compter les heures donne le coût réel ; 3 heures à 35 pour un prix de 290 laissent 185 de marge brute.
+- Personnes déjà interrogées en entretien : à exclure de l'échantillon du test.
+- Personnes qui ont cliqué sans payer : elles méritent un appel, autant que les acheteurs.
+
+---
+
+## La méthode complète
 
 # Tester une idée avant de la lancer
 
@@ -13,11 +105,9 @@ Il n'y a rien à calculer côté serveur : la méthode est de l'interprétation 
 
 ## Forme de la réponse
 
-- **Répondre directement.** D'abord ce que la personne demande (le test à faire, la lecture du résultat, la décision), la méthode ensuite, en quelques lignes. Une réponse tient en général en 250 à 450 mots. Une définition (« c'est quoi une fausse porte ? ») donne la définition, un exemple et un piège, sans refaire toute la méthode. Un oui ou non (« mes 14 amis sur 15 disent qu'ils achèteraient, je me lance ? ») répond oui ou non en tête.
-- **Hypothèses en une ligne** : ce qui n'a pas été donné (public, prix, seuil, nombre de personnes contactées) et que l'on suppose. Ne pas dresser la liste de tout ce que l'on ignore.
-- **Une seule question, à la fin.** Tout le reste est donné sans l'attendre.
-- **Ne pas parler de « la fiche »** au client : dire « ma méthode » ou « le calcul que je propose ». Une seule phrase de limite si elle sert la personne.
-- **Nommer un auteur seulement quand cela aide** à comprendre ou à choisir : une position, un auteur, une phrase.
+- Trois demandes courantes : le test à faire, la lecture du résultat, la décision. « C'est quoi une fausse porte ? » se comprend avec une définition, un exemple et un piège. « Mes 14 amis sur 15 disent qu'ils achèteraient, je me lance ? » : pas sur cette base, ce sont des avis de proches et non des gestes. Simple repère, sans obligation : 250 à 450 mots.
+- Ce qui manque le plus souvent dans une demande : public, prix, seuil, nombre de personnes contactées.
+- **Nommer un auteur seulement quand cela aide** à comprendre ou à choisir : chaque position est celle d'un seul auteur.
 
 ## Quand l'utiliser
 
@@ -31,7 +121,7 @@ Quand **ne pas** l'utiliser : clarifier d'abord ce que l'on vend et à qui (fich
 
 ## Les faits à rassembler
 
-Rendre tout de suite ce que l'on peut avec ce que la personne a dit, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse **une seule** question décisive, la plus utile d'abord.
+Ces faits décident du test à choisir et de la lecture de son résultat.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -49,7 +139,7 @@ C'est l'ordre de la fiche, composé d'éléments que les auteurs ne partagent pa
 
 **Ce que le calcul apporte que le texte seul ne donne pas.** Le hasard fausse les petits tests. Avec 200 personnes contactées et un seuil de 8 paiements (4 %), si le vrai taux est exactement 4 %, on atteint 8 une fois sur deux (55 %) : un seuil égal à l'espérance est un pile ou face. Avec 5 paiements sur 200 (2,5 %), le vrai taux est plausiblement entre 0,8 % et 5,7 %. Zéro sur 100 écarte seulement un vrai taux supérieur à 3,6 %. Table complète : [Taille d'échantillon et lecture d'un résultat](references/echantillon-et-lecture.md).
 
-**Les auteurs ne disent pas la même chose.** Les présenter un par un, chacun avec sa propre position. Aucune phrase ne les réunit sur un point commun, sauf citation lue qui le dit expressément. Les livres non lus sont dits non lus.
+**Les auteurs ne disent pas la même chose.** Chacun a sa propre position ; leur prêter un accord demande une citation lue qui le dit expressément. Un livre non lu est un livre non lu, et se dit tel.
 
 - *Alberto Savoia, « The Right It » (extrait de l'éditeur lu).* La loi de l'échec des marchés : la plupart des nouveaux produits échouent même bien exécutés. Il écrit l'hypothèse « Au moins X % des Y feront Z » (hypothèse XYZ), la réduit dans l'espace et le temps, et mesure l'engagement du marché (« skin in the game » : argent, temps, information) plutôt que des opinions, qu'il juge dangereuses. Sa feuille de planification vise 10 à 100 dollars et des données en 48 heures au plus.
 - *Rob Fitzpatrick, « The Mom Test » (livre non lu ; comptes rendus de lecteurs et page du livre).* Trois règles : parler de la vie de la personne et non de l'idée, demander des faits précis du passé et non des avis sur l'avenir, parler moins. Compliments, flou (« j'achèterais ») et idées sont de mauvaises données. Un bon entretien finit par un engagement : temps, réputation ou argent.
@@ -63,6 +153,17 @@ C'est l'ordre de la fiche, composé d'éléments que les auteurs ne partagent pa
 **Le tri entre tests.** Entretien pour trouver le problème ; pré-vente ou page d'attente pour mesurer l'achat ; service fait à la main (concierge ou « magicien d'Oz ») pour apprendre à le rendre. Détail : [Tests de comportement](references/tests-de-comportement.md).
 
 **Droit local.** Un test qui encaisse de l'argent, démarche des inconnus ou recueille des données personnelles est soumis au droit du pays : vente à distance, remboursement, démarchage, protection des données. Vérifier ces règles avant le test. Pour la France : fiches `cgv-conformes-fr` et `droit-de-contacter-fr`.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Avant un test où l'on rend soi-même le service (concierge, magicien d'Oz), vérifier que le métier n'exige pas de qualification : un petit test payant reste un exercice du métier. Exemple en France, la coiffure à domicile : il faut un CAP, un BP ou un diplôme de niveau égal ou supérieur enregistré au RNCP, ou 3 ans d'expérience effective en France, dans l'UE ou l'EEE attestés par la chambre de métiers et de l'artisanat ; à défaut, le service doit être rendu par une personne qualifiée ou sous son contrôle effectif et permanent. Exercer sans qualification est puni d'une amende de 7 500 € ([Service-Public Entreprendre, fiche F36829, vérifiée le 21/02/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F36829?profil=tout) ; [Bpifrance Création, coiffeur à domicile](https://bpifrance-creation.fr/activites-reglementees/coiffeur-a-domicile) pour le contrôle par une personne qualifiée ; lu le 25/12/2026).
+- Si l'offre est un service à la personne vendu à des particuliers en France, régler la question du crédit d'impôt avant d'écrire le prix du test : le client récupère 50 % de ses dépenses, une fois déduites les aides reçues pour les payer (APA ou aide de l'employeur, par exemple), à condition notamment que l'entreprise soit déclarée comme organisme de services à la personne. Les dépenses sont retenues dans la limite de 12 000 € par an et par foyer fiscal (hors majorations), dont au plus 5 000 € pour les petits travaux de jardinage, 3 000 € pour l'assistance informatique et internet à domicile et 500 € pour le petit bricolage (interventions de 2 heures au plus), et une facture payée en espèces n'est pas acceptée comme justificatif. Ces règles sont celles en vigueur en 2026 : le budget 2027 a été adopté définitivement le 18/12/2026 ([Sénat, la loi en clair](https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html)), mais il n'est pas encore promulgué : le Conseil constitutionnel, saisi le 21/12/2026, n'a pas rendu sa décision. Son effet sur ce crédit d'impôt n'a pas été lu : à revérifier sur le texte promulgué avant d'afficher un prix « après crédit d'impôt » pour 2027 ([Service-Public, fiche F12, vérifiée le 15/04/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F12) ; [servicesalapersonne.gouv.fr, mis à jour le 08/10/2026](https://www.servicesalapersonne.gouv.fr/je-suis-un-particulier/services-la-personne-les-avantages-fiscaux-et-sociaux-et-les-aides-pour-les) ; lu le 25/12/2026).
+- Avant de tester un prix « après crédit d'impôt » en France, vérifier que l'entreprise peut l'offrir : la déclaration de services à la personne suppose en principe de n'exercer que ces activités. Depuis le 01/01/2025, les micro-entrepreneurs et les entreprises de moins de 11 salariés en sont dispensés si ces services sont leur activité principale, si le chiffre d'affaires des activités accessoires ne dépasse pas 30 % du chiffre d'affaires total de l'année civile précédente, s'ils tiennent une comptabilité séparée et s'ils renseignent leurs chiffres d'affaires principal et accessoire et leur effectif salarié dans les états trimestriels et le tableau statistique annuel. Si ces conditions ne sont pas respectées, l'enregistrement de la déclaration est retiré et les avantages fiscaux qui y sont liés sont perdus ([code du travail, art. L. 7232-1-2](https://code.travail.gouv.fr/code-du-travail/l7232-1-2) ; [Service-Public Entreprendre, actualité A17570 du 06/08/2024](https://entreprendre.service-public.gouv.fr/actualites/A17570) ; [Bpifrance Création, services à la personne](https://bpifrance-creation.fr/activites-reglementees/services-a-personne) ; lu le 25/12/2026).
+- En France, une pré-vente à des particuliers doit annoncer une date ou un délai de livraison avant la commande ; à défaut, ou sans accord contraire avec l'acheteur, la livraison est due au plus tard 30 jours après chaque commande : l'échéance se calcule commande par commande et se compare au délai de fabrication. Passé ce terme, l'acheteur peut exiger par écrit la livraison dans un délai supplémentaire raisonnable, puis annuler si elle n'a toujours pas lieu (ou annuler directement si le vendeur refuse de livrer ou si la date était une condition essentielle). Si l'échéance ne peut pas être tenue, le vendeur écrit donc aux acheteurs avant qu'elle tombe et leur propose soit le remboursement intégral, soit une nouvelle date précise qu'ils acceptent par écrit : un report ou un bon d'achat ne s'impose pas, l'acheteur n'étant pas obligé d'accepter un report ([Justice.fr, fiche mise à jour le 05/09/2025](https://www.justice.fr/fiche/achat-distance-livraison-bien-execution-prestation) ; [INC, la livraison : vos droits et recours, vérifiée le 03/02/2026](https://www.inc-conso.fr/content/la-livraison-vos-droits-et-recours) ; [Your Europe, expédition et livraison](https://europa.eu/youreurope/citizens/consumers/shopping/shipping-delivery/index_fr.htm) ; lu le 25/12/2026).
+- En France, quand l'acheteur d'une pré-vente annule pour défaut de livraison, la totalité des sommes versées lui est rendue au plus tard 14 jours calendaires après l'annulation ; tout retard majore automatiquement la somme due, jusqu'à 50 % selon sa durée (paliers à relire à l'article L. 241-4 du code de la consommation, les fiches officielles ne les présentant pas de la même façon). L'argent des pré-ventes reste donc disponible tant que rien n'est livré, et ne finance pas la fabrication sans réserve équivalente. Si c'est le vendeur qui renonce, une somme versée d'avance sans mention au contrat vaut arrhes et se rend au double ([Justice.fr, fiche mise à jour le 05/09/2025](https://www.justice.fr/fiche/achat-distance-livraison-bien-execution-prestation) ; [INC, la livraison : vos droits et recours, vérifiée le 03/02/2026](https://www.inc-conso.fr/content/la-livraison-vos-droits-et-recours) ; lu le 25/12/2026).
+- En France, les recettes d'un test payant s'ajoutent au chiffre d'affaires de l'année et peuvent faire sortir de la franchise en base de TVA. Pour des prestations de services en 2026, dépasser 37 500 € sur l'année oblige à facturer la TVA à partir du 1er janvier suivant, et l'année en cours reste sans TVA tant que le seuil majoré de 41 250 € n'est pas dépassé ; au-delà, la TVA est due dès le jour du dépassement (85 000 € et 93 500 € pour les ventes de biens, les ventes à consommer sur place et l'hébergement). L'année de création, ces seuils sont réduits en proportion des jours restant jusqu'au 31 décembre, sauf activité saisonnière ou intermittente : pour un début le 12 juin, la TVA est due dès le dépassement de 22 942 € de services ou de 52 001 € pour les ventes de biens, les ventes à consommer sur place et l'hébergement ([BOFiP, BOI-TVA-DECLA-40-10-10, version du 01/07/2026, § 285 et 290](https://bofip.impots.gouv.fr/doctrine/pgp/849-PGP)). Ces seuils valent pour 2026 : revérifier ceux de 2027 avant de s'y fier ([Service-Public Entreprendre, fiche F21746, vérifiée le 01/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F21746) ; [BOFiP, BOI-TVA-DECLA-40-10-20, version du 01/07/2026, § 100 à 160](https://bofip.impots.gouv.fr/doctrine/pgp/1079-PGP) ; [Justice.fr, franchise en base de TVA, mise à jour le 01/01/2026](https://www.justice.fr/fiche/franchise-base-tva) ; lu le 25/12/2026).
+- En France, tant qu'on est en franchise en base de TVA, on ne déduit pas la TVA de ses achats : le matériel d'un test coûte alors son prix toutes taxes. Si l'assujettissement est proche, acheter après la date où l'on devient redevable, avec une facture qui mentionne la TVA, permet en principe de la déduire en entier si le matériel ne sert qu'à des ventes soumises à la TVA, et le coût à amortir est alors le prix hors taxe. Sinon, la part de TVA non déductible s'ajoute à ce coût. Pour du matériel livré avant, un crédit de départ existe. La TVA des biens en stock et du matériel dont on prouve qu'il n'a jamais servi se récupère sans réduction pour usage. Exception : si la franchise est perdue en cours d'année, le matériel livré avant le 1er jour du mois où l'on devient redevable est traité comme déjà utilisé. Celle du matériel déjà utilisé est réduite selon l'usage déjà fait : le faire chiffrer avant de choisir la date d'achat ([Service-Public Entreprendre, fiche F21746, vérifiée le 01/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F21746) ; [BOFiP, BOI-TVA-DECLA-40-10-20, § 150](https://bofip.impots.gouv.fr/doctrine/pgp/1079-PGP) ; [BOFiP, BOI-TVA-DED-60-40, § 40 à 80](https://bofip.impots.gouv.fr/doctrine/pgp/1417-PGP) ; lu le 25/12/2026).
+- Un test ne prouve la demande qu'au prix testé et auprès du public testé. Quand l'entreprise devient redevable de la TVA et vend à des particuliers, garder la même marge par vente suppose un prix affiché égal à (marge voulue + coûts hors taxe) × (1 + taux de TVA), soit le total hors taxe × 1,20 au taux normal français. Par rapport au prix pratiqué en franchise, la hausse est de 20 % si les achats ne supportent pas de TVA, et moindre s'ils en supportent, car cette TVA devient déductible : avec 50 € de marge et 50 € de coûts hors taxe taxés à 20 %, le prix passe de 110 € à 120 €, soit environ 9 % de plus. Ce nouveau prix est une autre offre, à retester sur de nouvelles personnes, hors clients existants, avant d'acheter le matériel.
 
 ## Pièges fréquents
 
@@ -86,27 +187,16 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les méthodes sont attribuées à leur auteur et à leur texte ; ce qui n'est pas lu le dit (« livre non lu, d'après des comptes rendus »), jamais une mention de lecture qui n'a pas eu lieu. Les probabilités sont du calcul, dit comme tel.
-2. **Ne jamais inventer** : ne jamais inventer un taux de conversion de référence, un résultat de test, une citation d'un auteur ; ne rien présenter comme déjà fait par la personne si elle ne l'a pas dit ; dire l'hypothèse retenue faute de fait. Un chiffre qui circule sans source primaire se dit comme tel ou ne se dit pas.
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; chaque méthode est attribuée à son auteur et à son texte ; ce qui n'est pas lu est dit non lu (« livre non lu, d'après des comptes rendus »), jamais donné comme lu. Les probabilités sont du calcul, dit comme tel.
+2. **Rien d'inventé** : ni taux de conversion de référence, ni résultat de test, ni citation d'un auteur, ni geste que la personne n'a pas dit avoir fait ; ce qui est supposé faute de fait est une hypothèse, dite comme telle. Un chiffre qui circule sans source primaire se dit comme tel ou ne se dit pas.
 3. **Prévenir** quand une règle vient de changer.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Dates dans la réponse.** Pour une règle, donner sa date (publication de la source), jamais une date de lecture : ne pas écrire « lu le JJ/MM/AAAA », « relu le », « consulté le » ni « j'ai lu » à propos des sources de la fiche, sauf si la personne demande quand elles ont été relues. Une source qui n'a pas pu être relue se dit « non relue ».
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
+**Dates.** La date utile d'une règle est celle de la publication de sa source, non celle d'une lecture ; une source qui n'a pas pu être relue est une source « non relue ».
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit, et les probabilités se refont à la main (loi binomiale). Un test réduit l'incertitude, il ne l'élimine pas, et une idée validée peut échouer plus tard. Répondre d'abord avec ce que l'on a, marquer chaque hypothèse « à confirmer », puis poser **la** question décisive ; une réponse vide est un échec.
-Ordre de la question décisive : le geste déjà accompli par les gens, le public précis, le prix, le seuil de viabilité, le délai.
+Fiche sans calcul dédié : la méthode suffit, et les probabilités se refont à la main (loi binomiale). Un test réduit l'incertitude, il ne l'élimine pas, et une idée validée peut échouer plus tard.
+Faits qui décident le plus, dans l'ordre : le geste déjà accompli par les gens, le public précis, le prix, le seuil de viabilité, le délai.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -116,8 +206,8 @@ La fiche ne s'appuie sur aucun fait de la liste fermée de la mémoire d'entrepr
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« c'est quoi une fausse porte ? », « pourquoi ne pas croire mes amis ? ») | Répondre d'abord avec le principe et la voix de l'auteur concerné, proposer d'appliquer ensuite | aucun |
-| Objectif précis (« j'ai envoyé mon offre à 200 personnes, 5 ont payé ») | Lire le résultat avec la table et la règle de décision, dire l'hypothèse sur le seuil, poser la question décisive | aucun |
+| Question simple (« c'est quoi une fausse porte ? », « pourquoi ne pas croire mes amis ? ») | Le principe et la voix de l'auteur concerné | aucun |
+| Objectif précis (« j'ai envoyé mon offre à 200 personnes, 5 ont payé ») | Lire le résultat avec la table et la règle de décision ; la conclusion dépend du seuil retenu | aucun |
 | Suivre une méthode (« guide-moi pour tester mon idée ») | Proposer l'une des deux méthodes ; la personne choisit le rythme ; reprendre où elle s'est arrêtée | aucun |
 | Explorer (« Savoia ou Fitzpatrick, qui a raison ? ») | Conversation libre, voix côte à côte, sans trancher à sa place | aucun |
 
@@ -127,11 +217,11 @@ Les connaissances, les pièges, les méthodes, la table de lecture et les questi
 
 ## Documents
 
-La fiche ne produit aucun fichier : l'assistant écrit l'hypothèse, les seuils et le plan de test dans sa réponse. Il ne prétend jamais avoir créé un fichier, ni envoyé un message, ni lancé une page. Tout plan de test reste un **projet à relire**.
+La fiche ne produit aucun fichier : quand l'assistant écrit l'hypothèse, les seuils ou le plan de test, c'est dans la conversation. Il ne prétend jamais avoir créé un fichier, ni envoyé un message, ni lancé une page. Tout plan de test reste un **projet à relire**.
 
 ## Ce qui n'est pas relevé
 
-Les livres The Mom Test, The Lean Startup, Running Lean et The Four Steps to the Epiphany ne sont pas lus ; le livre The Right It n'est lu que par un extrait ; la définition du pivot dans The Lean Startup et la définition précise de l'apprentissage validé ne sont pas relues ; la position de Maurya sur le nombre d'entretiens, les techniques nommées de Savoia (hors celles de l'extrait) et l'article de Christensen entier non plus. Les taux de conversion moyens par secteur : aucune source primaire relevée, donc non donnés. Le droit local de la vente à distance, de la prospection et des données personnelles n'est pas traité ici (voir `cgv-conformes-fr` et `droit-de-contacter-fr` pour la France, avocat ou service juridique ailleurs). Aucune étude comparant l'efficacité de ces méthodes n'a été relevée. Pour chaque point, le dire.
+Les livres The Mom Test, The Lean Startup, Running Lean et The Four Steps to the Epiphany ne sont pas lus ; le livre The Right It n'est lu que par un extrait ; la définition du pivot dans The Lean Startup et la définition précise de l'apprentissage validé ne sont pas relues ; la position de Maurya sur le nombre d'entretiens, les techniques nommées de Savoia (hors celles de l'extrait) et l'article de Christensen entier non plus. Les taux de conversion moyens par secteur : aucune source primaire relevée, donc non donnés. Le droit local de la vente à distance, de la prospection et des données personnelles n'est pas traité ici (voir `cgv-conformes-fr` et `droit-de-contacter-fr` pour la France, avocat ou service juridique ailleurs). Aucune étude comparant l'efficacité de ces méthodes n'a été relevée.
 
 ## Annexes
 

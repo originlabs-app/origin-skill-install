@@ -1,6 +1,6 @@
 # QUALITY / CHECKS
 
-Checklist d'auto-vérification du LLM **avant** de rendre la réponse. Ce n'est pas un calcul. Un item rouge n'autorise pas une sortie vide : rendre le plancher utile et la question.
+Checklist d'auto-vérification de l'assistant **avant** de rendre la réponse. Ce n'est pas un calcul. Un item rouge n'autorise pas une sortie vide : rendre le plancher utile et la question.
 
 ## 1. Source actuelle
 
@@ -26,7 +26,7 @@ Checklist d'auto-vérification du LLM **avant** de rendre la réponse. Ce n'est 
 ## 5. Exception
 
 - CDD : le recours réel est-il établi, ou seulement un slogan ?
-- CDD, durée : les faits de l'événement (absence, attente d'un CDI, départ, surcroît, saison…) sont-ils assez précis pour que le LLM hôte qualifie avant d'annoncer 9, 18 ou 24 mois (S27) ? Ne pas demander au client le « sous-cas » ni le « fondement » juridique.
+- CDD, durée : les faits de l'événement (absence, attente d'un CDI, départ, surcroît, saison…) sont-ils assez précis pour que l'assistant qualifie avant d'annoncer 9, 18 ou 24 mois (S27) ? Ne pas demander au client le « sous-cas » ni le « fondement » juridique.
 - CDD, carence : un CDD ou un contrat de mission vient-il d'expirer, et un nouveau CDD ou contrat de mission est-il envisagé pour le même poste ? Si CDD expiré : L1244-3, puis exemption L1244-4-1 avant S33. Si contrat de mission expiré : L1251-36, hors périmètre, ne pas calculer S33.
 - Essai : durée initiale distincte du renouvellement ? Accord de branche étendu lu avant d'affirmer un renouvellement ? Un CDD a-t-il précédé ce CDI ?
 - Temps partiel sous 24 h : exception qualifiée (S35) ou plancher S37 marqué « à confirmer » ?

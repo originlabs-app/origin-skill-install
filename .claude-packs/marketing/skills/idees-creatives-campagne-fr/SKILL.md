@@ -4,7 +4,99 @@ description: "Avoir des idées créatives pour une campagne. Méthode profession
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 03/10/2026 et le 22/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 03/10/2026 et le 25/12/2026, sauf une sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Créneaux creux précis (jours, heures) : la campagne les vise et se compare aux mêmes créneaux passés.
+- Créneaux creux flous : aucun effet de la campagne ne peut être mesuré.
+- Capacité déjà pleine à l'heure visée (couverts, rendez-vous, tournées) : l'idée est à éliminer, même excellente.
+- Marge par vente connue : coût total de la campagne ÷ marge par vente = ventes à atteindre (point mort).
+- Marge par vente inconnue : aucun seuil d'arrêt ne peut être fixé avant d'avoir ce chiffre.
+- Lancement : si budget ÷ gestes obtenus dépasse la marge par client sur la durée, le canal est à couper.
+- Objectif de notoriété sans geste observable (achat, réservation, devis demandé) : la campagne ne peut être ni validée ni arrêtée.
+- Slogan qui promet ce que l'entreprise ne tient pas déjà (horaire, geste, rapport de passage) : à écarter, risque de pratique trompeuse.
+- Campagne proche déjà réussie : son canal, son angle et sa preuve peuvent resservir.
+- Campagne proche restée sans résultat : l'idée ne revient qu'avec un changement explicite.
+- Agence pressée : sans le nom du décideur, sa date et son indicateur, l'urgence se perd en validation.
+
+## Ce qui vient de changer
+- Appel commercial à un particulier depuis le 11 août 2026 : interdit dans tous les secteurs, sauf offre liée à un contrat en cours ou accord préalable, libre, spécifique, éclairé et donné par un acte positif clair.
+- Demande d'accord pour être appelé : elle indique l'appelant, les biens ou services, la durée (un an au plus), le droit de retrait et l'accès à la preuve.
+- Rénovation énergétique, adaptation des logements à la perte d'autonomie, CPF : démarchage téléphonique interdit, même avec accord, sauf contrat ou formation en cours.
+- Dans ces trois secteurs, particulier qui a explicitement demandé une information : rappel permis dans les 5 jours ouvrables, sur les seuls biens ou services demandés.
+- Particulier sous contrat en cours : l'appel est permis sans accord si l'offre a un rapport avec l'objet du contrat.
+- Ancien client particulier dont la prestation est terminée : l'appeler est interdit sans son accord préalable.
+- Contrat conclu depuis le 11 août 2026 après un appel irrégulier : il n'est pas valable, et le prix de la prestation risque d'être indéfendable.
+- Accord pour être appelé : c'est au professionnel de le prouver.
+- Preuve de l'accord pour être appelé : elle se garde au moins trois ans après le recueil.
+- Accord pour être appelé donné il y a plus d'un an : il ne vaut plus, car il ne se renouvelle pas tacitement.
+- Accord pour être appelé : le client peut le retirer à tout moment, même à l'oral.
+- Appel commercial autorisé à un particulier : du lundi au vendredi, de 10 h à 13 h et de 14 h à 20 h, jamais un jour férié.
+- Appel hors de ces horaires : permis seulement si la personne a expressément accepté une date et une heure précises.
+- Soldes d'hiver 2027 : du mercredi 6 janvier à 8 h au mardi 9 février inclus.
+- Affiche ou message de soldes au calendrier national avec une fin au 2 février : à porter au 9 février, l'arrêté du 22 décembre 2026 ajoute une semaine.
+- Soldes en Meurthe-et-Moselle, Meuse, Moselle, Vosges et Guadeloupe : du samedi 2 janvier au vendredi 5 février 2027 inclus.
+- Soldes ailleurs outre-mer : les dates diffèrent et se vérifient sur Service-Public Entreprendre.
+- Soldes en ligne : elles suivent le calendrier national.
+
+## Les pièges
+- Article mis en vente ou payé au fournisseur depuis moins d'un mois au premier jour des soldes : il ne peut pas être soldé.
+- Marchandise détenue depuis moins d'un mois et soldée : amende de 15 000 € pour un entrepreneur individuel, 75 000 € pour une société.
+- Arrivage trop récent pour les soldes : il peut être vendu à côté, sans le mot « soldes ».
+- Article soldé épuisé : il ne peut pas être réapprovisionné pour être vendu au prix soldé.
+- Pratique commerciale trompeuse : 2 ans d'emprisonnement et 300 000 € d'amende (Code de la consommation, art. L132-2).
+- Pratique trompeuse suivie d'un contrat, par exemple une vente : l'emprisonnement passe à 3 ans.
+- Pratique trompeuse en ligne ou par un support numérique ou électronique : 5 ans d'emprisonnement et 750 000 € d'amende.
+- SMS ou courriel promotionnel à un particulier : son accord préalable est obligatoire, par une case non précochée.
+- Client ayant réellement acheté : SMS ou courriel permis sans accord pour une offre similaire de la même entreprise, s'il a été prévenu et a pu refuser dès la collecte.
+- Chaque SMS ou courriel promotionnel : il nomme l'entreprise et permet de refuser simplement les suivants.
+- SMS ou courriel à un professionnel : permis sans accord si le message concerne son métier, s'il est informé et peut refuser.
+- Lot annoncé mais non remis, sans équivalent raisonnable : pratique réputée trompeuse, même si les ventes déçoivent (art. L121-4, 18°).
+- Tirage au sort réservé aux acheteurs : licite s'il n'est ni déloyal ni mensonger (art. L121-20).
+- Annonce d'un tirage au sort : l'obligation d'achat, le lot, les dates et le tirage y figurent clairement.
+- Mention « fermier », « artisanal » ou « de la ferme », comparaison de prix, avantage de santé : à vérifier avant diffusion sur Service-Public ou Légifrance.
+- Confusion avec la marque, le nom commercial ou un signe distinctif d'un concurrent : pratique trompeuse (art. L121-2, 1°).
+- Produit similaire promu pour faire croire délibérément qu'il vient d'un fournisseur identifié : pratique réputée trompeuse (art. L121-4, 13°).
+- Référence à une fête locale ou à une équipe sportive : ce n'est pas copier un concurrent.
+- Tri des idées : preuve, légalité et capacité éliminent avant l'originalité.
+- Ventes faibles : changer la perception peut coûter moins cher que changer le produit.
+- Recherche d'idées à cinq : l'équipe produit mieux si chacun écrit seul d'abord.
+- Choix entre plusieurs idées : des critères écrits avant de les voir évitent le tri à l'instinct.
+
+## Ce qu'on oublie de lui dire
+- Campagne à mi-durée : si les gestes observés × 2 atteignent le point mort, elle continue.
+- Campagne à mi-durée : si les gestes observés × 2 ne couvrent pas le coût déjà dépensé ÷ marge par vente, elle s'arrête.
+- Campagne à mi-durée entre ces deux seuils : un second tour se justifie, en ne changeant qu'une variable (message, canal ou offre).
+- Gestes à compter : une question à l'encaissement, un code ou une carte suffit.
+- Lot à gagner : son prix entier compte dans le point mort.
+- Remise ou cadeau : son coût par client se calcule sur la marge.
+- Série de contenus, visites ou relances : temps par pièce × nombre de pièces, à comparer au temps de l'équipe.
+- Clientèle locale : entreprises voisines, comités d'entreprise, associations et clubs forment souvent une seconde cible.
+- Essai ou audit gratuit : son coût par prospect entre dans le coût de la campagne.
+- Image d'un producteur ou d'un invité : son accord est nécessaire.
+- Calculateur ou diagnostic traitant des données de clients finaux : il faut une base légale et une information.
+- Bon cadeau si vous facturez la TVA : due à la vente si lieu et taux connus (même pour un montant), sinon à l'utilisation.
+
+---
+
+## La méthode complète
 
 # Avoir des idées créatives pour une campagne
 
@@ -13,15 +105,12 @@ Aucun calcul dédié : la créativité est de l'interprétation que l'assistant 
 
 ## Forme de la réponse
 
-- **D'abord la réponse complète d'un bon praticien**, dans le métier nommé, à sa longueur normale : aucun plafond de mots. Ensuite seulement ce que la fiche apporte (le tri, le test, le fait décisif). Ne jamais remplacer l'un par l'autre, ne jamais recentrer une question ouverte sur un calcul ou sur la méthode.
-- **Les fondamentaux d'abord, une ligne chacun.** Un bon praticien donne en premier : un nom de campagne et une durée ; des idées ancrées dans le lieu et le métier du client (quartiers, zones d'activité, fêtes, usages réels, jamais de cliché) ; un plan daté (semaine par semaine ou jour par jour) ; les canaux ; une cible secondaire (entreprises, comités d'entreprise, partenaires locaux) quand elle existe ; les messages ou slogans rédigés en entier ; ce que cela demande en cuisine, en atelier, en stock ou en temps ; la mesure ; une recommandation nette.
-- **Recommander une idée** (deux au plus) et dire pourquoi, au lieu d'aligner dix idées sans choix. Les autres restent en réserve.
+- **Les fondamentaux d'une campagne** : un nom de campagne et une durée ; des idées ancrées dans le lieu et le métier du client (quartiers, zones d'activité, fêtes, usages réels, jamais de cliché) ; un plan daté (semaine par semaine ou jour par jour) ; les canaux ; une cible secondaire (entreprises, comités d'entreprise, partenaires locaux) quand elle existe ; les messages ou slogans rédigés en entier ; ce que cela demande en cuisine, en atelier, en stock ou en temps ; la mesure ; une recommandation nette.
+- **Une idée recommandée, avec sa raison,** aide plus à décider que dix idées sans choix.
 - **Chaque idée porte son coût et sa charge** : la formule (coût de revient × volume prévu ; temps par pièce × nombre de pièces ; capacité de l'équipe ou de la cuisine à l'heure visée), la donnée que le dirigeant sort, et le sens de variation. Jamais un chiffre d'hypothèse posé pour dérouler un calcul : le coût de revient, le ticket moyen, le panier, le taux de conversion ne sont pas à deviner. Les chiffres d'illustration d'un exemple se disent « exemple ».
-- **Ne rien affirmer sur l'entreprise qui n'a pas été dit** (son statut, ses produits, ses fonctionnalités, son public) et ne jamais écrire « d'après ce que vous m'avez dit » pour une chose non dite. Une hypothèse se pose en une ligne, « à confirmer ».
+- **Ne rien affirmer sur l'entreprise qui n'a pas été dit** (son statut, ses produits, ses fonctionnalités, son public) et ne jamais écrire « d'après ce que vous m'avez dit » pour une chose non dite. Ce qui n'a pas été dit se pose en hypothèse, marquée « à confirmer ».
 - **Slogans et messages** : relire l'accord et l'orthographe ; écarter tout slogan que n'importe quelle entreprise du secteur pourrait signer ; chaque promesse doit être vérifiable par le client (un horaire, un geste, une preuve), sans promesse de résultat.
-- **Aucun auteur ni date de billet dans la réponse**, sauf un désaccord entre auteurs qui change la décision du dirigeant (ligne unique avec sa conséquence) ou une demande explicite. Aucune statistique ni « benchmark » non daté et non vérifié ; un chiffre de marché se cherche à la source ou ne se cite pas.
-- **Une seule question, à la fin** : le fait décisif du cas (voir « Le fait décisif »). Tout le reste est donné sans l'attendre, et rien n'est tranché définitivement avant sa réponse.
-- Ne pas parler de « la fiche » au client : dire « ma méthode ». Une phrase de limite seulement si elle sert (texte final, visuel et budget média non traités).
+- **Auteurs et chiffres de marché** : un désaccord entre auteurs compte quand il change la décision du dirigeant ; une statistique ou un « benchmark » non daté et non vérifié ne se donne pas ; un chiffre de marché se cherche à la source ou ne se cite pas.
 
 ## Quand l'utiliser
 
@@ -35,7 +124,7 @@ Quand **ne pas** l'utiliser : clarifier d'abord ce que l'on vend et à qui (`cla
 
 ## Le fait décisif
 
-Donner tout ce que l'on peut, puis poser **une** question, celle dont la réponse change le plus la décision dans ce cas. Pas de liste de questions, pas de fait secondaire.
+Le fait qui change le plus la décision, selon le cas :
 
 | Cas | Fait décisif |
 | --- | --- |
@@ -48,34 +137,34 @@ Donner tout ce que l'on peut, puis poser **une** question, celle dont la répons
 
 ## Les situations types
 
-Pour chaque situation, la liste de ce qu'une réponse complète couvre, avec les modèles prêts à fournir, est dans la fiche annexe des réponses complètes par situation (voir l'annexe « Réponses complètes par situation ») : campagne locale ou mois creux, lancement à petit budget, slogan et campagne pour un service B2B, campagne en urgence pour un client, séance de recherche d'idées, avis sur une idée du dirigeant. La reprendre avant de répondre ; fournir au moins un message ou un modèle rédigé en entier, jamais seulement des pistes.
+Pour chaque situation, la liste de ce qu'une réponse complète couvre, avec les modèles prêts à fournir, est dans la fiche annexe des réponses complètes par situation (voir l'annexe « Réponses complètes par situation ») : campagne locale ou mois creux, lancement à petit budget, slogan et campagne pour un service B2B, campagne en urgence pour un client, séance de recherche d'idées, avis sur une idée du dirigeant.
 
-## Règles de la fiche (à ajouter à la réponse complète)
+## Règles de la fiche
 
-1. **Brief minimal avant les idées** : objectif observable, cible, message unique, preuve, contraintes. Ce que le dirigeant n'a pas dit se pose en hypothèse en une ligne ; ne pas exiger le brief avant de répondre.
+1. **Brief minimal avant les idées** : objectif observable, cible, message unique, preuve, contraintes. Ce que le dirigeant n'a pas dit se pose en hypothèse ; le brief n'est pas un préalable exigé de lui.
 2. **Tri écrit** : cinq critères (sert l'objectif, preuve possible, reconnaissable comme venant de cette marque, tenable en capacité et en coût, légal) avec oui, non, à vérifier ; jamais de note chiffrée inventée. Éliminer d'abord sur preuve, légalité et capacité.
-3. **Une promesse se prouve.** Une mention de provenance ou de qualité (« fermier », « artisanal », « de la ferme »), une comparaison de prix, un avantage de santé ou de sommeil, un jeu avec lot : à vérifier avant diffusion à la source officielle (service-public.gouv.fr, economie.gouv.fr, Légifrance) ou auprès d'un professionnel ; ne pas citer d'article de loi non relu. Un lot gagné par hasard ou lié à un achat est un risque de loterie : renvoyer à `reseaux-sociaux-fr`.
+3. **Une promesse se prouve.** Une mention de provenance ou de qualité (« fermier », « artisanal », « de la ferme »), une comparaison de prix, un avantage de santé ou de sommeil, un jeu avec lot : à vérifier avant diffusion à la source officielle (service-public.gouv.fr, economie.gouv.fr, Légifrance) ou auprès d'un professionnel ; ne pas citer d'article de loi non relu. Un tirage au sort promotionnel, même lié à un achat, est licite s'il n'est pas déloyal, notamment mensonger (Code de la consommation, article L121-20, cité par la réponse ministérielle du 16/05/2017) : pour les autres règles du jeu, renvoyer à `reseaux-sociaux-fr`.
 4. **Dans une idée de remise ou de cadeau** : chiffrer son coût par client avec la formule de la marge, sinon dire que cela reste à chiffrer.
 5. **Reconnaissance de la marque** : une idée forte que personne ne rattache à la marque est du budget perdu ; demander que le nom, les couleurs ou le geste reconnaissable de la marque y soient.
-6. **Un avis sur l'idée du dirigeant** commence par un verdict franc (garder, corriger, abandonner), les forces et faiblesses, des reformulations rédigées, puis la charge réelle (temps et coût par pièce) et un test.
+6. **Un avis sur l'idée du dirigeant** repose sur un verdict franc (garder, corriger, abandonner), les forces et faiblesses, des reformulations rédigées, la charge réelle (temps et coût par pièce) et un test.
 7. **Une séance d'équipe** : brief écrit diffusé avant, idées écrites seul puis partagées, critique reportée, tri sur critères écrits avant de voir les idées, regard extérieur (client fidèle, revendeur, voisin), une ou deux idées retenues avec un responsable et une date, compte rendu dans la journée.
 8. **Copier une campagne concurrente** : voir le droit ci-dessous, seulement si la question le porte.
 
-## Le test écrit d'avance (fin de tout conseil)
+## Le test écrit d'avance
 
-Terminer par un test : l'hypothèse, le **geste observable** (un achat, une réservation, un devis demandé, pas « de l'intérêt »), la mesure, la durée, puis trois issues avec seuils dérivés des chiffres du dirigeant :
+Une campagne se juge par un test écrit d'avance : l'hypothèse, le **geste observable** (un achat, une réservation, un devis demandé, pas « de l'intérêt »), la mesure, la durée, puis trois issues avec seuils dérivés des chiffres du dirigeant :
 - **point mort** : coût total de la campagne ÷ marge par vente = nombre de gestes à atteindre ;
 - **projection** : gestes observés à la moitié de la durée × 2 ;
 - **continuer** si la projection atteint le point mort ; **arrêter** si elle ne couvre même pas le coût déjà dépensé ÷ marge par vente ; **second tour** entre les deux, en ne changeant qu'une variable (message, canal ou offre).
-Si la marge n'est pas connue, dire que le seuil se fixe dès qu'elle l'est, sans en inventer une.
+Si la marge n'est pas connue, le seuil se fixe dès qu'elle l'est, sans en inventer une.
 
-## Chercher en ligne (au plus trois faits)
+## Chercher en ligne
 
-Valent une recherche : le prix public des alternatives que le dirigeant nomme ; une date officielle (calendrier du secteur, événement local) ; une règle de droit relue sur site officiel. Chaque fait est daté. Aucune conclusion sur un extrait de recherche ou un blog ; un chiffre de marché sans source primaire ne se donne pas.
+Valent une recherche : le prix public des alternatives que le dirigeant nomme ; une date officielle (calendrier du secteur, événement local) ; une règle de droit relue sur site officiel. Chaque fait est daté. Un extrait de recherche ou un blog ne fonde aucune conclusion ; un chiffre de marché sans source primaire ne se donne pas.
 
-## Les auteurs : ce qu'il faut savoir sans les citer
+## Les auteurs : ce qu'il faut savoir
 
-Lus : Young (« A Technique for Producing Ideas », éd. 2003), Osborn (« Your Creative Power », 1948), de Bono (« Serious Creativity », 1992, par chapitres), Sutherland (conférences TED 2009 et 2011), Romaniuk (institut Ehrenberg-Bass, billet de septembre 2026). Non lus : « Alchemy », « How Brands Grow », « Lateral Thinking », l'article d'Eberle sur SCAMPER. Les citer seulement si l'écart change la décision :
+Lus : Young (« A Technique for Producing Ideas », éd. 2003), Osborn (« Your Creative Power », 1948), de Bono (« Serious Creativity », 1992, par chapitres), Sutherland (conférences TED 2009 et 2011), Romaniuk (institut Ehrenberg-Bass, billet de septembre 2026). Non lus : « Alchemy », « How Brands Grow », « Lateral Thinking », l'article d'Eberle sur SCAMPER. Leurs écarts qui changent la décision :
 - **Seul ou à plusieurs** : Osborn veut la séance de groupe, de Bono et Young admettent le travail seul. Conséquence : une équipe de cinq produit mieux en écrivant seule d'abord ; une personne seule peut se faire relancer par l'assistant.
 - **Quand juger** : Osborn reporte la critique après la production ; de Bono veut une idée logique après coup. Conséquence : trier sur critères écrits, pas à l'instinct.
 - **Où naît l'idée** : Sutherland dans le changement de cadre de perception (changer le contexte plutôt que le produit), Romaniuk dans le renforcement des actifs de la marque. Conséquence : quand l'idée est une rupture mais que la marque n'est plus reconnue, garder l'actif.
@@ -83,7 +172,19 @@ Le détail est dans la fiche annexe des désaccords. La fiche ne tranche pas ent
 
 ## Ce que dit le droit sur copier une idée de la concurrence
 
-À n'évoquer que si la question porte sur copier ou s'inspirer d'une campagne concurrente, une comparaison ou une promesse sans preuve ; sinon ne pas l'ajouter, et ne pas l'appliquer à une simple référence (un événement, une fête locale, une équipe sportive) qui n'est pas un concurrent. Une pratique commerciale est trompeuse si elle crée une confusion avec un bien ou un service, une marque, un nom commercial ou un autre signe distinctif d'un concurrent (Code de la consommation, article L121-2, 1°). Est réputé trompeur le fait de promouvoir un produit ou un service similaire à celui d'un fournisseur clairement identifié pour inciter délibérément le consommateur à croire qu'il vient de ce fournisseur (article L121-4, 13°). Une pratique trompeuse est punie de 2 ans d'emprisonnement et 300 000 euros d'amende, et de 5 ans et 750 000 euros par un service de communication au public en ligne (article L132-2, version du 12/05/2024). Donner les deux articles et la peine en une phrase seulement pour « copier ou s'inspirer d'une campagne concurrente ». La protection d'une création par le droit d'auteur, les marques ou les dessins et modèles est à confier à un conseil en propriété intellectuelle.
+Ce droit concerne le fait de copier ou de s'inspirer d'une campagne concurrente, une comparaison ou une promesse sans preuve ; il ne s'applique pas à une simple référence (un événement, une fête locale, une équipe sportive) qui n'est pas un concurrent. Une pratique commerciale est trompeuse si elle crée une confusion avec un bien ou un service, une marque, un nom commercial ou un autre signe distinctif d'un concurrent (Code de la consommation, article L121-2, 1°). Est réputé trompeur le fait de promouvoir un produit ou un service similaire à celui d'un fournisseur clairement identifié pour inciter délibérément le consommateur à croire qu'il vient de ce fournisseur (article L121-4, 13°). Une pratique trompeuse est punie de 2 ans d'emprisonnement et 300 000 euros d'amende, de 3 ans si elle a été suivie d'un contrat, et de 5 ans et 750 000 euros si elle est commise en ligne ou par un support numérique ou électronique (article L132-2, selon la [réponse ministérielle, JO Sénat du 11/09/2025, question 04636](https://www.senat.fr/questions/base/2025/qSEQ250504636.html) ; lu le 25/12/2026). La protection d'une création par le droit d'auteur, les marques ou les dessins et modèles est à confier à un conseil en propriété intellectuelle.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Un tirage au sort promotionnel réservé aux acheteurs n'est pas interdit du seul fait de l'obligation d'achat : il n'est illicite que s'il est déloyal, notamment mensonger, c'est-à-dire contraire à la diligence professionnelle et de nature à altérer sensiblement le choix du consommateur ([réponse ministérielle, JO du 25/11/2014, question 60914](https://questions.assemblee-nationale.fr/q14/14-60914QE.htm) ; [réponse ministérielle, JO du 16/05/2017, question 101617](https://questions.assemblee-nationale.fr/q14/14-101617QE.htm), qui cite l'article L121-20 du Code de la consommation ; lu le 25/12/2026). Un jeu trompeur expose aux peines de la pratique commerciale trompeuse : 2 ans d'emprisonnement et 300 000 euros d'amende. L'emprisonnement passe à 3 ans si la pratique a été suivie d'un contrat, par exemple une vente. Les peines passent à 5 ans et 750 000 euros si elle est commise en ligne ou par un support numérique ou électronique (article L132-2, selon la [réponse ministérielle, JO Sénat du 11/09/2025, question 04636](https://www.senat.fr/questions/base/2025/qSEQ250504636.html) ; lu le 25/12/2026). L'obligation d'achat, le lot, les dates et le tirage s'annoncent clairement.
+- Un SMS ou un courriel promotionnel à un particulier suppose son consentement préalable (case non précochée), sauf s'il est déjà client après un achat ou une prestation réelle (un simple compte ne suffit pas), s'il a été informé et a pu refuser dès la collecte de ses coordonnées, et si le message porte sur des produits ou services similaires de la même entreprise, pas sur les offres d'un partenaire. Chaque message nomme l'entreprise et permet de refuser simplement les suivants. Pour des professionnels, le consentement n'est pas exigé si le message concerne leur métier, s'ils sont informés et s'ils peuvent refuser ([CNIL, prospection par courriel et SMS](https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel) et [CNIL, communications aux prospects et clients](https://www.cnil.fr/fr/communication-electronique-quelles-regles), pages du 10/06/2026, lu le 25/12/2026).
+- Annoncer un concours ou un lot sans attribuer le prix décrit ou un équivalent raisonnable est réputé trompeur en toutes circonstances ([directive 2005/29/CE, annexe I, point 19](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32005L0029) ; Code de la consommation, article L121-4, 18°, selon la [fiche de l'Institut national de la consommation du 02/06/2019](https://www.inc-conso.fr/content/les-pratiques-commerciales-deloyales) ; lu le 25/12/2026). Ces textes ne prévoient aucune exception pour une campagne qui vend moins que prévu : le prix entier du lot est donc un coût fixe, à compter dans le point mort.
+- Les soldes d'hiver 2027 vont du mercredi 6 janvier à 8 h au mardi 9 février inclus : un arrêté du 22 décembre 2026 a porté leur durée, à titre exceptionnel, de quatre à cinq semaines, et tout calendrier, affiche ou message préparé avant cette date sur une fin au 2 février est à reprendre pour profiter de la semaine supplémentaire. Le calendrier diffère dans certains territoires (du samedi 2 janvier au vendredi 5 février inclus en Meurthe-et-Moselle, Meuse, Moselle, Vosges et Guadeloupe ; autres dates ailleurs outre-mer) et la vente en ligne suit le calendrier national ([Service-Public Entreprendre, mis à jour le 23/12/2026](https://entreprendre.service-public.gouv.fr/actualites/A17952) ; [Direction générale des entreprises, mis à jour le 23/12/2026](https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-soldes) ; lu le 25/12/2026).
+- Dans une campagne de soldes, seuls les articles proposés à la vente et payés au fournisseur depuis au moins un mois au premier jour des soldes peuvent être soldés : tout arrivage plus récent sort du portant soldé et des messages (il peut être vendu à côté, sans le mot « soldes »), et un article épuisé ne peut pas être réapprovisionné pour être vendu au prix soldé. Solder des marchandises détenues depuis moins d'un mois est puni d'une amende de 15 000 € pour un entrepreneur individuel et de 75 000 € pour une société ([Service-Public Entreprendre, Soldes : règles à respecter, vérifié le 21/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F24037) ; [justice.fr, même fiche](https://www.justice.fr/fiche/soldes-regles-respecter) ; pour le paiement, [Institut national de la consommation](https://www.inc-conso.fr/content/promotions-et-soldes-une-difference) ; lu le 25/12/2026).
+- Depuis le 11 août 2026, appeler un particulier pour lui vendre quelque chose est interdit par principe dans tous les secteurs (Bloctel a disparu), sauf s'il a donné avant l'appel un accord libre, spécifique, éclairé et exprimé par un acte positif clair, ou si l'appel concerne un contrat en cours et que l'offre a un rapport avec l'objet de ce contrat (produit ou service complémentaire, amélioration du service). Un accord général ne suffit pas : la demande d'accord indique qui appellera, pour quels biens ou services, pour quelle durée (un an au maximum), et que le client peut retirer son accord ou en obtenir la preuve. Dans trois secteurs, l'accord ne suffit pas : pour la rénovation énergétique, l'adaptation des logements à la perte d'autonomie et le compte personnel de formation (CPF), le démarchage téléphonique est interdit, sauf dans deux cas (Code de la consommation, article L223-1 ; Code du travail, article L6323-8-1 pour le CPF). Premier cas : l'appel s'inscrit dans un contrat en cours et se rapporte à son objet ou, pour le CPF, dans une formation en cours. Second cas : rappeler un particulier qui a explicitement demandé une information, dans les 5 jours ouvrables et seulement sur les biens ou services pour lesquels il a demandé à être appelé. Ailleurs, une campagne d'appels se limite aux clients sous contrat en cours, pour une offre liée à ce contrat, et à ceux dont l'accord est prouvé : contrairement au courriel ou au SMS, avoir déjà été client ne suffit pas, et un ancien client dont la prestation est terminée ne s'appelle pas sans accord préalable ([Service-Public Entreprendre](https://entreprendre.service-public.gouv.fr/actualites/A19003) ; [CNIL, prospection commerciale par téléphone](https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles) ; lu le 25/12/2026).
+- Même autorisés, les appels commerciaux à des particuliers ne se passent que du lundi au vendredi, de 10 h à 13 h et de 14 h à 20 h : jamais le samedi, le dimanche ni un jour férié, sauf si la personne a expressément accepté d'être appelée à une date et une heure précises hors de ces plages. Le plan daté d'une campagne d'appels se cale sur ces créneaux ([Service-Public](https://www.service-public.gouv.fr/particuliers/actualites/A19003) ; [CNIL](https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles) ; lu le 25/12/2026).
+- Un contrat conclu depuis le 11 août 2026 à la suite d'un appel commercial qui ne respecte pas ces règles n'est pas valable : le professionnel risque d'exécuter la prestation sans pouvoir en défendre le prix. C'est à lui de prouver l'accord du client, qui vaut un an au maximum, ne se renouvelle pas tacitement et peut être retiré à tout moment, même à l'oral ; la preuve se conserve au moins trois ans à compter du recueil ([Service-Public](https://www.service-public.gouv.fr/particuliers/actualites/A19003) ; [CNIL](https://cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles) ; lu le 25/12/2026).
+- Quand une fête où l'on offre (Saint-Valentin, fête des Mères, Noël) tombe un jour de fermeture ou de capacité déjà pleine, un bon cadeau vendu avant la fête capte la vente sans charge ce jour-là et permet de proposer la prestation sur un créneau creux. Si l'entreprise facture la TVA, tout dépend du bon. Si le lieu et le taux sont connus à l'émission (bon à usage unique : une prestation précise, ou un montant à dépenser sur des produits ou services tous au même taux), la TVA est due dès la vente du bon et n'est pas remboursée s'il n'est jamais utilisé. Sinon (bon à usages multiples : par exemple un montant à dépenser sur des produits à taux différents), la vente du bon n'est pas soumise à la TVA : elle n'est due qu'à l'utilisation, et rien n'est dû sur un bon périmé ([BOFiP, BOI-TVA-CHAMP-10-10-40-50, version du 14/02/2024](https://bofip.impots.gouv.fr/bofip/11738-PGP.html) ; [BOFiP, BOI-TVA-BASE-20-40, version du 18/01/2023](https://bofip.impots.gouv.fr/bofip/127-PGP.html) ; Code général des impôts, article 256 ter ; lu le 25/12/2026).
 
 ## Pièges fréquents
 
@@ -98,7 +199,7 @@ Le détail est dans la fiche annexe des désaccords. La fiche ne tranche pas ent
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit, et les formules ci-dessus se font sur les chiffres que le dirigeant donne. Une idée est utile ou non pour un brief, jamais vraie ou fausse. Répondre d'abord avec ce que l'on a, marquer chaque hypothèse « à confirmer », puis poser la question décisive ; une réponse vide est un échec.
+Fiche sans calcul dédié : la méthode suffit, et les formules ci-dessus se font sur les chiffres que le dirigeant donne. Une idée est utile ou non pour un brief, jamais vraie ou fausse.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -111,21 +212,12 @@ Si votre compte donne accès à la mémoire, la lire d’abord avec l'outil `ori
 2. **Ne jamais inventer** : ni résultat de campagne, ni chiffre d'audience, ni citation d'auteur ; rien n'est présenté comme déjà fait par l'entreprise si la mémoire et la personne ne le disent pas.
 3. **Prévenir** quand une règle vient de changer.
 
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
-
 ## Quatre usages
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« c'est quoi un brief créatif ? », « comment organiser une séance ? ») | Réponse complète d'abord, puis le fait décisif et le calcul ou le test | mémoire en lecture si disponible |
-| Objectif précis (« des idées pour ma campagne de lancement ») | Lire la mémoire, réponse complète avec recommandation, hypothèses en une ligne, test écrit d'avance, puis la question décisive | `originskill_memoire_lire` |
+| Question simple (« c'est quoi un brief créatif ? », « comment organiser une séance ? ») | Répondre à la question, avec le calcul ou le test quand ils servent | mémoire en lecture si disponible |
+| Objectif précis (« des idées pour ma campagne de lancement ») | Lire la mémoire ; recommandation et test écrit d'avance | `originskill_memoire_lire` |
 | Suivre une méthode (« guide-moi ») | Proposer brief puis moisson, ou changer d'angle ; la personne choisit le rythme | selon l'étape |
 | Explorer (« Sutherland ou de Bono ? ») | Voix des auteurs côte à côte, sans trancher à sa place | aucun |
 
@@ -139,7 +231,7 @@ La fiche ne produit aucun fichier : brief et idées restent dans la conversation
 
 ## Ce qui n'est pas relevé
 
-Les travaux sur l'efficacité des campagnes (Binet et Field), les tests de créativité et la comparaison d'efficacité des méthodes (aucune n'est prouvée meilleure ici), la protection d'une création, les règles propres à certains secteurs (santé, alcool, jeux d'argent), la publicité comparative (`analyse-concurrence-fr`) et l'influence commerciale (`reseaux-sociaux-fr`). Pour chacun, le dire et orienter vers un conseil adapté avant diffusion d'une campagne à risque.
+Les travaux sur l'efficacité des campagnes (Binet et Field), les tests de créativité et la comparaison d'efficacité des méthodes (aucune n'est prouvée meilleure ici), la protection d'une création, les règles propres à certains secteurs (santé, alcool, jeux d'argent), la publicité comparative (`analyse-concurrence-fr`) et l'influence commerciale (`reseaux-sociaux-fr`). Pour chacun, orienter vers un conseil adapté avant diffusion d'une campagne à risque.
 
 ## Annexes
 

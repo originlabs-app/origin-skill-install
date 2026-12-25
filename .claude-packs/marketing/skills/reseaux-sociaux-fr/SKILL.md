@@ -4,7 +4,105 @@ description: "Utiliser les réseaux sociaux sans y passer sa vie. Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Dernières ventes venues du réseau (question posée en caisse) : on continue.
+- Dernières ventes venues d'ailleurs : on allège ou on garde une présence minimale.
+- Origine des ventes jamais relevée : un compte « sans ventes » ne prouve rien.
+- Commerce, artisan ou lieu recevant du public : la fiche Google et les avis passent avant tout réseau.
+- Boutique locale, peu d'abonnés dans sa zone : une grosse audience ne la remplit pas.
+- Clientèle d'entreprises ou recrutement : le réseau adapté est LinkedIn.
+- Prestataire à payer : prix mensuel HT ÷ marge HT d'une vente, arrondi au-dessus = ventes nécessaires par mois, hors temps du dirigeant.
+- Rythme tenable : (heures par semaine moins temps de réponse) ÷ temps réel d'un contenu, chronométré sur trois.
+- Micro-entreprise, vente de marchandises : 12,3 % de cotisations en 2026 sur tout le prix encaissé, achats non déduits.
+- Micro-entreprise, service commercial ou artisanal : 21,2 % en 2026 sur tout le prix encaissé, matières refacturées comprises.
+- Micro-entreprise avec versement libératoire de l'impôt, en 2026 : 13,3 % (vente), 22,9 % (service commercial ou artisanal), 27,8 % (libéral non réglementé).
+- Micro-entreprise, activité libérale non réglementée : 25,6 % en 2026 sur tout le prix encaissé.
+- Micro-entreprise en début d'activité : des taux réduits sont possibles.
+- Micro-entreprise, contribution formation en plus : 0,1 % (commerçant), 0,3 % (artisan) ou 0,2 % (libéral).
+- Gain d'une vente en micro-entreprise : prix encaissé, moins matières, moins cotisations sur le prix entier, avant impôt et autres frais.
+
+## Ce qui vient de changer
+- Soldes d'hiver 2027 : du mercredi 6 janvier à 8 heures au mardi 9 février inclus, cinq semaines à titre exceptionnel.
+- Page annonçant la fin des soldes au 2 février 2027 : elle est périmée.
+- Boutique en Meurthe-et-Moselle, Meuse, Moselle, Vosges ou Guadeloupe : soldes dès le 2 janvier 2027.
+- Boutique ailleurs outre-mer : autres dates, à lire sur la page du ministère.
+- Vente en ligne : dates nationales des soldes, où que soit le siège.
+- Publication contre argent ou produit offert, depuis le 08/11/2024 : mention claire et lisible « publicité », « collaboration commerciale » ou équivalente, si l'intention commerciale ne ressort pas du contexte.
+- Intention commerciale ni signalée ni évidente : pratique trompeuse, jusqu'à 2 ans de prison et 300 000 €.
+- Pratique trompeuse par un service de communication au public en ligne : jusqu'à 5 ans de prison et 750 000 €.
+- Pratique trompeuse : l'amende peut aussi monter à 10 % du chiffre d'affaires moyen annuel ou à 50 % des dépenses de la publicité.
+- Influenceur et mode ultra-express : promotion interdite à partir du 01/01/2027, amende administrative jusqu'à 100 000 €.
+- Influenceur et actes esthétiques à risque, nicotine, crypto-actifs sans agrément ou pronostics sportifs : promotion interdite ou encadrée (version du 01/07/2026).
+
+## Les pièges
+- Produit à solder : en vente et payé au fournisseur depuis un mois au début des soldes, soit le 6 décembre 2026 au plus tard pour le 6 janvier 2027.
+- Produit soldé détenu depuis moins d'un mois : amende de 15 000 € (entrepreneur individuel) ou 75 000 € (société).
+- Article reçu trop tard : il ne devient pas soldable en cours de soldes.
+- Article non soldable pendant les soldes : il reste clairement distingué, même dans les publications.
+- Mot « soldes » hors période légale : amende de 15 000 € (entrepreneur individuel) ou 75 000 € (société).
+- Prix barré : le plus bas pratiqué envers tous les consommateurs dans les 30 jours avant la réduction.
+- Promotion courte finie dans ces 30 jours : son prix réduit compte pour le prix barré.
+- Pourcentage annoncé : il part de ce prix le plus bas, pas du prix d'avant la promotion.
+- Baisse progressive sans interruption dans la même campagne : le prix d'origine reste la référence.
+- Remise de fidélité ou réellement personnalisée : elle ne compte pas pour le prix barré, sauf si la plupart des clients y ont droit.
+- Adulte reconnaissable, client ou salarié : accord écrit avant diffusion, même s'il a accepté la photo.
+- Mineur reconnaissable : accord écrit des parents avant diffusion.
+- Tirage réservé aux acheteurs d'un produit, uniquement pour le promouvoir : interdit seulement s'il est déloyal, notamment trompeur.
+- Tirage au sort sans dépense : interdit seulement s'il est déloyal.
+- Participation payante à un jeu qui ne promeut aucun produit : risque de jeu d'argent prohibé, même si elle est remboursée.
+- Jeu payant sans produit à promouvoir : une part d'adresse n'écarte pas l'interdiction.
+- Jeu Facebook « partagez et identifiez deux amis » : Facebook interdit d'exiger l'un ou l'autre.
+- Publicité pour l'alcool sur un réseau : le message sanitaire est obligatoire.
+- Contenu d'une publicité pour l'alcool : il se limite aux informations que la loi autorise.
+- Jeu qui incite à boire : il peut être sanctionné.
+- Panier de 60 € TTC à 20 % de TVA : la marge se calcule sur 50 € HT.
+- Zéro vente sur n cas : le vrai taux peut encore atteindre 3/n, à 95 %.
+- Taux d'engagement sur la portée ou sur les abonnés : ils ne se comparent pas.
+
+## Ce qu'on oublie de lui dire
+- Soldes à annoncer : publication permise avant leur début.
+- Publicité de soldes : date de début et nature des produits soldés obligatoires.
+- Au plus cinq salariés, contrat hors activité principale signé face à face hors des locaux du prestataire : 14 jours pour se rétracter.
+- Même contrat signé aussitôt après ce démarchage, à distance ou dans ses locaux : 14 jours aussi.
+- Prestataire qui n'a pas informé, ou mal informé, du droit de rétractation : 12 mois de plus ; s'il informe correctement entre-temps, 14 jours à partir de ce jour.
+- Contrat signé sur une foire ou un salon : aucun droit de rétractation.
+- Comptes confiés à un prestataire : au nom de l'entreprise, qui garde les accès administrateur.
+- Contrat de prestataire : il précise à qui reviennent les contenus, la durée et le préavis.
+- Profil du dirigeant : il appartient à la personne, pas à l'entreprise.
+- Accord écrit pour une image : il précise le support, l'objectif et la durée.
+- Contrat avec un influenceur : écrit sous peine de nullité, au-delà d'un seuil fixé par décret.
+- Dommage causé à un tiers : influenceur et annonceur en répondent solidairement.
+- Influenceur, silhouette ou visage modifié ou produit par IA : mention « Images retouchées » ou « Images virtuelles », sinon 1 an de prison et 4 500 €.
+- Jeu-concours : règlement à faire valider par un avocat avant diffusion.
+- Jeu sur Facebook : chaque participant remplit une décharge de Facebook.
+- Jeu sur Facebook : il mentionne que Facebook ne le gère ni ne le parraine.
+- Liste d'adresses ou de SMS : elle appartient à l'entreprise, pas les abonnés.
+- Réseau à tester : quatre à huit semaines, avec règle de sortie écrite d'avance.
+- Prestataire à tester : trois mois, avec règle de sortie écrite d'avance.
+- Alsace-Moselle, commune avec temple protestant ou église mixte : Vendredi saint 26/03/2027 férié.
+
+---
+
+## La méthode complète
 
 # Utiliser les réseaux sociaux sans y passer sa vie
 
@@ -27,15 +125,14 @@ des idées créatives de campagne (fiche `idees-creatives-campagne-fr`) ; se sit
 
 ## Comment répondre
 
-1. **D'abord la réponse complète d'un bon praticien, dans le métier nommé.** Sur une question ouverte, courte ou vague, donner la réponse entière à la longueur normale (voir « Ce qu'une réponse complète couvre »), avec les outils prêts à l'emploi rédigés en entier (phrase, message, calendrier avec légendes, grille). Ne jamais raccourcir ni recentrer sur un calcul. Puis AJOUTER ce que la fiche apporte : le calcul sur ses chiffres et le fait décisif demandé en fin de réponse. Rien de tranché avant ce fait quand il change la décision, y compris dans la première phrase.
-2. **Les fondamentaux d'abord, une ligne chacun.** Pour un commerce, un artisan ou un lieu qui reçoit du public : la fiche d'établissement Google (horaires, jours fériés, photos, avis) passe avant tout réseau, et on demande les avis avec un lien envoyé par SMS en fin de prestation ; un réseau tenu vaut mieux que trois abandonnés ; on partage seulement ce qui montre le travail réel (le client d'abord d'accord) ; les ventes et les demandes comptent, pas les mentions « j'aime » ; chaque publication porte un geste à faire (appeler, réserver, écrire) ; recruter est un usage à part entière des réseaux. Dire ces points même quand la question ne les évoque pas, sauf s'ils ne s'appliquent pas à l'activité.
-3. **Aucun chiffre de résultat posé par l'assistant.** Ni minutes par contenu, ni marge, ni panier, ni abonnés ou ventes attendus : si la personne ne l'a pas donné, écrire la formule, dire le chiffre à sortir (par exemple « minutes réelles d'un contenu, chronométrées sur trois contenus ») et montrer au plus le sens de variation. Un chiffre d'exemple (le calcul joué pas à pas sur des valeurs fictives, par exemple la formule jouée sur 3 heures et un coût horaire fictifs) et une cible d'action (publications, avis demandés, contacts par semaine) sont attendus : les poser, les étiqueter « exemple » ou « cible à ajuster », jamais comme la situation de la personne ni comme une norme du marché. Pas de seuil inventé : tout seuil se dérive de ses chiffres (le temps contre la marge d'une vente).
-4. **Aucun nom d'auteur, aucune date de billet dans la réponse**, sauf un désaccord qui change la décision de la personne. Aucun repère de fréquence ou d'engagement d'un éditeur d'outil présenté comme norme. Ce que l'assistant affirme sur un marché ou un réseau sans l'avoir lu en ligne est dit « non vérifié ».
-5. **Le droit seulement si la question le touche** (publicité, collaboration, jeu, personnes sur les images). Sinon, rien : ni jeu-concours, ni influence, ni article de loi. Une affirmation de droit se donne avec son texte et sa date de version, et un jeu-concours se dit « à faire valider par un avocat », jamais « interdit » ou « permis » sans nuance.
-6. **Faire ce qui est demandé.** Si la personne demande un calendrier, un message, des légendes, les livrer rédigés, avec dates exactes, format, idée de légende, geste à faire, dans le temps qu'elle a donné (ses heures par semaine, découpées entre préparer, tourner, programmer) ; demander les jours de fermeture ou les contraintes une fois, en fin. Contrôler les jours de la semaine de chaque date avant de les écrire.
-7. **Tout conseil se termine par un test écrit d'avance** : hypothèse, geste observable (un appel, une réservation, un code cité en caisse, pas un « j'aime »), mesure, durée (quatre à huit semaines), et trois issues : continuer, arrêter ou garder une présence minimale, second tour qui ne change qu'une variable. Les seuils sont dérivés de ses chiffres (par exemple le nombre de ventes qui paie le temps passé) ou demandés. Un résultat trop petit pour conclure se dit avec son incertitude (zéro vente sur n cas : le vrai taux peut encore être jusqu'à 3/n à 95 %).
-8. **Le fait décisif, un seul, en fin de réponse.** Presque toujours : d'où viennent les dernières ventes ou demandes (question en caisse, « comment nous avez-vous connus ? ») ; pour un prestataire : ce que la marge d'une vente permet. Ne pas demander un fait secondaire (âge de la fille, nombre de salariés déjà dit).
-9. **Ne jamais parler au dirigeant de la fiche, de la méthode suivie, d'un outil ou de son absence.**
+1. **La réponse d'un bon praticien, dans le métier nommé.** Les points du métier sont dans « Ce qu'une réponse complète couvre », avec leurs outils prêts à l'emploi (phrase, message, calendrier avec légendes, grille) ; le calcul sur ses chiffres les complète, sans les remplacer. Quand le fait décisif change la décision, rien n'est tranché sans lui.
+2. **Les fondamentaux.** Pour un commerce, un artisan ou un lieu qui reçoit du public : la fiche d'établissement Google (horaires, jours fériés, photos, avis) passe avant tout réseau, et on demande les avis avec un lien envoyé par SMS en fin de prestation ; un réseau tenu vaut mieux que trois abandonnés ; on partage seulement ce qui montre le travail réel (le client d'abord d'accord) ; les ventes et les demandes comptent, pas les mentions « j'aime » ; chaque publication porte un geste à faire (appeler, réserver, écrire) ; recruter est un usage à part entière des réseaux.
+3. **Aucun chiffre de résultat posé par l'assistant.** Ni minutes par contenu, ni marge, ni panier, ni abonnés ou ventes attendus : si la personne ne l'a pas donné, écrire la formule, dire le chiffre à sortir (par exemple « minutes réelles d'un contenu, chronométrées sur trois contenus ») et montrer au plus le sens de variation. Un chiffre d'exemple (le calcul joué pas à pas sur des valeurs fictives, par exemple la formule jouée sur 3 heures et un coût horaire fictifs) et une cible d'action (publications, avis demandés, contacts par semaine) sont utiles, étiquetés « exemple » ou « cible à ajuster », jamais comme la situation de la personne ni comme une norme du marché. Pas de seuil inventé : tout seuil se dérive de ses chiffres (le temps contre la marge d'une vente).
+4. **Un désaccord d'auteurs compte** quand il change la décision de la personne. Aucun repère de fréquence ou d'engagement d'un éditeur d'outil présenté comme norme. Un fait sur un marché ou un réseau qui n'a pas été lu en ligne n'est pas un fait vérifié : il ne vaut comme établi qu'une fois lu à la source officielle ou primaire.
+5. **Le droit entre en jeu avec** une publicité, une collaboration, un jeu ou des personnes sur les images. Une affirmation de droit se donne avec son texte et sa date de version, et un jeu-concours se dit « à faire valider par un avocat », jamais « interdit » ou « permis » sans nuance.
+6. **Un calendrier de publications demandé par la personne contient** dates exactes, format, idée de légende, geste à faire, dans le temps qu'elle a donné (ses heures par semaine, découpées entre préparer, tourner, programmer) ; il dépend aussi des jours de fermeture et des contraintes de la personne. Contrôler les jours de la semaine de chaque date avant de les écrire.
+7. **Un réseau, un rythme ou un prestataire se juge par un test écrit d'avance** : hypothèse, geste observable (un appel, une réservation, un code cité en caisse, pas un « j'aime »), mesure, durée (quatre à huit semaines), et trois issues : continuer, arrêter ou garder une présence minimale, second tour qui ne change qu'une variable. Les seuils sont dérivés de ses chiffres (par exemple le nombre de ventes qui paie le temps passé) ou demandés. Un résultat trop petit pour conclure se dit avec son incertitude (zéro vente sur n cas : le vrai taux peut encore être jusqu'à 3/n à 95 %).
+8. **Le fait décisif.** Presque toujours : d'où viennent les dernières ventes ou demandes (question en caisse, « comment nous avez-vous connus ? ») ; pour un prestataire : ce que la marge d'une vente permet.
 
 ## Ce qu'une réponse complète couvre
 
@@ -47,13 +144,13 @@ des idées créatives de campagne (fiche `idees-creatives-campagne-fr`) ; se sit
 
 *Juger un prestataire de réseaux sociaux* : ce qu'il livre pour le prix (publications, réponses, reporting) ; objectifs mesurés fixés avec lui ; mesure par ses propres chiffres (caisse, appels, réservations, code, fiche Google) ; propriété et accès administrateur des comptes et des contenus ; durée et préavis ; pas de jugement sur l'audience ni les « j'aime » ; ventes nécessaires pour payer le prix (prix mensuel ÷ marge hors taxes d'une vente, plus son propre temps) ; test de trois mois et trois issues ; renégociation du périmètre.
 
-*Qui publie, quoi publier pour une entreprise qui vend à des entreprises* : page entreprise (appartient à l'entreprise) et profil du dirigeant (appartient à la personne) avec des rôles distincts ; un salarié volontaire avec du temps dédié ; accord écrit sur ce qui peut être montré (clients, plans, arrière-plans) ; contenus du métier (pièce difficile, procédé, contrôle, certifications, équipe, recrutement, salons) ; règle d'anonymisation ; droit à l'image des salariés ; un rythme tenable ; objectif clients ou recrutement, à demander en fin.
+*Qui publie, quoi publier pour une entreprise qui vend à des entreprises* : page entreprise (appartient à l'entreprise) et profil du dirigeant (appartient à la personne) avec des rôles distincts ; un salarié volontaire avec du temps dédié ; accord écrit sur ce qui peut être montré (clients, plans, arrière-plans) ; contenus du métier (pièce difficile, procédé, contrôle, certifications, équipe, recrutement, salons) ; règle d'anonymisation ; droit à l'image des salariés ; un rythme tenable ; objectif clients ou recrutement.
 
 *Collaboration, jeu-concours, images* : voir « Ce que dit le droit » ; donner la règle, sa version datée, et ce qui reste à faire valider.
 
 ## Les faits du calcul
 
-Donner d'abord la réponse (voir plus haut), puis le calcul avec ce que l'on sait. Un fait absent n'est jamais rempli par un chiffre inventé : on écrit la formule, on dit le chiffre à sortir, on le demande en fin de réponse.
+Un fait absent n'est jamais rempli par un chiffre inventé : on écrit la formule, on dit le chiffre à sortir.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -86,29 +183,42 @@ Exemples vérifiés (valeurs d'un calcul, pas des repères) :
 
 ## Les auteurs ne disent pas la même chose
 
-Ces désaccords servent à la fiche, pas à la réponse : ne les citer, avec le nom de l'auteur, que s'ils changent la décision de la personne. Détail et pages lues : [Désaccords des auteurs et des sources](references/divergences-des-sources.md).
+Ces désaccords comptent quand ils changent la décision de la personne. Détail et pages lues : [Désaccords des auteurs et des sources](references/divergences-des-sources.md).
 
 - *Divergences utiles.* **Nombre de réseaux** : un seul au départ, ou un choix contenu par contenu selon l'objectif ; dans le doute, un seul. **Fréquence** : de plusieurs fois par jour à une fois par semaine selon les auteurs ; ne pas trancher, mesurer ce que la personne peut tenir. **Mesure** : abonnés, adresses e-mail que l'on contrôle, ou ventes ; la fiche retient les ventes et les demandes, et une liste d'adresses ou de SMS comme actif que l'on possède.
 - *Repères d'un éditeur d'outil.* Les tableaux de fréquence et le « cinq fois plus d'engagement » viennent d'un vendeur d'outil de programmation, sans date relevée : ne pas les donner comme norme, ni comme étude indépendante.
 
 ## Ce que dit le droit
 
-À n'évoquer que si la question touche la publicité, une collaboration, un jeu ou les images ; les textes sont donnés avec leur date de version.
+Les textes sont donnés avec leur date de version.
 
 - *Publicité identifiable.* Toute publicité accessible en ligne doit pouvoir être clairement identifiée comme telle et rendre identifiable la personne pour le compte de laquelle elle est faite (loi du 21 juin 2004, article 20). Un contenu rédactionnel que le professionnel a lui-même financé, sans l'indiquer clairement, est réputé trompeur (Code de la consommation, article L121-4, 11°).
 - *Collaboration rémunérée ou produit offert.* Exerce l'activité d'influence commerciale celui qui, à titre onéreux, mobilise sa notoriété pour promouvoir un bien, un service ou une cause (loi du 9 juin 2023, article 1er). L'absence de mention de l'intention commerciale, quand elle ne ressort pas du contexte, est une pratique commerciale trompeuse par omission ; l'intention peut s'indiquer par
-  « publicité » ou « collaboration commerciale », ou une mention équivalente adaptée au format (article 5-2, version du 08/11/2024). Le contrat est écrit, sous peine de nullité, sauf sous un seuil fixé par décret, non relevé ici (article 8).
+  « publicité » ou « collaboration commerciale », ou une mention équivalente adaptée au format (article 5-2, version du 08/11/2024). Le contrat est écrit, sous peine de nullité, sauf sous un seuil fixé par décret, à lire sur Légifrance (article 8).
 - *Produits interdits ou encadrés.* Actes esthétiques à risque, produits présentés comme substituts d'un traitement, nicotine, animaux hors liste, contrats financiers et crypto-actifs sans agrément, pronostics sportifs ; jeux d'argent seulement sur des plateformes qui excluent les mineurs (article 4, version du 01/07/2026). Cet article change encore le 01/01/2027 avec l'interdiction de la mode ultra-express.
 - *Images retouchées ou produites par IA.* Pour les influenceurs, les mentions « Images retouchées » ou « Images virtuelles » sont obligatoires pour une silhouette ou un visage (article 5, version du 08/11/2024).
-- *Sanctions de la pratique trompeuse* (publicité ou collaboration non signalée). 2 ans d'emprisonnement et 300 000 euros d'amende, jusqu'à 10 % du chiffre d'affaires moyen annuel ou 50 % des dépenses de la publicité, et 5 ans et 750 000 euros quand elle est commise par un service de communication au public en ligne (Code de la consommation, article L132-2, version du 12/05/2024). Ces peines ne sont pas celles du jeu d'argent prohibé, dont la sanction n'est pas relevée ici.
-- *Jeu-concours.* Un tirage au sort ou un élément aléatoire qui attribue un gain à des consommateurs est une pratique interdite dès lors qu'elle est déloyale (article L121-20). Si le gagnant est désigné par le hasard et que les participants doivent payer ou avancer de l'argent, c'est un jeu d'argent et de hasard, prohibé ; une avance même remboursable compte comme une dépense, et le savoir-faire n'exclut pas l'interdiction (Code de la sécurité intérieure, article L320-1, version du 01/01/2020).
+- *Sanctions de la pratique trompeuse* (publicité ou collaboration non signalée). 2 ans d'emprisonnement et 300 000 euros d'amende, jusqu'à 10 % du chiffre d'affaires moyen annuel ou 50 % des dépenses de la publicité, et 5 ans et 750 000 euros quand elle est commise par un service de communication au public en ligne (Code de la consommation, article L132-2, version du 12/05/2024). Ces peines ne sont pas celles du jeu d'argent prohibé, dont la sanction se lit sur Légifrance.
+- *Jeu-concours.* Un tirage au sort ou un élément aléatoire qui attribue un gain à des consommateurs est une pratique interdite dès lors qu'elle est déloyale (article L121-20). Hors loterie publicitaire (opération qui sert uniquement à promouvoir un bien ou un service, exceptée par l'article L320-6, 7° du Code de la sécurité intérieure), si le gagnant est désigné par le hasard et que les participants doivent payer ou avancer de l'argent, c'est un jeu d'argent et de hasard, prohibé ; une avance même remboursable compte comme une dépense, et le savoir-faire n'exclut pas l'interdiction (Code de la sécurité intérieure, article L320-1, version du 01/01/2020).
   Un jeu de pur savoir-faire sans dépense est un autre cas : à faire valider par un avocat.
-- *Personnes sur les images.* Chacun a droit au respect de sa vie privée (Code civil, article 9). Le texte ne cite pas l'image : le droit à l'image qui s'y rattache vient de la jurisprudence, non relevée ici. Service-public.fr (page vérifiée le 06/05/2022) dit que l'accord écrit de la personne majeure reconnaissable est nécessaire avant de diffuser son image, y compris sur un réseau social, qu'il ne suffit pas qu'elle ait accepté d'être photographiée, et qu'il doit préciser le support, l'objectif et la durée ; pour un mineur, l'accord écrit des parents. Ne pas dire quelle forme d'écrit suffit : demander un accord écrit précis, pour les salariés comme pour les clients.
-- *Prestataire.* Conseil pratique, sans texte de droit relevé : ouvrir les comptes au nom de l'entreprise, garder soi-même les accès administrateur et écrire dans le contrat ce qui revient à qui. Alcool, santé et autres produits encadrés : textes non relus, renvoyer à un professionnel du droit.
+- *Personnes sur les images.* Chacun a droit au respect de sa vie privée (Code civil, article 9). Le texte ne cite pas l'image : le droit à l'image qui s'y rattache vient de la jurisprudence. Service-public.fr (page vérifiée le 06/05/2022) dit que l'accord écrit de la personne majeure reconnaissable est nécessaire avant de diffuser son image, y compris sur un réseau social, qu'il ne suffit pas qu'elle ait accepté d'être photographiée, et qu'il doit préciser le support, l'objectif et la durée ; pour un mineur, l'accord écrit des parents. Ne pas dire quelle forme d'écrit suffit : demander un accord écrit précis, pour les salariés comme pour les clients.
+- *Prestataire.* Conseil pratique : ouvrir les comptes au nom de l'entreprise, garder soi-même les accès administrateur et écrire dans le contrat ce qui revient à qui. Santé et autres produits encadrés : textes à lire sur Légifrance, renvoyer à un professionnel du droit.
 
 ## Recherche en ligne
 
-Au plus trois faits valent une recherche : les prix publics des alternatives que la personne nomme, une donnée officielle datée sur sa zone ou sa clientèle (par exemple un site de l'Insee), la page d'aide du réseau pour une fonction précise. Dater chaque fait, citer la page d'origine. Ne jamais conclure sur un extrait de résultat ni sur un blog qui cite une autre source ; les fourchettes de marché (« un prestataire coûte en moyenne ») ne se donnent pas sans source primaire.
+Valent surtout une recherche : les prix publics des alternatives que la personne nomme, une donnée officielle datée sur sa zone ou sa clientèle (par exemple un site de l'Insee), la page d'aide du réseau pour une fonction précise. Dater chaque fait, citer la page d'origine. Ne jamais conclure sur un extrait de résultat ni sur un blog qui cite une autre source ; les fourchettes de marché (« un prestataire coûte en moyenne ») ne se donnent pas sans source primaire.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Un tirage au sort réservé aux clients qui achètent, organisé uniquement pour promouvoir un bien ou un service, est une loterie publicitaire : elle échappe à l'interdiction des jeux d'argent (CSI, L320-6, 7°) et n'est interdite que si elle est déloyale, notamment trompeuse (Code de la consommation, L121-20 ; [réponse ministérielle n° 60914 du 25/11/2014](https://questions.assemblee-nationale.fr/q14/14-60914QE.htm) ; [FAQ professionnels de l'ANJ](https://anj.fr/faq-professionnels)). Selon l'ANJ, une loterie qui ne sert pas exclusivement à promouvoir un bien ou un service, par exemple une participation payante sans produit vendu, peut être regardée comme un jeu d'argent prohibé. L'ANJ ne se prononce pas sur un projet précis : le règlement reste à faire valider par un avocat (lu le 25/12/2026).
+- La publicité pour l'alcool est permise sur les services en ligne, réseaux sociaux compris, sauf ceux principalement destinés à la jeunesse et ceux édités par des associations, sociétés ou fédérations sportives ou des ligues professionnelles, et à condition de n'être ni intrusive ni interstitielle ; elle porte le message sanitaire « l'abus d'alcool est dangereux pour la santé » et son contenu est limité à certaines informations fixées par la loi (Code de la santé publique, L3323-2 et L3323-4 ; [page du ministère de la Santé](https://sante.gouv.fr/prevention-en-sante/addictions/article/alcool-cadre-legal), mise à jour le 09/08/2024 ; réponses au Sénat [n° 01757 du 05/03/2026](https://www.senat.fr/questions/base/2024/qSEQ241001757.html) et [n° 04200 du 07/06/2018](https://www.senat.fr/questions/base/2018/qSEQ180404200.html)). Selon l'[ARPP](https://blog.arpp.org/2021/03/26/apres-30-ans-application-loi-evin-jeux-publicitaires-et-alcool-font-ils-bon-menage/), organisme professionnel, un jeu publicitaire est acceptable sur le principe s'il n'est pas incitatif, s'en tient aux mentions autorisées et n'offre que des lots réservés à la consommation d'alcool, comme des verres. Selon la page du ministère, la loi ne permet d'offrir ces objets qu'aux producteurs et fabricants, lors de la vente directe ou de la visite du lieu de fabrication. Des juges ont sanctionné des jeux, dont la Cour de cassation en 2011 pour le jeu d'une marque de whisky : à faire valider par un avocat (lu le 25/12/2026).
+- Un jeu organisé depuis une page Facebook comporte une décharge de Facebook remplie par chaque participant et la mention que la promotion n'est ni gérée ni parrainée par Facebook ; l'organisateur répond seul de sa légalité, de son règlement et des conditions de participation. Il est interdit d'exiger un partage sur le journal personnel ou l'identification d'amis pour participer ([conditions des Pages, groupes et évènements Facebook, III.E](https://www.facebook.com/policies/pages_groups_events/)). Ces règles sont celles de Facebook ; celles d'Instagram, non relues, ne s'en déduisent pas et se lisent dans ses propres conditions (lu le 25/12/2026).
+- Le dirigeant qui emploie au plus cinq salariés peut se rétracter dans les 14 jours suivant la conclusion d'un contrat de prestation signé hors établissement, c'est-à-dire en présence physique du prestataire et hors des locaux commerciaux de celui-ci, ou bien dans ces locaux ou à distance aussitôt après avoir été démarché en personne ailleurs, si l'objet du contrat n'entre pas dans son activité principale (Code de la consommation, L221-3 ; [fiche de l'Institut national de la consommation](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile) ; [réponse ministérielle n° 66655 du 03/02/2015](https://questions.assemblee-nationale.fr/q14/14-66655QE.htm)). Selon la fiche de l'INC, le délai est prolongé de 12 mois si le prestataire ne l'a pas informé de ce droit, ou l'a fait sous une forme non conforme. S'il l'informe correctement pendant ces 12 mois, il ne reste que 14 jours à compter de cette information. Le droit disparaît pour un service entièrement exécuté avant la fin du délai, à la demande expresse du client et avec sa renonciation. Un contrat signé sur une foire ou un salon, ou dans les locaux du prestataire sans démarchage juste avant, n'ouvre pas ce droit, et l'activité principale peut se discuter : ne pas signer en comptant sur ce délai (lu le 25/12/2026).
+- En micro-entreprise, les cotisations sociales sont un pourcentage fixe du chiffre d'affaires encaissé, sans déduction des achats ni des matières refacturées : 12,3 % pour la vente de marchandises, 21,2 % pour une prestation de services commerciale ou artisanale, 25,6 % pour une activité libérale non réglementée (taux 2026 ; avec le versement libératoire de l'impôt, 13,3 % pour la vente, 22,9 % pour ces services et 27,8 % pour le libéral non réglementé ; taux réduits possibles en début d'activité) ([Service-Public](https://entreprendre.service-public.gouv.fr/vosdroits/F36232), vérifié le 01/01/2026). [Bpifrance Création](https://bpifrance-creation.fr/boiteaoutils/travailleurs-independants-cotisations-a-verser-debut-dactivite-regime-normal) y ajoute la contribution à la formation professionnelle (0,1 % commerçant, 0,3 % artisan, 0,2 % libéral). Le gain d'une vente est donc le prix encaissé, moins les matières, moins les cotisations calculées sur le prix entier, avant impôt et autres frais (lu le 25/12/2026).
+- Quand la personne ne donne pas la valeur de son heure, calculer le gain horaire réel par réseau : ce qui reste d'une vente après matières et cotisations, divisé par les heures de fabrication plus les heures de réseau par client venu de ce réseau (heures passées sur le réseau ÷ ventes qui en viennent). Le comparer au gain horaire sans aucun temps de réseau : l'écart est ce que le réseau coûte par heure travaillée.
+- Les soldes d'hiver débutent le deuxième mercredi de janvier à 8 heures, avancé au premier mercredi quand le deuxième tombe après le 12, et durent en principe quatre semaines ([Service-Public](https://entreprendre.service-public.gouv.fr/vosdroits/F24037?quest0=1), vérifié le 21/01/2026). En 2027, ils vont du mercredi 6 janvier à 8 heures au mardi 9 février inclus : un arrêté du 22 décembre 2026 porte leur durée à cinq semaines à titre exceptionnel, et les pages qui annoncent encore le 2 février sont périmées ([Service-Public, mise à jour du 23/12/2026](https://entreprendre.service-public.gouv.fr/actualites/A17952) ; [entreprises.gouv.fr, mise à jour du 23/12/2026](https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-soldes)). La vente en ligne suit les dates nationales quel que soit le siège ; le début diffère en boutique dans quelques territoires (2 janvier 2027 en Meurthe-et-Moselle, Meuse, Moselle, Vosges et Guadeloupe ; autres dates outre-mer), à lire sur la page du ministère (lu le 25/12/2026).
+- Seuls les produits proposés à la vente, et payés au fournisseur, depuis au moins un mois à la date de début des soldes peuvent être soldés (pour un début le 6 janvier 2027 : au plus tard le 6 décembre 2026). Un article reçu ensuite ne devient pas soldable en cours de période, et doit rester clairement distingué des articles soldés, y compris dans les publications. Solder des marchandises détenues depuis moins d'un mois est puni d'une amende de 15 000 € pour un entrepreneur individuel et de 75 000 € pour une société ([Service-Public](https://entreprendre.service-public.gouv.fr/vosdroits/F24037?quest0=1), vérifié le 21/01/2026 ; [Institut national de la consommation](https://www.inc-conso.fr/content/les-soldes-vraifaux), vérifié le 04/06/2026 ; lu le 25/12/2026).
+- Le prix barré d'une annonce de réduction, soldes compris, est le prix antérieur : le plus bas pratiqué envers tous les consommateurs au cours des 30 jours précédant la réduction (Code de la consommation, article L112-1-1, cité par l'[Institut national de la consommation](https://www.inc-conso.fr/content/les-soldes-vraifaux), vérifié le 04/06/2026). Selon les [orientations de la Commission européenne](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:52021XC1229(06)), ce prix comprend tout prix réduit pratiqué pendant ces 30 jours, même lors d'une promotion courte déjà terminée. Le prix d'origine ne reste la référence que pour une baisse progressive sans interruption dans la même campagne. Les remises d'un programme de fidélité ou réellement personnalisées ne comptent pas, sauf si elles sont ouvertes à la plupart des clients. Le pourcentage annoncé se recalcule donc à partir de ce prix le plus bas, pas du prix d'avant la promotion (lu le 25/12/2026).
+- Les soldes doivent être accompagnés ou précédés de publicité, ce qui permet de les annoncer avant leur début, y compris par une publication sur un réseau social. Cette publicité, comme celle faite en cours ou en fin de période, doit comporter la date de début des soldes et la nature des produits soldés. Le mot « soldes » employé pour une opération hors période légale est puni d'une amende de 15 000 € pour un entrepreneur individuel et de 75 000 € pour une société ([Service-Public](https://entreprendre.service-public.gouv.fr/vosdroits/F24037?quest0=1), vérifié le 21/01/2026 ; [Institut national de la consommation](https://www.inc-conso.fr/content/les-soldes-vraifaux), vérifié le 04/06/2026 ; lu le 25/12/2026).
 
 ## Pièges fréquents
 
@@ -120,7 +230,7 @@ Au plus trois faits valent une recherche : les prix publics des alternatives que
 - **Conclure trop vite d'un compte sans ventes.** Des ventes non tracées ne sont pas des ventes absentes : relever d'abord la source réelle.
 - **Comparer deux réseaux avec des définitions différentes.** La portée n'est pas la même partout.
 - **Oublier de signaler une collaboration.** Un produit offert en échange d'une publication appelle la mention ; « c'est juste un cadeau » ne suffit pas.
-- **Un jeu-concours « achetez pour participer ».** Hasard et dépense exigée : définition d'un jeu d'argent prohibé.
+- **Un jeu-concours « achetez pour participer ».** Réservé aux acheteurs d'un produit, uniquement pour le promouvoir, c'est une loterie publicitaire, interdite seulement si elle est déloyale ; une participation payante qui ne promeut aucun produit reste un risque de jeu d'argent prohibé.
 - **Publier le visage d'un client, d'un salarié ou d'un enfant sans accord écrit.**
 - **Penser que la règle est fixe.** La loi sur l'influence a changé le 08/11/2024 et son article 4 a changé le 01/07/2026 et change le 01/01/2027.
 
@@ -135,22 +245,13 @@ Désaccords des auteurs : [Désaccords des auteurs et des sources](references/di
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle de droit vient avec son **lien officiel** et la date de sa version en vigueur, jamais une date de lecture (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) : ne pas écrire « lu le », « relu le », « consulté le », « j'ai lu » à propos des sources de la fiche, sauf si la personne le demande. Une source qui n'a pas pu être relue se dit « non relue ».
-2. **Ne jamais inventer** : ni chiffre d'audience, ni taux, ni meilleur jour de publication, ni hypothèse de coût que la personne n'a pas donnés ou que l'outil ne calcule pas ; dire ce qui n'est pas relevé (meilleures heures, algorithmes, jurisprudence).
+1. Chaque règle de droit vient avec son **lien officiel** et la date de sa version en vigueur ; une date de relevé ou de vérification rendue par un outil se cite accolée au lien officiel.
+2. **Ne jamais inventer** : ni chiffre d'audience, ni taux, ni meilleur jour de publication, ni hypothèse de coût que la personne n'a pas donnés ou que l'outil ne calcule pas.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
-**Si les outils de l'abonnement sont branchés dans la conversation**, l'exécution exacte est servie par le connecteur, avec le service de calcul pour les réseaux sociaux. Sinon, faire le calcul dans la réponse avec les formules de la fiche, dire l'hypothèse retenue, et ne jamais écrire qu'un outil ou un service de calcul est indisponible.
+**Si les outils de l'abonnement sont branchés dans la conversation**, l'exécution exacte est servie par le connecteur, avec le service de calcul pour les réseaux sociaux. Sinon, faire le calcul dans la réponse avec les formules de la fiche, dire l'hypothèse retenue.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
@@ -176,14 +277,14 @@ Quand la personne demande de garder la trace d'une méthode, enregistrer : le ou
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quel réseau pour mon activité ? », « puis-je faire un jeu-concours ? ») | Réponse complète d'abord, puis le fait décisif et le calcul | `reseaux_sociaux_planifier` si des faits sont donnés |
-| Objectif précis (« fais-moi un calendrier de 4 semaines pour LinkedIn et Instagram ») | Livrer le calendrier rédigé et le temps d'abord, puis le fait qui manque | `reseaux_sociaux_planifier` |
+| Question simple (« quel réseau pour mon activité ? », « puis-je faire un jeu-concours ? ») | Réponse dans son métier, avec le calcul quand des faits sont donnés | `reseaux_sociaux_planifier` si des faits sont donnés |
+| Objectif précis (« fais-moi un calendrier de 4 semaines pour LinkedIn et Instagram ») | Le calendrier et le temps qu'il demande | `reseaux_sociaux_planifier` |
 | Suivre une méthode (« aide-moi à me lancer sur les réseaux », « fais le point sur mes chiffres du mois ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« vaut-il mieux publier tous les jours ou une fois par semaine ? ») | Conversation libre, ce qui ferait pencher d'un côté ou de l'autre, sans trancher à sa place | outil seulement si des faits sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir ; le dire ainsi, jamais comme un service indisponible. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation, à reconfirmer à la source officielle avant d'agir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
@@ -194,7 +295,7 @@ il ne prétend jamais avoir créé un fichier ni vérifié la licéité d'un tex
 
 Le meilleur jour et la meilleure heure de publication ; le fonctionnement des algorithmes de chaque réseau ; les conditions d'utilisation de chaque réseau (publicité, concours, comptes professionnels) ; les recommandations de l'ARPP sur la communication publicitaire digitale ; le seuil de rémunération qui dispense du contrat écrit
 (décret) ; le règlement d'un jeu-concours et les formalités éventuelles ; la jurisprudence sur le droit à l'image et sur les jeux-concours ; la publicité payante sur les réseaux (budget, ciblage) ; les données personnelles des abonnés et des participants à un jeu ; les livres des auteurs cités (seuls leurs billets et articles ont été lus).
-Pour chacun, le dire et orienter vers un avocat ou un service juridique avant toute diffusion d'une opération à risque.
+Aucun de ces points n'est établi par la fiche et rien ne s'en affirme de mémoire ; orienter vers un avocat ou un service juridique avant toute diffusion d'une opération à risque.
 
 ## Annexes
 

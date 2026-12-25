@@ -17,7 +17,7 @@ Sources : Service-Public Entreprendre F35360 (DUERP, vérifié le 22/07/2026), A
 | --- | --- | --- |
 | Pas de transcription ou pas de mise à jour | Contravention de 5e classe : jusqu'à 1 500 EUR pour une personne physique (3 000 en récidive), jusqu'à 7 500 EUR pour une société (15 000 en récidive) | F35360, INRS, R4741-1 |
 | Absence totale du document | Sauf poursuites pénales : avertissement ou amende administrative jusqu'à 4 000 EUR, autant de fois qu'il y a de travailleurs concernés ; récidive dans les 2 ans d'une amende : 8 000 EUR ; récidive dans l'année d'un avertissement : plafond majoré de 50 %, soit 6 000 EUR. L'administration tient compte de la gravité, de la bonne foi, des ressources et des charges (L8115-4) | F35360, A18908, L8115-1 6° (loi 2026-534, article 48), L8115-3, L8115-4 |
-| Document non mis à la disposition du CSE | Délit d'entrave : jusqu'à 1 an d'emprisonnement et 7 500 EUR | F35360 |
+| Document non mis à la disposition du CSE | Délit d'entrave au fonctionnement du comité : amende de 7 500 EUR ; l'emprisonnement d'un an vise l'entrave à sa constitution ou à la désignation de ses membres | F35360 ; [L2317-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035634273), lu le 25/12/2026 |
 
 L8115-1 6° ne vise que l'« absence du document » : l'amende administrative ne sanctionne pas, à elle seule, un document périmé, pour lequel reste la sanction pénale. Certaines pages professionnelles affirment l'inverse : suivre le texte.
 

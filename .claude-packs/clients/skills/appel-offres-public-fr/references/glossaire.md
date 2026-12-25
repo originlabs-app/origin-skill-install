@@ -1,7 +1,6 @@
 # Glossaire appel d'offres public France
 
-Définitions plain-language pour aider le LLM client à expliquer les sigles sans exposer
-les mecanismes internes du skill.
+Les sigles des marchés publics, expliqués en langage courant.
 
 - **AE / Acte d'engagement**: document contractuel où le candidat formalise son offre et
   son prix. La signature finale reste humaine.

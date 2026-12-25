@@ -4,7 +4,108 @@ description: "Crédit d'impôt recherche, crédit d'impôt innovation et statut 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Aucune solution connue au début des travaux (verrou) : CIR possible.
+- Solution connue et accessible au début des travaux : simple ingénierie, donc aucun CIR.
+- Entreprise créée à partir de 2024 : le statut JEI ne donne aucune exonération d'impôt sur les bénéfices.
+- JEI créée à partir de 2024 : les exonérations de cotisations patronales et d'impôts locaux restent possibles.
+- JEI, même créée à partir de 2024 : surplus de CIR remboursable dès N+1.
+- JEI créée jusqu'au 31/12/2023 : premier exercice bénéficiaire exonéré à 100 %, le suivant à 50 %.
+- Bien ou logiciel sans verrou, mais nouveau pour le marché et plus performant : CII possible, si PME.
+- Service, procédé ou organisation sans verrou : ni CIR ni CII.
+- Sous-traitant de recherche non agréé : zéro dépense retenue.
+- Sous-traitant agréé : retenu jusqu'à 3 fois les autres dépenses éligibles.
+- Sous-traitant agréé, plafond annuel : 2 M EUR avec lien de dépendance, 10 M EUR sans lien.
+- Temps de recherche estimé au forfait : rejeté ; seul le temps prouvé compte, au prorata.
+- PME européenne, entreprises liées comprises : surplus de CIR remboursable dès N+1.
+- Entreprise plus grande : surplus reporté 3 ans avant remboursement, sauf JEI, entreprise nouvelle, conciliation ou procédure collective.
+- Entreprise plus grande qu'une PME européenne : pas de CII.
+- Recherche à 20 % ou plus des charges : seuil JEI atteint.
+- Recherche entre 5 et 20 % des charges, forte croissance : statut JEC possible.
+- Recherche entre 5 et 20 % des charges, économie sociale et solidaire : statut JEII possible.
+- Entreprise issue de travaux universitaires : statut JEU possible, sans seuil de dépenses.
+- Entreprise créée à partir de 2023 : JEI seulement avant 8 ans.
+- Entreprise créée avant 2023 : JEI seulement avant 11 ans.
+- Conseil payé au pourcentage du crédit : honoraires déduits en totalité de l'assiette.
+- Conseil payé au forfait : seule est déduite la part au-delà du plus élevé de 15 000 EUR HT ou 5 % des dépenses nettes.
+
+## Ce qui vient de changer
+- Dépenses de CII depuis le 01/01/2025 : taux de 20 %, et non plus 30 %.
+- Projet d'innovation à venir : le CII est prorogé jusqu'au 31/12/2027.
+- JEI, exercice clos à compter du 01/03/2025 : seuil de 20 % des charges, et non plus 15 %.
+- Personnel en CIR depuis le 15/02/2025 : forfait de fonctionnement de 40 %, et non plus 43 %.
+- Jeune docteur embauché : son salaire ne compte plus double au CIR depuis le 15/02/2025.
+- Frais de brevets ou de veille : sortis du CIR depuis le 15/02/2025.
+- Brevets, dessins et modèles liés au prototype : prise et maintenance des brevets et dépôt des dessins restent retenus au CII.
+- JEII : statut ouvert aux exercices clos du 21/02/2026 au 31/12/2028.
+- Impôts locaux d'une JEI : exonération ouverte aux créations jusqu'au 31/12/2028, et non plus fin 2025.
+- Salaire exonéré en JEI, temps plein : part sous 4,5 Smic, soit 8 538,26 EUR par mois depuis le 01/12/2026 (8 401,76 EUR avant).
+- Loi de finances 2026 : taux du CIR, du CII et forfait inchangés.
+
+## Les pièges
+- JEI qui perd une condition à une clôture : exonérations d'impôt sur les bénéfices et d'impôts locaux perdues définitivement ; l'exonération sociale peut revenir si toutes les conditions sont de nouveau réunies, après accord par rescrit JEI.
+- Plusieurs prototypes en CII : un seul plafond annuel de 400 000 EUR de dépenses, soit 80 000 EUR de crédit au plus en métropole.
+- Loyers, énergie, consommables en CIR : déjà couverts par le forfait, rien à ajouter.
+- Frais de fonctionnement en CII : aucun forfait.
+- JEI créée après le 31/12/2028 : exonération sociale toujours possible, cette date ne vise que les impôts locaux.
+- Durée de l'exonération sociale JEI : jusqu'à la fin de la 7e année suivant la création de l'établissement, pas de l'entreprise.
+- Calcul du seuil JEI de 20 % : les dépenses de CII ne comptent pas.
+- Exercice décalé : le CIR porte quand même sur l'année civile.
+- Recherche puis prototype : CIR puis CII possibles, jamais deux fois la même dépense.
+- CIR 2026 déposé en 2027 : contrôlable jusqu'au 31/12/2030, car le délai part du dépôt.
+
+## Ce qu'on oublie de lui dire
+- Crédit remboursable tout de suite mais oublié : par prudence, réclamation à envoyer au plus tard le 31 décembre de la 2e année suivant celle où le relevé de solde était dû (échéance déduite de CE, n° 405420, rendu sur des dépenses de 2009).
+- Même crédit oublié, exercice clos au 31/12/2023 : par prudence, envoi au plus tard le 31/12/2026.
+- Réclamation pour un crédit oublié : la date d'envoi fait foi, pas celle d'arrivée.
+- Exonération sociale JEI oubliée : remboursement à demander à l'Urssaf dans les 3 ans de chaque paiement ; chaque mois d'attente peut en faire perdre un.
+- CIR ou CII à l'IS : déclaration 2069-A-SD au plus tard le 15 du 4e mois après la clôture.
+- Surplus de CIR à l'IS : la 2069-A-SD seule ne suffit pas, la créance doit figurer sur le relevé de solde 2572-SD.
+- Surplus de CIR d'une société : remboursement à demander par formulaire 2573-SD.
+- Société qui demande ce remboursement : 2573-SD à adresser au service des impôts des entreprises.
+- Relevé de solde déjà passé : le 2573-SD peut servir à une autre date que la liquidation de l'IS.
+- Conciliation ou procédure collective : remboursement possible par 2573-SD dès l'ouverture, sans attendre la liquidation de l'impôt.
+- CIR à l'IR : 2573-SD seulement en conciliation ou procédure collective, un par année de crédit.
+- CIR de plusieurs années à l'IS : demande distincte par année non confirmée, à vérifier sur la notice du 2573-SD.
+- JEI à jour à l'Urssaf : exonération sociale sans demande, directement en DSN (code 734 pour JEI et JEII).
+- Exonération sociale JEI perdue : un rescrit JEI est nécessaire pour la retrouver.
+- Première application du statut JEI : le rescrit est facultatif.
+- Doute sur le statut JEI : rescrit à demander par recommandé avant la date de la liasse.
+- Rescrit JEI sans réponse : 3 mois de silence valent accord.
+- Accord obtenu par rescrit JEI : opposable aussi à l'Urssaf.
+- Doute sur le CIR : rescrit à demander 6 mois avant la date limite de déclaration.
+- Rescrit CIR sans réponse : 3 mois de silence valent accord.
+- Délai du rescrit CIR manqué : le contrôle sur demande sécurise un point précis, avant ou après dépôt (LPF, L13 CA).
+- Demande de pièces du ministère de la recherche : 30 jours pour répondre, sinon les dépenses sont jugées non justifiées.
+- CIR redressé : crédit repris, plus 0,2 % d'intérêt par mois.
+- CIR redressé, manquement délibéré : majoration de 40 %.
+- CIR redressé, manœuvres frauduleuses : majoration de 80 %.
+- JEI dans une commune qui a délibéré : jusqu'à 7 ans sans CFE ni taxe foncière, sur demande au SIE.
+- Taxe foncière d'une JEI : demande avant le 1er janvier de la première année concernée.
+- CFE d'une JEI : demande au plus tard le 2e jour ouvré suivant le 1er mai de l'année qui précède la première année concernée.
+
+---
+
+## La méthode complète
 
 # Crédit d'impôt recherche, crédit d'impôt innovation et statut de jeune entreprise innovante
 
@@ -21,7 +122,7 @@ Quand **ne pas** l'utiliser : subventions, prêts et aides des régions ou de Bp
 
 ## Les faits qui décident
 
-Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord. Ne jamais trancher « éligible » ou « JEI » sans le premier fait de la liste.
+Ni « éligible » ni « JEI » ne se tranche sans le premier fait de la liste.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -76,7 +177,7 @@ Calcul pas à pas (CIR) : (1) personnel affecté au prorata du temps ; (2) dotat
 - **Formulaire** : déclaration spéciale 2069-A-SD, télédéclarée avec la liasse, avec la liste des sous-traitants sur le 2069-A-2-SD et, au-delà de 10 M EUR de dépenses, l'état 2069-A-1-SD (amende s'il manque ou s'il est inexact, article 1729 B du CGI) ; le montant se reporte sur le relevé de solde 2572-SD (IS) ou la déclaration de revenus (IR) et sur le formulaire 2069-RCI-SD (BOI-BIC-RICI-10-10-60 §1 à 25).
 - **Date** : IS, au plus tard le 15 du 4e mois suivant la clôture (15 mai pour un exercice clos au 31/12) ; IR, avec la déclaration de résultats (Service-Public F23533, vérifié le 21/02/2025).
 - **Imputation** : sur l'impôt dû de l'année N, soldé en N+1 ; le surplus se reporte sur les 3 années suivantes, puis est remboursé (Service-Public F23533).
-- **Remboursement immédiat** : la PME européenne, la JEI (y compris créée depuis 2024), l'entreprise nouvelle (année de création et 4 suivantes) et l'entreprise en procédure collective obtiennent le surplus dès N+1, après liquidation de l'IS, s'il figure sur le 2572-SD (BOI-BIC-RICI-10-10-50 §40 et 160). Entreprise créée depuis moins de 2 ans : joindre des pièces prouvant la réalité de la recherche (BOI-BIC-RICI-10-10-60 §50 à 70).
+- **Remboursement immédiat** : la PME européenne, la JEI (y compris créée depuis 2024) et l'entreprise nouvelle (année de création et 4 suivantes) obtiennent le surplus dès N+1, après liquidation de l'IS, s'il figure sur le 2572-SD (BOI-BIC-RICI-10-10-50 §40 et 160). La société à l'IS doit aussi demander ce remboursement avec le formulaire 2573-SD (Service-Public R19866). L'entreprise en conciliation ou en procédure collective peut le demander dès la décision ou le jugement d'ouverture, sans attendre la liquidation de l'impôt (même BOI, §40 et 340 à 360). Entreprise créée depuis moins de 2 ans : joindre des pièces prouvant la réalité de la recherche (BOI-BIC-RICI-10-10-60 §50 à 70).
 - **Délai de reprise** de l'administration : jusqu'à la fin de la 3e année suivant celle du **dépôt** de la déclaration spéciale (LPF L172 G) ; CIR 2026 déposé en 2027 : jusqu'au 31/12/2030. La date d'imputation ou de restitution ne compte pas (BOI-BIC-RICI-10-10-60 §180).
 - **Même formulaire pour le CII** (il se déclare avec le CIR, mêmes dates).
 
@@ -86,7 +187,7 @@ Conditions cumulatives à la clôture de **chaque** exercice (article 44 sexies-
 
 | Catégorie | Condition de recherche | Précisions |
 | --- | --- | --- |
-| JEI | Dépenses de recherche d'au moins **20 %** des charges fiscalement déductibles | Numérateur : natures a à g du II de l'article 244 quater B sans plafonds ni forfaits, réels ; dénominateur : hors pertes de change et charges nettes de cession de valeurs mobilières ; dépenses chez d'autres JEI exclues |
+| JEI | Dépenses de recherche d'au moins **20 %** des charges fiscalement déductibles | Numérateur : natures a à g du II de l'article 244 quater B, pour leur montant réel et sans les plafonds du CIR ; par simplification, les frais de fonctionnement peuvent être comptés à 75 % des amortissements et 40 % des dépenses de personnel (BOI-BIC-CHAMP-80-20-20-10 §200) ; dénominateur : hors pertes de change et charges nettes de cession de valeurs mobilières ; dépenses chez d'autres JEI exclues |
 | JEU (universitaire) | Valorisation de travaux de recherche, dirigeant ou détenteur de 10 % étudiant, master depuis moins de 5 ans, doctorat ou enseignant-chercheur, convention avec l'établissement | Pas de seuil de dépenses |
 | JEC (croissance) | Dépenses de recherche entre 5 % et 20 % ; effectif au moins doublé et en hausse d'au moins 10 équivalents temps plein par rapport à l'antépénultième exercice ; dépenses de recherche non en baisse | Créée à partir de 2014 ; qualité appréciable pour les exercices clos à compter du 01/06/2024 |
 | JEII (impact) | Dépenses de recherche entre 5 % et 20 % ; entreprise solidaire d'utilité sociale ou société de l'économie sociale et solidaire | Exercices clos du 21/02/2026 au 31/12/2028 (BOI du 15/04/2026) |
@@ -97,7 +198,7 @@ Avantages :
 - **Cotisations patronales** d'assurances sociales et d'allocations familiales (taux 2026 au BOSS : maladie 13 %, vieillesse 10,66 %, allocations familiales 5,25 %) sur les rémunérations des salariés (ingénieurs-chercheurs, techniciens, gestionnaires de projet, juristes de la propriété industrielle, testeurs) et mandataires qui consacrent au moins la moitié de leur temps à la R&D (en dessous, il faut prouver que c'est leur activité principale). Elle court jusqu'au dernier jour de la 7e année qui suit celle de la création de l'établissement (établissement créé en 2024 : jusqu'au 31/12/2031), tant que l'entreprise reste JEI ; la loi ne fixe aucune date limite de création (article 131 de la loi 2003-1311, Légifrance, lu le 18/11/2026). Double plafond : seule la part de rémunération inférieure à 4,5 Smic est exonérée (12,31 EUR × 4,5 × heures payées, soit 8 401,76 EUR pour un temps plein de 151,67 heures, valeur au 01/06/2026 ; avec 12,51 EUR à compter du 01/12/2026, la même formule donne 8 538,26 EUR), et l'exonération ne dépasse pas 5 plafonds annuels de la Sécurité sociale par établissement et par an (240 300 EUR en 2026) (BOSS, rubrique « Jeunes entreprises innovantes », lue le 18/11/2026). Aucune demande à l'Urssaf : on applique l'exonération en DSN (code type de personnel 734 pour JEI et JEII, 735 pour JEC, 402 pour JEU), à condition d'être à jour de ses déclarations et paiements (Urssaf, page mise à jour le 16/07/2026).
 - **Impôts locaux** : exonération possible de taxe foncière et de cotisation foncière des entreprises pendant 7 ans, sur délibération de la commune, pour les entreprises créées jusqu'au 31/12/2028 (articles 1383 D et 1466 D du CGI) ; demande au SIE, la taxe foncière avant le 1er janvier de la première année concernée, la CFE au plus tard le 2e jour ouvré suivant le 1er mai de l'année précédente (Service-Public F31188).
 - **CIR** : cumulable, avec remboursement immédiat.
-- **Qualification jamais acquise** : perdre une condition à une clôture fait perdre définitivement le régime fiscal (50 % l'année de la perte) ; côté social, l'exonération est perdue pour l'année et les suivantes tant que les conditions ne sont pas toutes réunies, et la loi demande, pour la retrouver, un avis de l'administration fiscale (rescrit JEI), exprès ou tacite (article 131, V, de la loi 2003-1311).
+- **Qualification jamais acquise** : perdre une condition à une clôture fait perdre définitivement l'exonération d'impôt sur les bénéfices (abattement de 50 % l'année de la perte) et les exonérations de CFE et de taxe foncière ; côté social, l'exonération est perdue pour l'année et les suivantes tant que les conditions ne sont pas toutes réunies, et la loi demande, pour la retrouver, un avis de l'administration fiscale (rescrit JEI), exprès ou tacite (article 131, V, de la loi 2003-1311).
 
 ### Cumul et non-cumul
 
@@ -119,6 +220,13 @@ Avantages :
 - Le ministère de la recherche peut contrôler la réalité de l'affectation des dépenses à la recherche : demande de pièces, réponse sous 30 jours (prorogeable), second tour, visite sur place possible (L45 B du LPF). Le défaut de réponse équivaut à un constat de non justification (BOI-BIC-RICI-10-10-60 §140 à 160). L'administration fiscale reste seule à rectifier, par proposition de rectification motivée ; un désaccord sur la réalité de l'affectation à la recherche peut être soumis au comité consultatif des crédits d'impôt pour dépenses de recherche, à demander dans les 30 jours de la réponse de l'administration à vos observations.
 - Conséquences : crédit annulé ou réduit sur toutes les années non prescrites (imputé ou non), intérêt de retard de 0,2 % par mois (BOI-CF-INF-10-10-20), majoration de 40 % en cas de manquement délibéré, 80 % en cas de manœuvres frauduleuses (article 1729 du CGI ; BOI-CF-INF-10-20-20).
 - Le risque vient surtout de trois erreurs : dépenses de personnel sans suivi du temps, projets qui ne sont que de l'ingénierie sans verrou démontrable, sous-traitant non agréé.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Crédit oublié : selon le Conseil d'État, quand le surplus de CIR est remboursable tout de suite, le délai de réclamation court à compter de la date limite de dépôt du relevé de solde, et la réclamation doit être envoyée au plus tard le 31 décembre de la 2e année suivante. La date d'envoi compte, pas celle d'arrivée : cachet de la poste, ou accusé de réception pour un envoi en ligne ([BOI-CTX-PREA-10-20, § 30, version du 22/04/2026](https://bofip.impots.gouv.fr/bofip/596-PGP.html)) (exercice clos au 31/12/2023, relevé dû le 15/05/2024 : 31/12/2026 ; exercice clos au 31/12/2024 : 31/12/2027). Cette décision, non publiée au recueil, porte sur des dépenses de 2009 remboursables tout de suite par dérogation, ne cite pas l'article R*196-1 et ne dit rien du crédit non remboursable tout de suite : l'appliquer à la PME, à la JEI ou à l'entreprise nouvelle d'aujourd'hui, et au CII déclaré sur le même formulaire, reste une déduction. Joindre la 2069-A-SD et garder la preuve de l'envoi, l'administration ayant nié dans cette affaire avoir reçu la déclaration. Réf. : [CE, 22/10/2018, n° 405420](https://juricaf.org/arret/FRANCE-CONSEILDETAT-20181022-405420) ; délai général de l'article R*196-1 du LPF dans [BOI-CTX-PREA-10-30, version du 22/04/2026](https://bofip.impots.gouv.fr/bofip/597-PGP.html) ; lu le 25/12/2026.
+- Exonération sociale JEI non appliquée alors que les conditions étaient réunies : les cotisations versées à tort se réclament à l'Urssaf dans les 3 ans à partir de la date de leur paiement, chaque versement ayant sa propre échéance (payé en janvier 2024 : demande avant janvier 2027). Vérifier d'abord, exercice par exercice, le statut JEI (seuil de 20 % ou de 15 % selon la date de clôture), les salariés éligibles et les allègements déjà appliqués aux mêmes salariés, qui ne se cumulent pas. Réf. : code de la sécurité sociale, art. L243-6, règle générale des cotisations indues dont l'application à la JEI est une déduction, lue dans [Service-Public F21209](https://entreprendre.service-public.gouv.fr/vosdroits/F21209) et sa reprise sur [justice.fr](https://www.justice.fr/fiche/delais-prescription-matiere-cotisations-sociales), fiches vérifiées le 04/11/2025 ; lu le 25/12/2026.
+- Année de déduction des honoraires de conseil : ils réduisent l'assiette du CIR de l'année au titre de laquelle ils sont déduits du résultat imposable. Au pourcentage, c'est en pratique N+1, car l'obtention du crédit déclenche la facture : pour un crédit 2026 obtenu et facturé en 2027, ils réduisent l'assiette 2027 et non celle de 2026 ; si leur montant est connu dès la fin de l'année N et déduit du résultat de N, ils réduisent l'assiette de N. Réf. : [BOI-BIC-RICI-10-10-30-20, § 36, version en vigueur depuis le 13/08/2025](https://bofip.impots.gouv.fr/bofip/4680-PGP.html/identifiant=BOI-BIC-RICI-10-10-30-20-20250813), qui ne vise que le CIR ; lu le 25/12/2026.
+- Le remboursement du surplus de CIR ne se déclenche pas avec la seule déclaration 2069-A-SD : à l'IS, la créance doit figurer sur le relevé de solde 2572-SD, et la demande de remboursement se fait avec le formulaire 2573-SD (cerfa 12486), réservé aux sociétés selon Service-Public, adressé au service des impôts des entreprises et utilisable à une autre date que la liquidation de l'IS. Le BOFiP ne nomme le 2573-SD que pour l'entreprise en conciliation ou en procédure collective, qui peut demander le remboursement sans attendre la liquidation de l'impôt. Le contribuable à l'IR ne l'utilise que dans ce cas, avec une demande par millésime de CIR (§ 390 à 410) ; pour une société à l'IS, l'exigence d'une demande distincte par année n'a pas été retrouvée dans la doctrine et reste à vérifier sur la notice du formulaire. Réf. : [BOI-BIC-RICI-10-10-50, § 160 et 360 à 390, version du 13/08/2025](https://bofip.impots.gouv.fr/bofip/4669-PGP.html/identifiant=BOI-BIC-RICI-10-10-50-20250813) ; [Service-Public R19866, vérifié le 11/02/2025](https://entreprendre.service-public.gouv.fr/vosdroits/R19866) ; lu le 25/12/2026, notice du 2573-SD non relue (impots.gouv.fr en maintenance ce jour).
 
 ## Les règles qui ont changé
 
@@ -178,20 +286,12 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (« lu le 18/11/2026 sur ... ») ; ce qui n'a pas été relu dit : « relevé, texte officiel pas encore relu ; à reconfirmer avant d'agir ».
 2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question, jamais une valeur.
-3. **Prévenir** des règles qui viennent de changer (taux du CII, forfait à 40 %, brevets et veille supprimés, seuil JEI à 20 %, fin de l'exonération d'impôt pour les créations de 2024) et de la date d'effet.
+3. **Prévenir** quand une règle vient de changer, avec sa date d'effet.
 
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit. Les opérations sont posées une à une dans la réponse, comme dans l'exemple. Le crédit effectif dépend de la qualification des travaux, que seul le contrôle tranche. Quand un fait manque (notamment la nature du verrou ou la date des dépenses), la trame du calcul est rendue avec des hypothèses dites et la question décisive en fin de réponse.
+Fiche sans calcul dédié : la méthode suffit. L'ordre des opérations est celui de l'exemple. Le crédit effectif dépend de la qualification des travaux, que seul le contrôle tranche. La nature du verrou et la date des dépenses changent le calcul.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -201,8 +301,8 @@ Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par c
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« le CII est-il toujours à 30 % ? ») | Répondre d'abord avec la règle, la date et la source, puis proposer de chiffrer | aucun |
-| Objectif précis (« voici mon équipe et mes dépenses : combien ? ») | Poser le calcul tout de suite, hypothèses dites, la question décisive à la fin | aucun |
+| Question simple (« le CII est-il toujours à 30 % ? ») | La règle, sa date et sa source | aucun |
+| Objectif précis (« voici mon équipe et mes dépenses : combien ? ») | Le calcul pas à pas, à partir de son équipe et de ses dépenses | aucun |
 | Suivre une méthode (« guide-moi pour qualifier mon projet ») | Proposer l'une des méthodes ; la personne choisit le rythme | aucun |
 | Explorer (« CIR, CII ou JEI, que choisir ? ») | Conversation libre, faits justes, cumul expliqué, sans trancher à sa place | aucun |
 
@@ -212,13 +312,13 @@ Les connaissances, les pièges, les méthodes, l'exemple chiffré et les questio
 
 ## Documents
 
-La fiche ne produit aucun fichier. Si la personne veut une trame de dossier justificatif ou de demande de rescrit, le LLM l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à envoyer ».
+La fiche ne produit aucun fichier. Si la personne veut une trame de dossier justificatif ou de demande de rescrit, l'assistant l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à envoyer ».
 
 ## Ce qui n'est pas relevé
 
 - Plafond de 4,5 Smic : calculé avec le Smic horaire de 12,31 EUR (01/06/2026) puis 12,51 EUR (01/12/2026, décret n° 2026-1082) ; le refaire si le Smic change.
-- Liste des organismes agréés : non relevée (site du ministère de la recherche, accès bloqué à l'automate) ; la lire sur enseignementsup-recherche.gouv.fr avant de déclarer une sous-traitance.
-- Projet de loi de finances pour 2027 : contenu non relu, suite au Sénat non relue ; seul son rejet par l'Assemblée nationale le 04/11/2026 est relevé.
+- Liste des organismes agréés : non relevée ; la lire sur le site du ministère de la recherche, enseignementsup-recherche.gouv.fr avant de déclarer une sous-traitance.
+- Projet de loi de finances pour 2027 : contenu et suite au Sénat non relus ; seul son rejet par l'Assemblée nationale le 04/11/2026 est relevé.
 - Crédit d'impôt recherche collaborative (CICo) et réduction d'impôt pour souscription au capital d'une JEI : hors périmètre.
 - **Quand un professionnel devient nécessaire** : proposition de rectification ou avis défavorable du ministère de la recherche reçu (délais de 30 jours, comité consultatif) ; sous-traitance de recherche à plusieurs rangs ; groupe de sociétés ; cession de créance ; montants élevés pour lesquels une qualification scientifique doit être défendue. Avant cela, la fiche suffit à cadrer et à documenter.
 

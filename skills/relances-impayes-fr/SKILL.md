@@ -4,7 +4,106 @@ description: "Se faire payer une facture en retard. Méthode professionnelle fra
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 10/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 10/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Client professionnel en retard : pénalités dues dès le lendemain de l'échéance, sans relance, en plus du principal TTC.
+- Client professionnel en retard : 40 € dus par facture, et non par client, sans justificatif.
+- Client professionnel, aucun taux convenu : pénalités au taux BCE + 10 points, soit 12,40 % au 2nd semestre 2026, 12,90 % au 1er semestre 2027.
+- Client professionnel, taux convenu : il s'applique s'il atteint trois fois le taux légal, soit 8,25 % au 2nd semestre 2026, 9,99 % au 1er semestre 2027.
+- Facture à un professionnel : l'action en paiement se prescrit par cinq ans.
+- Facture à un consommateur : l'action en paiement se prescrit par deux ans.
+- Travaux ou service : la prescription part en principe de l'achèvement, non de l'échéance.
+- Client particulier en retard : ni pénalités commerciales ni 40 €.
+- Client particulier, sans clause acceptée : intérêts au taux légal dès réception de la mise en demeure.
+- Paiement partiel ou tardif reçu : sauf accord, il règle d'abord les pénalités.
+- Part de facture restant due : les pénalités continuent de courir.
+- Client en redressement ou liquidation judiciaire : déclaration de créance à la place de la relance, avec des délais propres.
+- Impayé de tout montant, commerçants ou non : injonction de payer ouverte si la créance est échue, chiffrée, non prescrite et sans contestation sérieuse.
+- Vendeur ou client non commerçant, 5 000 € au plus avec intérêts : procédure des petites créances, si le client accepte.
+- Aucun délai convenu entre professionnels : paiement dû au plus tard 30 jours après réception des marchandises ou exécution de la prestation.
+- Délai convenu entre professionnels : 60 jours maximum après l'émission de la facture.
+- Clause expresse entre professionnels : 45 jours fin de mois possibles après l'émission.
+- Facture périodique entre professionnels : 45 jours maximum après l'émission, sans report en fin de mois.
+- Transport routier de marchandises ou denrées périssables : délais de paiement propres.
+- Marché public : pénalités au taux BCE + 8 points, BCE figée au semestre où le retard commence : 2,40 % au 2nd semestre 2026, 2,90 % au 1er semestre 2027.
+- Créance sur l'État, un département ou une commune : prescription de quatre ans à partir du 1er janvier suivant l'année de sa naissance.
+- Établissement public : la prescription de quatre ans vaut seulement s'il a un comptable public.
+
+## Ce qui vient de changer
+- Ordonnance d'injonction de payer rendue depuis le 01/09/2026 : la faire signifier avec la requête, par commissaire de justice, dans les trois mois de sa date.
+- Ordonnance rendue avant le 01/09/2026 : le délai de signification reste de six mois.
+- Ordonnance non signifiée à temps : non avenue, toute la procédure est à recommencer.
+- Ordonnance rendue depuis le 01/09/2026 : saisie possible deux mois après sa signification, si le créancier n'a reçu ni avis d'opposition ni invitation à consigner.
+- Retard qui court en 2027, hors marché public : nouveaux taux BCE et légal dès le 01/01/2027.
+- Intérêts dus à une entreprise par un particulier : taux légal de 2,75 % au 2nd semestre 2026, 3,33 % au 1er semestre 2027 (celui des particuliers créanciers est bien plus haut).
+- Vendeur et client commerçants : procédure des créances commerciales incontestées ouverte depuis le 19/12/2026, sans plafond.
+- Facture entre commerçants : procédure des petites créances fermée depuis le 25/04/2026.
+
+## Les pièges
+- Lettre de relance, même recommandée : elle n'interrompt pas la prescription.
+- Réclamation écrite à une personne publique : par exception, elle interrompt la prescription de quatre ans.
+- Prescription à interrompre : action en justice, acte d'exécution ou reconnaissance de dette par le client.
+- Requête en injonction de payer déposée : la prescription court toujours, seule la signification de l'ordonnance au client l'interrompt.
+- Prescription proche : une assignation délivrée avant la date l'interrompt sans attendre d'ordonnance.
+- Désistement, instance éteinte faute de démarches ou demande définitivement rejetée, même en référé : cette interruption est effacée.
+- Ordonnance annoncée par texto, courriel ou lettre : cela ne vaut pas signification.
+- Ordonnance n'accordant qu'une partie de la somme : la signifier fait perdre tout recours pour le reste.
+- Ordonnance signifiée : aucune saisie n'est déclenchée.
+- Ordonnance signifiée : le titre est gardé, même en acceptant un paiement plus tardif.
+- Ordonnance signifiée : le client a un mois pour s'opposer.
+- Mois d'opposition en cours : rien ne peut être forcé.
+- Ordonnance non remise en personne : le mois pour s'opposer court à partir du premier acte d'exécution.
+- Opposition à l'injonction : le greffe convoque les deux parties et l'affaire est rejugée.
+- Opposition à l'injonction, 10 000 € au plus : avocat facultatif.
+- Opposition à l'injonction, 10 000 € au plus : une personne attachée exclusivement à l'entreprise peut la représenter avec un pouvoir spécial.
+- Opposition à l'injonction, 10 000 € au plus, créancier ni présent ni représenté : ses demandes sont abandonnées.
+- Opposition à l'injonction, 10 000 € au plus, aucune partie à l'audience : l'ordonnance est non avenue.
+- Opposition à l'injonction, plus de 10 000 € : avocat obligatoire.
+- Opposition à l'injonction, plus de 10 000 €, tribunal judiciaire : avocat à constituer dans les 15 jours de la notification du greffe, sinon ordonnance non avenue.
+- Opposition à l'injonction, tribunal de commerce : le greffe invite aussi le créancier à consigner les frais.
+- Retard à cheval sur deux semestres, hors marché public : calcul par morceaux, le taux change au 1er janvier et au 1er juillet.
+- Client professionnel qui a fini par payer en retard : pénalités et 40 € restent dus.
+- Frais de relance d'un particulier : non refacturables, même par clause, sauf acte imposé par la loi.
+
+## Ce qu'on oublie de lui dire
+- Règlement partiel : s'il vaut reconnaissance de dette, un délai entier de prescription repart pour toute la créance.
+- Règlement partiel reçu : preuve à garder, avec date, auteur et facture visée.
+- Client professionnel, frais de recouvrement au-delà de 40 € : réclamables sur justificatifs.
+- Mise en demeure d'un particulier : l'avis de réception prouve le départ des intérêts.
+- Créances commerciales incontestées : frais à la charge du client.
+- Petites créances : frais à la charge du créancier.
+- Créances commerciales incontestées : s'adresser à un commissaire de justice du ressort de la cour d'appel où demeure le client.
+- Commandement de payer entre commerçants : le client a un mois pour payer ou contester.
+- Commandement contesté dans le mois : la procédure s'arrête, l'action en justice reste ouverte.
+- Commandement ni payé en entier ni contesté : procès-verbal au plus tôt huit jours après le délai d'un mois.
+- Procès-verbal dressé : transmis au greffe dans les trois mois.
+- Procès-verbal exécutoire : à signifier au client dans les six mois, sinon il tombe.
+- Procès-verbal exécutoire signifié : le client a un mois pour s'opposer.
+- Procès-verbal exécutoire non remis en personne : opposition encore possible au-delà du mois.
+- Opposition au procès-verbal : frais à consigner au greffe sous quinze jours, sinon la demande tombe.
+- Client en procédure collective : déclarer la créance antérieure, en principe sous 2 mois après la publication du jugement au BODACC.
+
+---
+
+## La méthode complète
 
 # Se faire payer une facture en retard
 
@@ -17,7 +116,7 @@ license: CC-BY-4.0
 - Choisir la suite (petites créances, procédure entre commerçants, injonction de payer).
 
 Quand **ne pas** l'utiliser : vérifier les mentions d'une facture (fiche `facture-conforme-fr`) ;
-client en redressement ou liquidation judiciaire (déclaration de créance, délais propres : orienter
+client en sauvegarde, redressement ou liquidation judiciaire, au-delà de la déclaration de créance décrite plus bas (orienter
 vers un avocat ou le mandataire) ; créance contestée sur le fond ; délais sectoriels (transport,
 denrées périssables, BTP en sous-traitance) : le dire et orienter vers un professionnel.
 
@@ -47,7 +146,7 @@ Entre professionnels, le retard de paiement produit trois sommes. Les **pénalit
 courent dès le lendemain de l'échéance, sans relance préalable ; leur taux est celui des
 conditions de vente, jamais moins de trois fois le taux de l'intérêt légal, et à défaut le taux
 de refinancement de la BCE majoré de 10 points. Le taux change chaque semestre, au 1er janvier
-et au 1er juillet : un retard qui chevauche deux semestres se calcule par morceaux. L'**indemnité
+et au 1er juillet : un retard qui chevauche deux semestres se calcule par morceaux. Exception, le marché public : le taux est celui de la BCE au premier jour du semestre où le retard commence, majoré de 8 points, et il reste le même jusqu'au paiement. L'**indemnité
 forfaitaire** pour frais de recouvrement est due par facture, sans justificatif ; des frais plus
 élevés peuvent être réclamés s'ils sont justifiés. Le **principal** reste dû TTC.
 
@@ -114,24 +213,24 @@ Quand la relance amiable échoue, la voie rapide dépend de vous et de votre cli
   petites créances, menée par un commissaire de justice. Le client doit accepter et les frais
   restent au créancier. Depuis le 25 avril 2026, elle est fermée aux factures entre
   commerçants.
-- **Dans tous les cas**, quel que soit le montant : l'injonction de payer devant le tribunal,
+- **Commerçants ou non**, quel que soit le montant, si la créance est échue, d'un montant déterminé,
+  non prescrite et ne peut pas raisonnablement être contestée : l'injonction de payer devant le tribunal,
   dont la procédure a été réformée au 1er septembre 2026.
 
 ### Les valeurs, avec leur source et leur date
 
-| Valeur | 1er semestre 2026 (01/01 au 30/06) | 2nd semestre 2026 (01/07 au 31/12) | Source (relevée le) |
-| --- | --- | --- | --- |
-| Taux de refinancement de la BCE | 2,15 % | 2,40 % | FNTP, taux BCE et intérêt légal, page du 01/07/2026 modifiée le 16/09/2026 (27/09/2026) |
-| Pénalités B2B à défaut de taux convenu (BCE + 10 points) | 12,15 % | 12,40 % | C. com. L441-10 (20/07/2026) |
-| Taux de l'intérêt légal, créancier **professionnel** (« tous les autres cas ») | 2,62 % | 2,75 % | arrêtés du 15/12/2025 et du 26/06/2026 ; LégiFiscal (27/09/2026, relevé du 29/09/2026) |
-| Plancher d'un taux de pénalités convenu (3 × intérêt légal professionnel) | 7,86 % | 8,25 % | C. com. L441-10 (20/07/2026) |
-| Taux de l'intérêt légal, créancier **personne physique n'agissant pas pour des besoins professionnels** | 6,67 % | 6,84 % | mêmes arrêtés (relevé du 29/09/2026) |
+| Valeur | 1er semestre 2026 (01/01 au 30/06) | 2nd semestre 2026 (01/07 au 31/12) | 1er semestre 2027 (01/01 au 30/06) | Source (relevée le) |
+| --- | --- | --- | --- | --- |
+| Taux de refinancement de la BCE | 2,15 % | 2,40 % | 2,90 % | [BCE, taux fixe des opérations principales](https://data.ecb.europa.eu/data/datasets/FM/FM.B.U2.EUR.4F.KR.MRR_FR.LEV) (24/12/2026) |
+| Pénalités B2B à défaut de taux convenu (BCE + 10 points) | 12,15 % | 12,40 % | 12,90 % | C. com. L441-10 (20/07/2026) |
+| Taux de l'intérêt légal, créancier **professionnel** (« tous les autres cas ») | 2,62 % | 2,75 % | 3,33 % | arrêtés du 15/12/2025, du 26/06/2026 et du [17/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333257) (24/12/2026) |
+| Plancher d'un taux de pénalités convenu (3 × intérêt légal professionnel) | 7,86 % | 8,25 % | 9,99 % | C. com. L441-10 (20/07/2026) |
+| Taux de l'intérêt légal, créancier **personne physique n'agissant pas pour des besoins professionnels** | 6,67 % | 6,84 % | 7,57 % | mêmes arrêtés (24/12/2026) |
 
-Ces taux sont **valables jusqu'au 31/12/2026 ; ensuite**, le taux BCE du 1er janvier 2027 et le
-taux légal fixé par arrêté pour le 1er semestre 2027 s'appliquent : les relire avant de chiffrer
-un retard qui court en 2027. Pour une créance ancienne, l'outil porte chaque semestre depuis juillet 2021. Le taux légal se choisit selon **le créancier**, pas selon le
+Ces taux sont **valables jusqu'au 30/06/2027 ; ensuite**, le taux BCE du 1er juillet 2027 et le
+taux légal du 2nd semestre 2027 s'appliquent, dans le service ou sur la source officielle. Pour une créance ancienne, l'outil porte chaque semestre depuis juillet 2021. Le taux légal se choisit selon **le créancier**, pas selon le
 débiteur : une entreprise qui réclame des intérêts à un client particulier applique le taux
-« tous les autres cas » (2,75 % au 2nd semestre 2026), jamais le taux des particuliers.
+« tous les autres cas » (2,75 % au 2nd semestre 2026, 3,33 % au 1er semestre 2027), jamais le taux des particuliers.
 
 | Valeur | Montant | Source (relevée le) |
 | --- | --- | --- |
@@ -145,6 +244,17 @@ débiteur : une entreprise qui réclame des intérêts à un client particulier 
 sans taux : du 01/08 au 28/09/2026, 59 jours ; 2 500 × 12,40 % × 59 / 365 = 50,11 EUR de
 pénalités, plus 40 EUR d'indemnité. Face à un particulier : ni pénalités ni 40 EUR ; intérêts au
 taux de 2,75 % à compter de la réception de la mise en demeure seulement.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Déposer une requête en injonction de payer n'interrompt pas la prescription : seule la signification de l'ordonnance au client vaut citation en justice et l'interrompt ([Cass. 1re civ., 03/10/1995, n° 93-17.700](https://juricaf.org/arret/FRANCE-COURDECASSATION-19951003-9317700), rendu sur le délai de deux ans du crédit à la consommation ; [Cass. 2e civ., 04/03/2021, n° 19-24.384](https://juricaf.org/arret/FRANCE-COURDECASSATION-20210304-1924384), sur la prescription d'une créance ; lus le 25/12/2026). La signification doit donc avoir lieu avant la date de prescription ; si cette date est proche, une assignation délivrée avant elle par un commissaire de justice interrompt le délai sans attendre l'ordonnance (C. civ. 2241, visé par l'arrêt de 2021).
+- Une assignation, même en référé, interrompt la prescription, mais cette interruption est effacée (« non avenue ») si le créancier se désiste, laisse l'instance s'éteindre faute de démarches, ou si sa demande est définitivement rejetée (C. civ. 2243 ; [Cass. 3e civ., 11/04/2019, n° 18-11.772](https://juricaf.org/arret/FRANCE-COURDECASSATION-20190411-1811772) ; [Cass. 3e civ., 16/01/2020, n° 16-24.352](https://juricaf.org/arret/FRANCE-COURDECASSATION-20200116-1624352) ; lus le 25/12/2026). Dans l'arrêt de 2020, le rejet d'un référé devenu définitif a effacé l'interruption et l'action au fond engagée ensuite a été jugée prescrite : quand la prescription est proche et que le client peut contester la dette, le choix entre référé et assignation au fond relève de l'avocat.
+- Une reconnaissance même partielle de la dette par le client, qui peut résulter de règlements partiels, interrompt la prescription pour la totalité de la créance, sans qu'il faille prouver qu'il reconnaissait toute la somme (C. civ. 2240 ; [Cass. 3e civ., 14/05/2020, n° 19-16.210](https://juricaf.org/arret/FRANCE-COURDECASSATION-20200514-1916210), lu le 25/12/2026). C'est au juge d'apprécier si un paiement vaut reconnaissance : la preuve de sa date, de son auteur et de la facture visée est donc décisive, et un écrit du client reconnaissant la dette reste plus sûr.
+- Injonction de payer : la requête va au tribunal de commerce (ou des activités économiques) du siège du client si le créancier et le client sont chacun commerçant ou artisan, ou pour un bail commercial ou un acte de commerce, avec 33,47 € de frais de greffe à payer dans les 15 jours qui suivent la présentation de la requête ; elle va au tribunal judiciaire du siège ou du domicile du client dans les autres cas (client particulier ou profession libérale, par exemple), sans frais de greffe. En Alsace-Moselle, la chambre commerciale du tribunal judiciaire remplace le tribunal de commerce, sans frais de greffe. La signification de l'ordonnance par commissaire de justice est payée en plus par le créancier ([Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156?lang=fr), vérifiée le 19/12/2026 ; montant et gratuité en Alsace-Moselle confirmés par la [fiche F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746) ; artisans : [fiche F1792](https://entreprendre.service-public.gouv.fr/vosdroits/F1792) ; lu le 25/12/2026).
+- Injonction de payer : pour une ordonnance rendue à compter du 01/09/2026, la requête et l'ordonnance doivent être signifiées au client par un commissaire de justice dans les trois mois de la date de l'ordonnance (et non de la requête ou de sa réception) ; une ordonnance rendue avant cette date garde le délai de six mois. Faute de signification dans ce délai, l'ordonnance est non avenue : le créancier perd sa décision et doit recommencer la procédure. Prévenir le client par texto, courriel ou lettre ne vaut pas signification : quand l'échéance approche, remettre sans attendre la requête et l'ordonnance à un commissaire de justice. Exception : si le juge n'a accordé qu'une partie de la somme, signifier l'ordonnance fait perdre tout recours pour obtenir davantage. Pour réclamer le reste, il faut ne pas la signifier et engager une procédure judiciaire classique ([Service-Public, F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746), confirmé par [Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156?lang=fr), lu le 25/12/2026).
+- Signifier l'ordonnance d'injonction de payer ne déclenche aucune saisie : le client a un mois à partir de la signification pour s'opposer (si l'acte ne lui a pas été remis en personne, ce délai court à partir du premier acte d'exécution) et rien ne peut être forcé pendant ce délai. Pour une ordonnance rendue à compter du 01/09/2026, le créancier ne peut poursuivre l'exécution forcée que s'il n'a reçu du greffe ni avis d'opposition ni invitation à consigner les frais d'opposition dans les deux mois de la signification ([Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156?lang=fr) et [actualité du 04/09/2026](https://entreprendre.service-public.gouv.fr/actualites/A19062) ; [Service-Public, F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746) ; lu le 25/12/2026). Le créancier peut donc signifier pour conserver son titre tout en acceptant un paiement plus tardif, la saisie restant à son choix.
+- Si le client s'oppose à l'injonction de payer, le greffe convoque les deux parties à une audience où l'affaire est rejugée. Jusqu'à 10 000 €, l'avocat n'est pas obligatoire : le créancier vient à l'audience ou s'y fait représenter par un avocat ou, avec un pouvoir spécial, par une autre personne autorisée, notamment une personne attachée exclusivement à son entreprise. Son absence vaut alors abandon de ses demandes, et si ni lui ni le client ne viennent, l'ordonnance est non avenue. Au-dessus de 10 000 €, l'avocat est obligatoire : devant le tribunal judiciaire, le créancier doit en constituer un dans les 15 jours de la notification de l'opposition par le greffe, sinon l'ordonnance est non avenue. Devant le tribunal de commerce, le greffe invite en plus le créancier à consigner les frais d'opposition ([Service-Public, F1746](https://www.service-public.gouv.fr/particuliers/vosdroits/F1746) ; [Service-Public Entreprendre, F38156](https://entreprendre.service-public.gouv.fr/vosdroits/F38156?lang=fr) ; lu le 25/12/2026).
+- Client en sauvegarde, redressement ou liquidation judiciaire : la créance née avant le jugement d'ouverture se déclare au mandataire judiciaire (au liquidateur en liquidation), nommé dans l'annonce BODACC, dans les deux mois de la publication de ce jugement au BODACC. Le délai est de quatre mois si la procédure est ouverte en métropole et que le créancier n'y est pas situé, ou si elle est ouverte outre-mer et que le créancier n'est pas situé dans ce même département ou cette même collectivité. Pour le titulaire d'une sûreté publiée ou d'un contrat publié (crédit-bail par exemple), il court à partir de la réception de l'avertissement du mandataire. Si le client a signalé la créance au mandataire dans le délai, elle est présumée déclarée au nom du créancier tant que celui-ci n'a pas envoyé sa propre déclaration ; vérifier alors le montant signalé. Sans déclaration dans le délai, le créancier est forclos et exclu des répartitions, sauf relevé de forclusion demandé au juge-commissaire dans les six mois de la publication au BODACC (de la réception de l'avertissement pour une sûreté ou un contrat publié), s'il prouve que le retard n'est pas de son fait ou que le client l'a omis de la liste de ses créanciers. S'il l'obtient, il déclare sa créance dans le mois de la notification de la décision (deux mois si son délai initial était de quatre mois) ([Service-Public Entreprendre, F22359](https://entreprendre.service-public.gouv.fr/vosdroits/F22359?lang=fr), vérifiée le 08/10/2026 ; [justice.fr](https://www.justice.fr/fiche/declarer-creances-partenaire-commercial-procedure-collective) ; C. com. L622-24, L622-26 et R622-24 ; lu le 25/12/2026).
 
 ## Méthodes proposées (jamais imposées)
 
@@ -160,21 +270,9 @@ avec les montants calculés.
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+1. Chaque règle ou chiffre affirmé vient avec sa **source datée** (les outils la donnent).
+2. **Rien d'inventé** : ce qui manque ou reste incertain est dit.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -186,7 +284,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul part
 | `facture_verifier` | Vérifier que la facture porte l'échéance, le taux des pénalités et l'indemnité | Le client conteste la facture, ou avant de relancer une facture jamais contrôlée |
 | `taux_legal` (nom servi : `originskill_taux_legal`) | Rendre le taux de l'intérêt légal à une date, pour un créancier professionnel ou particulier, avec le semestre, l'arrêté et le triple du taux professionnel ; table datée tenue par notre veille, aucune lecture du web | Le taux de l'intérêt légal d'un semestre est nécessaire (intérêts d'un particulier, plancher des pénalités) |
 | `bodacc_annonces` (nom servi : `originskill_bodacc_annonces`) | Lire en direct les annonces BODACC d'un SIREN, datées et avec leur lien : procédures collectives (jugement tel que publié), ventes et cessions, modifications, radiations ; un signal de risque si une procédure collective n'est pas clôturée | Avant de relancer un débiteur dont on a le SIREN : procédure collective ou radiation publiée (un risque d'impayé, pas un impayé ordinaire) |
-| `rne_comptes_dirigeants` (nom servi : `originskill_rne_comptes_dirigeants`) | Lire en direct au Registre national des entreprises, d'après le SIREN, les comptes annuels déposés (dates de clôture et de dépôt, chiffre d'affaires et résultat quand ils sont publics, exercice confidentiel dit confidentiel) et, si utile, les dirigeants (nom, qualité, date d'effet) ; des faits datés, jamais un score ni un « solvable » ; source et date de consultation | Avant de livrer à crédit ou de relancer un gros débiteur dont on a le SIREN, en complément du BODACC : les comptes sont-ils déposés, récents, en baisse ? **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, demander au client les derniers comptes de son débiteur, sans citer de chiffre de mémoire.** |
+| `rne_comptes_dirigeants` (nom servi : `originskill_rne_comptes_dirigeants`) | Lire en direct au Registre national des entreprises, d'après le SIREN, les comptes annuels déposés (dates de clôture et de dépôt, chiffre d'affaires et résultat quand ils sont publics, exercice confidentiel dit confidentiel) et, si utile, les dirigeants (nom, qualité, date d'effet) ; des faits datés, jamais un score ni un « solvable » ; source et date de consultation | Avant de livrer à crédit ou de relancer un gros débiteur dont on a le SIREN, en complément du BODACC : les comptes sont-ils déposés, récents, en baisse ? **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, les derniers comptes du débiteur se demandent au client ; aucun chiffre n'est cité de mémoire.** |
 
 Données à passer à `penalites_retard` : `facture` (ou `factures`, même client) avec `numero`
 (repris tel quel), `montant_ttc`, `date_emission`, `date_echeance` et les paiements reçus
@@ -204,15 +302,14 @@ son montant corrigé. Plusieurs clients : un appel par client, puis classer (mé
 priorisation).
 
 Lire la réponse :
-- `manquant` : poser la question à la personne. Un taux de semestre non servi ne se complète
+- `manquant` : ce qui manque à l'outil pour calculer, et que la personne doit fournir. Un taux de semestre non servi ne se complète
   jamais de mémoire ni par une recherche web présentée comme vérifiée ; un chiffre trouvé en
   ligne se donne avec sa source et « non vérifié par l'outil ».
 - **Client particulier sans `date_mise_en_demeure`** : l'outil ne chiffre aucun intérêt (rien
   n'est dû avant la réception de la mise en demeure), mais il rend quand même
   `taux_legal_du_semestre_en_cours` (créancier professionnel, taux des « autres cas ») et un
-  `exemple_chiffre` (30 jours d'intérêts sur le reste dû, date fictive). **Chiffrer cet exemple
-  et dire ce taux dans la réponse, puis poser la date de réception de la mise en demeure comme
-  question décisive**, plutôt que de seulement la demander. L'exemple sert à situer l'ordre de
+  `exemple_chiffre` (30 jours d'intérêts sur le reste dû, date fictive). **La date de réception
+  de la mise en demeure décide du montant dû.** L'exemple sert à situer l'ordre de
   grandeur : ne jamais le présenter comme un montant dû.
 - `selon_la_clause` : taux convenu sous le plancher de trois fois le taux légal. Donner les deux
   montants, BCE + 10 points (retenu par CA Paris, 10/01/2024, n° 19/08463) et minimum légal, et dire
@@ -220,9 +317,8 @@ Lire la réponse :
 - `anomalies` : à dire à la personne (délai de paiement hors limite, prescription acquise sauf interruption, paiement daté dans le futur ignoré).
   `delai_paiement_conforme: true` indique seulement que l'échéance ne dépasse pas le plus tardif
   des plafonds généraux calculés. Vérifier la clause, la nature de la facture et le secteur.
-- État de la réponse (`en_clair.fraicheur`) : reprendre la formulation indiquée par l’outil, avec la date de vérification des règles ou ce qui reste à confirmer.
-  Une ligne de prudence signale ce qui peut avoir bougé depuis : la mentionner une fois, surtout avant un courrier
-  définitif, sans la répéter à chaque montant.
+- État de la réponse (`en_clair.fraicheur`) : la formulation indiquée par l'outil, avec la date de vérification des règles ou ce qui reste à confirmer.
+  Une ligne de prudence signale ce qui peut avoir bougé depuis.
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /
 `garanti`.
@@ -230,7 +326,7 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 ## Pièges fréquents
 
 - Entre professionnels, les pénalités courent dès le lendemain de l'échéance, sans rappel.
-  Vérifier le plancher de trois fois le taux légal et traiter chaque semestre séparément.
+  Vérifier le plancher de trois fois le taux légal et traiter chaque semestre séparément, sauf pour un marché public.
   Imputer chaque paiement en retard d'abord sur les intérêts courus (C. civ. 1343-1).
 - Pour un particulier, exclure les pénalités commerciales et les 40 €. Sans clause
   particulière acceptée, les intérêts légaux courent à partir de la mise en demeure.
@@ -241,22 +337,22 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« peut-on réclamer 40 EUR à un particulier ? ») | Répondre directement avec la règle et sa source, sans questionnaire | aucun, ou `penalites_retard` pour chiffrer |
-| Objectif précis (« calcule ce que me doit ce client et écris la relance ») | Faire passer l'outil tout de suite, puis rédiger le projet de relance avec ses montants | `penalites_retard` |
+| Question simple (« peut-on réclamer 40 EUR à un particulier ? ») | Une règle et sa source y répondent | aucun, ou `penalites_retard` pour chiffrer |
+| Objectif précis (« calcule ce que me doit ce client et écris la relance ») | Les montants de la relance viennent de l'outil | `penalites_retard` |
 | Suivre une méthode (« aide-moi à relancer mes impayés ») | Proposer la relance graduée ou la priorisation ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi le taux change en juillet ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 
-Rédiger un **projet à relire**, y compris pour une requête en injonction de payer.
+Un courrier, comme une requête en injonction de payer, reste un **projet à relire**.
 Pour une relance ou une mise en demeure, partir du modèle en annexe. La personne décide de l'envoi.
 Remplacer les crochets par les faits confirmés et retirer les variantes sans objet.
-Laisser les champs inconnus à compléter. Ne mentionner une relance antérieure ou une suite
-envisagée que si la personne l'a confirmée. Donner les sources datées à part pour la relecture.
+Un champ inconnu reste à compléter. Ne mentionner une relance antérieure ou une suite
+envisagée que si la personne l'a confirmée.
 
 Si les outils sont branchés, reprendre pour chaque facture les montants de `penalites_retard`
 après paiements partiels (`reste_du_ttc`, `penalites` ou `interets`, `indemnite_forfaitaire`,

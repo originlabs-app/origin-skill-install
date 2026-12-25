@@ -13,7 +13,7 @@
 | Volume à gagner | Hausse du volume nécessaire pour garder la même marge totale après une baisse de prix. |
 | Grille de critères | Notes de 0 à 10 de chaque alternative sur les critères de choix, pondérées par leur poids. |
 | Courbe de valeur | Profil des notes d'une offre sur les critères, tracé dans le canevas stratégique de Kim et Mauborgne. |
-| Publicité comparative | Publicité qui identifie un concurrent ou ses biens ou services ; licite sous trois conditions cumulatives (article L122-1 du Code de la consommation). |
+| Publicité comparative | Publicité qui identifie un concurrent ou ses biens ou services ; licite sous trois conditions cumulatives (article L122-1 du Code de la consommation) et quatre interdictions : profiter de la notoriété d'une marque, dénigrer, créer une confusion, présenter une imitation (article L122-2). |
 | Dénigrement | Fait de jeter le discrédit sur un concurrent ou ses produits ; sanctionné comme concurrence déloyale. |
 | Pratique commerciale trompeuse | Délit (article L132-2 du Code de la consommation) dont relève une comparaison faussée. |
 | Secret des affaires | Information non connue, de valeur commerciale du fait de son secret, protégée par des mesures raisonnables (Code de commerce, articles L151-1 et suivants). |

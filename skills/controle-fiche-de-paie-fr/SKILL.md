@@ -4,13 +4,104 @@ description: "Vérifier ma fiche de paie, ligne par ligne. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Période payée à tort (mois de trop, date d'entrée fausse) : la retenue est limitée à la fraction saisissable, parfois moins de 10 % du net.
+- Avance en espèces sur un travail futur : la retenue est limitée au dixième du salaire exigible.
+- Trop-versé contesté par le salarié : aucune retenue sans accord ou décision du conseil de prud'hommes.
+- Trop-versé certain, chiffré et exigible : il peut se compenser avec le salaire, dans la limite propre à sa nature.
+- Départ possible avant la fin du remboursement : le dernier bulletin reste protégé, congés payés compris.
+- Solde dû par un salarié qui part : il se règle par virement volontaire.
+- Date d'entrée du bulletin différente du contrat signé : dossier, congés, exonérations, DSN, mutuelle et prévoyance sont à reprendre, même si le net paraît juste.
+- Date d'entrée fausse : elle ne prouve pas à elle seule une dette du salarié.
+- Arrêt maladie : l'employeur doit le complément légal si le salarié a un an d'ancienneté, justifie l'arrêt sous 48 heures, est pris en charge par la Sécurité sociale et soigné en France ou dans l'Espace économique européen.
+- Salarié à domicile, saisonnier, intermittent ou temporaire : ce complément légal n'est pas dû.
+- Maladie courte en Moselle, Bas-Rhin ou Haut-Rhin : le salaire est maintenu dès le premier jour, sans condition d'ancienneté.
+- Entrée, sortie ou absence non payée en cours de mois : le plafond de la Sécurité sociale et les lignes plafonnées sont proratisés.
+- Prime : elle ne compte pour le SMIC que si elle est la contrepartie directe du travail.
+- Effectif de 50 salariés ou plus : le FNAL est à 0,50 %, contre 0,10 % en dessous.
+- Effectif de 11 salariés ou plus : la formation est à 1 %, contre 0,55 % en dessous.
+- Ligne Apec pour un non-cadre : c'est une erreur, elle n'est due que pour un cadre.
+- Salarié en Alsace-Moselle : 1,30 % de maladie en plus, à sa charge.
+- Apprenti ou contrat de professionnalisation avant 26 ans, stagiaire : le SMIC plein ne sert pas de référence.
+- Mineur hors alternance : le SMIC plein est dû dès six mois de pratique dans la branche, un SMIC réduit avant.
+
+## Ce qui vient de changer
+
+- Paie de décembre 2026, temps plein sur un mois complet, hors Mayotte : une base restée à 1 867 €, sans prime ni avantage en nature qui compte, est 30,35 € trop basse.
+- SMIC depuis le 1er décembre 2026, hors Mayotte : 12,51 € brut de l'heure, soit 1 897,35 € par mois à 35 heures.
+- SMIC à Mayotte depuis le 1er décembre 2026 : 1 472,68 € brut par mois à 35 heures.
+- SMIC horaire de juin à novembre 2026, hors Mayotte : 12,31 € brut.
+- SMIC horaire de janvier à mai 2026, hors Mayotte : 12,02 € brut.
+- Retenue depuis le 1er avril 2026 : il doit rester au moins 651,69 € au salarié, contre 646,52 € avant.
+- Paie à partir de janvier 2027 : le plafond mensuel de la Sécurité sociale passe à 4 075 €, contre 4 005 € en 2026.
+- Arrêt maladie prescrit du 1er juillet au 31 décembre 2026 : 42,97 € brut d'indemnité par jour au plus.
+- Arrêt maladie prescrit à compter de janvier 2027 : 43,67 € brut d'indemnité par jour au plus.
+- Salaire inférieur à 3 SMIC : la réduction générale dégressive unique remplace la réduction Fillon depuis le 1er janvier 2026.
+- Seuil annuel de cette réduction à temps plein : 65 629,08 €, toujours calé sur le SMIC du 1er janvier 2026.
+
+## Les pièges
+
+- Trop-versé : la somme à réclamer est le net en trop, lu sur le bulletin refait après prélèvement à la source, pas l'écart de brut.
+- Salarié d'accord pour rembourser : cet accord n'autorise pas à lui seul une retenue au-delà du plafond.
+- Heures supplémentaires payées en prime, en inscrivant intentionnellement moins d'heures que celles faites : c'est du travail dissimulé.
+- Écart d'heures issu d'une convention ou d'un accord collectif d'aménagement du temps de travail : ce n'est pas du travail dissimulé.
+- Rupture du contrat après ce travail dissimulé : le salarié a droit à une indemnité forfaitaire de six mois de salaire.
+- Heures supplémentaires payées en prime : le salarié perd leur exonération d'impôt, jusqu'à 7 500 € nets imposables par an.
+- Heures supplémentaires payées en prime : le salarié perd la réduction de cotisations vieillesse, jusqu'à 11,31 % de leur rémunération.
+- Entrée en cours de mois : le salaire se compte en heures réelles, soit 1 000 € brut pour 2 200 € et 70 heures dues sur 154.
+- Comparaison au SMIC : majorations pour heures supplémentaires, remboursements de frais, primes d'ancienneté et d'assiduité ne comptent pas.
+- Heures supplémentaires et SMIC : leur paiement au taux normal compte, rapporté à toutes les heures payées.
+- Prime de fin d'année : elle ne compte pour le SMIC que si elle est versée par acomptes mensuels.
+- Net qui paraît juste : les lignes de mutuelle et de prévoyance peuvent manquer.
+
+## Ce qu'on oublie de lui dire
+
+- Trop-versé : l'employeur a trois ans pour agir, à compter du jour où il a connu ou aurait dû connaître les faits.
+- Trop-versé et contrat rompu : la demande peut couvrir les trois années précédant la rupture.
+- Période payée à tort, décembre 2026, 1 500 € nets sans personne à charge, 900 € à récupérer : 234,76 € par mois au plus, soit quatre mois à plafond constant.
+- Plafond sur une période payée à tort : il suit la moyenne des nets corrigés des douze derniers mois, ou des seuls mois de présence si l'entrée est récente.
+- Retenue étalée : le plafond se recalcule à chaque paie, notamment en janvier.
+- Virements et régularisations déjà faits : ils se déduisent, sinon la même somme est reprise deux fois.
+- Arrêt maladie, accident de trajet compris, hors accident du travail et maladie professionnelle : le complément légal part du 8e jour de chaque arrêt, sauf convention plus favorable.
+- Maladie non professionnelle : la Sécurité sociale paie dès le 4e jour. Pas de nouvelle carence pour une prolongation après 48 heures de reprise au plus, ni pendant trois ans pour la même affection de longue durée.
+- Montant du complément légal : 90 % du brut au total pendant 30 jours, puis deux tiers pendant 30 jours, indemnités de la Sécurité sociale et prévoyance financée par l'employeur déduites.
+- Ancienneté : chaque durée du complément gagne 10 jours par cinq ans entiers après la première année, jusqu'à 90 jours, soit 40 + 40 jours de 6 à 10 ans.
+- Plusieurs arrêts : les jours déjà indemnisés par l'employeur dans les douze mois précédents se déduisent de ces durées.
+- Indemnité journalière : 50 % des trois derniers bruts divisés par 91,25, bruts retenus jusqu'à 1,4 SMIC du mois précédant l'arrêt. Activité saisonnière : calcul sur les douze derniers mois.
+- Retenue sur salaire : sa nature et son montant figurent sur le bulletin.
+- Date de paiement et montant net social : mentions obligatoires, souvent absentes.
+- Bulletin faux : la correction se demande à l'éditeur du logiciel ou à l'expert-comptable, avec les écarts et un décompte avant et après.
+- Erreur de l'employeur sur la base ou le taux du prélèvement à la source, DSN déjà envoyée : elle se corrige dans une DSN suivante. Pour une paie de 2026, la dernière possible est celle de janvier 2027, transmise en février.
+
+---
+
+## La méthode complète
 
 # Vérifier ma fiche de paie, ligne par ligne
 
 Contrôler le bulletin par rapport au contrat signé et expliquer chaque écart de date, de base, de taux ou de montant. Le calcul est exact ;
-ce qui dépend d'un fait que la personne n'a pas donné (taux d'accident du travail, effectif, cadre ou non, Alsace-Moselle, versement mobilité, taux de prélèvement à la source) donne une question, jamais une valeur supposée.
-Fiche relue le 02/10/2026, sources officielles relues le 29/11/2026 ; un taux ou une règle dont le texte n'a pas été relu le dit (« relevé le 02/10/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir ») : répartition salarié et employeur de la retraite complémentaire, salaires minima de branche.
+ce qui dépend d'un fait que la personne n'a pas donné (taux d'accident du travail, effectif, cadre ou non, Alsace-Moselle, versement mobilité, taux de prélèvement à la source) ne se suppose pas.
+Fiche relue le 02/10/2026, sources officielles relues le 29/11/2026. Restent à lire à la source officielle : répartition salarié et employeur de la retraite complémentaire, salaires minima de branche.
 
 ## Quand l'utiliser
 
@@ -37,8 +128,6 @@ Demander la correction du dossier et des bulletins concernés avec un décompte 
 **Apprenti.** Avant le contrat, la seule présence au centre de formation sans employeur sous statut de stagiaire ne crée pas de salaire chez le futur employeur. Vérifier le début d’exécution du contrat et tout travail antérieur. Sous contrat, inclure les cours obligatoires dans les heures rémunérées, mais les exclure des 45 jours de pratique. Voir [L6222-12-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037385961) et [L6222-24](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904020). Pour la « période d’essai », consulter la fiche apprentissage et compter la pratique avec `originskill_delais_rh_calculer`, calcul `apprentissage`. Fournir aussi l’ancienne date en paie et le planning correspondant pour mesurer le risque de contestation. Sources de cette section consultées le 16/12/2026.
 
 ## Les faits du calcul
-
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue ou le fait qui manque, puis poser en fin de réponse la question qui change le résultat, une seule d'abord.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -83,13 +172,23 @@ L’invitation à conserver le bulletin sans limitation de durée relève de R32
 
 L’outil contrôle la présence des mentions de R3243-1. L’ordre et les libellés relèvent du modèle fixé par arrêté (R3243-2), dont la version obligatoire au 1er janvier 2027 reste à relire.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Pour vérifier que le SMIC est atteint, comptent le salaire de base, les avantages en nature et les primes liées à la productivité. Ne comptent pas les primes d'ancienneté, d'assiduité ou liées à des conditions particulières de travail (insalubrité), les primes de vacances et de fin d'année sauf si elles sont versées par acomptes mensuels, la participation et l'intéressement, les remboursements de frais (prime de transport comprise) et les majorations pour heures supplémentaires ([Service-Public F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), page vérifiée le 01/12/2026 ; [article D3231-6 du code du travail](https://code.travail.gouv.fr/code-du-travail/d3231-6) ; lu le 25/12/2026).
+- Depuis le 1er décembre 2026, le SMIC mensuel brut est de 1 897,35 € pour 35 heures par semaine (12,51 € de l'heure), contre 1 867,02 € du 1er juin au 30 novembre ; à Mayotte, il est de 1 472,68 € (9,71 € de l'heure). Pour un temps plein sur un mois complet hors Mayotte, un salaire de base resté à 1 867 € sur la paie de décembre, sans avantage en nature ni prime qui compte, est 30,35 € sous le plancher ; l'apprenti, le contrat de professionnalisation et le mineur suivent leurs propres références. Exceptions : le SMIC entier est dû à l'alternant de 26 ans et plus (D6222-26, L6325-9) et, hors alternance, au mineur qui a six mois de pratique dans la branche (D3231-3). Montants du décret n° 2026-1082 du 25 novembre 2026 tels que publiés par [Service-Public Entreprendre, actualité du 26/11/2026](https://entreprendre.service-public.gouv.fr/actualites/A17008?lang=fr) et par la [fiche Service-Public F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), lu le 25/12/2026.
+- Les heures supplémentaires figurent sur le bulletin en heures, distinguées des heures au taux normal et avec leur taux de majoration ([R3243-1, 5°](https://code.travail.gouv.fr/code-du-travail/r3243-1)). Les payer en prime en inscrivant intentionnellement moins d'heures que celles réellement faites est du travail dissimulé, sauf si l'écart résulte d'une convention ou d'un accord collectif d'aménagement du temps de travail ([L8221-5](https://code.travail.gouv.fr/code-du-travail/l8221-5)). À la rupture de la relation de travail, le salarié a alors droit à une indemnité forfaitaire égale à six mois de salaire ([L8223-1](https://code.travail.gouv.fr/code-du-travail/l8223-1)), lu le 25/12/2026.
+- Payées en prime, les heures supplémentaires font perdre au salarié deux avantages : l'exonération d'impôt sur le revenu, dans la limite de 7 500 € de rémunération nette imposable par an, et la réduction de cotisations salariales d'assurance vieillesse, dans la limite de 11,31 % de leur rémunération ([Service-Public F2391](https://www.service-public.gouv.fr/particuliers/vosdroits/F2391), vérifiée le 11/12/2026 ; [Service-Public F2617](https://www.service-public.gouv.fr/particuliers/vosdroits/F2617), vérifiée le 15/04/2026 ; lu le 25/12/2026).
+- L'employeur de moins de 20 salariés déduit de ses cotisations patronales 1,50 € par heure supplémentaire, hors heures complémentaires du temps partiel et dans la limite des aides de minimis. La déduction n'existe que si les heures sont déclarées comme telles et se cherche sur le bulletin corrigé ([fiche Mes aides publiques, Infogreffe](https://mesaidespubliques.infogreffe.fr/ec/aides/deduction-forfaitaire-cotisations-patronales-au-titre-remunerations-relatives-heures-supplementaires), lu le 25/12/2026). Le montant et le champ à partir de 20 salariés (0,50 €, plafond de 250 salariés que la fiche affiche encore) restent à relire sur urssaf.fr, page injoignable ce jour.
+- Le complément de salaire légal en cas de maladie est dû au salarié qui remplit quatre conditions : un an d'ancienneté, incapacité justifiée dans les 48 heures, prise en charge par la Sécurité sociale, soins en France ou dans l'Espace économique européen. En sont exclus les salariés à domicile, saisonniers, intermittents et temporaires ([L1226-1](https://code.travail.gouv.fr/code-du-travail/l1226-1)). Pour un accident du travail ou une maladie professionnelle, il court dès le premier jour. Dans les autres cas, accident de trajet compris, il ne court qu'au-delà de sept jours d'absence, à chaque arrêt, donc à partir du 8e jour, sauf convention collective plus favorable. La Sécurité sociale, elle, paie sans carence l'accident du travail et la maladie professionnelle. Pour une maladie non professionnelle, elle paie dès le 4e jour. Elle n'applique pas de nouvelle carence pour une prolongation après 48 heures de reprise au plus, ni pendant trois ans pour les arrêts suivants liés à la même affection de longue durée ([ameli.fr](https://www.ameli.fr/assure/remboursements/indemnites-journalieres-maladie-maternite-paternite/indemnites-journalieres-pour-maladie/arret-maladie-salarie) ; [D1226-3](https://code.travail.gouv.fr/code-du-travail/d1226-3) ; [Service-Public F3053](https://www.service-public.gouv.fr/particuliers/vosdroits/F3053), vérifiée le 01/12/2026 ; lu le 25/12/2026). En Moselle, dans le Bas-Rhin et le Haut-Rhin, la règle diffère : le salaire est maintenu dès le premier jour pour une absence courte, sans condition d'ancienneté ([L1226-23](https://code.travail.gouv.fr/code-du-travail/l1226-23)).
+- L'indemnité journalière maladie vaut 50 % du salaire journalier de base, soit les trois derniers salaires bruts divisés par 91,25. En cas d'activité saisonnière, le calcul porte sur les douze derniers mois. Les salaires sont retenus dans la limite de 1,4 fois le SMIC en vigueur le mois précédant l'arrêt. Cela donne au plus 42,97 € brut par jour pour les arrêts prescrits du 1er juillet au 31 décembre 2026, puis 43,67 € pour ceux prescrits à compter de janvier 2027 ([ameli.fr](https://www.ameli.fr/assure/remboursements/indemnites-journalieres-maladie-maternite-paternite/indemnites-journalieres-pour-maladie/arret-maladie-salarie)), plafond qui bouge avec le SMIC ([Service-Public F3053](https://www.service-public.gouv.fr/particuliers/vosdroits/F3053) ; [Service-Public, actualité A18779](https://www.service-public.gouv.fr/particuliers/actualites/A18779) ; lu le 25/12/2026). Le complément légal porte le total à 90 % du brut que le salarié aurait perçu pendant les 30 premiers jours indemnisés, puis aux deux tiers les 30 jours suivants, après déduction des indemnités de la Sécurité sociale des mêmes jours et des prestations de prévoyance, pour la seule part financée par l'employeur ([D1226-1](https://code.travail.gouv.fr/code-du-travail/d1226-1) ; [D1226-5](https://code.travail.gouv.fr/code-du-travail/d1226-5) ; lu le 25/12/2026). Chacune de ces deux durées gagne 10 jours par période entière de cinq ans d'ancienneté au-delà de la première année, jusqu'à 90 jours : 40 + 40 jours de 6 à 10 ans ([D1226-2](https://code.travail.gouv.fr/code-du-travail/d1226-2)). Les jours déjà indemnisés par l'employeur dans les douze mois précédents se déduisent de ces durées ([D1226-4](https://code.travail.gouv.fr/code-du-travail/d1226-4)). Le montant change selon que la paie valorise l'absence en jours ouvrés ou en jours calendaires.
+
 ## Pièges fréquents
 
 - **Appliquer le taux du mois dernier ou de l'an dernier.** Les taux changent au 1er janvier (et parfois en cours d'année) : l'outil ne relève que 2026 et le dit pour toute autre année.
 - **Prendre l'ancien taux réduit de maladie ou d'allocations familiales pour une erreur, ou l'inverse.** À confirmer sur la page Urssaf.
 - **Oublier de proratiser le plafond.** En cas d'entrée, de sortie ou d'absence non payée en cours de mois, le plafond est proratisé : sans le plafond appliqué, les lignes plafonnées ne sont pas contrôlées.
 - **Retirer la CSG non déductible et la CRDS pour le net imposable.** Elles ne le diminuent pas.
-- **Comparer le SMIC au brut total.** Les heures supplémentaires, les remboursements de frais et certaines primes n'entrent pas dans la comparaison.
+- **Comparer le SMIC au brut total.** Les majorations pour heures supplémentaires, les remboursements de frais et certaines primes n'entrent pas dans la comparaison. Le paiement au taux normal des heures supplémentaires compte, rapporté à toutes les heures payées.
 - **Croire le SMIC mensuel fixe.** Il dépend des heures payées et de la date (revalorisation du 1er juin 2026).
 - **Confondre minimum conventionnel et SMIC.** Le minimum de la convention s'impose aussi.
 - **Deviner le taux d'accident du travail.** Il est propre à l'entreprise (Carsat) : l'outil le demande.
@@ -109,19 +208,8 @@ Exemples chiffrés : [Exemples calculés](references/exemples-calcules.md). Ques
 
 1. Toute règle ou tout taux affirmé vient avec sa **source datée** : les taux et règles viennent du calcul avec leur source ; ce qui n'est pas relu en ligne le dit
    (« relevé le 02/10/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : un taux qui dépend d'un fait inconnu donne une question et une ligne non contrôlée ; dire l'hypothèse retenue (mois complet, heures payées) et ce qui n'est pas recalculé.
+2. **Ne jamais inventer** : un taux qui dépend d'un fait inconnu se demande et laisse la ligne non contrôlée ; l'hypothèse retenue (mois complet, heures payées) et ce qui n'est pas recalculé sont signalés.
 3. **Prévenir** quand un point reste à confirmer ou qu'une règle vient de changer (champ `prudence`).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -136,7 +224,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 Entrées de `controle_fiche_de_paie` : `periode` (AAAA-MM), `salaire_base`, `heures_supplementaires`, `primes` (total ou liste avec `entre_dans_le_smic`), `avantages_en_nature`, `brut_indique`, `lignes` (80 au plus ; chacune : `code` ou `libelle`, `base`, `taux_salarial_pct`, `montant_salarial`, `taux_patronal_pct`, `montant_patronal`),
 `statut`, `effectif`, `alsace_moselle`, `taux_at_mp_pct`, `versement_mobilite_taux_pct`, `mutuelle_part_salariale`, `mutuelle_part_patronale`, `prevoyance_part_salariale`, `prevoyance_part_patronale`, `remboursement_transport`, `indemnites_non_soumises`, `autres_retenues`, `acomptes`, `taux_pas_pct`,
 les totaux indiqués sur la fiche (`net_imposable_indique`, `net_avant_impot_indique`, `pas_indique`, `net_a_payer_indique`, `total_cotisations_salariales_indique`), `duree_hebdo_heures`, `heures_payees_mois`, `contrat_special`, `minimum_conventionnel_mensuel_brut`, `mentions_presentes`, `conges_pris_dans_la_periode`,
-`allegement_applique`, `salarie_au_forfait`, `base_salaire_hors_duree_travail`, `activite_partielle`, `mois_incomplet`, `plafond_mensuel_applique`, `mentions_interdites_constatees`, `date_reference`. Les montants s'écrivent comme la personne les donne (« 2 500 € », « 172,50 »). Le LLM range chaque ligne imprimée sous le code de la liste
+`allegement_applique`, `salarie_au_forfait`, `base_salaire_hors_duree_travail`, `activite_partielle`, `mois_incomplet`, `plafond_mensuel_applique`, `mentions_interdites_constatees`, `date_reference`. Les montants s'écrivent comme la personne les donne (« 2 500 € », « 172,50 »). L'assistant range chaque ligne imprimée sous le code de la liste
 (`VIEILLESSE_PLAFONNEE`, `RETRAITE_T1`, `CSG_DEDUCTIBLE`, `AT_MP`...) ; à défaut, le libellé est reconnu quand il est clair, sinon la ligne est dite non reconnue. Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
 
 Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases ; `controle_des_lignes` donne pour chaque ligne le statut (conforme, écart, absente, non due, à confirmer, non contrôlée), l'attendu et l'indiqué ; `totaux` les montants attendus ; `ecarts` la liste des écarts nommés ;
@@ -154,25 +242,25 @@ Les lignes, les taux d'accident du travail et les montants ne sont pas des faits
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« c'est quoi la CSG non déductible ? », « quel est le plafond de la Sécurité sociale ? ») | Répondre d'abord avec la définition et sa source, proposer de chiffrer ensuite | `parametres_sociaux` ou `controle_fiche_de_paie` si des chiffres sont donnés |
-| Objectif précis (« voici ma fiche, y a-t-il des erreurs ? ») | Appeler l'outil tout de suite, rendre la réponse d'abord (écarts nommés, net attendu), puis le détail, les hypothèses et ce qui n'est pas contrôlé | `controle_fiche_de_paie` |
+| Question simple (« c'est quoi la CSG non déductible ? », « quel est le plafond de la Sécurité sociale ? ») | La définition et sa source ; un chiffrage est possible | `parametres_sociaux` ou `controle_fiche_de_paie` si des chiffres sont donnés |
+| Objectif précis (« voici ma fiche, y a-t-il des erreurs ? ») | L'outil donne les écarts nommés, le net attendu, le détail, les hypothèses et ce qui n'est pas contrôlé | `controle_fiche_de_paie` |
 | Suivre une méthode (« guide-moi pour contrôler ma paie ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« la RGDU change-t-elle le net ? ») | Conversation libre, faits sourcés, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
-Le contrôle est rendu en chiffres dans la conversation : la fiche ne produit aucun fichier, aucun bulletin corrigé et aucun tableur. Si la personne veut un récapitulatif des écarts, le LLM l'écrit dans sa réponse à partir de `ecarts` et `totaux` ;
+Le contrôle est rendu en chiffres dans la conversation : la fiche ne produit aucun fichier, aucun bulletin corrigé et aucun tableur. Si la personne veut un récapitulatif des écarts, l'assistant l'écrit dans sa réponse à partir de `ecarts` et `totaux` ;
 il ne prétend jamais avoir créé un fichier ni corrigé un bulletin.
 
 ## Ce qui n'est pas relevé
 
 La réduction générale dégressive unique (son montant se lit sur la fiche) ; la réduction de cotisations salariales sur les heures supplémentaires et l'exonération d'impôt qui s'y rattache ; les taux de prévoyance et de mutuelle (contrat ou convention) ;
 la taxe d'apprentissage ; le temps partiel à plafond proratisé sans le plafond donné ; les cotisations propres aux apprentis, les mineurs, les contrats de professionnalisation et les régimes spéciaux ; les taux des années autres que 2026 ; les majorations d'entrée et de sortie en cours de mois ;
-les indemnités de rupture et de congés ; la DSN. Pour chacun, le dire et orienter vers un expert-comptable ou un gestionnaire de paie quand l'enjeu le justifie.
+les indemnités de rupture et de congés ; la DSN. Ces points ne sont pas couverts par le contrôle et sont signalés comme tels ; ils se voient avec un expert-comptable ou un gestionnaire de paie quand l'enjeu le justifie.
 
 ## Annexes
 

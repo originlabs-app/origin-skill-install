@@ -4,7 +4,92 @@ description: "Fixer le bon prix et connaître ma marge. Méthode professionnelle
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 22/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Taux de marque de 40 % visé (marge / prix HT) : le coefficient à appliquer au coût est 1,667, pas 1,40.
+- Taux de marge de 40 % (marge / coût) : le coefficient est 1,40 et le taux de marque n'est que de 28,57 %.
+- Entreprise en franchise en base de TVA : elle ne récupère pas la TVA de ses achats, donc son coût se prend TTC, sinon la marge est surestimée.
+- Franchise en base, prestations de services : le seuil 2026 est de 37 500 € de chiffre d'affaires, le seuil majoré de 41 250 €.
+- Franchise en base, vente de biens, vente à consommer sur place ou hébergement : le seuil 2026 est de 85 000 €, le seuil majoré de 93 500 €.
+- Franchise en base, ventes et services à la fois : les seuils ne s'additionnent pas, le total ne dépasse pas 85 000 € et la part de services 37 500 €.
+- Franchise en base, avocats, auteurs et artistes-interprètes : des seuils particuliers s'appliquent.
+- Seuil de base dépassé dans l'année, mais pas le seuil majoré : la franchise tient jusqu'au 31 décembre et la TVA s'applique au 1er janvier suivant.
+- Seuil majoré dépassé : la TVA s'applique dès la date du dépassement.
+- Année de création : les deux seuils se réduisent au prorata des jours d'activité sur 365.
+- Coût des ventes entièrement variable : le seuil de rentabilité vaut charges fixes / taux de marque.
+- Part fixe dans le coût des ventes (main-d'œuvre salariée) : elle rejoint les charges fixes, et le taux de marque ne donne plus le seuil.
+- Charges fixes sans la rémunération ni les cotisations du dirigeant : le seuil de rentabilité est trop bas tant qu'elles n'y sont pas ajoutées.
+- Prestation ou chantier : le temps passé, valorisé, s'ajoute aux achats dans le coût, sinon la marge est surestimée.
+- Réduction annoncée à un consommateur, solde ou promotion : elle se calcule sur le prix le plus bas pratiqué envers tous dans les 30 jours avant son application, pas sur le prix habituel, et ce prix antérieur doit être affiché.
+- Deuxième démarque pendant une même période déterminée : la base reste le prix d'avant la première réduction.
+- Produit périssable menacé d'altération rapide : il est dispensé de la règle des 30 jours et de l'affichage du prix antérieur.
+- Promotion hors soldes d'un produit revendu en l'état : le prix TTC ne descend pas sous le prix d'achat effectif HT x (1 + taux de TVA), sauf exceptions.
+- Prix d'achat effectif : c'est le prix net facturé, moins les autres avantages financiers du fournisseur, plus le transport et les taxes spécifiques.
+- Promotion hors soldes d'un produit alimentaire : le prix minimal de revente est majoré de 10 % jusqu'au 15 avril 2028, sauf produits exemptés.
+- Promotion d'un produit alimentaire : l'avantage ne dépasse pas 34 %, jusqu'au 15 avril 2028.
+- Article soldé : la revente à perte est autorisée.
+- Remise maximale sans perte : 1 - coût d'achat HT, transport compris, x (1 + taux de TVA) / prix TTC le plus bas des 30 jours.
+- Remise demandée, coût inconnu : à 1 250 € moins 8 %, soit 1 150 €, un plancher de 30 % de marque tient si le coût ne dépasse pas 805 €.
+- Remise accordée à tous : le taux de marque baisse, donc le seuil de rentabilité monte.
+- Coefficient lu sur le prix TTC : la TVA est à retirer d'abord, et la marge réelle est plus faible.
+- Emprunt en cours, seuil comptable : seuls les intérêts comptent dans les charges fixes.
+- Emprunt en cours, seuil de trésorerie : le capital remboursé s'ajoute et les amortissements se retirent.
+- Taux tiré des comptes annuels : c'est une moyenne, qui ne dit rien de la marge d'un produit précis.
+
+## Ce qui vient de changer
+- Soldes d'hiver 2027, cas général : du mercredi 6 janvier à 8 h au mardi 9 février inclus, soit cinq semaines au lieu de quatre.
+- Soldes d'hiver 2027 en magasin en Meurthe-et-Moselle, Meuse, Moselle, Vosges et Guadeloupe : ils débutent le samedi 2 janvier. En ligne ou à distance, les dates nationales s'appliquent, quel que soit le siège.
+- Facture en franchise en base : depuis le 1er septembre 2026, elle porte « TVA non applicable, art. L. 223 et s. du CIBS ».
+- Ancienne mention « article 293 B du CGI » : elle reste tolérée jusqu'au 31 décembre 2027.
+
+## Les pièges
+- Article à solder : il doit être en vente et payé au fournisseur depuis au moins un mois au début des soldes.
+- Article détenu depuis moins d'un mois et soldé : l'amende est de 15 000 € pour un entrepreneur individuel, 75 000 € pour une société.
+- Stock soldé qui s'épuise : le réassort est interdit pendant les soldes.
+- Articles soldés et non soldés vendus ensemble : ils doivent être clairement distingués.
+- Seuil de base de la franchise déjà franchi : arrêter de vendre n'évite pas la TVA l'année suivante, seule compte la marge restante sous le seuil majoré.
+- Sortie de franchise avec le même prix affiché : le prix HT baisse de la TVA due.
+- Contrat signé au domicile ou au travail d'un particulier, en présence du vendeur : aucun paiement, même un acompte ou un chèque, avant 7 jours, sauf exceptions comme la réparation urgente qu'il demande. Un service peut commencer avant, sur sa demande écrite.
+- Contrat au domicile ou au travail du client, en présence du vendeur, paiement exigé ou reçu trop tôt : le risque est de 2 ans d'emprisonnement et 150 000 € d'amende.
+- Remise contre signature rapide au domicile ou au travail d'un particulier : il a 14 jours pour se rétracter, à partir du lendemain de la signature (service) ou de la réception (bien).
+- Produit fait spécialement pour le client : il n'a pas ce droit de rétractation de 14 jours.
+- Client non informé de son droit de rétractation : le délai de 14 jours est prolongé de 12 mois.
+- Prix annoncé à un particulier : il se donne en TTC, sinon l'amende va jusqu'à 3 000 € pour un entrepreneur individuel et 15 000 € pour une société.
+- Remise de 10 % sur un prix de 72 € pour un coût de 41 € : il faut 131 ventes au lieu de 100 pour garder la même marge totale.
+
+## Ce qu'on oublie de lui dire
+- Sortie de franchise, clients particuliers : le prix TTC qui garde le même gain à volume égal est (recette annuelle - TVA récupérable sur les achats de l'année) / nombre de ventes x (1 + taux de TVA).
+- Prestation exécutée avant le passage à la TVA et encaissée après : elle reste sans TVA.
+- Stock détenu au passage à la TVA : la TVA payée sur ces biens devient déductible.
+- Immobilisations déjà utilisées au passage à la TVA : une partie seulement de leur TVA est déductible, selon leur utilisation depuis l'achat. Bien neuf jamais utilisé, preuve à l'appui : elle l'est en principe en entier.
+- TVA récupérée au passage : elle se justifie par un inventaire fait la veille et les factures d'achat.
+- Sortie de franchise : l'entreprise prévient son service des impôts et demande un numéro de TVA sur son compte professionnel impots.gouv.fr.
+- Seuil majoré dépassé en cours d'année, clients professionnels : les factures des opérations faites depuis le dépassement, acomptes compris, sont refaites avec TVA.
+- Devis signé à distance par un particulier, dans un système organisé de vente à distance : en principe 14 jours de rétractation.
+- Matériel vendu et posé chez un particulier, contrat à distance ou à domicile : 14 jours pour se rétracter après la livraison.
+- Devis signé : prix ferme sauf clause de révision écrite ou accord du client ; indice lié à l'activité, jamais SMIC ni inflation.
+
+---
+
+## La méthode complète
 
 # Fixer le bon prix et connaître ma marge
 
@@ -65,6 +150,24 @@ périmètre réduit.
 - **Seuil de rentabilité** (un montant de chiffre d'affaires) et **point mort** (un moment : nombre
   de jours ou date) ne se confondent pas.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Le seuil de rentabilité ne couvre le revenu du dirigeant que si sa rémunération et ses cotisations sociales figurent dans les charges fixes : Bpifrance Création recommande de vérifier leur prise en compte selon son statut social ([Bpifrance Création, « Seuil de rentabilité »](https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/seuil-rentabilite), publié en septembre 2026, lu le 25/12/2026). Si elles n'y figurent pas, le seuil qui les couvre est (charges fixes + rémunération visée + cotisations) / taux de marge sur coûts variables. Exemple : à 88 % de marge sur coûts variables, 1 000 EUR de plus par mois relèvent le seuil mensuel d'environ 1 136 EUR HT.
+- Fleuriste : les fleurs fraîches ou séchées et les plantes vivantes non transformées, vendues à l'unité, en bottes ou en bouquets, sont à 10 % de TVA ; un nœud, un ruban, un emballage ou un contenant servant exclusivement au transport, à la protection ou à la conservation n'y change rien. Le taux normal de 20 % s'applique aux fleurs artificielles, aux fleurs colorées, teintées, stabilisées, lyophilisées ou givrées, aux compositions florales (parures, guirlandes, décoration de lieux de cérémonie, supports en forme de cœur, croix, couronne, dessus de cercueil) et à l'ensemble du prix dès que les éléments ajoutés ne sont plus accessoires ([BOI-TVA-LIQ-30-10-35, § 80 à 100](https://bofip.impots.gouv.fr/bofip/13623-PGP.html), version du 29/06/2022, lu le 25/12/2026).
+- Remise contre signature rapide chez un particulier : si le contrat est conclu en présence du vendeur et du client, au domicile du client, sur son lieu de travail ou lors d'une excursion organisée par le vendeur (pas sur une foire, un salon ou un marché), aucun paiement ni aucune contrepartie (acompte, chèque, autorisation de prélèvement) ne peut être exigé ni reçu du client avant 7 jours à compter de la conclusion du contrat, sauf exceptions comme la réparation urgente demandée par le client ; encaisser trop tôt expose à 2 ans d'emprisonnement et 150 000 EUR d'amende. Une prestation de services peut commencer avant, si le client le demande expressément sur papier ou autre support durable ; sans cette demande, il ne doit rien s'il se rétracte. Le client a 14 jours pour se rétracter, à compter du lendemain de la réception du bien ou de la conclusion du contrat pour un service, délai prolongé de 12 mois s'il n'a pas été informé de ce droit ; un produit confectionné spécialement pour lui en est exclu, ce qui n'est pas acquis pour des fenêtres de catalogue simplement fabriquées aux cotes de ses ouvertures et posées ([Service-Public Entreprendre, F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224?lang=fr), vérifiée le 11/08/2026, lu le 25/12/2026 ; code de la consommation, articles L221-10, L221-18 et L242-7).
+- Une entreprise en franchise en base de TVA vend sans TVA et ne déduit pas celle de ses achats : son coût et ses charges se prennent TTC, et le prix payé par le client est son prix de vente entier. Depuis le 1er septembre 2026, sa facture porte la mention « TVA non applicable, art. L. 223 et s. du code des impositions sur les biens et services (CIBS) » ; l'ancienne mention « TVA non applicable - article 293 B du CGI » reste tolérée jusqu'au 31 décembre 2027. Seuils de chiffre d'affaires pour 2026, inchangés : 37 500 EUR pour les prestations de services (seuil majoré 41 250 EUR), 85 000 EUR pour les ventes de biens, la vente à consommer sur place et l'hébergement (seuil majoré 93 500 EUR) ; quand l'entreprise fait les deux, les seuils ne s'additionnent pas : le chiffre d'affaires total ne dépasse pas 85 000 EUR et sa part de services 37 500 EUR ; avocats, auteurs et artistes-interprètes ont des seuils particuliers ([Service-Public Entreprendre, F21746](https://www.service-public.gouv.fr/entreprendre/vosdroits/F21746), vérifiée le 01/01/2026, lu le 25/12/2026 ; [BOI-TVA-DECLA-40-10-10](https://bofip.impots.gouv.fr/bofip/849-PGP.html), version du 01/07/2026 ; pour la mention de facture, [Service-Public Entreprendre, F36244](https://entreprendre.service-public.gouv.fr/vosdroits/F36244?lang=fr), vérifiée le 02/12/2026, lu le 25/12/2026).
+- La marge et la remise se calculent hors taxes, mais le prix annoncé à un consommateur s'exprime en euros toutes taxes comprises, par marquage, étiquetage, affichage ou tout autre procédé approprié, et il doit pouvoir le connaître sans le demander. Un manquement à l'information sur les prix est passible d'une amende administrative pouvant aller jusqu'à 3 000 EUR pour un entrepreneur individuel et jusqu'à 15 000 EUR pour une société ([Service-Public Entreprendre, F34344](https://entreprendre.service-public.gouv.fr/vosdroits/F34344?lang=fr), vérifiée le 02/07/2024, lu le 25/12/2026 ; code de la consommation, article L131-5).
+- Soldes d'hiver 2027 : du mercredi 6 janvier 2027 à 8 h au mardi 9 février 2027 inclus, soit exceptionnellement cinq semaines au lieu de quatre (arrêté du 22 décembre 2026). Début différent en magasin dans certains territoires : samedi 2 janvier en Meurthe-et-Moselle, Meuse, Moselle, Vosges et Guadeloupe, autres dates à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et La Réunion. Les ventes en ligne ou à distance suivent les dates nationales, quel que soit le siège de l'entreprise ([Service-Public, actualité A17952](https://www.service-public.gouv.fr/particuliers/actualites/A17952), mise à jour le 23/12/2026 ; [entreprises.gouv.fr, « Les dates des soldes »](https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-soldes), mise à jour le 23/12/2026 ; lu le 25/12/2026).
+- Toute réduction annoncée à un consommateur (solde ou promotion) doit afficher le prix antérieur et se calcule sur ce prix, c'est-à-dire le prix le plus bas pratiqué à l'égard de tous les consommateurs dans les 30 jours précédant l'application de la réduction : une promotion faite dans ces 30 jours devient donc la base, et non le prix habituel. Exceptions : en cas de réductions successives pendant une même période déterminée (deuxième démarque), la base reste le prix d'avant la première réduction ; les produits périssables menacés d'altération rapide sont dispensés ([INC, « Promotions et soldes : une différence ? »](https://www.inc-conso.fr/content/promotions-et-soldes-une-difference), vérifiée le 04/06/2026 ; [Services Publics +, annonce d'un rabais](https://www.plus.transformation.gouv.fr/j-ai-droit-a-l-erreur/je-suis-commercant-comment-dois-je-indiquer-quun-article-beneficie-dun-rabais) ; lu le 25/12/2026). Le pourcentage affiché et la remise maximale sans perte se calculent depuis cette base : prix d'équilibre TTC = coût d'achat HT, transport compris, x (1 + taux de TVA), remise maximale = 1 - prix d'équilibre TTC / prix antérieur TTC. Hors soldes, pour un produit alimentaire, le prix d'équilibre est majoré de 10 %. Sur un produit alimentaire, l'avantage promotionnel ne dépasse pas 34 % du prix de vente, ou une quantité offerte équivalente, jusqu'au 15 avril 2028 : « 2 achetés, 1 offert » est permis, « 1 acheté, 1 offert » est interdit ([Service-Public Entreprendre, F34344](https://entreprendre.service-public.gouv.fr/vosdroits/F34344?lang=fr), vérifiée le 02/07/2024, lu le 25/12/2026 ; loi n° 2025-337 du 14 avril 2025).
+- Ne peuvent être soldés que les articles proposés à la vente (et payés au fournisseur) depuis au moins un mois à la date de début des soldes, sans réassort pendant la période ; ils doivent être clairement distingués des articles non soldés, et solder un article détenu depuis moins d'un mois est puni d'une amende de 15 000 EUR pour un entrepreneur individuel et de 75 000 EUR pour une société. La revente à perte est autorisée pour les articles soldés mais interdite, sauf exceptions, en promotion ordinaire : hors soldes, le prix TTC d'un produit revendu en l'état ne descend pas sous son prix d'achat effectif HT x (1 + taux de TVA). Le prix d'achat effectif est le prix net facturé, moins les autres avantages financiers du fournisseur, plus le transport et les taxes spécifiques. Pour les produits alimentaires, ce plancher est majoré de 10 % jusqu'au 15 avril 2028, sauf produits exemptés ([INC, « Le seuil de revente à perte »](https://www.inc-conso.fr/content/le-seuil-de-revente-perte-quest-ce-que-cest) ; [Sénat, loi n° 2025-337 du 14 avril 2025](https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/proposition-de-loi-visant-a-renforcer-la-stabilite-economique-et-la-competitivite-du-secteur-agroalimentaire-1.html) ; [Service-Public Entreprendre, F24037](https://entreprendre.service-public.gouv.fr/vosdroits/F24037), vérifiée le 21/01/2026 ; [INC](https://www.inc-conso.fr/content/promotions-et-soldes-une-difference), vérifiée le 04/06/2026 ; [entreprises.gouv.fr](https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-soldes) ; lu le 25/12/2026).
+- Effet des deux seuils de la franchise en base : si le chiffre d'affaires de l'année dépasse le seuil de base sans dépasser le seuil majoré, la franchise tient jusqu'au 31 décembre et la TVA s'applique au 1er janvier suivant ; si le seuil majoré est dépassé, la TVA s'applique dès la date du dépassement. L'année de création, les deux seuils se réduisent au prorata des jours d'activité : seuil x jours d'activité / 365. Arrêter de vendre après avoir franchi le seuil de base n'évite donc pas la TVA l'année suivante : seul compte de projeter le chiffre de fin d'année et la marge restante sous le seuil majoré ([BOI-TVA-DECLA-40-10-10](https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701), version du 01/07/2026 ; [Service-Public Entreprendre, F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746), vérifiée le 01/01/2026 ; lu le 25/12/2026).
+- En sortant de franchise avec une clientèle de particuliers, le prix TTC qui garde le même gain à volume égal est : (recette annuelle actuelle - TVA devenue récupérable sur les achats de l'année) / nombre de ventes x (1 + taux de TVA). Il est donc un peu inférieur à l'ancien prix majoré du taux de TVA ; garder l'ancien prix affiché revient à baisser son prix HT de la TVA due.
+- Au passage à la TVA, seules les opérations dont le fait générateur intervient à compter de la date d'assujettissement sont taxées : une prestation exécutée avant et encaissée après reste sans TVA. La TVA payée sur les biens en stock à cette date devient déductible (crédit de départ). Pour les immobilisations en cours d'utilisation, une partie seulement l'est : le calcul tient compte de leur utilisation depuis l'achat (article 207 de l'annexe II au CGI). Le crédit de départ se justifie par un inventaire à la veille du changement et les factures d'achat ([BOI-TVA-DED-60-40, § 70](https://bofip.impots.gouv.fr/bofip/1417-PGP.html/identifiant%3DBOI-TVA-DED-60-40-20120912), version du 12/09/2012 ; [BOI-TVA-DECLA-40-10-20, § 140 à 180](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), version du 01/07/2026, lu le 25/12/2026).
+- À la sortie de franchise, l'entreprise signale sa nouvelle situation au service des impôts des entreprises dont elle dépend et demande un numéro de TVA intracommunautaire depuis son compte professionnel sur impots.gouv.fr. À partir de la date de sortie, ses factures portent ce numéro et le montant de la TVA, et ne portent plus la mention de franchise. Si le seuil majoré est dépassé en cours d'année, elle remet à ses clients professionnels des factures rectificatives, avec TVA, pour les opérations réalisées depuis le dépassement, acomptes compris ([Service-Public Entreprendre, F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746), vérifiée le 01/01/2026 ; [BOI-TVA-DECLA-40-10-20, § 170](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), version du 01/07/2026 ; lu le 25/12/2026).
+- Devis renvoyé signé par courriel ou par courrier par un particulier : c'est un contrat à distance, avec en principe 14 jours de rétractation, si tout s'est fait à distance jusqu'à la conclusion et dans un système organisé de vente ou de prestation à distance ; un devis envoyé ponctuellement, hors d'un tel système, n'en relève pas. Un client qui a reçu et signé l'offre chez lui, puis vient seulement déposer le dossier sans négocier, garde ce droit ; dans cette affaire, l'envoi du dossier par courriel avec un formulaire de rétractation a contribué à caractériser le système organisé (Cass. 1re civ., 5 novembre 2025, n° 23-22.883 : [Service-Public Entreprendre, actualité A18652](https://entreprendre.service-public.gouv.fr/actualites/A18652), publiée le 13/11/2025, et [Eurojuris](https://www.eurojuris.fr/articles/droit-retractation-et-vente-distance-43572.htm) ; code de la consommation, articles L221-1 et L221-18 ; lu le 25/12/2026).
+- Calcul des 14 jours de rétractation : le jour de la signature ou de la livraison ne compte pas, et un délai qui finit un samedi, un dimanche ou un jour férié est reporté au premier jour ouvrable suivant. Pour du matériel vendu et posé, le délai part du lendemain de la réception du bien, et non de la signature : attendre 14 jours après la signature ne purge donc pas ce droit, et un contrat signé au domicile du client peut déjà être rétracté avant la livraison. Exception : si le contrat est une prestation de services, sans vente d'un bien, le délai part du lendemain de la signature ([Service-Public, F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026 ; Cass. 1re civ., 17 mai 2023, n° 21-25.670 : [Eurojuris](https://www.eurojuris.fr/articles/qualification-contrat-livraison-pose-panneaux-photovoltaiques-et-chauffe-eau-41676.htm) ; code de la consommation, articles L221-1, L221-18 et L221-19 ; lu le 25/12/2026). L'exclusion du sur-mesure n'est pas acquise pour des fenêtres de catalogue fabriquées aux cotes du client et posées : selon l'avis de la DGCCRF du 17 décembre 2014, qui ne lie pas les tribunaux, prendre les dimensions des ouvertures est une exigence technique et non une demande particulière du client ; le matériel commandé avant la fin du délai peut donc rester à la charge de l'entreprise ([INC, fiche J 302](https://www.inc-conso.fr/content/10-conseils-pour-un-changement-de-fenetres-reussi), publiée le 20/10/2017, lu le 25/12/2026).
+- Hausse fournisseur à craindre : le prix d'un devis accepté ne varie que si une clause de révision y figurait avant la signature, ou si le client accepte ensuite un nouveau prix par avenant ; une durée de validité courte ne protège que jusqu'à l'acceptation. La clause désigne un indice en lien direct avec l'objet du contrat ou l'activité d'une partie (un index BT pour des travaux, par exemple), sa source, la formule (prix révisé = prix initial x indice nouveau / indice d'origine) et la périodicité, et joue à la hausse comme à la baisse ; le SMIC, l'inflation, l'indice général des prix à la consommation et le niveau général des salaires sont interdits comme indices ([Bpifrance Création, « Comment réviser le prix d'un contrat ? »](https://bpifrance-creation.fr/encyclopedie/piloter-lentreprise/relations-commerciales/relations-contractuelles-hausse-du-prix), publié en février 2026 ; [CAPEB, « La révision de prix en marchés privés »](https://www.capeb.fr/actualites/la-revision-de-prix-en-marches-prives-hf3iat), du 18/04/2021 ; code monétaire et financier, article L112-2 ; lu le 25/12/2026). Face à un consommateur, une clause qui réserve au professionnel le droit de modifier seul le prix est abusive et interdite (code de la consommation, article R212-1, 3°, lu le 25/12/2026).
+
 ## Pièges fréquents
 
 - **Confondre taux de marge et taux de marque.** Toujours nommer lequel des deux est annoncé ;
@@ -83,10 +186,7 @@ périmètre réduit.
 
 ## Exemples chiffrés (à refaire à la main)
 
-Exemples de la fiche, à annoncer comme exemples quand les chiffres du dirigeant manquent, jamais
-comme ses chiffres. Dès que le dirigeant donne un chiffre (son taux, son prix, sa remise), le calcul
-se refait avec **son** chiffre (l'outil le fait) : jamais le taux ou le prix d'un exemple à la place
-du sien. Un prix donné sans précision se lit hors taxes, et la réponse dit qu'elle le suppose.
+Exemples de la fiche : ce sont des exemples, jamais les chiffres du dirigeant. Dès que le dirigeant donne un chiffre (son taux, son prix, sa remise), le calcul se refait avec **son** chiffre (l'outil le fait) : jamais le taux ou le prix d'un exemple à la place du sien. Un prix donné sans précision se lit hors taxes ; c'est une hypothèse, et le résultat change si le prix est TTC.
 
 - **Taux.** Coût 80 EUR HT, prix 120 EUR HT : marge 40 EUR, taux de marque 40 / 120 = 33,33 %, taux
   de marge 40 / 80 = 50 %, coefficient 1,5.
@@ -101,7 +201,7 @@ du sien. Un prix donné sans précision se lit hors taxes, et la réponse dit qu
   58,57 EUR le taux de marque serait 29,998 %) ; remise maximale 1 - 58,5714 / 72 = 18,65 %.
 - **Remise sans coût connu.** Prix 1 250 EUR, remise de 8 % : 1 150 EUR, 100 EUR de marge en moins
   par vente. Elle garde un plancher de 30 % de marque seulement si le coût ne dépasse pas 1 150 x
-  0,70 = 805 EUR : c'est la règle de décision à donner, avec la question du coût.
+  0,70 = 805 EUR : c'est la règle de décision tant que le coût n'est pas connu.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -126,28 +226,13 @@ d'affaires, jamais imposé par cette fiche.
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (le taux de TVA cité par
    l'outil).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+2. **Ne jamais inventer** : ce qui manque ou ce qui est incertain se dit comme tel, jamais comblé par une supposition.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` de l'outil).
 
 Un fait connu que cette page ne date pas (un seuil, un taux, une échéance, une pratique) se
 donne quand même, marqué « à confirmer », plutôt que tu : ne rien inventer n'est pas se taire.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes
-habitudes quand la personne veut agir, pas des obligations.
-
-Un calcul (marge, seuil, remise) se montre avec ses étapes ; il n'a pas de source à citer et la
-réponse ne commente pas l'absence de source. Quand un chiffre du dirigeant manque (coût, charges
-fixes), donner la formule, puis un exemple chiffré de la section « Exemples chiffrés » annoncé comme
-exemple, puis la question qui débloque.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
+Un calcul (marge, seuil, remise) n'a pas de source à citer : ses étapes le justifient.
 
 ## Outils (description ouverte)
 
@@ -171,7 +256,7 @@ plancher sort arrondi au centime supérieur, la remise maximale au centième inf
 charges fixes, le seuil de rentabilité au prix plancher sort aussi. Sans coût ni plancher, une
 remise demandée rend la règle de décision (coût maximal pour quelques planchers d'exemple). Sans
 charges fixes, un taux rend la formule du seuil et des exemples de charges, dits comme exemples.
-Les phrases de `en_clair.resultats` donnent d'abord la réponse : les reprendre telles quelles.
+Les phrases de `en_clair.resultats` donnent d'abord la réponse.
 
 Chaque bloc de `prix_marge_calculer` (`cible`, `rentabilite`, `point_mort`, `remise`, `annonces`) est
 indépendant : il n'est calculé que si ses données sont fournies. Un fait qui manque (coût,
@@ -192,14 +277,14 @@ Chaque appel répond sous la forme unique `resultat` / `regles` / `manquant` / `
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« un coefficient x2,5 fait combien de marge ? ») | Répondre directement, sourcé si un taux de TVA est en jeu, sans questionnaire | `prix_marge_calculer` pour donner le chiffre exact |
-| Objectif précis (« je veux vendre 40 % de marge sur ce produit à 100 EUR de coût ») | Faire passer l'outil tout de suite avec la cible donnée, restituer le prix HT et TTC | `prix_marge_calculer` |
+| Question simple (« un coefficient x2,5 fait combien de marge ? ») | Le calcul suffit ; un taux de TVA en jeu vient avec sa source | `prix_marge_calculer` pour donner le chiffre exact |
+| Objectif précis (« je veux vendre 40 % de marge sur ce produit à 100 EUR de coût ») | L'outil calcule avec la cible donnée et rend le prix HT et TTC | `prix_marge_calculer` |
 | Suivre une méthode (« aide-moi à fixer le prix de ma nouvelle offre ») | Proposer une des trois méthodes selon l'offre (différenciée ou standard, nouvelle ou existante) ; la personne choisit le rythme | selon l'étape, puis `prix_marge_calculer` pour vérifier |
 | Explorer (« pourquoi mon coefficient x3 ne fait pas 300 % de marge ? ») | Conversation libre, avec les faits déjà connus de l'entreprise (offre, clientèle, panier moyen) pour ancrer l'exemple | outil seulement si un chiffre précis aide |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

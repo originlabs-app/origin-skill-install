@@ -4,13 +4,101 @@ description: "Négocier un prix ou un contrat. Méthode professionnelle, avec se
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Affaire qui peut s'arrêter : le plancher est le prix sous lequel la perdre rapporte plus que la garder ; le temps pour la remplacer le décide.
+- Calcul du plancher : coût variable + (prix de revente - coût variable) × part remplie × (durée du prix - délai pour remplir) / durée du prix.
+- Exemple : 140 h par mois à 125, coût variable 68,75, marge 45 % (7 875 par mois), heures revendues à 110, prix fixé 12 mois.
+- Exemple, heures toutes remplies en 3 mois : plancher à 99,69.
+- Exemple, heures toutes remplies en 6 mois : plancher à 89,38.
+- Exemple, moitié des heures remplie après 3 mois : plancher à 84,22.
+- Exemple, prix sur 36 mois au lieu de 12, 3 mois pour remplir : la remise maximale tombe de 20,25 % à 14,75 %.
+- Exemple, six mois sans remplacer le client : il manque 47 250 ; si la trésorerie ne les couvre pas, c'est elle le vrai plancher.
+- Rien pour remplacer le client à court terme : la priorité est de réduire la dépendance, sans signer trois ans à bas prix.
+- Équipe payée même sans ce client : le coût variable est proche de zéro, le perdre coûte plus que le calcul courant.
+- Bail commercial renouvelé sans accord (France) : le loyer est en principe plafonné à la variation de l'indice ILC ou ILAT depuis la conclusion du bail.
+- Bureaux, terrains, locaux à usage unique comme un hôtel : ce plafond ne joue pas, sauf accord contraire.
+- Clause écartant ce plafond, ou changement notable du local (sauf améliorations payées par le locataire sur ce bail), de l'activité ou du quartier : le loyer passe à la valeur locative.
+- Même changement, ou bail conclu pour plus de 9 ans (France) : la hausse est limitée à 10 % par an du loyer de l'année précédente, sauf clause contraire.
+- Achat ou loyer : prix maximal = meilleure alternative + coût de changement / durée du contrat ; il baisse si la durée s'allonge.
+- Coût de changement : déménagement ou requalification, interruption, clientèle perdue.
+- Bail de 36 mois à 3 000, local comparable à 2 700, changement à 21 000 : le plafond est 3 283 par mois, menacer de partir est creux.
+- Logiciel ou abonnement : perdre un client ne libère aucune capacité, le plancher tombe au coût marginal et ne protège rien.
+- Logiciel, remise à un grand compte : la vraie limite est le prix de référence créé pour les autres, plus support et intégration.
+- Petit achat, peu de fournisseurs : l'acheteur veut la continuité, ouvrir par une remise est inutile.
+
+## Ce qui vient de changer
+- Salariés payés au Smic ou près du Smic (France hors Mayotte) : le Smic horaire brut est de 12,51 € depuis le 1er décembre 2026, contre 12,31 € ; marge et plancher d'avant sont à refaire.
+- Refus de la révision carburant du transport routier (France) : une proposition de loi déposée le 13/11/2026 remplacerait l'amende pénale par une amende administrative, aux mêmes montants ; à reconfirmer.
+
+## Les pièges
+- Remise de 10 % avec 45 % de marge : elle retire 22,2 % de la marge.
+- Marge de 20 %, remise de 5 % : il faut vendre 33 % de volume en plus pour compenser.
+- Remise égale ou supérieure au taux de marge : aucun volume ne la compense.
+- Transport routier de marchandises (France), client à 60 ou 90 jours : interdit, le maximum est de 30 jours après l'émission de la facture.
+- Commissionnaire de transport ou en douane, transitaire, courtier de fret, loueur de véhicules (France) : même maximum de 30 jours.
+- Client qui dépasse ces 30 jours : amende administrative jusqu'à 2 millions € pour une société, 75 000 € pour une entreprise individuelle ; à reconfirmer.
+- Récidive de ce client dans les 2 ans : l'amende est doublée.
+- Transport routier de marchandises (France), prix ferme carburant compris : il reste révisé de plein droit selon le coût du carburant entre contrat et transport.
+- Même transport, contrat sans clause carburant : c'est l'indice gazole du Comité national routier qui s'applique.
+- Client qui refuse cette révision carburant : amende pénale jusqu'à 75 000 € pour une société, 15 000 € pour une personne physique.
+- Bail commercial conclu pour plus de 9 ans (France) : le loyer n'est plus plafonné au renouvellement, la durée offerte contre une baisse peut se payer alors.
+- Bail commercial tacitement prolongé au-delà de 12 ans (France) : plafond perdu et hausse non limitée à 10 % par an, sauf si le nouveau bail prend effet avant ces 12 ans.
+- Remise à un client récurrent : elle devient la base de la demande suivante et coûte sur toute la relation.
+- Client qui promet du volume : ses prévisions peuvent dépasser ses commandes ; les 12 derniers mois réels font foi.
+- Deux tarifs, 100 h à 135 et 40 h à 100 : 10 % de remise retire 32 % de la marge sur la ligne à 100, déjà au plancher.
+- Exemple, remise de 5 % contre 12 mois de plus : elle coûte 10 500, un départ 42 525 ; elle ne paie que si le risque de départ dépasse 24,7 %.
+- Prix du marché connu d'un seul des deux : laisser l'autre ouvrir rapporte plus (scénarios joués, 2017).
+- Prix du marché connu des deux, et chacun le sait : ouvrir en premier est avantageux.
+- Négociation d'un loyer : le prix réel d'un local comparable, relevé sur des annonces datées, décide.
+
+## Ce qu'on oublie de lui dire
+- Responsabilité illimitée, pénalités sans plafond ou exclusivité sans minimum : une seule peut changer un bon prix en perte.
+- Clause risquée, question pour le juriste : « Qu'est-ce que cette clause peut me coûter au pire, et puis-je la plafonner ? »
+- Bailleur qui refuse de renouveler un bail commercial (France) : il doit en principe une indemnité couvrant tout le préjudice, sauf motif grave, comme des impayés non réglés un mois après mise en demeure.
+- Droit à cette indemnité : le locataire possède le fonds, est immatriculé et l'a exploité les 3 années avant l'expiration.
+- Locataire face à ce refus : il a 2 ans pour saisir le tribunal judiciaire, dès la date d'effet du congé ou le refus signifié de sa demande de renouvellement.
+- Locataire qui refuse lui-même l'offre de renouvellement (France) : il ne reçoit aucune indemnité.
+- Client passé de 30 à 90 jours, 210 000 facturés par an : 34 521 de trésorerie sont immobilisés.
+- Ce même délai financé à 9 % : il coûte 3 107 par an, soit 1,48 % du prix.
+- Taxe reversée avant l'encaissement : le coût du délai se calcule sur le montant taxes comprises.
+- Long délai exigé par une entreprise : plusieurs pays plafonnent ces délais, il est peut-être interdit.
+- Prix fixe sur plusieurs années sans clause d'indexation : la hausse des coûts reste à sa charge, sauf carburant du transport routier de marchandises (France).
+- Exclusivité qui ferme 20 h par mois revendables à 110 : elle coûte 9 900 par an.
+- Exclusivité demandée : la contrepartie naturelle est un minimum d'achat garanti.
+- Bailleur ferme sur le loyer : franchise, travaux, indice de révision et durée lui coûtent peu.
+- Exemple, après 10 % de remise : il faut 180 h par mois au lieu de 140 pour garder la même marge.
+- Volume resté à 140 h après 90 jours : une clause de revoyure écrite permet le retour au prix initial.
+- Départ de la table : la dernière offre et une date de reprise se disent, jamais le plancher.
+- Contrat signé hors établissement, hors activité principale, 5 salariés au plus : rétractation sous 14 jours en principe.
+
+---
+
+## La méthode complète
 
 # Négocier un prix ou un contrat
 
 Une partie importante vous demande une baisse de prix, un délai de paiement, un engagement, ou vous impose un contrat : la fiche vous fait calculer ce que
-vous pouvez céder avant la réunion, ce que chaque concession vous coûte, ce que vous demandez en échange, et le point où vous partez. Elle ne tranche
-jamais « acceptez » ou « refusez » avant de connaître en combien de temps vous remplaceriez cette affaire. Fiche relue le 18/11/2026.
+vous pouvez céder avant la réunion, ce que chaque concession vous coûte, ce que vous demandez en échange, et le point où vous partez. Entre « acceptez » et
+« refusez », le fait qui décide est le temps qu'il vous faudrait pour remplacer cette affaire. Fiche relue le 18/11/2026.
 
 ## Quand l'utiliser
 
@@ -26,8 +114,7 @@ Ne donne aucun conseil de droit des contrats d'un pays, ne rédige pas le contra
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat,
-une seule d'abord. Ne rien trancher avant : ni dans le titre, ni dans la première phrase.
+Un fait absent se remplace dans le calcul par une hypothèse, dite comme telle.
 
 | Fait à sortir de ses chiffres | Pourquoi il compte |
 | --- | --- |
@@ -84,22 +171,33 @@ annexe ([les auteurs lus](references/auteurs-lus.md)).
   pour lui de vous remplacer, pièce ou compétence rare). Pour un achat « goulot », la priorité de l'acheteur est la continuité, pas le prix : un petit
   fournisseur rare n'a pas à ouvrir par une remise.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Bail commercial en France, au renouvellement : les parties fixent librement le loyer ; à défaut d'accord, il est en principe plafonné à loyer initial × (dernier indice ILC ou ILAT connu au renouvellement / indice connu à la conclusion du bail). Sauf accord contraire, ce plafond ne joue pas pour les locaux à usage exclusif de bureaux, les terrains et les locaux construits pour un seul usage, comme un hôtel ou un cinéma ([Bpifrance Création, page publiée en juin 2026](https://bpifrance-creation.fr/encyclopedie/locaux-lentreprise/baux/baux-commerciaux?block_id=185), lue le 25/12/2026 ; texte officiel pas encore relu sur Légifrance, à reconfirmer avant d'agir). Il ne joue pas non plus si le bail l'écarte, si le bail a été conclu pour plus de 9 ans, s'il s'est prolongé tacitement au-delà de 12 ans, ou si un élément de la valeur locative a notablement changé (locaux, destination, obligations des parties, commercialité du quartier, améliorations importantes faites pendant le bail si le bailleur en a supporté le coût, même par un loyer réduit) : le loyer est alors fixé à la valeur locative. Pour un bail conclu pour plus de 9 ans ou une modification notable, mais pas pour la seule prolongation tacite au-delà de 12 ans, la hausse ne peut pas dépasser pour une année 10 % du loyer de l'année précédente, sauf si les parties ont écarté cette limite ([Service-Public Entreprendre, fiche F22854](https://entreprendre.service-public.gouv.fr/vosdroits/F22854?profil=tout), vérifiée le 10/10/2025 ; article L. 145-34 du code de commerce ; lu le 25/12/2026).
+- Bail commercial en France : un bail conclu ou renouvelé pour plus de 9 ans, ou un bail qui se prolonge tacitement au-delà de 12 ans depuis sa signature, fait perdre au locataire le plafonnement du loyer au renouvellement, qui est alors fixé à la valeur locative. La prolongation tacite ne fait pas perdre le plafonnement si le bail renouvelé prend effet avant que la durée totale du bail, prolongation comprise, ne dépasse 12 ans ; demander le renouvellement ou donner congé avant les 12 ans ne suffit pas si le nouveau bail prend effet après. Pour le bail conclu ou renouvelé pour plus de 9 ans, la hausse est limitée pour une année à 10 % du loyer de l'année précédente, sauf si les parties ont écarté cette limite ; le texte ne prévoit pas cette limite pour la prolongation tacite au-delà de 12 ans ([Service-Public Entreprendre, fiche F22854](https://entreprendre.service-public.gouv.fr/vosdroits/F22854?profil=tout), vérifiée le 10/10/2025 ; article L. 145-34 du code de commerce cité par le [Conseil constitutionnel, décision 2020-837 QPC](https://www.conseil-constitutionnel.fr/decision/2020/2020837QPC.htm) ; lu le 25/12/2026).
+- Bail commercial en France : le bailleur qui refuse le renouvellement doit en principe une indemnité d'éviction couvrant l'intégralité du préjudice du locataire (valeur du fonds ou coût du transfert, plus déménagement et réinstallation), sauf motif grave et légitime, comme des impayés qui continuent ou recommencent plus d'un mois après une mise en demeure par commissaire de justice ; sans cette mise en demeure, l'indemnité reste due ; le locataire peut rester dans les lieux jusqu'au paiement intégral, en payant une indemnité d'occupation qui remplace le loyer. Il a ensuite 3 mois pour partir, à compter de ce paiement ou du versement de l'indemnité à un séquestre. Ce droit suppose que le locataire soit propriétaire du fonds, immatriculé (RCS ou RNE) et qu'il ait exploité effectivement le fonds pendant les 3 années précédant l'expiration ; il dispose de 2 ans pour saisir le tribunal judiciaire, à compter de la date d'effet du congé ou, s'il avait demandé le renouvellement, de la signification du refus. Le locataire qui refuse lui-même l'offre de renouvellement ne reçoit aucune indemnité ([justice.fr, fiche du 16/04/2025](https://www.justice.fr/fiche/indemnite-eviction-bail-commercial) ; [Service-Public Entreprendre, fiche F36537](https://entreprendre.service-public.gouv.fr/vosdroits/F36537), vérifiée le 15/04/2025 ; [Service-Public Entreprendre, fiche F22854](https://entreprendre.service-public.gouv.fr/vosdroits/F22854?profil=tout), vérifiée le 10/10/2025 ; lu le 25/12/2026).
+- Propreté en France (convention IDCC 3043, article 7) : quand une autre entreprise de propreté reprend le marché, elle reprend les salariés en CDI (ou en CDD de remplacement d'un salarié qui remplit les conditions) affectés à ce marché depuis au moins 6 mois, non absents depuis 4 mois ou plus à la fin du marché (les salariées en congé maternité sont reprises quelle que soit la durée de leur absence), et y passant au moins 30 % de leur temps de travail pour les quatre premiers niveaux de la filière exploitation, ou affectés exclusivement à ce marché pour les agents de maîtrise MP1 et MP2. Le salarié ne doit pas non plus être en préavis ni reconnu inapte définitif à son poste ; s'il est étranger, il doit être en situation régulière. Les salariés qui ne remplissent pas ces conditions restent à la charge de l'entreprise sortante : eux seuls sont un coût non évité dans le calcul du plancher. La fiche ne traite pas le cas d'un client qui reprend le nettoyage en interne ([Code du travail numérique, fiche mise à jour le 23/02/2024](https://code.travail.gouv.fr/contribution/3043-en-cas-de-perte-de-marche-par-lemployeur-quelles-sont-les-conditions-dun-transfert-des-contrats-de-travail), lu le 25/12/2026 ; texte de la convention pas encore relu sur Légifrance, à reconfirmer avant d'agir).
+- France hors Mayotte : le Smic horaire brut est passé de 12,31 € à 12,51 € au 1er décembre 2026, soit 1 897,35 € brut par mois pour 35 heures (décret n° 2026-1082 du 25 novembre 2026). Pour une activité dont les salariés sont payés au Smic ou près de ce niveau, un coût par heure calculé avant cette date est périmé, et avec lui la marge et le plancher ([Insee, série du Smic, parue le 03/12/2026](https://www.insee.fr/fr/statistiques/1375188) ; [Service-Public Entreprendre, fiche F2300](https://entreprendre.service-public.gouv.fr/vosdroits/F2300), vérifiée le 01/12/2026 ; lu le 25/12/2026).
+- Transport routier de marchandises en France : le prix convenu est révisé de plein droit selon la variation du coût du carburant entre la date du contrat et la réalisation du transport, et à défaut de clause c'est l'indice gazole du Comité national routier qui s'applique (articles L. 3222-1 et L. 3222-2 du code des transports). Un prix ferme carburant compris n'écarte donc pas cette révision, et le client qui la refuse encourt une amende pénale de 15 000 € au plus pour une personne physique, 75 000 € pour une société (article L. 3242-3 ; quintuple pour les personnes morales, article 131-38 du code pénal cité par le [Conseil constitutionnel](https://qpc360.conseil-constitutionnel.fr/commentaire-decision-2013-679-dc-0)) ([réponse ministérielle publiée le 29/07/2025](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE7689) ; [rapport du Sénat n° 826, 2021-2022, article 20](https://www.senat.fr/rap/a21-826/a21-826_mono.html) ; lu le 25/12/2026). Un guide DGITM et DGCCRF du 26/11/2026 rappelle le caractère obligatoire du dispositif ([communiqué du ministère](https://www.ecologie.gouv.fr/presse/plan-daction-carburants-publication-du-guide-reference-lindexation-prix-du-transport-routier), PDF du guide pas encore relu) et une [proposition de loi déposée au Sénat le 13/11/2026](https://www.senat.fr/leg/ppl26-171.html) remplacerait cette amende par une amende administrative (jusqu'à 15 000 € pour une personne physique, 75 000 € pour une personne morale) : à reconfirmer avant d'agir.
+- Délais de paiement en France : pour le transport routier de marchandises (et aussi commissionnaire de transport, transitaire, courtier de fret, commissionnaire en douane, location de véhicules), le délai ne peut pas dépasser 30 jours à partir de l'émission de la facture ; un paiement à 60 ou 90 jours ne peut donc pas y être accordé. Le client qui dépasse s'expose à une amende administrative allant jusqu'à 75 000 € pour une entreprise individuelle et 2 millions € pour une société, doublée en cas de récidive dans les 2 ans ([Service-Public Entreprendre, fiche F23211](https://entreprendre.service-public.gouv.fr/vosdroits/F23211), vérifiée le 07/08/2026, lu le 25/12/2026 ; articles L. 441-11 et L. 441-16 du code de commerce).
+- Prix fixe avec un poste de coût volatil (carburant, énergie, matière) : la hausse de ce poste qui efface toute la marge vaut marge sur l'affaire / montant du poste exposé, sur la même période ; ce seuil se compare à l'amplitude de l'indice officiel du poste sur une durée égale à celle de l'engagement, pas à sa dernière variation, une baisse récente ne protégeant pas sur plusieurs années. Dans la clause d'indexation, écrire la valeur et le mois de l'indice de départ, en prenant le mois qui a servi à calculer la part du poste dans le prix : avec une base décalée, chaque révision est fausse de (écart entre les deux indices en %) x montant du poste.
+- Contrat signé hors établissement entre deux professionnels en France (par exemple dans vos locaux, lors d'un démarchage) : le professionnel sollicité a un droit de rétractation de 14 jours si l'objet du contrat n'entre pas dans le champ de son activité principale et s'il emploie cinq salariés au plus ([Cass. 1re civ., 31 août 2022, n° 21-11.455](https://juricaf.org/arret/FRANCE-COURDECASSATION-20220831-2111455) ; articles L. 221-3 et L. 221-18 du code de la consommation ; lu le 25/12/2026). Le délai court de la conclusion du contrat pour un service, de la réception pour un bien ; il peut être prolongé jusqu'à 12 mois si le vendeur n'a pas informé de ce droit. Exceptions fréquentes : bien fait sur mesure, service entièrement exécuté avant la fin du délai, si le client a donné avant le début son accord exprès et reconnu qu'il perdrait ce droit ([Service-Public, fiche F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), lu le 25/12/2026). Garder une preuve de l'effectif à la date de signature (registre du personnel, déclarations sociales) : dans une affaire pénale, des plaignants qui n'avaient pas indiqué leur nombre de salariés n'ont pas justifié de ce critère ([Cass. crim., 6 janvier 2026, n° 24-81.212](https://juricaf.org/arret/FRANCE-COURDECASSATION-20260106-2481212), lu le 25/12/2026).
+
 ## Règles de la fiche
 
 1. **Aucun repère de remise « habituelle ».** Ni « les grands groupes demandent 3 % par an », ni « on accorde souvent 5 à 10 % » : le plancher et la remise
    maximale se calculent sur les chiffres de la personne. Un repère de marché vient d'une page ouverte, datée, sur le produit précis (voir Recherche en ligne).
 2. **Contrôle de réalité d'abord.** Avant de calculer, confronter la demande aux commandes réelles de cette partie (cadence, saisonnalité), à la capacité
-   libre et à la trésorerie. Ne jamais ouvrir par « vous pouvez obtenir X » : ouvrir par ce qui manque pour calculer.
-3. **Le fait décisif avant la décision.** La question de fin est presque toujours : « Si cette affaire s'arrêtait, en combien de temps et à quel prix remplieriez-vous
+   libre et à la trésorerie. Ce que l'on peut obtenir ne se sait qu'après ce contrôle.
+3. **Le fait décisif avant la décision.** La question qui décide est presque toujours : « Si cette affaire s'arrêtait, en combien de temps et à quel prix remplieriez-vous
    la capacité libérée ? » Pour un achat : « Combien coûte et combien dure un changement de fournisseur (ou de local) ? » Pour un logiciel, où rien n'est
-   libéré : « Quels autres clients pourraient apprendre ce prix ? » Rien n'est tranché avant la réponse ; la
-   réponse partielle donne la décision pour chaque cas (voir Décisions par cas).
+   libéré : « Quels autres clients pourraient apprendre ce prix ? » La décision change avec la réponse (voir Décisions par cas).
 4. **Plancher dérivé, jamais inventé.** Il se calcule par la formule ci-dessus, avec le délai et la part remplie de la personne. Aucun seuil du type « jamais sous
    15 % de marge » : seul compte le point où perdre l'affaire coûte moins que la garder.
-5. **Calcul complet, dans un seul tableau.** Pour chaque concession demandée et chaque variante écartée : coût sur la durée du contrat (remise en valeur
+5. **Calcul complet.** Les concessions demandées et les variantes écartées se comparent sur les mêmes postes : coût sur la durée du contrat (remise en valeur
    absolue, trésorerie immobilisée et son coût, heures ou unités fermées par une exclusivité, volume nécessaire pour compenser), avec le même détail pour la
    variante retenue. Voir [préparer une négociation](references/preparer-une-negociation.md).
-6. **Une concession ne se donne jamais, elle s'échange.** Chaque ligne du tableau porte, en face de son coût, ce qu'on demande : volume ferme, durée,
+6. **Une concession ne se donne jamais, elle s'échange.** En face du coût de chaque concession se place ce qu'on demande : volume ferme, durée,
    délai de paiement plus court, exclusivité accordée par l'autre, références, acompte. Une concession sans contrepartie écrite se refuse ou se reporte.
 7. **Ne pas inventer la valeur d'une contrepartie.** Une durée engagée vaut la perte qu'elle évite si le client serait parti à l'échéance. Seuil = coût de la
    remise / perte si départ, la perte étant calculée avec les mêmes hypothèses que le plancher. Dans l'exemple, une remise de 5 % contre 12 mois de plus coûte
@@ -145,12 +243,12 @@ La question reste « en combien de temps remplace-t-on cette affaire, à quel pr
   porte alors sur ce qui coûte peu au bailleur (franchise de loyer, travaux, indice de révision, durée), et le fait décisif est le prix réel d'un local
   comparable, relevé sur des annonces datées, pas sur une impression.
 
-## Recherche en ligne : trois faits au plus
+## Recherche en ligne
 
-L'assistant ne cherche que ce qui peut changer le calcul, dans une page ouverte (pas un extrait de recherche), dont il note la date :
+La recherche ne porte que sur ce qui peut changer le calcul, lu dans une page ouverte (pas un extrait de recherche), avec sa date :
 
 1. **Les prix publics de l'alternative que l'autre peut prendre** (tarifs affichés des concurrents ou fournisseurs que la personne nomme), pour estimer le repli de l'autre.
-2. **Un indice ou un taux officiel daté** quand une clause d'indexation, d'intérêts de retard ou de révision est en jeu : le site de l'autorité statistique ou de la banque centrale du pays. Face à un délai de paiement long, la page officielle qui dit si le pays plafonne les délais entre entreprises : la fiche ne dit pas la règle, elle fait vérifier avant d'accepter.
+2. **Un indice ou un taux officiel daté** quand une clause d'indexation, d'intérêts de retard ou de révision est en jeu : le site de l'autorité statistique ou de la banque centrale du pays. Face à un délai de paiement long, la page officielle qui dit si le pays plafonne les délais entre entreprises : la règle s'y lit avant d'accepter.
 3. **La situation publique de l'autre partie** : résultats publiés, appel d'offres ouvert, annonces datées : elle éclaire son urgence et ses alternatives.
 
 Interdits : conclure sur « la remise moyenne dans le secteur » d'un blog ou d'un cabinet sans la méthode ni l'échantillon ; citer un pourcentage d'un résumé secondaire ; mélanger
@@ -181,7 +279,7 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Test écrit d'avance
 
-Toute préparation se termine par ceci, écrit avant la réunion :
+Un accord se juge par un test écrit avant la réunion :
 
 - **Hypothèse :** « cette partie accepte [conditions] contre [contrepartie] » ; geste observable : un bon de commande, un contrat signé, un acompte, pas une intention.
 - **Mesure :** volume réellement commandé sur 90 jours et payé à l'échéance convenue, comparé au volume de compensation du tableau. Dans l'exemple, une remise
@@ -195,24 +293,13 @@ Toute préparation se termine par ceci, écrit avant la réunion :
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'est pas relu en ligne le dit (« relevée le JJ/MM/AAAA, texte officiel pas encore relu ;
    à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; jamais de valeur implicite, un fait manquant donne une question.
+2. **Ne jamais inventer** : ni chiffre ni valeur implicite ; l'hypothèse retenue faute de fait est dite comme telle, ainsi que ce qui n'est pas relevé ; un fait manquant donne une question.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié, la méthode suffit : les formules sont courtes et se font dans la conversation. Cette fiche présente une méthode et des sources nommées et datées à relire avant de décider. Quand un fait manque, poser la question décisive
-en rendant quand même la trame déjà possible (plancher selon trois délais de remplissage, tableau des concessions avec les chiffres connus).
+Fiche sans calcul dédié, la méthode suffit : les formules sont courtes et se font dans la conversation. Quand le délai de remplissage manque, le plancher se calcule selon trois délais, et les concessions se chiffrent avec les chiffres connus.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -222,8 +309,8 @@ Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé. Sauf
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« jusqu'où puis-je baisser ? ») | Donner la formule du plancher et demander le délai de remplacement | aucun |
-| Objectif précis (« mon client veut 10 % et 90 jours, voici mes chiffres ») | Calculer remise en part de marge, volume de compensation, coût du délai, plancher, puis la question décisive | aucun |
+| Question simple (« jusqu'où puis-je baisser ? ») | Le plancher sort de la formule ; le délai de remplacement le décide | aucun |
+| Objectif précis (« mon client veut 10 % et 90 jours, voici mes chiffres ») | Calculer remise en part de marge, volume de compensation, coût du délai, plancher | aucun |
 | Suivre une méthode (« guide-moi pour préparer ma réunion ») | Proposer la préparation en cinq lignes ; la personne choisit le rythme | aucun |
 | Explorer (« que dit Voss face à Fisher ? ») | Conversation libre, désaccords montrés, sans trancher à sa place | aucun |
 
@@ -234,16 +321,16 @@ La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la
 
 ## Documents
 
-Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier. Si la personne veut un récapitulatif, le LLM l'écrit dans sa réponse à partir des résultats ;
+Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier. Si la personne veut un récapitulatif, l'assistant l'écrit dans sa réponse à partir des résultats ;
 il ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à signer ».
 
 ## Ce qui n'est pas relevé
 
-- Le texte de *Getting to Yes* et de *Never Split the Difference* n'a pas été relu : les positions de Fisher, Ury, Patton et de Voss sont rapportées d'après une page de Harvard (Program on Negotiation) et des pages du Black Swan Group.
+- *Getting to Yes* et *Never Split the Difference* : les positions de Fisher, Ury, Patton et de Voss sont rapportées d'après une page de Harvard (Program on Negotiation) et des pages du Black Swan Group.
 - Les manuels de Bazerman et Neale, Malhotra et Bazerman, Thompson ne sont connus que par l'article de Maaravi et Levy (2017), lu en entier ; les expériences de cet article sont des scénarios joués, pas des contrats réels.
 - La grille de Kraljic est connue par une page d'Art of Procurement, pas par l'article de 1983.
 - Le droit des contrats de chaque pays : à faire relire.
-- Les repères de remise, de délai de paiement ou de loyer par secteur : non relevés, à chercher par la personne sur le produit précis.
+- Les repères de remise, de délai de paiement ou de loyer par secteur : ils se cherchent sur le produit précis, dans une page datée.
 
 ## Annexes
 

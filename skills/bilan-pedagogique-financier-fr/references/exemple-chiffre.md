@@ -29,7 +29,7 @@ L'alerte « actions et totaux F1, F3, F4 incohérents » est un contrôle intern
 representations des mêmes données utilisateur. Il invite a rapprocher les exports
 d'actions et les totaux déclarés. Il ne constitue pas une obligation réglementaire
 autonome, ne conclut pas que le BPF est illégal ou invalide et ne corrige aucune valeur
-silencieusement. Les exigences Cerfa et notice restent distinctes et sont sourcees
+silencieusement. Les exigences Cerfa et notice restent distinctes et portent leurs sources
 ci-dessous.
 
 ## Non couvert

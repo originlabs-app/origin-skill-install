@@ -4,7 +4,101 @@ description: "Dois-je facturer la TVA, et à partir de quand ?. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Services facturés mais impayés : seul l'encaissé de l'année, acomptes compris, compte pour les plafonds.
+- Facture de services de l'an dernier payée cette année : elle compte cette année.
+- Chiffre de l'an dernier au-dessus du plafond majoré : TVA due depuis le jour du franchissement, l'an dernier.
+- Chiffre de l'an dernier entre plafond de base et plafond majoré : TVA due depuis le 1er janvier de cette année.
+- Activité commencée en cours d'année : les deux plafonds se réduisent au prorata des jours d'activité.
+- Activité saisonnière ou intermittente : les plafonds restent entiers.
+- Services commencés le 12 juin : au-dessus de 22 942 €, TVA due dès l'opération qui franchit ce plafond.
+- Services commencés le 12 juin : entre 20 856 € et 22 942 €, TVA due au 1er janvier suivant.
+- Option pour la TVA en cours : la TVA se facture même sous les plafonds.
+- Aucune option et une année sous le plafond de base : la franchise revient de plein droit au 1er janvier suivant.
+- Artisan du bâtiment fournissant les matériaux principaux : plafonds de 85 000 € au total et 37 500 € pour les services.
+- Artisan du bâtiment sans fourniture de matériaux : tout relève du plafond des services, 37 500 €.
+- Vente de biens : c'est le livré qui compte, plus l'acompte encaissé avant la livraison.
+- Service payé par chèque : encaissé le jour où il est remis, ou reçu par la poste, même déposé plus tard.
+- Service payé par virement : encaissé le jour où la somme est inscrite au compte.
+- Recette de services à décaler : le chèque doit être remis, ou le virement arriver, en janvier.
+- Recette décalée, mais chiffre de cette année encore au-dessus du plafond de base : TVA dès le 1er janvier ; sinon, au jour où le plafond majoré est franchi.
+- Clients professionnels : l'option est souvent favorable s'ils déduisent la TVA ; un client en franchise ne la récupère pas.
+- Clients particuliers, à prix TTC inchangé : la TVA à 20 % se prend sur la marge, 1 200 € ne laissent que 1 000 €.
+- Auteur, artiste-interprète ou avocat, opérations propres au métier : plafonds de 50 000 € l'an dernier et 55 000 € cette année.
+- Auteur, artiste-interprète ou avocat, autres opérations : plafonds de 35 000 € l'an dernier et 38 500 € cette année.
+
+## Ce qui vient de changer
+- Services, depuis le 01/01/2025 : plafond de base 37 500 € (avant 36 800 €), majoré 41 250 € (avant 39 100 €).
+- Ventes de biens, logement et consommation sur place, depuis le 01/01/2025 : plafond de base 85 000 € (avant 91 900 €), majoré 93 500 € (avant 101 000 €).
+- Plafond majoré franchi depuis le 01/01/2025 : la TVA part du jour du dépassement, et non plus du premier jour du mois.
+- Plafond unique de 25 000 € : il est supprimé par la loi du 03/11/2025.
+- Factures en franchise dès le 01/01/2027 : la mention devient « TVA non applicable, article L. 233-3 du Code des impositions sur les biens et services (CIBS) ».
+- Ancienne mention « art. 293 B du CGI » : elle reste admise jusqu'au 30/06/2028.
+- Franchise en 2027 : les plafonds ne changent pas.
+- Régime simplifié de TVA (CA12) : il disparaît au 01/01/2027, et le réel normal s'applique d'office, sans démarche.
+- Hors franchise en 2027 : CA3 trimestrielle jusqu'à 1 000 000 € de chiffre d'affaires l'année précédente et 1 100 000 € l'année en cours, mensuelle au-delà.
+- Ventes ou prestations à des particuliers ou à des clients étrangers : dès le 01/09/2027, données envoyées à l'administration par plateforme agréée, même en franchise.
+- Achats imposables en France à des fournisseurs étrangers, hors importations : même transmission dès le 01/09/2027, même en franchise.
+- Ventes et achats à transmettre en 2027 : tous les deux mois en franchise, chaque mois en CA3 trimestrielle.
+
+## Les pièges
+- 40 000 € de ventes et 40 000 € de services sur une année entière : la franchise cesse au 1er janvier suivant, car les services dépassent 37 500 €, mais pas 41 250 €.
+- TVA facturée en franchise, sans option écrite : elle est due à l'État.
+- TVA facturée en franchise, sans option écrite : ni le client ni le vendeur ne peuvent rien déduire.
+- TVA facturée à tort : la régulariser suppose d'abord une facture rectificative au client.
+- Logiciel ou publicité en ligne achetés à un prestataire étranger : même en franchise, TVA française à déclarer et à payer dès le premier euro.
+- Paiement tardif qui fait franchir le plafond majoré : la prestation exécutée avant ce jour reste sans TVA.
+- TVA commencée au 1er janvier : une prestation exécutée avant reste sans TVA, même payée après.
+- Franchise perdue en cours d'année : elle ne revient pas en janvier, car le plafond de base est dépassé aussi.
+- Micro-entrepreneur qui sort de la franchise : il reste en micro-entreprise, jusqu'à 203 100 € (ventes) ou 83 600 € (services) en 2026.
+- Formation avec attestation, soins ou location nue exonérés : ils restent sans TVA même après l'option.
+
+## Ce qu'on oublie de lui dire
+- Franchise perdue en cours d'année : factures rectificatives aux clients assujettis depuis le dépassement, acomptes compris.
+- Plafond majoré franchi en cours d'année : informer le service des impôts des entreprises dès l'opération en cause, par simple lettre ou par l'espace professionnel.
+- Première facture avec TVA : le numéro de TVA intracommunautaire s'obtient avant.
+- Stock détenu au passage à la TVA : sa TVA d'achat se déduit dès la première déclaration, selon le coefficient de déduction.
+- TVA du stock à déduire : il faut un inventaire au jour du passage, gardé avec les factures d'achat.
+- Stock acheté à 20 % : seule la TVA inscrite sur la facture se déduit, un sixième du prix TTC.
+- Crédit sur stock supérieur à la TVA collectée : le solde est un crédit, pas une somme à payer.
+- Matériel immobilisé en cours d'usage : la sortie de franchise ouvre aussi un crédit de TVA.
+- Activité mixte ou travaux immobiliers en franchise : les factures et le livre des recettes séparent biens et services.
+- Contrôle d'une activité mixte ou de travaux : le livre des recettes, daté et justifié, prouve la part des services.
+- TVA oubliée : l'administration remonte jusqu'à la fin de la troisième année suivant l'exigibilité.
+- Activité occulte : l'administration remonte sur dix ans.
+- Devis sans « hors taxes, TVA en plus » : le prix se discute avec le client avant facturation.
+- Tarifs affichés aux particuliers : TTC dès le premier jour de TVA.
+- Prix mal affichés aux particuliers : amende jusqu'à 3 000 €, 15 000 € pour une société.
+- Option pour la TVA : effet au premier jour du mois de la demande.
+- Option exercée : elle engage deux années civiles, celle de la demande comprise.
+- Option à arrêter : dénonciation écrite au plus tard à la fin de la période, sinon deux ans de plus.
+- Remboursement de TVA pendant l'option : la reconduction de deux ans est obligatoire.
+- Création : l'option déposée dans les quinze jours avec la déclaration de début d'activité vaut dès l'origine.
+- Dernière CA12, pour 2026 : au plus tard le 04/05/2027 en exercice civil.
+- Sortie de franchise au 01/01/2027 : première CA3 trimestrielle entre le 15 et le 24 avril 2027, au jour indiqué dans l'espace professionnel.
+
+---
+
+## La méthode complète
 
 # Dois-je facturer la TVA, et à partir de quand ?
 
@@ -31,13 +125,11 @@ Pour les échéances, préférer `calendrier-obligations-fr`. Pour fixer un prix
 
 ## Les faits qui décident
 
-Les connaître, sinon donner la réponse pour chaque cas et poser la question de ce qui manque en fin de réponse.
-
 - **Le chiffre d'affaires de l'année précédente**, hors taxes, avec les ventes et les services séparés.
 - **Le chiffre d'affaires de l'année en cours** depuis le 1er janvier (ou depuis le début d'activité), séparé de la
   même façon ; s'il est proche d'un plafond, la liste datée des opérations donne la date exacte du franchissement.
 - **Pour des services : encaissé ou seulement facturé ?** Seules les sommes encaissées comptent (voir « Facturé ou encaissé »).
-  « J'ai facturé 43 400 € » ne permet pas de conclure : demander ce qui a été encaissé, avant tout « vous devez la TVA ».
+  « J'ai facturé 43 400 € » ne permet pas de conclure : c'est ce qui a été encaissé qui décide.
 - **La date de début d'activité** : elle décide de l'année de création, où les deux plafonds sont ajustés aux jours
   d'activité, et de l'année suivante, où le chiffre d'affaires de l'année de création se ramène à douze mois.
 - **Ventes ou services** : ventes de biens, logement et consommation sur place d'un côté ; autres prestations de
@@ -52,25 +144,21 @@ Les connaître, sinon donner la réponse pour chaque cas et poser la question de
 
 ## Ordre des calculs et interdits
 
-1. **Rien de mémoire.** Un plafond, un taux, une date, un régime ou un calendrier que cette fiche ne donne pas ne
-   s'avance pas : dire où le lire (page officielle, article, BOFiP) ou renvoyer au service des impôts des
-   entreprises. Les affirmations sur 2027 (régime, périodicité, mention de facture) ne se tirent que de la section
-   « Après la franchise » et de l'état incertain ci-dessous, avec leur source.
+1. **Rien de mémoire.** Un plafond, un taux, une date, un régime ou un calendrier que cette fiche ne donne pas ne s'avance pas de mémoire : il se lit à la source officielle (page officielle, article, BOFiP) ou se demande au service des impôts des entreprises. Sur 2027 (régime, périodicité, mention de facture), seules valent la section « Après la franchise » et l'état incertain ci-dessous, avec leurs sources.
 2. **Ordre.** D'abord ranger l'activité : plafonds ordinaires, ou plafonds propres (auteurs d'œuvres de l'esprit,
    artistes-interprètes, avocats). Puis le chiffre d'affaires de l'année précédente (ramené à douze mois si l'activité a
    commencé en cours d'année) contre le plafond de base : dépassé, la franchise cesse au 1er janvier. Puis celui de
    l'année en cours contre le plafond majoré, avec les dates des opérations. Seulement ensuite : régime d'après, dates,
    montants. **Facture sans TVA depuis plus d'un an** (« suis-je en règle ? ») : ne pas partir du
    1er janvier de cette année ; remonter année par année (voir « Les années passées »).
-3. **Cumul inconnu : pas de « vous pouvez attendre ».** Tant que le cumul de l'année à ce jour n'est pas connu, donner
-   les deux cas (plafond majoré franchi ou non) sans conclure. Une fois le plafond de base franchi, le cumul est par
+3. **Cumul inconnu : pas de « vous pouvez attendre ».** Tant que le cumul de l'année à ce jour n'est pas connu, le
+   plafond majoré peut déjà être franchi. Une fois le plafond de base franchi, le cumul est par
    définition au-dessus de ce plafond : la marge avant le plafond majoré est le plafond majoré moins le cumul réel,
    jamais l'écart entre les deux plafonds.
 4. **Franchise perdue en cours d'année par le plafond majoré** : elle n'est pas retrouvée l'année suivante, puisque le
-   chiffre d'affaires de l'année dépasse aussi le plafond de base. Le dire en toutes lettres, avec la date de début de la
-   TVA et le régime d'après.
+   chiffre d'affaires de l'année dépasse aussi le plafond de base.
 5. **Montants.** TVA sur un chiffre d'affaires hors taxes : montant × taux. Sur un prix déjà encaissé toutes taxes
-   comprises : prix × taux / (1 + taux). Sans précision, donner les deux. Le net à payer est la TVA collectée moins la
+   comprises : prix × taux / (1 + taux). Sans précision, les deux lectures sont possibles. Le net à payer est la TVA collectée moins la
    TVA déductible sur les achats et investissements faits à compter de la date où la personne est redevable ; le
    calculer quand les deux montants sont donnés.
 6. **Le plafond unique de 25 000 € est supprimé** (voir l'état incertain) : jamais une règle en vigueur.
@@ -120,7 +208,7 @@ novembre ne portent pas de TVA ([BOFiP, § 160](https://bofip.impots.gouv.fr/bof
 ventes, et la part de services sous le plafond des services (le tableau de l'[article 293 B, I](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052488142) a une colonne
 « chiffre d'affaires total » et une colonne pour les prestations de services : la règle se lit dans le texte, lu le
 29/11/2026). 40 000 € de ventes et 40 000 € de services font
-80 000 € au global (sous 85 000 €) mais 40 000 € de services (au-dessus de 37 500 €) : la franchise cesse.
+80 000 € au global (sous 85 000 €) mais 40 000 € de services (au-dessus de 37 500 €) : sur une année entière, la franchise continue jusqu'au 31 décembre, car les services restent sous 41 250 €, puis cesse au 1er janvier suivant.
 
 **Travaux du bâtiment : la fourniture des matériaux change le plafond.** Les travaux immobiliers sont des prestations
 de services et relèvent en principe du plafond des services. « Toutefois, il est admis que lorsque les assujettis qui
@@ -132,7 +220,7 @@ nécessaires à la réalisation de leurs travaux » ([BOFiP BOI-TVA-DECLA-40-10-
 01/07/2026, lu le 04/12/2026). La franchise suppose alors un chiffre d'affaires global sous 85 000 € et un chiffre
 d'affaires « se rapportant aux services fournis » sous 37 500 €. Un peintre qui a facturé 50 000 € en 2025, dont
 20 000 € de peintures fournies et 30 000 € de main-d'œuvre, reste en franchise ; compté entièrement en services, il
-l'aurait perdue au plus tard le 1er janvier 2026. Demander d'abord s'il fournit les matériaux entrant à titre principal dans
+l'aurait perdue au plus tard le 1er janvier 2026. Ce qui décide : s'il fournit les matériaux entrant à titre principal dans
 l'ouvrage, puis la part des matériaux et celle de la main-d'œuvre : l'outil prend les matériaux en ventes et la
 main-d'œuvre en services (entrée `travaux_immobiliers_materiaux`), et pose la question quand elle change la conclusion.
 Le texte ne dit pas comment ventiler une facture globale : la ventilation vient des devis et factures de la personne.
@@ -235,8 +323,7 @@ lu le 29/11/2026), et une CA3 mensuelle au-delà ; option possible pour la mensu
 vaut plus à partir de 2027. La bascule est faite d'office par l'administration, sans démarche : elle choisit la
 périodicité sur la dernière déclaration annuelle déposée, trimestrielle s'il n'y en a pas. En exercice civil : dernière
 CA12 pour 2026 au plus tard le 04/05/2027, première CA3 pour janvier ou pour le 1er trimestre 2027
-([impots.gouv.fr, 22/09/2026](https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027), relue le 29/11/2026). **Toute phrase sur 2027 écrite dans la réponse porte ces
-deux liens** : sans eux, le lecteur la prend pour une supposition. Une page qui décrit encore le régime
+([impots.gouv.fr, 22/09/2026](https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027), relue le 29/11/2026). Une page qui décrit encore le régime
 simplifié (Service-Public F23566 : « en vigueur jusqu'au 31 décembre 2026 ») décrit l'année 2026 et ne contredit pas
 cette suppression : ne pas en conclure que la CA12 continue en 2027, ne pas non plus l'annoncer pour 2026. Tant que le
 chiffre d'affaires de l'année en cours n'est pas final, la périodicité reste à confirmer : l'outil rend alors les deux
@@ -253,7 +340,7 @@ nue) le restent (§ 220). Après un remboursement de TVA, la reconduction pour d
 Option de plus de deux ans : demander si elle a été dénoncée avant de conclure. Personne déjà au réel avec des chiffres
 sous les plafonds : demander la date de son option, ne jamais lui dire de retirer la TVA avant sa réponse. Intérêt : récupérer la TVA sur les
 achats et les investissements. Coût : facturer la TVA. Avec des clients professionnels, la TVA s'ajoute au prix
-hors taxes sans rien leur coûter, l'option est souvent favorable ; avec des particuliers, à prix payé inchangé, la
+hors taxes : s'ils la déduisent, elle ne leur coûte rien et l'option est souvent favorable ; s'ils ne la déduisent pas, comme un client en franchise, elle renchérit leur achat ; avec des particuliers, à prix payé inchangé, la
 TVA (un sixième du prix à 20 %) est prélevée sur la marge. L'outil chiffre les deux cas ; le choix reste à la personne.
 
 **État incertain, dit sans être tranché.**
@@ -287,6 +374,17 @@ TVA (un sixième du prix à 20 %) est prélevée sur la marge. L'outil chiffre l
 Le chiffre d'affaires ne fait pas partie de la liste fermée de la mémoire : il se lit dans la conversation ou
 se redonne. Le mini-réel (option du simplifié pour la TVA au réel normal) n'a pas de valeur dans la mémoire.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- À compter du 01/09/2027, les PME et les micro-entreprises, franchise en base comprise, transmettent à l'administration, par une plateforme agréée, les données de leurs ventes et prestations à des particuliers, de leurs opérations avec des clients établis à l'étranger et de leurs achats de biens ou de services imposables en France auprès de fournisseurs non établis en France (hors importations), sauf notamment les opérations exonérées et dispensées de facturation ([BOFiP BOI-TVA-DECLA-20-30-50, § 10 et 20](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-20-30-50), et [20-30-50-10, § 20 et 50 à 90](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-20-30-50-10), version du 30/09/2026 ; [Service-Public Entreprendre, F39785](https://entreprendre.service-public.gouv.fr/vosdroits/F39785)). Rythme : tous les deux mois civils en franchise, entre le 25 et la fin du mois suivant la période ; chaque mois en CA3 trimestrielle, dans les dix jours suivant la période ([BOI-TVA-DECLA-20-30-50-30, § 60 à 100](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-20-30-50-30)). Lu le 25/12/2026.
+- Sortie de la franchise au 1er janvier : la TVA vise les prestations exécutées à compter de ce jour ; « les encaissements relatifs à des prestations de services exécutées avant cette date ne sont donc pas grevés de la TVA », même reçus en janvier ([BOFiP BOI-TVA-DECLA-40-10-20, § 140](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), version du 01/07/2026). Une prestation est exécutée quand elle est effectuée ; pour des services à décomptes ou encaissements successifs à terme échu, à la fin de chaque période ; un paiement d'avance n'est pas visé par cette règle ([BOI-TVA-BASE-20-20, § 10](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-BASE-20-20)). Le sort d'un acompte encaissé en décembre pour une prestation achevée en janvier n'est pas écrit : la facture rectificative, acomptes compris, n'est prévue que pour la sortie en cours d'année (§ 170), et ce point se fait confirmer par le service des impôts des entreprises. Lu le 25/12/2026.
+- Face à des consommateurs, le prix s'affiche en euros toutes taxes comprises : dès le premier jour de TVA, les tarifs, le site et les devis passent en TTC, sans TVA ajoutée au moment de payer. Un manquement à l'information sur les prix expose à une amende pouvant aller jusqu'à 3 000 € pour un entrepreneur individuel et 15 000 € pour une société ([Service-Public Entreprendre, F34344](https://entreprendre.service-public.gouv.fr/vosdroits/F34344), vérifié le 02/07/2024, lu le 25/12/2026 ; article L131-5 du code de la consommation ; arrêté du 03/12/1987, cité par la page, non relu en ligne à ce jour).
+- L'assistance informatique et internet à domicile relève du taux normal de TVA depuis le 01/07/2013 ([BOFiP ACTU-2013-00158](https://bofip.impots.gouv.fr/bofip/8758-PGP.html/identifiant%3DACTU-2013-00158)), soit 20 % aujourd'hui ([BOI-TVA-LIQ-10, § 60](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-LIQ-10)). Le taux de 10 % ne vaut que pour les services à la personne listés, comme le ménage, le petit bricolage ou la garde d'enfants à domicile, si le professionnel a déclaré son activité au préalable et n'exerce que des services à la personne, sauf dérogation ([Service-Public Entreprendre, F31596](https://entreprendre.service-public.gouv.fr/vosdroits/F31596), vérifié le 05/05/2026) ; ceux qu'aucun texte ne vise restent au taux normal ([BOI-TVA-LIQ-30-20-80, § 10](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-LIQ-30-20-80)). Lu le 25/12/2026.
+- Une entreprise en franchise qui mentionne la TVA sur une facture en devient redevable du seul fait de cette facturation (CGI, art. 283, 3) ; son client ne peut pas la déduire, et cette mention ne vaut pas option : sans option écrite expresse, l'entreprise ne déduit rien non plus sur ses achats ([BOFiP BOI-TVA-DECLA-40-10-20, § 53, 60 et 240](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), version du 01/07/2026, lu le 25/12/2026). La régularisation d'une TVA facturée à tort suppose l'émission préalable d'une facture rectificative adressée au client, pour éliminer le risque de perte de recettes fiscales ([BOFiP BOI-TVA-DECLA-30-20-20-30, § 370 à 390](https://bofip.impots.gouv.fr/bofip/1531-PGP.html/identifiant=BOI-TVA-DECLA-30-20-20-30-20250108), version du 08/01/2025, lu le 25/12/2026).
+- Pour les plafonds, un service payé par chèque est encaissé le jour où le chèque est remis (reçu, s'il arrive par la poste), même déposé en banque plus tard, et un virement le jour où la somme est inscrite au compte ([BOFiP BOI-TVA-BASE-20-20, § 40 et 50](https://bofip.impots.gouv.fr/bofip/283-PGP.html), version du 07/11/2018, lu le 25/12/2026) : pour décaler une recette sur l'année suivante, c'est la remise du chèque ou l'arrivée du virement qui doit tomber en janvier. La somme reportée entre alors dans le chiffre d'affaires de l'année suivante : si, après report, le chiffre d'affaires de l'année quittée dépasse encore le plafond de base, la TVA commence dès le 1er janvier ; sinon, la franchise continue et la TVA ne commence en cours d'année qu'à la date où le plafond majoré est franchi ([BOI-TVA-DECLA-40-10-10, § 130](https://bofip.impots.gouv.fr/bofip/849-PGP.html), version du 01/07/2026, lu le 25/12/2026).
+- En franchise, les assujettis qui ont une activité mixte ou réalisent des travaux immobiliers font apparaître distinctement, sur leur livre-journal des recettes et sur leurs factures, la part des livraisons de biens et celle des services ([BOFiP BOI-TVA-DECLA-40-10-20, § 290 et 300](https://bofip.impots.gouv.fr/bofip/1079-PGP.html), version du 01/07/2026, lu le 25/12/2026). Ce livre, tenu chronologiquement et appuyé des justificatifs, se présente à la demande du service des impôts : c'est cette ventilation écrite qui justifie que la part des services est restée sous son plafond.
+- À la sortie de la franchise, la TVA des biens non immobilisés détenus en stock à la date où l'entreprise devient redevable est déductible à proportion de leur coefficient de déduction, dès la déclaration du premier mois d'imposition, à condition d'établir un inventaire des produits en stock à cette date ([BOFiP BOI-TVA-DED-60-40, § 40 et 50](https://bofip.impots.gouv.fr/bofip/1417-PGP.html), version du 12/09/2012, lu le 25/12/2026). Seule la TVA mentionnée sur une facture d'achat se déduit, soit un sixième du prix TTC à 20 % : l'inventaire se conserve avec ces factures ([BOI-TVA-DED-40-10-10, § 30 à 55](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DED-40-10-10), version du 08/01/2025, lu le 25/12/2026). Si ce crédit dépasse la TVA collectée de la première période, le solde est un crédit de TVA et non une somme à payer.
+
 ## Pièges fréquents
 
 - **Confondre franchise en base et micro-entreprise.** Deux plafonds, deux régimes ; on peut être micro-entrepreneur
@@ -306,7 +404,7 @@ se redonne. Le mini-réel (option du simplifié pour la TVA au réel normal) n'a
 - **Facturer de la TVA en franchise, ou oublier la mention.** En franchise, pas de TVA sur la facture et la mention
   de l'article 293 B ; hors franchise, le taux, le montant de TVA, le total TTC et le numéro de TVA.
 - **Oublier d'informer le service des impôts des entreprises et de demander le numéro de TVA intracommunautaire**,
-  nécessaire pour facturer la TVA.
+  nécessaire pour facturer la TVA. Quand le plafond majoré est franchi en cours d'année, le service s'informe dès l'opération en cause, par simple lettre ([BOFiP BOI-TVA-DECLA-40-10-20, § 310](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701), version du 01/07/2026, lu le 25/12/2026).
 - **Opter sans mesurer l'engagement.** Deux années civiles au moins ; la clientèle de particuliers peut rendre
   l'option coûteuse.
 - **Reprendre un plafond lu sur un vieux site.** 25 000 € est supprimé ; un chiffre d'avant 2025 ne vaut ni pour 2025
@@ -319,9 +417,9 @@ se redonne. Le mini-réel (option du simplifié pour la TVA au réel normal) n'a
   source ou se renvoie au service des impôts.
 - **Appliquer 37 500 € ou 85 000 € à un auteur, un artiste-interprète ou un avocat.** Leurs plafonds sont ceux de
   l'article 293 B, I bis.
-- **Annoncer « vous devez la TVA » sur des montants facturés.** Pour des services, demander d'abord les sommes encaissées.
+- **Annoncer « vous devez la TVA » sur des montants facturés.** Pour des services, ce sont les sommes encaissées qui se comparent aux plafonds.
 - **Classer à la légère une activité mixte ou atypique.** Les cas d'exclusion et les régimes particuliers (avocats,
-  auteurs et artistes, outre-mer) ne sont pas relevés ici : les dire et les faire vérifier.
+  auteurs et artistes, outre-mer) ne sont pas relevés ici : ils se lisent à la source officielle ou se vérifient auprès du service des impôts.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -339,25 +437,10 @@ l'option : [Sortir de la franchise, ou y renoncer par option](references/sortie-
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les plafonds avec leur date d'effet et
-   leur état de relevé (relus en ligne le 19/11/2026 ; « non relu en ligne à ce jour » pour une règle non relue) ; l'article 293 B du CGI pour la
-   franchise, l'article 293 F pour l'option.
-2. **Ne jamais inventer ni avancer de mémoire** : dire ce qui manque (chiffre d'affaires, date du dépassement, nature de l'activité) et ce
-   qui n'est pas relevé (cas d'exclusion, outre-mer, exercice décalé).
+1. Toute règle et tout chiffre a sa **source datée** : les plafonds, leur date d'effet et leur état de relevé (relus en ligne le 19/11/2026 ; une règle non relue est « non relue en ligne à ce jour ») ; l'article 293 B du CGI pour la franchise, l'article 293 F pour l'option.
+2. **Rien d'inventé ni avancé de mémoire** : un fait manquant (chiffre d'affaires, date du dépassement, nature de l'activité) ne se suppose pas ; ce qui n'est pas relevé ici (cas d'exclusion, outre-mer, exercice décalé) se lit à la source officielle ou se demande au service des impôts des entreprises.
 3. **Prévenir** quand une règle vient de changer ou reste incertaine (champ `prudence` : plafond unique supprimé,
    régime simplifié supprimé en 2027, recodification au CIBS, projet de loi de finances pour 2027).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la
-personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -383,7 +466,7 @@ n'est pas lue : pour juger des missions à venir, rejouer l'outil avec `date_ref
 Lire la réponse : `resultat.reponse` porte la synthèse ; `franchise`, `bascule` (type, date, plafond dépassé),
 `regime` (à la date du relevé, et après la bascule), `consequences`, `option_volontaire`, `faits_a_proposer_a_la_memoire`,
 `projection_fin_d_annee`, `tva_due_depuis_la_bascule`, `annee_de_creation` (jours d'activité, jours de l'année civile et limites ajustées en euros de l'année de création),
-`a_rappeler` (points qui changent la décision, dont un dépassement du plafond majoré l'an dernier : la TVA a pu être due dès l'an dernier), `question_decisive` et `questions` ; `reserve_cas_particulier` ou `cas_particuliers_a_verifier` ; `manquant` devient la question à poser ; `prudence` se dit une fois. Chaque appel
+`a_rappeler` (points qui changent la décision, dont un dépassement du plafond majoré l'an dernier : la TVA a pu être due dès l'an dernier), `question_decisive` et `questions` ; `reserve_cas_particulier` ou `cas_particuliers_a_verifier` ; `manquant` dit ce qui manque au calcul ; `prudence` porte les règles qui viennent de changer ou restent incertaines. Chaque appel
 répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 
 Autres outils utiles après une bascule : `tva_ca3` (calculer la CA3 du mois), `facture_verifier` (contrôler la mention
@@ -397,20 +480,20 @@ rien. Le choix reste à la personne.
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« à partir de combien de chiffre d'affaires facture-t-on la TVA ? ») | Répondre avec les deux plafonds, leur date et leur état de relevé, la règle du 1er janvier et celle de la date du dépassement ; ajouter la question qui change la réponse | aucun, ou `tva_franchise_regime` si un chiffre est donné |
-| Objectif précis (« j'ai fait 39 000 € de services, que se passe-t-il ? ») | Appeler l'outil tout de suite, rendre le verdict et la date, puis les conséquences | `tva_franchise_regime` |
+| Question simple (« à partir de combien de chiffre d'affaires facture-t-on la TVA ? ») | La réponse tient aux deux plafonds et à leur date d'effet, à la règle du 1er janvier et à celle de la date du dépassement | aucun, ou `tva_franchise_regime` si un chiffre est donné |
+| Objectif précis (« j'ai fait 39 000 € de services, que se passe-t-il ? ») | L'outil donne le verdict, la date et les conséquences | `tva_franchise_regime` |
 | Suivre une méthode (« guide-moi pour ne pas me faire surprendre ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | `tva_franchise_regime` à chaque point |
 | Explorer (« franchise ou option, qu'est-ce qui m'arrange ? ») | Conversation libre, avantages et coûts côte à côte, sans trancher à sa place | l'outil avec les montants de la personne |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les exemples restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges, les méthodes et les exemples restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 
-Aucun document n'est produit. Une facture, un courrier au service des impôts ou une demande d'option rédigés par le
-modèle de la personne sont un **projet à relire**, jamais « prêt à envoyer ». Le libellé de la mention vient des
-règles relevées, pas de la mémoire du modèle.
+L'outil ne produit aucun document. Une facture, un courrier au service des impôts ou une demande d'option rédigés par le
+modèle de la personne sont un **projet à relire**, jamais « prêt à envoyer ». Le libellé exact de la mention, avant et
+après le 01/01/2027, est donné plus haut.
 
 ## Ce qui n'est pas relevé
 
@@ -418,7 +501,7 @@ Les cas où la franchise est exclue par l'article 293 B ; la doctrine des franch
 artistes (BOFiP BOI-TVA-DECLA-40-20 et 40-30, seuls les plafonds du I bis étant relevés) ; l'outre-mer ; un exercice qui n'est pas l'année civile ;
 les intérêts de retard et les pénalités d'une régularisation, le calcul du crédit de départ sur les stocks et les immobilisations
 (le principe seul est relevé) ; les années avant 2023 et l'ajustement des plafonds d'une année de création antérieure à 2025 ; les acomptes du régime simplifié ; le choix entre simplifié et normal d'une
-entreprise sans chiffre d'affaires de référence. Pour chacun, le dire et orienter vers la source officielle ou le service des impôts
+entreprise sans chiffre d'affaires de référence. Chacun se lit à la source officielle ou se demande au service des impôts
 des entreprises.
 
 ## Annexes

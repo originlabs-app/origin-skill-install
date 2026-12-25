@@ -4,7 +4,96 @@ description: "Approuver les comptes de l'année en assemblée. Méthode professi
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 26/06/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 26/06/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Comptes clos au 31/12/2025 non approuvés (SARL, EURL, SA, SASU) : en retard depuis le 30/06/2026, sauf prolongation du juge en SARL ou SA ; à approuver sans attendre.
+- Associé unique, personne physique et seul dirigeant (EURL, SASU) : le dépôt au greffe des comptes signés et de l'inventaire dans les 6 mois de la clôture vaut approbation.
+- Associé unique sans ce dépôt : décision écrite à signer dans les 6 mois de la clôture et à porter au registre.
+- SAS à plusieurs associés : seul le délai des statuts compte.
+- SARL, approbation des comptes : plus de la moitié des parts, soit 501 sur 1 000.
+- SARL, majorité manquée : seconde consultation à la majorité des votes émis, sauf clause contraire.
+- SARL ou EURL, comptes approuvés avec des capitaux propres sous la moitié du capital : décider à part, dans les 4 mois de l'approbation, de dissoudre ou de poursuivre ; vote et publicité pas à refaire chaque année tant qu'ils y restent.
+- SARL, contrat avec une société dont un gérant ou associé de la SARL est gérant, administrateur, directeur général, membre du directoire ou du conseil de surveillance, ou associé indéfiniment responsable (bail d'une société civile) : convention réglementée, à voter à part, sauf opération courante à conditions normales.
+- SARL, vote de cette convention : l'intéressé ne vote pas, il faut plus de la moitié des parts des autres associés à la première consultation.
+- SARL, convention non approuvée : elle garde ses effets, le gérant ou l'associé intéressé en supporte les conséquences préjudiciables à la société.
+- SARL sans commissaire aux comptes, convention d'un gérant non associé : vote de l'assemblée avant la signature.
+- Société à l'IS, véhicule de tourisme au-dessus du plafond d'amortissement (18 300 € en général) : montant global non déductible et impôt supporté à faire approuver.
+- Petite entreprise : dispensée de rapport de gestion, sauf holding qui gère des participations.
+- SCI à activité économique au-delà de 2 des 3 seuils (50 salariés, 3 100 000 € de ressources, 1 550 000 € de bilan) : approbation dans les 6 mois.
+- SCI au-delà de ces seuils : comptes annuels et commissaire aux comptes obligatoires.
+- SCI sous ces seuils : seul le délai des statuts compte.
+- SCI : convocation et documents à envoyer au moins 15 jours avant l'assemblée, sauf si tous les associés sont gérants.
+- Parts de SCI démembrées : l'usufruitier vote l'affectation des bénéfices, le nu-propriétaire le reste, sauf statuts ou convention contraires.
+## Ce qui vient de changer
+- SAS, décision contraire aux statuts : depuis le 01/10/2025, nulle seulement si les statuts le prévoient expressément.
+- SAS, clause permettant de décider sans la majorité des voix exprimées : réputée non écrite (arrêt du 15/11/2024).
+- SARL, SAS ou SA, exercice ouvert depuis le 01/01/2024 : commissaire aux comptes obligatoire au-delà de 2 des 3 seuils, 5 000 000 € de bilan, 10 000 000 € de CA, 50 salariés.
+- Taille « petite », exercice ouvert depuis le 01/01/2024 : ne pas dépasser 2 des 3 seuils, 7 500 000 € de bilan, 15 000 000 € de CA, 50 salariés.
+- SA, point à ajouter à l'ordre du jour : depuis le 16/02/2026, titres à justifier au cinquième jour ouvré avant l'assemblée.
+## Les pièges
+- SARL ou EURL, gérant qui ne soumet pas les comptes : 9 000 € d'amende.
+- SARL ou EURL, comptes soumis en retard : ce seul retard n'est pas un délit (n° 23-86.857).
+- SARL à plusieurs associés en retard : le juge peut enjoindre de convoquer, sous astreinte.
+- SARL, délai à prolonger : requête au président du tribunal de commerce, plus sûre avant l'échéance.
+- EURL, SAS, SASU ou SCI sous les seuils : aucun texte ne permet au juge de prolonger le délai.
+- Clôture au dernier jour d'un mois de 30 jours : pour le 30 juin, les 6 mois finissent le 30 ou le 31 décembre ; signer au plus tard le 30.
+- Capitaux propres sous la moitié du capital, poursuite votée : à reconstituer d'ici la clôture du deuxième exercice suivant celui de l'assemblée qui a constaté les pertes (comptes 2026 approuvés en 2027 : 31/12/2029), sans apport immédiat.
+- Reconstitution manquée, capital supérieur à 1 % du bilan : à réduire à ce seuil avant la clôture du deuxième exercice suivant l'échéance.
+- Reconstitution manquée, capital de 1 % du bilan ou moins : pas de second délai, capital à réduire pour que les capitaux propres en atteignent la moitié.
+- Associés non consultés sur ces pertes, vote non valable ou réduction non faite : tout intéressé peut demander la dissolution au tribunal.
+- Dissolution demandée : le tribunal peut accorder jusqu'à 6 mois.
+- Situation régularisée le jour où le tribunal statue : pas de dissolution.
+- SCI, perte de la moitié du capital : aucune dissolution à voter.
+- SARL, associé en visioconférence : pas compté présent pour les comptes annuels, même si les statuts la prévoient.
+- Convention réglementée : l'intéressé ne vote pas en SA ; en SAS il vote, sauf statuts contraires.
+- SARL, quitus : le gérant associé vote et ses parts comptent.
+- SARL, quitus voté : l'action en responsabilité reste possible.
+- SA, abstentions, blancs et nuls : exclus des voix exprimées.
+## Ce qu'on oublie de lui dire
+- Associé unique, dépôt valant approbation : signer une décision d'affectation avant le virement, sinon dividende fictif.
+- EURL ou SASU, décision d'affectation : dépôt au greffe dans le même délai que les comptes, même après le virement.
+- Dividendes votés : paiement au plus tard 9 mois après la clôture, sauf prolongation en justice.
+- Comptes approuvés : dépôt au greffe dans les 2 mois en ligne, 1 mois sur papier.
+- Dépôt non fait : jusqu'à 1 500 € d'amende, 3 000 € en récidive.
+- Guichet unique : sans FranceConnect+ ni signature électronique avancée, dossier rejeté.
+- Micro : comptes tous confidentiels sur demande au dépôt.
+- Petite : compte de résultat seul confidentiel, sur demande au dépôt.
+- Solde d'IS : dû le 15 du quatrième mois après la clôture (15 mai pour le 31 décembre), même sans assemblée.
+- Clôture hors 31 décembre : liasse due 3 mois après, plus 15 jours si télétransmise, même sans assemblée.
+- Décision de dissoudre ou de poursuivre : à publier dans le mois qui suit, dans un support d'annonces légales du département du siège.
+- Cette décision publiée : à déclarer au guichet des formalités.
+- Capitaux propres à reconstituer : bénéfices, augmentation ou réduction de capital, abandon de compte courant, cumulables.
+- Abandon de compte courant : somme perdue définitivement, à chiffrer avec l'expert-comptable avant.
+- Société à l'IS, résolution d'affectation : rappel des dividendes des trois exercices précédents, éligibles ou non à l'abattement de 40 %.
+- SARL, convocation par courriel : accord écrit de l'associé au moins 20 jours avant l'assemblée.
+- SARL, associé empêché : pouvoir possible à son conjoint, sauf société entre les deux époux.
+- SARL, pouvoir à un autre associé : possible, sauf s'ils ne sont que deux.
+- SCI : rapport écrit des gérants dû chaque année.
+- SCI : aucun dépôt des comptes au greffe obligatoire.
+- SCI, associé non convoqué : décision prise depuis le 01/10/2025 annulable 2 ans si grief, influence sur le vote et effets non excessifs.
+- SCI à l'IR : associé (usufruitier si parts démembrées) imposé sur sa part dès la clôture, même sans approbation ni dividende.
+
+---
+
+## La méthode complète
 
 # Approuver les comptes de l'année en assemblée
 
@@ -23,8 +112,8 @@ société change qui décide, avant quand et à quelle majorité ; la démarche 
 
 Quand **ne pas** l'utiliser : une assemblée extraordinaire (modification des statuts,
 capital), une SA cotée, une association, une entreprise individuelle (pas d'assemblée), une
-SNC, une SCA, une SELARL ou une SCOP (formes non traitées ici : le dire, sans leur appliquer
-les règles d'une autre forme). Le calcul du dividende et de la réserve légale relève de
+SNC, une SCA, une SELARL ou une SCOP (formes non traitées ici : leurs règles se lisent à la source officielle, celles d'une autre
+forme ne s'y appliquent pas). Le calcul du dividende et de la réserve légale relève de
 `affectation-resultat-dividendes-fr`, le dépôt au greffe de `depot-comptes-annuels-fr` : les
 deux s'appuient sur les mêmes règles.
 
@@ -36,13 +125,10 @@ Tout dépend de la forme : SAS, SASU, SARL, EURL, SA non cotée ou SCI. Avant de
   validé de la société au lieu de le redemander.
 - Si la personne donne un SIREN, `entreprise_profil` rend la forme, la tranche d'effectif et
   l'état de l'entreprise, avec leur source datée.
-- Sinon, poser **une** question : « Quelle est la forme de la société : SAS, SASU, SARL,
+- Sinon, la question qui tranche : « Quelle est la forme de la société : SAS, SASU, SARL,
   EURL, SA ou SCI ? ». Ne jamais la déduire d'une dénomination sociale ou d'un secteur.
 - Deux formes voisines se distinguent par un fait : une société à associé unique est une SASU
   ou une EURL ; une SA est cotée ou non (la cotée est hors de cette fiche).
-
-Une réponse générale (« en règle générale, les comptes s'approuvent dans les six mois ») peut
-être donnée tout de suite, avec ses exceptions, avant même de connaître la forme.
 
 ## Rendre la réponse (à lire en premier)
 
@@ -56,10 +142,6 @@ Une réponse générale (« en règle générale, les comptes s'approuvent dans 
   réuni le quorum (ou, en SARL pour les décisions ordinaires, la majorité de plus de la
   moitié des parts). Quorum atteint et majorité manquée : la résolution est rejetée ; pour
   revoter, convoquer une nouvelle assemblée dans les formes de la première.
-- **Conclure.** Donner la réponse, ses chiffres et ses dates, puis ce qui la changerait.
-  « À confirmer » ne s'écrit que sur un point non relevé, avec la lecture la plus probable.
-- **Ne parler ni de la fiche ni d'un outil** dans la réponse : dire la règle et sa source
-  (article, date de relevé).
 
 Repères clés (détail et sources plus bas) :
 
@@ -111,6 +193,18 @@ Ce qui distingue chaque famille, à garder en tête pour choisir les questions :
 - **SCI** : reddition des comptes des gérants, majorité statutaire ou unanimité à défaut de
   clause, aucune réserve légale automatique ; aucun des textes lus n'impose à une SCI de déposer ses comptes au greffe.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- SARL et EURL : le seul retard à soumettre les comptes aux associés ou à l'associé unique n'est pas une infraction pénale ; l'amende de 9 000 € de L241-5 vise le gérant qui ne les soumet pas (Cass. crim., 12/02/2025, n° 23-86.857 ; [analyse Le Monde du Droit](https://www.lemondedudroit.fr/decryptages/97206-sarl-le-simple-retard-de-soumission-des-comptes-n-est-pas-un-delit.html) et [L241-5, copie Juritravail](https://www.juritravail.com/codes/code-commerce/article/L241-5.html), lus le 25/12/2026). En SARL à plusieurs associés, le retard expose quand même le gérant à une injonction de convoquer, au besoin sous astreinte, demandée en référé par le ministère public ou toute personne intéressée ([L223-26, copie Juritravail](https://www.juritravail.com/codes/code-commerce/article/L223-26.html), lu le 25/12/2026). L'assemblée reste donc à tenir au plus vite.
+- Associé unique personne physique et seul dirigeant (président de SASU, gérant d'EURL) : le dépôt au greffe ne vaut approbation que s'il comprend l'inventaire en plus des comptes annuels signés, et s'il est fait dans les 6 mois de la clôture (C. com. L227-9 et L223-31 ; [Service-Public F39283](https://entreprendre.service-public.gouv.fr/vosdroits/F39283) pour la SASU, [L223-31, copie Juritravail](https://www.juritravail.com/codes/code-commerce/article/L223-31.html) pour l'EURL, lus le 25/12/2026). Si l'inventaire n'est pas prêt, l'autre voie est une décision écrite d'approbation de l'associé unique, signée dans les 6 mois et portée au registre.
+- SASU ou EURL, dépôt valant approbation : il approuve les comptes, il ne décide pas du dividende. Avant tout versement, l'associé unique signe une décision d'affectation du résultat (réserve légale, dividende, report à nouveau) et la porte au registre ; elle est aussi à déposer au greffe avec la proposition d'affectation, dans le mois suivant l'approbation des comptes (deux mois par voie électronique ; L232-22 pour l'EURL) ; ce dépôt n'est pas un préalable au versement et peut le suivre s'il reste dans ce délai ; un dividende distribué sans approbation des comptes, sans sommes distribuables constatées ou sans décision est un dividende fictif au sens de L232-12 (C. com. L232-12 et L232-22, [copie Juritravail de L232-12](https://www.juritravail.com/codes/code-commerce/article/L232-12.html) ; [Service-Public F31214](https://entreprendre.service-public.gouv.fr/vosdroits/F31214), lus le 25/12/2026). Une seule décision écrite peut approuver les comptes puis affecter le résultat.
+- SARL et EURL dont les comptes approuvés font apparaître des capitaux propres inférieurs à la moitié du capital : les associés (ou l'associé unique) décident, dans les 4 mois qui suivent cette approbation, de dissoudre ou de poursuivre ; c'est une décision distincte de l'approbation des comptes. Cette décision est publiée dans un support d'annonces légales du département du siège dans le mois qui suit le jour où elle est prise, puis déclarée au guichet des formalités des entreprises pour son dépôt au greffe et son inscription au RCS. Tant que les capitaux propres restent sous la moitié du capital, ni ce vote ni ces formalités ne sont à refaire chaque année ([Service-Public F36700](https://entreprendre.service-public.gouv.fr/vosdroits/F36700), [Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/prevenir-traiter-difficultes/traitement-difficultes/pertes-capital) et [R223-36, copie Juritravail](https://www.juritravail.com/codes/code-commerce/article/R223-36.html), lus le 25/12/2026).
+- SARL et EURL qui poursuivent malgré des capitaux propres inférieurs à la moitié du capital : rien n'impose un apport immédiat, l'échéance est la clôture du deuxième exercice suivant celui de l'assemblée qui a constaté les pertes. Exemple : comptes 2026 approuvés en 2027, échéance au 31 décembre 2029. Les « 2 ans » de Service-Public désignent cette même date ([L223-42, copie Juritravail](https://www.juritravail.com/codes/code-commerce/article/L223-42.html), [Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/prevenir-traiter-difficultes/traitement-difficultes/pertes-capital) et [Service-Public F36700](https://entreprendre.service-public.gouv.fr/vosdroits/F36700), lus le 25/12/2026). Les moyens se combinent : bénéfices des exercices suivants s'ils suffisent, augmentation de capital, réduction de capital motivée par les pertes, ou abandon par un associé de tout ou partie de son compte courant, sans argent frais mais avec perte définitive du droit au remboursement de la somme abandonnée (le solde reste dû), montant à faire chiffrer par l'expert-comptable avant de signer. Échéance manquée : la dissolution n'est pas encourue aussitôt. Si le capital dépasse 1 % du total du bilan du dernier exercice, la société a jusqu'à la clôture du deuxième exercice suivant cette échéance pour le réduire à ce seuil au plus. Si le capital est déjà à ce seuil ou en dessous, ce second délai ne s'applique pas : les associés doivent réduire le capital pour que les capitaux propres en atteignent au moins la moitié. Tout intéressé peut demander la dissolution au tribunal de commerce dans deux cas : les associés n'ont pas été consultés ou n'ont pas pu délibérer valablement, ou cette réduction n'est pas faite dans ce second délai. Le tribunal peut accorder jusqu'à 6 mois et ne peut pas prononcer la dissolution si la situation est régularisée le jour où il statue.
+- SARL : est aussi une convention réglementée celle passée avec une autre société dont un gérant ou un associé de la SARL est associé indéfiniment responsable, gérant, administrateur, directeur général, membre du directoire ou du conseil de surveillance, par exemple le bail conclu avec une société civile dont il est associé ou gérant ; seules y échappent les opérations courantes conclues à des conditions normales, qualification à manier avec prudence ([L223-19](https://www.juritravail.com/codes/code-commerce/article/L223-19.html) et [L223-20](https://www.juritravail.com/codes/code-commerce/article/L223-20.html), copies Juritravail, et [Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/gerer-lentreprise/obligations-juridiques-administratives/conventions-reglementees-sarl), lus le 25/12/2026). Elle se vote par une résolution séparée, et les parts de l'intéressé ne comptent ni pour le quorum ni pour la majorité : la majorité de L223-29 se calcule donc sur les seules parts des autres associés (plus de la moitié de ces parts à la première consultation), ce qui permet à un minoritaire de refuser l'approbation alors que l'intéressé, même majoritaire, approuve seul les comptes. La convention non approuvée garde ses effets, mais le gérant et, s'il y a lieu, l'associé contractant supportent ses conséquences préjudiciables à la société. Exception : sans commissaire aux comptes, la convention conclue par un gérant non associé est approuvée par l'assemblée avant sa signature.
+- SARL : le rapport du gérant (ou du commissaire aux comptes s'il y en a un) sur les conventions réglementées liste les conventions soumises au vote, le nom des gérants ou associés intéressés, leur nature et leur objet, leurs modalités essentielles (prix, conditions) et les sommes versées ou reçues pendant l'exercice ([R223-17, copie Juritravail](https://www.juritravail.com/codes/code-commerce/article/R223-17.html), lu le 25/12/2026). L'ordre du jour de la convocation énonce chaque question clairement, sans renvoi à d'autres documents ([R223-20, copie Juritravail](https://www.juritravail.com/codes/code-commerce/article/R223-20.html), lu le 25/12/2026). Une assemblée irrégulièrement convoquée peut être annulée, mais l'action en nullité n'est pas recevable si tous les associés étaient présents ou représentés ([L223-27, copie Juritravail](https://www.juritravail.com/codes/code-commerce/article/L223-27.html) et [Service-Public F36714](https://entreprendre.service-public.gouv.fr/vosdroits/F36714), lus le 25/12/2026).
+- SCI, associé non convoqué : la décision n'est pas nulle d'office, mais un juge peut l'annuler, car le droit de chaque associé de participer aux décisions est impératif (C. civ. 1844) ; si des parts sont démembrées, convoquer l'usufruitier et le nu-propriétaire. Pour une décision prise depuis le 1er octobre 2025, trois conditions doivent être réunies : un grief lié à l'intérêt que la règle protège, une influence de l'irrégularité sur le sens de la décision, et des conséquences de la nullité non excessives pour l'intérêt social. L'action se prescrit par deux ans à compter du jour où la nullité est encourue ; pour une décision antérieure au 1er octobre 2025, par trois ans, sans dépasser le 1er octobre 2027. La seule violation des statuts n'est pas une cause de nullité, sauf si la loi en dispose autrement ([1844-12-1](https://www.juritravail.com/codes/code-civil/article/1844-12-1.html), [1844-10](https://www.juritravail.com/codes/code-civil/article/1844-10.html) et [1844-14](https://www.juritravail.com/codes/code-civil/article/1844-14.html), copies Juritravail, et [CCI Paris Île-de-France](https://www.cci-paris-idf.fr/fr/prospective/creda/reforme-nullite-droit-societes), lus le 25/12/2026).
+- SCI à l'impôt sur le revenu : chaque associé est personnellement imposé sur sa part du résultat, même mise en réserve et non distribuée ; cette part est regardée comme acquise à la clôture de chaque exercice, donc l'imposition n'attend pas l'approbation des comptes. Exception : si les parts sont démembrées, l'usufruitier est imposé sur les bénéfices auxquels son usufruit lui donne droit, et le nu-propriétaire ne l'est pas sur cette part (CGI art. 8). La déclaration annuelle n° 2072 de la société indique la part de chacun, qui la reporte dans sa propre déclaration ; après l'année de constitution, en est dispensée la SCI qui prête gratuitement ses logements à ses associés, sans aucun revenu, sans rémunération versée aux associés et sans changement dans la répartition du capital (même entre associés), les immeubles ou leur occupation. Si des comptes sont approuvés en retard, vérifier année par année que chaque associé a bien déclaré sa part ([BOFiP BOI-RFPI-CHAMP-30-20, § 150, 165, 230 et 240](https://bofip.impots.gouv.fr/bofip/1237-PGP.html/identifiant=BOI-RFPI-CHAMP-30-20-20200812) et [BOFiP BOI-RFPI-DECLA-30](https://bofip.impots.gouv.fr/bofip/4144-PGP), lus le 25/12/2026).
+
 ## Les valeurs, avec leur source et leur date
 
 Articles du Code de commerce, du Code civil et du Code général des impôts relevés sur
@@ -124,7 +218,7 @@ plus exigeants que la loi : les lire.
 | Approbation en SA | dans les 6 mois de la clôture ; prolongation par ordonnance du président du tribunal de commerce, sur requête du conseil d'administration ou du directoire | C. com. L225-100 (version du 01/01/2025) ; R225-64 (version du 27/03/2007) |
 | Approbation en SASU | dans les 6 mois de la clôture ; aucun texte ne prévoit de prolongation par le juge | C. com. L227-9 (version du 01/10/2025) ; L227-1 (version du 01/01/2025), qui écarte L225-100 |
 | Approbation en SAS à plusieurs associés | délai fixé par les statuts ; la loi ne donne pas de délai par défaut | C. com. L227-9 |
-| Associé unique personne physique, seul gérant d'EURL ou président de SASU | le dépôt au greffe des comptes signés dans les 6 mois de la clôture vaut approbation ; sinon, décision écrite de l'associé unique portée au registre des décisions (ni convocation, ni quorum, ni majorité) | C. com. L223-31 (version du 06/08/2008) ; L227-9 |
+| Associé unique personne physique, seul gérant d'EURL ou président de SASU | si l'associé unique est une personne physique et le seul dirigeant, le dépôt au greffe de l'inventaire et des comptes annuels signés dans les 6 mois de la clôture vaut approbation ; sinon, décision écrite de l'associé unique dans le même délai, portée au registre des décisions (ni convocation, ni quorum, ni majorité) | C. com. L223-31 (version du 06/08/2008) ; L227-9 |
 | SCI | délai, mode de décision et majorité fixés par les statuts ; les gérants rendent compte au moins une fois par an, par un rapport écrit d'ensemble sur l'activité, les bénéfices réalisés ou prévisibles et les pertes encourues ou prévues ; pas de réserve légale ; aucun des textes lus n'impose à une SCI de déposer ses comptes au greffe | C. civ. 1856 (version du 01/07/1978) |
 | SCI qui a une activité économique | comptes annuels et commissaire aux comptes si elle dépasse 2 des 3 seuils : 50 salariés, 3 100 000 € de chiffre d'affaires ou de ressources, 1 550 000 € de total de bilan | C. com. L612-1 (version du 01/01/2024) |
 | Convocation en SARL | au moins 15 jours avant l'assemblée, par lettre recommandée, ou par courriel si l'associé l'a accepté par écrit au moins 20 jours avant ; comptes, rapport de gestion (s'il est requis), texte des résolutions et rapports du commissaire aux comptes envoyés au moins 15 jours avant ; inventaire consultable au siège pendant ces 15 jours, sans copie | C. com. R223-20 (version du 01/04/2018), R223-18 |
@@ -136,9 +230,9 @@ plus exigeants que la loi : les lire.
 | Mise en paiement des dividendes | au plus tard 9 mois après la clôture, sauf prolongation par décision de justice | C. com. L232-13 |
 | Commissaire aux comptes (SARL, SAS, SA) | obligatoire si la société dépasse à la clôture 2 des 3 seuils : 5 000 000 € de total de bilan, 10 000 000 € de chiffre d'affaires HT, 50 salariés (exercices ouverts depuis le 01/01/2024) ; il est convoqué par lettre recommandée avec avis de réception au plus tard lors de la convocation des associés | C. com. D221-5 (version du 01/03/2024, relevé le 29/07/2026), L223-35, L227-9-1, L225-218 ; D821-185 |
 | Catégorie de taille (ne pas dépasser 2 des 3 seuils, apprécié sur 2 exercices consécutifs) | micro : 450 000 € de bilan, 900 000 € de chiffre d'affaires, 10 salariés ; petite : 7 500 000 €, 15 000 000 €, 50 salariés ; moyenne : 25 000 000 €, 50 000 000 €, 250 salariés (exercices ouverts depuis le 01/01/2024) | C. com. D123-200 (version du 01/03/2024), L123-16 |
-| Rapport de gestion | obligatoire par défaut ; une société commerciale qui est une microentreprise ou une petite entreprise au sens de L230-1 (seuils de D230-1, les mêmes montants que la ligne précédente) en est dispensée : le dire nettement, sans « à confirmer », une fois la taille vérifiée. Deux exceptions gardent le rapport obligatoire : la société appartient à une catégorie de L123-16-2 (établissement de crédit, société de financement, établissement de paiement ou de monnaie électronique ; entreprise d'assurance ou de réassurance, organisme de retraite professionnelle supplémentaire, mutuelle, institution de prévoyance, organisme de sécurité sociale ; titres admis sur un marché réglementé ; appel à la générosité du public), ou son activité consiste à gérer des titres de participations ou des valeurs mobilières (par exemple une holding dont l'activité consiste à gérer ses participations). La dispense ne supprime ni les comptes annuels ni leur approbation ; les statuts peuvent exiger un rapport quand même. La version applicable au 01/01/2027 garde la même dispense ; pour les sociétés qui doivent encore établir le rapport, elle y ajoute les principales mesures de mécénat (dons ouvrant droit à la réduction d'impôt, bénéficiaires, actions soutenues, effets attendus) | C. com. L232-1, IV (version du 03/05/2025 et version applicable au 01/01/2027), L123-16-2, L230-1, D230-1 (lus le 19/11/2026) |
+| Rapport de gestion | obligatoire par défaut ; une société commerciale qui est une microentreprise ou une petite entreprise au sens de L230-1 (seuils de D230-1, les mêmes montants que la ligne précédente) en est dispensée, une fois la taille vérifiée. Deux exceptions gardent le rapport obligatoire : la société appartient à une catégorie de L123-16-2 (établissement de crédit, société de financement, établissement de paiement ou de monnaie électronique ; entreprise d'assurance ou de réassurance, organisme de retraite professionnelle supplémentaire, mutuelle, institution de prévoyance, organisme de sécurité sociale ; titres admis sur un marché réglementé ; appel à la générosité du public), ou son activité consiste à gérer des titres de participations ou des valeurs mobilières (par exemple une holding dont l'activité consiste à gérer ses participations). La dispense ne supprime ni les comptes annuels ni leur approbation ; les statuts peuvent exiger un rapport quand même. La version applicable au 01/01/2027 garde la même dispense ; pour les sociétés qui doivent encore établir le rapport, elle y ajoute les principales mesures de mécénat (dons ouvrant droit à la réduction d'impôt, bénéficiaires, actions soutenues, effets attendus) | C. com. L232-1, IV (version du 03/05/2025 et version applicable au 01/01/2027), L123-16-2, L230-1, D230-1 (lus le 19/11/2026) |
 | SARL : quitus au gérant | les articles qui organisent l'approbation des comptes de la SARL (L223-26, L223-29) ne prévoient pas de quitus : c'est une résolution facultative, à part. Parmi les textes lus, seul L223-19 (conventions réglementées) prive l'intéressé de son vote et ne compte pas ses parts ; aucun ne l'étend au quitus, et les statuts ne le peuvent pas : chaque associé dispose d'un nombre de voix égal à celui de ses parts, et toute clause contraire est réputée non écrite (L223-28). Le gérant associé vote donc et ses parts comptent. Majorité de la ligne « Majorité en SARL » : plus de la moitié de toutes les parts à la première consultation (sur 1 000 parts, il en faut 501 ; 500 ne suffisent pas) ; à défaut, sauf clause contraire des statuts, la majorité des votes émis à la seconde. Le quitus n'éteint pas l'action en responsabilité : « aucune décision de l'assemblée ne peut avoir pour effet d'éteindre une action en responsabilité contre les gérants pour faute commise dans l'accomplissement de leur mandat ». Ne pas recopier d'un ancien procès-verbal une formule comme « à l'unanimité moins la voix du gérant » sans vérifier que le gérant s'est réellement abstenu : rien ne le prive de son vote | C. com. L223-26, L223-29, L223-19, L223-22 dernier alinéa, L223-28 (lus le 19/11/2026) |
-| Affectation du résultat : rappel des dividendes (société à l'impôt sur les sociétés) | les rapports présentés et les projets de résolution d'affectation mentionnent le montant des dividendes mis en distribution au titre des trois exercices précédents, et pour ces exercices le montant des revenus distribués éligibles à l'abattement de 40 % et celui des revenus non éligibles, par catégorie de parts ou d'actions. Demander ces montants avant de rédiger la résolution ; s'il n'y a eu aucune distribution, l'écrire (précaution : le texte ne prévoit pas ce cas). SCI à l'impôt sur le revenu : les textes lus ne disent pas si la mention s'impose, ne pas l'affirmer | CGI art. 243 bis ; art. 158, 3, 2° (lus le 19/11/2026) |
+| Affectation du résultat : rappel des dividendes (société à l'impôt sur les sociétés) | les rapports présentés et les projets de résolution d'affectation mentionnent le montant des dividendes mis en distribution au titre des trois exercices précédents, et pour ces exercices le montant des revenus distribués éligibles à l'abattement de 40 % et celui des revenus non éligibles, par catégorie de parts ou d'actions. Demander ces montants avant de rédiger la résolution ; s'il n'y a eu aucune distribution, l'écrire (précaution : le texte ne prévoit pas ce cas). SCI à l'impôt sur le revenu : les textes lus ne disent pas si la mention s'impose | CGI art. 243 bis ; art. 158, 3, 2° (lus le 19/11/2026) |
 | Dépenses non déductibles à faire approuver (société à l'impôt sur les sociétés) | une société à l'impôt sur les sociétés qui possède, directement ou indirectement (notamment par ses filiales), des biens ou droits à l'origine des dépenses et charges visées au 4 de l'article 39 du CGI les fait apparaître à part dans sa comptabilité et soumet chaque année à l'approbation de l'assemblée ordinaire leur montant global et l'impôt supporté à cause d'elles. Ce sont : la chasse et la pêche non professionnelle ; les résidences de plaisance ou d'agrément ; et, sauf justifications, la fraction de l'amortissement d'un véhicule de tourisme qui dépasse le plafond (18 300 € en règle générale ; 9 900 €, 20 300 € ou 30 000 € selon ses émissions de CO2), la part correspondante du loyer d'un véhicule de tourisme pris en crédit-bail ou en location (sauf location de courte durée de trois mois au plus, non renouvelable), les yachts et bateaux de plaisance. Demander s'il y en a : un véhicule de tourisme acheté ou loué au-dessus du plafond suffit, un véhicule sous le plafond ne crée rien à approuver. S'il n'y en a pas, le texte n'exige aucune résolution ; écrire « néant » est une précaution | CGI art. 223 quater ; art. 39, 4 (version en vigueur jusqu'au 31/12/2026 et version applicable au 01/01/2027, lues le 19/11/2026 : le point 4 y est le même) |
 | Conventions réglementées | vote à part ; l'intéressé ne vote pas en SARL (L223-19) ni en SA (L225-40) ; en SAS, L227-10 ne l'écarte pas : lire les statuts avant de dire s'il vote ; en SAS, conventions avec un associé qui détient plus de 10 % des droits de vote ; en SA, autorisation préalable du conseil ; en EURL et SASU, mention au registre des décisions ; une convention non approuvée garde ses effets, mais la responsabilité de l'intéressé peut être engagée | C. com. L223-19, L227-10, L227-9, L225-38, L225-40 (textes lus le 18/11/2026) |
 | Dépôt des comptes | 1 mois après l'approbation sur papier, 2 mois par voie électronique (même délai pour déposer un refus d'approbation) ; à défaut, amende jusqu'à 1 500 €, 3 000 € en récidive, et injonction de déposer sous astreinte | C. com. L232-22 (version du 01/01/2025), L232-23 (version du 03/05/2025) ; R247-3 |
@@ -165,7 +259,7 @@ quantième, ramené au dernier jour du mois quand ce jour n'existe pas) :
 Toute échéance calculée se compare à la date du jour (ou à celle de la question) et se dit
 « passée depuis N jours » ou « dans N jours ». Une question sur l'exercice à venir n'efface
 pas l'exercice précédent : si les comptes du dernier exercice clos devaient déjà être
-approuvés, le dire en premier.
+approuvés, ce retard reste à régulariser.
 
 ## Repères chiffrés à donner même quand un fait manque
 
@@ -174,9 +268,9 @@ approuvés, le dire en premier.
   tôt de la seconde assemblée et vérifier qu'elle tient avant l'échéance d'approbation ;
   sinon, demander la prorogation, de préférence avant l'échéance. Proposer aussi le pouvoir donné par un
   associé absent à un autre associé.
-- **SAS à plusieurs associés, statuts inconnus** : donner l'échéance qu'on obtient si les
-  statuts reprennent la clause fréquente de six mois (clôture + 6 mois), comme hypothèse
-  dite, puis demander la clause.
+- **SAS à plusieurs associés, statuts inconnus** : la clause fréquente est de six mois
+  (clôture + 6 mois) ; l'échéance ainsi obtenue reste une hypothèse tant que la clause des
+  statuts n'est pas connue.
 - **SCI, convocation** : les associés sont convoqués au moins quinze jours avant, par lettre
   recommandée, avec un ordre du jour clair ; pour l'approbation des comptes, le rapport, les
   résolutions et les rapports éventuels sont envoyés à chacun par lettre simple au moins quinze
@@ -208,8 +302,8 @@ approuvés, le dire en premier.
    (1 500 € au plus, 3 000 € en récidive, R247-3) et à une injonction de déposer sous
    astreinte (L123-5-1), ce qui rend la régularisation urgente.
 5. **Ce que d'autres peuvent faire** en SARL : un associé peut demander en justice qu'un
-   mandataire convoque l'assemblée (C. com. L223-27, article non relu pour cette règle : à
-   confirmer). Les dividendes de l'exercice ne peuvent être votés qu'après l'approbation, et
+   mandataire convoque l'assemblée (C. com. L223-27, à lire sur
+   Légifrance avant de l'invoquer). Les dividendes de l'exercice ne peuvent être votés qu'après l'approbation, et
    leur mise en paiement reste bornée à neuf mois après la clôture (L232-13).
 6. **Fiscal à part** : liasse et solde d'impôt sur les sociétés ont leurs propres dates (voir
    les pièges) ; demander s'ils sont faits.
@@ -265,42 +359,15 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (article et date de
-   relevé, comme dans le tableau des valeurs ci-dessus).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain, en particulier ce
-   que seuls les statuts peuvent dire.
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (article et date de relevé, comme dans le tableau des valeurs ci-dessus).
+2. Rien d'inventé, en particulier sur ce que seuls les statuts peuvent dire.
 3. **Prévenir** quand une règle vient de changer ou va changer à une date connue.
 
-Avant d'envoyer : refaire chaque calcul (avec `ag_regles` et `affectation_resultat` quand ils
-s'appliquent) et relire que les chiffres, les dates et les affirmations de la réponse sont
-cohérents entre eux : aucune phrase ne dit l'inverse d'une autre, une seule date par échéance.
+Les calculs se vérifient avec `ag_regles` et `affectation_resultat` quand ils s'appliquent.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-En pratique, pour un dirigeant sans conseil :
-
-- **Affirmer ce qui est au tableau, sans « à vérifier »** ; réserver « à confirmer » aux
-  points non relevés, et même alors donner la lecture la plus probable avec ses dates.
-- **Répondre à chaque partie de la question.** « Suis-je en retard, et qu'est-ce que je risque ? » appelle
-  la date, l'écart à la date du jour, les conséquences et le plan de régularisation.
 - **Citer la règle de la bonne forme.** La majorité de SARL vient de L223-29 ; le délai de
   l'associé unique d'EURL, de L223-31 ; ne jamais citer un article de SAS (L227-9, L227-10)
   pour une SARL ou une EURL, ni l'inverse.
-- **Parler au dirigeant, pas de la documentation** : citer l'article et sa date de relevé
-  (« C. com. L223-26, relevé le 07/10/2026 »), jamais « la fiche dit » ; ce qui n'est pas
-  relevé se dit en une ligne (« point à vérifier sur … ») au lieu d'une section entière.
-- **Ne renvoyer à un professionnel qu'après avoir donné le plan** : dire d'abord ce que le
-  dirigeant peut faire lui-même, puis ce qu'il gagne à faire relire.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -354,14 +421,14 @@ unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`.
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« avant quand approuver en SARL ? ») | Répondre directement, avec la règle et sa source | `ag_regles` |
-| Objectif précis (« prépare mon AG du 20 juin ») | Forme d'abord, puis calendrier, ordre du jour et projet de résolutions à relire | `ag_dossier`, puis `affectation_resultat` |
+| Question simple (« avant quand approuver en SARL ? ») | La règle de la forme concernée et sa source | `ag_regles` |
+| Objectif précis (« prépare mon AG du 20 juin ») | Tout dépend de la forme ; le dossier réunit calendrier, ordre du jour et projet de résolutions à relire | `ag_dossier`, puis `affectation_resultat` |
 | Suivre une méthode (« guide-moi étape par étape ») | Proposer une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« pourquoi un associé unique n'a pas d'AG ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 
@@ -376,7 +443,7 @@ comptes) :
 1. Rapport de gestion du dirigeant (et rapport du commissaire aux comptes s'il y en a un).
 2. Approbation des comptes de l'exercice clos le [date]. Le quitus au dirigeant n'est pas
    une étape de l'approbation : s'il est proposé, en faire une résolution séparée (SARL :
-   ligne « SARL : quitus au gérant » ; autres formes : régime non relu ici, ne rien affirmer).
+   ligne « SARL : quitus au gérant » ; autres formes : régime non relu ici, rien ne peut en être affirmé).
 3. Affectation du résultat (montants issus de `affectation_resultat`), avec, pour une
    société à l'impôt sur les sociétés, le rappel des dividendes des trois exercices
    précédents (CGI art. 243 bis).

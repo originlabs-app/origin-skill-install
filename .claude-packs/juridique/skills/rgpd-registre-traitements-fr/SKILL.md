@@ -4,18 +4,111 @@ description: "Tenir le registre des données personnelles (RGPD). Méthode profe
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 20/09/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 20/09/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Données volées, perdues ou vues sans autorisation, avec un risque pour les personnes : notification en ligne à la CNIL, au plus vite, si possible 72 heures au plus tard après la découverte.
+- Violation à risque improbable pour les personnes : aucune notification à la CNIL.
+- Violation à risque élevé (santé, adresses et accès au domicile, personnes vulnérables, enfants) : personnes concernées à prévenir aussi au plus tôt, en termes clairs.
+- Données volées mais chiffrées à l'état de l'art, clé non compromise : pas d'obligation de prévenir les personnes.
+- Risque élevé écarté par des mesures prises après coup : pas d'obligation de prévenir les personnes.
+- Prévenir chacun exigerait des efforts disproportionnés : communication publique, ou mesure similaire tout aussi efficace, obligatoire.
+- Violation chez un sous-traitant : il doit prévenir son client dans les meilleurs délais.
+- Moins de 250 personnes, traitement habituel (paie, suivi de clients), à risque, ou avec données sensibles ou pénales : registre obligatoire pour ce traitement (RGPD, art. 30, par. 5).
+- Moins de 250 personnes, traitement occasionnel, sans risque ni donnée sensible ou pénale : pas de registre.
+- 250 personnes ou plus : registre obligatoire pour tous les traitements.
+- Arrêt maladie, cotisation syndicale ou allergie dans un fichier : une seule donnée fait tomber la dispense pour ce traitement.
+- Données traitées pour un client : registre de sous-traitant, en plus de celui de responsable pour sa paie et ses clients.
+- Registre de sous-traitant : chaque client et son délégué à la protection des données y sont nommés.
+- Prestataire réutilisant pour lui-même les données d'un client : accord écrit obligatoire, usage par usage, jamais par clause générale.
+- Réutilisation autorisée : le prestataire en devient responsable et lui ouvre une fiche.
+- Réutilisation sans autorisation : sanction possible, une fiche ne régularise rien.
+- Prospection d'un particulier par courriel ou SMS : consentement préalable obligatoire.
+- Particulier déjà acheteur : courriel ou SMS sans consentement pour des produits similaires de la même entreprise.
+- Compte client créé sans achat : consentement toujours nécessaire.
+- Prospection d'un professionnel : sans consentement si l'objet touche sa profession, avec information et opposition gratuite.
+- CV non retenu, sans vivier : conservation courante jusqu'au résultat du recrutement.
+- CV gardé en vivier : 2 ans au plus après le dernier contact, candidat informé et non opposé.
+## Ce qui vient de changer
+- Démarchage téléphonique d'un particulier : consentement préalable obligatoire depuis le 11/08/2026 (C. conso. L223-1).
+- Appel lié à un contrat en cours et à son objet, journaux et magazines, prospection non commerciale : consentement non exigé.
+- Démarchage téléphonique d'un particulier pour rénovation énergétique, adaptation des logements ou compte personnel de formation : interdit.
+- Appel de prospection à un particulier : lundi à vendredi, 10 h-13 h et 14 h-20 h, hors jours fériés, sauf accord sur une date et une heure précises.
+- Consentement téléphonique obtenu : il vaut un an au plus.
+- Consentement téléphonique contesté : c'est à l'entreprise de le prouver.
+- Preuve du consentement téléphonique (date, heure, informations données) : à garder 3 ans (R223-2).
+- Fiche « Prospection » d'avant le 11/08/2026 : à reprendre, par canal et par cible quand les règles diffèrent.
+- Documents soumis au contrôle fiscal, délai expirant après le 01/01/2027 : à garder 10 ans et non plus 6 (loi du 25/06/2026).
+- De 250 à moins de 1 000 personnes : registre encore obligatoire, car la dispense signée le 16/12/2026 n'était pas publiée au 22/12/2026.
+- Dispense sous 1 000 personnes : en vigueur le vingtième jour après sa publication, pas avant.
+- Moins de 1 000 personnes, après la réforme : registre toujours dû pour une activité à risque élevé (art. 35) ou imposant un délégué (art. 37, par. 1, b ou c).
+## Les pièges
+- Violation découverte avant un week-end ou un jour férié : les 72 heures courent ces jours-là, sans report.
+- Violation mal connue : notification initiale dans les 72 heures avec ce qu'on sait.
+- Notification initiale incomplète : complément dès que le reste est connu, si possible sous 72 heures.
+- Délai de 72 heures dépassé : notification toujours due, avec les motifs du retard.
+- Ordinateur volé avec simple mot de passe de session : ce n'est pas un chiffrement, la dispense de prévenir n'est pas acquise.
+- Chiffrement incertain : à faire confirmer par qui gère le matériel.
+- Prospect silencieux : données gardées 3 ans au plus après son dernier contact, pas après le dernier envoi.
+- Allergie ou autre donnée de santé notée par un commerce : consentement explicite du client obligatoire, le registre ne suffit pas.
+- Consentement à noter une donnée de santé : l'entreprise doit pouvoir le prouver.
+- Accord donné pour noter une donnée de santé : le client peut le retirer à tout moment.
+- Indépendant sans salarié qui suit des clients : registre obligatoire aussi.
+- Paie confiée au comptable : l'entreprise garde son propre registre, où il figure comme destinataire.
+- Logiciel à plusieurs usages, comme un CRM : une fiche par finalité, pas par logiciel.
+- Registre complet : il ne prouve pas la conformité.
+- Sauvegarde, prestataire ou mot de passe supposés : mention non établie sans confirmation de l'entreprise.
+- Vidéosurveillance : 1 mois au plus, quelques jours suffisent en général.
+- Durée recommandée par la CNIL : c'est un maximum, effacer avant est permis.
+## Ce qu'on oublie de lui dire
+- Toute violation, même sans risque : à noter dans un document interne hors registre (faits, effets, mesures prises).
+- Violation notifiée : le récapitulatif de la notification suffit comme trace.
+- Registre demandé par la CNIL : à lui présenter (art. 30, par. 4).
+- Registre demandé par un tiers : une entreprise privée sans mission de service public peut refuser.
+- Client d'un sous-traitant : il peut l'auditer et obtenir la preuve qu'il respecte ses obligations (art. 28, par. 3, h).
+- Factures d'un ancien client : 10 ans en archive séparée (C. com. L123-22), même si sa prospection s'arrête à 3 ans.
+- Bulletin de paie : double à garder 5 ans (L3243-4).
+- Bulletin électronique : disponible au salarié 50 ans, ou jusqu'à l'âge de L1237-5 plus 6 ans (D3243-8).
+- Candidature écartée, risque d'action pour discrimination : archive séparée possible 5 ans après le poste pourvu, si justifiée.
+- Litige en cours : données utiles gardées à part, le temps de la procédure.
+- Géolocalisation des véhicules : 2 mois en principe.
+- Géolocalisation pour optimiser les tournées : 2 mois en usage courant, puis 1 an en archive séparée.
+- Géolocalisation pour prouver une intervention sans autre preuve : 1 an.
+- Géolocalisation pour le temps de travail : durée de 5 ans à confirmer avant de l'appliquer.
+- Doute sur un traitement occasionnel : la CNIL recommande de l'inscrire.
+- CV reçus : accès réservé aux personnes qui recrutent, sauf équipe très réduite où chacun gère tout ; pas de boîte mail lue par tous.
+
+---
+
+## La méthode complète
 
 # Tenir le registre des données personnelles (RGPD)
 
 ## Rendre la réponse
 
-À lire avant tout le reste ; vaut avec ou sans outil.
+Vaut avec ou sans outil.
 
-1. **Répondre d'abord à la question posée**, en une ou deux phrases : registre obligatoire ou
+1. **Ce qu'on demande le plus souvent** : registre obligatoire ou
    non et pour quels traitements, fiches à écrire, durée ou date calculée à partir des faits
-   donnés (la date du jour est celle que donne la personne). Le détail vient ensuite.
-2. **Donner les fiches concrètement**, une par finalité, regroupées : un logiciel, une
+   donnés (la date du jour est celle que donne la personne).
+2. **Une fiche par finalité** : un logiciel, une
    messagerie ou un agenda sont des moyens qui se notent dans les fiches, pas des fiches.
    Pour chaque fiche, les mentions (a) à (g) de l'article 30, listées dans « Connaissances du métier ».
    **Au moment d'écrire un tableau ou une fiche à envoyer, relire chaque case : qui l'a dit ?** Un fait
@@ -23,26 +116,24 @@ license: CC-BY-4.0
    de donnée, prestataire, sauvegarde, mot de passe), s'écrit « [à confirmer : ...] » dans la case même,
    jamais comme un fait avec une réserve à côté. Une durée de cette fiche que l'entreprise n'a pas dit
    appliquer s'écrit « durée proposée ».
-   Quand la personne demande combien de fiches : numéroter les fiches, annoncer le total en
-   première phrase et vérifier avant d'envoyer qu'il est égal à la liste, partout dans la
-   réponse. Dire d'où vient le nombre : chaque activité citée par la personne est soit une
+   Quand la personne demande combien de fiches, le total est égal à la liste et le nombre
+   s'explique : chaque activité citée par la personne est soit une
    fiche, soit regroupée avec une autre de même finalité (le dire : formulaire de contact et
    prise de rendez-vous = une fiche si la finalité est la même, deux sinon), soit facultative
    (traitement occasionnel et sans risque, que la CNIL recommande d'inscrire en cas de doute),
    et compter à part obligatoires et facultatives. Exemple : 8 activités citées, dont 1 envoi
    unique = 7 fiches obligatoires + 1 facultative, et non « 8 fiches » sans explication.
-3. **Traduire le résultat de l'outil** en phrases de dirigeant ; ne pas raconter la
-   vérification ni recopier ses codes.
-4. **Une question finale seulement si un fait change la réponse** (rôle de l'entreprise,
-   usage des données pour ses propres fins, données sensibles), jamais sur une mention
-   secondaire dont rien n'indique l'existence.
+3. **Le résultat de l'outil** contient des codes internes, qui ne disent rien à un dirigeant.
+4. **Trois faits changent la réponse** (rôle de l'entreprise,
+   usage des données pour ses propres fins, données sensibles) ; une mention
+   secondaire dont rien n'indique l'existence ne la change pas.
 5. **Compléter et actualiser la fiche.** Chercher ce qu'elle ne donne pas (CNIL, texte officiel,
-   outil) et, pour la réforme, si le texte est paru depuis le relevé ; donner la date et le lien,
-   et dire ce qui n'est pas vérifié.
-6. **Une seule réserve par point.** Une question voisine (durée de CV, de bulletins, d'images,
+   outil) et, pour la réforme, si le texte est paru depuis le relevé ; ce qui est trouvé ainsi vaut avec sa date et son lien,
+   et ce qui n'a pas pu être vérifié n'est pas acquis.
+6. **Les durées voisines.** Une question voisine (durée de CV, de bulletins, d'images,
    de factures, de prospects) reçoit le chiffre de la section « Durées de conservation » plus
-   bas, avec sa source, jamais un refus ni un « je ne donne pas de durée » ; un registre
-   rendu avec des durées vides alors que ce tableau les donne est une réponse incomplète.
+   bas, avec sa source ; un registre
+   aux durées vides alors que ce tableau les donne est incomplet.
 7. **Les calculs de dates partent de la date que donne la question** (« au 18 novembre » =
    18 novembre, même si le jour réel est autre) ; poser la date de départ, l'échéance, puis
    le nombre de jours ou de mois restants ou dépassés.
@@ -60,9 +151,9 @@ chacun : l'effacer dans l'un n'empêche pas de la garder dans l'autre.
 
 | Donnée | Durée | Source (lue le 19/11/2026) |
 | --- | --- | --- |
-| Candidat non retenu | **Recrutement** : jusqu'à son résultat. **Vivier** pour de futurs postes : seulement les profils intéressants, 2 ans au plus après le dernier contact, candidat informé (durée, destinataires, droits) et sans opposition ni demande d'effacement ; donner la phrase à ajouter à l'annonce. **Preuve** : archivage séparé possible, 5 ans à compter du poste pourvu (CNIL), à justifier ; le délai pour agir (5 ans, C. trav. L1134-5) part de la révélation de la discrimination | CNIL, page des durées (02/04/2026), référentiel RH (avril 2026), recrutement en TPE (30/01/2023, lue le 22/12/2026) |
+| Candidat non retenu | **Recrutement** : jusqu'à son résultat. **Vivier** pour de futurs postes : seulement les profils intéressants, 2 ans au plus après le dernier contact, candidat informé (durée, destinataires, droits) et sans opposition ni demande d'effacement ; cette information peut tenir en une phrase dans l'annonce. **Preuve** : archivage séparé possible, 5 ans à compter du poste pourvu (CNIL), à justifier ; le délai pour agir (5 ans, C. trav. L1134-5) part de la révélation de la discrimination | CNIL, page des durées (02/04/2026), référentiel RH (avril 2026), recrutement en TPE (30/01/2023, lue le 22/12/2026) |
 | Bulletin de paie (double ou bulletin électronique) | 5 ans ; si le bulletin est électronique, il doit rester disponible pour le salarié 50 ans ou jusqu'à l'âge de L1237-5 plus 6 ans (D3243-8). Éléments d'identification de paie : 6 ans après la DSN | Code du travail L3243-4 et D3243-8 (Légifrance) ; référentiel RH |
-| Factures et pièces comptables | 10 ans (le texte ne dit pas à partir de quand : retenir la clôture de l'exercice, le plus prudent, et le dire) | Code de commerce L123-22 (Légifrance) ; CNIL |
+| Factures et pièces comptables | 10 ans (le texte ne dit pas à partir de quand : retenir la clôture de l'exercice, le plus prudent) | Code de commerce L123-22 (Légifrance) ; CNIL |
 | Prospects | jusqu'au retrait du consentement ou 3 ans après le dernier contact venu du prospect (réponse, clic) ; le point de départ glisse à chaque contact | CNIL, guide des durées (juillet 2020) |
 | Clients et anciens clients | le temps de la relation commerciale ; pour la prospection, 3 ans au plus après sa fin (dernier achat, fin du contrat ou de la garantie, dernier contact venu du client), sauf opposition ; puis archivage séparé pour ce que la loi impose (factures : 10 ans) ou une preuve justifiée en vue d'un litige, dans le délai de prescription | CNIL, référentiel de gestion commerciale (lu le 22/12/2026) |
 | Vidéosurveillance | 1 mois au plus, quelques jours suffisent en règle générale ; images extraites si procédure | CNIL, référentiel RH |
@@ -70,8 +161,8 @@ chacun : l'effacer dans l'un n'empêche pas de la garder dans l'autre.
 
 Pendant un litige ou une procédure, les données utiles se gardent dans un traitement à part,
 pour la durée de la procédure. Pour un dossier hors de ce tableau (santé, social, finance,
-assurance), dire que la CNIL publie des référentiels par secteur (page des durées de
-conservation) et ne pas inventer de chiffre.
+assurance), la CNIL publie des référentiels par secteur (page des durées de
+conservation) : le chiffre s'y lit, cette fiche n'en donne aucun et aucun ne s'invente.
 
 ## Quand l'utiliser
 
@@ -82,10 +173,10 @@ conservation) et ne pas inventer de chiffre.
 - Savoir ce qui change quand l'entreprise traite des données pour le compte de ses
   clients (registre du sous-traitant).
 
-Quand **ne pas** l'utiliser : mener une analyse d'impact (AIPD), désigner un délégué à la
+Ce que cette méthode ne couvre pas : mener une analyse d'impact (AIPD), désigner un délégué à la
 protection des données, choisir un mécanisme de transfert hors Union européenne, répondre à
 un contrôle ou à une mise en demeure de la CNIL, rédiger la politique de confidentialité.
-Le dire. Pour la prospection, les règles de fond sont dans `droit-de-contacter-fr` ; ce qui
+Pour la prospection, les règles de fond sont dans `droit-de-contacter-fr` ; ce qui
 touche le registre (fiches à écrire, base à citer) est dans « Connaissances du métier », paragraphe « Prospection », ci-dessous.
 
 ## Connaissances du métier
@@ -149,7 +240,7 @@ durées, contrats avec les prestataires.
   préciser* (durées, sécurité : exigées seulement « dans la mesure du possible », une
   sécurité décrite brièvement est présente). Si l'identité de l'organisme peut figurer en
   tête du registre plutôt que sur la fiche montrée, le dire et la compter absente de ce qui
-  a été montré. Dire ensuite ce que la relecture ne juge pas : justesse des durées (au regard
+  a été montré. Hors de portée de cette relecture : justesse des durées (au regard
   des référentiels de la CNIL), bases légales, analyse d'impact, délégué, contrats avec les
   prestataires. Une fiche complète ne prouve pas la conformité.
 - **Quand le rôle n'est pas dit.** Un éditeur de logiciel, un hébergeur, une agence ou un
@@ -157,17 +248,17 @@ durées, contrats avec les prestataires.
   seulement s'il agit sur leurs seules instructions ; s'il utilise aussi les données pour
   ses propres fins (statistiques, prospection, amélioration de son produit), il décide
   alors pourquoi ces données sont traitées et, d'après la définition des deux rôles
-  ci-dessus, il est responsable de ces traitements-là. Ne pas trancher à sa place : donner les deux cas
+  ci-dessus, il est responsable de ces traitements-là. Il y a donc deux cas
   (registre de sous-traitant ; registre de sous-traitant plus fiches de responsable pour
-  ses propres usages), rappeler qu'il tient de toute façon son propre registre de
-  responsable pour sa paie et ses clients, puis poser en fin de réponse la question qui
+  ses propres usages), et il tient de toute façon son propre registre de
+  responsable pour sa paie et ses clients. La question qui
   tranche : pour chaque activité, qui décide des finalités, et les données servent-elles
   à ses propres fins ?
-- **Répondre aussi à la question voisine.** Une question sur le registre en porte souvent
-  une autre : une durée, une formalité. Donner d'abord le repère du tableau des durées ; s'il n'y est
-  pas, dire ce que l'on sait, comme à vérifier, et où. Faire les calculs de dates demandés à partir des faits donnés (date de
+- **La question voisine.** Une question sur le registre en porte souvent
+  une autre : une durée, une formalité. Le repère est dans le tableau des durées ; s'il n'y est
+  pas, ce que l'on sait vaut comme à vérifier, avec l'endroit où le vérifier. Un calcul de dates part des faits donnés (date de
   départ, date d'effacement, nombre de jours en trop, ce qui peut être détruit le jour de
-  la question), puis revenir au registre : la fiche à écrire.
+  la question).
 - **Le registre du prestataire ne remplace pas le sien.** L'expert-comptable, la plateforme
   de paie ou l'hébergeur est sous-traitant et tient son propre registre de sous-traitant ;
   l'entreprise, responsable de la paie ou du fichier clients, garde le sien et y note ce
@@ -201,12 +292,12 @@ par canal et par cible quand les règles diffèrent.
   entreprise (création d'un compte sans achat ne suffit pas).
 - **Professionnels, téléphone ou courriel** : possible sur intérêt légitime si l'objet est en
   rapport avec leur profession, avec information à la collecte et opposition simple et
-  gratuite ; trancher ainsi, sans « je ne tranche pas ». Une adresse générique (contact@) est
+  gratuite. Une adresse générique (contact@) est
   hors de ces règles. Le démarchage téléphonique à des professionnels n'est pas soumis au
   consentement de L223-1, qui vise le consommateur.
 - **Courrier postal** : information et droit d'opposition.
-- Ne pas affirmer le sort de la liste d'opposition au démarchage téléphonique (Bloctel) ni
-  d'autres sanctions de mémoire : renvoyer à la page CNIL et au Code de la consommation.
+- Cette fiche ne donne ni le sort de la liste d'opposition au démarchage téléphonique (Bloctel) ni
+  les autres sanctions ; rien ne s'en affirme de mémoire, ils se lisent à la page CNIL et au Code de la consommation.
 
 **Réforme européenne (état relevé le 22/12/2026 sur les pages officielles).** Deux procédures
 distinctes, souvent confondues. (1) Omnibus IV, procédure 2025/0130(COD) : règlement voté par le
@@ -220,8 +311,23 @@ alors que sur elle. Les organismes publics n'en bénéficieraient pas (considér
 arrêté sa position le 21/10/2026, dans un communiqué qui ne mentionne pas le registre ; le Parlement
 en est au stade de la commission. Tant que le premier texte n'est pas en vigueur, le seuil de 250 et
 ses trois conditions s'appliquent : un cabinet de 480 personnes ne peut pas supprimer son registre.
-Ne donner aucune date d'entrée en vigueur sans avoir lu la publication ; dire où la suivre
+Aucune date d'entrée en vigueur ne peut être avancée tant que la publication n'a pas été lue ; elle se suit ici
 ([Liens officiels et sources](references/liens-ressources.md)).
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Un sous-traitant ne peut réutiliser pour ses propres fins les données confiées par un client que si ce client l'autorise par écrit (format électronique admis), après avoir vérifié, traitement par traitement, que le nouvel usage est compatible avec la finalité d'origine (test non exigé si cet usage repose sur le consentement des personnes) : une autorisation générale et préalable n'est pas légale, le client doit refuser si le test échoue, et la prospection commerciale le passe difficilement. Autorisé, le prestataire devient responsable de cet usage (base légale, fiche de responsable). Informer les personnes de cette transmission et de leur possibilité de s'y opposer revient en principe au client, qui peut le confier au prestataire si celui-ci a déjà leurs coordonnées. Le prestataire qui réutilise les données de sa propre initiative est traité comme responsable et passible de sanctions, et l'inscription au registre ne régularise rien ([CNIL, page du 11/01/2022](https://www.cnil.fr/fr/sous-traitants-la-reutilisation-de-donnees-confiees-par-un-responsable-de-traitement) ; [RGPD, art. 28, par. 3, a et par. 10](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4), lu le 25/12/2026).
+- Le registre est un document interne, à mettre à la disposition de la CNIL quand elle le demande (RGPD, art. 30, par. 4). Une entreprise privée non chargée d'une mission de service public n'est pas tenue de le communiquer au public, mais peut le faire si elle l'estime opportun. Exception : un sous-traitant doit mettre à la disposition de son client responsable du traitement les informations nécessaires pour démontrer le respect de ses obligations, et permettre ses audits (art. 28, par. 3, h). Un organisme public doit le communiquer à toute personne qui le demande, après avoir occulté ce qui porterait atteinte aux secrets protégés par la loi, dont la sécurité des systèmes d'information ([CNIL, page du 13/04/2018](https://www.cnil.fr/fr/le-registre-des-activites-de-traitement) ; [RGPD, art. 30](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4), lu le 25/12/2026).
+- Géolocalisation des véhicules : 2 mois en principe. Pour optimiser les tournées : 2 mois en base active à compter de la collecte, puis 1 an en archivage intermédiaire (référentiel RH d'avril 2026, lien plus bas). Pour prouver une intervention qu'aucun autre moyen ne permet de prouver : 1 an ([CNIL, fiche du 30/05/2023](https://www.cnil.fr/fr/la-geolocalisation-des-vehicules-des-salaries), lu le 25/12/2026). Cette fiche admet aussi 5 ans pour le suivi du temps de travail, usage accessoire permis seulement si aucun autre moyen n'existe. La CNIL la signale « en cours de mise à jour » : les 5 ans sont à confirmer dans le [référentiel RH d'avril 2026](https://www.cnil.fr/sites/default/files/2026-04/referentiel_durees_de_conservation_gestion_des_ressources_humaines.pdf) avant de les appliquer.
+- Traiter une donnée de santé, par exemple une allergie notée sur une fiche cliente, est interdit par principe (RGPD, art. 9, par. 1), et l'inscrire au registre ne lève pas cette interdiction. L'exécution d'un contrat ne figure pas parmi les exceptions de l'art. 9, par. 2 : hors soins par un professionnel de santé tenu au secret (par. 2, h et par. 3), un commerce doit s'appuyer sur le consentement explicite de la personne (par. 2, a). L'entreprise doit pouvoir démontrer ce consentement, et la personne peut le retirer à tout moment, aussi simplement qu'elle l'a donné (art. 7, par. 1 et 3) ([RGPD, chapitre II](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2), lu le 25/12/2026).
+- Documents et pièces soumis au contrôle de l'administration fiscale : 10 ans au lieu de 6, à compter de la dernière opération mentionnée sur les livres ou registres, ou de la date d'établissement du document. La règle vaut pour ceux dont le délai de conservation expire après le 01/01/2027 (LPF, art. L102 B, modifié par la loi n° 2026-534 du 25/06/2026, art. 36 ; [Service-Public Entreprendre, 26/06/2026](https://entreprendre.service-public.gouv.fr/actualites/A18906), lu le 25/12/2026). La [fiche Service-Public F10029](https://entreprendre.service-public.gouv.fr/vosdroits/F10029), vérifiée le 01/07/2024, affiche encore 6 ans et n'est plus à jour sur ce point.
+- Le registre n'est pas le logiciel qui le contient : le RGPD exige seulement une forme écrite, papier ou électronique, et la CNIL fournit un modèle de base au format ODS ([CNIL, le registre des activités de traitement](https://www.cnil.fr/fr/RGDP-le-registre-des-activites-de-traitement), lu le 25/12/2026). Un abonnement à un outil de registre peut donc être arrêté, à condition d'exporter d'abord toutes les fiches dans un format lisible sans l'outil, de continuer à les tenir à jour ailleurs, et de vérifier au contrat le préavis de résiliation et la date de reconduction.
+- Une dispense de registre, celle d'aujourd'hui sous 250 personnes comme celle de la réforme une fois en vigueur, ne porte que sur l'article 30. Restent dues l'information des personnes (art. 13 et 14), la réponse à leurs demandes dans le mois, délai prolongeable de deux mois si la complexité ou le nombre le justifie, à condition de prévenir la personne et de lui en donner les motifs dans le premier mois (art. 12, par. 3), et la notification des violations de données (art. 33) : garder des fiches à jour reste le moyen pratique d'y répondre ([RGPD, chapitre III](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3) ; [chapitre IV](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4), lu le 25/12/2026).
+- Une violation de données personnelles (vol, perte, accès non autorisé) qui présente un risque pour les personnes se notifie à la CNIL, par son téléservice en ligne, dans les meilleurs délais et si possible 72 heures au plus tard après en avoir pris connaissance ; aucune notification n'est due si un risque est improbable, et un sous-traitant prévient son client responsable dans les meilleurs délais ([RGPD, art. 33](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4) ; [CNIL, les violations de données personnelles](https://www.cnil.fr/fr/les-violations-de-donnees-personnelles), lu le 25/12/2026). Il ne faut pas attendre d'avoir tous les éléments : une notification initiale part dans les 72 heures avec ce qui est connu (nature de la violation, personnes et données touchées, conséquences probables, mesures prises), et si ce délai de 72 heures est dépassé, la notification en explique les motifs ; une notification complémentaire suit dès que le reste est disponible, si possible dans un délai maximal de 72 heures selon la page CNIL sur les violations de données, déjà citée ([CNIL, téléservice de notification](https://www.cnil.fr/fr/services-en-ligne/notifier-une-violation-de-donnees-personnelles), lu le 25/12/2026).
+- Le délai de 72 heures court aussi les samedis, dimanches et jours fériés (règlement n° 1182/71, art. 3, par. 3), et le report au jour ouvrable suivant ne vaut que pour un délai exprimé autrement qu'en heures (par. 4) : une violation découverte la veille d'un week-end ou d'un jour férié ne s'attend pas jusqu'au jour ouvrable suivant. L'heure au cours de laquelle on en prend connaissance n'est pas comptée (par. 1) ; par prudence, compter 72 heures pile depuis la découverte, et ne pas compter sur le paragraphe 5 (au moins deux jours ouvrables pour un délai de deux jours ou plus), dont l'application à un délai en heures n'est pas acquise ([règlement n° 1182/71](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:31971R1182), lu le 25/12/2026).
+- Quand la violation est susceptible d'engendrer un risque élevé (données de santé, adresses et moyens d'accès au domicile, personnes vulnérables, enfants), les personnes concernées doivent aussi être prévenues au plus tôt, en termes clairs et simples (RGPD, art. 34). Trois dispenses : données rendues incompréhensibles pour toute personne non autorisée, par exemple par un chiffrement à l'état de l'art dont la clé n'a pas été compromise, mesures ultérieures qui écartent le risque élevé, ou efforts disproportionnés, auquel cas une communication publique, ou une mesure similaire qui informe tout aussi efficacement, reste due ; un simple mot de passe d'ouverture de session n'est pas un chiffrement et ne permet pas de se supposer dispensé, le chiffrement du support se fait confirmer par qui gère le matériel ([CNIL, les violations de données personnelles](https://www.cnil.fr/fr/les-violations-de-donnees-personnelles) ; [RGPD, art. 34](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4), lu le 25/12/2026).
+- Toute violation de données, même sans risque et donc non notifiée, se consigne dans une documentation interne distincte du registre des traitements : les faits, leurs effets et les mesures prises pour y remédier (RGPD, art. 33, par. 5 ; [CNIL, les violations de données personnelles](https://www.cnil.fr/fr/les-violations-de-donnees-personnelles), lu le 25/12/2026). Quand une notification a été faite, son document récapitulatif permet de répondre à cette obligation ([CNIL, téléservice de notification](https://www.cnil.fr/fr/services-en-ligne/notifier-une-violation-de-donnees-personnelles), lu le 25/12/2026).
+- CV et lettres de candidats : seules les personnes chargées du recrutement (dirigeant qui embauche, futur responsable hiérarchique) y accèdent, pas toute l'équipe, sauf effectif très réduit où les salariés ont des missions très étendues et la compétence de tout gérer sur place ([CNIL, page du 30/01/2023](https://www.cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser) ; [RGPD, art. 25, par. 2 et art. 32](https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4), lu le 25/12/2026). En pratique, des CV arrivés sur une boîte mail lue par toute l'équipe se déplacent dans un dossier ouvert aux seuls recruteurs, puis s'effacent de cette boîte. La fiche recrutement note ces personnes parmi les destinataires et la restriction d'accès parmi les mesures de sécurité.
 
 ## Pièges fréquents
 
@@ -258,19 +364,10 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (l'outil la donne ;
    sans outil, l'article et la date de relevé écrits dans cette fiche).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain. Aucune mention n'est
+2. **Rien d'inventé** : ce qui manque ou reste incertain est donné comme tel. Aucune mention n'est
    tirée d'un registre que la personne n'a pas montré.
 3. **Prévenir** quand une règle vient de changer ou va changer (champ `prudence` de l'outil,
    et la réforme européenne ci-dessus tant qu'elle n'est pas en vigueur).
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outil (description ouverte)
 
@@ -296,14 +393,14 @@ d'une analyse d'impact ou d'un délégué, ni la conformité des transferts : il
 
 | Usage | Attitude | Outil |
 | --- | --- | --- |
-| Question simple (« dois-je tenir un registre avec 8 salariés ? ») | Répondre directement, avec la règle et sa source | `registre_verifier` avec l'effectif, ou aucun |
-| Objectif précis (« relis mon registre ») | Faire passer chaque fiche, donner ce qui manque, puis ce qui est à confirmer | `registre_verifier` |
+| Question simple (« dois-je tenir un registre avec 8 salariés ? ») | La règle et sa source suffisent | `registre_verifier` avec l'effectif, ou aucun |
+| Objectif précis (« relis mon registre ») | Faire passer chaque fiche, distinguer ce qui manque de ce qui est à confirmer | `registre_verifier` |
 | Suivre une méthode (« je pars de zéro ») | Proposer le premier registre en cinq étapes, au rythme de la personne | à chaque fiche |
 | Explorer (« à quoi sert ce registre ? ») | Conversation libre, faits justes et sourcés | seulement s'il aide |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la dire une seule fois dans la conversation, au premier résultat qu'elle concerne, sans la renforcer ni l'affaiblir, jamais dans un registre ou un courriel à envoyer.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : elle se reprend telle quelle, jamais dans un registre ou un courriel à envoyer.
 
 ## Documents
 

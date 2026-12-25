@@ -15,7 +15,7 @@ LinkedIn 3 fois par semaine (lundi, mercredi, vendredi) du lundi 02/11/2026, 2 s
 - *signaler* (par défaut) : la publication reste au 11/11 et est signalée ;
 - *avancer* : elle passe au mardi 10/11 (jour libre pour LinkedIn, non férié) ;
 - *reporter* : elle passe au jeudi 12/11.
-Le Vendredi saint (26/03/2027) est férié en Alsace-Moselle, pas en métropole : même plan, deux résultats selon la zone.
+Le Vendredi saint (26/03/2027) est férié en Alsace-Moselle (dans les communes qui ont un temple protestant ou une église mixte : Code du travail, L3134-13), pas dans le reste de la métropole : même plan, deux résultats selon la zone.
 
 ## 3. Un temps fort
 

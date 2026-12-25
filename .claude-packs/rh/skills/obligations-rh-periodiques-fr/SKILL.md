@@ -4,7 +4,101 @@ description: "Obligations RH qui reviennent chaque année. Méthode professionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- 11 salariés et plus : le document unique d'évaluation des risques se met à jour chaque année (R4121-2).
+- Aménagement important du travail ou information nouvelle sur un risque, à tout effectif : le document unique se met à jour.
+- 50 salariés et plus depuis 5 années civiles consécutives, entretiens manqués et aucune formation non obligatoire en huit ans : l'employeur doit 3 000 EUR au compte de formation du salarié.
+- Une seule année sous 50 salariés : le compte des 5 années repart à zéro (L130-1 CSS).
+- Une seule formation non obligatoire suivie en huit ans : ces 3 000 EUR ne sont pas dus, même si des entretiens manquent.
+- Moins de 50 salariés : pas d'abondement, mais des dommages et intérêts possibles en justice.
+- Retour de maternité ou de maladie professionnelle, quelle que soit la durée : la visite de reprise est obligatoire (R4624-31).
+- Accident du travail, arrêt d'au moins 30 jours : la visite de reprise est obligatoire.
+- Maladie ou accident non professionnel, arrêt d'au moins 60 jours : la visite de reprise est obligatoire.
+- Arrêt délivré avant le 15/06/2026 : aucune dispense de visite de reprise.
+- Poste à risques particuliers : l'examen d'aptitude par le médecin du travail a lieu avant l'affectation.
+- Poste à risques particuliers : l'examen d'aptitude se renouvelle sous 4 ans (R4624-28).
+- Poste à risques particuliers : une visite intermédiaire est due dans les 2 ans après l'examen.
+- Poste sans risque particulier : la visite d'information et de prévention se renouvelle sous 5 ans.
+- Travail de nuit, handicap ou invalidité : la visite d'information se renouvelle sous 3 ans (R4624-17).
+- Salarié de 45 ans dans l'année : la visite de mi-carrière est due dans l'année civile, sauf autre échéance par accord de branche.
+- Salarié proche de 60 ans : un entretien de fin de carrière est dû dans les 2 ans avant ses 60 ans, même si un autre est récent.
+- Accord à 2 ans entre deux entretiens : il reste applicable.
+
+## Ce qui vient de changer
+
+- Aucun document unique, dès le premier salarié : amende administrative jusqu'à 4 000 EUR par travailleur concerné, en plus de la sanction pénale (loi 2026-534 du 25/06/2026, L8115-1).
+- Entretien de parcours professionnel : dû tous les 4 ans, au lieu de 2, depuis le 26/10/2025 (L6315-1).
+- Dernier entretien il y a trois ans : pas forcément de retard, car les délais en cours au 26/10/2025 passent à 4 ans.
+- Accord prévoyant plus de 4 ans entre deux entretiens : caduc depuis le 01/10/2026 selon le ministère, le délai revient à 4 ans.
+- Arrêt délivré depuis le 15/06/2026, pré-reprise dans les 30 jours avant la reprise et aucun aménagement nécessaire : la visite de reprise n'est plus obligatoire (décret 2026-503).
+- Dispense de visite de reprise : elle tombe si le salarié, l'employeur ou le médecin du travail demande la visite.
+- État des lieux des entretiens : il est dû à 8 ans d'ancienneté, au lieu de 6.
+- Bilan à 6 ans prévu en 2026 : il est reporté au plus tard à 2028.
+- Nouvel embauché : le premier entretien est dû dans l'année suivant l'embauche.
+- Jour de l'embauche : le salarié doit être informé qu'il aura cet entretien.
+- Retour de maternité, adoption, congé parental, sabbatique ou de proche aidant, longue maladie, mandat syndical ou congé supplémentaire de naissance (ajouté par la loi 2025-1403) : un entretien est à proposer si aucun n'a eu lieu depuis 12 mois.
+- Formation santé-sécurité interne : l'employeur la déclare au passeport de prévention, ouvert depuis le 16/03/2026.
+- Passeport de prévention : catégories 1 et 2 seulement jusqu'au 31/12/2026, les quatre à partir du 01/01/2027.
+- Délai de déclaration au passeport : 9 mois après la fin du trimestre, puis 6 mois à partir de 2027.
+
+## Les pièges
+
+- Aménagement du poste ou du temps de travail proposé par écrit par le médecin du travail : l'employeur doit le prendre en considération (L4624-6).
+- Aménagement refusé par l'employeur : il doit écrire ses motifs au salarié et au médecin du travail.
+- Désaccord sur les éléments médicaux de l'avis ou des propositions : l'employeur saisit les prud'hommes dans les 15 jours de leur notification (L4624-7, R4624-45).
+- Refus écrit d'un aménagement : il ne conteste pas l'avis du médecin.
+- Retour après un arrêt maladie d'au moins 60 jours : le contrat reste suspendu jusqu'à la visite de reprise, quand elle est requise (F144).
+- Document unique périmé : contravention de 1 500 EUR pour une personne physique, 7 500 EUR pour une société, sans amende administrative (R4741-1).
+- Visite de mi-carrière passée : un entretien est dû dans les 2 mois, même si le précédent est récent.
+- Congé sabbatique, congé sans solde, présence parentale ou solidarité familiale : ces périodes ne comptent pas dans les 8 ans d'ancienneté.
+- État des lieux non fait à 8 ans d'ancienneté : le ministère l'admet jusqu'à la veille des 9 ans.
+- Entretien de parcours le jour de l'évaluation annuelle : permis, avec deux documents distincts.
+
+## Ce qu'on oublie de lui dire
+
+- Fin d'arrêt connue : l'employeur demande aussitôt la visite de reprise au service de santé au travail.
+- Visite de reprise : elle a lieu au plus tard 8 jours après la reprise.
+- Abondement dû : il se verse à la Caisse des dépôts avant la fin du trimestre civil suivant l'état des lieux.
+- Abondement impayé après mise en demeure : la somme double et part au Trésor public.
+- Douze salariés sans document unique : amende jusqu'à 48 000 EUR.
+- Document unique absent, récidive dans les 2 ans d'une amende : le plafond double, soit 96 000 EUR pour douze salariés.
+- Retour de maternité : le salaire suit les augmentations générales et la moyenne des augmentations individuelles de la même catégorie pendant le congé ou, à défaut, de l'entreprise (L1225-26).
+- Accord de branche ou d'entreprise garantissant une évolution du salaire au moins aussi favorable pendant et après le congé : il remplace ce rattrapage.
+- Rattrapage de maternité oublié : contravention de 5e classe (R1227-5).
+- Registre du personnel défaillant : jusqu'à 750 EUR par salarié concerné pour une personne physique (R1227-7).
+- 50 salariés et plus : l'index d'égalité se publie avant le 1er mars.
+- Document unique mis à jour : chaque mise à jour est à transmettre au service de santé au travail.
+- Anciennes versions du document unique : elles se gardent 40 ans (R4121-4).
+- Visite médicale du travail : elle est payée et a lieu sur le temps de travail.
+- Trajet vers cette visite : l'employeur paie les frais de transport.
+- Embauche à un poste à risques, examen d'aptitude de moins de 2 ans : pas de nouvel examen si l'emploi est identique, les risques équivalents, sans inaptitude ni mesure individuelle, et si le médecin a le dernier avis (R4624-27).
+- Retour de congé : l'entretien peut se tenir avant la reprise si le salarié le demande.
+- Moins de 300 salariés : l'OPCO offre un conseil de proximité à l'employeur.
+- Moins de 300 salariés : le conseil en évolution professionnelle est gratuit pour le salarié.
+
+---
+
+## La méthode complète
 
 # Obligations RH qui reviennent chaque année
 
@@ -21,8 +115,6 @@ Cette fiche répond à un dirigeant qui emploie des salariés et veut savoir quo
 Quand **ne pas** l'utiliser : première embauche et formalités d'entrée (fiche `premiere-embauche-fr`) ; arrêt maladie en cours, indemnités, inaptitude (fiche `arret-maladie-salarie-fr`) ; congés payés (`conges-payes-fr`) ; paie (`controle-fiche-de-paie-fr`) ; rupture du contrat (`licenciement-employeur-fr`, `rupture-conventionnelle-fr`) ; apprentis et stagiaires (`apprentissage-stagiaire-fr`) ; registre des traitements de données (`rgpd-registre-traitements-fr`) ; élections et fonctionnement du comité social et économique (CSE).
 
 ## Les faits qui décident
-
-Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -102,6 +194,13 @@ Les visites se font sur le temps de travail, rémunérées, frais de transport p
 
 Registre unique du personnel dans tout établissement qui emploie des salariés : inscription à l'embauche à l'encre indélébile (ou équivalent électronique), conservation 5 ans après le départ. Manquement : contravention de 4e classe (750 EUR au plus pour une personne physique, S31), appliquée autant de fois qu'il y a de personnes concernées (R1227-7, S32). Autres registres selon la situation : contrôles de sécurité (5 ans), vérifications électriques, repos hebdomadaire particulier, questions du CSE (dès 11 salariés), alertes santé publique, dangers graves et imminents (CSE).
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Retour de congé maternité, salaire : sauf accord de branche ou d'entreprise prévoyant des garanties d'évolution salariale au moins aussi favorables, la rémunération est majorée, à la suite du congé, des augmentations générales et de la moyenne des augmentations individuelles perçues pendant le congé par les salariés de la même catégorie professionnelle ou, à défaut, de la moyenne des augmentations individuelles dans l'entreprise ([L1225-26](https://code.travail.gouv.fr/code-du-travail/l1225-26) ; droit repris par [Service-Public F2265](https://www.service-public.gouv.fr/particuliers/vosdroits/F2265), vérifiée le 01/12/2026). Selon la note de l'article, cette règle ne s'applique pas aux accords conclus avant la loi 2006-340 du 23/03/2006. Manquement : contravention de 5e classe ([R1227-5](https://code.travail.gouv.fr/code-du-travail/r1227-5), qui vise L1225-1 à L1225-28). Lu le 25/12/2026.
+- Retour de congé maternité, poste : à la fin du congé, la salariée retrouve son précédent emploi ou un emploi similaire, avec une rémunération au moins équivalente ([L1225-25](https://code.travail.gouv.fr/code-du-travail/l1225-25) ; [Service-Public F2265](https://www.service-public.gouv.fr/particuliers/vosdroits/F2265), vérifiée le 01/12/2026, qui ajoute que l'employeur s'expose à des dommages et intérêts devant le conseil de prud'hommes). Manquement : contravention de 5e classe ([R1227-5](https://code.travail.gouv.fr/code-du-travail/r1227-5), qui vise L1225-1 à L1225-28). Lu le 25/12/2026.
+- Allaitement après la reprise : pendant un an à compter de la naissance, la salariée qui allaite dispose d'une heure par jour sur ses heures de travail ([L1225-30](https://code.travail.gouv.fr/code-du-travail/l1225-30)). Cette heure se prend en deux périodes de 30 minutes, matin et après-midi, placées d'un commun accord ou, à défaut, au milieu de chaque demi-journée ([R1225-5](https://code.travail.gouv.fr/code-du-travail/r1225-5)), et ramenées à 20 minutes si l'employeur met à disposition un local dédié à l'allaitement dans les locaux de travail ou à proximité ([R1225-6](https://code.travail.gouv.fr/code-du-travail/r1225-6)). Ce temps n'est pas rémunéré, sauf disposition conventionnelle plus favorable ([Service-Public F1769](https://www.service-public.gouv.fr/particuliers/vosdroits/F1769), vérifiée le 11/08/2025) ; manquement : contravention de 5e classe, autant de fois qu'il y a de salariées concernées ([R1227-6](https://code.travail.gouv.fr/code-du-travail/r1227-6)). Lu le 25/12/2026.
+- Aménagements proposés par le médecin du travail (à la visite de reprise ou à toute autre visite) : le médecin peut proposer par écrit, après échange avec le salarié et l'employeur, des mesures individuelles d'aménagement, d'adaptation ou de transformation du poste ou du temps de travail ([L4624-3](https://code.travail.gouv.fr/code-du-travail/l4624-3)). L'employeur est tenu de prendre en considération cet avis et ces indications ou propositions ; s'il refuse, il fait connaître par écrit au travailleur et au médecin du travail les motifs qui s'opposent à ce qu'il y soit donné suite ([L4624-6](https://code.travail.gouv.fr/code-du-travail/l4624-6)). Ce refus écrit ne conteste pas l'avis. Pour contester les éléments médicaux de l'avis ou des propositions, l'employeur saisit le conseil de prud'hommes dans les 15 jours de leur notification ([L4624-7](https://code.travail.gouv.fr/code-du-travail/l4624-7), [R4624-45](https://code.travail.gouv.fr/code-du-travail/r4624-45)). Lu le 25/12/2026.
+
 ## Pièges fréquents
 
 - **Appliquer le rythme de deux ans.** Il a été remplacé par quatre ans, avec effet pour les délais non échus au 26/10/2025. Un dirigeant qui a organisé des entretiens à 2 ans n'est pas fautif ; un dirigeant qui n'a rien fait depuis trois ans peut ne pas encore être en retard.
@@ -123,20 +222,10 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'est pas relu en ligne le dit (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question.
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'a pas été relu en ligne est donné comme tel (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
+2. **Ne jamais inventer** un fait, un chiffre ou une règle ; une hypothèse retenue faute de fait est dite comme telle, et ce qui n'est pas relevé aussi.
 3. **Prévenir** quand une règle vient de changer : entretien à quatre ans, accords caducs depuis le 01/10/2026, dispense de visite de reprise pour les arrêts délivrés depuis le 15/06/2026, amende administrative pour absence de document unique depuis juin 2026.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Où lire les valeurs qui bougent
 
@@ -152,7 +241,7 @@ Pour chaque valeur ci-dessous, ouvrir la page officielle plutôt qu'une page de 
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit. Les dates sont posées une à une dans la réponse, comme dans l'exemple chiffré (ajouter 4 ans au dernier entretien, 8 ans à l'embauche, 3 mois à la prise de poste, 8 jours à la reprise). La loi, les seuils et les articles se relisent à la source avant d'agir. Quand un fait manque, le tableau des horloges est quand même posé, avec la question décisive en fin de réponse.
+Fiche sans calcul dédié : la méthode suffit. Les dates se calculent comme dans l'exemple chiffré (ajouter 4 ans au dernier entretien, 8 ans à l'embauche, 3 mois à la prise de poste, 8 jours à la reprise).
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -162,10 +251,10 @@ Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par c
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« tous les combien l'entretien professionnel ? ») | Répondre d'abord avec la règle actuelle et sa source, dire ce qui a changé, proposer ensuite de calculer les dates du salarié | aucun |
-| Objectif précis (« voici mes 6 salariés, quelles échéances en 2027 ? ») | Poser le tableau des horloges et les échéances calculées, hypothèses dites, la question décisive à la fin | aucun |
+| Question simple (« tous les combien l'entretien professionnel ? ») | La règle actuelle, sa source et ce qui a changé ; les dates du salarié peuvent se calculer | aucun |
+| Objectif précis (« voici mes 6 salariés, quelles échéances en 2027 ? ») | Le tableau des horloges donne les échéances de chaque salarié | aucun |
 | Suivre une méthode (« aide-moi à me mettre en règle ») | Proposer l'une des trois méthodes ; la personne choisit le rythme | aucun |
-| Explorer (« que risque-je si j'ai raté des entretiens ? ») | Conversation libre, faits justes, sanctions chiffrées selon l'effectif, sans dramatiser | aucun |
+| Explorer (« que risque-je si j'ai raté des entretiens ? ») | Les sanctions se chiffrent selon l'effectif | aucun |
 
 ## Sans abonnement
 
@@ -173,15 +262,15 @@ Les connaissances, les pièges, les méthodes, l'exemple chiffré et les questio
 
 ## Documents
 
-La fiche ne produit aucun fichier. Si la personne veut un tableau de suivi ou un compte rendu d'entretien, le LLM l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à signer ».
+La fiche ne produit aucun fichier. Si la personne veut un tableau de suivi ou un compte rendu d'entretien, l'assistant l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à signer ».
 
 ## Ce qui n'est pas relevé
 
 - Décret 2026-503 et loi 2025-1403 : texte du Journal officiel non ouvert ; leur effet est relevé dans les notes des articles R4624-31 et L6315-1 du Code du travail numérique et dans l'actualité Service-Public A18964.
-- Seuil de 11 salariés (mise à jour annuelle du document unique, registre des questions du CSE) : R4121-2 ne renvoie pas à L130-1 et la méthode de calcul n'a pas été relue ; en cas d'effectif proche de 11, ne pas trancher.
-- CDD de moins d'un an et entretien de la première année : les pages lues ne distinguent pas ; ne pas affirmer.
-- Fin de la suspension du contrat quand la visite de reprise est dispensée, et suspension après un accident du travail ou une maladie professionnelle : la page F144 ne traite que de l'arrêt maladie et est antérieure au décret du 12/06/2026 ; ne pas affirmer.
-- Accidents du travail bénins (registre ou déclaration), négociations obligatoires, bilan social, base de données économiques, déclaration relative à l'emploi de travailleurs handicapés : hors périmètre ou non lus.
+- Seuil de 11 salariés (mise à jour annuelle du document unique, registre des questions du CSE) : R4121-2 ne renvoie pas à L130-1 ; pour un effectif proche de 11, la méthode de calcul reste incertaine et se lit à la source officielle.
+- CDD de moins d'un an et entretien de la première année : les pages officielles lues ne distinguent pas, le point reste incertain.
+- Fin de la suspension du contrat quand la visite de reprise est dispensée, et suspension après un accident du travail ou une maladie professionnelle : la page F144 ne traite que de l'arrêt maladie et est antérieure au décret du 12/06/2026 ; le point reste incertain.
+- Accidents du travail bénins (registre ou déclaration), négociations obligatoires, bilan social, base de données économiques, déclaration relative à l'emploi de travailleurs handicapés : hors périmètre de la fiche, à lire à la source officielle.
 - Quand un avocat ou un conseil en ressources humaines devient nécessaire : un accord d'entreprise à réviser ou à dénoncer, un contrôle de l'inspection ou des DREETS, une amende notifiée, un salarié protégé, une inaptitude, un litige où le salarié invoque l'absence d'entretien ou de visite.
 
 ## Annexes

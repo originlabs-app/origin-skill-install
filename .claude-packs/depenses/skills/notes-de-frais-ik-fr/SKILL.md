@@ -4,7 +4,103 @@ description: "Rembourser des notes de frais et des kilomètres. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 09/10/2026 et le 23/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 09/10/2026 et le 25/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Président de SAS ou SASU, au titre du mandat : aucun forfait repas ni nuit ; sans ticket, 0 € exonéré.
+- Président avec contrat de travail, rémunération distincte et assurance chômage pour ce contrat : forfaits ouverts, pour les seuls frais de ce travail.
+- Président de SAS ou SASU, voiture personnelle : barème kilométrique ouvert.
+- Salarié, trajet professionnel avec son véhicule personnel : indemnités exonérées dans la limite du barème.
+- Salarié avec justificatif : repas et nuits de déplacement professionnel exonérés au montant réel.
+- Salarié sans justificatif de dépense : repas et nuits exonérés dans la limite du forfait, si le déplacement et ses conditions sont prouvés.
+- Gérant majoritaire ou entrepreneur individuel : les limites des salariés ne s'appliquent pas à lui.
+- Dirigeant non salarié, ses kilomètres : le barème évalue ses frais déductibles.
+- Micro-entreprise : aucun frais réel ne se déduit.
+- Kilomètres déjà faits dans l'année par le véhicule : 1 200 km en 5 CV thermique valent 763,20 € sous 5 000 km, 428,40 € en deuxième tranche, 512,40 € au-delà de 20 000 km.
+- Domicile-travail, salarié contraint d'utiliser son véhicule : indemnités kilométriques ou prime carburant ou recharge possibles.
+- Domicile-travail en voiture par convenance personnelle : indemnités kilométriques non exonérées.
+- Repas en déplacement, restaurant imposé : forfait de 21,40 €.
+- Repas en déplacement, sans retour possible ni restaurant imposé : forfait de 10,40 €.
+- Repas sur le lieu de travail, imposé par les horaires ou l'organisation : forfait de 7,50 €.
+- Entreprise en franchise en base : aucune TVA récupérable.
+- Véhicule de l'entreprise : pas d'indemnité kilométrique, carburant remboursé au réel.
+- Grand déplacement : forfait ouvert à 50 km au moins du domicile (aller), sans transport en commun en moins de 1 h 30.
+- Nuit de grand déplacement à Paris ou petite couronne : forfait de 76,60 € les trois premiers mois.
+- Même lieu du 4e au 24e mois : forfaits réduits de 15 %, soit 65,10 € pour une nuit à 76,60 €.
+
+## Ce qui vient de changer
+- Prime carburant, recharge ou mobilités durables versée jusqu'au 31 décembre 2026 : exonérée de cotisations jusqu'à 1 000 € par an et par salarié, au lieu de 600 € dont 300 € de carburant.
+- Impôt sur le revenu du salarié sur cette prime : exonération de 600 €, dont 300 € de carburant. La loi de finances 2027, votée le 18 décembre 2026 mais pas encore publiée, porterait le carburant à 1 000 € pour 2026.
+- Prime déjà versée en 2026 : elle compte dans les 1 000 €, plafond annuel sans prorata.
+- Abonnement de transport pris en charge : cumul permis avec la prime versée jusqu'au 31 décembre 2026.
+- Forfaits repas de 21,10 €, 10,30 € et 7,40 € : plafonds de 2025, périmés depuis le 1er janvier 2026.
+- Barème kilométrique : inchangé en 2026, dernière hausse en 2023.
+- Pièces dont le délai fiscal expire après le 1er janvier 2027 : dix ans de conservation au lieu de six.
+
+## Les pièges
+- Indemnités au-dessus du barème : l'excédent supporte des cotisations, sauf frais réels prouvés au moins égaux au montant versé.
+- Taux fixe de 0,60 €/km en 5 CV thermique : il dépasse le barème au-delà d'environ 5 740 km par an.
+- Carburant, recharge ou location de batterie du véhicule personnel : déjà compris dans le barème, même avec justificatif.
+- Recharge remboursée en plus des indemnités : leur total se compare au barème majoré de 20 %.
+- Trajets ou kilomètres non prouvés : l'Urssaf peut soumettre les indemnités à cotisations, même au barème.
+- Preuve des kilomètres : carte grise et relevé daté avec trajet, motif et kilomètres.
+- Puissance fiscale : ligne P.6 de la carte grise.
+- Voiture personnelle 100 % électrique : barème majoré de 20 %.
+- Voiture hybride : pas de majoration de 20 %.
+- Deux voitures : un calcul par voiture, sans additionner les kilomètres.
+- Indemnités sous le barème : l'employeur doit quand même rembourser les frais réels engagés.
+- Hôtel du personnel ou d'un dirigeant : TVA non récupérable.
+- Hôtel payé pour des clients : TVA déductible si leur nom et leur qualité sont portés sur la facture.
+- Véhicule de l'entreprise gardé le soir, rendu les week-ends et congés : pas d'avantage en nature si son usage est nécessaire au travail et si l'employeur prouve que les transports en commun ne conviennent pas.
+- Véhicule loué fourni depuis le 01/02/2025, usage privé, carburant payé par l'employeur : avantage de 67 % du coût annuel, tout le carburant compris, ou 50 % hors carburant plus le carburant privé réel.
+- Carburant d'un véhicule personnel : aucune TVA récupérable.
+- Essence ou gazole d'une voiture de tourisme de l'entreprise : TVA récupérable à 80 %.
+- Recharge d'une voiture de tourisme tout électrique de l'entreprise : TVA récupérable à 100 %.
+- Recharge d'une voiture de tourisme hybride de l'entreprise : aucune TVA récupérable.
+- Hausse de 3,2 % des indemnités, du 1er juin au 31 décembre 2026 : réservée aux agents de l'État.
+
+## Ce qu'on oublie de lui dire
+- Président de SAS qui retrouve ses tickets : 145 € exonérés au lieu de 0 € pour un repas de 25 € et une nuit de 120 €.
+- Péages et stationnement : ils s'ajoutent au barème, sur justificatif.
+- Note de restaurant sans le nom de l'entreprise, jusqu'à 150 € hors taxes : le client peut y inscrire nom et adresse de l'entreprise, dans l'espace prévu, et garder la TVA.
+- Note de restaurant au-delà de 150 € hors taxes : la TVA exige une facture complète du restaurateur.
+- TVA d'un repas : le justificatif porte aussi la TVA, les participants et l'objet du repas.
+- Péage professionnel, même avec la voiture personnelle du salarié : TVA déductible.
+- Reçu de péage pris à la barrière : TVA perdue si l'usager n'y inscrit pas nom et adresse de l'entreprise.
+- Reçu de péage, preuve du trajet : immatriculation, conducteur et objet du déplacement à y noter.
+- Péage par abonnement ou badge : la TVA exige une facture complète.
+- Véhicule d'un membre du foyer fiscal : accepté au barème.
+- Part requalifiée : à déclarer en DSN dans la paie du mois de versement, avec cotisations et CSG-CRDS.
+- Moins de 50 salariés, ou paie versée après le mois travaillé : cotisations dues le 15 du mois suivant la période travaillée.
+- Prime carburant : facultative, fixée par accord ou, à défaut, par décision de l'employeur.
+- Montant de la prime carburant : mêmes règles pour tous les éligibles, selon la distance domicile-travail.
+- Prime carburant versée : l'employeur doit détenir les justificatifs de chaque bénéficiaire.
+- Véhicule fourni en permanence avec carburant ou recharge payés, logement sans frais de trajet ou transport gratuit par l'employeur : pas de prime carburant ou recharge.
+- Prime carburant, même exonérée : elle figure sur la fiche de paie avec son montant.
+- Toutes les pièces : les garder dix ans couvre l'Urssaf, le fisc et la comptabilité.
+- Frais dus à un salarié : 2 ans pour agir dès qu'il a connu ou aurait dû connaître les faits, pas 3 ; saisir les prud'hommes l'interrompt.
+- Frais dus à un salarié : reconnaître la dette ou verser un acompte avant la fin des 2 ans fait repartir un délai entier de 2 ans.
+
+---
+
+## La méthode complète
 
 # Rembourser des notes de frais et des kilomètres
 
@@ -25,12 +121,11 @@ le remboursement). Fiche relue le 18/11/2026.
 
 Quand **ne pas** l'utiliser : déclarer la TVA (fiche `tva-ca3-fr`) ; lister les échéances de cotisations de l'entreprise (fiche `calendrier-obligations-fr`) ;
 fixer un prix ou une marge (fiche `prix-et-marge`) ; calculer l'impôt sur le revenu d'un particulier, choisir entre frais réels et abattement de 10 %, ou
-déduire les frais d'un indépendant (à voir avec un professionnel) ; rédiger un règlement de notes de frais ou une note de frais en tableur (le LLM du client rédige).
+déduire les frais d'un indépendant (à voir avec un professionnel) ; rédiger un règlement de notes de frais ou une note de frais en tableur (l'assistant du client rédige).
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le
-total exonéré, une seule d'abord.
+Chaque fait absent oblige le calcul à retenir une hypothèse, qui peut changer le total exonéré.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -49,28 +144,25 @@ total exonéré, une seule d'abord.
 
 ## Règles de réponse à appliquer avant de calculer
 
-1. **Ne rien avancer de mémoire.** Un taux, un plafond, un calendrier ou une règle que cette fiche ne donne pas (taux de cotisations, barème 2027, texte d'une loi de finances, convention collective) ne s'écrit pas
-   comme un fait : dire qu'il n'est pas relevé et où le lire (urssaf.fr, service-public.gouv.fr, texte de la convention). Une mesure en discussion au Parlement (projet ou amendement de loi de finances) n'est pas en vigueur : ne pas
+1. **Un chiffre ou une règle absents de la fiche se lisent à la source.** Un taux, un plafond, un calendrier ou une règle que cette fiche ne donne pas (taux de cotisations, barème 2027, texte d'une loi de finances, convention collective) ne s'affirme pas comme un fait : il n'est pas relevé et se lit à la source officielle (urssaf.fr, service-public.gouv.fr, texte de la convention). Une mesure en discussion au Parlement (projet ou amendement de loi de finances) n'est pas en vigueur : ne pas
    conseiller d'attendre son vote pour calculer ; calculer avec le barème et les plafonds en vigueur aujourd'hui, en le disant.
-2. **Puissance ou motorisation inconnue : ne pas en choisir une.** Ne pas mettre un chiffre « pour un 5 CV thermique » en tête de réponse. Donner la formule de la tranche atteinte et le montant pour chaque puissance courante
-   (ou les deux ou trois plausibles), thermique et électrique, puis demander la puissance fiscale (ligne P.6 de la carte grise) et la motorisation. Si un deux-roues est possible (scooter, moto), le barème des deux-roues est
+2. **Puissance ou motorisation inconnue : ne pas en choisir une.** Un chiffre « pour un 5 CV thermique » ne vaut que pour ce véhicule : la formule de la tranche atteinte et le montant changent avec la puissance fiscale (ligne P.6 de la carte grise) et la motorisation, thermique ou électrique. Si un deux-roues est possible (scooter, moto), le barème des deux-roues est
    distinct : le signaler.
 3. **Plusieurs véhicules : un calcul par véhicule, jamais un cumul.** Les kilomètres de deux véhicules ne s'additionnent pas pour appliquer un seul barème. Pour chiffrer l'écart avec une pratique fautive (cumul de kilomètres),
    comparer des montants de même périmètre : le total des seules voitures au total des voitures, sans y mettre le scooter, puis donner le total général séparément.
-4. **Justificatifs des indemnités kilométriques, toujours cités.** L'employeur doit pouvoir prouver la réalité des déplacements professionnels et les kilomètres : carte grise (puissance fiscale, titulaire), relevé daté des
+4. **Justificatifs des indemnités kilométriques.** L'employeur doit pouvoir prouver la réalité des déplacements professionnels et les kilomètres : carte grise (puissance fiscale, titulaire), relevé daté des
    déplacements (date, trajet, motif, kilomètres), agenda ou ordres de mission ; les péages et le stationnement se justifient à part. À défaut, l'Urssaf peut réintégrer les indemnités dans l'assiette des cotisations (page Urssaf
    relevée par résultat de recherche du 18/11/2026, non ouverte ; à reconfirmer sur urssaf.fr). Un véhicule au nom d'un tiers (conjoint, compagne, parent) pose la question de la propriété : le barème fiscal accepte le véhicule d'un membre du
    foyer fiscal (service-public.gouv.fr, A14686, lu le 18/11/2026) ; au-delà, c'est à confirmer, et demander le lien (mariage, PACS ou concubinage) et le nom sur la carte grise.
 5. **Le barème est une limite d'exonération, pas un tarif dû.** Verser moins n'expose à aucune cotisation, mais ne dispense pas l'employeur de rembourser les frais professionnels réellement engagés par le salarié ni de respecter
    une convention collective, un contrat ou un usage plus favorables : ne jamais écrire « si vous versez moins, vous ne risquez rien ». Dire de lire la convention collective applicable.
 6. **Frais réels sur justificatifs : exonérés sous conditions.** L'exonération du montant réel suppose que les conditions du déplacement soient réunies (déplacement empêchant de rentrer, dépense engagée dans l'intérêt de l'entreprise,
-   justificatif, montant non supérieur à la dépense). Écrire « exonéré sous ces conditions », jamais « exonéré en totalité » sans réserve.
+   justificatif, montant non supérieur à la dépense). Hors de ces conditions, le montant réel n'est pas exonéré.
 7. **Le forfait repas se choisit sur la situation réelle.** Chaque limite suppose sa condition (tableau des repas plus bas). Ne pas retenir 10,40 € par défaut : poser la question « où le salarié déjeune-t-il, et pouvait-il rentrer ou
-   déjeuner sur place ? ». Si le montant versé dépasse la limite, la différence, par repas, est l'assiette réintégrée, sauf dépense réelle plus élevée et prouvée ; les cotisations qui s'y appliquent dépendent de taux que la fiche ne donne pas : le dire et renvoyer à urssaf.fr, sans fourchette
-   inventée.
-8. **Question « quelque chose a-t-il changé ? ».** Répondre sur chaque poste : barème kilométrique du secteur privé (inchangé), plafonds de repas (relevés au 1er janvier 2026), grand déplacement, et une mesure qui ne concerne pas
-   l'interlocuteur (la hausse temporaire de 3,2 % des indemnités kilométriques vise les seuls personnels de l'État, du 1er juin au 31 décembre 2026 : service-public.gouv.fr, A18943, lu le 18/11/2026). Citer les pages officielles lues.
-9. **Question sur les kilomètres d'avant.** Ne poser la question des kilomètres déjà parcourus que si la distance donnée ne couvre pas l'année entière. Une distance annuelle donnée suffit.
+   déjeuner sur place ? ». Si le montant versé dépasse la limite, la différence, par repas, est l'assiette réintégrée, sauf dépense réelle plus élevée et prouvée ; les cotisations qui s'y appliquent dépendent de taux que la fiche ne donne pas, à lire sur urssaf.fr, sans fourchette inventée.
+8. **Question « quelque chose a-t-il changé ? ».** État des postes en 2026 : barème kilométrique du secteur privé (inchangé), plafonds de repas (relevés au 1er janvier 2026), grand déplacement, et une mesure qui ne concerne pas
+   l'interlocuteur (la hausse temporaire de 3,2 % des indemnités kilométriques vise les seuls personnels de l'État, du 1er juin au 31 décembre 2026 : service-public.gouv.fr, A18943, lu le 18/11/2026).
+9. **Question sur les kilomètres d'avant.** Les kilomètres déjà parcourus ne changent le calcul que si la distance donnée ne couvre pas l'année entière. Une distance annuelle donnée suffit.
 
 ## Connaissances du métier
 
@@ -133,7 +225,7 @@ Du 61e au 72e mois, les textes officiels divergent : l'arrêté du 4 septembre 2
 (56,80 € ou 56,10 €) : 56,80 € est retenu car ses deux abattements concordent ; lire le montant sur la page Urssaf avant d'agir.
 
 **Justificatif ou forfait.** Un remboursement de frais réels sur justificatifs (repas, nuit, péage, stationnement, carburant d'un véhicule de l'entreprise),
-engagé dans l'intérêt de l'entreprise et dans les conditions du déplacement, est exonéré pour son montant réel, sans plafond forfaitaire ; il ne l'est pas si ces conditions manquent. Sans justificatif, seul le plafond forfaitaire est exonéré et la suite est
+engagé dans l'intérêt de l'entreprise et dans les conditions du déplacement, est exonéré pour son montant réel, sans plafond forfaitaire ; il ne l'est pas si ces conditions manquent. Sans justificatif de la dépense, seul le plafond forfaitaire est exonéré, si les circonstances du déplacement sont établies ([BOFiP, BOI-RSA-CHAMP-20-50-10-20, § 20 et 40](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-CHAMP-20-50-10-20), version du 26/06/2020, lu le 25/12/2026), et la suite est
 réintégrée dans l'assiette des cotisations et de la CSG-CRDS, déclarée en paie (Urssaf, page Les frais professionnels, lue le 29/11/2026).
 Un remboursement supérieur à la dépense réelle est réintégré pour la différence. Quand le justificatif change le total, l'outil donne les deux montants.
 **Président ou dirigeant de SAS ou de SASU, au titre de son mandat : aucun forfait de repas ni de nuit.** Sans justificatif, rien n'est exonéré ; avec, la dépense réelle. Pour un repas de 25 € et une nuit de 120 € hors Paris sans justificatifs :
@@ -155,7 +247,7 @@ le lundi 16 novembre, date que fixe aussi le calendrier officiel des déclaratio
   (BOFiP, BOI-TVA-DED-30-30-40 ; [CGI 273 septies B](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304317), lus le 23/12/2026).
 - *Péages* : TVA déductible quelle que soit la catégorie du véhicule (voiture de tourisme de l'entreprise, voiture de location, voiture personnelle du salarié
   remboursée en plus des indemnités kilométriques, utilitaire), pour un déplacement utile à l'activité, sur un reçu portant l'identification complète de
-  l'entreprise, l'immatriculation du véhicule, son utilisateur et l'objet du déplacement (BOFiP, BOI-TVA-DED-40-40, § 330, lu le 11/12/2026). Aucune
+  l'entreprise, inscrite par l'usager ; il y note aussi l'immatriculation, le conducteur et l'objet du déplacement, pour justifier le trajet. Abonnement ou carte accréditive : il faut une facture portant toutes les mentions obligatoires (BOFiP, BOI-TVA-DED-40-40, § 260 et 330, lu le 25/12/2026). Aucune
   exclusion ne vise le péage : celle des voitures de tourisme porte sur le véhicule et les services qui le concernent (location, réparation, entretien).
 - *Stationnement* : TVA déductible sur justificatif au nom de l'entreprise.
 - *Franchise en base de TVA* : aucune TVA déductible, donc aucune TVA récupérable (règle de TVA d'OriginSkill).
@@ -165,6 +257,18 @@ le lundi 16 novembre, date que fixe aussi le calendrier officiel des déclaratio
 
 **Pratiques et désaccords.** Les voix relevées ne disent pas la même chose du forfait et du réel, ni du choix entre indemnités kilométriques et frais réels du véhicule.
 Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-desaccords.md).
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Prime carburant ou recharge : l'employeur doit détenir les éléments qui justifient la prise en charge, recueillis auprès de chaque salarié bénéficiaire, qui fournit les pièces demandées ([C. trav., R3261-11](https://code.travail.gouv.fr/code-du-travail/r3261-11) ; [service-public.gouv.fr, F19846](https://www.service-public.gouv.fr/particuliers/vosdroits/F19846)). En sont exclus les salariés qui disposent en permanence d'un véhicule fourni par l'employeur dont celui-ci paie le carburant ou la recharge, ceux logés de façon à n'avoir aucun frais de trajet et ceux que l'employeur transporte gratuitement ([C. trav., R3261-12](https://code.travail.gouv.fr/code-du-travail/r3261-12) ; [entreprendre.service-public.gouv.fr, F38462](https://entreprendre.service-public.gouv.fr/vosdroits/F38462)), lu le 25/12/2026.
+- Même exonérée de cotisations, la prime carburant ou recharge doit figurer sur la fiche de paie, avec sa nature et son montant : un virement sans cette mention ne respecte pas la règle ([C. trav., R3243-1, 8° b](https://code.travail.gouv.fr/code-du-travail/r3243-1) ; [entreprendre.service-public.gouv.fr, F38462](https://entreprendre.service-public.gouv.fr/vosdroits/F38462), page vérifiée le 02/11/2026), lu le 25/12/2026.
+- Véhicule personnel électrique : la recharge (fourniture d'électricité) et la location de la batterie sont comprises dans le barème kilométrique au titre du carburant et ne s'ajoutent pas pour leur montant réel, même sur justificatif ([BOFiP, BOI-RSA-BASE-30-50-30-20, § 400 et 430](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-BASE-30-50-30-20), version du 24/02/2017, lu le 25/12/2026). Une recharge remboursée en plus des indemnités kilométriques s'additionne donc à l'indemnité versée pour la comparer au barème majoré de 20 %. Ce qui dépasse est réintégré, sauf si l'entreprise prouve des frais professionnels réels au moins égaux au montant versé : le barème n'est pas un plafond ([BOFiP, BOI-RSA-CHAMP-20-50-10-20, § 130 et 140](https://bofip.impots.gouv.fr/doctrine/BOI-RSA-CHAMP-20-50-10-20), version du 26/06/2020, lu le 25/12/2026). Seuls s'ajoutent, sur justificatif, les péages, le stationnement et la part professionnelle des intérêts du crédit du véhicule (§ 410 et 510).
+- Une note de restaurant ou un reçu de péage sans le nom de l'entreprise ne fait pas perdre la TVA. Jusqu'à 150 € hors taxes par note de restaurant, le client peut inscrire lui-même, dans l'espace prévu, le nom ou la raison sociale et l'adresse ou le siège de l'entreprise ; au-delà, il faut une facture du restaurateur portant toutes les mentions obligatoires ([BOFiP, BOI-TVA-DECLA-30-20-20-20, § 130 à 150](https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-30-20-20-20), version du 19/01/2022 ; [réponse ministérielle n° 30703, JO AN du 15/10/2013](https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE30703), lus le 25/12/2026). Pour un reçu remis à la barrière de péage, la déduction est strictement subordonnée à l'inscription par l'usager de cette même identification complète ; il y note aussi l'immatriculation, le conducteur et l'objet du déplacement, pour justifier le trajet (§ 90 et 100 du même BOFiP). Péage payé par abonnement ou carte accréditive : il faut une facture portant toutes les mentions obligatoires (§ 80 et 110).
+- Un salarié a deux ans pour réclamer en justice un remboursement de frais professionnels, comme pour toute action sur l'exécution du contrat ([C. trav., L1471-1](https://code.travail.gouv.fr/code-du-travail/l1471-1)) : les trois ans du salaire ne s'appliquent pas aux frais ([Cass. soc., 20/11/2019, n° 18-20.208](https://juricaf.org/arret/FRANCE-COURDECASSATION-20191120-1820208)). Le délai court du jour où il a connu ou aurait dû connaître les faits lui permettant d'agir. Ce jour peut précéder tout refus de l'employeur : attendre ce refus peut faire perdre le droit d'agir. La saisine du conseil de prud'hommes dans ce délai, même incompétent, l'interrompt ([C. trav., R1452-1](https://code.travail.gouv.fr/code-du-travail/r1452-1)), lu le 25/12/2026.
+- Frais réclamés par un salarié : tant que le délai de deux ans court, reconnaître la dette, même en partie, verser un acompte ou demander un délai de paiement l'interrompt pour la totalité de la créance, même la part non reconnue, et fait repartir un délai entier de deux ans (C. civ., art. 2240 ; [BOFiP, BOI-REC-EVTS-30-20, § 200 à 230](https://bofip.impots.gouv.fr/bofip/3669-PGP.html/identifiant=BOI-REC-EVTS-30-20-20210210)). Une fois le délai expiré, l'employeur peut encore renoncer à la prescription, par écrit ou par un comportement sans équivoque, et ce qu'il paie alors ne se récupère pas au seul motif que le délai était expiré (C. civ., art. 2249 à 2251 ; [BOFiP, BOI-REC-EVTS-30-30, § 10 à 30](https://bofip.impots.gouv.fr/bofip/3671-PGP.html/identifiant=BOI-REC-EVTS-30-30-20200819)), lu le 25/12/2026.
+- Hôtel payé pour des clients ou d'autres tiers : pour déduire la TVA, l'entreprise porte sur la facture du fournisseur l'identité et la qualité des personnes hébergées ([BOI-TVA-DED-30-30-10](https://bofip.impots.gouv.fr/bofip/1190-PGP.html), version du 04/03/2013, lu le 25/12/2026).
+- Véhicule de l'entreprise gardé le soir pour rentrer chez soi et rendu pendant les week-ends et congés : pas d'avantage en nature si l'employeur démontre que ce véhicule est nécessaire à l'activité et que le salarié ne peut pas utiliser les transports en commun, faute de desserte ou à cause de ses horaires ou de son lieu de travail (BOSS, [avantages en nature](https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/avantages-en-nature.html), § 560, lu le 25/12/2026).
+- Véhicule loué mis à disposition depuis le 1er février 2025 avec usage privé, au forfait : quand l'employeur paie aussi le carburant privé, l'avantage est, au choix, de 67 % du coût global annuel, location, entretien, assurance et carburant privé et professionnel compris, ou de 50 % de ce coût hors carburant plus le carburant privé réel sur factures. L'avantage est plafonné à celui d'un véhicule acheté, calculé sur le prix d'achat toutes taxes payé par le loueur ([BOFiP](https://bofip.impots.gouv.fr/bofip/2398-PGP.html), lu le 25/12/2026) ([Urssaf, avantages en nature](https://www.urssaf.fr/accueil/employeur/cotisations/avantages-en-nature.html), lu le 25/12/2026).
 
 ## Pièges fréquents
 
@@ -178,7 +282,7 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
 - **Choisir un plafond de repas sans connaître la situation** (restaurant contraint, repas hors restaurant, lieu de travail) : les trois plafonds ne se valent pas.
 - **Cumuler les kilomètres de plusieurs véhicules** pour appliquer un seul barème : un calcul par véhicule.
 - **Affirmer qu'on ne risque rien à verser moins que le barème** : l'obligation de rembourser les frais engagés et la convention collective restent.
-- **Annoncer une règle, un taux ou un barème « de mémoire »** qui n'est pas dans la fiche : dire où le lire.
+- **Annoncer une règle, un taux ou un barème sans l'avoir lu** : ce qui n'est pas dans la fiche se lit à la source officielle.
 - **Croire que la TVA d'un hôtel se récupère.** Elle ne se récupère pas pour le personnel ni les dirigeants.
 - **Compter de la TVA récupérable sans facture au nom de l'entreprise**, ou dans une entreprise en franchise en base.
 - **Oublier que le grand déplacement a ses conditions** (50 km et 1 h 30) et qu'il est dégressif après le 3e mois.
@@ -186,7 +290,7 @@ Détail : [Pratiques de notes de frais et désaccords](references/pratiques-et-d
 - **Utiliser le barème d'une autre année.** Les valeurs de la fiche sont celles de 2026 (repas, nuits) et du barème des dépenses de 2025.
 - **Prendre la revalorisation de 3,2 % des agents de l'État pour une règle générale** : elle ne vise pas les salariés du privé.
 - **Croire que le barème forfaitaire dispense de prouver les déplacements, ou jeter les justificatifs trop tôt** (remesure du 02/12/2026). Le forfait dispense de justifier la dépense réelle, pas le déplacement : la réalité du trajet professionnel et les kilomètres se prouvent (règle de réponse 4 ci-dessus), sinon l'indemnité est réintégrée. Conserver le relevé des trajets et les pièces au moins six ans : pour l'Urssaf, à compter de leur établissement (CSS L243-16, version du 23/12/2018) ; pour le fisc, six ans à compter de la dernière opération inscrite sur un registre ou de l'établissement de la pièce (LPF L102 B, version en vigueur au 02/12/2026), porté à **dix ans** pour les pièces dont le délai expire après le 01/01/2027 (version à venir du même article, lue sur Légifrance le 02/12/2026). Les pièces comptables se gardent déjà dix ans (C. com. L123-22, lu le 22/12/2026) : conseiller dix ans pour tout.
-- **Trancher le cas d'un salarié qui roule avec sa voiture sans savoir si le trajet est professionnel ou domicile-travail** (remesure du 03/12/2026). Demander d'abord la nature des trajets. Un déplacement professionnel ouvre les indemnités kilométriques au barème. Le trajet domicile-travail suit d'autres conditions : lorsque le salarié est contraint d'utiliser son véhicule, l'employeur peut lui verser soit une prime carburant ou recharge, soit des indemnités kilométriques (BOSS, frais professionnels, § 820, version au 01/01/2026, lu le 03/12/2026). La prime est facultative (C. trav. L3261-3), fixée par accord ou, à défaut, par décision de l'employeur (L3261-4), selon les mêmes modalités pour tous les salariés éligibles et en fonction de la distance (R3261-11). En droit commun, elle est réservée aux salariés remplissant les conditions de L3261-3 et ne se cumule pas avec la prise en charge de l'abonnement de transport public. **Pour les sommes versées jusqu'au 31/12/2026**, ces conditions d'éligibilité sont assouplies et ce non-cumul est suspendu, pour le carburant comme pour la recharge électrique (BOSS, communiqué du 30/10/2026 ; modalités à préciser par le projet de loi de finances pour 2027). Exonération de cotisations et contributions sociales en droit commun : 600 € par an et par salarié au total pour le carburant, la recharge électrique et le forfait mobilités durables, dont 300 € au plus pour le carburant ; 900 € (ou le montant de l'abonnement s'il est supérieur) en cas de cumul du forfait mobilités durables avec l'abonnement de transport public. Pour les sommes versées jusqu'au 31/12/2026, ces montants sont portés à **1 000 €** (décret n° 2026-974 du 20/10/2026, art. 2) ; le plafond est annuel, sans prorata, et les sommes déjà versées en 2026 comptent (BOSS, 30/10/2026). Pour l'impôt sur le revenu, le texte en vigueur au 03/12/2026 reste à 600 € dont 300 € pour le carburant (CGI art. 81, 19° ter b) : ne pas affirmer un relèvement à 1 000 €. Ne jamais dire qu'une somme domicile-travail est « impossible » sans avoir présenté ces deux voies.
+- **Trancher le cas d'un salarié qui roule avec sa voiture sans savoir si le trajet est professionnel ou domicile-travail** (remesure du 03/12/2026). La nature des trajets décide des règles applicables. Un déplacement professionnel ouvre les indemnités kilométriques au barème. Le trajet domicile-travail suit d'autres conditions : lorsque le salarié est contraint d'utiliser son véhicule, l'employeur peut lui verser soit une prime carburant ou recharge, soit des indemnités kilométriques (BOSS, frais professionnels, § 820, version au 01/01/2026, lu le 03/12/2026). La prime est facultative (C. trav. L3261-3), fixée par accord ou, à défaut, par décision de l'employeur (L3261-4), selon les mêmes modalités pour tous les salariés éligibles et en fonction de la distance (R3261-11). En droit commun, elle est réservée aux salariés remplissant les conditions de L3261-3 et ne se cumule pas avec la prise en charge de l'abonnement de transport public. **Pour les sommes versées jusqu'au 31/12/2026**, ces conditions d'éligibilité sont assouplies et ce non-cumul est suspendu, pour le carburant comme pour la recharge électrique (BOSS, communiqué du 30/10/2026 ; modalités à préciser par le projet de loi de finances pour 2027). Exonération de cotisations et contributions sociales en droit commun : 600 € par an et par salarié au total pour le carburant, la recharge électrique et le forfait mobilités durables, dont 300 € au plus pour le carburant ; 900 € (ou le montant de l'abonnement s'il est supérieur) en cas de cumul du forfait mobilités durables avec l'abonnement de transport public. Pour les sommes versées jusqu'au 31/12/2026, ces montants sont portés à **1 000 €** (décret n° 2026-974 du 20/10/2026, art. 2) ; le plafond est annuel, sans prorata, et les sommes déjà versées en 2026 comptent (BOSS, 30/10/2026). Pour l'impôt sur le revenu, le texte en vigueur au 03/12/2026 reste à 600 € dont 300 € pour le carburant (CGI art. 81, 19° ter b). La loi de finances pour 2027, adoptée le 18/12/2026, porterait ce plafond à 1 000 € pour le carburant versé en 2026. Elle n'est ni promulguée ni publiée, le Conseil constitutionnel étant saisi depuis le 21/12/2026 : le relèvement n'est pas acquis ([entreprendre.service-public.gouv.fr, F38462](https://entreprendre.service-public.gouv.fr/vosdroits/F38462), lu le 25/12/2026). Ne jamais dire qu'une somme domicile-travail est « impossible » sans avoir présenté ces deux voies.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -201,21 +305,10 @@ Exemples chiffrés : [Six calculs chiffrés](references/exemples-calcules.md). Q
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les valeurs du calcul viennent de l'outil avec leur source ; une pratique se cite avec sa voix ; ce qui n'est pas relu en ligne le dit,
-   avec la formule « relevée le 30/09/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir ». Ne jamais écrire « règle vérifiée » pour une règle non relue.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait (statut, justificatif, zone, régime de TVA, indemnité versée) et ce qui n'est pas relevé (montant des cotisations, impôt sur le revenu).
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les valeurs du calcul viennent de l'outil avec leur source ; une pratique se cite avec sa voix ; ce qui n'est pas relu en ligne porte la mention « relevée le 30/09/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir ». Une règle non relue n'est jamais une « règle vérifiée ».
+2. **Ne rien inventer** : faute de fait (statut, justificatif, zone, régime de TVA, indemnité versée), le calcul repose sur une hypothèse, qui s'annonce comme telle ; le montant des cotisations et l'impôt sur le revenu ne sont pas relevés et ne se chiffrent pas.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`), notamment une revalorisation du barème ou de nouveaux plafonds de l'Urssaf.
 
-« Calcul d'abord », « une question au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -252,25 +345,24 @@ liste fermée de la mémoire : ils se redonnent à chaque calcul, ou se déposen
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« le barème 2026 pour un 5 CV ? », « la limite pour un repas au restaurant ? ») | Répondre d'abord avec le chiffre et sa règle, dire qu'il est relevé et non relu, poser la question qui manque ensuite | `notes_de_frais_calculer` si des chiffres sont donnés |
-| Objectif précis (« voici mes trajets et mes notes, qu'est-ce qui est exonéré ? ») | Appeler le calcul tout de suite, rendre la réponse d'abord (total exonéré, requalifié, TVA), puis le détail ligne par ligne | `notes_de_frais_calculer` |
+| Question simple (« le barème 2026 pour un 5 CV ? », « la limite pour un repas au restaurant ? ») | Le chiffre et sa règle | `notes_de_frais_calculer` si des chiffres sont donnés |
+| Objectif précis (« voici mes trajets et mes notes, qu'est-ce qui est exonéré ? ») | Appeler le calcul : il rend le total exonéré, le requalifié, la TVA et le détail ligne par ligne | `notes_de_frais_calculer` |
 | Suivre une méthode (« guide-moi pour ma note de frais », « IK ou frais réels ? ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« que risque-t-on à verser 0,70 € du km ? ») | Conversation libre, calcul sur un exemple donné, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
-Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun tableur, aucune note de frais, aucun règlement interne ni aucun fichier. Si la personne veut un tableau, le LLM l'écrit dans sa réponse à
+Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun tableur, aucune note de frais, aucun règlement interne ni aucun fichier. Si la personne veut un tableau, l'assistant l'écrit dans sa réponse à
 partir des résultats du calcul, avec les hypothèses en légende ; il ne prétend jamais avoir créé un fichier. Une politique de remboursement se rédige à partir des règles citées, relue par la personne.
 
 ## Ce qui n'est pas relevé
 
 Le montant des cotisations et de la CSG-CRDS sur la part requalifiée ; le calcul de l'impôt sur le revenu et l'option pour les frais réels d'un salarié ; les limites d'exonération des années autres que 2026 (un frais daté d'une autre année
-n'est pas calculé) ; le barème revalorisé des dépenses de 2026 ; les frais des indépendants (repas, forfaits) ; les forfaits et indemnités hors métropole ; l'indemnité kilométrique vélo ; les conditions du forfait mobilités durables ; le calcul des trajets domicile-travail par l'outil (la fiche n'en donne que les voies, les conditions et les plafonds, dans ses pièges, remesure du 03/12/2026) ; les frais de représentation, cadeaux et avantages en nature (véhicule de société, carte carburant) ; les conditions propres à une convention collective. Pour chacun, le dire et orienter vers la page
-Urssaf, le texte officiel ou un professionnel.
+n'est pas calculé) ; le barème revalorisé des dépenses de 2026 ; les frais des indépendants (repas, forfaits) ; les forfaits et indemnités hors métropole ; l'indemnité kilométrique vélo ; les conditions du forfait mobilités durables ; le calcul des trajets domicile-travail par l'outil (la fiche n'en donne que les voies, les conditions et les plafonds, dans ses pièges, remesure du 03/12/2026) ; les frais de représentation, cadeaux et avantages en nature (véhicule de société, carte carburant) ; les conditions propres à une convention collective. Chacun se cherche sur la page Urssaf, dans le texte officiel ou auprès d'un professionnel.
 
 ## Annexes
 

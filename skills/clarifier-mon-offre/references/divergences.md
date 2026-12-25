@@ -11,7 +11,7 @@ Matière de la fiche, pas de la réponse : ne nommer un auteur au dirigeant que 
 - **Moesta** (S16) : progrès et aide à la bascule, souvent après un entretien qu'on ne mène pas ici.
 - **Blank** (S17) : hors du bâtiment, hypothèses à éprouver, pas un ordre de wording.
 
-Aucune de ces portes n'est « la bonne ». Le script actuel n'injecte que Sinek contre Dunford : le LLM ajoute les autres quand le dossier les concerne.
+Aucune de ces portes n'est « la bonne ». Le script actuel n'injecte que Sinek contre Dunford : l'assistant ajoute les autres quand le dossier les concerne.
 
 ## 2. Qu'est-ce qu'un public
 
@@ -39,7 +39,7 @@ Ries et Trout parlent de catégorie dans l'esprit. Dunford part des alternatives
 
 ## 6. Clarifier vs expérimenter
 
-Une clarification interne n'est pas une validation. La boucle hypothèse → expérience → mesure → durée → garder / assouplir / jeter se sert ici en playbook, **sans** exécution.
+Une clarification interne n'est pas une validation. La boucle hypothèse → expérience → mesure → durée → garder / assouplir / jeter sert ici de mode d'emploi, **sans** exécution.
 
 ## Ce qu'on ne fabrique pas
 

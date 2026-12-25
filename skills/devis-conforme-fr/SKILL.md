@@ -4,11 +4,103 @@ description: "Faire un devis conforme et qui protège. Méthode professionnelle 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Particulier, contrat signé chez lui (même s'il a appelé), dans la rue, ou à distance dans un système organisé de vente à distance : il peut annuler sans motif pendant 14 jours.
+- Particulier non informé de son droit de rétractation : il a 12 mois de plus pour annuler, ou 14 jours une fois informé.
+- Contrat signé chez un particulier ou dans la rue : aucun paiement avant 7 jours, ni acompte, ni chèque postdaté, ni autorisation de prélèvement.
+- Paiement pris avant ces 7 jours : deux ans de prison et 150 000 EUR d'amende encourus.
+- Contrat signé chez le client sans formulaire de rétractation : il risque la nullité.
+- Service seul commencé pendant les 14 jours sans demande expresse du client (sur papier ou support durable hors établissement) : rien n'est dû s'il se rétracte.
+- Rétractation : l'entreprise rend tout, acompte, arrhes et livraison compris, dans les 14 jours après en avoir été informée.
+- Fourniture avec installation (chaudière, panneaux photovoltaïques), chez un particulier ou à distance : il peut annuler jusqu'à 14 jours après réception.
+- Réparation ou entretien urgent demandé par le client chez lui : ni rétractation ni attente de 7 jours, pour le strict nécessaire.
+- TVA réduite appliquée à tort : la différence est réclamée à l'entreprise et sort de sa marge.
+- Logement d'habitation de plus de deux ans : TVA à 10 % pour améliorer, transformer, aménager ou entretenir, hors nettoyage, espaces verts et chaudière fossile neuve.
+- Rénovation énergétique, logement de plus de deux ans : TVA à 5,5 % pour les travaux listés par la loi, aux performances exigées, et leurs accessoires indissociables.
+- Logement de moins de deux ans : TVA à 20 %.
+- Travaux créant un immeuble neuf ou plus de 10 % de surface de plancher : pas de TVA à 10 %.
+- Équipements achetés par le client lui-même : TVA à 20 %.
+- Bâtiment construit à forfait sur plan arrêté avec le propriétaire du sol : aucun supplément sans accord écrit et prix convenu (C. civ. 1793).
+- Autre forfait : seul le contrat protège, pas l'article 1793.
+- Hors forfait : supplément dû s'il est commandé expressément avant, ou accepté sans équivoque après.
+- Signature dans les locaux de l'entreprise : pas de rétractation, sauf client tout juste sollicité personnellement ailleurs.
+- Signature sur son stand de foire ou de salon : pas de rétractation en principe.
+- Stand de foire ou de salon : absence de rétractation à afficher sur place et dans un encadré apparent du devis.
+- Client professionnel : pas de rétractation en principe.
+- Professionnel de cinq salariés au plus, achat hors activité principale, contrat hors établissement, pas à distance : information, rétractation et délai de paiement du consommateur.
+- Services à la personne : devis gratuit obligatoire dès 100 EUR TTC par mois, sur demande en dessous.
+
+## Ce qui vient de changer
+
+- Chaudière neuve à combustible fossile (gaz, fioul) : TVA à 20 % depuis le 01/03/2025.
+- Reprise du local nécessaire à la pose d'une chaudière fossile, par la même entreprise, même coûteuse : 20 % aussi, sans ligne à 10 %. Par une autre entreprise : taux propre à ses travaux.
+- Travaux sans lien avec la chaudière fossile, voulus à part par le client : ils gardent leur propre taux.
+- Taux réduit : depuis le 16/02/2025, le client certifie les conditions sur le devis ou la facture, sans attestation séparée ; sinon, 20 %.
+- Dépannage, réparation ou entretien de la maison : devis dû dès le premier euro, sans seuil de 150 EUR.
+- Prospection téléphonique : accord exprès de la personne exigé depuis le 11/08/2026.
+
+## Les pièges
+
+- Commande spéciale sur devis : pas de présomption d'arrhes, seul le mot écrit, « acompte » ou « arrhes », compte.
+- Fenêtres, volets ou portes sur mesure vendus avec la pose : une rétractation reste possible.
+- Couleur ou finition de gamme : ce n'est pas du sur-mesure, la rétractation demeure.
+- Bien confectionné à la demande du client : pas de rétractation.
+- Devis payant : déplacement, étude approfondie ou usage de la profession exigé, et prix annoncé avant.
+- Bâtiment ou dépannage : taux horaire TTC, forfaits et déplacement s'affichent en local client et sur le site.
+
+## Ce qu'on oublie de lui dire
+
+- Devis obligatoire non remis : amende jusqu'à 3 000 EUR (personne physique) ou 15 000 EUR (société).
+- Coordonnées du médiateur de la consommation non données au particulier avant le contrat, puis après une réclamation restée sans suite : amende jusqu'à 3 000 EUR (individuel) ou 15 000 EUR (société).
+- Chantier soumis à la décennale : attestation jointe aux devis et factures, avec assureur et zone couverte.
+- Revêtement de façade, réparation de fissures ou isolation extérieure : décennale obligatoire, sauf pour le sous-traitant.
+- Peinture intérieure décorative : décennale facultative, à confirmer par écrit par l'assureur.
+- Client qui renonce après un acompte, hors rétractation : solde ou exécution exigibles, plus dommages et intérêts.
+- Client qui renonce après des arrhes, hors rétractation : il perd la somme.
+- Entreprise qui renonce après des arrhes : elle rend le double.
+- Entreprise qui renonce après un acompte : elle le rend, avec dommages et intérêts possibles.
+- Taux de TVA corrigé avant signature et facture d'acompte : devis entier réédité, daté, « annule et remplace le devis du [date] ».
+- Taux de TVA corrigé après signature : un nouvel accord signé du client est nécessaire.
+- Mentions de taux réduit faussées par le client : il doit la différence solidairement avec l'entreprise.
+- Équipement exclu mis au taux réduit, ou certification du client introuvable : l'entreprise paie seule.
+- Service seul commencé pendant les 14 jours à la demande expresse du client : s'il se rétracte, il paie la part fournie, à condition d'en avoir été informé.
+- Service terminé pendant les 14 jours : rétractation encore possible si le client n'a pas reconnu d'avance perdre ce droit.
+- Devis du bâtiment ou du dépannage pour un particulier : durée de validité, gratuit ou payant, taux horaire TTC, décompte du temps, déplacement.
+- Devis de bâtiment ou de jardinage : déchets indiqués, avec quantité, tri, enlèvement, point de collecte et coût.
+- Dépannage, réparation, entretien listés : le devis demande si le client garde les pièces remplacées, avec « Lu et approuvé » manuscrit et signature.
+- Taux réduit : le client garde devis et facture jusqu'au 31 décembre de la cinquième année ; l'entreprise, 10 ans.
+- Dépannage terminé : une note est due à partir de 25 EUR TTC.
+- Devis renvoyé signé à distance par un particulier : 14 jours si système organisé de vente à distance ; dans le doute, formulaire remis.
+- Devis renvoyé par courrier ou courriel : cela ne prouve pas que tout s'est négocié à distance, sans rencontre.
+- Devis signé après sa date de validité : pas de contrat, sauf si l'entreprise accepte l'ancien prix, même par ses actes. Nouveau prix : à faire signer avant d'encaisser, de facturer l'acompte, de confirmer une date ou de démarrer.
+
+---
+
+## La méthode complète
 
 # Faire un devis conforme et qui protège
 
-Cette fiche aide un artisan, un prestataire de services ou un commerçant à établir un devis qui respecte la loi française et qui l'engage le moins possible là où il ne le veut pas : savoir s'il est obligé d'en faire un, quoi y mettre, combien de temps il vaut, comment il s'accepte, ce qui arrive en cas d'acompte, de travaux en plus ou de client qui change d'avis. Elle sert un dirigeant qui écrit ses devis lui-même. Relevé le 11/10/2026 sur les pages officielles citées ; les articles des codes cités ont été lus sur Légifrance le 29/11/2026 (S21 à S54), les arrêtés du 24/01/2017 (S20) et du 17/03/2015 (S55) l'ont été le 22/12/2026 ; les articles de sanction restent à relire avant de les citer à l'adversaire.
+Cette fiche aide un artisan, un prestataire de services ou un commerçant à établir un devis qui respecte la loi française et qui l'engage le moins possible là où il ne le veut pas : savoir s'il est obligé d'en faire un, quoi y mettre, combien de temps il vaut, comment il s'accepte, ce qui arrive en cas d'acompte, de travaux en plus ou de client qui change d'avis. Elle sert un dirigeant qui écrit ses devis lui-même. Relevé le 11/10/2026 sur les pages officielles citées ; les articles des codes cités ont été lus sur Légifrance le 29/11/2026 (S21 à S54), les arrêtés du 24/01/2017 (S20) et du 17/03/2015 (S55) l'ont été le 22/12/2026 ; les sanctions viennent des pages officielles citées, leurs articles n'ont pas été relus.
 
 ## Quand l'utiliser
 
@@ -21,13 +113,11 @@ Quand **ne pas** l'utiliser : relancer un devis déjà envoyé (fiche `relance-d
 
 ## Les faits qui décident
 
-Donner le début de réponse avec l'hypothèse dite pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord.
-
 | Fait | Pourquoi il compte |
 | --- | --- |
 | Client particulier ou professionnel | Particulier : prix TTC, devis obligatoire dans les secteurs listés, rétractation, amende DGCCRF. Professionnel : HT, pas de rétractation (sauf cinq salariés ou moins hors de son activité principale), preuve libre |
 | Métier et nature de la prestation | Bâtiment et dépannage, déménagement, services à la personne : devis obligatoire et mentions propres |
-| Lieu et mode de signature | Chez le client, sur un salon, par courriel : hors établissement ou à distance, 14 jours de rétractation, paiement interdit 7 jours, formulaire obligatoire |
+| Lieu et mode de signature | Chez le client ou dans la rue : hors établissement, 14 jours de rétractation, paiement interdit 7 jours, formulaire obligatoire. Par courriel ou courrier, sans rencontre : contrat à distance si l'entreprise a un système organisé de vente à distance, 14 jours de rétractation et formulaire, sans l'interdiction de recevoir un paiement pendant 7 jours. Sur le stand d'une foire ou d'un salon : pas de rétractation en principe, mais il faut l'afficher sur le stand et l'écrire dans un encadré apparent du devis ([L224-59](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226591) et L224-60, lus le 25/12/2026) |
 | Logement achevé depuis plus de deux ans, à usage d'habitation, nature des travaux | TVA à 10 %, 5,5 % ou 20 % : 338,00 d'écart sur l'exemple |
 | Acompte ou arrhes | Engagement ferme ou faculté de renoncer ; sans précision, arrhes pour un consommateur |
 | Forfait ou régie | Un supplément n'est dû sans accord écrit que dans certains cas (Code civil 1793) |
@@ -62,7 +152,7 @@ Aucune durée légale relevée : l'entreprise la choisit et l'écrit (S3). Une o
 
 ### TVA et prix
 
-Particulier : total TTC. Taux (impots.gouv.fr, page mise à jour le 05/03/2026) : 20 % ; 10 % pour amélioration, transformation, aménagement et entretien d'un logement d'habitation achevé depuis plus de deux ans, sauf nettoyage, espaces verts, chaudière à combustible fossile, travaux qui produisent un immeuble neuf ou augmentent la surface de plancher de plus de 10 % (CGI 279-0 bis, S23) ; 5,5 % pour rénovation énergétique. Équipements achetés par le client : 20 %. Chaudière fossile : 20 % depuis le 01/03/2025. La mention que les conditions sont remplies figure sur le devis ou la facture, l'attestation n'est plus requise depuis le 01/03/2025 (S13, S15). Conserver le devis et la facture jusqu'au 31 décembre de la cinquième année (S14). Un devis avec deux taux se pose comme dans [Exemple chiffré : un devis de travaux avec deux taux de TVA, un acompte et un solde](references/exemple-chiffre.md).
+Particulier : total TTC. Taux (impots.gouv.fr, page mise à jour le 05/03/2026) : 20 % ; 10 % pour amélioration, transformation, aménagement et entretien d'un logement d'habitation achevé depuis plus de deux ans, sauf nettoyage, espaces verts, fourniture ou pose d'une chaudière à combustible fossile, travaux qui produisent un immeuble neuf ou augmentent la surface de plancher de plus de 10 % (CGI 279-0 bis, S23) ; 5,5 % pour les travaux de rénovation énergétique listés par la loi, aux performances exigées, et pour les travaux accessoires qui en sont indissociables, dans un logement d'habitation achevé depuis plus de deux ans (CGI 278-0 bis A ; [BOFiP BOI-TVA-LIQ-30-20-95](https://bofip.impots.gouv.fr/bofip/9417-PGP.html), lu le 25/12/2026). Équipements achetés par le client : 20 %. Fourniture ou pose d'une chaudière fossile : 20 % depuis le 01/03/2025. Son entretien et sa réparation restent au taux réduit dans un logement de plus de deux ans. Le client certifie sur le devis ou la facture que les conditions sont remplies ; sans cette certification, le taux normal s'applique à tout. L'attestation séparée n'est plus requise depuis le 16/02/2025 (S13, S15 ; [BOFiP BOI-TVA-LIQ-30-20-90-40, § 60 et 130](https://bofip.impots.gouv.fr/bofip/1742-PGP.html/identifiant=BOI-TVA-LIQ-30-20-90-40-20260909), lu le 25/12/2026). Le client conserve le devis et la facture jusqu'au 31 décembre de la cinquième année suivant la facturation (S14). L'entreprise garde ses pièces comptables, dont les factures, 10 ans ([Service-Public Entreprendre F23208](https://entreprendre.service-public.gouv.fr/vosdroits/F23208), lu le 25/12/2026). Un devis avec deux taux se pose comme dans [Exemple chiffré : un devis de travaux avec deux taux de TVA, un acompte et un solde](references/exemple-chiffre.md).
 
 ### Acompte ou arrhes
 
@@ -74,7 +164,7 @@ Le client est engagé quand il signe, avec « bon pour accord » ou « bon pour 
 
 ### Démarchage et rétractation
 
-Le domicile du client compte comme « hors établissement », même s'il vous a appelé (S11). Alors : information précontractuelle, contrat écrit signé avec formulaire de rétractation, rien à encaisser avant 7 jours, rétractation de 14 jours sans motif, prolongée de 12 mois après la fin du délai initial si l'information a été omise (L221-20, S48, S8, S9). Exception : réparation ou entretien urgent demandé par le client, limité au strictement nécessaire (S12). Sanctions citées par la page S8, non relues sur les articles : 15 000 / 75 000 EUR pour l'information, deux ans et 150 000 EUR pour un contrat non conforme ou un paiement pris trop tôt.
+Un contrat conclu chez le client, en présence des deux parties, est « hors établissement », même s'il vous a appelé (S11). Lui remettre un devis chez lui ne suffit pas : s'il l'accepte plus tard à distance, après réflexion, le contrat n'est en principe pas hors établissement. Il l'est s'il est conclu juste après la visite. Pour un contrat hors établissement : information précontractuelle, contrat écrit signé avec formulaire de rétractation, aucun paiement à recevoir avant 7 jours, même un chèque non encaissé, rétractation de 14 jours sans motif, prolongée de 12 mois après la fin du délai initial si l'information a été omise, ou ramenée à 14 jours à compter du jour où elle est enfin donnée (L221-20, S48, S8, S9). Exception : réparation ou entretien urgent demandé par le client, limité au strictement nécessaire (S12). Le paiement n'attend pas non plus 7 jours pour les services à la personne d'un organisme agréé ni pour un contrat conclu en réunion à domicile ([Service-Public Entreprendre F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), lu le 25/12/2026). Sanctions citées par la page S8, non relues sur les articles : 15 000 / 75 000 EUR pour l'information, deux ans et 150 000 EUR pour un contrat non conforme ou un paiement pris trop tôt.
 
 ### Travaux supplémentaires et avenant
 
@@ -88,17 +178,33 @@ Les conditions générales n'ont d'effet contre le client que si elles lui ont �
 
 Bâtiment soumis : assurance avant les travaux (Code des assurances L241-1), attestation jointe aux devis et factures (L243-2), assureur et zone géographique mentionnés (S16, S17). Défaut d'assurance : 75 000 EUR et six mois (S16).
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Contrat hors établissement ou à distance : les 14 jours courent à compter de la conclusion pour un service seul, mais à compter de la réception du bien pour une vente, y compris la fourniture avec installation (chaudière, panneaux photovoltaïques), assimilée à une vente (C. conso. L221-1 et L221-18). Hors établissement, le client peut se rétracter dès la conclusion du contrat, sans attendre la livraison ([réponse ministérielle n° 5894 du 15/07/2025](https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5894) ; [Service-Public F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026 ; lus le 25/12/2026). Le risque de rétractation ne s'éteint donc pas 14 jours après la signature : il dure jusqu'à 14 jours après la réception du bien, et 12 mois de plus si le client n'a pas été informé de son droit de rétractation. L'informer pendant ces 12 mois ramène le délai à 14 jours à compter du jour où il reçoit l'information.
+- Devis de travaux de construction, de rénovation ou de démolition de bâtiment, et de jardinage : il indique la quantité totale de déchets estimée, les modalités de gestion et d'enlèvement (tri, déchets collectés séparément), le ou les points de collecte (raison sociale, adresse, type d'installation) et le coût estimé (C. env. D541-45-1, créé par le [décret n° 2020-1817](https://aida.ineris.fr/node/26348), applicable depuis le 01/07/2021, lu le 25/12/2026). La loi (C. env. L541-21-2-3) y attache une amende administrative d'au plus 3 000 EUR pour une personne physique et 15 000 EUR pour une personne morale, et écarte les chantiers soumis au diagnostic déchets.
+- Client particulier : l'entreprise, quels que soient sa taille et son secteur (hors services de santé), doit relever d'un médiateur de la consommation et donner son nom, son adresse postale et son site avant le contrat, de façon visible, sur son site internet, ses conditions générales et ses bons de commande, ou à défaut par tout autre moyen approprié comme l'affichage. Elle les redonne en cours de contrat, quand une réclamation du client n'a pas abouti. La médiation est gratuite pour le client et payée par le professionnel ; le défaut d'information expose à une amende administrative jusqu'à 3 000 EUR pour un entrepreneur individuel et 15 000 EUR pour une société ([Service-Public Entreprendre F33338](https://entreprendre.service-public.gouv.fr/vosdroits/F33338?lang=fr), vérifiée le 16/10/2026, lu le 25/12/2026). Les litiges entre professionnels ne sont pas concernés.
+- Contrat hors établissement ou à distance : pas de rétractation sur un bien confectionné à la demande du client ou nettement personnalisé, comme un meuble sur mesure (C. conso. L221-28) ; choisir une couleur ou une finition dans une gamme standard ne suffit pas ([Service-Public F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026, et [Service-Public Entreprendre F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026, lus le 25/12/2026). Pour des fenêtres, volets ou portes sur mesure vendus avec la pose, la DGCCRF écarte cette exception dans un avis du 17/12/2014, sous réserve des tribunaux (position non relue sur sa page) : compter sur une rétractation possible.
+- Peinture : selon la fiche métier de Service-Public, l'assurance décennale est facultative pour la simple peinture décorative d'intérieur, mais obligatoire pour les travaux qui touchent à la solidité des équipements indissociables du bâtiment, à sa viabilité, à ses fondations ou à son ossature, comme l'isolation extérieure, le revêtement de façade ou la réparation de fissures ([Service-Public Entreprendre F39038](https://entreprendre.service-public.gouv.fr/vosdroits/F39038?lang=fr), vérifiée le 21/02/2026, lu le 25/12/2026 ; dispense lue sur cette seule fiche : à faire confirmer par l'assureur). Le sous-traitant, sans lien direct avec le maître d'ouvrage, n'est pas soumis à la garantie décennale, mais il répond de ses engagements envers l'entreprise qui l'emploie (Service-Public F2034). Quand l'assurance est obligatoire, elle se souscrit avant les travaux, le devis indique les coordonnées de l'assureur et la zone géographique couverte, et l'attestation est jointe aux devis et factures ([Service-Public F2034](https://www.service-public.gouv.fr/particuliers/vosdroits/F2034), vérifiée le 10/04/2026, lu le 25/12/2026). Si l'assujettissement n'est pas confirmé, le projet de devis garde une ligne « Assurance professionnelle : [assureur, zone couverte] », complétée ou retirée après réponse écrite de l'assureur sur les travaux décrits, avant l'envoi au client.
+- Service seul commencé pendant les 14 jours, comme une pose ou de la main-d'œuvre sans vente de bien (la fourniture avec installation suit la règle de la vente) : le professionnel recueille la demande expresse du client, sur papier ou support durable hors établissement, par tout moyen à distance, et lui fait reconnaître qu'il n'aura plus de droit de rétractation une fois le contrat entièrement exécuté, faute de quoi le client peut encore se rétracter prestation finie (C. conso. L221-25 et L221-28, 1° ; règle confirmée par la [directive 2011/83/UE, articles 7, 8, 14 et 16](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:02011L0083-20220528) et par [Service-Public F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026 ; lus le 25/12/2026). Phrase possible, à faire signer par le client : « Je demande que la prestation commence avant la fin du délai de rétractation et je reconnais que je perdrai ce droit lorsqu'elle aura été entièrement exécutée ». S'il se rétracte avant la fin, il paie la part déjà fournie, en proportion du prix total, et rien si la demande expresse ou l'information sur cette obligation de payer (9° de l'article L221-5) manque ; hors établissement, cette demande ne permet pas de recevoir un paiement avant 7 jours, sauf réparation urgente au domicile demandée par le client, limitée au strictement nécessaire, services à la personne par un organisme agréé ou contrat conclu en réunion à domicile, et Service-Public écrit même que la prestation ne s'exécute pas pendant ce délai ([Service-Public Entreprendre F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), lu le 25/12/2026).
+- Changer le taux de TVA d'un devis non encore signé modifie en chaîne le montant de TVA, le total TTC, l'acompte s'il est en pourcentage du TTC et le solde, et fait retirer ou ajouter la mention de taux réduit selon le sens du changement : le devis se réédite donc en entier, avec une nouvelle date et la mention « annule et remplace le devis du [date] », pour que le client ne signe qu'une seule version cohérente. Si le devis est déjà signé, il engage les deux parties et le prix convenu avec un particulier est le total TTC : le nouveau total ne vaut qu'avec un nouvel accord signé du client, par devis rectifié ou avenant (raisonnement de gestion, sans texte cité).
+- Chaudière à combustible fossile (gaz, fioul) neuve posée dans un logement de plus de deux ans : les travaux de reprise du local rendus nécessaires par le changement d'équipement, réalisés par la même entreprise et que le client recherche en combinaison avec elle, forment avec elle une opération unique, au taux normal de 20 % pour le tout, sans ligne à 10 %. Un coût minime en fait l'accessoire de la chaudière ; un coût plus élevé ne change rien, l'opération unique prenant le taux le plus élevé de ses éléments (CGI 278-0) ([BOFiP BOI-TVA-LIQ-30-20-95, § 20, exemple 3, et § 70](https://bofip.impots.gouv.fr/bofip/9417-PGP.html), version du 09/09/2026, lu le 25/12/2026). À l'inverse, des travaux sans lien avec la chaudière, que le client ne recherche pas en combinaison avec elle, restent une opération distincte qui suit son propre taux (même paragraphe, exemple 2). Si une autre entreprise fait la reprise, elle facture ses travaux au taux qui leur est propre (même paragraphe, exemple 1).
+- Taux réduit appliqué à tort : le complément de TVA est réclamé au prestataire, redevable légal. Le client n'est solidairement tenu que si les mentions du devis ou de la facture sont inexactes de son fait (CGI 279-0 bis, 3). Le prestataire reste seul débiteur lorsqu'il a lui-même soumis au taux réduit un équipement exclu, ou lorsqu'il ne peut pas présenter la certification du client ([BOFiP BOI-TVA-LIQ-30-20-90-40, § 220 et 230](https://bofip.impots.gouv.fr/bofip/1742-PGP.html/identifiant=BOI-TVA-LIQ-30-20-90-40-20260909), version du 09/09/2026, lu le 25/12/2026). Le taux se corrige donc sur le devis avant signature et avant toute facture d'acompte, sinon la différence sort de la marge de l'entreprise.
+- Rétractation d'un contrat hors établissement ou à distance : le professionnel rembourse la totalité des sommes versées, acompte ou arrhes et frais de livraison compris, au plus tard dans les 14 jours suivant la date à laquelle il est informé de la rétractation (C. conso. L221-24, cité par l'[INC](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), fiche du 25/04/2019, et [Service-Public F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026, lus le 25/12/2026). Les règles de l'acompte ou des arrhes ne permettent donc pas de garder le versement. Exceptions : pour un service commencé avant la fin du délai à la demande expresse du client, celui-ci paie la part déjà fournie, sauf si cette demande n'a pas été recueillie, sur papier ou support durable hors établissement, par tout moyen à distance (L221-25), ou s'il n'a pas été informé de cette obligation de payer ; s'il a choisi une livraison plus chère que celle proposée, le surcoût reste à sa charge (Service-Public F10485). Pour une vente de bien, il peut différer le remboursement jusqu'à la récupération du bien ou la preuve de son expédition ; passé le délai, les sommes dues sont majorées de plein droit (L242-4, cité par l'INC).
+- Fourniture avec pose vendue à un particulier hors établissement ou à distance : la « réception du bien » qui lance les 14 jours est la livraison au client ou à un tiers qu'il désigne, autre que le transporteur, et non la fin de la pose ni la réception des travaux (Code civil 1792-6, acte distinct). Le décompte part du lendemain de la livraison, ou du lendemain de la réception du dernier bien si la commande est livrée en plusieurs fois (C. conso. L221-18). Un bon de livraison daté et signé du client sert de preuve de ce jour ([Service-Public F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026, lu le 25/12/2026).
+- Devis envoyé à un particulier puis renvoyé signé par courrier ou courriel : c'est un contrat à distance, avec 14 jours de rétractation, seulement s'il est conclu dans un système organisé de vente ou de prestation à distance et sans rencontre jusqu'à la conclusion (C. conso. L221-1). La Cour de cassation l'a écarté pour des travaux d'aménagement d'appartement où ce système n'était ni soutenu ni établi ([1re civ., 31/08/2022, n° 21-13.080](https://juricaf.org/arret/FRANCE-COURDECASSATION-20220831-2113080)) et l'a retenu pour une formation dont le dossier, reçu par courriel, avait été rapporté signé dans les locaux (1re civ., 05/11/2025, n° 23-22.883, [commentaire d'avocat](https://www.eyschen-avocat.fr/2025/11/18/le-contrat-conclu-a-distance-quelques-rares-precisions/)). Exception : le contrat est hors établissement, même signé à distance, s'il est conclu immédiatement après une sollicitation personnelle du client, en présence des deux parties, hors des locaux de l'entreprise ; il ne l'est pas si le client se décide de lui-même après réflexion ([INC](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), fiche du 25/04/2019). Le Code ne définit pas le système organisé : dans le doute, remettre l'information et le formulaire de rétractation évite la prolongation de 12 mois (L221-20). Sources lues le 25/12/2026.
+- Devis signé après sa durée de validité : l'offre est caduque (Code civil 1117), la signature tardive ne forme pas le contrat et vaut au plus offre nouvelle du client, que l'entreprise peut accepter à l'ancien prix, refuser ou remplacer par un nouveau devis daté, avec son prix et sa validité. Exception fréquente : encaisser ou facturer l'acompte, confirmer une date ou démarrer le chantier sans réserve peut valoir acceptation à l'ancien prix, car l'accord peut résulter d'un comportement non équivoque (1113) ; un nouveau prix se fait donc signer avant ([commentaire d'avocat sur l'article 1117](https://kohenavocats.fr/2026/10/17/caducite-offre-contracter-droit-affaires-delai-raisonnable-1117/) ; articles 1113, 1117 et 1118 en vigueur sur Légifrance ; lu le 25/12/2026).
+
 ## Pièges fréquents
 
 - **Croire que le devis suffit.** Taux horaire TTC, décompte du temps, forfaits, déplacement et prix du devis se communiquent avant le contrat ; ils s'affichent dans les locaux qui reçoivent des clients et doivent être faciles à trouver sur le site internet (arrêté du 24/01/2017, articles 2 et 3, S20).
-- **Faire signer chez le client sans formulaire de rétractation.** Le délai passe à 12 mois et le contrat risque la nullité (S8, S9). Remettre le formulaire, ne rien encaisser avant 7 jours.
-- **Encaisser un acompte le jour de la signature chez le client.** Interdit avant 7 jours, deux ans et 150 000 EUR cités par S8. Attendre le 8e jour.
+- **Faire signer chez le client sans formulaire de rétractation.** Le délai s'allonge de 12 mois tant que l'information n'est pas donnée, et le contrat risque la nullité (S8, S9). Remettre le formulaire, ne recevoir aucun paiement avant 7 jours.
+- **Prendre un acompte le jour de la signature chez le client.** Interdit avant 7 jours, même par chèque non encaissé, deux ans et 150 000 EUR cités par S8. Attendre le 8e jour.
 - **Écrire « versement à la commande » sans dire acompte ou arrhes.** Pour un consommateur, présumé arrhes, sauf sur une commande spéciale sur devis où la présomption ne joue pas (L214-3, S40) : le sens du versement devient alors incertain. Choisir le mot.
 - **Un devis sans durée de validité.** Mention obligatoire du bâtiment ; sans elle, l'offre reste ouverte plus longtemps que prévu.
 - **Appliquer 10 % sans vérifier l'âge du logement.** Sous deux ans, 20 % ; 338,00 d'écart sur l'exemple. Faire écrire la mention des conditions par le client.
 - **Laisser les travaux en plus se faire à l'oral.** Pas de paiement certain. Avenant signé.
 - **Se fier au seuil de 150 EUR.** Supprimé (S4). Seule la note après la prestation a un seuil (25 EUR TTC, S5).
-- **Oublier l'assurance décennale sur le devis** d'un chantier de gros oeuvre : mention et attestation.
+- **Oublier l'assurance décennale sur le devis** d'un chantier qui y est soumis, gros œuvre ou non : mention et attestation.
 
 ## Méthodes proposées (jamais imposées)
 
@@ -109,24 +215,14 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'est pas relu en ligne le dit (« relevée le 11/10/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question.
-3. **Prévenir** quand une règle vient de changer : taux de TVA (loi de finances), mention remplaçant l'attestation depuis le 01/03/2025, accord exprès pour la prospection téléphonique à partir du 11/08/2026 (S8).
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'a pas été relu sur le texte officiel n'est pas présenté comme vérifié.
+2. **Ne jamais inventer**.
+3. **Prévenir** quand une règle vient de changer : taux de TVA (loi de finances), certification du client sur le devis ou la facture, à la place de l'attestation, depuis le 16/02/2025, accord exprès pour la prospection téléphonique à partir du 11/08/2026 (S8).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit. Les opérations (lignes, TVA par taux, total, acompte, solde, double des arrhes) sont posées une à une dans la réponse, comme dans l'exemple. La loi, le taux de TVA et les articles se relisent à la source avant d'agir. Quand un fait manque, la trame du devis est quand même rendue, avec la question décisive en fin de réponse.
+Fiche sans calcul dédié : la méthode suffit. Les opérations (lignes, TVA par taux, total, acompte, solde, double des arrhes) se posent une à une, comme dans l'exemple. La loi, le taux de TVA et les articles en vigueur se lisent à la source officielle.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -136,8 +232,8 @@ Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par c
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« mon devis est-il obligatoire ? ») | Répondre d'abord avec la règle et sa source, proposer de contrôler le devis ensuite | aucun |
-| Objectif précis (« voici mon chantier et mes prix, fais-moi le devis ») | Poser la trame, les calculs et les mentions tout de suite, hypothèses dites, la question décisive à la fin | aucun |
+| Question simple (« mon devis est-il obligatoire ? ») | La règle et sa source ; un devis déjà écrit peut aussi se contrôler | aucun |
+| Objectif précis (« voici mon chantier et mes prix, fais-moi le devis ») | Un devis réunit la trame, les calculs et les mentions | aucun |
 | Suivre une méthode (« guide-moi pour mon devis ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | aucun |
 | Explorer (« acompte ou arrhes, que choisir ? ») | Conversation libre, faits justes, sans trancher à sa place | aucun |
 
@@ -147,7 +243,7 @@ Les connaissances, les pièges, les méthodes, l'exemple chiffré et les questio
 
 ## Documents
 
-La fiche ne produit aucun fichier. Si la personne veut un modèle de devis, le LLM l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un devis aidé reste un **projet à relire**, jamais « prêt à envoyer ».
+La fiche ne produit aucun fichier. Si la personne veut un modèle de devis, l'assistant l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un devis aidé reste un **projet à relire**, jamais « prêt à envoyer ».
 
 ## Ce qui n'est pas relevé
 

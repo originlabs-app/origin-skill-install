@@ -4,7 +4,93 @@ description: "Mettre en place la mutuelle et la prévoyance de mes salariés. M�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Convention collective avec avenant santé ou prévoyance : ses garanties et sa part patronale s'imposent (Code du travail, L2253-1).
+- Accord d'entreprise face à cet avenant : il doit être au moins équivalent.
+- Accord de prévoyance de branche : il peut imposer décès, incapacité et invalidité aux non-cadres.
+- Convention muette sur la santé : panier minimum et 50 % de part patronale suffisent (L911-7).
+- Cadre ou assimilé dans l'effectif : l'employeur paie seul une prévoyance de 1,50 % du salaire sous le plafond, en priorité pour le décès (accord du 17/11/2017).
+- Salarié présent lors d'une décision unilatérale qui lui demande une cotisation : il peut refuser, même si l'acte n'en dit rien (loi n° 89-1009, art. 11).
+- Décision unilatérale avec cotisation : y écrire ce droit de refus protège l'exonération (R242-1-6).
+- Salarié ayant droit de son conjoint : dispense de droit si le régime du conjoint est collectif et obligatoire, même si sa couverture y est facultative (D911-2).
+- Salarié couvert par un contrat santé individuel : dispense de droit, seulement jusqu'à l'échéance de ce contrat, puis à relancer (D911-2).
+- CDD dont la couverture collective dure moins de 3 mois : dispense de droit, avec une couverture responsable justifiée (L911-7, III).
+- CDD plus long, de moins de 12 mois : sauf autre cas de dispense de droit, dispense seulement si l'acte la prévoit.
+- CDD d'au moins 12 mois : sauf autre cas de dispense de droit, dispense seulement si l'acte la prévoit et si le salarié a une couverture individuelle pour les mêmes garanties.
+- Temps partiel ou apprenti dont la cotisation atteint 10 % du brut : sauf autre cas de dispense de droit, dispense seulement si l'acte la prévoit (R242-1-6).
+- Dispense de droit en santé : à demander à l'embauche ou à la mise en place du régime. Aussi au début d'une autre couverture collective ou de la complémentaire santé solidaire, pas d'un contrat individuel (D911-5).
+- Rupture ouvrant droit au chômage, sauf faute lourde : le salarié garde gratuitement les garanties santé et prévoyance qu'il avait (L911-8).
+- Forfait social sur la part patronale santé et prévoyance : 8 % à partir de 11 salariés, rien en dessous.
+
+## Ce qui vient de changer
+- Décès d'un cadre sans contrat de prévoyance : l'employeur doit 146 700 € aux ayants droit en 2027, au lieu de 144 180 €.
+- Plafond annuel de la Sécurité sociale : 48 900 € (4 075 € par mois) au 1er janvier 2027, au lieu de 48 060 € (4 005 €) (arrêté du 18/11/2026).
+- Versement santé (CDD court dispensé, ou 15 heures par semaine au plus si un acte le prévoit) : chaque mois, part patronale de sa catégorie, × 105 % en CDI, × 125 % en CDD ou mission (D911-8).
+- Versement santé, part patronale forfaitaire : avant coefficient, elle se proratise selon le temps de travail rapporté à la durée légale, sans dépasser 1.
+- Versement santé 2026, part patronale inconnue ou sous 22,27 € par mois (7,44 € en Alsace-Moselle) : ce forfait, proratisé de même, sert de base avant coefficient.
+
+## Les pièges
+- « Il a dit non, c'est réglé » : il faut une demande écrite du salarié, avec justificatifs, disant qu'il a été informé des conséquences.
+- « Le contrat signé avec l'organisme suffit » : il faut un accord, un référendum ou une décision unilatérale écrite remise à chaque intéressé (L911-1).
+- « Les CDD n'ont pas la mutuelle » : une catégorie fondée sur le contrat, l'horaire ou l'âge est interdite (R242-1-1).
+- « Une mutuelle réservée aux cadres » : en santé, ce découpage ne vaut que si tous les salariés sont couverts.
+- « 15 heures par semaine ou moins, il peut refuser » : ce seuil n'ouvre rien seul ; il faut un accord ou une décision de l'employeur (L911-7-1, III).
+- « Dispensé de mutuelle, donc de tout » : la dispense pour autre couverture ne vaut que pour la santé ; il reste affilié à la prévoyance.
+- Prévoyance : dispense seulement si l'acte la prévoit, ou pour le salarié présent lors d'une décision unilatérale avec cotisation.
+- « CDD court ou petit temps partiel, donc versement santé » : son contrat responsable doit être individuel ; à vérifier avant de payer (L911-7-1, II).
+- Salarié couvert par un régime collectif et obligatoire (même comme ayant droit), par la complémentaire santé solidaire ou avec l'aide d'une collectivité publique : aucun versement santé.
+- « La branche impose son assureur » : elle peut seulement en recommander un (L912-1).
+- « La mutuelle ne compte pas dans le 1,50 % » : la part patronale santé compte (Cass., 30/03/2022).
+- « La part patronale santé est neutre pour le salarié » : elle s'ajoute à son salaire imposable (CGI, art. 83).
+- « Tout est exonéré » : santé et prévoyance ensemble, la limite par salarié et par an est de 6 % du plafond annuel + 1,5 % de sa rémunération, au plus 12 % du plafond (D242-1).
+
+## Ce qu'on oublie de lui dire
+- Dossier incomplet au contrôle URSSAF : le redressement porte en principe sur toute la part patronale du régime (L133-4-8).
+- Demande de dispense ou justificatif manquant : redressement réductible à 1,5 fois les sommes en cause, si l'employeur les reconstitue.
+- Autre manquement : redressement réductible à 3 fois ces sommes, à la même condition.
+- Particulière gravité, avantage personnel ou discrimination : redressement sans réduction.
+- Même manquement, travail dissimulé, obstacle au contrôle ou abus de droit dans les 5 années civiles avant le contrôle : aucune réduction.
+- Cotisations redressées : la part salariale ne peut pas être réclamée aux salariés.
+- Lettre d'observations de l'URSSAF : répondre au plus tard le 30e jour après sa réception. Ce délai peut passer à 60 jours si l'URSSAF reçoit la demande avant la fin des 30 jours (R243-59, L243-7-1 A).
+- Remise de l'acte et de la notice : à prouver par l'employeur, avec un émargement daté par salarié, embauchés suivants compris.
+- Départ d'un salarié : l'employeur mentionne la portabilité sur le certificat de travail et prévient l'organisme.
+- Portabilité, durée : celle du chômage, dans la limite du dernier contrat (ou des contrats successifs chez l'employeur) arrondi au mois supérieur, 12 mois au plus.
+- Conjoint et enfants couverts à la fin du contrat : ils le restent comme l'ancien salarié.
+- Ancien salarié en portabilité : il justifie de son chômage auprès de l'organisme, à l'ouverture puis pendant tout le maintien (attestation France Travail).
+- Fin de ses allocations : l'ancien salarié doit prévenir l'organisme.
+- Fin de la portabilité : l'organisme a 2 mois pour proposer la santé seule, à titre individuel et aux frais de l'ancien salarié.
+- Demande de cette santé : l'ancien salarié a 6 mois après la fin de la portabilité.
+- Santé ainsi maintenue : garanties identiques, sans limite de durée.
+- Tarif de cette santé : celui des actifs la 1re année, au plus + 25 % la 2e, au plus + 50 % la 3e, puis libre.
+- Arrêt de travail indemnisé : les garanties continuent et l'employeur maintient sa part.
+- Changement d'organisme qui modifie la cotisation : chaque salarié est informé par écrit.
+- Même changement : les présents peuvent redemander une dispense.
+- Dispense pour autre régime collectif prévue par l'acte : à justifier chaque année.
+- Chaque janvier, à contrôler : plafond, nouveaux cadres ou classifications, effectif, dispenses échues, avenants de branche.
+- Redressement mutuelle réduit : 1,5 ou 3 fois la seule part patronale manquante ou versée en trop, si l'employeur la prouve.
+
+---
+
+## La méthode complète
 
 # Mettre en place la mutuelle et la prévoyance de mes salariés
 
@@ -21,38 +107,39 @@ Quand **ne pas** l'utiliser : toutes les démarches de l'embauche (`premiere-emb
 
 ## Par situation : les points à ne pas oublier
 
-À utiliser d'abord. Plafond annuel de la Sécurité sociale (PASS) **2026 : 48 060 €, 4 005 € par mois** ; **2027 : 48 900 €, 4 075 € par mois** à compter du 1er janvier 2027 ([arrêté du 18 novembre 2026, Journal officiel du 28/11/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295), lu le 29/11/2026 ; 48 900 = 4 075 × 12, code de la sécurité sociale, art. D242-19). Faire chaque calcul en entier.
+Plafond annuel de la Sécurité sociale (PASS) **2026 : 48 060 €, 4 005 € par mois** ; **2027 : 48 900 €, 4 075 € par mois** à compter du 1er janvier 2027 ([arrêté du 18 novembre 2026, Journal officiel du 28/11/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295), lu le 29/11/2026 ; 48 900 = 4 075 × 12, code de la sécurité sociale, art. D242-19).
 
 **1. Complémentaire santé : l'obligation et ce qu'elle doit couvrir**
 - Tout employeur du secteur privé, **dès le premier salarié**, la propose à **tous ses salariés, sans condition d'ancienneté** ; couvrir les enfants ou le conjoint n'est pas obligatoire sauf acte ou branche ([Service-Public Entreprendre, vérifié le 20/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F33754) ; [article L911-7 du Code de la sécurité sociale, en vigueur depuis le 01/01/2016](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000031686110/2026-11-29)).
 - L'employeur paie **au moins 50 % de la cotisation** (même article).
-- Panier minimum : ticket modérateur, forfait journalier hospitalier en entier, prothèses dentaires et orthodontie à 125 % du tarif de base, optique par forfait tous les 2 ans (chaque année pour un enfant ou si la vue change) de 100 € au moins pour une correction simple, 150 € ou 200 € pour une correction complexe ; contrat « responsable » (Service-Public, 20/01/2026). Décret du panier (D911-1) non relu.
+- Panier minimum : ticket modérateur, forfait journalier hospitalier en entier, prothèses dentaires et orthodontie à 125 % au moins du tarif de base (hors actes du 5° de R871-2), optique (hors classe à prise en charge renforcée) par forfait tous les 2 ans (chaque année pour un enfant ou si la vue change) de 100 € au moins pour une correction simple, 150 € ou 200 € pour une correction complexe ; contrat « responsable » (Service-Public, 20/01/2026). Décret du panier : D911-1, en sus des prises en charge de R871-2.
 - **D'abord la branche** : les garanties collectives complémentaires sont du « bloc 1 » ; la convention peut imposer des garanties ou une part patronale plus élevées, qu'un accord d'entreprise ne peut que rendre au moins équivalentes ([Code du travail, L2253-1, 01/04/2018](https://code.travail.gouv.fr/code-du-travail/l2253-1)). Lire l'avenant « frais de santé » de la convention avant tout devis.
 - Fait décisif : la convention collective et son avenant santé.
 
 **2. Le bon acte : accord, référendum ou décision unilatérale**
 - Trois voies : accord collectif ; projet de l'employeur **ratifié à la majorité des intéressés** ; **décision unilatérale de l'employeur « constatée dans un écrit remis à chaque intéressé »** ([L911-1, version du 24/06/2006](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006745463/2026-11-29)). Dans une TPE sans délégué, la décision unilatérale est la voie courante.
-- L'écrit dit au moins : salariés couverts (tous, ou catégories objectives), garanties ou renvoi au contrat, **répartition du financement**, dispenses retenues, date d'effet, organisme. Garder la **preuve de remise** à chacun (émargement daté), embauchés compris. Aucun modèle officiel relevé : rédiger dans la réponse, comme projet à relire.
+- L'écrit dit au moins : salariés couverts (tous, ou catégories objectives), garanties ou renvoi au contrat, **répartition du financement**, dispenses retenues, date d'effet, organisme. Garder la **preuve de remise** à chacun (émargement daté), embauchés compris. Aucun modèle officiel relevé.
 - Catégories : tout le personnel, ou des catégories qui couvrent tous les salariés placés dans la même situation, définies par l'un des 5 critères (cadres / non-cadres au sens de l'accord de 2017 ; tranches de 1, 2, 3, 4 ou 8 PASS ; classification de branche ; sous-catégories de la classification ; usages) ; **jamais selon le temps de travail, le type de contrat ou l'âge** ; pour la santé, les catégories cadres / non-cadres ou par tranches ne valent que si tous les salariés sont couverts ([R242-1-1, version du 01/01/2022](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000043890904/2026-11-29)).
 - Remettre à chaque salarié la **notice** de l'organisme (garanties, formalités, exclusions) ; la preuve de remise est à la charge de l'employeur ([L932-6, version du 14/06/2019](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000038658384/2026-11-29), institutions de prévoyance ; règle voisine pour les assureurs et mutuelles, non relue).
 
 **3. Dispenses : qui peut refuser, et avec quelle preuve**
-- **Toujours ouvertes, à la demande du salarié, même si l'acte n'en dit rien** (santé) : bénéficiaire de la complémentaire santé solidaire, tant qu'il la perçoit ; contrat individuel en cours à l'embauche ou à la mise en place, **jusqu'à son échéance** ; déjà couvert par un autre emploi ou comme ayant droit par un régime collectif obligatoire, le régime local, la Camieg ou les régimes des agents publics ([D911-2, version du 01/11/2019](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000038682723/2026-11-29)) ; CDD ou mission dont la couverture collective dure moins de 3 mois, avec une couverture responsable justifiée ([L911-7, III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031686110) ; [D911-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031808534)). Demande à l'embauche, à la mise en place ou à la date d'effet de l'autre couverture ([D911-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031808532)).
-- **Seulement si l'acte les prévoit** : salariés présents lors d'une décision unilatérale qui leur demande une cotisation ; CDD ou mission d'au moins 12 mois avec une couverture individuelle ; CDD ou mission de moins de 12 mois ; temps partiel et apprentis dont la cotisation atteindrait **10 % du salaire brut** ; autres régimes collectifs, justifiés chaque année ([R242-1-6, version du 01/11/2019](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000038701542/2026-11-29)).
+- **Toujours ouvertes, à la demande du salarié, même si l'acte n'en dit rien** (santé) : bénéficiaire de la complémentaire santé solidaire, tant qu'il la perçoit ; contrat individuel en cours à l'embauche ou à la mise en place, **jusqu'à son échéance** ; déjà couvert par un autre emploi ou comme ayant droit par un régime collectif obligatoire, le régime local, la Camieg ou les régimes des agents publics ([D911-2, version du 01/11/2019](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000038682723/2026-11-29)) ; CDD ou mission dont la couverture collective dure moins de 3 mois, avec une couverture responsable justifiée ([L911-7, III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031686110) ; [D911-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031808534)). Demande à l'embauche ou à la mise en place ; aussi à la date d'effet de la complémentaire santé solidaire ou d'une autre couverture collective, pas à celle d'un contrat individuel ([D911-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031808532)).
+- **Même si l'acte n'en dit rien** : le salarié déjà présent quand une décision unilatérale met en place un régime qui lui demande une cotisation ne peut pas être contraint de cotiser (loi n° 89-1009 du 31/12/1989, art. 11, rappelé par [R242-1-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038701542), lu le 25/12/2026) ; l'écrire dans l'acte protège l'exonération de cotisations.
+- **Seulement si l'acte les prévoit** : CDD ou mission d'au moins 12 mois avec une couverture individuelle pour le même type de garanties ; CDD ou mission de moins de 12 mois ; temps partiel et apprentis dont la cotisation atteindrait **10 % du salaire brut** ; autres régimes collectifs, justifiés chaque année ([R242-1-6, version du 01/11/2019](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000038701542/2026-11-29)).
 - Dans tous les cas : **demande écrite du salarié**, qui mentionne qu'il a été informé des conséquences de son choix, et justificatifs (R242-1-6 ; D911-2). L'employeur ne dispense jamais d'office.
 - **Temps partiel jusqu'à 15 heures par semaine : pas de dispense de droit à ce seul titre.** Le versement santé remplace la couverture si un accord de branche, un accord d'entreprise ou la décision de l'employeur le prévoit ([L911-7-1, III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037950320) ; [D911-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031808536) ; même Bulletin officiel, § 840). Sinon, l'affilier, sauf autre cas de dispense.
 - Seuil des contrats courts : Service-Public écrit « moins de 3 mois » sur une page et « 3 mois ou moins » sur l'autre ([vérifié le 16/05/2024](https://www.service-public.gouv.fr/particuliers/vosdroits/F20740?lang=fr)) ; le Bulletin officiel de la Sécurité sociale tranche pour le versement santé : couverture collective de **3 mois ou moins**, renouvellement compris, CDD de trois mois compris. **À trois mois exactement, les textes ne disent pas la même chose** : ne pas annoncer une dispense acquise. La durée ne suffit pas : le salarié doit **demander sa dispense** et **justifier d'une couverture responsable** ([protection sociale complémentaire, § 840, lu le 22/12/2026](https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/protection-sociale-complementair.html) ; [L911-7, III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031686110), qui écrit « inférieure » à trois mois, et [L911-7-1, IV](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037950320)).
 - Fait décisif : le cas exact du salarié et la date de sa demande.
 
 **4. Versement santé (contrats courts, petits temps partiels)**
-- Pour le salarié dispensé au titre d'un CDD ou d'une mission courts, ou relevant du versement santé pour un temps partiel jusqu'à 15 heures quand l'accord ou la décision le prévoit, qui justifie d'un contrat individuel responsable : l'employeur verse ce qu'il aurait payé pour la couverture collective ; à défaut, **montant de référence 2026 : 22,27 €** (Alsace-Moselle : 7,44 €), **× 105 % en CDI, × 125 % en CDD ou mission**, proratisé pour un temps partiel ; deux contrats courts successifs de plus de 3 mois au total : seul le premier ouvre le droit (Service-Public, 20/01/2026).
+- Pour le salarié dispensé au titre d'un CDD ou d'une mission courts, ou relevant du versement santé pour un temps partiel jusqu'à 15 heures quand l'accord ou la décision le prévoit, qui justifie d'un contrat individuel responsable : l'employeur verse ce qu'il aurait payé pour la couverture collective, **× 105 % en CDI, × 125 % en CDD ou mission** ; à défaut, et au minimum, **montant de référence 2026 : 22,27 €** (Alsace-Moselle : 7,44 €), proratisé pour un temps partiel, avec le même coefficient ; deux contrats courts successifs de plus de 3 mois au total : seul le premier ouvre le droit (Service-Public, 20/01/2026).
 - Exemple (montants d'exemple) : CDD de 2 mois à temps plein, part patronale du contrat collectif inconnue : 22,27 × 1,25 = **27,84 € par mois**, 55,68 € sur le contrat. Exonéré de cotisations, soumis à la CSG et à la CRDS, et au forfait social dès 11 salariés.
 
 **5. Prévoyance des cadres : 1,50 % sous le plafond**
 - Pour les cadres et assimilés (articles 2.1 et 2.2 de l'accord, anciens articles 4 et 4 bis de la convention de 1947), l'employeur verse, **à sa charge exclusive**, **1,50 % de la part du salaire sous le PASS**, affectée **en priorité au décès** ; en vigueur depuis le 01/01/2019 ([accord national interprofessionnel du 17/11/2017, article 1](https://uimm.lafabriquedelavenir.fr/wp-content/uploads/2017/11/2017-11-17_ANI-relatif-a-la-prevoyance-des-cadres.pdf), copie d'une fédération d'employeurs, non relue sur Légifrance).
 - Sans contrat au décès d'un cadre : l'employeur doit aux ayants droit **3 PASS**, soit **144 180 € en 2026** (3 × 48 060), **146 700 € en 2027** (3 × 48 900).
 - Exemple : cadre à 5 000 € brut par mois. Part sous le plafond : 4 005 € ; minimum : 4 005 × 1,5 % = **60,08 € par mois** en 2026 (4 075 × 1,5 % = **61,13 € par mois** en 2027). Un cadre à 3 200 € : 48,00 €.
-- La **part patronale de la santé compte** pour atteindre 1,50 % (Cour de cassation, 30/03/2022, n° 20-15.022, cité par [CMS Francis Lefebvre, 14/06/2022](https://cms.law/fr/fra/a-la-une/obligation-de-versement-du-1-5-ta-en-prevoyance-pour-les-cadres-la-cour-de-cassation-se-prononce-pour-la-premiere-fois), arrêt non relu). Le même cabinet lit « en priorité au décès » comme plus de la moitié (0,76 %) et admet qu'une branche déroge : avis d'un cabinet, à présenter comme tel.
+- La **part patronale de la santé compte** pour atteindre 1,50 % (Cour de cassation, 30/03/2022, n° 20-15.022, cité par [CMS Francis Lefebvre, 14/06/2022](https://cms.law/fr/fra/a-la-une/obligation-de-versement-du-1-5-ta-en-prevoyance-pour-les-cadres-la-cour-de-cassation-se-prononce-pour-la-premiere-fois), arrêt non relu). Le même cabinet lit « en priorité au décès » comme plus de la moitié (0,76 %) et admet qu'une branche déroge : avis d'un cabinet, pas une règle.
 
 **6. Prévoyance et santé imposées par la convention collective**
 - Beaucoup de conventions imposent aussi une prévoyance (décès, incapacité, invalidité) aux non-cadres, ou des garanties santé supérieures au panier : c'est du bloc 1 (L2253-1). Lire l'accord de prévoyance et ses avenants ; vérifier qu'il est étendu (`convention-collective-appliquer-fr`).
@@ -68,13 +155,11 @@ Quand **ne pas** l'utiliser : toutes les démarches de l'embauche (`premiere-emb
 
 **8. Acte mal fait, départ du salarié, changement d'organisme**
 - **Redressement URSSAF** : en principe sur **toute** la part patronale du régime ; réduit, si l'employeur reconstitue les sommes manquantes ou en trop, à **1,5 fois** ces sommes quand il manque une demande de dispense ou un justificatif, à **3 fois** dans les autres cas, si le manquement ne révèle pas une méconnaissance d'une particulière gravité ; pas de réduction si le redressement vient d'un avantage personnel ou d'une discrimination, ou si, dans les 5 années civiles précédant le contrôle, le même manquement avait déjà été relevé ou il y a eu travail dissimulé, obstacle au contrôle ou abus de droit ; l'employeur ne peut pas réclamer aux salariés la part salariale des cotisations redressées ([L133-4-8, en vigueur depuis le 01/01/2016](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000031667404/2026-11-29)). D'où : un dossier par salarié (preuve de remise de l'acte, de la notice, demandes de dispense datées).
-- **Portabilité** : en cas de rupture ouvrant droit au chômage, sauf faute lourde, santé et prévoyance sont maintenues **gratuitement** pendant le chômage, dans la limite de la durée du dernier contrat (ou des contrats successifs chez l'employeur), arrondie au mois supérieur, **12 mois au plus** ; l'employeur le mentionne sur le certificat de travail et prévient l'organisme ([L911-8, en vigueur depuis le 17/06/2013](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000027549338/2026-11-29)). Exemple : CDD de 4 mois et 10 jours → 5 mois ; CDI de 3 ans → 12 mois.
+- **Portabilité** : en cas de rupture ouvrant droit au chômage, sauf faute lourde, les garanties santé et prévoyance dont le salarié bénéficiait sont maintenues **gratuitement** pendant le chômage, dans la limite de la durée du dernier contrat (ou des contrats successifs chez l'employeur), arrondie au mois supérieur, **12 mois au plus** ; l'employeur le mentionne sur le certificat de travail et prévient l'organisme ([L911-8, en vigueur depuis le 17/06/2013](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000027549338/2026-11-29)). Exemple : CDD de 4 mois et 10 jours → 5 mois ; CDI de 3 ans → 12 mois.
 - **Arrêt de travail** : garanties maintenues tant que le salarié est payé par l'employeur ou indemnisé par la Sécurité sociale (maladie, maternité, accident, activité partielle) ; la part de l'employeur est maintenue et le salarié paie la sienne. Sans aucune indemnisation, le maintien n'est pas exigé : lire l'acte (Service-Public, 20/01/2026 ; [Bulletin officiel de la Sécurité sociale, § 1440 à 1550](https://boss.gouv.fr/portail/accueil/autres-elements-de-remuneration/protection-sociale-complementair.html)).
 - **Changer d'organisme** : un contrat collectif santé souscrit auprès d'une institution de prévoyance se résilie à tout moment **après un an** depuis la première souscription, effet **un mois** après la réception de la notification par l'institution, sans frais ni pénalités, pour les branches fixées par décret (décret non relu) ([article L932-12-1, en vigueur depuis le 01/12/2020](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000046194184/2026-11-29), lu sur la page de la section : l'adresse ouvre l'article voisin L932-12-2 ; textes voisins des assureurs et mutuelles non relus) ; la prévoyance se résilie à l'échéance annuelle selon le contrat. Garder les garanties et la part patronale de l'acte, sinon modifier l'acte : informer chaque salarié par écrit, et ouvrir une nouvelle dispense aux présents si leur cotisation change (Service-Public, 16/05/2024). Procédure de dénonciation d'une décision unilatérale : jurisprudence non relue.
 
 ## Les faits qui changent la réponse
-
-Répondre avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le plus la réponse, une seule d'abord.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -87,13 +172,24 @@ Répondre avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait abse
 
 ## Connaissances du métier
 
-**Ce qu'une réponse complète contient.** (1) l'obligation et sa source (situations 1, 5, 6) ; (2) le montant ou le calcul (part patronale, 1,50 %, limites, forfait social : 4, 5, 7) ; (3) l'acte et sa forme (2) ; (4) les dispenses et leurs preuves (3) ; (5) les délais et points de départ (portabilité, résiliation : 8) ; (6) ce que la convention ajoute (6) ; (7) le risque en cas d'erreur (8) ; (8) ce qui n'est pas relu.
+**Les volets du sujet, selon le cas.** (1) l'obligation et sa source (situations 1, 5, 6) ; (2) le montant ou le calcul (part patronale, 1,50 %, limites, forfait social : 4, 5, 7) ; (3) l'acte et sa forme (2) ; (4) les dispenses et leurs preuves (3) ; (5) les délais et points de départ (portabilité, résiliation : 8) ; (6) ce que la convention ajoute (6) ; (7) le risque en cas d'erreur (8).
 
-**La réponse courte.** La mutuelle d'entreprise est obligatoire pour tous les salariés, payée à moitié au moins par l'employeur ; la prévoyance est obligatoire pour les cadres (1,50 % sous le plafond) et souvent pour tous par la convention ; l'acte écrit et les demandes de dispense signées font l'exonération.
+**L'essentiel.** La mutuelle d'entreprise est obligatoire pour tous les salariés, payée à moitié au moins par l'employeur ; la prévoyance est obligatoire pour les cadres (1,50 % sous le plafond) et souvent pour tous par la convention ; l'acte écrit et les demandes de dispense signées font l'exonération.
 
-**Divergences à montrer.** Les deux pages Service-Public sur la durée des contrats courts (situation 3) ; la lecture de « priorité au décès » et la dérogation de branche au 1,50 % (avis d'un cabinet, pas une règle) ; Service-Public ne dit rien du référendum ni de la remise écrite, que L911-1 impose.
+**Divergences entre les sources.** Les deux pages Service-Public sur la durée des contrats courts (situation 3) ; la lecture de « priorité au décès » et la dérogation de branche au 1,50 % (avis d'un cabinet, pas une règle) ; Service-Public ne dit rien du référendum ni de la remise écrite, que L911-1 impose.
 
 Détail : [Mutuelle et prévoyance des salariés : règles détaillées](references/regles-detaillees.md). Méthode de mise en place : [Méthode : mettre en place la santé et la prévoyance en six étapes](references/methode-mise-en-place.md).
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Salarié couvert comme ayant droit (par exemple par son conjoint) par un autre régime de santé collectif et obligatoire : la dispense de droit de l'article D911-2 joue, que sa couverture d'ayant droit soit facultative ou obligatoire, et l'employeur ne peut pas la refuser au motif qu'elle est facultative (Cass. soc., 07/06/2023, n° 21-23.743, lu sur une copie, pas sur Légifrance). Le régime qui couvre le conjoint doit, lui, être collectif et obligatoire, ou être l'un des autres dispositifs admis (contrat de groupe Madelin, régime local d'Alsace-Moselle, Camieg, régimes des agents publics). La demande vient du salarié, à l'embauche, à la mise en place du régime ou à la date d'effet de l'autre couverture ([Service-Public Entreprendre, vérifié le 20/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F33754) ; [Service-Public, vérifié le 16/05/2024](https://www.service-public.gouv.fr/particuliers/vosdroits/F20740) ; lu le 25/12/2026).
+- La dispense demandée parce que le salarié est déjà couvert, comme ayant droit d'un autre régime ou par un contrat individuel, ne vaut que pour les frais de santé, pas pour l'incapacité, l'invalidité, le décès ni la retraite supplémentaire : si l'entreprise ou la branche a une prévoyance, il y reste affilié. Exception : l'acte qui la met en place (accord, décision unilatérale) peut prévoir une dispense qui vaut aussi pour la prévoyance, par exemple pour un CDD d'au moins 12 mois qui justifie d'une couverture souscrite ailleurs pour le même type de garanties ; l'employeur doit alors l'accepter. Autre cas : le salarié déjà présent quand une décision unilatérale lui demande une cotisation peut, par écrit, refuser aussi la prévoyance ([Service-Public, vérifié le 16/05/2024](https://www.service-public.gouv.fr/particuliers/vosdroits/F20740), lu le 25/12/2026 ; seule source officielle ouverte, Bulletin officiel de la Sécurité sociale inaccessible ce jour).
+- Portabilité : les ayants droit (conjoint, enfants) qui bénéficient effectivement des garanties à la date de fin du contrat restent couverts dans les mêmes conditions que l'ancien salarié. Celui-ci doit justifier auprès de l'organisme, à l'ouverture puis pendant tout le maintien, de sa prise en charge par l'assurance chômage (attestation disponible dans son espace France Travail) et le prévenir quand ses allocations cessent ; le courrier de fin de contrat de l'employeur peut le lui rappeler ([Service-Public, vérifié le 26/11/2025](https://www.service-public.gouv.fr/particuliers/vosdroits/F20744) ; L911-8, dernier alinéa et 5° ; lu le 25/12/2026).
+- Après la portabilité (loi Évin, article 4) : l'organisme doit envoyer à l'ancien salarié une proposition de maintien de la seule couverture santé, à titre individuel et à ses frais, au plus tard 2 mois après la fin de la portabilité, et l'ancien salarié a 6 mois après cette fin pour la demander (délais lus sur Service-Public seul, loi non ouverte sur Légifrance). Les garanties santé sont identiques, sans limite de durée ; le tarif est celui des salariés actifs la 1re année, au plus 25 % de plus la 2e, au plus 50 % de plus la 3e, puis libre ([Service-Public, vérifié le 26/11/2025](https://www.service-public.gouv.fr/particuliers/vosdroits/F20744) ; [réponse ministérielle, Journal officiel du 13/11/2018](https://questions.assemblee-nationale.fr/q15/15-13444QE.htm) ; lu le 25/12/2026).
+- Versement santé, calcul : le coefficient (105 % en CDI, 125 % en CDD ou mission) s'applique aussi à la part patronale réelle. Chaque mois, on prend la contribution mensuelle de l'employeur pour la catégorie du salarié et on la multiplie par le coefficient ; si elle est forfaitaire, on la proratise d'abord selon la durée de travail du contrat rapportée à la durée légale, sans dépasser 1. Le forfait de 22,27 € en 2026 (7,44 € en Alsace-Moselle), proratisé de la même façon, sert si cette contribution ne peut pas être déterminée. Il est aussi un plancher : avant coefficient, le montant retenu ne peut pas être inférieur à ce forfait proratisé (D911-8 ; [Service-Public Entreprendre, vérifié le 20/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F33754) ; lu le 25/12/2026).
+- Versement santé, non-cumul : il n'est pas dû au salarié qui bénéficie de la complémentaire santé solidaire, d'une couverture collective et obligatoire, y compris comme ayant droit (par exemple par le régime de son conjoint), ou d'une couverture financée en partie par une collectivité publique. Cela vaut aussi pour un contrat court ou un temps partiel jusqu'à 15 heures par semaine : il faut donc vérifier que le contrat responsable justifié par le salarié est bien individuel (L911-7-1, II).
+- Redressement réduit, calcul : les sommes à multiplier par 1,5 ou par 3 sont les contributions que l'employeur aurait dû verser, ou a versées en trop, pour les seuls salariés concernés ; ne pas y ajouter la part salariale. Le résultat est le montant du redressement lui-même, pas une assiette. Exemple : 4 salariés non couverts, 600 € de part patronale par an chacun, soit 2 400 € : redressement de 3 600 € ou de 7 200 €. Plafond : il ne peut pas dépasser les cotisations qui seraient dues sur toute la part patronale du régime ([L133-4-8, II, en vigueur depuis le 01/01/2016](https://www.legifrance.gouv.fr/codes/id/LEGIARTI000031667404/2026-11-29) ; [Bulletin officiel de la Sécurité sociale, § 670 à 690, copie](https://kohenavocats.com/bulletins-officiels/boss/protection-sociale-complementaire/) ; lu le 25/12/2026).
+- Contrôle de l'URSSAF, lettre d'observations : l'employeur dispose de 30 jours à compter de sa réception pour y répondre ; ce délai peut être porté à 60 jours s'il le demande et que l'URSSAF reçoit la demande avant la fin des 30 jours. Sans réponse de l'URSSAF, la prolongation est considérée comme acceptée. Elle n'est pas possible en cas de travail illégal constaté (Code de la sécurité sociale, articles L243-7-1 A et R243-59).
 
 ## Pièges fréquents
 
@@ -114,23 +210,12 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, jamais une date de lecture (« consultée le ») (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) ni un nom de
-   circulaire sans lien ; ce qui n'est pas relu en ligne le dit (« source à vérifier ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; jamais de valeur implicite, un fait manquant donne une question. Les garanties d'une convention ne se citent pas de mémoire.
+1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication ; un nom de circulaire ne suffit pas sans lien, et la date de relevé ou de vérification rendue par un outil se cite accolée au lien ; ce qui n'a pas été relu en ligne n'est jamais présenté comme vérifié.
+2. **Ne rien inventer** : jamais de valeur implicite pour un fait manquant ; une hypothèse retenue faute de fait est dite comme telle. Les garanties d'une convention ne se citent pas de mémoire, elles se lisent dans son texte.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`) : ici, le plafond de la Sécurité sociale 2027 (48 900 €, arrêté du 18/11/2026), qui change le 1,50 %, les limites et la sanction au 01/01/2027.
 
-**Dans chaque réponse, en plus.** Faire les calculs en entier (1,50 % sous le plafond, limites, forfait social, versement santé, durée de portabilité) avec le plafond de l'année concernée.
+Les calculs qui dépendent du plafond (1,50 %, limites, sanction) se font avec celui de l'année concernée.
 
-« Plan d'action d'abord » et l'ordre des étapes sont de bonnes habitudes, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Avec l'abonnement (si les outils sont branchés)
 
@@ -144,7 +229,7 @@ Les outils lisent ; ils ne contrôlent ni l'acte ni le contrat d'assurance, ne c
 
 ## Sans abonnement
 
-Toute la fiche reste utile : règles, calculs avec le plafond indiqué, pièges, méthode. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Toute la fiche reste utile : règles, calculs avec le plafond indiqué, pièges, méthode. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) ; son statut ne se renforce ni ne s'affaiblit : une estimation à confirmer ou une règle non relue ne devient pas une règle vérifiée. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -155,13 +240,13 @@ La convention collective (IDCC) et l'effectif enregistrés dans la mémoire d'en
 | Usage | Attitude | Outils |
 | --- | --- | --- |
 | Question simple (« mon CDD peut-il refuser la mutuelle ? ») | La règle, la preuve à garder, le lien | aucun |
-| Objectif précis (« combien pour la prévoyance de mon cadre à 5 000 € ? ») | Le calcul en entier, avec le plafond de l'année | `originskill_parametres_sociaux` |
+| Objectif précis (« combien pour la prévoyance de mon cadre à 5 000 € ? ») | Le calcul, avec le plafond de l'année | `originskill_parametres_sociaux` |
 | Suivre une méthode (« aide-moi à mettre en place la mutuelle ») | Les six étapes ; la personne choisit le rythme | selon l'étape |
-| Explorer (« accord ou décision unilatérale ? ») | Avantages et limites de chaque voie, sans trancher ni recommander d'organisme | aucun |
+| Explorer (« accord ou décision unilatérale ? ») | Avantages et limites de chaque voie, sans recommander d'organisme | aucun |
 
 ## Documents
 
-La fiche ne produit aucun fichier et n'envoie rien. Un projet de décision unilatérale, de formulaire de dispense ou de lettre aux salariés s'écrit dans la réponse ; le LLM ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à signer ».
+La fiche ne produit aucun fichier et n'envoie rien. Un projet de décision unilatérale, de formulaire de dispense ou de lettre aux salariés s'écrit dans la réponse ; l'assistant ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à signer ».
 
 ## Ce qui n'est pas relevé
 

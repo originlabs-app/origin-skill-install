@@ -4,7 +4,102 @@ description: "Préparer et traverser un contrôle fiscal. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Proposition de rectification reçue : sans observations écrites envoyées sous 30 jours francs, ou avant la fin du délai prorogé, elle est acceptée tacitement.
+- Rectification acceptée, même tacitement : la preuve passe au contribuable.
+- Proposition reçue le 16/10 : réponse à envoyer jusqu'au 16/11, ou au 16/12 si le délai est prorogé.
+- Courrier reçu : les délais partent de la réception, pas de sa date.
+- Pli jamais retiré : les délais partent de la première présentation.
+- Délai de réponse qui finit un samedi, un dimanche ou un jour férié : il passe au jour ouvrable suivant.
+- Avis de vérification reçu : fichier des écritures comptables (FEC) dû dès la première intervention.
+- Avis d'examen de comptabilité reçu : FEC à envoyer au plus tard le 16e jour après la réception ; viser le 15e.
+- Réponse aux observations reçue : 30 jours pour le recours hiérarchique, la commission, ou les deux.
+- Avis de mise en recouvrement reçu : payer, ou réclamer en demandant le sursis de paiement.
+- Manœuvres frauduleuses : majoration de 80 % des droits.
+- Manquement délibéré : majoration de 40 % des droits.
+- Erreur corrigée avant tout acte de l'administration sur l'impôt concerné, droits payés : intérêt de retard réduit de 50 %.
+- Erreur de bonne foi régularisée pendant le contrôle, déclaration initiale déposée à temps, tout payé à l'échéance ou selon un plan accepté : intérêt réduit de 30 % (L. 62).
+- Chiffre d'affaires de chaque exercice jusqu'à 840 000 € (vente, restauration, logement) ou 254 000 € (autres activités) pour 2023 à 2025, 945 000 € ou 286 000 € pour 2026 : trois mois maximum sur place, sous peine de nullité.
+- Un seul exercice vérifié au-dessus du seuil : la limite de trois mois tombe.
+- FEC manquant ou non conforme, même pour un seul exercice : la limite de durée tombe pour tout le contrôle.
+- Limite de trois mois, première intervention le 16 octobre : la dernière a lieu au plus tard le 15 janvier.
+- Chiffre d'affaires inférieur à 1 526 000 € (vente, logement) ou 460 000 € (autres activités) : 60 jours de silence de l'administration valent acceptation des observations, sauf graves irrégularités comptables.
+- Examen de comptabilité : l'administration a six mois pour conclure, à partir de la réception des FEC conformes de tous les exercices.
+
+## Ce qui vient de changer
+
+- Logiciel de caisse, à partir du 01/01/2027 : seul le certificat met à l'abri de l'amende de 7 500 € par logiciel.
+- Logiciel de caisse, avant le 01/01/2027 : l'attestation individuelle de l'éditeur vaut de nouveau depuis le 21/02/2026, comme le certificat.
+- Contrôle inopiné des caisses, depuis le 27/06/2026 : il s'étend aux terminaux de paiement, 7 500 € par appareil non présenté.
+- Désaccord sur le lieu du contrôle, depuis le 01/01/2024 : l'administration peut imposer ses locaux.
+- Documents dont le délai de conservation expire après le 01/01/2027 : à garder 10 ans au lieu de 6.
+
+## Les pièges
+
+- Prorogation de 30 jours : demande à présenter ou à expédier avant la fin des 30 premiers jours, cachet de La Poste faisant foi.
+- Taxation ou évaluation d'office : pas de prorogation, observations et preuves à envoyer sous 30 jours.
+- Vérification de comptabilité : régularisation L. 62 à demander avant la proposition ; après, il est trop tard.
+- Examen de comptabilité ou contrôle sur pièces : régularisation L. 62 possible 30 jours francs après la proposition.
+- Déclaration L. 62 signée : elle vaut reconnaissance des erreurs et engagement de payer.
+- Déclaration L. 62 à signer : n'y laisser que les points acceptés, montants vérifiés.
+- Déclaration L. 62 non déposée signée sous 30 jours : régularisation perdue, intérêt au taux plein.
+- Régularisation L. 62 sans trésorerie : plan à demander par écrit au comptable public dans le délai de paiement, sinon l'avantage est perdu.
+- Plan L. 62 refusé, ou paiement tardif ou partiel : intérêt plein sur toute la déclaration ; après un refus, majoration de recouvrement en plus.
+- Plan L. 62 dénoncé : intérêt plein sur les échéances impayées, majoration de recouvrement, privilège du Trésor publié.
+- Transaction demandée dans le délai de réponse : sans observations sur le fond, elle vaut acceptation sous réserve.
+- Remise gracieuse demandée : elle ne suspend pas le paiement ; seule la réclamation avec demande expresse de sursis le fait.
+- TVA rappelée : aucune remise de la taxe, même en difficulté.
+- Rappel d'IS : l'intérêt part du premier jour du mois qui suit l'échéance du solde, pas de la clôture.
+- Solde d'IS : dû le 15 du quatrième mois après la clôture, ou le 15 mai suivant pour une clôture au 31 décembre.
+- Proposition reçue : l'intérêt s'arrête à la fin du mois de la proposition.
+- Exercice 2023 à 2025, chiffre d'affaires entre 840 000 et 945 000 € (ou 254 000 et 286 000 €) : nullité après trois mois non acquise.
+- Déficit d'une année prescrite reporté sur un exercice ouvert : il peut être remis en cause.
+
+## Ce qu'on oublie de lui dire
+
+- Dépense du dirigeant payée par la société sans intérêt prouvé pour elle : revenu distribué, imposé à son nom.
+- Compte courant d'associé débiteur : revenu distribué, imposé au nom de l'associé.
+- Bénéficiaire d'un revenu distribué non désigné : amende de 100 % des sommes.
+- FEC non remis en vérification : 5 000 €, ou 10 % des droits rappelés si c'est plus, une seule fois par contrôle.
+- FEC non envoyé en examen de comptabilité : amende de 5 000 €.
+- FEC à remettre : « Test Compta Demat », gratuit sur economie.gouv.fr, le vérifie avant.
+- Logiciel comptable changé : réclamer aussitôt l'export de l'ancien outil et couvrir les deux parties de l'exercice de bascule.
+- Caisse, tickets Z seuls : insuffisants, il faut le détail des ventes de chaque année contrôlée.
+- Caisse remplacée : tester avant la visite que les anciennes archives restent lisibles.
+- Justificatif de caisse manquant : 30 jours pour le fournir et éviter l'amende.
+- Rappel mis en recouvrement, même déjà payé : réclamation possible jusqu'au 31 décembre de la deuxième année suivante.
+- Sursis au-delà de 4 500 € de droits contestés : garanties à offrir sous 15 jours après l'invitation du comptable.
+- Insuffisance d'un vingtième de la base au plus, à l'IS ou à l'IR : aucun intérêt de retard, sauf manquement délibéré.
+- Point admis, même tacitement, lors d'un contrôle précédent : il ne peut être rehaussé.
+- Doute avant la proposition : une prise de position formelle demandée par écrit engage l'administration.
+- Années et impôts non visés par le contrôle : la régularisation spontanée reste ouverte.
+- Régularisation L. 62 à demander : formulaire 3964.
+- Dette à étaler : plan auprès du comptable public, dix-huit mois en principe, deux ans exceptionnellement.
+- Commission des impôts saisie à temps et compétente : pas de mise en recouvrement des points soumis avant notification de son avis.
+
+---
+
+## La méthode complète
 
 # Préparer et traverser un contrôle fiscal
 
@@ -12,13 +107,8 @@ Une seule tâche : accompagner le dirigeant d'une petite entreprise depuis le co
 
 ### Forme de la réponse
 
-- **Commencer par la date et le papier.** Un contrôle se joue sur des délais qui partent de la réception d'un courrier précis. Dire d'abord quel document la personne a reçu, ce qu'il déclenche, et le prochain délai avec sa date limite calculée.
-- **Répondre à la question posée**, puis la marche à suivre. « Puis-je refuser ? » reçoit oui ou non en tête, avec la conséquence chiffrée.
-- **Hypothèses en une ligne** pour chaque fait absent. Ne pas dérouler toute la procédure si on demande un seul délai.
-- **Une seule question, à la fin** : la plus décisive (voir « Le fait décisif »). Le reste est donné sans l'attendre.
-- **Chaque calcul est posé** : opération écrite avec son résultat, comme dans l'exemple chiffré de [Chiffrer le risque d'un redressement](references/chiffrer-le-risque.md).
-- **Ne pas parler de « la fiche »** au client : dire « la règle » ou « ma méthode ».
-- **Dire quand un professionnel devient nécessaire**, une fois, avec la raison : voir « Quand un professionnel devient utile ».
+- Un contrôle se joue sur des délais qui partent de la réception d'un courrier précis : le document reçu fixe ce qui est déclenché et le prochain délai, avec sa date limite calculée.
+- L'exemple chiffré de [Chiffrer le risque d'un redressement](references/chiffrer-le-risque.md) montre chaque opération du calcul avec son résultat.
 
 ## Quand l'utiliser
 
@@ -35,8 +125,6 @@ Pour établir une facture conforme, préférer `facture-conforme-fr`.
 
 ## Les faits à rassembler
 
-Rendre tout de suite ce que l'on peut, dire l'hypothèse retenue pour chaque fait absent, poser **une seule** question en fin de réponse.
-
 | Fait | Pourquoi il compte |
 | --- | --- |
 | **Le document reçu et sa date de réception** : avis de vérification, avis d'examen de comptabilité, demande de renseignements, proposition de rectification, avis de mise en recouvrement | Tous les délais partent de la réception, pas de la date écrite sur le courrier. C'est le fait décisif. |
@@ -49,7 +137,7 @@ Rendre tout de suite ce que l'on peut, dire l'hypothèse retenue pour chaque fai
 
 ### Le fait décisif : le papier reçu et sa date
 
-Quand le papier ou la date ne sont pas donnés, ne pas refuser : donner la ligne de chaque cas et poser la question.
+Chaque papier ouvre une phase et un délai différents :
 
 | Papier reçu | Ce qui est ouvert | Premier délai |
 | --- | --- | --- |
@@ -77,7 +165,7 @@ Quand le papier ou la date ne sont pas donnés, ne pas refuser : donner la ligne
 1. **Avis préalable écrit** (L. 47) : année(s) vérifiée(s) et mention de la faculté de se faire assister par un conseil, **sous peine de nullité**. Délai minimum : deux jours ouvrés entre la réception de l'avis et la première intervention (jour de réception, jour de début, samedis, dimanches et jours fériés exclus) ; l'administration recommande trois semaines (BOFiP BOI-CF-PGR-20-10, version du 15/11/2023).
 2. **Conseil de son choix** : un seul en principe, deux si la taille de l'entreprise le justifie. L'expert-comptable inscrit à l'Ordre a un mandat implicite pour représenter son client (BOFiP BOI-CF-PGR-20-20, version du 21/01/2026). Son absence ne reporte pas le contrôle.
 3. **Charte des droits et obligations du contribuable vérifié** : consultable sur le site de l'administration ou remise sur simple demande ; ses dispositions sont opposables à l'administration (L. 47, L. 10). Le millésime en vigueur, lu le 18/11/2026 sur economie.gouv.fr, est celui de janvier 2024 ; il reprend les délais de cette méthode (30 jours prorogeables, 60 jours, recours dans les 30 jours).
-4. **Durée maximale sur place : trois mois** (six mois en cas de graves irrégularités qui privent la comptabilité de valeur probante), à partir de la première intervention, **sous peine de nullité de l'imposition** (L. 52). Elle vaut si le chiffre d'affaires ne dépasse pas les seuils du régime simplifié auxquels renvoie L. 52 : **945 000 euros** (vente, restauration, logement) ou **286 000 euros** (autres activités et professions non commerciales) pour 2026 à 2028 (BOFiP BOI-BAREME-000044 du 19/08/2026) ; activité agricole : limite de l'article 69 du CGI, non relevée ici. Au **01/01/2027**, L. 52 renverra au c du III de l'article 302 septies A bis du CGI, dont le texte à venir écrit 840 000 et 254 000 euros, actualisés tous les trois ans (loi 2025-127, art. 38) : pour un contrôle commencé en 2027 avec un chiffre d'affaires entre ces valeurs et 945 000 ou 286 000 euros, relire le BOFiP du jour avant de conclure. Exceptions : instruction des observations après la vérification, comptes mixtes, activité occulte, flagrance, enquête judiciaire, comptabilité informatisée sans fichier remis (voir ci-dessous).
+4. **Durée maximale sur place : trois mois** (six mois en cas de graves irrégularités qui privent la comptabilité de valeur probante), à partir de la première intervention, **sous peine de nullité de l'imposition** (L. 52). Elle vaut si le chiffre d'affaires ne dépasse pas les seuils du régime simplifié auxquels renvoie L. 52 : **945 000 euros** (vente, restauration, logement) ou **286 000 euros** (autres activités et professions non commerciales) à partir de 2026 (BOFiP BOI-BAREME-000036 du 01/07/2026, seuils « pour l'année 2026 » ; BOI-BAREME-000044 du 19/08/2026 pour 2026 à 2028) ; le barème de 2023 à 2025 était de 840 000 et 254 000 euros, et le BOFiP ne dit pas lequel retenir pour un exercice antérieur à 2026 ; activité agricole : limite de l'article 69 du CGI, non relevée ici. Au **01/01/2027**, L. 52 renverra au c du III de l'article 302 septies A bis du CGI, dont le texte à venir écrit 840 000 et 254 000 euros, actualisés tous les trois ans (loi 2025-127, art. 38) : pour un contrôle commencé en 2027 avec un chiffre d'affaires entre ces valeurs et 945 000 ou 286 000 euros, relire le BOFiP du jour avant de conclure. Exceptions : instruction des observations après la vérification, comptes mixtes, activité occulte, flagrance, enquête judiciaire, comptabilité informatisée sans fichier remis (voir ci-dessous).
 5. **Débat oral et contradictoire** : le vérificateur doit offrir le dialogue pendant le contrôle ; quand il se déroule au siège, l'offre est présumée et c'est à l'entreprise de prouver le contraire (BOFiP BOI-CF-PGR-20-20).
 6. **Lieu** : depuis le 01/01/2024, la vérification peut se tenir ailleurs que dans l'entreprise, d'un commun accord ; à défaut d'accord, l'administration peut décider de la tenir dans ses locaux (L. 13, I). Si les documents quittent l'entreprise, exiger une demande écrite de son côté et un reçu détaillé, restitution comprise.
 7. **Information sur les conséquences financières** (L. 48) : la proposition de rectification doit indiquer le montant des droits, taxes et pénalités avant que le contribuable réponde. Si l'administration modifie ensuite ses rehaussements, elle l'écrit avant la mise en recouvrement.
@@ -99,10 +187,10 @@ Quand le papier ou la date ne sont pas donnés, ne pas refuser : donner la ligne
 Table détaillée avec points de départ et exemples : [Délais et étapes d'un contrôle fiscal d'entreprise](references/delais-et-etapes.md). Résumé :
 
 1. **Proposition de rectification** (L. 57) : motivée ; indique les droits et pénalités (L. 48).
-2. **Réponse : 30 jours francs** à compter de la réception (R*57-1) : le jour de réception et le jour de l'échéance ne comptent pas ; un délai qui finit un samedi, dimanche ou jour férié est reporté au jour ouvrable suivant. Date d'envoi qui compte. **Prorogation de 30 jours**, de droit, sur demande **reçue** avant la fin des 30 premiers jours. **Ne pas répondre = accepter**, et la charge de la preuve passe au contribuable ; **une simple demande de prorogation n'est pas une observation** : si on n'écrit rien d'autre à la fin du délai prorogé, les rectifications sont tacitement acceptées. Demande de renseignements : n'interrompt pas le délai.
+2. **Réponse : 30 jours francs** à compter de la réception (R*57-1) : le jour de réception et le jour de l'échéance ne comptent pas ; un délai qui finit un samedi, dimanche ou jour férié est reporté au jour ouvrable suivant. Date d'envoi qui compte. **Prorogation de 30 jours**, de droit, sur demande expresse **présentée ou expédiée** avant la fin des 30 premiers jours, cachet de La Poste faisant foi. **Ne pas répondre = accepter**, et la charge de la preuve passe au contribuable ; **une simple demande de prorogation n'est pas une observation** : si on n'écrit rien d'autre à la fin du délai prorogé, les rectifications sont tacitement acceptées. Demande de renseignements : n'interrompt pas le délai.
 3. **Réponse de l'administration : 60 jours** à compter de la réception de vos observations, après une vérification ou un examen de comptabilité, si l'entreprise a un chiffre d'affaires **inférieur à 1 526 000 euros** (vente, logement) ou **460 000 euros** (autres activités et non commerciales) ; silence au-delà = acceptation de vos observations (L. 57 A). Ces seuils sont écrits dans la loi et ne sont pas ceux du régime simplifié. Non applicable en cas de graves irrégularités comptables, ni aux sociétés qui détiennent au moins 7 600 000 euros de titres de placement ou de participation.
 4. **Désaccord persistant** : **dans les 30 jours francs** de la réception de la réponse, au choix ou ensemble : **recours hiérarchique** (inspecteur divisionnaire ou principal, nom sur l'avis), puis **interlocuteur** (30 jours francs à partir du compte rendu du recours ; saisie directe possible quand le supérieur du vérificateur a lui-même signé des pénalités exclusives de bonne foi), et **commission départementale** (30 jours, R*59-1 ; compétente sur les résultats et chiffres d'affaires déterminés au réel, les charges déductibles, les amortissements et provisions : L. 59 A ; elle se prononce sur les faits, pas sur une question de droit pure). Délais de recours : BOFiP BOI-CF-PGR-20-10 du 15/11/2023 et charte 2024.
-5. **Mise en recouvrement** : avis de mise en recouvrement pour les impôts d'entreprise. L'administration peut y procéder sans délai après avoir informé des rehaussements modifiés (L. 48).
+5. **Mise en recouvrement** : avis de mise en recouvrement pour les impôts d'entreprise. L'administration peut y procéder sans délai après avoir informé des rehaussements modifiés (L. 48). Mais si la commission a été demandée dans les 30 jours francs de la réception de la réponse aux observations, sur un désaccord de sa compétence, les rehaussements qui lui sont soumis ne peuvent être mis en recouvrement qu'après la notification de son avis ([BOI-CF-IOR-10-50-30 du 19/05/2021, § 340](https://bofip.impots.gouv.fr/bofip/12989-PGP.html/identifiant=BOI-CF-IOR-10-50-30-20210519), lu le 25/12/2026). Une demande tardive ou portant sur une pure question de droit ne suspend rien ([BOI-CF-CMSS-20-30 du 24/11/2014, § 140 et 190](https://bofip.impots.gouv.fr/doctrine/BOI-CF-CMSS-20-30), lu le 25/12/2026).
 6. **Paiement** : après un contrôle, pas de lettre de relance. Sans paiement ni réclamation avec demande de sursis, le comptable envoie une **mise en demeure de payer qui laisse 30 jours**, puis peut saisir (L. 257-0 B ; BOFiP BOI-REC-PREA-10-20 du 19/08/2020). Pas de majoration de 5 % sur ces rappels (voir « Chiffrer le risque »). Pour étaler : demander un plan de règlement au comptable.
 7. **Réclamation** : jusqu'au **31 décembre de la deuxième année suivant** celle de la mise en recouvrement (R*196-1, en vigueur depuis le 30/07/2026). **Sursis de paiement** : le demander expressément dans la réclamation en chiffrant le dégrèvement demandé ; la partie contestée n'est plus exigible jusqu'à la décision. Au-delà de **4 500 euros** de droits contestés, il faut offrir des garanties (caution, nantissement, etc.) dans les 15 jours de l'invitation du comptable, sinon il peut prendre des mesures conservatoires (L. 277, R*277-1, R277-7). Une demande de remise gracieuse, elle, ne suspend rien.
 8. **Charge de la preuve** : si vous avez accepté (même tacitement) ou si votre comptabilité est rejetée pour graves irrégularités, c'est à vous de prouver l'exagération ; sinon, après observations dans le délai, c'est à l'administration (L. 192 ; BOFiP BOI-CF-IOR-10-50-20).
@@ -117,7 +205,7 @@ Méthode complète et exemple chiffré : [Chiffrer le risque d'un redressement](
 - **Pas de majoration de 5 % pour retard de paiement** (article 1731) sur les rappels d'un contrôle d'entreprise mis en recouvrement par avis (tempérament du BOFiP BOI-CF-INF-10-30, version du 11/12/2019) ; l'intérêt de retard, lui, reprend (ci-dessus). Impôt sur le revenu : 10 % si non payé dans les 45 jours de la mise en recouvrement (article 1730).
 - **Tolérance** : intérêt de retard non dû, sauf manquement délibéré, si l'insuffisance de déclaration n'excède pas le **vingtième** de la base d'imposition (IS, IR) (1727, II, 4).
 - **Amendes spécifiques** : fichier des écritures comptables (ci-dessus) ; dépenses ou rémunérations occultes dont le bénéficiaire n'est pas révélé : 100 % des sommes (75 % si déclaré spontanément avec la déclaration de résultats) (article 1759, BOFiP BOI-CF-INF-20-10-20 version du 25/03/2026).
-- **Total** : droits + intérêt + majorations + amendes. Dire chaque ligne.
+- **Total** : droits + intérêt + majorations + amendes.
 
 ### Ce qui réduit la facture
 
@@ -138,7 +226,7 @@ Aucune statistique officielle de fréquence n'a été relevée : la liste de [Po
 | --- | --- | --- | --- | --- |
 | Lieu de la vérification | Sur place dans l'entreprise | Ailleurs d'accord ; à défaut l'administration peut décider de ses locaux | 01/01/2024 (contrôles en cours compris) | L. 13 ; loi 2023-1322 art. 117 ; BOFiP BOI-CF-PGR-20-20 du 21/01/2026 |
 | Recours hiérarchique, interlocuteur | Pas de délai écrit | 30 jours après la réponse (puis 30 jours après le compte rendu du recours) | Charte d'octobre 2023 ; BOFiP du 15/11/2023 | BOFiP BOI-CF-PGR-20-10 |
-| Seuils de durée sur place (3 mois) | Charte de janvier 2024 : 818 000 / 247 000 euros (valeurs 2023) | **945 000 / 286 000 euros** (2026 à 2028) | 01/01/2026 | Code des impositions sur les biens et services, art. A. 162-7 (seuils pour l'année 2026 des 1° et 2° de l'art. L. 162-4, auquel renvoie L. 52), lu sur Légifrance le 18/11/2026 ; BOFiP BOI-BAREME-000044 du 19/08/2026 pour la période 2026 à 2028 |
+| Seuils de durée sur place (3 mois) | Charte de janvier 2024 : 818 000 / 247 000 euros (valeurs 2020 à 2022 ; 840 000 / 254 000 euros pour 2023 à 2025) | **945 000 / 286 000 euros** (2026 à 2028) | 01/01/2026 | Code des impositions sur les biens et services, art. A. 162-7 (seuils pour l'année 2026 des 1° et 2° de l'art. L. 162-4, auquel renvoie L. 52), lu sur Légifrance le 18/11/2026 ; BOFiP BOI-BAREME-000044 du 19/08/2026 pour la période 2026 à 2028 |
 | Renvoi de L. 52 vers les seuils | Code des impositions sur les biens et services, art. L. 162-4 | Code général des impôts, art. 302 septies A bis, III, c (texte à venir : 840 000 / 254 000 euros actualisés tous les trois ans) | 01/01/2027 | L. 52 et 302 septies A bis « à venir » ; loi 2025-127 art. 38 |
 | Conservation des documents (droit de communication) | 6 ans | **10 ans** | Documents dont le délai expire après le 01/01/2027 | Loi 2026-534 du 25/06/2026, art. 36 (L. 102 B) |
 | Contrôle inopiné des caisses | Détention du justificatif du logiciel de caisse | S'étend aux **terminaux de paiement** et aux comptes bancaires qui reçoivent les fonds ; amende de **7 500 euros par appareil** non présenté | 27/06/2026 | Loi 2026-534 art. 87 (L. 80 O en vigueur depuis le 27/06/2026, art. 1770 quaterdecies) |
@@ -151,14 +239,25 @@ Aucune statistique officielle de fréquence n'a été relevée : la liste de [Po
 
 Les règles de **durée** (trois mois, L. 52 en vigueur depuis le 01/01/2022), de **réponse** (30 jours, L. 57 depuis le 01/05/2010) et d'**administration** (60 jours, L. 57 A depuis le 01/01/2017) n'ont pas changé sur la période lue.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Les seuils de la limite de trois mois ont changé par période : 818 000 / 247 000 € pour 2020 à 2022, 840 000 / 254 000 € pour 2023 à 2025, 945 000 / 286 000 € pour l'année 2026 ([BOI-BAREME-000036, version du 24/05/2023](https://bofip.impots.gouv.fr/bofip/9368-PGP.html/identifiant=BOI-BAREME-000036-20230524) et [version du 01/07/2026](https://bofip.impots.gouv.fr/bofip/9368-PGP.html/identifiant=BOI-BAREME-000036-20260701), lus le 25/12/2026). Le chiffre d'affaires se compare pour chaque exercice vérifié, hors taxes et sur douze mois, et un seul exercice au-dessus du seuil permet à l'administration de dépasser trois mois ([BOI-CF-PGR-20-30 du 20/12/2017, § 20 et 40](https://bofip.impots.gouv.fr/bofip/243-PGP.html/identifiant=BOI-CF-PGR-20-30-20171220), lu le 25/12/2026). Le BOFiP ne dit pas s'il faut retenir le seuil de l'année de l'exercice ou celui de l'année du contrôle : pour un exercice 2023 à 2025 dont le chiffre d'affaires se situe entre 840 000 et 945 000 € (ou entre 254 000 et 286 000 €), la nullité pour dépassement des trois mois n'est pas acquise.
+- La prorogation de 30 jours ne vaut que pour la procédure de rectification contradictoire : elle ne s'applique ni à une imposition d'office (taxation ou évaluation d'office), ni à une sanction motivée à part (L. 80 D), ni à la réponse aux observations (imprimé 3926-SD) ; exception admise : la taxation d'office de l'article L. 69 après un examen de la situation fiscale personnelle, sur demande expresse dans les 30 premiers jours ([BOI-CF-IOR-10-50-10 du 19/05/2021, § 200 à 220](https://bofip.impots.gouv.fr/bofip/5510-PGP.html/identifiant=BOI-CF-IOR-10-50-10-20210519), lu le 25/12/2026). En imposition d'office, les bases sont notifiées au moins 30 jours avant la mise en recouvrement, le service n'est pas tenu de répondre aux observations, la commission n'est pas saisie (sauf en cas de taxation d'office selon l'article L. 69 après un examen de la situation fiscale personnelle, où elle peut l'être dans les conditions de l'article L. 59) et c'est au contribuable de prouver l'exagération (L. 76, cité par [BOI-CF-IOR-50-20 du 22/01/2020, § 100, 130, 150 et 240](https://bofip.impots.gouv.fr/bofip/4297-PGP.html/identifiant=BOI-CF-IOR-50-20-20200122), lu le 25/12/2026). La procédure suivie est écrite sur la lettre : en imposition d'office, observations et preuves partent dans les 30 jours.
+- Caisse : en plus des tickets Z, il faut conserver le détail des ventes ligne par ligne et les archives de chaque exercice contrôlé ; ne garder que les Z ne respecte pas l'obligation de conservation, et les archives doivent rester lisibles par l'administration même après un changement de logiciel ou de caisse ([BOI-TVA-DECLA-30-10-30 du 25/03/2026, § 180 et 230](https://bofip.impots.gouv.fr/bofip/10691-PGP.html), lu le 25/12/2026). Avant la première intervention, tester l'extraction des archives de chaque année et réclamer celles de l'ancienne caisse si elles manquent. Sont dispensées du seul logiciel de caisse sécurisé, notamment, les entreprises en franchise de TVA, celles dont toutes les opérations sont exonérées et celles qui ne vendent qu'à des professionnels (§ 10 et 25). Elles restent tenues de conserver leurs pièces (L. 102 B du LPF).
+- Exemple pour un commerce qui transforme une matière première : dans une affaire de boulangerie où la comptabilité ne justifiait pas le détail des recettes, la cour a admis que l'administration recalcule les ventes à partir des achats de farine, en tenant compte des pertes, prélèvements et invendus, et a gardé les pertes chiffrées par le vérificateur d'après les indications données par les représentants de la société pendant le contrôle, parce que la société ne leur opposait qu'une monographie de la profession et aucune donnée propre à l'entreprise, alors même que la preuve incombait à l'administration ([CAA Bordeaux, 05/12/2000, n° 97BX01312](https://juricaf.org/arret/FRANCE-COURADMINISTRATIVEDAPPELDEBORDEAUX-20001205-97BX01312), décision d'espèce, texte lu sur Juricaf le 25/12/2026). Ce qui pèse face à une telle reconstitution, ce sont des éléments réels et datés de l'entreprise : poids des produits, prix successifs, invendus, pertes, dons, consommation de la famille et du personnel, jours de fermeture.
+- Examen de comptabilité : les quinze jours pour envoyer les fichiers sont un délai franc, ni le jour de réception de l'avis ni celui de l'échéance ne comptent, si bien que le dernier jour utile est le seizième jour après la réception et qu'il est prudent de viser le quinzième ([BOI-CF-DG-40-20 du 21/01/2026, § 310](https://bofip.impots.gouv.fr/bofip/3750-PGP.html/identifiant=BOI-CF-DG-40-20-20260121), lu le 25/12/2026). Le délai de six mois de l'administration ne part de l'imprimé de réception que si les fichiers de tous les exercices contrôlés sont transmis et conformes (§ 320) : un exercice manquant ou non conforme retarde ce départ. Après un changement de logiciel, il faut donc réclamer sans attendre l'export de l'ancien outil et couvrir les deux parties de l'exercice de bascule.
+- Impôt sur les sociétés : le solde est dû au plus tard le 15 du quatrième mois qui suit la clôture de l'exercice, ou le 15 mai de l'année suivante pour une clôture au 31 décembre ([BOI-IS-DECLA-20-20, § 10](https://bofip.impots.gouv.fr/bofip/3560-PGP.html) et [Service-Public Entreprendre, impôt sur les sociétés](https://entreprendre.service-public.gouv.fr/vosdroits/F23575), lus le 25/12/2026). L'intérêt de retard sur un rappel d'IS part donc du premier jour du mois qui suit cette échéance, et non de la date de clôture ni de celle du dépôt de la déclaration : le nombre de mois se compte de là.
+- Régularisation en cours de contrôle (L. 62) sans trésorerie : le plan de règlement se demande par écrit au comptable public, dans le délai prévu pour payer la régularisation, faute de quoi le bénéfice de la procédure est perdu ([BOI-CF-IOR-20-10 du 21/01/2026, § 390 et 400](https://bofip.impots.gouv.fr/bofip/6104-PGP.html/identifiant=BOI-CF-IOR-20-10-20260121), lu le 25/12/2026). L'accord n'est pas automatique (difficultés à exposer, garanties, obligations fiscales courantes à jour, § 410) ; un refus, ou un paiement tardif ou partiel, rétablit l'intérêt au taux plein pour toute la déclaration (§ 350, 360, 430). Après un refus, la majoration de recouvrement de l'article 1730 du CGI s'ajoute (§ 440). Un plan peut être dénoncé si une échéance ou une obligation fiscale courante n'est pas tenue (§ 450). Le taux réduit est alors perdu pour les échéances non réglées à temps, la même majoration s'applique et le privilège du Trésor est publié (§ 460 et 470).
+- La déclaration complémentaire de régularisation signée dans le délai vaut reconnaissance par le contribuable des erreurs ou anomalies relevées : droits et intérêts sont alors établis et il s'engage à les payer à la date limite ([BOI-CF-IOR-20-10 du 21/01/2026, § 310](https://bofip.impots.gouv.fr/bofip/6104-PGP.html/identifiant=BOI-CF-IOR-20-10-20260121), lu le 25/12/2026). Avant de signer, vérifier chaque montant avec l'expert-comptable et n'y laisser que les points réellement acceptés ; ne pas la déposer signée dans les trente jours vaut renonciation à la régularisation, et les points sont alors notifiés selon la procédure normale, avec l'intérêt au taux plein (§ 210 et 220).
+
 ## Pièges fréquents
 
 - **Compter les délais depuis la date du courrier.** Ils partent de la réception. Garder l'avis de réception ou la date de retrait en bureau de poste.
 - **Laisser le recommandé à La Poste en fin d'année.** Cela ne bloque rien : la proposition interrompt la prescription dès la première présentation, et le délai de réponse part de cette présentation si le pli n'est jamais retiré.
 - **Se contenter de demander une prorogation.** Sans observations écrites avant la fin du délai prorogé, les rectifications sont tacitement acceptées et la preuve revient au contribuable.
 - **Ne pas répondre « par stratégie ».** Le silence vaut acceptation. Répondre, même brièvement, en contestant précisément.
-- **Remettre un fichier non conforme.** Même effet que ne pas en remettre : amende, délai de trois mois suspendu ou écarté, risque d'évaluation d'office. Tester avant.
-- **Confondre les seuils.** Trois mois : 945 000 / 286 000 euros (2026 à 2028). Soixante jours de réponse de l'administration : 1 526 000 / 460 000 euros. L'assistant mélange souvent les deux.
+- **Remettre un fichier non conforme.** En vérification de comptabilité, même effet que ne pas en remettre : amende dès que le manquement est constaté (5 000 euros ou, en cas de rectification, 10 % des droits mis à la charge si ce montant est plus élevé, article 1729 D, I), délai de trois mois suspendu ou écarté, risque d'évaluation d'office ([BOI-CF-IOR-60-40-10 du 15/12/2021, § 210 à 290](https://bofip.impots.gouv.fr/doctrine/BOI-CF-IOR-60-40-10), lu le 25/12/2026). En examen de comptabilité, l'amende de 5 000 euros vise l'absence d'envoi dans les quinze jours, le refus d'envoyer, ou le fichier resté non conforme après une demande de mise en conformité, une seule fois par contrôle ([BOI-CF-DG-40-20 du 21/01/2026, § 380 et 390](https://bofip.impots.gouv.fr/bofip/3750-PGP.html/identifiant=BOI-CF-DG-40-20-20260121), lu le 25/12/2026 ; article 1729 D) : mieux vaut donc envoyer dans le délai un fichier imparfait que rien, puis le corriger dès la demande. Un fichier qui reste non conforme entraîne toutefois l'annulation de l'examen, avec vérification sur place possible (§ 400), et ne fait pas partir les six mois. Tester avant.
+- **Confondre les seuils.** Trois mois : 840 000 / 254 000 euros pour 2023 à 2025, 945 000 / 286 000 euros pour 2026 à 2028. Soixante jours de réponse de l'administration : 1 526 000 / 460 000 euros. L'assistant mélange souvent les deux.
 - **Croire que le contrôle est borné à l'exercice reçu.** Les déficits reportés rouvrent des années prescrites.
 - **Écrire au vérificateur seul quand le désaccord porte sur le fond.** Les recours (inspecteur divisionnaire, interlocuteur, commission) s'exercent dans les 30 jours de la réponse.
 - **Payer en pensant renoncer à tout.** Payer n'éteint pas la réclamation, et un règlement partiel perd la réduction de la régularisation.
@@ -178,24 +277,14 @@ La personne peut ignorer les méthodes, en changer, sauter une étape. Questions
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (« lu sur Légifrance le 18/11/2026 ») ; ce qui n'est pas relu en ligne le dit (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question. Un délai est toujours calculé avec la date de réception, jamais avec celle du courrier.
+1. Chaque règle ou chiffre affirmé a une **source datée** (« lu sur Légifrance le 18/11/2026 ») ; une règle dont le texte officiel n'a pas été relu en ligne est signalée comme telle (« relevée le 18/11/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »).
+2. **Ne jamais inventer** : ni fait, ni chiffre, ni règle ; un fait absent est soit une hypothèse déclarée comme telle, soit une question à la personne, et ce qui n'est pas relevé est dit non relevé. Un délai est toujours calculé avec la date de réception, jamais avec celle du courrier.
 3. **Prévenir** quand une règle vient de changer : seuils 2026 à 2028 et renvoi de L. 52 au 01/01/2027, lieu de contrôle, loi du 25/06/2026, attestation de caisse rétablie le 21/02/2026 puis certificat seul visé au 01/01/2027, articles de TVA renumérotés au 01/01/2027 (ordonnance du 17/12/2025).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit. Les délais (dates limites), l'intérêt de retard, les majorations et les amendes sont posés un à un dans la réponse, comme dans l'exemple chiffré. Les seuils et les articles se relisent à la source avant d'agir. Quand un fait manque (papier reçu, date, impôt, chiffre d'affaires), la trame des délais est quand même rendue, avec la question décisive en fin de réponse.
+Fiche sans calcul dédié : la méthode suffit. Les délais (dates limites), l'intérêt de retard, les majorations et les amendes se calculent un à un, comme dans l'exemple chiffré. Les seuils et les articles se relisent à la source avant d'agir.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -205,8 +294,8 @@ Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé par c
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« combien de temps pour répondre ? ») | Répondre d'abord avec la règle, la source et la date limite calculée, proposer de chiffrer ensuite | aucun |
-| Objectif précis (« voici ma proposition de rectification, aide-moi ») | Poser les dates, le chiffrage ligne à ligne et les hypothèses tout de suite, la question décisive à la fin | aucun |
+| Question simple (« combien de temps pour répondre ? ») | La règle, la source et la date limite calculée ; un chiffrage peut être proposé | aucun |
+| Objectif précis (« voici ma proposition de rectification, aide-moi ») | Le travail repose sur les dates et le chiffrage ligne à ligne | aucun |
 | Suivre une méthode (« guide-moi après l'avis de vérification ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | aucun |
 | Explorer (« est-ce que je peux refuser le contrôle ? ») | Conversation libre, faits justes, sans trancher à sa place | aucun |
 
@@ -216,7 +305,7 @@ Les connaissances, les pièges, les méthodes, l'exemple chiffré et les questio
 
 ## Documents
 
-La fiche ne produit aucun fichier. Si la personne veut une trame de réponse à une proposition de rectification ou une demande de régularisation, le LLM l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à envoyer ».
+La fiche ne produit aucun fichier. Si la personne veut une trame de réponse à une proposition de rectification ou une demande de régularisation, l'assistant l'écrit dans sa réponse à partir des faits ; il ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à envoyer ».
 
 ## Ce qui n'est pas relevé
 

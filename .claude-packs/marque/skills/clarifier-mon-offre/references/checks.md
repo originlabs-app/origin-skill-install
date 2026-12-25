@@ -36,7 +36,7 @@ Checklist d'auto-vérification **avant** de rendre la réponse. Ce n'est pas un 
 
 ## 5. Droits
 
-- Aucun canevas, script, grille chiffrée, playbook payant recopié.
+- Aucun canevas, script, grille chiffrée, méthode payante recopiés.
 - Citations courtes évitées ; paraphrase.
 
 ## 6. Sortie

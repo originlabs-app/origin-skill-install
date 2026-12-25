@@ -4,7 +4,7 @@ Sources : fiches officielles Entreprendre.service-public F36015 (SARL, EURL) et 
 
 ## Parcours d'agrément en SARL (acheteur tiers)
 
-1. Le cédant notifie le projet à la société et à chaque associé (identité de l'acheteur, nombre de parts, prix, modalités), par acte d'huissier ou lettre recommandée (CG Legal).
+1. Le cédant notifie le projet à la société et à chaque associé (identité de l'acheteur, nombre de parts, prix, modalités), par acte de commissaire de justice ou lettre recommandée avec demande d'avis de réception (Code de commerce, R223-11).
 2. Le gérant convoque les associés ; l'agrément est voté (majorité des associés en nombre, représentant au moins la moitié des parts, plus si les statuts l'exigent, L223-14). Le cédant peut voter sauf statuts contraires selon CG Legal : non confirmé.
 3. Réponse en **trois mois** ; silence : agrément réputé acquis.
 4. Refus (non motivé, par lettre recommandée) : rachat dans les trois mois par des associés, un tiers agréé ou la société avec l'accord du cédant. Prolongation judiciaire unique de six mois au plus.

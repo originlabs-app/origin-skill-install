@@ -1,4 +1,4 @@
-# Glossaire plain-language
+# Glossaire
 
 - DUME: formulaire européen dématérialisé qui permet de déclarer l'identité, l'absence d'exclusion et les capacités du candidat.
 - DC1: lettre de candidature. Elle identifie le candidat, le groupement le cas échéant, et contient des déclarations générales.

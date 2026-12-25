@@ -4,7 +4,95 @@ description: "Répondre ou non à un appel d'offres public. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Dette fiscale ou sociale exigible : elle exclut, sauf si, avant toute mesure d'exécution, elle est payée ou couverte par des garanties jugées suffisantes par le comptable ou l'organisme de recouvrement, ou, à défaut, si un accord de paiement est conclu et respecté.
+- Échéancier demandé mais sans réponse : ce n'est pas un accord, la dette exclut.
+- Dette à régulariser : payer, garantir ou obtenir l'accord avant de déposer, par prudence (CJUE, C-268/25).
+- Marché en plusieurs lots : la valeur de tous les lots, options et reconductions comprises, fixe la procédure, pas le seul lot visé.
+- Nettoyage : le gagnant reprend notamment les agents et chefs d'équipe du sortant en CDI, affectés au marché depuis 6 mois et pour 30 % de leur temps au moins.
+- Salariés repris en nettoyage : rémunération maintenue, à chiffrer d'après la liste du DCE.
+- Fournitures ou services, procédure formalisée : dès 140 000 € HT pour l'État, 216 000 € pour une collectivité, 432 000 € pour une entité adjudicatrice.
+- Travaux, procédure formalisée : dès 5 404 000 € HT pour tout acheteur.
+- Appel d'offres ouvert : 35 jours minimum entre l'envoi de l'avis et la date limite, ou 30 si le dépôt électronique est possible.
+## Ce qui vient de changer
+- Fournitures ou services sous 60 000 € HT, pas à 60 000 € pile : dispense de mise en concurrence possible depuis le 01/04/2026 (avant : 40 000 €).
+- Travaux, jusqu'au 31/12/2026 : dispense possible sous 100 000 € HT.
+- Travaux, consultation engagée ou avis envoyé dès le 01/01/2027 : dispense annoncée sous 140 000 € HT.
+- Consultation engagée ou avis envoyé depuis le 21/08/2026 : critère environnemental obligatoire, le prix seul ne suffit plus.
+- Chiffre d'affaires minimal, consultation engagée depuis le 01/01/2026 : plafond de 1,5 fois le montant estimé, sauf justification.
+- Nouveau marché, depuis le 22/08/2026 : condition d'exécution environnementale imposée, même sans mise en concurrence.
+- Consultation engagée ou avis envoyé depuis le 22/08/2026, dès le seuil européen : condition d'exécution sociale prévue, sauf dérogation, dont travaux de moins de six mois.
+## Les pièges
+- Dette d'impôt ou de TVA : l'accord Urssaf ne suffit pas ; il faut payer ou obtenir un plan de la commission des chefs des services financiers.
+- Candidat retenu sans attestation de vigilance ou fiscale : candidature irrecevable, le suivant est sollicité.
+- Plan Urssaf respecté : l'attestation de vigilance reste délivrée.
+- Échéance du plan Urssaf manquée : l'attestation de vigilance n'est plus renouvelée.
+- Marché de 5 000 € HT ou plus : attestation de vigilance à redonner tous les 6 mois.
+- Groupement solidaire : chaque membre répond de tout le marché.
+- Groupement conjoint : chacun répond de sa seule part, si l'acte d'engagement détaille les prestations de chacun.
+- Groupement conjoint sans répartition détaillée : chaque membre peut devoir tout le marché.
+- Mandataire solidaire d'un groupement conjoint : il répond aussi des autres membres.
+- Groupement solidaire : l'acheteur ne peut l'exiger qu'après l'attribution, si l'exécution le nécessite et si la consultation l'annonce.
+- Entreprise sous le minimum exigé : elle peut se grouper, les capacités s'apprécient globalement.
+- Pli à corriger : tout est à renvoyer avant l'heure limite, seule la dernière offre reçue est ouverte.
+- Offre irrégulière : l'acheteur peut la faire régulariser, ce n'est jamais un droit.
+## Ce qu'on oublie de lui dire
+- Fournitures ou services dès 60 000 € HT : dépôt sur le profil d'acheteur, courriel impossible et papier irrecevable.
+- Sous 60 000 € HT : courriel possible si l'acheteur l'a prévu ou n'a rien précisé.
+- Visite obligatoire manquée : offre éliminée.
+- Question à l'acheteur : par écrit, avant la date limite du règlement, souvent avant J-10.
+- Trésorerie : découvert à négocier avant le dépôt, sur le pire scénario plausible : sans avance, ou première facture en retard.
+- Marché de l'État ou d'une collectivité, plus de 50 000 € HT et plus de 2 mois : avance obligatoire avant l'exécution.
+- PME, marché de l'État : avance de 30 % au moins du montant initial TTC, ramené à 12 mois si le marché dure plus longtemps.
+- PME, collectivité, son établissement ou son groupement, ou établissement administratif de l'État (hors hôpital), à plus de 60 millions d'euros de fonctionnement : avance de 10 % au moins.
+- Autres acheteurs, dont hôpitaux et petites collectivités : avance de 5 % au moins.
+- Marché de plus de 12 mois : avance calculée sur 12 fois le montant TTC divisé par la durée en mois.
+- Part sous-traitée : elle est retirée du montant qui sert à calculer l'avance du titulaire.
+- Avance d'une collectivité, de son établissement ou de son groupement : le CCAP peut exiger une garantie à première demande.
+- Avance : remboursée par déduction au rythme du CCAP ; à défaut, dès 65 % du montant TTC exécuté si elle est de 30 % au plus, dès la première demande de paiement au-delà.
+- Délai de paiement : 30 jours pour l'État, les collectivités et leurs établissements, 50 pour un hôpital public, 60 pour les autres entreprises publiques.
+- Première demande de paiement : dès la première échéance prévue au marché, une fois les prestations réalisées et leur conformité constatée par l'acheteur ; en travaux sous CCAG, sans attendre ce constat.
+- PME en travaux pour l'État, une collectivité ou leurs établissements, hors établissements industriels et commerciaux de l'État : un acompte au moins tous les mois.
+- Fournitures ou services, mêmes acheteurs : un acompte au moins tous les 3 mois, ou chaque mois si le titulaire le demande.
+- Solde de travaux : le délai court de la réception du décompte général et définitif.
+- Paiement en retard : intérêts au taux BCE majoré de 8 points et 40 € sont dus sans rappel.
+- Prix fournisseur : à faire garantir jusqu'au dernier achat du marché, au-delà de la validité de l'offre.
+- Prix ferme, travaux ou achats non courants : prix actualisé si plus de trois mois séparent sa fixation du début d'exécution, sauf la hausse des trois derniers mois.
+- Prix ferme, achats courants sans clause d'actualisation : le titulaire supporte la hausse.
+- Dette Urssaf d'un employeur : échéancier à demander en ligne avant de candidater, réponse sous 48 heures au lieu de 15 jours.
+- Échéancier Urssaf : il faut avoir transmis ses déclarations et versé toute la part salariale.
+- Retenue de garantie, si le marché la prévoit : 5 % au plus du montant initial, augmenté des modifications.
+- Retenue de garantie d'une PME, consultation engagée depuis le 01/01/2025 : 3 % au plus pour l'État et, au-delà de 60 millions d'euros de fonctionnement, pour ses établissements administratifs (hors santé), les collectivités, leurs établissements et leurs groupements.
+- Retenue de garantie : remplaçable à tout moment par une garantie à première demande.
+- Retenue de garantie : remboursée sous 30 jours après la fin du délai de garantie, ou après la levée des réserves restantes.
+- Prix anormalement bas mal justifié : l'acheteur doit rejeter l'offre.
+- Marché signé : il prend effet à réception de la notification.
+- Candidature : la déclaration sur l'honneur suffit, seul l'attributaire pressenti fournit les attestations.
+- Prix modifié : mettre en cohérence toutes les pièces chiffrées avant de redéposer, sinon l'offre peut être écartée comme irrégulière.
+- Procédure formalisée : question posée en temps utile, réponse due au moins 6 jours avant la date limite (4 si délai réduit pour urgence).
+
+---
+
+## La méthode complète
 
 # Répondre ou non à un appel d'offres public
 
@@ -62,11 +150,10 @@ qui dépasse le seuil formalisé peut, aux mêmes 20 %, être passé en procédu
 
 **Sous le seuil de dispense, l'acheteur garde des obligations** (R2122-8) : choisir une offre pertinente,
 bien utiliser les deniers publics, ne pas contracter systématiquement avec le même opérateur quand
-plusieurs offres peuvent répondre au besoin. Dispense ne veut pas dire pas de règle : à dire avant de
-conclure « pas de mise en concurrence ». Depuis le 22/08/2026, l'acheteur doit aussi prévoir une clause
+plusieurs offres peuvent répondre au besoin. Dispense ne veut pas dire pas de règle. Depuis le 22/08/2026, l'acheteur doit aussi prévoir une clause
 environnementale dans ces marchés (Service-Public F32049, vérifiée le 21/08/2026, lue le 19/11/2026).
 
-**Publicité, à donner avec le seuil** (relevé sur Légifrance le 19/11/2026) :
+**Publicité selon le seuil** (relevé sur Légifrance le 19/11/2026) :
 
 | Valeur estimée du besoin | Publicité |
 | --- | --- |
@@ -109,7 +196,7 @@ version jusqu'au 01/01/2026, lue le 19/11/2026) : il reste celui d'une consultat
 date, dont la date d'envoi de l'avis se lit dans l'avis. Le plafond s'applique lot par lot (R2142-8) ; pour
 un accord-cadre, il se calcule sur le montant maximal des marchés qu'un même titulaire peut exécuter en même
 temps, ou à défaut sur la valeur totale estimée (R2142-9). Le montant estimé comprend options et
-reconductions (R2121-1) et c'est lui qui décide : s'il manque, poser la question avant de conclure. Un
+reconductions (R2121-1) et c'est lui qui décide : sans lui, le plafond ne se calcule pas. Un
 dépassement du plafond n'est pas éliminatoire d'office : chercher la justification dans le RC, sinon question
 écrite à l'acheteur. Une entreprise sous le minimum peut se grouper : les capacités d'un groupement
 s'apprécient globalement, aucun membre n'a à toutes les réunir (R2142-25), et chaque membre dépose sa
@@ -128,9 +215,9 @@ marché passé sans publicité ni mise en concurrence sous les seuils de procéd
 19/11/2026) : le règlement de consultation ou la lettre de l'acheteur dit alors comment répondre ; l'offre est transmise en une fois, seule la dernière offre
 reçue dans le délai est ouverte (R2151-6), et une correction impose de renvoyer tout le pli. Une offre
 irrégulière, inacceptable ou inappropriée est éliminée ; sa régularisation reste une faculté de
-l'acheteur (R2152-1).
+l'acheteur, pour une offre irrégulière seulement (R2152-2). Avec négociation, une offre irrégulière ou inacceptable peut être corrigée avant la fin de celle-ci, sauf si elle est anormalement basse (R2152-1).
 
-**Exemples chiffrés** (à refaire à la main) :
+**Exemples chiffrés** :
 
 - *Seuils.* Services d'une collectivité à 59 999 € HT : sous 60 000 €, dispense possible. À 60 000 € pile :
   plus de dispense (comparaison stricte), profil d'acheteur obligatoire, procédure adaptée (sous 216 000 €).
@@ -142,6 +229,26 @@ l'acheteur (R2152-1).
   respecté. Date limite le 05/10/2026 : 34 jours, respecté seulement si le dépôt est électronique (30 jours
   au moins). Restreint d'une collectivité, avis le 01/10/2026, candidatures le 21/10/2026 : 20 jours sous
   les 30, poser une question écrite à l'acheteur.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Nettoyage (convention collective de la propreté, IDCC 3043, article 7) : l'entreprise qui gagne le marché doit reprendre les salariés du sortant qui remplissent les conditions, notamment être en CDI (ou en CDD remplaçant un salarié qui les remplit), être affecté au marché depuis au moins 6 mois à son expiration, y passer au moins 30 % de son temps de travail chez le sortant pour les quatre premiers niveaux de la filière exploitation (agents de service et chefs d'équipe) ou y être affecté exclusivement pour les agents de maîtrise MP1 et MP2, et être en situation régulière pour un salarié étranger. Ne sont pas repris le salarié en préavis, celui déclaré définitivement inapte au poste ni, sauf congé de maternité, celui absent depuis 4 mois ou plus à l'expiration du marché ; ils restent chez le sortant. Le salarié repris garde sa rémunération mensuelle brute pour les heures habituellement faites sur le marché et ses éléments de salaire à périodicité fixe, un coût à intégrer au prix ([Code du travail numérique, convention 3043, transfert des contrats](https://code.travail.gouv.fr/contribution/3043-en-cas-de-perte-de-marche-par-lemployeur-quelles-sont-les-conditions-dun-transfert-des-contrats-de-travail), page mise à jour le 23/02/2024, lu le 25/12/2026).
+- Dans un groupement solidaire, chaque membre répond financièrement de tout le marché et de son exécution, même s'il n'en réalise qu'une partie ; dans un groupement conjoint dont l'acte d'engagement détaille les prestations de chaque membre, chacun ne répond que de ses propres prestations, mais si le mandataire est solidaire, il répond financièrement des autres membres. L'acheteur ne peut imposer une forme de groupement qu'après l'attribution, seulement si la bonne exécution du marché le nécessite, et il doit le préciser dans les documents de la consultation (R2142-22, modifié par le décret n° 2024-1251) : le règlement de la consultation dit donc à l'avance si la solidarité sera exigée. Une convention de groupement fixant les règles de fonctionnement et les responsabilités de chacun est conseillée ([Service-Public F32137](https://entreprendre.service-public.gouv.fr/vosdroits/F32137), vérifiée le 01/01/2025, lu le 25/12/2026).
+- Le prix d'un fournisseur se fait garantir jusqu'à la date prévue du dernier achat du marché, pas seulement jusqu'à la fin de validité de l'offre : l'attribution arrive avant cette fin, les commandes viennent après. À défaut de garantie, la hausse possible se chiffre ainsi : montant des achats sans prix bloqué × hausse envisagée, à comparer à la marge. Le CCAP dit si le prix du marché est ferme ou révisable. Ferme, le titulaire supporte la hausse. Exception : le prix est actualisé si plus de trois mois séparent la date où il a fixé son prix dans l'offre et le début d'exécution. L'actualisation s'arrête trois mois avant le début d'exécution : la hausse de ces trois derniers mois reste à sa charge. Cette clause est obligatoire pour les travaux et pour les fournitures ou services non courants, facultative pour les courants ([R2112-10](https://marche-public.fr/ccp/R2112-10-prix-ferme-fournitures-services-courants-ou-non.htm) et [R2112-11](https://marche-public.fr/ccp/R2112-11-prix-ferme-modalites-actualisation.htm), textes reproduits par marche-public.fr, lus le 25/12/2026). Révisable, il ne récupère de la hausse que ce que la formule de révision et son indice répercutent.
+- Un employeur qui doit des cotisations peut demander un échéancier à l'Urssaf, de 12 mois au plus, s'il a transmis ses déclarations sociales et versé toute la part salariale des cotisations. L'Urssaf répond dans les 48 heures à une demande en ligne, dans les 15 jours à une demande par téléphone ou courrier ; c'est un délai de réponse, pas une promesse d'accord ([Service-Public F38100](https://entreprendre.service-public.gouv.fr/vosdroits/F38100), vérifiée le 15/07/2026, lu le 25/12/2026).
+- Une déclaration fiscale ou sociale non souscrite ou une dette fiscale ou sociale exigible exclut le candidat, sauf s'il a payé la dette ou constitué des garanties jugées suffisantes par le comptable ou l'organisme de recouvrement, en l'absence de toute mesure d'exécution, ou, à défaut, s'il a conclu et respecte un accord contraignant de paiement ; L2141-2 fixe l'échéance à la date où l'acheteur se prononce sur la recevabilité de la candidature (L2141-2, recoupé par le [rapport du Sénat n° 830](https://www.senat.fr/rap/r24-830-1/r24-830-116.html), lu le 25/12/2026). La Cour de justice de l'Union européenne, sur le droit italien, exige une régularisation au plus tard à la date limite de dépôt ([CJUE, 12/11/2026, C-268/25](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A62025CJ0268), lu le 25/12/2026) : le geste sûr est donc de payer, garantir ou obtenir l'accord avant de déposer. Une demande d'échéancier encore sans réponse n'est pas un accord, et la déclaration sur l'honneur doit être vraie le jour où elle est signée.
+- Un groupement dit conjoint ne protège ses membres que si l'acte d'engagement détaille les prestations de chacun. Dans une affaire où cette répartition manquait, le Conseil d'État a approuvé la cour d'avoir jugé chaque membre tenu envers le maître d'ouvrage de l'ensemble des prestations ([CE, 12/10/2023, n° 462994](https://juricaf.org/arret/FRANCE-CONSEILDETAT-20231012-462994), lu le 25/12/2026). Le tableau des prestations et des montants par membre se joint donc à l'acte d'engagement avant signature.
+- La trésorerie d'un marché se calcule date par date, salaires, achats et charges compris, dans trois scénarios : encaissements comme prévu, sans avance ou avec une avance en retard, première facture payée en retard. Chaque scénario donne un solde le plus bas et sa date, relevés juste avant l'encaissement suivant. Le découvert se négocie avant de déposer l'offre, sur le plus bas des scénarios plausibles ; s'il n'est pas finançable, c'est un motif de ne pas répondre seul.
+- Le délai maximal de paiement est de 30 jours pour l'État, les collectivités et leurs établissements publics, 50 jours pour un établissement public de santé, 60 jours pour les autres entreprises publiques. Il court de la réception de la demande de paiement, ou de la constatation de la conformité si le marché prévoit cette vérification et ce point de départ. Exception : pour le solde d'un marché de travaux, il court de la réception du décompte général et définitif par le maître de l'ouvrage. Dès le lendemain de son expiration, l'acheteur doit, sans rappel nécessaire, des intérêts moratoires au taux de refinancement de la Banque centrale européenne en vigueur au premier jour du semestre où ils commencent à courir, majoré de 8 points, plus une indemnité forfaitaire de 40 € ([Service-Public F32073](https://entreprendre.service-public.gouv.fr/vosdroits/F32073), vérifiée le 25/06/2026, lu le 25/12/2026).
+- Le candidat retenu fournit deux attestations distinctes. L'attestation de vigilance de l'Urssaf reste délivrée si l'entreprise a souscrit un plan d'apurement et le respecte. L'attestation de régularité fiscale, qui couvre l'impôt sur les sociétés ou sur le revenu et la TVA, n'est pas couverte par un accord avec l'Urssaf : elle suppose d'avoir payé ou de bénéficier d'un plan de règlement accordé par la commission des chefs des services financiers. Sans ces attestations, la candidature est irrecevable et l'acheteur sollicite le candidat classé suivant ; pour un marché de 5 000 € HT ou plus, l'attestation de vigilance est à redonner tous les 6 mois jusqu'à la fin de l'exécution, si bien qu'une échéance manquée du plan en cours de marché bloque son renouvellement ([Service-Public F23384](https://entreprendre.service-public.gouv.fr/vosdroits/F23384), vérifiée le 17/07/2026, recoupée par [justice.fr](https://www.justice.fr/fiche/fournir-attestations-regularite-fiscale-vigilance-marche-public), mise à jour le 20/03/2026, lu le 25/12/2026).
+- Pour un marché de l'État ou d'une collectivité, l'avance est obligatoire quand le montant initial dépasse 50 000 € HT et que le délai d'exécution dépasse 2 mois (R2191-3) ; elle intervient avant le commencement d'exécution. Une collectivité, l'un de ses établissements publics ou l'un de ses groupements peut en subordonner le versement à une garantie à première demande, sur tout ou partie de l'avance (R2191-7) : le CCAP le dit. Elle est fixée entre 5 % et 30 % du montant initial TTC si le marché dure 12 mois au plus, ou de 12 fois ce montant divisé par la durée en mois au-delà, et l'acheteur peut prévoir davantage. Si une partie du marché est sous-traitée, l'avance du titulaire se calcule sur le montant diminué de cette partie. Pour une PME, le minimum monte à 30 % pour un marché de l'État, et à 10 % seulement pour les établissements publics administratifs de l'État, hors hôpitaux publics, et pour les collectivités, leurs établissements publics et leurs groupements, quand leurs dépenses de fonctionnement dépassent 60 millions d'euros ; pour les autres acheteurs, hôpitaux publics compris, il reste à 5 % (R2191-7). C'est une avance de trésorerie, pas une recette : elle est remboursée par déduction sur les paiements, au rythme fixé par le marché. Si le marché ne dit rien, le remboursement commence quand les prestations atteignent 65 % du montant TTC pour une avance de 30 % au plus, dès la première demande de paiement pour une avance plus élevée ([Service-Public F23386](https://entreprendre.service-public.gouv.fr/vosdroits/F23386), vérifiée le 25/06/2026, recoupée par [R2191-7](https://www.code-commande-publique.com/article-r2191-7/) et [R2191-3](https://www.marche-public.fr/ccp/R2191-03-avances-principe-versement-montant-initial-marche.htm), lu le 25/12/2026).
+- Dans le calcul de trésorerie, le scénario avec avance retient le taux écrit dans le CCAP, à défaut le minimum légal, jamais le maximum. Le trou à financer = décaissements TTC (achats, paies, charges) cumulés jusqu'au premier règlement, moins la trésorerie disponible et l'avance. Le premier règlement arrive après la période travaillée avant la première demande de paiement, plus le temps de constater la conformité, plus le délai de paiement. Résultat nul ou négatif : pas de trou. Ce trou se couvre avant le dépôt : question écrite à l'acheteur sur un taux d'avance plus élevé, paiement du fournisseur différé après le premier règlement, ou crédit court. S'il n'est pas couvert, avec une marge pour les autres charges, c'est un motif de ne pas répondre.
+- Pour l'État, ses établissements publics non industriels et commerciaux, les collectivités, leurs établissements publics et leurs groupements, les acomptes sont versés au plus tous les 3 mois. Ce maximum est ramené à 1 mois pour un marché de travaux dont le titulaire est une PME, un artisan, une société coopérative de production ou d'artisans ou une entreprise adaptée ; pour des fournitures ou des services, il n'est ramené à 1 mois que si le titulaire le demande. Un acompte ne dépasse pas le montant des prestations déjà réalisées. La première demande de paiement se dépose dès la première échéance prévue au marché, une fois les prestations réalisées et leur conformité constatée par l'acheteur. Exception : en travaux, si le marché applique le CCAG, la demande est remise au maître d'œuvre avant la fin de chaque mois, sans attendre sa vérification ([CCAG travaux 2021, article 12](https://www.marche-public.fr/CCAG-travaux2021/12-modalites-reglement-comptes.htm), lu le 25/12/2026). Ne pas tarder : le délai de paiement court en principe de sa réception ([R2191-22](https://www.code-commande-publique.com/article-r2191-22/), recoupé par [Service-Public F23386](https://entreprendre.service-public.gouv.fr/vosdroits/F23386), vérifiée le 25/06/2026, lu le 25/12/2026).
+- Si le marché la prévoit, la retenue de garantie est prélevée sur les paiements dans la limite de 5 % du montant initial du marché, augmenté des modifications. Le plafond est de 3 % pour une PME titulaire d'un marché de l'État, ou d'un établissement public administratif de l'État (hors santé) ou d'une collectivité, de l'un de ses établissements publics ou de ses groupements, dont les dépenses de fonctionnement dépassent 60 millions d'euros, pour les consultations engagées depuis le 01/01/2025 (R2191-33). Le titulaire peut à tout moment du marché la remplacer par une garantie à première demande ou, si l'acheteur ne s'y oppose pas, par une caution personnelle et solidaire ([R2191-36](https://www.code-commande-publique.com/article-r2191-36/)). À défaut, elle est remboursée dans les 30 jours suivant l'expiration du délai de garantie ou, en cas de réserves non levées à cette date, dans les 30 jours suivant leur levée ([R2191-35](https://www.marche-public.fr/ccp/R2191-35-code-commande-publique.htm), lu le 25/12/2026). Le coût de la garantie bancaire se compare à la trésorerie immobilisée.
+- Un prix modifié avant la date limite se répercute dans toutes les pièces chiffrées (prix unitaires du BPU repris dans le DQE, DPGF, totaux, acte d'engagement, mémoire s'il cite des montants) avant de redéposer le pli entier : des pièces de prix qui se contredisent rendent l'offre irrégulière, et elle peut être écartée (TA Nantes, 14/08/2026, n° 2615550, cité sous [R2152-2 par marche-public.fr](https://marche-public.fr/ccp/R2152-02-code-commande-publique.htm), lu le 25/12/2026). Après la date limite, hors négociation, le montant ne se modifie plus, sauf erreur purement matérielle, d'une nature telle que nul ne pourrait s'en prévaloir de bonne foi ([CE, 21/09/2011, n° 349149](https://www.marche-public.fr/Marches-publics/Textes/Jurisprudence/CE-349149-intangibilite-offres.htm), lu le 25/12/2026), ou régularisation autorisée par l'acheteur, sans modifier une caractéristique substantielle de l'offre (R2152-2). Si la procédure prévoit une négociation, le prix peut évoluer jusqu'à la fin de celle-ci.
+- En procédure formalisée, l'acheteur envoie les renseignements complémentaires sur le dossier six jours au plus tard avant la date limite de réception des offres, si la demande a été faite en temps utile ; quatre jours si le délai de réception est réduit pour urgence ([R2132-6](https://www.code-commande-publique.com/article-r2132-6/), lu le 25/12/2026). La question se pose donc tôt, avant la date limite des questions si le règlement de la consultation en fixe une. L'acheteur doit prolonger le délai de réception des offres si un complément nécessaire à l'offre, demandé en temps utile, n'est pas fourni dans ce délai, ou s'il modifie le dossier de façon importante ; la durée est proportionnée à l'importance des informations ou des modifications ([R2151-4](https://www.code-commande-publique.com/article-r2151-4/), lu le 25/12/2026). Tant que l'acheteur n'a pas annoncé de nouvelle date, la date initiale s'applique : demander le report par écrit et se tenir prêt à déposer. En procédure adaptée, les six et quatre jours ne s'imposent pas : l'acheteur fixe ses délais de réponse, à lire dans le règlement de la consultation ([R2132-6 commenté par marche-public.fr](https://marche-public.fr/ccp/R2132-06-dematerialisation-renseignements-complementaires-documents-consultation-delai.htm), lu le 25/12/2026).
+- Offre anormalement basse : si les éléments fournis ne justifient pas de manière satisfaisante le bas niveau du prix, l'acheteur rejette l'offre, ce n'est pas une faculté ([R2152-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037730495), lu le 25/12/2026).
+- Attribution : l'entreprise et l'acheteur signent l'acte d'engagement, puis l'acheteur notifie le marché, qui prend effet à la date de réception de cette notification ([R2182-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729981), lu le 25/12/2026). Pour une collectivité territoriale, sous réserve des règles du contrôle de légalité ([R2182-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037729979)). Ne rien commander ni commencer avant elle.
 
 ## Pièges fréquents
 
@@ -171,8 +278,8 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+1. Toute règle ou tout chiffre affirmé a sa **source datée** (les outils la donnent).
+2. **Ne jamais inventer** : ce qui manque ou reste incertain se signale comme tel.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
 
 **Ne jamais inventer un fait pour appeler un outil.** Une date d'envoi d'avis, une
@@ -181,29 +288,16 @@ suppose pas, même « pour l'exemple » : appeler l'outil **sans** ce fait, puis
 `question_decisive` (dans `resultat` et `manquant`) et ses deux branches. Exemple : sans la
 date d'envoi de l'avis, `pieces_exigees` ne tranche pas le critère environnemental
 (obligatoire pour une consultation engagée ou un avis envoyé à la publication à compter du 21/08/2026) ; il rend `critere_environnemental`
-avec les deux branches, et la réponse dit lesquelles, puis pose la question. Une pièce
+avec les deux branches. Une pièce
 « exigée » l'est par le règlement de la consultation : R2152-7 impose à l'acheteur de prendre en compte l'environnement dans les critères dès le 21/08/2026. L2152-7 reprend cette obligation le 22/08/2026. Une pièce est exigée uniquement si le règlement de la consultation la demande. Ne pas écrire « exigée par la loi ».
 
-**Rien de mémoire.** Une règle, un taux, un seuil, un délai ou un calendrier que cette fiche ne donne pas
-ne s'avance pas de mémoire ni d'après un site secondaire : le lire le jour même sur Légifrance, Service-Public
-ou la DAJ et citer l'article et la date de lecture, sinon dire « non vérifié » et où le lire. Une règle
+Une règle, un taux, un seuil, un délai ou un calendrier que cette fiche ne donne pas
+ne s'avance pas de mémoire ni d'après un site secondaire : il se lit le jour même sur Légifrance, Service-Public ou la DAJ, avec l'article et la date de lecture ; à défaut, il reste « non vérifié », avec l'endroit où le lire. Une règle
 ancienne (seuil de 40 000 €, plafond de 2 fois) se cite comme périmée avec sa
-date de fin, jamais comme règle actuelle. Avant de conclure, relire la valeur estimée, le type d'acheteur et
+date de fin, jamais comme règle actuelle. La valeur estimée, le type d'acheteur et
 la date d’engagement de la consultation ou d’envoi de l’avis à la publication : ces trois faits décident du seuil, du délai, de la publicité et du critère
-environnemental ; s'ils manquent, donner les deux branches et poser la question. Tout montant calculé se
-refait à la main avant de l'écrire.
+environnemental ; sans eux, la conclusion reste ouverte sur deux branches. Tout montant calculé se refait à la main avant d'être tenu pour juste.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -245,14 +339,14 @@ qu'il ne contrôle pas (prix, qualification juridique).
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« 35 jours, minimum ? ») | Répondre avec la règle et sa source, sans questionnaire | `delais_calculer` si un calcul aide |
-| Objectif précis (« dois-je répondre ? ») | Lire le DCE, lister les éliminatoires, conclure go ou no-go avec les raisons | `pieces_exigees`, `delais_calculer` |
-| Suivre une méthode (« organise notre réponse ») | Proposer go/no-go puis rétroplanning ; la personne choisit le rythme | les trois, selon l'étape |
+| Question simple (« 35 jours, minimum ? ») | La règle et sa source | `delais_calculer` si un calcul aide |
+| Objectif précis (« dois-je répondre ? ») | Un go ou un no-go se décide sur le DCE, d'abord sur ses exigences éliminatoires | `pieces_exigees`, `delais_calculer` |
+| Suivre une méthode (« organise notre réponse ») | Le go/no-go précède le rétroplanning ; la personne choisit le rythme | les trois, selon l'étape |
 | Explorer (« c'est quoi un MAPA ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

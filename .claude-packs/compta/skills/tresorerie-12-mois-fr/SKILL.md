@@ -4,7 +4,101 @@ description: "Prévoir ma trésorerie sur 12 mois. Méthode professionnelle, ave
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Client professionnel à 60 jours après la facture : maximum légal en principe, un délai plus court se négocie.
+- Client professionnel à « 45 jours fin de mois » : permis seulement si stipulé et non abusif.
+- Client professionnel sans délai convenu : il doit payer 30 jours après réception.
+- Clients à 60 jours, 3 000 € en banque, 2 500 € facturés et 2 000 € de charges par mois en franchise : creux de -1 000 €, contre 1 000 € à 30 jours.
+- Vente de biens : la TVA est due dès la livraison, même si le client paie plus tard.
+- Vente de biens, acompte avant la livraison : TVA sur l'acompte due dès son encaissement.
+- Prestation de services : la TVA est due à l'encaissement du prix ou de l'acompte.
+- Prestation de services, option pour les débits : TVA due dès la facture.
+- Solde positif en fin de mois : le compte peut être négatif avant, surtout la veille d'un encaissement.
+- Découvert : montant calé sur le creux le plus profond du plan, jour par jour, pas en fin de mois.
+- Durée du découvert : jusqu'au dernier mois où le pire point est négatif ; inconnue si le dernier mois du plan l'est encore.
+- Clôture au 31 décembre : acomptes d'IS les 15 mars, 15 juin, 15 septembre et 15 décembre, chacun d'un quart de l'IS du dernier exercice clos. Celui de mars se calcule sur l'avant-dernier exercice, l'écart se règle en juin.
+- IS du dernier exercice clos de 3 000 € au plus : aucun acompte.
+- Clôture au 31 décembre : solde d'IS à payer le 15 mai suivant.
+- Autre clôture : solde d'IS le 15 du quatrième mois suivant.
+- Micro-entreprise, services commerciaux ou artisanaux : 21,2 % des encaissements hors TVA à garder pour les cotisations.
+- Micro-entreprise, vente de marchandises : 12,3 % des encaissements hors TVA à garder.
+- Artisan en micro-entreprise : 0,3 % de plus pour la formation professionnelle.
+- Indépendant hors micro-entreprise : cotisations chaque mois le 5 ou le 20, ou les 5 février, 5 mai, 5 août et 5 novembre.
+- Employeur de moins de 50 salariés : cotisations au plus tard le 15 du mois qui suit la paie.
+- Employeur d'au moins 50 salariés : cotisations le 5 ou le 15, selon le décalage de paie.
+- Franchise en base : la TVA des achats est perdue, ils se comptent TTC.
+- Travaux du bâtiment en sous-traitance pour une entreprise assujettie, hors franchise en base : facture sans TVA, mention « autoliquidation », encaissement hors taxes. Location d'engins, nettoyage ou études sous contrat séparé : TVA habituelle.
+
+## Ce qui vient de changer
+- Réel simplifié de TVA : supprimé au 1er janvier 2027 (sauf exploitants agricoles), remplacé par la CA3 mensuelle ou trimestrielle. Exercice décalé : première CA3 pour la période qui suit la clôture de l'exercice 2026/2027.
+- Réel simplifié, exercice clos le 31/12/2026 : dernière CA12 et solde de TVA au plus tard le 4 mai 2027, en plus des CA3.
+- Ancien réel simplifié en 2027 : aucun acompte, sauf en juillet pour une clôture de juillet à novembre 2027 si la TVA de l'exercice précédent dépasse 1 000 €.
+- CA3 trimestrielle dès 2027 : chiffre d'affaires, acquisitions taxables comprises, d'au plus 1 000 000 € l'année précédente et 1 100 000 € l'année en cours.
+- CA3 trimestrielle, périodes de 2026 : TVA de l'année entière sous 4 000 €.
+- Micro-entreprise créée depuis le 1er juillet 2026 avec l'Acre : cotisations à 75 % du taux normal, soit 15,9 % en services commerciaux ou artisanaux.
+- Fin de l'Acre en micro-entreprise : taux plein après la fin du 3e trimestre civil suivant le début d'activité.
+- Acre pas encore acquise : cotisations prévues au taux normal.
+
+## Les pièges
+- Nouvelle micro-entreprise en déclaration trimestrielle : première déclaration avant la fin du mois suivant le trimestre qui suit celui du début.
+- Première déclaration trimestrielle de micro-entreprise : jusqu'à six mois de cotisations à payer d'un coup.
+- Nouvelle micro-entreprise en déclaration mensuelle : première déclaration avant la fin du mois suivant les 3 premiers mois d'activité.
+- Micro-entreprise : déclaration mensuelle, sauf option trimestrielle prise dans le mois suivant le début d'activité.
+- Micro-entreprise en déclaration trimestrielle : paiement les 30 avril, 31 juillet, 31 octobre et 31 janvier.
+- Franchise en base, plus de 93 500 € de chiffre d'affaires total ou plus de 41 250 € de services dans l'année : TVA à payer dès le jour du dépassement. Restauration sur place et hébergement : seul le total compte.
+- Franchise en base, première année incomplète : seuils au prorata des jours d'activité sur 365, sauf activité saisonnière ou intermittente.
+- Franchise en base, logiciel ou publicité en ligne achetés à une entreprise étrangère : l'acheteur déclare et paie la TVA.
+- Franchise en base, importation ou achat taxable de biens dans l'Union : TVA à déclarer.
+- Crédit de TVA : reporté, ce n'est pas une rentrée ; son remboursement se demande.
+- « 45 jours fin de mois », facture du 15/11 : paiement le 31/12 ou le 14/01, les deux sont admis.
+- Facture du 15 janvier 2027 à 45 jours : payée le 1er mars, pas en février.
+- Dépense déplaçable (machine) : à payer après l'encaissement reçu, si le reste couvre les sorties jusqu'au suivant.
+- Prêt avec différé : le capital attend, les intérêts restent dus.
+- Prêt d'honneur : en général consenti à la personne, il compte comme un apport.
+
+## Ce qu'on oublie de lui dire
+- Établissement créé ou repris dans l'année : déclaration de CFE n° 1447-C-SD au service des impôts des entreprises au plus tard le 31 décembre.
+- Année de création : aucune CFE à payer.
+- Première CFE : à payer en une fois au plus tard le 15 décembre de l'année qui suit la création.
+- Première CFE après création, montant : base réduite de moitié (pas après une reprise), jamais sous la base minimum de la commune, donc souvent la cotisation minimum entière.
+- CFE : solde à payer au plus tard le 15 décembre.
+- CFE d'au moins 3 000 € l'année précédente : acompte de 50 % le 15 juin.
+- Acre : demande à l'Urssaf dans les 60 jours suivant l'ouverture de l'activité.
+- Société nouvelle ou nouvellement à l'IS : aucun acompte pendant le premier exercice.
+- Deuxième exercice à l'IS : acomptes dus seulement si l'IS du premier dépasse 3 000 €.
+- Deuxième exercice à l'IS, première déclaration de résultat pas encore due à la date du premier acompte : premier acompte facultatif.
+- Deuxième exercice à l'IS sans premier acompte : moitié de l'IS de référence au deuxième, puis un quart à chacun des deux suivants.
+- Acomptes d'IS couvrant déjà l'IS estimé de l'année, avant crédits d'impôt : les suivants peuvent baisser ou cesser, sous sa responsabilité, case « minoration » du relevé n° 2571-SD.
+- Acomptes d'IS réduits à tort : majoration de 5 % et intérêt de retard sur la part manquante.
+- Acomptes d'IS réduits : somme à garder en réserve tant que le bénéfice n'est pas sûr.
+- Crédit de TVA en cours d'année : remboursable dès 760 €.
+- Crédit de TVA sur la déclaration de décembre ou du 4e trimestre : remboursable dès 150 €.
+- Échéance de TVA, d'IS ou de CFE un samedi, dimanche ou jour férié : reportée au jour ouvré suivant.
+- CA3 : TVA payée le mois suivant la période, entre le 15 et le 24 ; jour exact dans l'espace professionnel sur impots.gouv.
+- Employeur du bâtiment affilié à une caisse CIBTP : cotisation congés payés sur le brut, en plus de l'Urssaf.
+
+---
+
+## La méthode complète
 
 # Prévoir ma trésorerie sur 12 mois
 
@@ -25,12 +119,12 @@ comprises. Fiche relue le 30/09/2026.
 Quand **ne pas** l'utiliser : déclarer ou contrôler la TVA (fiche `tva-ca3-fr`) ; fixer un prix ou une marge (fiche `prix-et-marge`) ;
 relancer une facture impayée (fiche `relances-impayes-fr`) ; lister les échéances de l'entreprise (fiche `calendrier-obligations-fr`) ;
 choisir un régime de TVA, un statut ou un mode de financement (décision à prendre avec un professionnel, le plan en chiffre les
-conséquences) ; rédiger un dossier de prêt ou un tableur (le LLM du client rédige).
+conséquences) ; rédiger un dossier de prêt ou un tableur (l'assistant du client rédige).
 
 ## Les faits du plan
 
-Donner le plan avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la
-question qui change le premier mois négatif, une seule d'abord.
+Le plan se calcule avec ce que l'on sait, une hypothèse dite tenant lieu de chaque fait absent. Le fait manquant qui pèse le plus est
+celui qui change le premier mois négatif.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -69,14 +163,15 @@ stipulé et non abusif ; à défaut de stipulation, 30 jours après réception (
 client particulier paie en général à la commande ou à la livraison : délai 0, à confirmer. Un délai que la personne n'a pas dit ne devient jamais
 0 : ne pas le donner, l'outil retient 30 jours et pose la question. Dire la clientèle de chaque ligne de ventes (`clients` : `particuliers` ou
 `professionnels`, « pour des entreprises » = professionnels) : un comptant donné pour des professionnels est aussi chiffré au délai par défaut
-de 30 jours, dit dans la phrase de tête, et la conclusion (« le compte tient ») ne repose jamais sur le seul comptant.
+de 30 jours, et la conclusion (« le compte tient ») ne repose jamais sur le seul comptant.
 
 **La TVA ne se paie ni à la facture ni toujours à l'encaissement.**
 
 - *Franchise en base* : aucune TVA facturée ni déductible, pas de déclaration de TVA sauf pour les achats de biens dans l'Union taxables et les
-  importations de biens (BOFiP BOI-TVA-DECLA-40-10-20, version du 01/07/2026). La TVA des
+  importations de biens (BOFiP BOI-TVA-DECLA-40-10-20, version du 01/07/2026), et pour les services achetés à une entreprise établie hors de France (un logiciel,
+  de la publicité en ligne) : c'est l'acheteur qui paie la TVA (CGI, art. 283, 2, lu le 25/12/2026). La TVA des
   achats est payée et n'est pas récupérée.
-- *Exigibilité* : pour une **vente de biens**, la TVA est exigible à la livraison, donc le mois de la facture, même si le client paie plus tard ;
+- *Exigibilité* : pour une **vente de biens**, la TVA est exigible à la livraison, donc le mois de la facture, même si le client paie plus tard ; un acompte versé avant la livraison la rend due dès qu'il est encaissé, sur son montant ;
   pour une **prestation de services**, en principe à l'encaissement du prix ou d'un acompte, sauf option pour les débits (CGI, art. 269, 1, a,
   2, a et 2, c ; BOFiP, BOI-TVA-BASE-20-10, version du 21/12/2022, et BOI-TVA-BASE-20-20, version du 07/11/2018, lus le 10/10/2026). Sur des
   biens payés à 60 jours, la TVA peut donc partir avant le premier euro encaissé.
@@ -92,7 +187,7 @@ de 30 jours, dit dans la phrase de tête, et la conclusion (« le compte tient �
   un encaissement.
 - *Réel simplifié* : CA12 annuelle et deux acomptes semestriels (juillet 55 %, décembre 40 % de la TVA de l'année précédente ; un nouveau
   redevable estime lui-même ses premiers acomptes, au moins 80 % de la TVA du semestre). **Ce régime est supprimé à compter du 1er janvier
-  2027** : passage au réel normal (CA3), trimestrielle ou mensuelle selon le chiffre d'affaires (impots.gouv et
+  2027** : passage au réel normal (CA3), trimestrielle ou mensuelle selon le chiffre d'affaires. La première CA3 porte sur janvier ou le 1er trimestre 2027 pour un exercice civil, sur le mois ou le trimestre qui suit la clôture de l'exercice 2026/2027 pour un exercice décalé. Les exploitants agricoles ne sont pas concernés ([Service-Public A19171](https://entreprendre.service-public.gouv.fr/actualites/A19171), lu le 25/12/2026 ; impots.gouv et
   [Service-Public, F23566](https://entreprendre.service-public.gouv.fr/vosdroits/F23566), pages lues le 22/12/2026). Le passage de 2026 à 2027 n'est pas calculé : la TVA est mise de côté mois par mois, ou datée par les
   versements lus dans l'espace professionnel.
 
@@ -108,7 +203,7 @@ les frais de dossier. La mensualité constante se recalcule à partir du capital
 et l'écart est dit (assurance, taux effectif). Un prêt d'honneur est en général consenti à la personne, qui l'apporte à l'entreprise : côté
 entreprise, c'est un apport ; à confirmer avec le réseau prêteur.
 
-**L'impôt sur les sociétés et la CFE sont des décaissements optionnels, jamais devinés.** À l'IS, les quatre acomptes de l'exercice valent chacun un quart de l'IS du dernier exercice clos (pas d'acompte à 3 000 € et en dessous, chacun arrondi à l'euro le plus proche), versés les 15 mars, 15 juin, 15 septembre et 15 décembre pour une clôture au 31 décembre ; le solde de l'exercice (IS moins acomptes versés) se paie le 15 mai suivant, texte exprès de l'article 1668, 2 du CGI (texte lu sur Légifrance le 19/11/2026 ; BOFiP et impots.gouv, lus en ligne le 04/10/2026). Pour une clôture hors 31 décembre, l'outil lit les dates de chaque exercice dans la table de l'annexe III au CGI (art. 360 bis, lue sur Légifrance le 19/11/2026) : acomptes aux quatre dates de la table, solde le 15 du quatrième mois qui suit la clôture (30 septembre : 15 janvier ; 30 juin : 15 octobre) ; chaque exercice se repère par son année de clôture dans `is_par_exercice` et `acomptes_verses`. Une entreprise à l'impôt sur le revenu n'a ni acompte ni solde d'IS. À la CFE, l'acompte du 15 juin vaut 50 % de la CFE de l'année précédente si elle atteint 3 000 €, le solde du 15 décembre est la CFE de l'année moins cet acompte ; la CFE n'est pas due l'année de création et la base est réduite de moitié l'année suivante. Il faut donc l'IS de l'exercice précédent, ou la CFE des avis : sans eux, l'échéance est dite non calculée.
+**L'impôt sur les sociétés et la CFE sont des décaissements optionnels, jamais devinés.** À l'IS, les quatre acomptes de l'exercice valent chacun un quart de l'IS du dernier exercice clos (pas d'acompte à 3 000 € et en dessous, chacun arrondi à l'euro le plus proche), versés les 15 mars, 15 juin, 15 septembre et 15 décembre pour une clôture au 31 décembre ; le premier se calcule provisoirement sur l'avant-dernier exercice, car le résultat du dernier n'est pas encore déclaré, et l'écart se règle au deuxième ([BOI-IS-DECLA-20-10, § 120](https://bofip.impots.gouv.fr/doctrine/BOI-IS-DECLA-20-10), lu le 25/12/2026) ; le solde de l'exercice (IS moins acomptes versés) se paie le 15 mai suivant, texte exprès de l'article 1668, 2 du CGI (texte lu sur Légifrance le 19/11/2026 ; BOFiP et impots.gouv, lus en ligne le 04/10/2026). Pour une clôture hors 31 décembre, l'outil lit les dates de chaque exercice dans la table de l'annexe III au CGI (art. 360 bis, lue sur Légifrance le 19/11/2026) : acomptes aux quatre dates de la table, solde le 15 du quatrième mois qui suit la clôture (30 septembre : 15 janvier ; 30 juin : 15 octobre) ; chaque exercice se repère par son année de clôture dans `is_par_exercice` et `acomptes_verses`. Une entreprise à l'impôt sur le revenu n'a ni acompte ni solde d'IS. À la CFE, l'acompte du 15 juin vaut 50 % de la CFE de l'année précédente si elle atteint 3 000 €, le solde du 15 décembre est la CFE de l'année moins cet acompte ; la CFE n'est pas due l'année de création ; l'année suivante, la base est réduite de moitié, sans descendre sous la base minimum de la commune. Il faut donc l'IS des deux derniers exercices clos, ou la CFE des avis : sans eux, l'échéance est dite non calculée.
 
 **Un solde négatif se traite avant d'arriver.** Bpifrance Création invite à revoir le plan de financement, à renforcer ses fonds propres ou à
 négocier un crédit bancaire de fonctionnement (découvert, escompte, mobilisation de créances professionnelles ; page lue le 22/12/2026). La fiche chiffre le besoin et la date, elle ne recommande pas un financement.
@@ -123,10 +218,25 @@ négocier un crédit bancaire de fonctionnement (découvert, escompte, mobilisat
 
 Détail des pages, dates et limites : [Pratiques de plan de trésorerie et désaccords](references/pratiques-et-desaccords.md).
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Sortie du réel simplifié : la dernière déclaration annuelle (CA12) et le solde de TVA restent dus en 2027, en plus des premières CA3 ; pour un exercice clos le 31/12/2026, au plus tard le 2e jour ouvré suivant le 1er mai, soit le mardi 4 mai 2027 puisque le 1er mai 2027 est un samedi, et pour un exercice décalé dans les 3 mois suivant la clôture ([Service-Public F23566](https://entreprendre.service-public.gouv.fr/vosdroits/F23566), lu le 25/12/2026). Aucun acompte en juillet 2027 pour un exercice civil ou clos de janvier à juin 2027 ; il reste dû pour une clôture entre juillet et novembre 2027 si la TVA exigible de l'exercice précédent dépasse 1 000 € ; aucun acompte en décembre 2027 ([Service-Public A19171](https://entreprendre.service-public.gouv.fr/actualites/A19171), publié le 03/12/2026, lu le 25/12/2026).
+- Travaux de construction réalisés en sous-traitance pour un donneur d'ordre assujetti à la TVA : la TVA est acquittée par ce client (autoliquidation), la facture du sous-traitant ne porte pas de TVA et mentionne « autoliquidation » ; ces ventes s'encaissent donc hors taxes, sans TVA à reverser, alors que la TVA des achats reste déductible, ce qui peut laisser un crédit de TVA. Ne sont pas concernés la location d'engins et de matériels de chantier, le nettoyage sous contrat séparé, la fabrication d'ouvrages sans pose, les prestations intellectuelles, ni le sous-traitant en franchise en base, qui facture sans TVA au titre de sa franchise. Exception : location, nettoyage ou prestation intellectuelle prévus dans le même contrat de sous-traitance que les travaux sont autoliquidés avec eux ; dans un contrat distinct, chacun garde son régime. Références : CGI, art. 283, 2 nonies ; [BOI-TVA-DECLA-10-10-20, § 531 à 537](https://bofip.impots.gouv.fr/doctrine/pgp/3218-PGP), version du 09/09/2026, et [BOI-RES-TVA-000269](https://bofip.impots.gouv.fr/doctrine/BOI-RES-TVA-000269), lus le 25/12/2026.
+- Franchise en base, seuils 2026 : 37 500 € de chiffre d'affaires l'année précédente pour les services (41 250 € l'année en cours), 85 000 € pour les ventes de biens, la restauration sur place et l'hébergement (93 500 € l'année en cours) ; qui vend des biens et rend des services respecte deux limites à la fois : 85 000 € de chiffre d'affaires total l'année précédente, dont 37 500 € au plus de services (§ 160), et 93 500 € au total l'année en cours, dont 41 250 € au plus de services ; avocats, auteurs et artistes ont leurs propres seuils. Dépasser le premier seuil fait payer la TVA au 1er janvier suivant ; dépasser le second, dès la date du dépassement. L'année de création, les deux seuils se réduisent au prorata des jours d'activité sur 365 (ce qui revient à ramener le chiffre d'affaires à l'année entière), sauf activité saisonnière ou intermittente ([Service-Public F21746](https://entreprendre.service-public.gouv.fr/vosdroits/F21746) et [BOI-TVA-DECLA-40-10-10, § 130 et 285 à 295](https://bofip.impots.gouv.fr/bofip/849-PGP.html/identifiant=BOI-TVA-DECLA-40-10-10-20260701), version du 01/07/2026, lus le 25/12/2026  ; seuils 2027 non relus).
+- Employeur du bâtiment ou des travaux publics affilié à une caisse de congés CIBTP : en plus de l'Urssaf, il paie chaque mois à la caisse une cotisation congés payés assise sur les salaires bruts, à un taux fixé par chaque caisse ; la caisse assure en contrepartie le service des congés payés aux salariés. À la caisse Grand-Ouest, ce taux est de 21,95 % au 1er novembre 2026 ([CIBTP Grand-Ouest, cotisations congés payés](https://www.cibtp-grandouest.fr/entreprise/declarations-cotisations/cotisations-conges-payes)) et le paiement se fait dans les 45 jours à compter du dernier jour du mois déclaré, avec une majoration par mois de retard, tout mois commencé comptant en entier ([CIBTP Grand-Ouest, l'essentiel sur les cotisations](https://www.cibtp-grandouest.fr/entreprise/declarations-cotisations/lessentiel-sur-les-cotisations)), pages lues le 25/12/2026. Taux, délai et affiliation des autres caisses se lisent auprès de chaque caisse.
+- Acre, pour un créateur ou repreneur éligible (notamment demandeur d'emploi indemnisé, ou non indemnisé inscrit plus de 6 mois sur les 18 derniers, bénéficiaire du RSA ou de l'ASS, 18 à 25 ans, création en QPV ou en ZFRR, sans Acre dans les 3 années précédentes) : en micro-entreprise, les cotisations sont calculées à 75 % du taux normal pour une activité créée ou reprise à compter du 1er juillet 2026 (50 % pour une création antérieure), jusqu'à la fin du 3e trimestre civil suivant le début d'activité. La demande se dépose à l'Urssaf dans les 60 jours suivant l'ouverture de l'activité ; sans réponse sous 30 jours, l'Acre est considérée comme accordée ([Service-Public F11677](https://entreprendre.service-public.gouv.fr/vosdroits/F11677) et [Service-Public A18795](https://entreprendre.service-public.gouv.fr/actualites/A18795), publié le 11/02/2026, lus le 25/12/2026).
+- Le pire point d'un mois est le plus bas du solde suivi jour par jour : on part du solde de fin du mois précédent, on retire chaque sortie et on ajoute chaque encaissement à sa date, puis on relève le solde la veille de chaque encaissement et en fin de mois. Exemple avec un seul encaissement et aucune sortie après lui : 2 000 € en banque, 3 000 € de sorties avant un encaissement de 4 000 € le 16 ; le mois finit à 3 000 €, mais le compte est à -1 000 € le 15 ; si des sorties postérieures dépassent l'encaissement, le pire point tombe plus tard, jusqu'à la fin du mois. Une dépense déplaçable (machine, stock) se paie après l'encaissement réellement reçu, à condition que le solde restant couvre les sorties jusqu'à l'encaissement suivant (calcul refaisable, sans source).
+- Le montant d'un découvert se cale sur le plus profond des pires points en cours de mois de tout le plan, relevés jour par jour, et non sur un solde de fin de mois : un mois qui finit à 3 000 € peut demander 1 000 € de découvert le 15, plus une marge si le client paie en retard. Sa durée va jusqu'au dernier mois du plan où ce pire point est négatif ; s'il l'est encore au dernier mois du plan, la sortie n'est pas établie et le plan se prolonge avant de l'annoncer. La demande à la banque indique le montant du creux le plus profond, sa date, les creux plus faibles des mois suivants et le mois de sortie prévu (calcul refaisable, sans source).
+- Société nouvellement créée ou nouvellement soumise à l'IS (de plein droit ou sur option) : aucun acompte pendant le premier exercice ; l'exercice suivant, les acomptes ne sont dus que si l'IS du premier exercice dépasse 3 000 €. Pour une clôture au 31 décembre, l'acompte du 15 mars peut alors ne pas être versé si le délai de dépôt de la première déclaration de résultat n'est pas expiré à cette date ; il se rattrape sur celui du 15 juin, égal à la moitié de l'IS de référence, puis un quart le 15 septembre et un quart le 15 décembre : le rythme de sortie est donc 0, 1/2, 1/4, 1/4 et non quatre quarts ; pour une autre clôture, même rythme aux dates de ses propres acomptes ([BOI-IS-DECLA-20-30](https://bofip.impots.gouv.fr/doctrine/pgp/3564-PGP), version du 21/01/2026, et [Service-Public F23575](https://entreprendre.service-public.gouv.fr/vosdroits/F23575), lus le 25/12/2026).
+- Quand les acomptes déjà versés couvrent l'IS que l'entreprise estime devoir pour l'exercice en cours, avant imputation des crédits d'impôt, elle peut, sous sa responsabilité, réduire les acomptes suivants ou ne pas les verser (CGI, art. 1668, 4 bis), en cochant la case « minoration » du relevé d'acompte n° 2571-SD ([BOI-IS-DECLA-20-10, § 400 et 430](https://bofip.impots.gouv.fr/doctrine/BOI-IS-DECLA-20-10), version du 10/06/2020, lu le 25/12/2026). Si l'IS se révèle plus élevé, la part d'acompte non versée à la date légale supporte la majoration de 5 % de l'article 1731 du CGI et l'intérêt de retard de l'article 1727 ([BOI-CF-INF-10-30, § 150 et 160](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-30), lu le 25/12/2026) : le plan garde donc en réserve les acomptes non versés tant que le bénéfice de l'année n'est pas sûr.
+- L'année de création ou de reprise d'un établissement, la déclaration initiale de CFE n° 1447-C-SD se dépose au service des impôts des entreprises, par courrier ou par voie électronique sur impots.gouv.fr, au plus tard le 31 décembre de cette année ; elle sert à établir l'imposition de l'année suivante ([Service-Public F23547](https://entreprendre.service-public.gouv.fr/vosdroits/F23547), [Service-Public A18720](https://entreprendre.service-public.gouv.fr/actualites/A18720), publié le 24/12/2025, et [BOI-IF-CFE-30-20, § 1](https://bofip.impots.gouv.fr/doctrine/BOI-IF-CFE-30-20), lus le 25/12/2026). Après une création, la première CFE est calculée sur une base réduite de moitié, sans descendre sous la base minimum de la commune ; après une reprise, la base reste entière ([BOI-IF-CFE-20-20-40-10, § 180](https://bofip.impots.gouv.fr/doctrine/BOI-IF-CFE-20-20-40-10), lu le 25/12/2026) : une petite entreprise paie donc souvent la cotisation minimum, non divisée par deux. Elle se paie en une fois au plus tard le 15 décembre de l'année qui suit la création, sans acompte en juin puisqu'aucune CFE n'a été payée l'année précédente.
+- Micro-entreprise, prestations de services commerciales ou artisanales (BIC) : cotisations sociales au taux normal de 21,2 % des encaissements hors TVA, soit 15,9 % avec l'Acre pour une activité créée depuis le 1er juillet 2026 (réduction d'un quart, et non de moitié), puis retour à 21,2 % après la fin du 3e trimestre civil suivant le début d'activité ; pour un artisan s'ajoute la contribution à la formation professionnelle de 0,3 %, et la vente de marchandises relève d'un autre taux (12,3 %) ([Service-Public F11677](https://entreprendre.service-public.gouv.fr/vosdroits/F11677), vérifié le 01/07/2026, et [Bpifrance Création](https://bpifrance-creation.fr/boiteaoutils/travailleurs-independants-cotisations-a-verser-debut-dactivite-regime-normal), lus le 25/12/2026). La somme à mettre de côté chaque mois est l'encaissement du mois, hors TVA et sans déduire les charges, multiplié par le taux applicable ce mois-là ([Service-Public F23257](https://entreprendre.service-public.gouv.fr/vosdroits/F23257), lu le 25/12/2026) ; tant que l'Acre n'est pas acquise, le plan se chiffre au taux normal.
+- Micro-entrepreneur : les cotisations se paient avec la déclaration de chiffre d'affaires, et non les 5 février, 5 mai, 5 août et 5 novembre (dates des autres indépendants). La déclaration est mensuelle, sauf option trimestrielle prise dans le mois qui suit le début d'activité. En déclaration trimestrielle, les échéances sont le 30 avril, le 31 juillet, le 31 octobre et le 31 janvier ; la première déclaration se fait avant la fin du mois suivant le trimestre qui suit celui du début d'activité (en déclaration mensuelle, avant la fin du mois suivant les 3 premiers mois d'activité) et reprend tous les encaissements depuis le démarrage : la première sortie cumule donc jusqu'à six mois de cotisations, par exemple fin avril de l'année suivante pour un démarrage au 4e trimestre ([Service-Public F23257](https://entreprendre.service-public.gouv.fr/vosdroits/F23257), vérifié le 01/01/2026, lu le 25/12/2026 ; calendrier propre à lire dans l'espace Urssaf auto-entrepreneur, dont les pages n'ont pas pu être ouvertes ce jour).
+
 ## Pièges fréquents
 
 - **Confondre résultat et trésorerie.** Un mois bénéficiaire peut laisser le compte négatif (clients payés plus tard, achat de matériel, remboursement de prêt).
-- **Oublier le délai des clients.** C'est le fait qui déplace le plus souvent le premier mois négatif : le donner avant de conclure.
+- **Oublier le délai des clients.** C'est le fait qui déplace le plus souvent le premier mois négatif : la conclusion en dépend.
 - **Compter le chiffre d'affaires HT comme de l'argent disponible.** La TVA collectée n'est pas à soi ; elle part le mois d'après, ou plus tôt sur des biens.
 - **Oublier que la TVA des biens part à la facture.** Elle est versée avant l'encaissement d'un client à 60 jours.
 - **Compter un crédit de TVA comme une rentrée.** Il est reporté ; son remboursement se demande.
@@ -136,8 +246,8 @@ Détail des pages, dates et limites : [Pratiques de plan de trésorerie et désa
 - **Un plan trop optimiste sur les ventes.** Un lancement monte en charge : donner les ventes mois par mois et relire le plan avec des ventes plus basses.
 - **Oublier les dépenses annuelles ou trimestrielles** (assurance, abonnements, cotisations trimestrielles du dirigeant).
 - **Ne pas refaire le plan.** Un plan jamais comparé au réel vieillit en trois mois : recaler chaque mois.
-- **Croire le réel simplifié éternel.** Supprimé au 1er janvier 2027 ; le plan qui traverse cette date demande les versements annoncés.
-- **Oublier l'impôt sur les sociétés et la CFE.** Quatre acomptes d'IS (15 mars, juin, septembre, décembre) et le solde du 15 mai, la CFE du 15 décembre (et un acompte le 15 juin) : des sorties de plusieurs milliers d'euros en un mois. Le plan les compte si on lui donne les montants ; sinon il pose la question et ne met jamais zéro à leur place.
+- **Croire le réel simplifié éternel.** Supprimé au 1er janvier 2027, avec une première CA3 après la clôture de l'exercice 2026/2027 si l'exercice est décalé ; le plan qui traverse ce passage demande les versements annoncés.
+- **Oublier l'impôt sur les sociétés et la CFE.** Quatre acomptes d'IS et le solde (15 mars, juin, septembre, décembre et 15 mai pour une clôture au 31 décembre), la CFE du 15 décembre (et un acompte le 15 juin) : des sorties de plusieurs milliers d'euros en un mois. Le plan les compte si on lui donne les montants ; sinon il pose la question et ne met jamais zéro à leur place.
 - **Oublier ce que le plan ne compte pas** : acomptes de clients, rémunération du dirigeant non saisie, impôt sur le revenu du dirigeant.
 
 ## Méthodes proposées (jamais imposées)
@@ -161,16 +271,6 @@ ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Exe
    passage de 2026 à 2027 pour le réel simplifié).
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -201,7 +301,7 @@ unique `resultat` / `regles` / `manquant` / `prudence` / `garanti`. Conventions 
 TVA déductible au mois du paiement, crédit de TVA reporté. `impots` liste chaque échéance d'IS et de CFE du plan avec sa date, son mois et son montant, ou `calcule: false` et la raison quand
 un fait manque (la question est alors posée, `question_decisive` si c'est la plus décisive) ; chaque mois porte `impot_societes` et `cfe`.
 
-**Le calcul est complet, l'assistant ne recalcule rien.** Appeler l'outil avec tout ce que la personne a donné (solde, ventes et délais, charges, cotisations, prêts, régime de TVA, clôture, IS, CFE), puis présenter son tableau : `en_clair.resultats` donne le verdict, le tableau mois par mois (encaissements, décaissements, solde de fin de mois) et les échéances datées au jour exact ; reprendre ces chiffres et ces dates tels quels, ne refaire aucune addition, ne dater aucune échéance de tête. **Présenter le cas retenu de l'outil (celui des chiffres donnés) et son total d'impôts et cotisations, pas une variante** : les analyses de sensibilité (`variantes` : délai de paiement, baisse des ventes, lecture de « fin de mois ») ne sont pas le résultat, elles ne se citent que si la personne les demande, jamais en titre ; seule exception, un paiement comptant à confirmer (alerte `paiement_comptant_a_confirmer`), dit dans la phrase de tête avec le résultat au délai par défaut ; ne pas inventer de scénario non demandé (une paie d'avant le plan, par exemple). **Recopier les dates de paiement** : une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec sa date « à payer au plus tard », le premier jour ouvré suivant, pour la TVA comme pour l'IS et la CFE ; recopier aussi le mois de la TVA déclarée et le mois du versement, sans jamais les confondre (la TVA de décembre se verse en janvier : un mois sans versement se dit par le mois du paiement, comme dans `en_clair`, « février : aucun versement (TVA de janvier : 0 €) »), et la ligne « Hypothèses » (IS d'un exercice non clos estimé, jour de facturation supposé le 15). Ce qui manque devient une question (`question_decisive`), jamais une hypothèse silencieuse. Une source se cite avec la date de relevé de SA règle (`regles[].source`), jamais celle de la règle voisine. **La règle d'exigibilité de la TVA et le critère de la CA3 trimestrielle se citent comme l'outil les rend** (`tva.exigibilite`, `tva.periodicite_trimestrielle`), avec l'article et la date de lecture, jamais « les règles de l'administration fiscale » ; une taxe annuelle donnée par la personne ne se compare pas à la TVA payée dans le plan.
+**Le calcul est complet, l'assistant ne recalcule rien.** Appeler l'outil avec tout ce que la personne a donné (solde, ventes et délais, charges, cotisations, prêts, régime de TVA, clôture, IS, CFE) ; `en_clair.resultats` donne le verdict, le tableau mois par mois (encaissements, décaissements, solde de fin de mois) et les échéances datées au jour exact ; reprendre ces chiffres et ces dates tels quels, ne refaire aucune addition, ne dater aucune échéance de tête. **Présenter le cas retenu de l'outil (celui des chiffres donnés) et son total d'impôts et cotisations, pas une variante** : les analyses de sensibilité (`variantes` : délai de paiement, baisse des ventes, lecture de « fin de mois ») ne sont pas le résultat, elles montrent ce que changerait une autre hypothèse ; un paiement comptant à confirmer (alerte `paiement_comptant_a_confirmer`) se donne avec le résultat au délai par défaut ; ne pas inventer de scénario non demandé (une paie d'avant le plan, par exemple). **Recopier les dates de paiement** : une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec sa date « à payer au plus tard », le premier jour ouvré suivant, pour la TVA comme pour l'IS et la CFE ; recopier aussi le mois de la TVA déclarée et le mois du versement, sans jamais les confondre (la TVA de décembre se verse en janvier : un mois sans versement se dit par le mois du paiement, comme dans `en_clair`, « février : aucun versement (TVA de janvier : 0 €) »), et la ligne « Hypothèses » (IS d'un exercice non clos estimé, jour de facturation supposé le 15). Ce qui manque devient une question (`question_decisive`), jamais une hypothèse silencieuse. Une source se cite avec la date de relevé de SA règle (`regles[].source`), jamais celle de la règle voisine. **La règle d'exigibilité de la TVA et le critère de la CA3 trimestrielle se citent comme l'outil les rend** (`tva.exigibilite`, `tva.periodicite_trimestrielle`), avec l'article et la date de lecture, jamais « les règles de l'administration fiscale » ; une taxe annuelle donnée par la personne ne se compare pas à la TVA payée dans le plan.
 
 L'outil calcule et range ; il ne rédige rien, ne choisit pas le financement et ne décide pas à la place de la personne. Pour des achats qui suivent le
 chiffre d'affaires, la personne donne leur part du chiffre d'affaires HT (`pourcentage_du_ca_ht`) ; si elle ne connaît qu'un coefficient multiplicateur ou un
@@ -224,27 +324,27 @@ déposent comme texte (mémoire brute, type `autre`) pour refaire le suivi du mo
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quand est ma première TVA ? », « quelle mensualité pour 10 000 € à 12 % ? ») | Répondre d'abord avec le chiffre et sa règle, poser la question qui manque ensuite | `tresorerie_plan` si des chiffres sont donnés |
-| Objectif précis (« voici mes chiffres, mon compte tient-il 12 mois ? ») | Appeler le plan tout de suite avec tous les chiffres, présenter son tableau (`en_clair`) sans rien recalculer : premier mois négatif, besoin et total des impôts du cas retenu, puis les alertes ; la sensibilité (`variantes`) seulement si on la demande | `tresorerie_plan` |
+| Question simple (« quand est ma première TVA ? », « quelle mensualité pour 10 000 € à 12 % ? ») | Le chiffre et sa règle | `tresorerie_plan` si des chiffres sont donnés |
+| Objectif précis (« voici mes chiffres, mon compte tient-il 12 mois ? ») | Le plan, appelé avec tous les chiffres, donne sans rien recalculer (`en_clair`) le premier mois négatif, le besoin et le total des impôts du cas retenu, ainsi que les alertes ; la sensibilité est dans `variantes` | `tresorerie_plan` |
 | Suivre une méthode (« guide-moi pour mon plan », « fais mon suivi du mois ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« vaut-il mieux 13 semaines ou 12 mois ? ») | Conversation libre, voix côte à côte, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
 Le plan est rendu en chiffres dans la conversation : la fiche ne produit aucun tableur, aucun dossier de prêt ni aucun fichier. Si la personne veut un
-tableau, le LLM l'écrit dans sa réponse à partir du plan mois par mois, avec les hypothèses en légende ; il ne prétend jamais avoir créé un fichier. Un dossier
+tableau, l'assistant l'écrit dans sa réponse à partir du plan mois par mois, avec les hypothèses en légende ; il ne prétend jamais avoir créé un fichier. Un dossier
 de banque se rédige à partir des chiffres du plan, relu par la personne.
 
 ## Ce qui n'est pas relevé
 
-Le montant des cotisations du dirigeant ou des salariés ; l'impôt sur les sociétés d'un premier exercice plus long ou plus court et des grandes entreprises, la modulation des acomptes, les taxes additionnelles et frais de gestion de la CFE, l'impôt sur le revenu du dirigeant ; les taux de TVA des DOM et de la Corse ; le
-passage du réel simplifié au réel normal entre 2026 et 2027 (dernière CA12, acomptes, première CA3, exercice décalé) ; les délais de paiement propres à un
-secteur ; le remboursement d'un crédit de TVA (seuils seulement) ; les acomptes versés par les clients. Pour chacun, le dire et orienter vers l'espace
-professionnel, l'avis de l'Urssaf, le contrat ou un professionnel.
+Le montant des cotisations du dirigeant ou des salariés ; l'impôt sur les sociétés d'un premier exercice plus long ou plus court et des grandes entreprises, les taxes additionnelles et frais de gestion de la CFE, l'impôt sur le revenu du dirigeant ; les taux de TVA des DOM et de la Corse ; le
+passage du réel simplifié au réel normal entre 2026 et 2027 pour ses montants (solde de la dernière CA12, acompte de juillet 2027 d'un exercice décalé, première CA3), les dates étant relevées ; les délais de paiement propres à un
+secteur ; le remboursement d'un crédit de TVA (seuils seulement) ; les acomptes versés par les clients. Chacun de ces points se lit à la source officielle, dans l'espace
+professionnel, dans l'avis de l'Urssaf ou dans le contrat, ou se voit avec un professionnel.
 
 ## Annexes
 

@@ -4,7 +4,104 @@ description: "Trouver des clients. Méthode professionnelle, avec ses pièges et
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : sources datées entre le 03/10/2026 et le 22/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : sources datées entre le 03/10/2026 et le 25/12/2026, sauf 2 sans date de relecture.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Coût d'un client supérieur à la marge qu'il rapporte : chaque client gagné creuse la perte.
+- Coût d'un client inférieur à la marge qu'il rapporte : le canal mérite plus de budget.
+- Heures passées sur un canal : comptées dans son coût, elles peuvent inverser le classement des canaux.
+- Carnet déjà plein : ni un canal ni un commercial n'y changent rien.
+- Un client pèse lourd : sa marge divisée par les charges fixes mensuelles donne les mois non couverts s'il part.
+- Trésorerie trop faible pour absorber ces mois : contrat, durée et préavis passent avant la prospection.
+- Embauche d'un commercial : son coût complet mensuel divisé par la marge moyenne d'une mission donne les missions à gagner chaque mois.
+- Missions à gagner au-delà de la cadence déjà observée : restent l'apporteur d'affaires, le temps partiel ou un associé qui prospecte.
+- Contacts perdus après la démo ou la proposition : plus de volume ne fait qu'augmenter la dépense.
+- Peu de contacts à l'entrée : là, le volume aide.
+- Publicité coupée sans baisse du nombre de clients : elle ne sert pas.
+- Publicité coupée et clients en baisse : son coût par client devient calculable.
+- Vente à des entreprises : liste nominative, messages courts et rendez-vous qualifiés.
+- Vente à des particuliers : réseau, prescripteurs et fiche Google passent avant l'appel commercial.
+- Fréquence et durée d'achat inconnues : un seul achat compte dans la valeur du client.
+- Fréquence et durée d'achat connues : un canal cher peut se rembourser en quelques mois.
+- Cycle de vente long : seuls les rendez-vous obtenus se jugent tôt.
+- Achat immédiat : un test court suffit.
+- Aucun client après un test au moins aussi long que le cycle de vente : le canal s'arrête.
+- Canal qui coince à une seule étape : il se corrige avant d'être abandonné.
+
+## Ce qui vient de changer
+- Appel commercial à un particulier, même ancien client : accord préalable obligatoire depuis le 11/08/2026 (Code de la consommation, L223-1).
+- Particulier avec un contrat en cours : l'appel lié à l'objet de ce contrat reste possible.
+- Accord d'un particulier contesté : c'est à l'entreprise d'en apporter la preuve.
+- Devis perdu chez un particulier : le rappeler dans un but commercial exige aussi son accord.
+
+## Les pièges
+- Prix affiché TTC : la marge se calcule sur le prix hors taxes.
+- Vente en ligne : les frais variables se retirent aussi de la marge.
+- « Ma marge est de 50 % » : acheté 100 €, vendu 150 € HT, cela fait 50 % du coût mais 33,33 % du prix de vente.
+- Remise contre un avis : Google l'interdit.
+- Avis demandés aux seuls clients contents, ou texte dicté : Google l'interdit aussi.
+- Remise pour décrocher un premier client : elle reste possible si elle est bornée et donnée contre une référence.
+- Budget doublé sur un canal : le coût par client monte souvent.
+- Canal jugé sur quelques clients : un seul de plus bouleverse son coût.
+- « Un client doit rapporter 3 fois son coût » : ce repère vient des abonnements logiciels ; ailleurs, c'est le nombre de mois de remboursement qui compte.
+- « Tous ces clients viennent de la publicité » : une partie serait venue par le bouche-à-oreille ou l'habitude.
+- Taux de signature du mois : il n'est juste que sur les contacts d'un même mois, suivis jusqu'au bout.
+- Équipe d'une ou deux personnes : au-delà de deux canaux, on ne sait plus lequel a donné quoi.
+- Ventes perdues « contre un concurrent » : le rival est souvent le statu quo, un tableur ou une habitude.
+- Envie de se diversifier : les meilleures références sont souvent dans le segment déjà servi.
+
+## Ce qu'on oublie de lui dire
+- Contrat de site internet, de référencement ou de publicité signé après démarchage, hors de l'établissement du vendeur, par un professionnel de cinq salariés au plus : droit de rétractation de 14 jours si l'objet n'entre pas dans son activité principale (Code de la consommation, L221-3).
+- Rétractation sur un service : les 14 jours courent dès le lendemain de la signature.
+- Signature chez soi, dans ses propres locaux ou sur un chantier : elle compte comme hors de l'établissement du vendeur.
+- Objet hors de l'activité principale : cela se juge au cas par cas.
+- Site internet d'une architecte : jugé hors de son activité principale, il a dû être remboursé (Cass. 1re civ., 12/09/2018, n° 17-17.319).
+- Commissions, courtages ou honoraires versés à un apporteur d'affaires ou à un prescripteur : à déclarer aux impôts (DAS2 ou DSN) au-delà de 2 400 € par an pour un même bénéficiaire.
+- Entrepreneur seul qui verse ces commissions : même obligation, quel que soit son régime d'imposition.
+- Commissions à déclarer : en janvier de l'année suivant le paiement ; par tolérance, jusqu'à la DSN déposée en avril ou, hors DSN, avec la déclaration de résultats.
+- Commissions non déclarées : amende de 50 % des sommes oubliées (CGI, article 1736, I-1).
+- Premier oubli de commissions sur l'année en cours et les trois précédentes : pas d'amende s'il est réparé, spontanément ou à la première demande, avant la fin de l'année qui suit celle du paiement.
+- Oublis plus anciens : une première demande de régularisation des trois années précédentes évite l'amende si les bénéficiaires ont déclaré ces sommes dans les délais, preuve à l'appui.
+- Vente à des particuliers : un médiateur de la consommation doit être désigné, aux frais de l'entreprise.
+- Médiateur désigné : ses coordonnées figurent sur le site, les conditions générales de vente et les bons de commande, et se redonnent après une réclamation restée sans solution.
+- Coordonnées du médiateur absentes : amende jusqu'à 3 000 € pour un entrepreneur individuel, 15 000 € pour une société.
+- Assurances, qualifications et mentions légales du métier : elles se règlent avant toute prospection.
+- Aucun client au départ : ancien employeur, anciens clients, collègues, famille et voisins se sollicitent par un message précis dès cette semaine.
+- Démarrage sans carnet : confrères débordés et ancien employeur peuvent donner de la sous-traitance.
+- Artisan : autres corps de métier, syndics et agences voient le besoin avant le client.
+- Prestataire B2B : les donneurs d'ordre indirects voient le besoin avant le client.
+- Plateforme payée au contact : son coût se compare à la marge par chantier, pas au chiffre d'affaires.
+- Embauche d'un commercial : le premier client n'arrive qu'après un cycle de vente complet.
+- Période d'essai du commercial : elle compte dans le risque de l'embauche.
+- Affaires perdues récentes : trois questions utiles, qu'avez-vous choisi, qu'est-ce qui a pesé, que faudrait-il pour retravailler ensemble ?
+- Maintenance ou industrie : la vente part souvent d'un incident ou d'un renouvellement, d'où l'intérêt de noter la fin du contrat en cours.
+- Fêtes, salons, budgets de fin d'année : ils fixent une date limite à la prospection.
+- Basse saison : actifs du quartier, associations, entreprises voisines et hébergeurs forment une clientèle à l'année.
+- Reprise d'une affaire : l'historique des clients et des dépenses se demande au cédant.
+- Origine d'un client : elle se note dès le premier contact ; reconstituée de mémoire, elle ne vaut rien.
+- Salon sans aucun client gagné : toute la dépense est une perte sèche.
+- Client professionnel régulier qui part : préavis écrit dû selon la durée de la relation, sauf manquement suffisamment grave ou force majeure.
+
+---
+
+## La méthode complète
 
 # Trouver des clients
 
@@ -24,17 +121,16 @@ faire acheter plus ou plus souvent les clients actuels, ou jouer sur le prix (fi
 
 ## Comment répondre (règles dans l'ordre)
 
-1. **D'abord la réponse complète d'un bon praticien du métier de la personne**, à la longueur normale, avec les outils prêts à l'emploi (phrase type, message rédigé en entier, grille, premier pas daté). Les points d'une réponse complète sont dans « Situations » ci-dessous. Ne jamais raccourcir ni la remplacer par un calcul ou une méthode.
-2. **Ensuite seulement, ajouter ce que la fiche apporte** : le calcul sur les chiffres de la personne, et le fait décisif qui manque, demandé en fin de réponse, un seul. Aucune conclusion, aucun titre qui tranche (« votre problème est le volume », « embauchez ») avant d'avoir ce fait.
-3. **Pas de chiffre de résultat inventé, mais des chiffres d'exemple et de cible d'action.** Ne jamais poser un coût, un taux, une part, un salaire ou un nombre de clients attendu « par hypothèse » : donner la formule, dire le chiffre que la personne doit sortir de ses comptes, montrer au plus dans quel sens le résultat varie. Un chiffre d'exemple (la formule jouée sur des valeurs fictives, par exemple 1 000 € fictifs répartis sur deux canaux pour montrer le coût par client) et une cible d'action (contacts, messages, créneaux par semaine) sont attendus : les poser, les étiqueter « exemple » ou « cible à ajuster », ne jamais les présenter comme sa situation ni comme une norme du marché. Tout seuil se déduit en une ligne de ses chiffres (point mort, capacité, marge par client) ou ne s'écrit pas. Un « bon taux » de la littérature ne s'écrit jamais.
-4. **Contrôle de réalité avant le plan** : confronter tout objectif à ce qui s'est déjà produit (clients gagnés par an, cadence des rendez-vous, capacité à livrer, trésorerie). Ne pas ouvrir par un chiffre flatteur présenté comme « attendu ». Contrôler la cohérence interne de ses propres chiffres (parts, totaux, dates).
+1. **Ce qu'un bon praticien du métier de la personne couvre** est dans « Situations » ci-dessous ; les outils prêts à l'emploi (phrase type, message, grille, premier pas daté) sont en annexe. Un calcul ou une méthode ne remplace pas ces points.
+2. **Ce que la fiche apporte** : le calcul sur les chiffres de la personne, et le fait décisif de chaque situation. Sans ce fait, rien ne permet de trancher (« votre problème est le volume », « embauchez »).
+3. **Pas de chiffre de résultat inventé, mais des chiffres d'exemple et de cible d'action.** Ne jamais poser un coût, un taux, une part, un salaire ou un nombre de clients attendu « par hypothèse » : donner la formule, dire le chiffre que la personne doit sortir de ses comptes, montrer au plus dans quel sens le résultat varie. Un chiffre d'exemple (la formule jouée sur des valeurs fictives, par exemple 1 000 € fictifs répartis sur deux canaux pour montrer le coût par client) et une cible d'action (contacts, messages, créneaux par semaine) sont utiles, étiquetés « exemple » ou « cible à ajuster », sans jamais les présenter comme sa situation ni comme une norme du marché. Un seuil se déduit de ses chiffres (point mort, capacité, marge par client) ; faute de ces chiffres, aucun seuil n'est avancé. Un « bon taux » de la littérature n'est jamais donné comme repère : seuls ses taux observés font foi.
+4. **Contrôle de réalité avant le plan** : confronter tout objectif à ce qui s'est déjà produit (clients gagnés par an, cadence des rendez-vous, capacité à livrer, trésorerie). Un chiffre flatteur ne se présente pas comme « attendu ». Contrôler la cohérence interne de ses propres chiffres (parts, totaux, dates).
 5. **Coller au métier** : utiliser les mots, les prescripteurs, les saisons et les obligations de son activité (« Par nature d'activité » plus bas). Une réponse qui vaudrait pour n'importe quel commerce est une mauvaise réponse.
-6. **Aucun nom d'auteur ni date de billet dans la réponse**, sauf un désaccord qui change la décision de la personne (« Désaccords qui comptent »). Ne pas dire qu'une source n'a été lue qu'en résumé : ce qui n'est pas sûr se dit en une phrase sur le fait, pas sur la source.
-7. **Finir par un test écrit d'avance** (« Le test de fin »).
+6. **Un canal se juge par un test écrit d'avance** (« Le test de fin »).
 
 ## Les fondamentaux à ne jamais oublier
 
-Un bon praticien les dit en premier ; la méthode de la fiche vient après, jamais à leur place.
+Ces gestes de base passent avant toute méthode, qui ne les remplace pas.
 
 - Les premiers clients viennent des personnes qui connaissent déjà la personne : ancien employeur, anciens clients, collègues, famille, voisins. Les solliciter par un message précis, cette semaine.
 - Les prescripteurs voient le besoin avant le client : ceux qui conseillent ou fournissent déjà la cible. Leur proposer un échange de bons procédés.
@@ -48,7 +144,7 @@ Un bon praticien les dit en premier ; la méthode de la fiche vient après, jama
 
 ## Situations : ce qu'une réponse complète couvre
 
-Pour chaque situation : la liste à couvrir (adapter au métier, aucun point inutile à la personne), puis le fait décisif à demander à la fin. Les messages et grilles rédigés sont dans l'annexe d'outils prêts à l'emploi.
+Pour chaque situation : les points qui comptent, à adapter au métier, et le fait décisif. Les messages et grilles rédigés sont dans l'annexe d'outils prêts à l'emploi.
 
 **S1. Démarrer sans client.** (1) Les cinq premiers appels de la semaine, nommés (réseau, ancien employeur). (2) Sous-traitance ou renfort pour des confrères qui débordent. (3) Les prescripteurs du métier. (4) Fiche Google et premiers avis. (5) Offre d'entrée. (6) Obligations préalables. (7) Plateformes d'intermédiaires : coût par chantier ou par client comparé à la marge, jamais avant. (8) Piège du prix cassé pour décrocher : remise ciblée, bornée, contre une référence, jamais contre un avis (Google interdit les avis obtenus en échange d'une remise). (9) Plan semaine par semaine sur quatre semaines. Fait décisif : particuliers ou professionnels, et ce que rapporte un client en marge.
 
@@ -72,19 +168,28 @@ Pour chaque situation : la liste à couvrir (adapter au métier, aucun point inu
 
 ## Le test de fin
 
-Tout conseil se termine par un test écrit d'avance : l'hypothèse ; le geste observable (un rendez-vous obtenu, un devis demandé, un paiement, pas une intention) ; la mesure ; la durée, au moins égale au cycle de vente, sinon mesurer l'étape intermédiaire ; au plus deux canaux à la fois pour une à deux personnes. Trois issues avec seuils tirés de ses propres chiffres : continuer (le coût par client observé est sous sa marge par client), arrêter (aucun geste observé sur le volume prévu), second tour qui ne change qu'une variable (message, cible ou offre).
+Un canal ou un conseil se juge par un test écrit d'avance : l'hypothèse ; le geste observable (un rendez-vous obtenu, un devis demandé, un paiement, pas une intention) ; la mesure ; la durée, au moins égale au cycle de vente, sinon mesurer l'étape intermédiaire ; au plus deux canaux à la fois pour une à deux personnes. Trois issues avec seuils tirés de ses propres chiffres : continuer (le coût par client observé est sous sa marge par client), arrêter (aucun geste observé sur le volume prévu), second tour qui ne change qu'une variable (message, cible ou offre).
 
 ## Rechercher en ligne
 
-Au plus trois faits valent une recherche : le prix public des alternatives que la personne nomme ; une donnée officielle datée sur son marché ou ses obligations ; une date d'événement sur le site de l'organisateur. Sources : sites officiels, organisateur, entreprise concernée. Dater chaque fait. Ne jamais conclure sur un extrait de recherche, un blog ou un site commercial, ni sur une fourchette « du marché ». Un fait de droit se lit sur une page officielle et se date ; sinon, dire qu'il est à vérifier.
+Faits qui valent souvent une recherche : le prix public des alternatives que la personne nomme ; une donnée officielle datée sur son marché ou ses obligations ; une date d'événement sur le site de l'organisateur. Sources : sites officiels, organisateur, entreprise concernée. Dater chaque fait. Ne jamais conclure sur un extrait de recherche, un blog ou un site commercial, ni sur une fourchette « du marché ». Un fait de droit se lit sur une page officielle et se date ; un fait de droit qui n'a pas été lu sur une page officielle reste à vérifier.
 
 ## Désaccords qui comptent
 
-Seulement ceux qui changent la décision. Ne les nommer dans la réponse que s'ils servent la décision de la personne ; détail en annexe.
+Seulement ceux qui changent la décision ; détail en annexe.
 
 - *Où ils divergent* : tester plusieurs canaux puis se concentrer (Weinberg et Mares) contre resserrer d'emblée sur une cible et une liste précises (Ross). Conséquence : avec une ou deux personnes, resserrer d'abord ; avec une cible mal connue, tester deux canaux.
 - Toucher large pour gagner des acheteurs (Sharp, produits de grande consommation) ne vaut pas pour une vente directe à quelques dizaines d'entreprises.
 - Le repère valeur sur coût de Skok vient d'abonnements logiciels : ailleurs, calculer en combien de mois un client rembourse ce qu'il a coûté.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Tout professionnel qui vend à des particuliers, quels que soient sa taille et son secteur, doit désigner un médiateur de la consommation, gratuit pour le client et payé par l'entreprise, et indiquer ses coordonnées de façon visible sur son site internet, ses conditions générales de vente et ses bons de commande ou, à défaut de ces supports, par un autre moyen approprié comme l'affichage. Il les communique avant le contrat, puis de nouveau après une réclamation restée sans solution. Ne sont pas concernés les litiges entre professionnels, les services de santé fournis aux patients, les services d'intérêt général non marchands et l'enseignement supérieur public. Le défaut d'information sur le médiateur est passible d'une amende administrative pouvant aller jusqu'à 3 000 € pour un entrepreneur individuel et 15 000 € pour une société (Code de la consommation, L612-1, L616-1 et L641-1, d'après [Entreprendre.Service-Public, fiche F33338](https://entreprendre.service-public.gouv.fr/vosdroits/F33338), vérifiée le 16/10/2026, lu le 25/12/2026).
+- Avant de tenir pour perdu un contrat de site internet, de référencement ou de publicité signé à la suite d'un démarchage : un professionnel qui emploie cinq salariés au plus et qui signe hors de l'établissement du vendeur (chez lui, dans ses propres locaux, sur un chantier) un contrat dont l'objet n'entre pas dans le champ de son activité principale dispose du droit de rétractation de 14 jours, comme un consommateur (Code de la consommation, L221-3). Les trois conditions sont cumulatives et la troisième s'apprécie au cas par cas : la Cour de cassation a laissé aux juges du fond le soin de dire que la création d'un site internet n'entrait pas dans l'activité principale d'une architecte, et le prestataire a dû rembourser les sommes versées ([Cass. 1re civ., 12/09/2018, n° 17-17.319](https://juricaf.org/arret/FRANCE-COURDECASSATION-20180912-1717319) ; [réponse ministérielle, JO Sénat du 05/05/2022](https://www.senat.fr/questions/base/2021/qSEQ211025162.html) ; lu le 25/12/2026).
+- Le délai de rétractation est de 14 jours calendaires au minimum, week-ends et jours fériés compris. Il se compte à partir du lendemain de la conclusion du contrat pour un service, ou de la livraison pour un bien. S'il finit un samedi, un dimanche ou un jour férié, il est prolongé jusqu'au premier jour ouvrable suivant. La rétractation s'envoie avant la fin du délai, sans motif, par le formulaire type joint au contrat ou par tout écrit sans ambiguïté. Le vendeur ne peut imposer aucune forme, mais c'est à celui qui se rétracte de prouver qu'il a respecté le délai, d'où l'intérêt du recommandé avec accusé de réception. Le remboursement est dû au plus tard 14 jours après que le vendeur a été informé, sauf retard justifié. Pour un bien, le vendeur peut attendre de l'avoir récupéré ou d'avoir reçu une preuve d'expédition. Certains contrats sont exclus, dont les biens confectionnés sur mesure et les services d'hébergement, de transport, de location de voitures, de restauration ou de loisirs fournis à une date précise. Un contrat de site internet ou de publicité avec une date de livraison n'en fait pas partie ([Service-Public, fiche F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/f10485), vérifiée le 01/01/2026, lu le 25/12/2026).
+- Relire le contrat. Si le vendeur n'a pas informé du droit de rétractation, le délai est prolongé de 12 mois à partir de la fin du délai initial. Si l'information est donnée pendant cette période, un nouveau délai de 14 jours court à partir de sa réception. Ne pas bâtir son calendrier sur cette prolongation, qui se discute devant le juge : envoyer la rétractation dans les 14 jours quand c'est encore possible ([Service-Public, fiche F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/f10485), vérifiée le 01/01/2026, lu le 25/12/2026 ; article L221-20 du Code de la consommation).
+- Rémunérer un apporteur d'affaires ou un prescripteur crée une obligation fiscale. Les commissions, courtages et honoraires versés dans l'année à un même bénéficiaire se déclarent aux impôts (DAS2 ou DSN) dès que leur total dépasse 2 400 €, quel que soit le régime d'imposition de celui qui paie, entrepreneur seul compris. La déclaration se fait en janvier de l'année suivant le paiement. Par tolérance, elle peut se faire jusqu'à la DSN déposée en avril ou, par dérogation hors DSN, en même temps que la déclaration de résultats ([BOI-BIC-DECLA-30-70-20](https://bofip.impots.gouv.fr/doctrine/BOI-BIC-DECLA-30-70-20), version du 12/02/2025, lu le 25/12/2026). L'oubli coûte une amende égale à 50 % des sommes non déclarées (CGI, article 1736, I-1). Elle est écartée pour une première infraction dans l'année civile en cours et les trois précédentes, si l'omission est réparée, spontanément ou à la première demande de l'administration, avant la fin de l'année qui suit celle du paiement. Au-delà, une première demande de régularisation des trois années précédentes évite aussi l'amende, si l'entreprise prouve, par exemple par une attestation des bénéficiaires, que ceux-ci ont déclaré ces sommes dans les délais ([BOI-CF-INF-10-40-30](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-40-30), version du 27/01/2021, lu le 25/12/2026).
+- Quand un client professionnel régulier annonce son départ ou réduit ses commandes : celui qui rompt, même partiellement, une relation commerciale établie doit un préavis écrit tenant compte notamment de la durée de la relation et des usages du commerce, sauf manquement suffisamment grave de l'autre partie à ses obligations ou force majeure. La loi ne fixe pas de durée minimale, mais un préavis de dix-huit mois respecté ne peut plus être jugé trop court. Le prix pendant le préavis tient compte des conditions économiques du marché. Depuis le 20/08/2026, une réduction substantielle des commandes, même temporaire, dans le cadre de la négociation d'un contrat peut aussi engager la responsabilité du client si elle est de nature à compromettre l'équilibre de la relation (Code de commerce, [L442-1, II](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054716237), version en vigueur depuis le 20/08/2026, lu le 25/12/2026). Sauf circonstances particulières, la relation se poursuit aux conditions antérieures pendant le préavis, sans modification substantielle : le client ne peut donc pas, en principe, réduire fortement ses volumes. Un préavis bien plus long que l'usage peut toutefois justifier une baisse : avec trente-cinq mois accordés pour un usage de dix, le client a pu ne plus maintenir ces conditions après la première année ([Cass. com., 19/03/2025, n° 23-23.507](https://juricaf.org/arret/FRANCE-COURDECASSATION-20250319-2323507), lu le 25/12/2026). Demander d'abord un préavis écrit avec maintien des volumes ; n'accepter une baisse qu'en repli, par écrit et pour une durée fixée.
 
 ## Pièges fréquents
 
@@ -108,24 +213,15 @@ Les exemples chiffrés servent à montrer le calcul, jamais à fournir des chiff
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle de droit, tout prix ou toute donnée de marché vient avec son **lien officiel** et la date de sa version ; ce qui n'a pas pu être vérifié se dit « à vérifier ».
-2. **Ne jamais inventer** : ni taux de conversion, ni coût par contact, ni panier, ni coût salarial, ni résultat attendu présenté comme acquis. Dire la formule et la donnée à sortir ; un exemple ou une cible d'action se dit tel.
+1. Toute règle de droit, tout prix ou toute donnée de marché vient avec son **lien officiel** et la date de sa version ; ce qui n'a pas pu être vérifié reste « à vérifier ».
+2. **Ne jamais inventer** : ni taux de conversion, ni coût par contact, ni panier, ni coût salarial, ni résultat attendu présenté comme acquis.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-**Dates dans la réponse.** Pour une règle, donner sa date (version en vigueur, publication), jamais une date de lecture (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) : ne pas écrire « lu le JJ/MM/AAAA », « relu le », « consulté le » ni « j'ai lu » à propos des sources de la fiche, sauf si la personne demande quand elles ont été relues.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
+**Dates dans la réponse.** La date utile d'une règle est celle de sa version en vigueur ou de sa publication ; la date de relevé ou de vérification rendue par un outil se cite accolée au lien officiel.
 
 ## Outils (description ouverte)
 
-**Si les outils de l'abonnement sont branchés dans la conversation**, l'exécution exacte est servie par le connecteur, avec le service de calcul pour le marketing. Sinon, faire le calcul dans la réponse avec les formules de la fiche, dire l'hypothèse retenue, et ne jamais écrire qu'un outil ou un service de calcul est indisponible.
+**Si les outils de l'abonnement sont branchés dans la conversation**, l'exécution exacte est servie par le connecteur, avec le service de calcul pour le marketing. Sinon, faire le calcul dans la réponse avec les formules de la fiche, dire l'hypothèse retenue.
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
@@ -135,9 +231,9 @@ Les exemples chiffrés servent à montrer le calcul, jamais à fournir des chiff
 
 Méthode d'usage des deux outils de données du jour (fiche entreprise du prospect) :
 
-- **Quand les appeler** : pour une entreprise cible dont la personne donne le SIREN, lire sa fiche (`entreprise_profil`) avant de la compter dans une cible ; les taux et les coûts restent `acquisition_plan_calculer`. Lire ses annonces légales (`bodacc_annonces`) seulement pour écarter les cibles en difficulté. Sans SIREN, ne pas en inventer un et ne pas appeler : répondre avec la méthode seule. Ne demander ni le SIREN ni le nom exact de l'entreprise, et ne pas proposer de lire le registre, sauf si la personne demande elle-même de vérifier ou enrichir une entreprise ou une liste : ses SIREN se demandent alors. Le SIREN n'est jamais la question finale : la question finale, s'il en faut une, est celle qui change la réponse pour le dirigeant (son offre, sa cible, ses clients qui restent, le fait décisif du dossier). Un doute sur le prospect (rumeur de client perdu, difficultés) se lève en rendez-vous par une question au prospect, pas au registre.
+- **Quand les appeler** : pour une entreprise cible dont la personne donne le SIREN, lire sa fiche (`entreprise_profil`) avant de la compter dans une cible ; les taux et les coûts restent `acquisition_plan_calculer`. Lire ses annonces légales (`bodacc_annonces`) seulement pour écarter les cibles en difficulté. Sans SIREN, ne pas en inventer un et ne pas appeler. Ne demander ni le SIREN ni le nom exact de l'entreprise, et ne pas proposer de lire le registre, sauf si la personne demande elle-même de vérifier ou enrichir une entreprise ou une liste : ses SIREN se demandent alors. Ce qui change la réponse pour le dirigeant n'est pas le SIREN, mais son offre, sa cible, ses clients qui restent, le fait décisif du dossier. Un doute sur le prospect (rumeur de client perdu, difficultés) se lève en rendez-vous par une question au prospect, pas au registre.
 - **Quoi en faire** : citer `en_clair.resultats` tel quel, avec sa date de lecture (« lu le JJ/MM/AAAA ») et la source ; s'en servir pour adapter la question, l'angle ou la priorité, jamais pour conclure à la place de la personne.
-- **Quoi ne pas faire** : ne jamais déduire un effectif exact d'une tranche ; ne jamais dire « aucune annonce » ni « entreprise saine » quand la source est injoignable ou que `en_clair.non_verifie` le dit (dire que la source n'a pas répondu et proposer de relancer) ; ne pas citer les dirigeants ni chercher de coordonnées ; une annonce légale n'est pas un signal d'achat, une procédure collective non clôturée est un risque d'impayé à vérifier dans l'annonce. La règle « ne pas écrire lu le JJ/MM/AAAA » ci-dessus vise les sources de la fiche, pas ces deux outils : leur sortie porte sa propre date de lecture, à citer.
+- **Quoi ne pas faire** : ne jamais déduire un effectif exact d'une tranche ; ne jamais dire « aucune annonce » ni « entreprise saine » quand la source est injoignable ou que `en_clair.non_verifie` le dit (dire que la source n'a pas répondu et proposer de relancer) ; ne pas citer les dirigeants ni chercher de coordonnées ; une annonce légale n'est pas un signal d'achat, une procédure collective non clôturée est un risque d'impayé à vérifier dans l'annonce. La sortie de ces deux outils porte sa propre date de lecture, à citer.
 
 Entrées : `canaux` (20 au plus ; chacun : `nom`, `depense_ht`, `temps_heures`, `contacts`, `prospects`, `rendez_vous`, `clients`), ou ces mêmes chiffres sans canal (un seul ensemble) ; `valeur_heure_ht` ; `panier_moyen_ht`, `achats_par_an`, `duree_relation_annees`, `taux_marge_pct` ;
 `objectif_clients`, `horizon_jours`, `budget_total_ht`, `repartition_clients_pct`. Les montants s'écrivent comme la personne les donne. Une entrée non comprise est dite dans `manquant`, jamais ignorée en silence.
@@ -155,14 +251,14 @@ Les chiffres de canaux peuvent se déposer comme texte (mémoire brute, type `au
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« comment trouver des clients ? », « c'est quoi un coût d'acquisition ? ») | Réponse complète d'abord, puis le fait décisif et le calcul | `acquisition_plan_calculer` si des chiffres sont donnés |
-| Objectif précis (« j'ai dépensé 1 800 € pour 12 clients, combien en faut-il 20 ? ») | Appeler l'outil tout de suite, rendre la réponse d'abord (coût par client, budget, volumes), puis le détail et le test de fin | `acquisition_plan_calculer` |
+| Question simple (« comment trouver des clients ? », « c'est quoi un coût d'acquisition ? ») | Les points du métier, le fait décisif et le calcul | `acquisition_plan_calculer` si des chiffres sont donnés |
+| Objectif précis (« j'ai dépensé 1 800 € pour 12 clients, combien en faut-il 20 ? ») | Appeler l'outil tout de suite : il donne coût par client, budget et volumes ; le test de fin sert à juger la suite | `acquisition_plan_calculer` |
 | Suivre une méthode (« guide-moi pour tester mes canaux ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« vaut-il mieux viser large ou étroit ? ») | Conversation libre, désaccords qui comptent côte à côte, sans trancher à sa place | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir ; le dire ainsi, jamais comme un service indisponible. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Sans outil branché, les règles sont celles de la date donnée dans la fiche et les dates, montants et calculs une estimation : à reconfirmer à la source officielle avant d'agir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
@@ -173,7 +269,7 @@ il ne prétend jamais avoir créé un fichier ni envoyé un message.
 
 L'ouvrage Traction et l'article de Gabriel Weinberg (page refusée) ; l'ouvrage Predictable Revenue (seuls un résumé et un entretien sont lus) ; l'ouvrage How Brands Grow ; la démarche détaillée de David Skok pour calculer la valeur d'un client (document annexe non lu) ; la liste détaillée des canaux de l'ouvrage Traction ;
 les coûts habituels d'un canal dans un secteur (aucune moyenne de marché n'est donnée) ; la valeur actualisée d'un client ; l'attribution entre canaux ; le droit de la prospection commerciale (voir `droit-de-contacter-fr`) et celui de la publicité (voir `publicite-en-ligne-fr`).
-Pour chacun, le dire et orienter.
+Ces points sont hors de la fiche : elle n'en donne ni contenu ni chiffre ; le droit de la prospection et celui de la publicité relèvent des fiches citées.
 
 ## Annexes
 

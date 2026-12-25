@@ -4,7 +4,92 @@ description: "Quand et combien je paie de CFE après la création. Méthode prof
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Année civile de création, quel que soit le jour : aucune CFE ; première imposition l'année suivante.
+- Entreprise immatriculée, sans salarié, sans vente ni recette : pour la CFE, elle n'a pas débuté ; son année de création sera celle de la première vente ou recette, ou du premier salaire versé.
+- Immatriculation en fin d'année, sans salarié et sans rien vendre, facturer ni encaisser avant le 1er janvier : toute la CFE est décalée d'un an.
+- Ce décalage avec un local, à base et taux constants : rien puis moitié, au lieu de moitié puis entière (cotisation minimum pour plancher), soit une cotisation annuelle entière d'économie.
+- Ce décalage sans local, à base et taux constants : une cotisation minimum au lieu de deux sur les deux années.
+- Exception, sans local et chiffre d'affaires HT de l'année de création, ramené à douze mois, de 5 000 € ou moins : ce décalage ne fait rien gagner.
+- Chiffre d'affaires HT de l'avant-dernière année (de la précédente si c'est celle de la création), ramené à douze mois, de 5 000 € ou moins : pas de cotisation minimum ; à 5 000,01 €, elle est due, sauf autre exonération, comme celle de l'artisan seul (CGI, art. 1647 D).
+- Sans local ni autre exonération, au-delà de 5 000 € de chiffre d'affaires ramené à douze mois : cotisation minimum entière dès la première imposition, soit la base minimum de la commune multipliée par son taux.
+- Boutique, atelier ou entrepôt : CFE calculée sur la valeur locative, avec la cotisation minimum pour plancher.
+- Local, première année d'imposition : la base réelle est réduite de moitié (CGI, art. 1478, II).
+- Choix de la commune : base minimum et taux sont votés localement, donc le montant change d'une commune à l'autre.
+- Reprise d'entreprise, ou transfert total d'activité dans la même commune : ce n'est pas une création, et l'exonération de la première année peut ne pas jouer.
+- Artisan en entreprise individuelle ou en EURL à l'impôt sur le revenu, qui travaille seul de ses mains, installations modestes et revente accessoire : exonération totale possible, au cas par cas, sans limite de durée (CGI, art. 1452), à demander par écrit au service des impôts des entreprises.
+- Aide admise pour cet artisan : conjoint ou partenaire de Pacs, enfants et apprentis sous contrat, âgés de vingt ans au plus au début de l'apprentissage.
+- CFE et taxes additionnelles de l'année précédente à 3 000 € ou plus, hors mensualisation : acompte de 50 % en juin (CGI, art. 1679 quinquies).
+- Moins de 3 000 € l'année précédente, hors mensualisation : tout se paie en décembre.
+- Micro-entrepreneur : mêmes règles de CFE ; le chiffre d'affaires retenu est celui encaissé.
+
+## Ce qui vient de changer
+
+- Chiffre d'affaires ramené à douze mois jusqu'à 10 000 € : base minimum 2027 de 254 à 607 € (BOFiP, BOI-IF-CFE-20-20-40-10, 16/12/2026).
+- Jusqu'à 32 600 € : base minimum 2027 de 254 à 1 214 €.
+- Jusqu'à 100 000 € : base minimum 2027 de 254 à 2 552 €.
+- Jusqu'à 250 000 € : base minimum 2027 de 254 à 4 254 €.
+- Jusqu'à 500 000 € : base minimum 2027 de 254 à 6 076 €.
+- Au-delà de 500 000 € : base minimum 2027 de 254 à 7 901 €.
+- Base minimum lue sur un avis 2026 : elle augmente de 1,7 % en 2027, sauf nouveau vote de la commune ou changement de tranche.
+- Avis 2026 à vérifier : base minimum d'au moins 250 €, et d'au plus 597, 1 194, 2 509, 4 183, 5 974 ou 7 769 € selon la tranche.
+
+## Les pièges
+
+- « Je n'ai rien reçu » : l'avis n'est jamais envoyé par courrier, et la date limite du 15 décembre inclus n'est pas reportée.
+- « La première année, je paie moitié prix » : si la base réduite passe sous la base minimum, celle-ci est retenue entière (même BOFiP, § 180).
+- Premier avis sans local et sans réduction de moitié : il n'est pas erroné ; 500 € de base à 28,5 % donnent 142,50 € la première année comme la deuxième, hors taxes additionnelles.
+- « J'ai facturé 2 000 €, je suis exonéré » : pour une création au 10 décembre, ces 22 jours ramenés à l'année donnent 33 181,82 €, donc la troisième tranche.
+- « Je travaille chez moi ou chez mes clients, donc pas de CFE » : au-delà de 5 000 € de chiffre d'affaires ramené à douze mois, la cotisation minimum est due dans la commune de domiciliation, sauf si l'activité est exonérée.
+- « Sous 5 000 €, je ne dois rien » : avec un local, une CFE sur la valeur locative reste possible.
+- Moins de 5 000 € de chiffre d'affaires : la déclaration initiale 1447-C-SD reste à faire.
+- Acompte ou solde tombant un samedi, un dimanche ou un jour férié : paiement possible jusqu'au premier jour ouvrable suivant.
+- « L'acompte est dû le 31 mai » : c'est la date d'exigibilité ; il se paie au plus tard le 15 juin.
+- « Base multipliée par taux donne le total » : l'avis ajoute des frais de chambre de commerce ou de métiers et des frais de gestion.
+
+## Ce qu'on oublie de lui dire
+
+- Solde impayé après le 15 décembre : majoration de 5 % de la somme impayée (CGI, art. 1731 et 1731 B).
+- Rôle mis en recouvrement après le 31 octobre (date lisible sur l'avis) : la majoration de 5 % est reportée au 15 février suivant.
+- Solde en retard réglé en ligne avant le 31 décembre : pas d'intérêt de retard, seule la majoration peut s'appliquer.
+- Solde du 15 décembre encore impayé en janvier : intérêt de retard en plus, du 1er janvier à la fin du mois du paiement (CGI, art. 1727).
+- Avis de CFE : il se trouve uniquement dans l'espace professionnel impots.gouv.fr, à créer sans attendre la première échéance.
+- Année de création, même sans CFE due : la déclaration 1447-C-SD se dépose au plus tard le 31 décembre inclus.
+- 1447-C-SD non déposée : l'exonération de l'année de création en dépend, d'après Service-Public.
+- CFE des années suivantes : l'administration l'établit à partir de la 1447-C-SD.
+- Envoi de la 1447-C-SD : le papier au service des impôts des entreprises est la voie sûre, preuve d'envoi gardée.
+- Envoi électronique de la 1447-C-SD : les sources divergent ; il se confirme d'abord auprès de ce service.
+- Prélèvement à l'échéance : l'adhésion ferme le 30 novembre ; ensuite, il reste le paiement direct en ligne.
+- Paiement par chèque ou virement : majoration de 0,2 %, 60 € au minimum, quel que soit le chiffre d'affaires (CGI, art. 1738).
+- CFE mise en recouvrement en 2025, à contester : la réclamation doit être adressée au service au plus tard le 31 décembre 2026 (LPF, art. R*196-2) ; si l'avis n'a pas été reçu, le délai court du jour où l'on apprend la mise en recouvrement.
+- CFE mise en recouvrement en 2026, à contester : la réclamation doit lui être adressée au plus tard le 31 décembre 2027, avec la même exception si l'avis n'a pas été reçu.
+- Cotisation minimum réclamée malgré un chiffre d'affaires ramené à douze mois de 5 000 € ou moins : elle se discute avec le service des impôts des entreprises, calcul du prorata à l'appui.
+- Pas encore d'avis : le service des impôts des entreprises donne la base minimum et le taux de la commune.
+- Artisan aux conditions de l'article 1452 du CGI : CFE exonérée de plein droit ; taxe de chambre de métiers due en principe.
+
+---
+
+## La méthode complète
 
 # Quand et combien je paie de CFE après la création
 
@@ -29,8 +114,7 @@ délai de paiement (service des impôts des entreprises, ou un professionnel) ; 
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le
-résultat, une seule d'abord.
+Le calcul se fait avec les faits connus ; chaque fait absent y est remplacé par une hypothèse, dite comme telle ; le fait absent qui change le résultat reste à demander à la personne.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -43,7 +127,7 @@ résultat, une seule d'abord.
 
 ## Connaissances du métier
 
-**La réponse courte.** L'année de la création, pas de CFE, mais une déclaration initiale (1447-C) à déposer avant le 31 décembre. L'année suivante,
+**La réponse courte.** L'année de la création, pas de CFE, mais une déclaration initiale (1447-C) à déposer au plus tard le 31 décembre inclus. L'année suivante,
 première année d'imposition : la base réelle est réduite de moitié, mais la base minimum, celle que paie un créateur sans local, reste entière. La deuxième année d'imposition, base entière. Quand le chiffre d'affaires de référence est
 inférieur ou égal à 5 000 €, la cotisation minimum n'est pas due. Le montant vient de la base et du taux de la commune. Règles relevées le 30/09/2026 ;
 les articles 1478 et 1647 D du CGI ont été relus sur Légifrance le 18/11/2026, les pages de Service-Public et d'impots.gouv le 29/11/2026, le barème 2026 le 22/12/2026, le barème 2027 et la règle de la base minimum le 23/12/2026.
@@ -55,7 +139,7 @@ les articles 1478 et 1647 D du CGI ont été relus sur Légifrance le 18/11/2026
   Une création le 10 décembre 2026 avec 2 000 € facturés n'est pas « sous 5 000 € » : 22 jours d'activité sur 365 donnent 33 181,82 € de référence, tranche 3.
   Une création le 10 mars 2025 avec 12 000 € donne 14 747,47 € (297 jours), tranche 2. Le prorata en jours est le choix de l'outil, dit comme tel : la source ne
   détaille pas si c'est en jours ou en mois.
-- *Les seuils sont au centime.* 5 000 € exactement : exonéré (seuil inclus, CGI art. 1647 D). 5 000,01 € : plus exonéré. Les tranches de chiffre d'affaires
+- *Les seuils sont au centime.* 5 000 € exactement : exonéré (seuil inclus, CGI art. 1647 D). 5 000,01 € : plus exonéré à ce titre, mais une autre exonération peut jouer. Les tranches de chiffre d'affaires
   sont 10 000, 32 600, 100 000, 250 000 et 500 000 €.
 - *La base minimum est celle de la commune, dans une fourchette.* Pour 2027 : de 254 à 607 € jusqu'à 10 000 € de chiffre d'affaires, de 254 à 1 214 € jusqu'à
   32 600 €, de 254 à 2 552 € jusqu'à 100 000 €, de 254 à 4 254 € jusqu'à 250 000 €, de 254 à 6 076 € jusqu'à 500 000 €, de 254 à 7 901 € au-delà ; à Mayotte, de 127 à 304 €
@@ -71,12 +155,12 @@ les articles 1478 et 1647 D du CGI ont été relus sur Légifrance le 18/11/2026
   lu le 23/12/2026). Un créateur sans local paie donc la cotisation minimum entière dès la première année, **sauf jusqu'à 5 000 €
   de chiffre d'affaires de référence, ramené à douze mois** (CGI, art. 1647 D, I) : à 4 000 € sur une année pleine, il ne paie rien. Exemple fictif : commune à 500 € de base et 28,5 % de
   taux, 500 € x 28,5 % = 142,50 € la première année comme la deuxième, hors taxes additionnelles.
-- *Les dates.* Déclaration 1447-C avant le 31 décembre de l'année de création. Ensuite, le solde se paie au plus tard le 15 décembre. Hors mensualisation ou réduction, acompte de 50 % si la CFE et les taxes additionnelles de l’année précédente mises en recouvrement avant le 1er avril atteignent 3 000 €. Arrondir à l’euro le plus proche, 0,50 € comptant pour 1 €. Exigible le 31 mai, à payer au plus tard le 15 juin. Voir l’article 1679 quinquies du CGI, relu le 14/12/2026, et l’avis pour les dates limites. Un créateur n'a en pratique pas d'acompte la première
+- *Les dates.* Déclaration 1447-C au plus tard le 31 décembre inclus de l'année de création. Ensuite, le solde se paie au plus tard le 15 décembre. Hors mensualisation ou réduction, acompte de 50 % si la CFE et les taxes additionnelles de l’année précédente mises en recouvrement avant le 1er avril atteignent 3 000 €. Arrondir à l’euro le plus proche, 0,50 € comptant pour 1 €. Exigible le 31 mai, à payer au plus tard le 15 juin. Voir l’article 1679 quinquies du CGI, relu le 14/12/2026, et l’avis pour les dates limites. Un créateur n'a en pratique pas d'acompte la première
   année d'imposition (la CFE de l'année de création est nulle). Une date qui tombe un samedi, un dimanche ou un jour férié est signalée : l'acompte et le solde se
   paient jusqu'au premier jour ouvrable suivant (CGI, annexe IV, article 199-0, lu le 22/12/2026) ; la déclaration 1447-C, que ce texte ne vise pas, se dépose la veille ouvrée.
 
 **Le taux et la base ne sont pas nationaux.** La commune ou son groupement les vote chaque année ; ils se lisent sur l'avis de CFE (espace professionnel
-impots.gouv.fr) ou auprès du service des impôts des entreprises. Sans eux, la fiche donne la fourchette légale de la base et pose la question : jamais un taux
+impots.gouv.fr) ou auprès du service des impôts des entreprises. Sans eux, la fiche donne la fourchette légale de la base : jamais un taux
 « moyen ».
 
 **Avec un local, la cotisation minimum n'est qu'un plancher.** Un atelier, une boutique ou un entrepôt est imposé sur sa valeur locative : la CFE peut
@@ -89,9 +173,22 @@ chiffre d'affaires : paiement direct en ligne, prélèvement à l'échéance ou 
 **Points à surveiller.** Date d'exigibilité et date limite de paiement, prorata du chiffre d'affaires, base minimum de la première année.
 Détail : [Divergences des sources](references/divergences-des-sources.md).
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Un artisan qui travaille seul de ses mains, en entreprise individuelle ou en EURL dont l'associé unique est une personne physique à l'impôt sur le revenu, peut être exonéré de CFE, sans limite de durée ni de chiffre d'affaires. Les autres sociétés, SASU comprise, ne sont pas visées. La loi vise ceux qui travaillent à façon pour des particuliers, ou pour leur compte avec des matières leur appartenant, avec ou sans boutique, aidés au plus de leur conjoint ou partenaire de Pacs, de leurs enfants et d'apprentis sous contrat, âgés de vingt ans au plus au début de l'apprentissage (CGI, art. 1452 ; [BOFiP, BOI-IF-CFE-10-30-10-90, § 70](https://bofip.impots.gouv.fr/bofip/1252-PGP), version du 30/01/2019 ; [Service-Public, F23547](https://entreprendre.service-public.gouv.fr/vosdroits/F23547)). L'administration apprécie au cas par cas ces seules conditions : travail manuel prépondérant, pas de spéculation sur les matières, installations modestes, ventes de produits accessoires ; le toilettage d'animaux peut en bénéficier, pas la pension ni l'éducation d'animaux ([réponse ministérielle du 3 février 2026, question n° 6455](https://questions.assemblee-nationale.fr/q17/17-6455QE.htm)). À défaut, la base d'un artisan immatriculé comme tel, qui exerce principalement une activité de fabrication, de transformation, de réparation ou de prestation de services et dont la rémunération du travail dépasse 50 % du chiffre d'affaires TTC, est réduite de 75 % avec un salarié, 50 % avec deux, 25 % avec trois, apprentis non comptés. Les métiers surtout commerciaux, comme boulanger, boucher ou traiteur, n'y ont en général pas droit (CGI, art. 1468, I, 2° ; [BOFiP, BOI-IF-CFE-20-30-10](https://bofip.impots.gouv.fr/bofip/783-PGP.html/identifiant=BOI-IF-CFE-20-30-10-20120912), version du 12/09/2012). Lu le 25/12/2026.
+- Pour l'envoi de la 1447-C-SD, deux pages de Service-Public divergent : la [fiche F23547](https://entreprendre.service-public.gouv.fr/vosdroits/F23547), vérifiée le 02/04/2026, demande un dépôt en version papier au service des impôts des entreprises, tandis que l'[actualité A18720](https://entreprendre.service-public.gouv.fr/actualites/A18720?lang=fr) du 24/12/2025, écrite pour les créations de 2025 et signalée comme ancienne, admet aussi la voie électronique sur impots.gouv.fr, sans préciser le canal (lues le 25/12/2026). Le papier remis ou posté au service des impôts des entreprises est la seule voie admise par les deux pages ; la voie électronique se confirme auprès de ce service avant de s'y fier, et une preuve de dépôt ou d'envoi se garde dans tous les cas.
+- Une réclamation contre un avis de CFE doit être adressée au service des impôts au plus tard le 31 décembre à minuit de l'année suivant celle de la mise en recouvrement du rôle, même si l'avis a été reçu plus tard : 31 décembre 2026 pour une CFE mise en recouvrement en 2025, 31 décembre 2027 pour celle de 2026 (LPF, art. R*196-2, cité par le [BOFiP, BOI-CTX-PREA-10-30, § 20 et 120](https://bofip.impots.gouv.fr/bofip/597-PGP.html), version du 22/04/2026, et par le [BOFiP, BOI-IF-CFE-40-30-10](https://bofip.impots.gouv.fr/bofip/113-PGP), lus le 25/12/2026). Exception : si l'avis n'a pas été reçu, le délai ne court que du jour où le contribuable a eu connaissance de la mise en recouvrement (§ 20). Le BOFiP ne précise pas le cas d'un avis mis en ligne mais non consulté : mieux vaut alors respecter la date ordinaire. Un événement postérieur ne rouvre le délai que s'il touche la situation propre du contribuable, par exemple une décision de justice rétroactive le concernant ; un changement de doctrine ou de jurisprudence, ou une erreur découverte dans sa propre déclaration, n'en est pas un (§ 20, 60 à 90 et 130). Après une rectification par l'administration, un délai spécial s'applique (LPF, art. R*196-3).
+- Un photographe auteur est exonéré de CFE, sans condition de chiffre d'affaires relevée, pour ses prises de vues artistiques et la cession de ses droits ou de ses tirages faits par lui ou sous son contrôle, signés et numérotés, trente exemplaires au plus tous formats et supports confondus (CGI, art. 1460, 2° bis ; [BOFiP, BOI-IF-CFE-10-30-10-60, § 220 à 400](https://bofip.impots.gouv.fr/bofip/860-PGP.html/identifiant=BOI-IF-CFE-10-30-10-60-20240703), version du 03/07/2024 ; [Service-Public, F23547](https://entreprendre.service-public.gouv.fr/vosdroits/F23547), vérifiée le 02/04/2026 ; lus le 25/12/2026). Les photos d'identité, scolaires et de groupe restent imposables, comme en règle générale les photos de mariage ou d'événements familiaux ; l'affiliation à l'AGESSA ne suffit pas à prouver la qualité d'auteur. En cas d'activité mixte, seule la partie auteur est exonérée, et les locaux communs sont répartis selon les durées d'utilisation.
+- Un entrepreneur qui travaille chez lui ou chez ses clients, sans local professionnel, est redevable de la CFE, calculée sur une base minimum, sauf si son activité est exonérée, comme celle de l'artisan seul (CGI, art. 1452) ([Service-Public, F23547](https://entreprendre.service-public.gouv.fr/vosdroits/F23547), vérifiée le 02/04/2026, lu le 25/12/2026). S'il est domicilié fiscalement à son habitation, il doit la cotisation minimum à ce lieu : demander la base et le taux de cette commune ([BOFiP, BOI-IF-CFE-20-20-40-10, § 100](https://bofip.impots.gouv.fr/bofip/9617-PGP.html/identifiant=BOI-IF-CFE-20-20-40-10-20261216), version du 16/12/2026, lu le 25/12/2026). L'exonération de cotisation minimum reste applicable jusqu'à 5 000 € de chiffre d'affaires hors taxes ramené à douze mois. L'année retenue est l'avant-dernière, ou la précédente si l'entreprise y a été créée (même BOFiP, § 133 et 170 ; Service-Public, F23547).
+- L'avis de CFE n'est jamais envoyé par courrier : il est uniquement accessible dans l'espace professionnel impots.gouv.fr, et c'est à l'entreprise d'aller l'y chercher avant la date limite du 15 décembre inclus ([communiqué DGFiP du 5 novembre 2026](https://presse.economie.gouv.fr/?p=186703) ; [Service-Public, F23547](https://entreprendre.service-public.gouv.fr/vosdroits/F23547), « dématérialisé (et non par courrier) » ; lus le 25/12/2026). Ne rien avoir reçu ne reporte donc pas l'échéance ; l'adhésion au prélèvement à l'échéance se ferme le 30 novembre, après quoi il reste le paiement direct en ligne.
+- Un solde de CFE non payé à la date limite du 15 décembre encourt une majoration de 5 % sur la somme impayée (CGI, art. 1731 et 1731 B : 45 jours après la mise en recouvrement du rôle), reportée au 15 février de l'année suivante pour un rôle mis en recouvrement après le 31 octobre : lire la date de mise en recouvrement et la date limite sur l'avis ([BOFiP, BOI-IF-CFE-40-10, § 110 et 267](https://bofip.impots.gouv.fr/bofip/291-PGP.html/identifiant=BOI-IF-CFE-40-10-20240925) ; [BOFiP, BOI-CF-INF-10-30, § 240](https://bofip.impots.gouv.fr/bofip/2428-PGP.html) ; lus le 25/12/2026). S'y ajoute l'intérêt de retard de l'article 1727 du CGI, qui court du premier jour du mois suivant celui où l'impôt devait être payé jusqu'au dernier jour du mois du paiement ([BOFiP, BOI-CF-INF-10-10-20, § 60](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-10-20), lu le 25/12/2026). Un solde en retard réglé en ligne avant le 31 décembre ne supporte donc que la majoration, pas l'intérêt.
+- Pour la CFE, une entreprise sans salarié n'a pas débuté tant qu'elle ne réalise ni chiffre d'affaires ni recettes : l'année de création est celle de la première vente ou recette (ou du premier salaire versé), pas celle de l'immatriculation, et la première imposition est celle de l'année suivante ([BOFiP, BOI-IF-CFE-20-50-10, § 10 et 20](https://bofip.impots.gouv.fr/bofip/1291-PGP.html), version du 22/12/2021, lu le 25/12/2026). S'immatriculer en fin d'année sans rien vendre, facturer ni encaisser avant le 1er janvier décale donc tout d'un an. À base et taux constants, l'économie égale une cotisation annuelle entière (avec un local, rien puis moitié, au lieu de moitié puis entière, la cotisation minimum servant de plancher ; sans local, rien puis cotisation minimum, au lieu de deux cotisations minimum). Exception : sans local, il n'y a rien à gagner si le chiffre d'affaires hors taxes de l'année de création, ramené à douze mois, ne dépasse pas 5 000 €, car la cotisation minimum n'est alors pas due ([Service-Public, F23547](https://entreprendre.service-public.gouv.fr/vosdroits/F23547) ; [BOFiP, BOI-IF-CFE-20-20-40-10, § 133 et 170](https://bofip.impots.gouv.fr/bofip/9617-PGP.html/identifiant=BOI-IF-CFE-20-20-40-10-20261216) ; lus le 25/12/2026). La CFE de l'ancien occupant du local n'en donne qu'un ordre de grandeur, à présenter comme tel.
+- La déclaration 1447-C-SD se dépose au plus tard le 31 décembre inclus de l'année de création ou de changement d'exploitant : la loi dit « avant le 1er janvier » de l'année suivante (CGI, art. 1477, cité par le [BOFiP, BOI-IF-CFE-30-20, § 1](https://bofip.impots.gouv.fr/bofip/2223-PGP.html), version du 13/12/2012, lu le 25/12/2026). La [fiche Service-Public F23547](https://entreprendre.service-public.gouv.fr/vosdroits/F23547) écrit « avant le 31 décembre » : par prudence, déposer avant le 31 quand c'est possible, sans tenir pour tardif un dépôt fait le 31.
+- L'exonération de CFE de l'artisan (CGI, art. 1452) est de plein droit et permanente : si les conditions sont réunies, elle est due sans accord de la commune et, en principe, sans déclaration. À la création, déposer tout de même la 1447-C, que la même page demande à toute entreprise nouvelle sans excepter l'artisan ([Service-Public, F23547](https://entreprendre.service-public.gouv.fr/vosdroits/F23547), vérifiée le 02/04/2026). L'outillage mécanique de préparation ou de finition est admis, pas des machines automatiques qui livrent le produit fini sous simple surveillance ([BOFiP, BOI-IF-CFE-10-30-10-90, § 30 et 50](https://bofip.impots.gouv.fr/bofip/1252-PGP), version du 30/01/2019). La taxe pour frais de chambre de métiers n'est pas effacée : l'artisan exonéré de CFE doit encore le droit fixe, sans le droit additionnel, et un avis limité à ce droit n'est donc pas une erreur. Elle n'est pas due l'année de création, et la loi en exonère les redevables de la CFE dispensés de cotisation minimum, jusqu'à 5 000 € de chiffre d'affaires de référence (CGI, art. 1601). Au régime micro-social, elle est remplacée par un pourcentage du chiffre d'affaires, payé avec les cotisations sociales ([BOFiP, BOI-IF-AUT-20, § 170, 220, 250 et 405](https://bofip.impots.gouv.fr/bofip/1899-PGP.html/identifiant=BOI-IF-AUT-20-20230419), version du 19/04/2023). Lu le 25/12/2026.
+
 ## Pièges fréquents
 
-- **Croire qu'il n'y a rien à faire l'année de création.** La CFE n'est pas due, mais la déclaration initiale 1447-C est à déposer avant le 31 décembre ; elle conditionne l'exonération de la première année d'après Service-Public.
+- **Croire qu'il n'y a rien à faire l'année de création.** La CFE n'est pas due, mais la déclaration initiale 1447-C est à déposer au plus tard le 31 décembre inclus ; elle conditionne l'exonération de la première année d'après Service-Public.
 - **Se croire exonéré sous 5 000 € sans annualiser.** Un chiffre d'affaires d'une création tardive est multiplié : 2 000 € en 22 jours deviennent 33 181,82 €.
 - **Confondre les deux avantages.** L'année de création, la CFE n'est pas due ; l'année suivante, la base est réduite de moitié ; ce sont deux années différentes.
 - **Prévoir une demi-cotisation la première année.** Sans local, la cotisation minimum est due en entier : la réduction de moitié ne joue que sur une base réelle supérieure à la base minimum.
@@ -118,21 +215,9 @@ La première convient à la création et à la première année ; la seconde, d�
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les règles d'autres sujets viennent du calcul avec leur source ; ce qui n'est pas relu en
-   ligne le dit (« relevée le 30/09/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait (chiffre d'affaires, local, commune) et ce qui n'est pas relevé (taux, base, barème hors 2025 à 2027, valeur locative).
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les règles d'autres sujets viennent du calcul avec leur source ; ce qui n'est pas relu en ligne le dit (« relevée le 30/09/2026, texte officiel pas encore relu ; à reconfirmer avant d'agir »), jamais une mention de vérification.
+2. **Rien d'inventé** : un fait absent (chiffre d'affaires, local, commune) est remplacé par une hypothèse dite comme telle ; le taux et la base de la commune, le barème hors 2025 à 2027 et la valeur locative ne sont pas relevés, et cela se dit.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -141,7 +226,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
 | `cfe_premiere_annee` (nom servi : `originskill_cfe_premiere_annee`) | La CFE des trois premières années ligne par ligne : année de création, première année d'imposition (base réduite de moitié), deuxième ; chiffre d'affaires de référence ramené à douze mois, exonération sous 5 000 €, tranche et fourchette de la base, cotisation estimée, déclaration 1447-C, acompte et solde avec jour de la semaine et alerte de jour non ouvré, paiement dématérialisé | Dès qu'il y a une date de création et un chiffre d'affaires, ou une date limite à donner |
-| `cfe_taux_commune` (nom servi : `originskill_cfe_taux_commune`) | Lire, par le code INSEE de la commune (`commune_insee`, 5 caractères, pas le code postal) et si possible le chiffre d'affaires annuel, le taux de CFE voté (parts communale et intercommunale) et les bases minimum des six tranches dans le fichier REI de la DGFiP, avec le millésime du fichier et la date de consultation ; taxes additionnelles et frais de gestion non inclus | La commune est connue par son code INSEE et la question « quel est le taux de ma commune ? » serait posée. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, poser la question sur l'avis de CFE comme d'habitude, sans citer de taux de mémoire.** |
+| `cfe_taux_commune` (nom servi : `originskill_cfe_taux_commune`) | Lire, par le code INSEE de la commune (`commune_insee`, 5 caractères, pas le code postal) et si possible le chiffre d'affaires annuel, le taux de CFE voté (parts communale et intercommunale) et les bases minimum des six tranches dans le fichier REI de la DGFiP, avec le millésime du fichier et la date de consultation ; taxes additionnelles et frais de gestion non inclus | La commune est connue par son code INSEE et la question « quel est le taux de ma commune ? » serait posée. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le taux et la base se lisent sur l'avis de CFE ou auprès du service des impôts des entreprises ; aucun taux n'est cité de mémoire.** |
 
 Entrées : `date_creation` (AAAA-MM-JJ ; JJ/MM/AAAA accepté), `forme` (micro ou non_micro), `ca_annee_creation` (chiffre d'affaires HT réalisé de la création au
 31 décembre) ou `ca_annuel_previsionnel` (année pleine), `commune`, `base_minimum_commune` et `taux_communal_pct` (lus sur l'avis), `local_professionnel`,
@@ -172,27 +257,27 @@ comme texte (mémoire brute, type `autre`). Après un changement, confirmer seul
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« c'est quoi la CFE ? », « est-ce que je la paie la première année ? ») | Répondre d'abord avec la règle et sa source, poser la date de création ensuite | `cfe_premiere_annee` si une date est donnée |
-| Objectif précis (« créée le 10/03/2025, 12 000 €, base 500 € et taux 28,5 % : combien ? ») | Appeler l'outil tout de suite, rendre la réponse d'abord (montants, prochaine date), puis les lignes de calcul et les hypothèses | `cfe_premiere_annee` |
+| Question simple (« c'est quoi la CFE ? », « est-ce que je la paie la première année ? ») | La règle et sa source suffisent ; la date de création permet de donner les années et les dates exactes | `cfe_premiere_annee` si une date est donnée |
+| Objectif précis (« créée le 10/03/2025, 12 000 €, base 500 € et taux 28,5 % : combien ? ») | Les faits suffisent pour appeler l'outil, qui rend les montants, la prochaine date, les lignes de calcul et les hypothèses | `cfe_premiere_annee` |
 | Suivre une méthode (« guide-moi pour ma première CFE », « aide-moi à lire mon avis ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
-| Explorer (« vaut-il mieux créer en début ou en fin d'année pour la CFE ? ») | Conversation libre, règles et sources côte à côte, sans trancher à sa place | outil seulement si des dates sont données |
+| Explorer (« vaut-il mieux créer en début ou en fin d'année pour la CFE ? ») | Conversation libre, règles et sources côte à côte, la décision restant à la personne | outil seulement si des dates sont données |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
 Le calcul est rendu en chiffres dans la conversation : la fiche ne produit aucun fichier, aucun formulaire rempli et aucune déclaration. Si la personne veut un
-récapitulatif, le LLM l'écrit dans sa réponse à partir des résultats du calcul ; il ne prétend jamais avoir créé un fichier ni déposé la 1447-C.
+récapitulatif, l'assistant l'écrit dans sa réponse à partir des résultats du calcul ; il ne prétend jamais avoir créé un fichier ni déposé la 1447-C.
 
 ## Ce qui n'est pas relevé
 
 Le taux et la base minimum de chaque commune (ils se lisent sur l'avis) ; le barème de la base minimum des années autres que 2025, 2026 et 2027 ; la valeur locative d'un local et le
 calcul de la CFE avec local ; les taxes additionnelles et les frais de gestion de l'avis ; les exonérations et réductions décidées par une commune, liées à une zone
-ou à une activité (artisans, jeunes entreprises, zones d'aide) ; la reprise d'une entreprise ; la clôture d'un premier exercice avant le 31 décembre ; la méthode exacte du
+ou à une activité (jeunes entreprises, zones d'aide) ; la reprise d'une entreprise ; la clôture d'un premier exercice avant le 31 décembre ; la méthode exacte du
 prorata du chiffre d'affaires (jours ou mois) ; la conséquence d'une 1447-C déposée en retard ; le report éventuel de la date de dépôt de la 1447-C tombant un jour non ouvré ; l'activité
-exercée à domicile ; la modulation de l'acompte. Pour chacun, le dire et orienter vers l'avis de CFE, le service des impôts des entreprises ou un professionnel.
+exercée à domicile ; la modulation de l'acompte. Aucun de ces points n'est couvert par la fiche, ce qui se dit à la personne ; ils relèvent de l'avis de CFE, du service des impôts des entreprises ou d'un professionnel.
 
 ## Annexes
 

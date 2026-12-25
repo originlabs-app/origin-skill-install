@@ -13,7 +13,7 @@ Si la prime est qualifiée « compte pour la convention, pas pour le SMIC », le
 
 **Exemple 6. Minimum horaire de 13 €.** 13 € x 151,67 heures = 1 971,67 € pour 35 heures.
 
-**Exemple 7. Jeune de 17 ans avec moins de six mois de pratique.** SMIC abattu de 10 %. En septembre 2026 : 11,08 € l'heure, 1 680,32 € pour 35 heures. En décembre 2026 : 11,26 € l'heure, 1 707,62 €.
+**Exemple 7. Jeune de 17 ans avec moins de six mois de pratique.** SMIC abattu de 10 %. En septembre 2026 : 11,079 € l'heure (11,08 € affiché), 1 680,32 € pour 35 heures. En décembre 2026 : 11,259 € l'heure (11,26 € affiché), 1 707,62 €.
 
 **Exemple 8. Rappel, 1 850 € contrôlés en septembre 2026.** Sur 5 mois (mai à septembre) : mai est au-dessus du SMIC de 1 823,03 €, juin à septembre manquent de 17,02 € chacun : 68,08 €. Sur 40 mois en cause, seuls 36 sont retenus ; le SMIC n'étant relevé qu'à partir de janvier 2026, seuls janvier à septembre 2026 sont chiffrés (68,08 €) et le total n'est pas donné.
 

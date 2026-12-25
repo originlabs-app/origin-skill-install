@@ -4,13 +4,94 @@ description: "Vérifier le SMIC et le minimum de la convention collective. Méth
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 22/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Salaire de 1 880 € brut pour 35 heures, contrôlé en décembre 2026 : il manque 17,35 € par mois pour atteindre le SMIC.
+- Même salaire de 1 880 € pour 35 heures, contrôlé en novembre 2026 : il dépasse le SMIC de 12,98 €, mais le minimum de la convention peut être plus élevé.
+- Temps partiel à 20 heures par semaine, payé 1 000 € en septembre 2026 : il manque 66,87 €, car le SMIC se calcule sur 86,67 heures par mois.
+- Minimum de la convention plus élevé que le SMIC : c'est ce minimum qui est dû.
+- Prime mensuelle qui est la contrepartie directe du travail : elle compte pour atteindre le SMIC.
+- Prime qui n'est pas la contrepartie directe du travail : le salaire de base, les avantages en nature et les primes de productivité doivent atteindre ensemble le SMIC sans elle.
+- Convention qui prévoit un changement automatique d'échelon avec l'expérience : le rappel se calcule au minimum de l'ancien échelon avant le seuil, puis à celui du nouveau.
+- Employeur adhérent à une organisation patronale signataire : la nouvelle grille de salaires est due même non étendue, à la date fixée par l'avenant.
+- Employeur adhérent, avenant qui ne fixe pas de date : la nouvelle grille est due dès le lendemain du dépôt de l'avenant.
+- Employeur non adhérent : la nouvelle grille n'est due qu'une fois l'avenant étendu par arrêté, sauf s'il l'applique déjà volontairement (usage ou engagement).
+- Grille établie pour 39 heures (169 heures par mois), salarié à 35 heures : 2 200 € deviennent 1 974,36 € au prorata, si ce montant ne comprend aucune majoration d'heures supplémentaires. Sinon, le minimum est le taux horaire de la grille × 151,67 heures.
+- Grille établie pour 35 heures, salarié à 35 heures : le minimum s'applique tel quel, et 2 200 € restent 2 200 €.
+- Rappel sur trois mois finissant en décembre 2026, à 1 880 € pour 35 heures : 17,35 € en tout au titre du SMIC, car octobre et novembre le dépassent.
+- Jeune de moins de 17 ans, avec moins de six mois de pratique professionnelle dans la branche : le SMIC est réduit de 20 %, soit 10,01 € brut de l'heure depuis le 1er décembre 2026.
+- Jeune entre 17 et 18 ans, avec moins de six mois de pratique dans la branche : le SMIC est réduit de 10 %, soit 11,26 € brut de l'heure depuis le 1er décembre 2026.
+- Jeune de moins de 18 ans qui justifie de six mois de pratique dans la branche : l'abattement disparaît, et il a droit au SMIC plein, 12,51 € de l'heure depuis le 1er décembre 2026.
+
+## Ce qui vient de changer
+
+- Salaire payé à l'heure depuis le 1er décembre 2026 : le SMIC est de 12,51 € brut, au lieu de 12,31 € (décret n° 2026-1082).
+- Salaire mensuel pour 35 heures depuis le 1er décembre 2026 : le SMIC est de 1 897,35 € brut, au lieu de 1 867,02 €.
+- Mois contrôlé entre le 1er juin et le 30 novembre 2026 : le SMIC était de 12,31 € de l'heure, soit 1 867,02 € pour 35 heures.
+- Mois contrôlé entre janvier et mai 2026 : le SMIC était de 12,02 € de l'heure, soit 1 823,03 € pour 35 heures.
+- Paie de janvier 2027, hors Mayotte : le SMIC n'augmente pas au 1er janvier et reste à 12,51 € de l'heure, soit 1 897,35 € pour 35 heures.
+- Hôtel, café ou restaurant (IDCC 1979) : la grille de l'avenant n° 36, étendu par arrêté du 12 octobre 2026, s'impose à tous les employeurs, adhérents ou non, depuis le 1er novembre 2026.
+- Hôtel, café ou restaurant, mois contrôlé à partir de novembre 2026 : le plus élevé entre la nouvelle grille et le SMIC de ce mois est dû.
+- Hôtel, café ou restaurant, mois contrôlé avant novembre 2026 : le salaire se compare à la grille précédente et au SMIC de ce mois, pas à la nouvelle grille.
+- Hôtel, café ou restaurant, salarié de niveau I : depuis le 1er décembre 2026, le SMIC dépasse tous les minima de ce niveau, et 12,51 € de l'heure sont dus.
+
+## Les pièges
+
+- Jeune qui a 18 ans en cours de contrat : dès ce jour, chaque heure est due au moins au SMIC plein, 12,51 € depuis le 1er décembre 2026.
+- Mois des 18 ans d'un jeune payé au SMIC réduit : le calcul se coupe à la date d'anniversaire, heure par heure.
+- Apprenti ou salarié en contrat de professionnalisation : ni abattement des jeunes ni SMIC plein à 18 ans, mais un pourcentage du SMIC selon son propre barème.
+- Apprenti qui change de tranche d'âge : le nouveau pourcentage s'applique le 1er jour du mois qui suit l'anniversaire.
+- Hôtel, café ou restaurant, de la 36e à la 39e heure : chaque heure est majorée de 10 % (avenant n° 2 du 5 février 2007).
+- Hôtel, café ou restaurant, de la 40e à la 43e heure : la majoration passe à 20 %.
+- Hôtel, café ou restaurant, au-delà de la 43e heure : la majoration passe à 50 %.
+- Hôtel, café ou restaurant, salarié à 39 heures : le taux de départ est celui de son niveau et de son échelon dans la grille du mois, ou le SMIC horaire du mois s'il est plus élevé.
+- Hôtel, café ou restaurant, salarié à 39 heures : le minimum mensuel est ce taux de départ × 151,67 heures, plus ce taux majoré de 10 % × 17,33 heures, sauf heures remplacées par un repos équivalent.
+- Primes d'ancienneté, d'assiduité ou de pénibilité : elles ne comptent pas pour atteindre le SMIC.
+- Prime de fin d'année non mensuelle : elle ne compte pas pour atteindre le SMIC.
+- Total brut du bulletin supérieur au SMIC : cela ne prouve rien, car les majorations d'heures supplémentaires, l'intéressement, la participation et les remboursements de frais ne comptent pas.
+- Prime exclue du SMIC : elle peut compter pour le minimum de la convention, qui a sa propre liste.
+- Base de 1 900 €, prime de 100 €, minimum conventionnel de 1 950 € : il manque 50 € si la convention ne compte pas la prime.
+- Accord d'entreprise qui fixe des salaires sous les minima hiérarchiques de la branche : il ne protège pas l'employeur, le minimum de branche reste dû.
+
+## Ce qu'on oublie de lui dire
+
+- Salaire trop bas relevé pour l'avenir seulement : le passé reste dû, et le salarié a droit à un rappel sur les trois dernières années.
+- Salaire tout juste au-dessus du SMIC : une hausse du SMIC suffit à le rendre trop bas ; 1 830 € pour 35 heures suffisaient en mai 2026, il manquait 37,02 € en juin.
+- Contrôle sur plusieurs mois de 2026 : le SMIC a changé le 1er janvier, le 1er juin et le 1er décembre, et chaque mois se compare au SMIC de ce mois.
+- Grille revalorisée par avenant, souvent après le SMIC : c'est la version applicable au mois contrôlé qui fixe le minimum dû.
+- Grille de salaires à retrouver : la version à jour est sur Légifrance, dans la base des conventions collectives, ou dans le dernier avenant de salaires.
+- Salaire sous le SMIC : amende par salarié, 1 500 € au plus (7 500 € pour une société), en plus du rappel de salaire dû.
+- Rappel de salaire : recalculer les congés payés (dixième au prorata des jours pris, ou maintien, le plus favorable), sans recompter ce que le rappel couvre.
+- Congés déjà pris et couverts par le rappel au salaire corrigé : seul reste dû l'écart éventuel avec le dixième recalculé, parfois moins de 10 % du rappel, voire rien.
+
+---
+
+## La méthode complète
 
 # Vérifier le SMIC et le minimum de la convention collective
 
 Une seule tâche : dire si un salaire est au moins égal au SMIC du mois et au minimum que la convention collective fixe pour le niveau du salarié, et sinon de combien le relever. Le SMIC se compare à l'heure, donc au prorata des heures payées ;
 le minimum de la convention est une grille que la personne lit (ou que les outils de convention collective aident à lire) et donne au calcul. Le calcul est exact ; ce qui dépend d'un fait que la personne n'a pas donné
-(heures payées, nature d'une prime, minimum de la grille) donne une question, jamais une valeur supposée. Fiche relue le 03/10/2026 ; les textes cités ont été lus à cette date. Montants au 1er décembre 2026 ajoutés le 29/11/2026, d'après le décret n° 2026-1082.
+(heures payées, nature d'une prime, minimum de la grille) reste ouvert : un tel fait ne s'invente pas. Fiche relue le 03/10/2026 ; les textes cités ont été lus à cette date. Montants au 1er décembre 2026 ajoutés le 29/11/2026, d'après le décret n° 2026-1082.
 
 ## Quand l'utiliser
 
@@ -25,12 +106,12 @@ les forfaits en jours et les salariés à rémunération variable ; le SMIC de M
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord.
+Chacun de ces faits peut changer le résultat.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
 | **Le mois** | Le SMIC change à chaque revalorisation (12,02 € jusqu'au 31 mai 2026, 12,31 € du 1er juin au 30 novembre, 12,51 € à compter du 1er décembre). |
-| **Le salaire de base mensuel brut** | C'est ce qui est comparé, sans les heures supplémentaires ni les remboursements de frais. |
+| **Le salaire de base mensuel brut** | C'est le point de départ de la comparaison, sans les heures supplémentaires ni les remboursements de frais. Les avantages en nature et les primes de productivité s'y ajoutent pour le SMIC. |
 | **Les heures payées** (par semaine ou par mois) | Le SMIC se compare à l'heure : 35 heures par semaine font 151,67 heures par mois. |
 | **Les primes et leur nature** | Seule une prime qui est la contrepartie directe du travail compte pour le SMIC ; la convention dit ce qu'elle compte pour son minimum. |
 | **Le minimum de la grille de la convention** et sa durée de référence | C'est le second plancher : il s'impose quand il est plus élevé que le SMIC. |
@@ -51,17 +132,29 @@ ni les primes d'ancienneté, d'assiduité ou de pénibilité, ni les primes de f
 - *La prime qui change tout.* 1 900 € de base et 100 € de prime pour un minimum conventionnel de 1 950 € : si la convention compte la prime, 2 000 € dépassent le minimum ; sinon le salaire est 50 € dessous. Le SMIC, lui, est respecté dans les deux cas.
   L'outil donne les deux chiffres et pose la question.
 - *Le rappel.* Il se calcule mois par mois : 1 880 € à 35 heures, contrôlés en décembre 2026 sur trois mois, donnent 17,35 € (octobre et novembre sont au-dessus du SMIC de leur mois), pas trois fois 17,35 €. Un salaire 50 € sous le minimum de la convention pendant 5 mois, minimum inchangé : 250 € de rappel.
-  Au-delà de 36 mois en cause, la prescription de trois ans limite le rappel. Un mois dont le SMIC n'est pas relevé (avant 2026) n'est pas chiffré : le total n'est alors pas donné, seulement la somme des mois calculés.
-- *Une grille pour 39 heures.* Un minimum de 2 200 € établi pour 169 heures (39 heures par semaine) correspond à 1 974,36 € pour un salarié à 35 heures.
+  Au-delà de 36 mois en cause, la prescription de trois ans limite le rappel. Un mois dont le SMIC n'est pas relevé (avant 2023) n'est pas chiffré : le total n'est alors pas donné, seulement la somme des mois calculés.
+- *Une grille pour 39 heures.* Un minimum de 2 200 € établi pour 169 heures (39 heures par semaine) correspond à 1 974,36 € pour un salarié à 35 heures, s'il ne comprend aucune majoration d'heures supplémentaires. S'il en comprend, le minimum à 35 heures est le taux horaire de la grille × 151,67 heures.
 
 **Ce qui change et prête à confusion.** Le SMIC a changé trois fois en 2026 (1er janvier, 1er juin, 1er décembre) : un contrôle sur un mois passé doit prendre le SMIC de ce mois. Les grilles conventionnelles sont revalorisées à des dates qui leur sont propres,
 souvent en retard sur le SMIC : une grille dont le premier échelon est sous le SMIC ne dispense pas du SMIC.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Hors Mayotte, le SMIC ne change pas au 1er janvier 2027 : il reste à 12,51 € brut de l'heure, soit 1 897,35 € brut par mois pour 35 heures par semaine. Le décret présenté le 17 décembre 2026 (n° 2026-1196, Journal officiel du 18 décembre 2026) ne relève que le SMIC de Mayotte, de 9,71 € à 10,03 € brut de l'heure au 1er janvier 2027. Sources : [compte rendu du Conseil des ministres du 17 décembre 2026](https://www.elysee.fr/emmanuel-macron/2026/12/17/compte-rendu-du-conseil-des-ministres-du-17-decembre-2026) et [Service-Public, fiche F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), lu le 25/12/2026.
+- Un avenant de salaires de la convention collective s'impose à l'employeur adhérent à une organisation patronale signataire, même s'il n'est pas étendu. Il s'applique le lendemain de son dépôt, sauf si l'avenant fixe une autre date, par exemple celle de son extension. L'employeur non adhérent n'y est tenu qu'une fois l'avenant étendu par arrêté du ministre chargé du travail, sauf s'il l'applique volontairement (usage ou engagement). Le nombre de mois de rappel au minimum conventionnel en dépend. Sources : [Service-Public, fiche F78](https://www.service-public.gouv.fr/particuliers/vosdroits/F78) ; Code du travail, art. [L2261-1](https://code.travail.gouv.fr/code-du-travail/l2261-1), [L2262-1](https://code.travail.gouv.fr/code-du-travail/l2262-1), [L2261-15](https://code.travail.gouv.fr/code-du-travail/l2261-15) et [L2261-16](https://code.travail.gouv.fr/code-du-travail/l2261-16), lu le 25/12/2026.
+- L'abattement du SMIC des jeunes est de 20 % avant 17 ans (10,01 € brut de l'heure depuis le 1er décembre 2026) et de 10 % entre 17 et 18 ans (11,26 €) ; il est supprimé dès que le jeune justifie de six mois de pratique professionnelle dans la branche. Il ne vise que les moins de 18 ans : à partir du jour des 18 ans, même en cours de contrat, chaque heure se paie au moins au SMIC plein (12,51 €), donc le calcul se coupe à la date d'anniversaire, heure par heure. Exception : l'apprenti et le salarié en contrat de professionnalisation restent payés en pourcentage du SMIC, selon leur propre barème. Pour l'apprenti, le changement de tranche d'âge prend effet le 1er jour du mois qui suit l'anniversaire. Sources : [Code du travail, art. D3231-3](https://code.travail.gouv.fr/code-du-travail/d3231-3) et Service-Public, fiches [F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300) et [F2918](https://www.service-public.gouv.fr/particuliers/vosdroits/F2918), lu le 25/12/2026.
+- En fin de CDD, sans condition de durée minimale, les congés non pris se paient par une indemnité compensatrice d'au moins un dixième de la rémunération brute totale, versée à la fin du contrat sauf si le CDD se poursuit par un CDI. La prime de fin de contrat (prime de précarité), elle, n'est pas due quand le contrat est conclu avec un jeune pour une période comprise dans ses vacances scolaires ou universitaires, sauf usage de l'entreprise ou convention collective plus favorable. Sources : Code du travail, art. [L1242-16](https://code.travail.gouv.fr/code-du-travail/l1242-16) et [L1243-10](https://code.travail.gouv.fr/code-du-travail/l1243-10) ; Service-Public, fiches [F2931](https://www.service-public.gouv.fr/particuliers/vosdroits/F2931) et [F803](https://www.service-public.gouv.fr/particuliers/vosdroits/F803), lu le 25/12/2026.
+- Toute embauche, même de quelques jours, se déclare à l'Urssaf (à la MSA pour un salarié agricole) avant la prise de poste, et au plus tôt dans les huit jours qui précèdent l'embauche. L'absence de déclaration expose à plusieurs sanctions. L'Urssaf réclame les cotisations non payées. Une pénalité de 300 fois le taux horaire du minimum garanti est due par salarié concerné, soit 1 317 € selon la fiche Service-Public vérifiée le 1er juin 2026 : recalculer avec le minimum garanti en vigueur s'il a changé depuis. Une amende pénale de 1 500 € est aussi prévue, même pour un oubli. Si l'omission est volontaire, c'est du travail dissimulé : jusqu'à 45 000 € d'amende et 3 ans de prison pour une personne physique, 225 000 € d'amende pour une société. Sources : [Service-Public Entreprendre, fiche F23107](https://entreprendre.service-public.gouv.fr/vosdroits/F23107) et [Code du travail, art. L1221-11](https://code.travail.gouv.fr/code-du-travail/l1221-11), lu le 25/12/2026.
+- Dans les hôtels, cafés et restaurants (IDCC 1979), l'avenant n° 36 du 4 juin 2026 sur les salaires a été étendu par arrêté du 12 octobre 2026 (Journal officiel du 15 octobre 2026). Sa grille s'impose depuis le 1er novembre 2026 à tous les employeurs de la branche, adhérents ou non d'une organisation signataire. Son entrée en vigueur était suspendue à l'extension : avant novembre 2026, chaque mois se compare à la grille précédente et au SMIC de ce mois. Depuis novembre 2026, chaque mois se compare à la nouvelle grille et au SMIC de ce mois : le plus élevé est dû. Depuis le 1er décembre 2026, le SMIC (12,51 €) dépasse tous les minima du niveau I. Sources : [GHR, extension de l'avenant n° 36](https://www.ghr.fr/social/actualites/salaires-minimas-dans-la-branche-hcr-extension-de-l-avenant-no-36), [GHR, SMIC au 1er décembre 2026](https://www.ghr.fr/social/actualites/revalorisation-du-smic-au-1er-decembre-2026-impact-sur-les-salaires-dans-la) et [Éditions Tissot](https://www.editions-tissot.fr/actualite/droit-du-travail/hotels-cafes-restaurants-revalorisation-des-salaires-minimaux-au-1er-novembre-2026), lu le 25/12/2026 ; arrêté à relire sur Légifrance.
+- Dans les hôtels, cafés et restaurants, les heures de la 36e à la 39e sont majorées de 10 % (20 % de la 40e à la 43e, 50 % au-delà), selon l'avenant n° 2 du 5 février 2007. Pour un salarié à 39 heures, le minimum mensuel part du taux horaire de son niveau et de son échelon, lu dans la grille en vigueur ce mois-là, ou du SMIC horaire du mois s'il est plus élevé. Ce taux est multiplié par 151,67 heures, puis s'ajoute ce même taux majoré de 10 % multiplié par 17,33 heures. Exception : les heures supplémentaires remplacées par un repos équivalent, majoration comprise, ne sont pas à payer en plus. Source : [GHR, notions générales sur la durée du travail](https://www.ghr.fr/social/les-obligations-liees-a-l-execution-du-contrat-de-travail/l-encadrement-de-la-duree-du-travail/les-notions-generales), lu le 25/12/2026 ; texte de l'avenant à relire sur Légifrance.
+- Payer un salaire inférieur au SMIC est une contravention de 5e classe : amende de 1 500 € au plus pour un employeur personne physique, 7 500 € au plus pour une société, appliquée autant de fois qu'il y a de salariés concernés et aggravée en cas de récidive. Le rappel de salaire reste dû, et le salarié peut aussi obtenir des dommages et intérêts. Pour l'employeur lié par une convention ou un accord collectif étendu, payer sous le minimum fixé par ce texte est une contravention de 4e classe : 750 € au plus (3 750 € pour une société), là aussi par salarié concerné. Sources : [Service-Public, fiche F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300) ; Code du travail, art. [R3233-1](https://code.travail.gouv.fr/code-du-travail/r3233-1) et [R2263-3](https://code.travail.gouv.fr/code-du-travail/r2263-3) ; Code pénal, art. 131-13 et [131-41 (reproduit par Kohen Avocats)](https://kohenavocats.com/?p=155520), lu le 25/12/2026.
+- Un rappel de salaire oblige à recalculer l'indemnité de congés payés, au plus favorable de deux montants : le dixième de la rémunération brute de la période de référence, rappel compris, au prorata des jours de congé concernés (12/30 pour deux semaines en jours ouvrables), ou le salaire corrigé que le salarié aurait perçu en travaillant pendant le congé. Le complément usuel est de 10 % du rappel, mais ce n'est ni automatique ni un plafond. Si le rappel couvre déjà, au salaire corrigé, les mois où des congés ont été pris, seul reste dû pour ces congés l'écart éventuel avec le dixième recalculé. Un refus de tout complément suppose d'avoir fait cette comparaison. Sources : [Service-Public, fiche F33359](https://www.service-public.gouv.fr/particuliers/vosdroits/F33359), [Code du travail, art. L3141-24](https://code.travail.gouv.fr/code-du-travail/l3141-24) et [Cour de cassation, chambre sociale, 27 juin 2012, n° 10-28.049](https://juricaf.org/arret/FRANCE-COURDECASSATION-20120627-1028049), lu le 25/12/2026.
 
 ## Pièges fréquents
 
 - **Comparer le SMIC mensuel de 35 heures à un salaire à temps partiel.** Le SMIC se calcule à l'heure.
 - **Compter toutes les primes.** Seules celles qui rémunèrent directement le travail comptent pour le SMIC ; la convention a sa propre liste pour son minimum.
-- **Prendre pour le minimum de la convention la grille d'une autre durée.** Une grille établie pour 39 heures se proratise.
+- **Prendre pour le minimum de la convention la grille d'une autre durée.** Une grille établie pour 39 heures se proratise, une fois retirées les majorations d'heures supplémentaires qu'elle comprend.
 - **Appliquer une grille périmée.** Une convention peut avoir été revalorisée par avenant ; lire la dernière version, avec sa date.
 - **Oublier le niveau du salarié.** Le minimum conventionnel dépend de la classification (coefficient, échelon).
 - **Appliquer l'abattement des jeunes à tout salarié de moins de 18 ans.** Il suppose moins de six mois de pratique professionnelle dans la branche.
@@ -77,21 +170,10 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : les règles viennent du calcul avec leur source et leur date de lecture ; ce qui n'est pas relu le dit
-   (« texte non relu en ligne à ce jour »), jamais une mention de vérification.
-2. **Ne jamais inventer** : un fait manquant donne une question et aucun chiffre ; le minimum conventionnel n'est jamais supposé, il est lu dans la grille ; dire l'hypothèse retenue (35 heures, grille de 35 heures, mois courant) et ce qui n'est pas calculé.
+1. Toute règle ou tout chiffre affirmé a sa **source datée** : le calcul rend les règles avec leur source et leur date de lecture ; un texte non relu n'est jamais présenté comme vérifié (« texte non relu en ligne à ce jour »).
+2. **Ne jamais inventer** : le minimum conventionnel n'est jamais supposé, il est lu dans la grille ; faute de fait donné, le calcul retient une hypothèse (35 heures, grille de 35 heures, mois courant), signalée comme telle, de même que ce qui n'est pas calculé.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`) : SMIC revalorisé le 1er décembre 2026.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -121,26 +203,24 @@ Le calcul peut se faire sans mémoire : on lui donne le salaire. La convention c
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quel est le SMIC en ce moment ? ») | Répondre d'abord avec le chiffre et sa source, proposer de comparer ensuite | `parametres_sociaux` ou `smic_minimum_verifier` si un salaire est donné |
-| Objectif précis (« 1 850 € pour 35 heures en septembre : conforme ? ») | Appeler l'outil tout de suite, rendre la réponse d'abord, puis le détail et les hypothèses | `smic_minimum_verifier` |
+| Question simple (« quel est le SMIC en ce moment ? ») | Le SMIC dépend de la date ; une comparaison demande un salaire | `parametres_sociaux` ou `smic_minimum_verifier` si un salaire est donné |
+| Objectif précis (« 1 850 € pour 35 heures en septembre : conforme ? ») | Salaire, heures et mois sont donnés : l'outil peut calculer | `smic_minimum_verifier` |
 | Suivre une méthode (« guide-moi pour vérifier la grille de ma convention ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
 | Explorer (« une prime d'ancienneté compte-t-elle ? ») | Conversation libre, faits justes, sans trancher à la place de la convention | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
-Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier, aucun avenant et aucun courrier de régularisation. Si la personne veut un récapitulatif, le LLM l'écrit dans sa réponse à partir des résultats ;
-il ne prétend jamais avoir créé un fichier.
+Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier, aucun avenant et aucun courrier de régularisation. Seul un récapitulatif peut s'écrire dans la réponse, à partir des résultats, sans jamais prétendre avoir créé un fichier.
 
 ## Ce qui n'est pas relevé
 
 La grille des salaires minima de chaque convention (à lire dans le texte de la convention) ; le SMIC de Mayotte ; les abattements des apprentis et des contrats de professionnalisation ; la valeur des avantages en nature dans la comparaison ;
-les forfaits en jours et la rémunération variable ; l'abattement du SMIC des jeunes de moins de dix-huit ans (lu sur une page d'information, à confirmer). Pour chacun, le dire et orienter vers la convention collective ou
-un gestionnaire de paie quand l'enjeu le justifie.
+les forfaits en jours et la rémunération variable. Ces points se lisent dans la convention collective ou à la source officielle ; un gestionnaire de paie peut les vérifier quand l'enjeu le justifie.
 
 ## Annexes
 

@@ -1,39 +1,40 @@
 # Ressources mémoire technique marché public France
 
-Consultation initiale: 2026-07-08. Dernière vérification: 2026-07-09.
-Re-verifier en live avant chaque dossier client.
+Première consultation : 08/07/2026. Dernière vérification : 09/07/2026.
+À revérifier en ligne avant chaque réponse.
 
 ## Sources officielles
 
-- Service-Public Entreprendre - Préparer le dossier offre:
+- Service-Public Entreprendre, préparer le dossier d'offre :
   https://entreprendre.service-public.gouv.fr/vosdroits/F32154
-- Service-Public Entreprendre - Examiner les documents de consultation:
+- Service-Public Entreprendre, examiner les documents de consultation :
   https://entreprendre.service-public.gouv.fr/vosdroits/F32130
-- Service-Public Entreprendre - Remettre la réponse:
+- Service-Public Entreprendre, remettre la réponse :
   https://entreprendre.service-public.gouv.fr/vosdroits/F32106
-- Légifrance - Code de la commande publique R2152-7:
+- Légifrance, code de la commande publique, article R2152-7 :
   https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045739587
-- Légifrance - Code de la commande publique:
+- Légifrance, code de la commande publique :
   https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000037701019/
 
-## Points à vérifier live
+## Points à vérifier dans le règlement de la consultation
 
-- Critères, sous-criteres et pondération du RC.
-- Cadre, pagination, rubriques, format et nommage imposés par l'acheteur.
+- Critères, sous-critères et pondération.
+- Cadre, pagination, rubriques, format et nom des fichiers imposés par l'acheteur.
 - Documents à joindre à l'offre technique.
-- Pour review: critères du RC non couverts par le mémoire existant, preuves
-  manquantes, RSE/insertion absente, pages et police.
-- Pour modify: correspondance entre sections de l'ancien mémoire et nouveaux
-  critères, critères nouveaux à créer et preuves à actualiser.
-- Exigences RSE, environnementales ou sociales liées à l'objet ou aux conditions
+- Exigences environnementales ou sociales liées à l'objet du marché ou à ses conditions
   d'exécution.
-- Cohérence entre moyens annonces, planning, prix, BPU/DPGF/DQE et cadres de réponse.
-- Signature, dépôt et envoi: hors périmètre du skill, à traiter par l'humain ou le skill
-  AO complet selon le cas.
+- Cohérence entre les moyens annoncés, le planning, les prix (BPU, DPGF, DQE) et les cadres de réponse.
 
-## Routage
+Pour relire un mémoire existant : critères non couverts, preuves manquantes, partie
+environnementale ou insertion absente, nombre de pages et police.
 
-- Candidature administrative DUME, DC1, DC2, DC4: `dume-dc1-dc2-fr`.
-- Analyse DCE complète, go/no-go, checklist candidature/offre, rétroplanning global:
-  `appel-offres-public-fr`.
-- Appel d'offres privé ou procédure hors France: hors périmètre, `route_to: null`.
+Pour adapter un ancien mémoire : faire correspondre ses parties aux nouveaux critères,
+écrire celles qui manquent, mettre à jour les preuves.
+
+## Ce que cette fiche ne couvre pas
+
+- Candidature administrative (DUME, DC1, DC2, DC4) : fiche `dume-dc1-dc2-fr`.
+- Analyse complète du dossier, décision de répondre ou non, liste des pièces, calendrier de la
+  réponse : fiche `appel-offres-public-fr`.
+- Signature, dépôt et envoi : à faire par l'entreprise.
+- Appel d'offres privé ou procédure hors de France.

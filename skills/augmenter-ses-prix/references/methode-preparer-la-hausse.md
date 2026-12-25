@@ -36,7 +36,7 @@ Pour chaque client ou groupe, noter : marge apportée, temps consommé, prix pay
 
 ## Étape 5. La décision
 
-La personne décide : pourcentage, groupes, date d'effet. Le LLM montre les calculs et les hypothèses ; il ne choisit pas le pourcentage à sa place.
+La personne décide : pourcentage, groupes, date d'effet. L'assistant montre les calculs et les hypothèses ; il ne choisit pas le pourcentage à sa place.
 
 Quand s'en écarter : activité à prix réglementé ; client unique ou presque (c'est une négociation : fiche `negocier-un-contrat`) ; marché public (clause du marché).
 

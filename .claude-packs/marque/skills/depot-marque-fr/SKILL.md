@@ -4,7 +4,110 @@ description: "Protéger mon nom et mon logo par une marque. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/10/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/10/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Vente en France seule : la marque française coûte 270 EUR pour trois classes.
+- Vente dans plusieurs pays de l'UE : une marque de l'UE couvre 27 États, 1 050 EUR pour trois classes.
+- Vente hors UE : dépôts nationaux, ou marque internationale déposée par l'INPI sur la base de la marque française.
+- Marque internationale : 62 EUR à l'INPI, plus les frais de l'OMPI par pays.
+- Activité prévue sous cinq ans, oubliée au dépôt : il faudra un nouveau dépôt, daté après ceux des tiers.
+- Société qui exploite, marque au nom du dirigeant : licence, cession ou apport à la société, à inscrire au registre pour être opposable.
+- Logo sans cession écrite signée : l'auteur peut contester le dépôt, même s'il a été payé (L131-3).
+- Marque antérieure identique, mêmes produits : il faut changer de nom ou négocier une coexistence.
+- Marque antérieure identique, produits éloignés : le dépôt est souvent possible.
+- Marque antérieure renommée : elle peut l'emporter même sans produits proches ni risque de confusion (L711-3).
+- Opposition reçue contre tous les produits : se défendre ou négocier une coexistence.
+- Opposition reçue contre une partie des produits : une division à 150 EUR permet d'enregistrer le reste.
+- Marque inexploitée cinq ans sans interruption : déchéance possible (L714-5).
+- Plusieurs déposants, ou déposant hors de France, de l'UE et de l'EEE : mandataire obligatoire à l'INPI.
+
+## Ce qui vient de changer
+
+- Demande depuis le 2 juillet 2026 : l'INPI ne rembourse plus aucune redevance de marque, même si le dépôt échoue (décret n° 2026-576).
+- Dépôt français, grille INPI au 2 juillet 2026 : 190 EUR la première classe, 40 EUR chaque suivante.
+- Marque de l'UE, tarifs relevés le 11 octobre 2026 : 850 EUR la première classe, 50 EUR la deuxième, 150 EUR chaque suivante.
+- Renouvellement à l'INPI, même grille : 290 EUR la première classe, 40 EUR chaque suivante.
+- Opposition en France, même grille INPI : 400 EUR pour un droit invoqué, 150 EUR par droit supplémentaire.
+- Opposition à une marque de l'UE, tarif relevé le 11 octobre 2026 : 320 EUR.
+- Opposition à l'INPI, écrits terminés : décision sous quatre mois, et non plus trois, depuis le 2 juillet 2026.
+- Marque française d'un tiers inexploitée cinq ans, même grille INPI : la demande de déchéance coûte 600 EUR.
+- Recherche de nom à l'INPI, même grille : 50 EUR sur 1 à 3 classes, 65 EUR sur 4 à 5.
+- Recherche de nom étendue aux noms de société, même grille : 80 EUR en tout sur 1 à 3 classes.
+
+## Les pièges
+
+- Société immatriculée, nom commercial ou domaine réservé : aucun ne donne le monopole d'une marque.
+- Dépôt accepté par l'INPI : cela ne prouve pas que le nom est libre, la recherche revient au déposant.
+- Recherche limitée aux marques : nom de société, nom commercial ou domaine de portée non purement locale peuvent aussi fonder une opposition.
+- Nom descriptif du produit : il peut être refusé comme marque (L711-2).
+- Dessin non déposé, défendu par le seul droit d'auteur : prouver qu'il est original et qui l'a créé.
+- Nom descriptif devenu distinctif par l'usage : il peut être admis comme marque (L711-2).
+- Marque de l'UE déposée : sans paiement de la taxe dans le mois qui suit, la date de dépôt n'est pas acquise.
+- Taxe de l'UE payée en retard, dans les deux mois laissés par l'EUIPO : la date de dépôt devient le jour du paiement.
+- Taxe de l'UE jamais régularisée : la demande ne vaut pas demande de marque de l'UE.
+- Date de l'UE reportée après les six mois de priorité : la date française est perdue, d'où une trésorerie prête avant le dépôt.
+- Contrat de commande ou de travail : à lui seul, il ne cède pas les droits sur le logo (L111-1).
+- Police, illustration ou image de banque dans le logo : licence parfois limitée, à vérifier avant le dépôt.
+- Choix des classes : c'est le libellé des produits et services qui protège, pas la classe.
+- Libellé très large : il attire les oppositions.
+- Libellé plus large que l'activité : la partie inexploitée risque la déchéance.
+- Produits à ajouter ou logo modifié : le renouvellement ne le permet pas.
+- Usage repris dans les trois mois avant une demande de déchéance, en la sachant possible : il ne sauve pas la marque (L716-3).
+- Opposition à une marque française : deux mois après la publication au BOPI, sans prorogation.
+- Opposition française déjà formée : un mois de plus sert seulement à produire les pièces (R712-14).
+- Opposition à une marque de l'UE : trois mois après la publication.
+
+## Ce qu'on oublie de lui dire
+
+- Budget serré, export prévu : on peut commencer en France à 190 EUR pour une classe, un dépôt à l'étranger sous six mois peut garder la date française. Pour une marque de l'UE, revendiquer cette priorité dès la demande, justificatifs sous trois mois.
+- Marque proche de ses dix ans : le renouvellement se demande dans la dernière année (R712-24).
+- Renouvellement en retard de six mois au plus : majoration de 50 %, soit 555 EUR au lieu de 370 EUR pour trois classes.
+- Renouvellement en retard de plus de six mois : la marque est perdue.
+- Renouvellement : seul le titulaire inscrit au registre, ou une personne qu'il autorise, peut le demander.
+- Marque transmise à la société sans inscription : acte à inscrire au registre avant le renouvellement ou avec lui, dans le délai.
+- Concurrent qui dépose un nom proche : un nom de société ou commercial antérieur peut fonder une opposition sous deux mois.
+- Société sans marque : sa dénomination est protégée dans toute la France dès l'immatriculation.
+- Nom commercial ou enseigne sans marque : protection limitée en général à la zone de clientèle, si l'usage est régulier.
+- Imitateur d'activité similaire arrivé après : action en concurrence déloyale possible, même sans marque.
+- PME, règles 2026 : le Fonds PME européen remboursait jusqu'à 75 % des taxes de dépôt, 700 EUR au plus par an.
+- Dépôt fait avant l'accord du Fonds PME : aucune aide.
+- Fonds PME 2026 clos : réouverture annoncée pour février 2027, conditions à confirmer.
+- Dépôt retardé pour attendre l'aide : sa date recule aussi.
+- Marque exploitée : garder factures, catalogues et captures datés pour chaque produit ou service. L'INPI ou le juge apprécie si l'usage est sérieux.
+- Cession de logo à signer : y prévoir dépôt comme marque, droit de modifier, fichiers sources et garantie de l'auteur.
+- Dépôt français fait : publication au BOPI environ six semaines après.
+- Enregistrement français : au moins cinq mois après le dépôt.
+- Opposition engagée : la procédure dure de six mois à un an.
+- Négociation pendant l'opposition : elle peut suspendre les délais.
+- Décision d'opposition défavorable : recours devant la cour d'appel.
+- Marque de l'UE qui échoue : la demande peut devenir des demandes nationales là où il n'y a pas de conflit.
+- Courriel de paiement non sollicité au nom de l'EUIPO : suspect, il n'en envoie aucun.
+- Déposant unique en France, UE ou EEE, sans antériorité trouvée : dépôt simple faisable seul sur le portail de l'INPI.
+- Recherche ambiguë, opposition ou projet européen : un conseil en propriété industrielle se justifie.
+- Marque française d'un tiers enregistrée malgré votre marque ou nom antérieur : nullité à l'INPI, 600 EUR, plus 150 EUR par droit supplémentaire. Marque de l'UE : demande à l'EUIPO.
+
+---
+
+## La méthode complète
 
 # Protéger mon nom et mon logo par une marque
 
@@ -12,10 +115,8 @@ Une seule tâche : amener un dirigeant à déposer, ou à décider de ne pas dé
 
 ## Forme de la réponse
 
-- **Répondre d'abord à la question posée** (le coût, la marche à suivre, la lecture d'une opposition), puis le détail utile. Un oui ou non (« mon nom de société me protège-t-il ? ») commence par oui ou non.
-- **Hypothèses en une ligne** : territoire, nombre de classes, déposant supposés. Une seule question à la fin (voir « Le fait décisif »).
-- **Chaque montant, délai ou règle vient avec sa source** (page de l'INPI, de l'EUIPO, article) et, pour un tarif, la date de la grille : « 190 EUR, grille INPI applicable au 2 juillet 2026 ; à revérifier avant de payer ».
-- Ne pas parler de « la fiche » au client : dire « ma méthode ».
+- Un chiffrage dépend du territoire, du nombre de classes et du déposant (voir « Le fait décisif »).
+- Un tarif porte la date de sa grille : « 190 EUR, grille INPI applicable au 2 juillet 2026 ; à revérifier avant de payer ».
 
 Pour choisir la forme juridique de la société, consulter la fiche `statut-juridique-choisir-fr`.
 
@@ -39,13 +140,13 @@ Ce qui change le plus la réponse est le **territoire** : où vend-on aujourd'hu
 | --- | --- | --- |
 | France seulement | Marque française, INPI | 190 + 2 x 40 = 270 EUR |
 | Plusieurs pays de l'UE | Marque de l'Union européenne, EUIPO | 850 + 50 + 150 = 1 050 EUR |
-| Hors UE (États-Unis, Royaume-Uni, Suisse...) | Marque internationale (système de Madrid) ou dépôts nationaux | 62 EUR à l'INPI plus frais de l'OMPI en francs suisses par pays : non relevés, calculateur de l'OMPI |
+| Hors UE (États-Unis, Royaume-Uni, Suisse...) | Marque internationale (système de Madrid) ou dépôts nationaux | 62 EUR à l'INPI plus frais de l'OMPI en francs suisses par pays : à lire sur le calculateur de l'OMPI |
 
-**La question à poser :** « Dans quels pays vendez-vous, ou comptez-vous vendre dans les cinq ans, et dans quels domaines (produits et services) ? » Donner d'abord le chiffre France, dire l'hypothèse « France seule, une activité, un déposant », et poser la question. Autres faits qui changent le résultat :
+**La question à poser :** « Dans quels pays vendez-vous, ou comptez-vous vendre dans les cinq ans, et dans quels domaines (produits et services) ? » Le chiffre France suppose « France seule, une activité, un déposant ». Autres faits qui changent le résultat :
 
 | Fait | Pourquoi il compte |
 | --- | --- |
-| Qui dépose (une personne ou plusieurs, société ou dirigeant, domicile) | Mandataire obligatoire si plusieurs déposants ou déposant hors France, UE, EEE (S2) ; et la marque doit appartenir à celui qui exploite (société ou dirigeant, à décider avant). |
+| Qui dépose (une personne ou plusieurs, société ou dirigeant, domicile) | Mandataire obligatoire si plusieurs déposants ou déposant hors France, UE, EEE (S2) ; et le titulaire, société ou dirigeant, se décide avant. Si la société exploite la marque du dirigeant, prévoir une licence, une cession ou un apport. |
 | Les classes (activité actuelle et prévue) | Chaque classe coûte ; on ne peut pas ajouter de produits ou services après le dépôt (S6). |
 | Le résultat de la recherche d'antériorités | Un nom identique ou proche, pour des produits proches, déclenche le risque d'opposition (S7). |
 | L'auteur du logo et le contrat | Sans cession écrite, l'auteur garde les droits sur le dessin (voir « Le logo »). |
@@ -58,7 +159,7 @@ D'après l'INPI (S5, S10), quatre critères : **distinctif** (ni générique, ni
 
 ### 2. Chercher les antériorités (avant de payer)
 La recherche n'est pas obligatoire, mais l'INPI juge l'omettre « particulièrement risqué » (S5) : opposition, action en contrefaçon, interdiction d'usage. Chercher **dans cet ordre** (détail et lecture des résultats : [Recherche d'antériorités](references/recherche-anteriorites.md)) :
-1. Marques identiques puis proches (écriture, sonorité, sens) pour les mêmes produits ou services : base marques de l'INPI, base européenne de l'EUIPO, base mondiale de l'OMPI (outils nommés ; leur contenu n'a pas été ouvert).
+1. Marques identiques puis proches (écriture, sonorité, sens) pour les mêmes produits ou services : base marques de l'INPI, base européenne de l'EUIPO, base mondiale de l'OMPI.
 2. Dénominations sociales et noms commerciaux : ce sont des droits antérieurs opposables (S7). L'INPI vend une recherche de disponibilité incluant les noms de société : 50 EUR (1 à 3 classes **ou** noms de société), 80 EUR (1 à 3 classes **et** noms de société), grille du 2 juillet 2026 (S3).
 3. Noms de domaine : droit antérieur seulement si la portée n'est pas purement locale (S7).
 4. Si le résultat est ambigu (nom proche, même secteur), c'est le cas où un **conseil en propriété industrielle** vaut sa facture : l'INPI note que l'interprétation d'une recherche de similarité est difficile (S5).
@@ -75,7 +176,7 @@ Calendrier INPI (S4, S7, S8), à ne pas confondre avec une garantie :
 2. **Deux mois** d'opposition et d'observations à compter de la publication ; délai non prorogeable (S8) ; un mois de plus pour produire les pièces d'une opposition déjà formée (R712-14). Calcul : même quantième du mois d'échéance (publication le 28 juin, fin le 28 août), report au premier jour ouvrable si l'échéance tombe un samedi, dimanche ou férié (R718-2).
 3. Examen de forme et de fond par l'INPI ; notification et délai de régularisation en cas d'objection (S4).
 4. Publication de l'enregistrement après **au moins cinq mois** ; puis certificat.
-Opposition reçue : l'adversaire paie 400 EUR pour un droit invoqué et 150 EUR par droit supplémentaire (S1, S7) ; procédure de 6 mois à 1 an ; décision de l'INPI dans les 3 mois après la fin de l'écrit, recours devant la cour d'appel (S7). Si elle ne vise que certains produits, une **division** (150 EUR, S1) permet d'enregistrer le reste (S4). Une négociation de coexistence peut suspendre les délais (S7). Répondre seul à une opposition est possible ; l'enjeu (retrait d'une classe, coexistence) justifie souvent un conseil.
+Opposition reçue : l'adversaire paie 400 EUR pour un droit invoqué et 150 EUR par droit supplémentaire (S1, S7) ; procédure de 6 mois à 1 an ; décision de l'INPI dans les 4 mois après la fin de l'écrit, y compris pour les dossiers en cours au 2 juillet 2026 (décret n° 2026-576 du 30 juin 2026), recours devant la cour d'appel (S7). Si elle ne vise que certains produits, une **division** (150 EUR, S1) permet d'enregistrer le reste (S4). Une négociation de coexistence peut suspendre les délais (S7). Répondre seul à une opposition est possible ; l'enjeu (retrait d'une classe, coexistence) justifie souvent un conseil.
 
 ### 6. Durée, renouvellement, usage
 - **10 ans à compter du dépôt**, renouvelable indéfiniment (S6). Renouvellement dans l'**année qui précède l'expiration** (R712-24), puis six mois de grâce avec majoration de 50 % ; passé ce délai, plus de rattrapage, un nouveau dépôt est nécessaire (S9). 290 EUR pour la première classe + 40 EUR par classe supplémentaire (S1, S9). Le renouvellement n'ajoute rien et ne change pas le signe (S6, S17).
@@ -93,19 +194,32 @@ Un logo original est une œuvre : son auteur (le graphiste, l'agence, le salari�
 ## Marque française, européenne ou internationale
 
 - **Marque de l'UE** (S11, S14, S16) : un dépôt, un examen, 27 États. 850 EUR (1re classe), 50 EUR (2e), 150 EUR (3e et suivantes) ; taxe à payer dans le mois suivant la réception ; opposition de **trois mois** après publication, taxe d'opposition de 320 EUR ; taxes non remboursables sauf retrait avant la date de paiement. Piège : c'est une seule demande pour toute l'UE ; si elle échoue, elle peut être transformée en demandes nationales à condition qu'il n'y ait pas de conflit (S16).
-- **Marque internationale** (S11, S12) : dépôt obligatoirement par l'INPI sur la base de la marque française, qui ne peut être étendue (pas de changement de signe ni de produits) ; 62 EUR à l'INPI plus frais de l'OMPI selon pays et classes ; chaque pays examine selon son droit. Dépendance de cinq ans à la marque de base : non relevée sur page ouverte, à vérifier.
-- **Priorité de six mois** (S11) : un dépôt à l'étranger dans les six mois du dépôt INPI garde la date française.
+- **Marque internationale** (S11, S12) : dépôt obligatoirement par l'INPI sur la base de la marque française, qui ne peut être étendue (pas de changement de signe ni de produits) ; 62 EUR à l'INPI plus frais de l'OMPI selon pays et classes ; chaque pays examine selon son droit. Dépendance de cinq ans à la marque de base : point non relevé sur page ouverte, à vérifier.
+- **Priorité de six mois** (S11) : un dépôt à l'étranger dans les six mois du dépôt INPI peut garder la date française. Pour une marque de l'UE, cette priorité se revendique dès la demande.
 - Chiffrer l'exemple de trois classes : [Exemple chiffré : trois classes en France, puis en marque de l'Union européenne](references/exemple-chiffre.md).
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Fonds PME de l'EUIPO (SME Fund), règles 2026 : une PME de l'UE (moins de 250 salariés ; micro-entrepreneur admis avec un SIRET et une attestation de TVA) peut se faire rembourser jusqu'à 75 % des taxes de dépôt de marque française ou de l'UE, et jusqu'à 50 % des taxes de base hors UE, par la voie de la marque internationale, dans la limite de 700 EUR par an et par entreprise, marques et dessins et modèles confondus ([Service-Public](https://entreprendre.service-public.gouv.fr/actualites/A18861) ; [INPI](https://www.inpi.fr/nos-solutions/financer-sa-propriete-intellectuelle/sme-fund-2026-beneficiez-jusqua-7-320-eur-de-remboursement)). L'aide n'est pas rétroactive : il faut la décision d'attribution avant de déposer, et les fonds sont limités, attribués dans l'ordre d'arrivée. La campagne 2026 s'est terminée le 4 décembre 2026, mais le chèque marques, dessins et modèles a fermé plus tôt, au plus tard le 19 novembre 2026 ([office Benelux](https://www.boip.int/en/using-sme-voucher-for-other-ip-rights)) ; l'[office finlandais des brevets](https://www.prh.fi/en/presentation_and_duties/information_and_services/ipr_information_for_smes/sme_fund_-_grant_programme_for_smes.html) annonce une réouverture en février 2027, dont le taux et le plafond restent à confirmer auprès de l'EUIPO, et attendre l'aide fait reculer la date de dépôt (lu le 25/12/2026).
+- Pour toute demande introduite à compter du 2 juillet 2026, l'INPI ne rembourse plus aucune redevance prévue par le code de la propriété intellectuelle, y compris en cas d'irrecevabilité ; seule exception, la redevance de rapport de recherche (brevets) tant que ce rapport n'est pas engagé. Le même décret porte de trois à quatre mois le délai dans lequel l'INPI statue sur une opposition ou une annulation de marque, y compris pour les dossiers en cours au 2 juillet 2026, et permet désormais de régulariser une opposition irrecevable. Référence : décret n° 2026-576 du 30 juin 2026, présenté par [l'INPI](https://www.inpi.fr/a-la-une/publication-dun-decret-de-simplification-du-code-de-la-propriete-intellectuelle), lu le 25/12/2026.
+- Sans marque, le dirigeant garde un droit sur son nom : la dénomination sociale est protégée sur tout le territoire national dès l'immatriculation, tandis que le nom commercial et l'enseigne le sont dès leur premier usage public, en général dans la seule zone d'activité ou de clientèle (ville, département ou région) et à condition d'être utilisés régulièrement. Celui qui reprend ou imite un nom antérieur pour des activités identiques ou similaires s'expose à une action en contrefaçon ou en concurrence déloyale et peut devoir changer de nom ; ce droit dépend de qui a utilisé le nom le premier et ne donne pas le monopole d'une marque ([INPI](https://www.inpi.fr/ressources/propriete-intellectuelle/denomination-sociale-nom-commercial-et-lenseigne), lu le 25/12/2026).
+- L'INPI n'est pas habilité à vérifier la disponibilité d'une marque lors du dépôt : la recherche d'antériorités revient au déposant, et un dépôt accepté ne prouve pas que le nom est libre ([INPI, FAQ](https://www.inpi.fr/faq), lu le 25/12/2026).
+- Pendant les six mois qui suivent le dépôt français, un dépôt à l'étranger bénéficie de la date française et aucune demande déposée entre-temps par un tiers ne peut lui être opposée ([INPI](https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/marque-apres-son-depot), lu le 25/12/2026). Pour une marque de l'Union européenne, cette priorité doit être revendiquée en même temps que la demande, les justificatifs suivant dans les trois mois ([règlement (UE) 2017/1001, articles 34 et 35](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32017R1001), lu le 25/12/2026). Passé six mois, le dépôt reste possible mais prend sa propre date, et une demande déposée entre-temps par un tiers peut alors lui être opposée.
+- Marque de l'Union européenne : la date de dépôt n'est acquise que si la taxe de dépôt est payée dans le mois qui suit le dépôt des documents. À défaut, l'EUIPO invite à régulariser sous deux mois : la date de dépôt devient alors le jour du paiement, et sans régularisation la demande n'est pas traitée comme une demande de marque de l'Union européenne ([règlement (UE) 2017/1001, articles 32 et 41](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32017R1001), lu le 25/12/2026). Si cette date reportée tombe après les six mois de priorité, la date française est perdue : la trésorerie doit être disponible avant de déposer.
+- Le titulaire peut renouveler lui-même sur le portail e-procédures de l'INPI. Le prix d'une société qui propose de le faire se compare donc aux seules redevances : 290 EUR plus 40 EUR par classe additionnelle, majorés de 50 % pendant les six mois de grâce ([INPI](https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/prolonger-validite-de-sa-marque), lu le 25/12/2026 ; mêmes montants au [barème 2026 repris par Weblex](https://www.weblex.fr/chiffres-cles/redevances-des-procedures-inpi-2026), à revérifier avant de payer). Si le logo a changé depuis le dépôt, le renouvellement ne couvre que l'ancien signe : y ajouter le coût d'un nouveau dépôt (190 EUR plus 40 EUR par classe supplémentaire) et comparer le total à l'offre reçue.
+- Seul le titulaire inscrit au registre national des marques, ou une personne qu'il autorise, peut renouveler. Si la marque est restée au nom du dirigeant, c'est lui qui renouvelle ; si elle a été transmise à la société sans inscription, il faut faire inscrire l'acte de transmission au registre avant le renouvellement ou en même temps, et s'y prendre assez tôt pour rester dans le délai ([INPI](https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/prolonger-validite-de-sa-marque), lu le 25/12/2026).
+- Marque française d'un tiers déjà enregistrée malgré un droit antérieur (pour une marque de l'UE, la demande se fait à l'EUIPO) : le titulaire de ce droit (marque, dénomination sociale, ou nom commercial, enseigne ou nom de domaine de portée plus que locale, avec un risque de confusion pour ces signes) peut en demander la nullité à l'INPI, pour 600 EUR avec un seul droit invoqué, plus 150 EUR par droit supplémentaire, à revérifier avant de payer ; la procédure dure de six mois à un an environ. Si l'atteinte porte sur un droit d'auteur, par exemple sur un logo, ou si la demande accompagne une action en contrefaçon ou en concurrence déloyale, c'est le tribunal judiciaire qui est compétent ([L716-5](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006161713), lu le 25/12/2026). Celui qui a toléré en connaissance de cause, pendant cinq années consécutives, l'usage de la marque enregistrée ne peut plus agir pour les produits ou services concernés, sauf si elle a été déposée de mauvaise foi. Le gagnant peut demander le remboursement de ses frais, mais dans la limite de 600 EUR pour la phase écrite, 100 EUR pour les observations orales et 500 EUR pour le mandataire ([INPI](https://www.inpi.fr/realiser-demarches/propriete-intellectuelle/demander-nullite-ou-decheance-dune-marque), lu le 25/12/2026).
+- Compter sur le droit d'auteur pour retarder le dépôt d'un logo est risqué : ce droit suppose une création originale, qui reflète la personnalité de son auteur, et c'est à celui qui l'invoque de le montrer, avec la preuve de l'auteur et de la date ([INPI, droit d'auteur](https://www.inpi.fr/ressources/propriete-intellectuelle/droit-dauteur), lu le 25/12/2026).
 
 ## Pièges fréquents
 
-- **Déposer un nom déjà pris.** Frais engagés possiblement perdus (aucun remboursement relevé), opposition par le titulaire antérieur (400 EUR de son côté), risque de contrefaçon : chercher avant (étape 2). Ne jamais présumer le remboursement d'une redevance INPI : non relevé.
+- **Déposer un nom déjà pris.** Frais engagés perdus (l'INPI ne rembourse plus les redevances pour les demandes introduites à compter du 2 juillet 2026, décret n° 2026-576), opposition par le titulaire antérieur (400 EUR de son côté), risque de contrefaçon : chercher avant (étape 2). Aucune redevance INPI n'est remboursée pour une demande introduite à compter du 2 juillet 2026, sauf la redevance de rapport de recherche (brevets) si ce rapport n'est pas engagé (décret n° 2026-576 du 30 juin 2026).
 - **Libellé trop étroit ou trop large**, ou **classes du futur oubliées** : on ne peut pas élargir une marque déposée (S6) ; il faut un nouveau dépôt, daté après les tiers.
 - **Compter sur le nom de société, le nom de domaine ou la déclaration au RCS** comme protection : ce ne sont pas des marques (S13).
 - **Logo sans cession écrite** (voir ci-dessus).
 - **Rater le délai** : deux mois d'opposition sans prorogation (S8), renouvellement dans l'année avant l'expiration et six mois de grâce (S9).
 - **Ne pas exploiter** pendant cinq ans (S6), ou exploiter un signe différent de celui déposé.
-- **Déposant mal choisi** : marque à son nom alors que la société exploite ; à décider avant, une cession se publie au registre (S6).
+- **Déposant mal choisi** : marque à son nom alors que la société exploite, sans licence ni cession ; à décider avant, l'acte s'inscrit au registre pour être opposable (S6).
 - **Courriels de facturation d'« enregistrements »** : l'EUIPO dit n'envoyer aucune demande de paiement non sollicitée (S14) ; vérifier l'origine avant de payer.
 
 ## Quand un professionnel devient nécessaire
@@ -114,7 +228,7 @@ Conseil en propriété industrielle ou avocat spécialisé : recherche ambiguë,
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit, les additions sont posées dans le texte. Un dépôt n'assure pas l'enregistrement, ni l'absence d'opposition, ni l'absence de litige. Quand un fait manque (pays, classes), rendre quand même la trame et le chiffre France, puis poser la question.
+Fiche sans calcul dédié : la méthode suffit, les additions sont posées dans le texte. Un dépôt n'assure pas l'enregistrement, ni l'absence d'opposition, ni l'absence de litige.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -124,10 +238,10 @@ La fiche ne consomme aucun fait de la liste fermée de la mémoire d'entreprise.
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« combien coûte une marque ? ») | Répondre avec le montant, sa source et sa date, puis proposer d'ajouter les classes | aucun |
-| Objectif précis (« 3 classes, France puis UE ») | Poser l'addition, donner le total et les hypothèses, poser la question décisive | aucun |
-| Suivre une méthode (« guide-moi pour déposer ») | Dérouler les six étapes ; la personne choisit le rythme | aucun |
-| Explorer (« marque ou pas ? ») | Conversation libre, faits justes, sans trancher à sa place | aucun |
+| Question simple (« combien coûte une marque ? ») | Le montant dépend du nombre de classes | aucun |
+| Objectif précis (« 3 classes, France puis UE ») | Le total est une addition par territoire : base plus classes supplémentaires | aucun |
+| Suivre une méthode (« guide-moi pour déposer ») | Les six étapes de la marche à suivre ; la personne choisit le rythme | aucun |
+| Explorer (« marque ou pas ? ») | Déposer ou non reste son choix | aucun |
 
 ## Sans abonnement
 
@@ -135,26 +249,17 @@ Les règles, les pièges, la marche à suivre, l'exemple chiffré et les questio
 
 ## Documents
 
-La fiche ne produit aucun fichier et ne dépose rien : l'assistant écrit le libellé proposé ou le plan dans sa réponse, comme **projet à relire**, jamais « prêt à déposer ». Il ne prétend jamais avoir créé un fichier ni déposé une marque.
+La fiche ne produit aucun fichier et ne dépose rien : un libellé ou un plan écrit dans la réponse est un **projet à relire**, jamais « prêt à déposer ». Il ne prétend jamais avoir créé un fichier ni déposé une marque.
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source** ; un tarif porte la date de la grille et la mention « à revérifier avant de payer » ; ce qui n'est pas relu dit « texte de loi non rouvert ».
-2. **Ne jamais inventer** : un fait manquant donne une hypothèse dite et une question, jamais une valeur implicite ; dépendance de cinq ans, frais OMPI, remboursement : non relevés.
+1. Chaque règle ou chiffre a une **source** (page de l'INPI, de l'EUIPO, article) ; un tarif porte la date de sa grille et reste « à revérifier avant de payer » ; un texte qui n'a pas été relu est un « texte de loi non rouvert ».
+2. **Ne jamais inventer** : un fait manquant n'est jamais remplacé par une valeur implicite, l'hypothèse retenue est dite ; dépendance de cinq ans, frais OMPI : non relevés.
 3. **Prévenir** quand une règle change souvent (tarifs) ou vient d'être modifiée.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Ce qui n'est pas relevé
 
-Les frais de l'OMPI ; la dépendance de cinq ans de la marque internationale ; les délais moyens d'examen hors ceux de l'INPI ; le remboursement des redevances ; le droit d'auteur du salarié ; la contrefaçon et la procédure judiciaire ; les marques notoires ou renommées au-delà de leur mention ; le contenu et la fraîcheur des bases de recherche. Pour chacun, le dire et orienter vers le professionnel adapté quand l'enjeu le justifie.
+Les frais de l'OMPI ; la dépendance de cinq ans de la marque internationale ; les délais moyens d'examen hors ceux de l'INPI ; le droit d'auteur du salarié ; la contrefaçon et la procédure judiciaire ; les marques notoires ou renommées au-delà de leur mention ; le contenu et la fraîcheur des bases de recherche. Ces points ne sont pas vérifiés par la méthode : ils ne s'affirment pas, et relèvent du professionnel adapté quand l'enjeu le justifie.
 
 ## Annexes
 

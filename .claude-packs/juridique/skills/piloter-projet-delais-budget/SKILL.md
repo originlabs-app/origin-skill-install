@@ -4,7 +4,104 @@ description: "Tenir les délais et le budget d'un projet. Méthode professionnel
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Contrat au forfait : l'entreprise paie le dépassement.
+- Contrat en régie : le client paie le dépassement, sauf plafond.
+- Forfait qui dérape : continuer se défend si le reste à facturer dépasse le coût restant ; sinon, chaque jour creuse la perte.
+- Équipe sans autre travail si le projet s'arrête : coût restant proche de zéro, continuer l'emporte.
+- Équipe attendue sur du travail facturé ailleurs : chaque jour coûte la marge de ce travail.
+- Client qui refuse de réduire le périmètre : arrêter ne gagne que si pénalité et relation perdue coûtent moins que la perte à continuer.
+- Date de livraison ferme : on garantit l'indispensable et on retire le reste.
+- Date souple : repousser devient une option à chiffrer.
+- Prix plafonné par le client : mieux vaut retirer du périmètre que rogner le prix.
+- Prix sans plafond : celui à 90 % de confiance tient.
+- Renfort sur des tâches séparables : il peut raccourcir la durée.
+- Renfort sur des tâches qui s'enchaînent : il ajoute surtout du coût.
+- Dépassements venus de l'estimation : le ratio réalisé / prévu des projets passés la corrige.
+- Dépassements venus des ajouts du client : chaque ajout se chiffre et s'accepte par écrit avant.
+- Routine et premières fois : chaque groupe a son ratio ; la moyenne des deux peut n'en décrire aucun.
+- Livrables acceptés de tailles inégales : leur nombre et leur poids en jours prévus donnent deux avancements, qui encadrent la réalité.
+
+## Ce qui vient de changer
+
+- Règles françaises lues à la source le 25/12/2026 : la méthode ne signale aucun changement récent de taux ou de montant.
+
+## Les pièges
+
+- Devis signé au domicile d'un particulier, même s'il a demandé la visite : aucun acompte, aucun chèque même non encaissé avant 7 jours, sous peine de 2 ans de prison et 150 000 € d'amende (L221-10). Commencer avant 14 jours : demande écrite du client, sinon rien n'est dû s'il annule.
+- Réparation urgente demandée par le client à son domicile : cette attente de 7 jours ne s'applique pas.
+- Bâtiment construit au forfait sur un plan convenu avec le propriétaire : un supplément se fait autoriser par écrit, prix convenu, avant les travaux (Code civil, art. 1793).
+- Bâtiment au forfait, supplément déjà fait sur demande orale : il se facture si le client l'accepte de façon expresse et sans équivoque ; son silence ne vaut pas accord, un écrit avec le prix sert de preuve (Cass., 8 juin 2023).
+- Bâtiment au forfait, imprévu nécessaire à l'ouvrage, comme un sol rocheux : il reste compris dans le prix (Cass., 18 avril 2019).
+- Bâtiment au forfait, modifications du client ou de son architecte qui bouleversent l'économie du contrat : les suppléments se facturent (Cass., 24 septembre 2013).
+- Local ouvert au public à aménager : autorisation à obtenir en mairie avant les travaux ; sans elle, aucune date d'ouverture n'est sûre (F31687).
+- Local ouvert au public, dossier complet déposé : 4 mois d'instruction.
+- Local ouvert au public avec permis de construire : 5 mois d'instruction.
+- Retard rattrapé en heures supplémentaires sans accord collectif sur le taux : 25 % de plus pour les 8 premières heures au-delà de 35 h par semaine, 50 % ensuite, cotisations patronales en plus (F2391).
+- Heures supplémentaires : la convention collective peut fixer un autre taux, jamais sous 10 %.
+- Semaine de rattrapage : 48 h au plus ; jusqu'à 60 h, avec l'autorisation de l'inspection du travail et pour circonstances exceptionnelles (F1911).
+- Journée de rattrapage : 10 h de travail effectif au plus, sauf accord collectif (12 h au plus) ou inspection du travail.
+- Rattrapage sur 12 semaines : 44 h par semaine en moyenne au plus ; 46 h avec accord collectif ou inspection du travail.
+- Cuisine posée chez un particulier : TVA à 10 % seulement si le logement est achevé depuis plus de 2 ans et si l'installation est complète, adaptée aux locaux et incorporée au bâti ; 20 % si le client pose lui-même une partie (BOFiP).
+- Électroménager, même encastré, et rangements autonomes : TVA à 20 %.
+- Prix fondé sur la somme des durées « probables » : environ une chance sur deux de tenir.
+- Total de jours à 90 % de confiance : somme des (optimiste + 4 × probable + pessimiste) / 6, plus 1,28 × racine de la somme des ((pessimiste - optimiste) / 6)².
+- Lots de même équipe, même client ou même technique : ce total à 90 % sous-évalue le risque.
+- Budget consommé : il ne mesure pas l'avancement ; 53 % contre 33 % dans l'exemple.
+- Livrable à moitié fait : il compte zéro dans l'avancement.
+- Même « 80 % » d'un compte rendu à l'autre : c'est le signe d'un blocage.
+- Reste à faire annoncé par l'équipe : souvent trop optimiste ; le rythme réel est jours prévus terminés / jours consommés.
+- Trois projets passés seulement : même le pire ratio ne couvre que 75 % des cas ; il en faut 4 pour 80 %, 9 pour 90 %.
+- Ratio réalisé / prévu : le prévu est l'estimation écrite au moment du prix, pas la version révisée.
+- Prix hors taxes face à des coûts taxes comprises : marge fausse ; une taxe récupérée n'est pas un coût.
+- Ouverture de commerce annoncée avant les dates écrites des artisans, livraisons, raccordements et contrôles : retard à prévoir.
+
+## Ce qu'on oublie de lui dire
+
+- Forfait signé : le seuil de perte est prix / coût prévu ; dans l'exemple, 36 000 / 27 000 = 1,33 fois le prévu.
+- Premier livrable terminé : un rythme réel sous coût prévu / prix, 0,75 dans l'exemple, mène à la perte.
+- Forfait en cours : reste à facturer / coût du jour donne les jours encore supportables ; 21 600 / 300 = 72.
+- Forfait en perte : réduire peut le sauver ; dans l'exemple, 24 jours prévus retirés contre 4 000 de remise mènent de -7 200 à +320.
+- Ajout du client : il se chiffre au rythme réel ; 6 jours prévus × ratio 1,6 × 300 = 2 880 de coût, soit 3 840 à 25 % de marge.
+- Ajout avec une date à tenir : l'échanger contre une autre fonction peut préserver date et marge.
+- Contrat signé en démarchage : le particulier peut l'annuler sans motif pendant 14 jours après la signature, ou après réception d'un bien.
+- Client démarché non informé de ce droit : le délai s'allonge de 12 mois ; l'informer après coup le ramène à 14 jours à compter de cette information.
+- Vrai sur-mesure (pas une couleur de gamme) ou réparation urgente demandée, limitée aux pièces et travaux strictement nécessaires : pas de droit d'annuler (F10485).
+- Suppléments contestés : le solde du devis facturé à part, à son échéance, risque moins d'être retenu.
+- Renfort : il coûte aussi les jours des anciens qui le forment, à relever sur le dernier renfort vécu.
+- Ouverture de commerce repoussée : chaque jour coûte la marge brute par jour de la même période l'an dernier.
+- Lot le plus incertain : il peut sortir du forfait, en régie plafonnée ou en forfait séparé.
+- Projet logiciel : import des données et paiement sont les lots les plus incertains.
+- Devis de prestation : gestion de projet, recette, corrections, attente du client et mise en ligne y manquent souvent.
+- Devis de chantier : attentes, reprises, déplacements et météo y manquent souvent.
+- Fourniture non commandée à la date prévue : le chantier prendra du retard.
+- Client qui tarde à répondre : la date de chaque demande et de sa réponse établit sa part du retard.
+- Aucun historique : devis, feuilles de temps et factures suffisent à le reconstituer.
+- Particulier qui annule pour retard après une mise en demeure vaine : tout rembourser sous 14 jours, sinon majoration de 10 à 50 %.
+
+---
+
+## La méthode complète
 
 # Tenir les délais et le budget d'un projet
 
@@ -23,18 +120,18 @@ Calcule dans la conversation, ne produit aucun fichier. Pour la marge par produi
 
 ## Règle d'or : la réponse complète d'abord, la rigueur ensuite
 
-Une question courte ou ouverte (« mes projets dépassent, que faire ? », « mon chantier prend du retard ») appelle d'abord la réponse complète d'un bon praticien du métier de la personne, à la longueur normale, avec les outils prêts à l'emploi des situations ci-dessous. Ensuite, et en plus, on ajoute ce que cette fiche apporte : le fait décisif à demander et le calcul sur SES chiffres. Ne jamais remplacer l'une par l'autre, ne jamais raccourcir la réponse ni la ramener à un seul calcul. La méthode chiffrée complète se déroule quand les chiffres sont là.
+Cette fiche apporte le fait décisif à demander et le calcul sur les chiffres de la personne. La méthode chiffrée complète se déroule quand les chiffres sont là.
 
 Règles de la réponse :
 - **Aucun chiffre inventé.** Coût du jour, taux de dépassement, part de travail restant, montant facturé : si la personne ne les a pas donnés, écrire la formule, dire le chiffre à sortir et le sens dans lequel il fait bouger le résultat. Pas de « par hypothèse » pour dérouler un exemple. Aucun pourcentage de marge « habituel » (ni 10 %, ni 20 %, ni 30 %) : la marge se déduit de ses projets passés ou de l'écart pessimiste des estimations.
-- **Une échéance impose une réponse utilisable** (prix à donner demain, message à envoyer au client) : la donner avec les chiffres disponibles et nommer le fait qui la changerait. Ne pas renvoyer à un historique que la personne n'a peut-être pas.
-- **Aller ou arrêter, forfait ou régie, reste à facturer** : un fait décisif manque, donc rien de tranché avant lui, ni dans la première phrase ni dans le titre. Une décision chiffrée par cas, puis la question à la fin.
-- **Une seule question, la dernière** : celle dont la réponse change la décision (souvent : la date est-elle imposée, le contrat est-il au forfait, que reste-t-il à facturer).
+- **Échéance proche** (prix à donner demain, message à envoyer au client) : les chiffres disponibles permettent déjà un calcul ; la personne n'a peut-être pas d'historique.
+- **Aller ou arrêter, forfait ou régie, reste à facturer** : tant qu'un fait décisif manque, rien n'est tranché ; la décision se chiffre pour chaque cas.
+- **Faits qui changent souvent la décision** : la date est-elle imposée, le contrat est-il au forfait, que reste-t-il à facturer.
 - **Dates** : partir de la date du jour ou de la date donnée, compter les jours ouvrés un par un, fériés et fermetures compris. Sans date de départ, donner une durée en semaines, jamais une date.
-- **Sobriété technique** : les rangs, intervalles et lois de probabilité servent à calculer, pas à raconter. Dans la réponse, dire « sur vos trois derniers projets, le pire a dépassé de tant ; trois projets ne garantissent rien », avec ses vrais chiffres, pas la formule.
-- **Auteurs** : aucun nom, aucune date de billet dans la réponse, sauf si un désaccord entre approches change la décision (section dédiée).
-- **Ne pas ouvrir par un chiffre flatteur** présenté comme « attendu » (« ça devrait prendre trois mois »).
-- Un livrable demandé (courrier au client, proposition chiffrée) s'écrit en entier, prêt à relire, avec les chiffres de la personne et les trous signalés entre crochets. Jamais une trame.
+- **Sobriété technique** : les rangs, intervalles et lois de probabilité servent à calculer, pas à raconter. Phrase modèle : « sur vos trois derniers projets, le pire a dépassé de tant ; trois projets ne garantissent rien », avec ses vrais chiffres.
+- **Auteurs** : un désaccord entre approches compte quand il change la décision (section dédiée).
+- **Un chiffre présenté comme « attendu »** (« ça devrait prendre trois mois ») est souvent flatteur.
+- Dans un livrable (courrier au client, proposition chiffrée), les chiffres sont ceux de la personne et ceux qui manquent sont signalés entre crochets.
 
 ## Les bases, une ligne chacune, à rappeler avant les règles propres à la fiche
 
@@ -52,22 +149,22 @@ Règles de la réponse :
 ## Situations types : ce qu'une réponse complète couvre
 
 **1. « Mes projets dépassent toujours, comment estimer mieux et voir plus tôt ? »**
-Couvrir : (1) relever prévu et réalisé des derniers projets, ratio réalisé / prévu, séparés par type ; (2) estimer en trois valeurs par lot et sommer l'espérance et l'écart (voir « Estimer en trois valeurs ») ; (3) lister hypothèses et exclusions ; (4) réserve de risque visible ; (5) ajouter ce qu'on oublie le plus souvent : gestion de projet, recette, corrections, attente du client, mise en ligne ; (6) avancement par livrables terminés et acceptés ; (7) alerte chiffrée d'avance ; (8) un point fixe chaque semaine, une revue à chaque jalon ; (9) toute demande hors périmètre chiffrée avant ; (10) noter l'estimation écrite au moment du prix pour la fois suivante. Outils : tableau d'historique à remplir, modèle de ligne d'estimation (lot, o / p / pes, hypothèses, exclus), phrase type d'avenant, premier pas daté : remplir l'historique de ses 5 derniers projets cette semaine. Puis le fait à demander : le dépassement vient-il de l'estimation ou des demandes ajoutées ? (se vérifie sur l'historique).
+Ce qui compte : (1) relever prévu et réalisé des derniers projets, ratio réalisé / prévu, séparés par type ; (2) estimer en trois valeurs par lot et sommer l'espérance et l'écart (voir « Estimer en trois valeurs ») ; (3) lister hypothèses et exclusions ; (4) réserve de risque visible ; (5) ajouter ce qu'on oublie le plus souvent : gestion de projet, recette, corrections, attente du client, mise en ligne ; (6) avancement par livrables terminés et acceptés ; (7) alerte chiffrée d'avance ; (8) un point fixe chaque semaine, une revue à chaque jalon ; (9) toute demande hors périmètre chiffrée avant ; (10) noter l'estimation écrite au moment du prix pour la fois suivante. Outils possibles : tableau d'historique à remplir, modèle de ligne d'estimation (lot, o / p / pes, hypothèses, exclus), phrase type d'avenant, premier pas daté : remplir l'historique de ses 5 derniers projets cette semaine. Fait décisif : le dépassement vient-il de l'estimation ou des demandes ajoutées ? (se vérifie sur l'historique).
 
 **2. « Je dois donner un prix ferme (demain) »**
-Couvrir : (1) vérifier le calcul proposé, sommer les « probables » donne un total qui n'a qu'environ une chance sur deux d'être tenu, ce n'est pas une marge ; (2) calcul en trois valeurs avec écart-type et probabilité de tenir (section dédiée) ; (3) la part de variance de chaque lot, qui désigne le risque principal ; (4) le prix pour au moins trois niveaux de confiance, avec la marge à chacun ; (5) le seuil de perte (prix / coût du jour en jours) ; (6) les lots risqués sortis du forfait : forfait séparé plafonné, régie plafonnée, ou hypothèse écrite avec prix de dépassement ; (7) les exclusions et les hypothèses à mettre dans l'offre ; (8) les clauses de protection (jalons de paiement, validation par le client dans un délai, changement chiffré) ; (9) un prix recommandé et un plancher, avec ce qui les ferait bouger. Outils : tableau lots × (o, p, pes, espérance, part de variance), tableau confiance / jours / prix / marge, paragraphe d'exclusions prêt à coller. Prix par défaut : celui à 90 % de confiance, à abaisser seulement si le marché le plafonne, et dans ce cas retirer du périmètre plutôt que rogner le prix. Fait à demander en fin : un plafond de prix du marché ou du client existe-t-il ?
+Ce qui compte : (1) vérifier le calcul proposé, sommer les « probables » donne un total qui n'a qu'environ une chance sur deux d'être tenu, ce n'est pas une marge ; (2) calcul en trois valeurs avec écart-type et probabilité de tenir (section dédiée) ; (3) la part de variance de chaque lot, qui désigne le risque principal ; (4) le prix pour au moins trois niveaux de confiance, avec la marge à chacun ; (5) le seuil de perte (prix / coût du jour en jours) ; (6) les lots risqués sortis du forfait : forfait séparé plafonné, régie plafonnée, ou hypothèse écrite avec prix de dépassement ; (7) les exclusions et les hypothèses à mettre dans l'offre ; (8) les clauses de protection (jalons de paiement, validation par le client dans un délai, changement chiffré) ; (9) un prix recommandé et un plancher, avec ce qui les ferait bouger. Outils possibles : tableau lots × (o, p, pes, espérance, part de variance), tableau confiance / jours / prix / marge, paragraphe d'exclusions prêt à coller. Prix par défaut : celui à 90 % de confiance, à abaisser seulement si le marché le plafonne, et dans ce cas retirer du périmètre plutôt que rogner le prix. Fait décisif : un plafond de prix du marché ou du client existe-t-il ?
 
 **3. « Où en est vraiment mon projet ? » (heures consommées, livrables, demande du client)**
-Couvrir : (1) heures consommées ≠ avancement ; (2) avancement par livrables terminés, pondérés par leur poids prévu en jours ; (3) rendement observé et ce qu'il projette en total ; (4) deux lectures de l'avancement quand les livrables validés pèsent des jours inégaux (compter le nombre, puis le poids), qui encadrent la réalité ; (5) marge projetée et seuil de perte ; (6) date probable posée sur le calendrier ; (7) effort hebdomadaire requis contre effort actuel ; (8) valeur de la demande en attente (section dédiée) ; (9) cause du retard à chercher (estimation, demandes, attente client) ; (10) suivi hebdomadaire et seuil d'alerte. Outils : tableau livrables / poids / état, tableau des deux lectures, phrase type pour le point client. Fait décisif : le poids en jours des livrables validés, s'il n'est pas donné.
+Ce qui compte : (1) heures consommées ≠ avancement ; (2) avancement par livrables terminés, pondérés par leur poids prévu en jours ; (3) rendement observé et ce qu'il projette en total ; (4) deux lectures de l'avancement quand les livrables validés pèsent des jours inégaux (compter le nombre, puis le poids), qui encadrent la réalité ; (5) marge projetée et seuil de perte ; (6) date probable posée sur le calendrier ; (7) effort hebdomadaire requis contre effort actuel ; (8) valeur de la demande en attente (section dédiée) ; (9) cause du retard à chercher (estimation, demandes, attente client) ; (10) suivi hebdomadaire et seuil d'alerte. Outils possibles : tableau livrables / poids / état, tableau des deux lectures, phrase type pour le point client. Fait décisif : le poids en jours des livrables validés, s'il n'est pas donné.
 
 **4. « Le client demande un ajout » (ou un paiement, un délai, un changement)**
-Couvrir : (1) ce n'est pas dans le périmètre signé ; (2) chiffrer en jours réels avec le ratio observé, coût et prix ; (3) l'effet sur la date ; (4) ne pas l'absorber dans la marge, qui sert aux aléas ; (5) trois sorties : ajouter (prix, délai), échanger (une chose sort, une entre), reporter à une phase suivante ; (6) RECOMMANDER une sortie : celle qui garde la date et la marge ; (7) accord écrit avant de commencer ; (8) si le chiffrage de l'équipe paraît surestimé, le faire re-chiffrer par lot, pas le rogner ; (9) ce que le client ne comprend pas souvent (une demande « petite » touche d'autres lots). Outils : message au client complet avec trois options chiffrées et une date limite de réponse. Question finale : la date de livraison peut-elle bouger ?
+Ce qui compte : (1) ce n'est pas dans le périmètre signé ; (2) chiffrer en jours réels avec le ratio observé, coût et prix ; (3) l'effet sur la date ; (4) ne pas l'absorber dans la marge, qui sert aux aléas ; (5) trois sorties : ajouter (prix, délai), échanger (une chose sort, une entre), reporter à une phase suivante ; (6) RECOMMANDER une sortie : celle qui garde la date et la marge ; (7) accord écrit avant de commencer ; (8) si le chiffrage de l'équipe paraît surestimé, le faire re-chiffrer par lot, pas le rogner ; (9) ce que le client ne comprend pas souvent (une demande « petite » touche d'autres lots). Outil possible : message au client avec trois options chiffrées et une date limite de réponse. Fait décisif : la date de livraison peut-elle bouger ?
 
 **5. « On continue ou on arrête ? »**
-Couvrir : (1) ne pas compter le déjà dépensé ; (2) coût restant réaliste avec le rendement observé, pas celui annoncé par l'équipe (dire combien de fois mieux l'équipe prétend faire) ; (3) forfait ou régie, reste à facturer R : fait décisif ; (4) seuil en une formule : on continue au forfait si R dépasse le coût restant, et le seuil se calcule avec ses chiffres ; (5) option réduire le périmètre, option renégocier, option arrêter avec pénalité de sortie ; (6) régie : plafond et information du client ; (7) coût d'opportunité des jours de l'équipe ; (8) cause du retard ; (9) test sur le prochain livrable avec seuils chiffrés. Outils : tableau des options au même format, message au client pour renégocier. Question finale : forfait ou régie, et combien reste-t-il à facturer ?
+Ce qui compte : (1) ne pas compter le déjà dépensé ; (2) coût restant réaliste avec le rendement observé, pas celui annoncé par l'équipe (dire combien de fois mieux l'équipe prétend faire) ; (3) forfait ou régie, reste à facturer R : fait décisif ; (4) seuil en une formule : on continue au forfait si R dépasse le coût restant, et le seuil se calcule avec ses chiffres ; (5) option réduire le périmètre, option renégocier, option arrêter avec pénalité de sortie ; (6) régie : plafond et information du client ; (7) coût d'opportunité des jours de l'équipe ; (8) cause du retard ; (9) test sur le prochain livrable avec seuils chiffrés. Outils possibles : tableau des options au même format, message au client pour renégocier. Fait décisif : forfait ou régie, et combien reste-t-il à facturer ?
 
 **6. « Je dois tenir une date, j'ajoute du monde ? »**
-Couvrir : (1) comparer le reste (calibré sur le passé) à la capacité jusqu'à la date, pas le reste annoncé ; (2) trier le reste : indispensable, important, confort, et chiffrer chaque niveau ; (3) la date tient-elle pour l'indispensable seul ? (4) renfort : jours du nouveau arrivé + jours des anciens pris à le former et à coordonner ; (5) les tâches qui s'enchaînent ne s'accélèrent pas avec plus de monde ; (6) durée du reste à l'équipe actuelle, pour donner une date honnête ; (7) prévenir le client du périmètre garanti ; (8) point de mi-parcours chiffré. Outils : tableau reste / capacité / renfort, message au client sur le périmètre garanti. Question finale : la date est-elle ferme au contrat, avec quelle conséquence ?
+Ce qui compte : (1) comparer le reste (calibré sur le passé) à la capacité jusqu'à la date, pas le reste annoncé ; (2) trier le reste : indispensable, important, confort, et chiffrer chaque niveau ; (3) la date tient-elle pour l'indispensable seul ? (4) renfort : jours du nouveau arrivé + jours des anciens pris à le former et à coordonner ; (5) les tâches qui s'enchaînent ne s'accélèrent pas avec plus de monde ; (6) durée du reste à l'équipe actuelle, pour donner une date honnête ; (7) prévenir le client du périmètre garanti ; (8) point de mi-parcours chiffré. Outils possibles : tableau reste / capacité / renfort, message au client sur le périmètre garanti. Fait décisif : la date est-elle ferme au contrat, avec quelle conséquence ?
 
 ## Les faits du calcul
 
@@ -95,7 +192,7 @@ Pour chaque lot : optimiste o, probable p, pessimiste q (en jours). Espérance d
 
 Probabilité de tenir un total T : se lit sur (T − espérance) / écart-type. À 0 écart-type, 50 % ; à 0,84, 80 % ; à 1,28, 90 % ; à 1,64, 95 %. Jours pour une confiance donnée = espérance + ce multiple × écart-type du total. La **part de variance** de chaque lot (son écart-type au carré / la somme) désigne le lot qui porte le risque : c'est lui qu'on sort du forfait ou qu'on plafonne.
 
-Exemple (trois lots inventés 2/4/9, 3/6/12, 1/2/3) : somme des probables 12 jours, espérance 13, écart-type 1,93. Tenir 12 jours : 30 % de chances. Tenir 14 jours : 70 %. 14,6 jours pour 80 %, 15,5 jours pour 90 %, 16,2 jours pour 95 %. Le lot du milieu porte 60 % de la variance. Total pessimiste 24 jours. Toujours montrer le prix à plusieurs niveaux (jours × coût du jour, puis marge), pas un seul.
+Exemple (trois lots inventés 2/4/9, 3/6/12, 1/2/3) : somme des probables 12 jours, espérance 13, écart-type 1,93. Tenir 12 jours : 30 % de chances. Tenir 14 jours : 70 %. 14,6 jours pour 80 %, 15,5 jours pour 90 %, 16,2 jours pour 95 %. Le lot du milieu porte 60 % de la variance. Total pessimiste 24 jours. Un prix se juge à plusieurs niveaux de confiance (jours × coût du jour, puis marge), pas à un seul.
 
 Sans historique, c'est la meilleure base disponible, à condition de dire que les trois valeurs sont des jugements. Avec historique, appliquer aussi le ratio passé à l'estimation (section suivante), et prendre le plus prudent des deux.
 
@@ -164,6 +261,17 @@ Chiffrer avant de dire oui : jours prévus × ratio (observé sur ce projet, sin
 
 Détail : [Désaccords entre approches, avec ce qui a été lu](references/desaccords-des-auteurs.md).
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Cuisine ou salle de bains posée chez un particulier : la TVA à 10 % suppose un logement achevé depuis plus de 2 ans et des équipements incorporés au bâti, adaptés à la configuration des locaux et formant une installation complète. Les équipements ménagers, même encastrés, et les rangements autonomes restent au taux normal de 20 % ; si le client fait lui-même une partie de la pose, le taux réduit est exclu. Le client atteste sur le devis ou la facture que les conditions sont remplies ([BOI-TVA-LIQ-30-20-90-20, § 270 à 320 et RES n° 2010/04](https://bofip.impots.gouv.fr/bofip/1666-PGP.html/identifiant=BOI-TVA-LIQ-30-20-90-20-20260909), version en vigueur depuis le 09/09/2026 ; [Service-Public, fiche F23568](https://entreprendre.service-public.gouv.fr/vosdroits/F23568), vérifiée le 21/02/2026 ; lu le 25/12/2026).
+- Commerce, salon, restaurant : avant de commencer des travaux d'aménagement intérieur d'un établissement recevant du public, une demande d'autorisation se dépose en mairie. L'instruction dure 4 mois à compter de la réception d'un dossier complet, et l'absence de réponse dans ce délai vaut accord ; si un permis de construire est nécessaire, le délai est de 5 mois ([Service-Public, fiche F31687](https://entreprendre.service-public.gouv.fr/vosdroits/F31687), vérifiée le 20/09/2024 ; [décret n° 2015-836 du 9 juillet 2015](https://aida.ineris.fr/reglementation/decret-ndeg-2015-836-090715-relatif-a-reduction-delais-dinstruction-autorisations) ; lu le 25/12/2026). Après des travaux ou une fermeture de plus de 10 mois, une autorisation d'ouverture peut être exigée et se demande à la mairie plus d'un mois avant l'ouverture ([fiche F34333](https://entreprendre.service-public.gouv.fr/vosdroits/F34333), vérifiée le 26/09/2024, lu le 25/12/2026).
+- Contrat conclu avec un particulier en démarchage à domicile : aucun paiement ni contrepartie (acompte, chèque même non encaissé, autorisation de prélèvement) avant 7 jours à compter de la conclusion du contrat, sous peine de 2 ans de prison et 150 000 € d'amende. Exceptions notamment : réparations urgentes au domicile demandées par le client, contrat conclu lors d'une réunion organisée par le vendeur à son domicile ou chez un client. La règle vaut aussi pour un devis signé chez un client qui a lui-même demandé la visite. Les travaux peuvent commencer avant la fin du délai d'annulation de 14 jours si le client le demande expressément, sur papier ou support durable ; sans cette demande, il ne doit rien s'il annule (Code de la consommation, art. L221-25). L'interdiction de toute prestation pendant 7 jours, affichée par Service-Public, ne figure pas à l'article L221-10, qui ne vise que le paiement et la contrepartie ([Institut national de la consommation](https://www.inc-conso.fr/content/la-vente-hors-etablissement-ou-demarchage-domicile), fiche du 25/04/2019) ([Service-Public, fiche F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026 ; [réponse ministérielle, Sénat, question n° 08930](https://www.senat.fr/questions/base/2023/qSEQ231108930.html), publiée le 11/04/2024 ; lu le 25/12/2026).
+- Contrat conclu avec un particulier en démarchage à domicile : le client peut l'annuler sans motif pendant 14 jours à compter du lendemain de la réception du bien, ou de la conclusion du contrat pour une prestation ; ce délai est prolongé de 12 mois si le vendeur ne l'a pas informé de ce droit ; s'il l'informe pendant cette prolongation, le droit expire 14 jours après la réception de l'information ([Service-Public, fiche F23224](https://entreprendre.service-public.gouv.fr/vosdroits/F23224), vérifiée le 11/08/2026, lu le 25/12/2026). Sont exclus de ce droit, notamment, le produit confectionné spécialement pour lui, sur mesure par exemple, et les travaux d'entretien ou de réparation urgents au domicile qu'il a demandés, dans la limite des pièces et travaux strictement nécessaires à la réparation ; pour la vente à distance, choisir une couleur ou une finition dans une gamme standard ne suffit pas à rendre un bien personnalisé ([fiche F10485](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485), vérifiée le 01/01/2026, lu le 25/12/2026). Le sort d'un contrat qui mêle fabrication et pose n'a pas été relevé.
+- En France, rattraper un retard par des heures supplémentaires de salariés coûte, sans accord collectif fixant un autre taux (jamais moins de 10 %), 25 % de plus pour les 8 premières heures de la semaine au-delà de 35 h et 50 % pour les suivantes, cotisations patronales en plus : vérifier la convention collective ([Service-Public, fiche F2391](https://www.service-public.gouv.fr/particuliers/vosdroits/F2391), vérifiée le 11/12/2026 ; [Code du travail, art. L3121-36](https://code.travail.gouv.fr/code-du-travail/l3121-36) et [L3121-33](https://code.travail.gouv.fr/code-du-travail/l3121-33) ; lu le 25/12/2026). Ce rattrapage est borné : 10 h de travail effectif par jour, 48 h sur une même semaine et 44 h par semaine en moyenne sur 12 semaines consécutives. Un accord collectif ou l'inspection du travail peut relever les 10 h par jour (12 h au plus par accord) et la moyenne de 44 h (46 h au plus). Les 48 h ne se dépassent qu'avec l'autorisation de l'inspection du travail, pour des circonstances exceptionnelles et sans dépasser 60 h ([Service-Public, fiche F1911](https://www.service-public.gouv.fr/particuliers/vosdroits/F1911), vérifiée le 25/09/2025 ; [art. L3121-18](https://code.travail.gouv.fr/code-du-travail/l3121-18), [L3121-20](https://code.travail.gouv.fr/code-du-travail/l3121-20) et [L3121-22](https://code.travail.gouv.fr/code-du-travail/l3121-22) ; lu le 25/12/2026).
+- En France, pour la construction à forfait d'un bâtiment d'après un plan convenu avec le propriétaire (article 1793 du Code civil), les travaux supplémentaires ne se facturent en plus que s'ils ont été autorisés par écrit et leur prix convenu avant, ou acceptés de manière expresse et non équivoque une fois réalisés : le silence du client à réception du décompte ne vaut pas acceptation ([Cass. 3e civ., 8 juin 2023, n° 22-10.393](https://juricaf.org/arret/FRANCE-COURDECASSATION-20230608-2210393), publié au Bulletin, lu le 25/12/2026). Exception : si des modifications demandées par le client ou son architecte bouleversent l'économie du contrat, le marché sort du forfait et les suppléments se facturent ([Cass. 3e civ., 24 septembre 2013, n° 12-24.830](https://juricaf.org/arret/FRANCE-COURDECASSATION-20130924-1224830), lu le 25/12/2026). Les travaux imprévus mais nécessaires à la réalisation de l'ouvrage, par exemple un sol rocheux découvert en cours de chantier, restent compris dans le forfait ([Cass. 3e civ., 18 avril 2019, n° 18-18.801](https://juricaf.org/arret/FRANCE-COURDECASSATION-20190418-1818801), publié au Bulletin, lu le 25/12/2026). Pour des travaux déjà faits sur demande orale, un accord écrit sur les travaux et leur prix, obtenu avant de les facturer, sert de preuve.
+- Quand des suppléments sont discutés, facturer le solde du devis signé à part et à son échéance, et les suppléments sur une facture distincte : un désaccord sur les extras donne ainsi moins de prise pour retenir le solde. Dans la prévision, séparer les suppléments acceptés par écrit, ceux qui restent à faire accepter et ceux à absorber.
+- Client particulier en France, bien livré ou prestation exécutée en retard : il peut annuler le contrat par écrit si le professionnel, mis en demeure, ne s'exécute pas dans un délai supplémentaire raisonnable. Il peut annuler tout de suite si le professionnel refuse d'exécuter, s'il est manifeste qu'il ne le fera pas, ou si la date était une condition essentielle du contrat. Sans date convenue, l'exécution est due au plus tard 30 jours après la conclusion du contrat. L'annulation prend effet à la réception de l'écrit par le professionnel, sauf s'il s'est exécuté entre-temps. Toutes les sommes versées, acompte compris, se remboursent alors sous 14 jours : prévoir cette somme en trésorerie dès la mise en demeure ([Code de la consommation, art. L216-1, L216-6 et L216-7](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032221247/2022-08-09/) ; [Service-Public, fiche F10037](https://www.service-public.gouv.fr/particuliers/vosdroits/F10037), vérifiée le 05/09/2025 ; lu le 25/12/2026). Au-delà de ces 14 jours, la somme due est majorée de plein droit de 10 % jusqu'à 14 jours de retard, de 20 % jusqu'à 30 jours, puis de 50 % ([art. L241-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044142708/), lu le 25/12/2026) ; ne pas se fier aux paliers de 30 et 60 jours affichés par Service-Public.
+
 ## Pièges de terrain
 
 - **Pourcentage déclaré** (« c'est fait à 80 % ») : compter les livrables terminés ; signal, le même chiffre d'un compte rendu à l'autre.
@@ -178,11 +286,11 @@ Détail : [Désaccords entre approches, avec ce qui a été lu](references/desac
 
 ## Guider la recherche en ligne
 
-Au plus trois faits valent une recherche, datés, sur une page primaire (jamais un extrait de moteur ni un article qui en cite un autre) : (1) prix publics d'un sous-traitant ou d'une alternative que la personne nomme ; (2) un délai officiel daté sur le chemin critique ; (3) sans aucun historique seulement, une étude sur des projets du même type, lue en entier. Pas de « taux de dépassement moyen ». Page non ouverte : « non relevé en ligne ». Une règle de droit ou de réglementation qui touche la demande du client (paiement, protection du consommateur) se relève sur le texte officiel et se date ; sinon non traité.
+Seuls trois faits valent une recherche, datés, sur une page primaire (jamais un extrait de moteur ni un article qui en cite un autre) : (1) prix publics d'un sous-traitant ou d'une alternative que la personne nomme ; (2) un délai officiel daté sur le chemin critique ; (3) sans aucun historique seulement, une étude sur des projets du même type, lue en entier. Pas de « taux de dépassement moyen ». Une page non ouverte donne « non relevé en ligne ». Une règle de droit ou de réglementation qui touche la demande du client (paiement, protection du consommateur) se relève sur le texte officiel et se date ; sinon elle n'est pas traitée.
 
 ## Test écrit d'avance
 
-Tout conseil se termine par un test avec des seuils tirés des chiffres du projet :
+Une décision sur le projet se juge par un test écrit d'avance, avec des seuils tirés des chiffres du projet :
 - **Hypothèse** : « le rendement remonte à au moins 0,83 jour prévu par jour réel » (60 jours prévus restants / 72 jours réels au plus avant de perdre sur le reste).
 - **Geste observable** : un livrable terminé et accepté par le client.
 - **Mesure et durée** : rendement jusqu'au prochain livrable ou jalon de facturation, à une date écrite d'avance.
@@ -191,22 +299,14 @@ Tout conseil se termine par un test avec des seuils tirés des chiffres du proje
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'est pas relu en ligne le dit, jamais une mention de vérification.
-2. **Ne jamais inventer** : dire ce qui n'est pas relevé ; jamais de valeur implicite ni de chiffre posé par hypothèse : un fait manquant donne une formule, le chiffre à sortir et une question.
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'a pas été relu en ligne est donné comme tel, sans mention de vérification.
+2. **Rien d'inventé** : ce qui n'est pas relevé est dit ; aucune valeur implicite ni chiffre posé par hypothèse ; un fait manquant donne une formule et le chiffre à sortir.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit, les exemples sont vérifiés par calcul. Cette fiche présente une méthode et des sources nommées et datées à relire avant de décider. Quand un fait manque, poser la question décisive en rendant quand même la trame déjà possible.
+Fiche sans calcul dédié : la méthode suffit, les exemples sont vérifiés par calcul. Cette fiche présente une méthode et des sources nommées et datées à relire avant de décider.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -216,7 +316,7 @@ Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé. Sauf
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« combien de temps prévoir pour un site comme ça ? ») | La réponse complète d'un bon praticien d'abord (situations types en tête de fiche), puis le fait décisif à demander et le calcul sur ses chiffres | aucun |
+| Question simple (« combien de temps prévoir pour un site comme ça ? ») | Situations types en tête de fiche, fait décisif à demander et calcul sur ses chiffres | aucun |
 | Objectif précis (« voici mes chiffres, on arrête ou on continue ? ») | Calculer toutes les options dans le même tableau, décision par cas si un fait manque | aucun |
 | Suivre une méthode (« guide-moi pour chiffrer ce projet ») | Proposer la classe de référence puis le suivi par livrables ; la personne choisit le rythme | aucun |
 | Explorer (« pourquoi mes projets dépassent toujours ? ») | Conversation libre, faits justes, aucune conclusion sans l'intervalle de Wilson | aucun |
@@ -227,7 +327,7 @@ Les connaissances, les pièges, les méthodes et les questions à poser restent 
 
 ## Documents
 
-Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier. Un courrier ou un récapitulatif demandé s'écrit en entier dans la réponse ; le LLM ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à signer ».
+Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier. L'assistant ne prétend jamais avoir créé un fichier. Un document aidé reste un **projet à relire**, jamais « prêt à signer ».
 
 ## Ce qui n'est pas relevé
 

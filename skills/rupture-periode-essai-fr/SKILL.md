@@ -4,17 +4,108 @@ description: "Mettre fin à une période d'essai. Méthode professionnelle fran�
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 19/07/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 19/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- CDI, fin d'essai notifiée après son terme : c'est un licenciement sans cause réelle et sérieuse, quels que soient les motifs écrits (Cass. soc. 03/07/2024).
+- CDI, essai fini et rien encore notifié : il faut une convocation à un entretien préalable, en recommandé ou en main propre contre décharge (L1232-2).
+- CDI, licenciement après l'essai : un préavis s'applique, sauf notamment faute grave ou lourde, inaptitude ou contrat de sécurisation professionnelle accepté.
+- CDI, licenciement dès 8 mois d'ancienneté : l'indemnité légale est due (L1234-9).
+- CDD, essai fini : l'employeur doit garder le salarié jusqu'au terme, sauf faute grave, force majeure, inaptitude constatée par le médecin du travail ou accord du salarié (L1243-1).
+- CDD rompu par l'employeur après l'essai hors cas de L1243-1 : il doit au moins les salaires bruts jusqu'au terme (L1243-4).
+- CDD rompu par l'employeur après l'essai hors cas de L1243-1 : 10 % de la rémunération totale brute (6 % si un accord collectif le prévoit) s'ajoutent si l'indemnité de fin de contrat est due (L1243-8).
+- Aucune clause d'essai au contrat ou à la lettre d'engagement : pas d'essai, et rompre un CDI est un licenciement (L1221-23).
+- Grossesse, harcèlement dénoncé, alerte ou mandat : la rupture risque la nullité, avocat ou juriste à consulter avant de notifier (L1132-4, L1225-1, L1152-3).
+- Arrêt pour accident du travail ou maladie professionnelle, ou de nature inconnue : rien ne se notifie avant l'avis d'un avocat.
+- Arrêt pour maladie ordinaire : la rupture reste possible si la santé n'en est pas le motif.
+- CDI, dernier jour de l'essai : la veille du jour d'arrivée, à minuit ; 2 mois depuis le 15/07 finissent le 14/09, 1 mois depuis le 31/01 le 28/02.
+- Absence pendant l'essai (maladie, congés) : la fin recule d'autant de jours calendaires, sauf clause contraire (Cass. soc. 11/09/2019).
+- Employeur qui rompt, après trois mois de présence : un mois de prévenance (L1221-25).
+- Employeur qui rompt, d'un à trois mois de présence : 2 semaines de prévenance.
+- Employeur qui rompt, de 8 jours à un mois de présence : 48 heures de prévenance.
+- Employeur qui rompt, moins de 8 jours de présence : 24 heures, si l'essai est d'au moins une semaine.
+- Salarié qui rompt : 24 heures sous 8 jours de présence, 48 heures ensuite, jamais plus (L1221-26).
+- CDI, durée maximale de l'essai initial : 2 mois pour ouvriers et employés, 3 pour agents de maîtrise et techniciens, 4 pour cadres (L1221-19).
+- CDI, durée maximale renouvellement compris : 4 mois (ouvriers, employés), 6 (agents de maîtrise, techniciens), 8 (cadres).
+- CDI, essai renouvelé : valable une fois, si un accord de branche étendu le prévoit, si le contrat le dit clairement et si le salarié a accepté par écrit ou par mail pendant l'essai initial (L1221-21).
+- CDI, renouvellement non valable : rompre après l'essai initial est un licenciement.
+- CDD, durée de l'essai : un jour par semaine, plafonné à 2 semaines si le contrat dure 6 mois au plus, à un mois au-delà (L1242-10).
+- CDD poursuivi en CDI : sa durée se déduit entièrement de l'essai (L1243-11).
+- Stage de fin d'études, embauche dans les 3 mois : il se déduit jusqu'à la moitié de l'essai, en totalité si l'emploi correspond au stage (L1221-24).
+- Faute invoquée pendant l'essai : la procédure disciplinaire s'applique (L1332-2).
+
+## Ce qui vient de changer
+
+- Accord de branche ancien prévoyant un essai plus long : depuis le 09/09/2023, l'essai est ramené au maximum légal (L1221-22).
+- Attestation France Travail : depuis le 23/12/2026, elle s'appelle « document d'assurance chômage » (décret n° 2026-1214).
+- Document d'assurance chômage avant le 01/07/2027 : l'employeur le remet lui-même au salarié.
+- Document d'assurance chômage dès le 01/07/2027 : France Travail le mettra en ligne.
+- Document en ligne dès le 01/07/2027 : l'employeur devra dire au salarié comment l'obtenir.
+- Informations d'assurance chômage dès le 01/07/2027 : l'employeur en restera responsable.
+- Dès le 01/07/2027, informations incomplètes ou inexactes, ou employeur non tenu à la déclaration de fin de contrat : l'employeur remettra encore le document lui-même.
+
+## Les pièges
+
+- Prévenance plus longue que l'essai restant : le contrat s'arrête au terme de l'essai.
+- Prévenance coupée par la fin de l'essai : les jours manquants se paient, avantages et congés payés compris, sauf faute grave.
+- 24 jours de prévenance manquants pour 3 000 € bruts par mois : environ 2 400 € à payer.
+- Salarié dispensé de venir pendant la prévenance : l'indemnité est due jusqu'au terme du délai, sauf faute grave.
+- Motif étranger aux compétences professionnelles : la rupture est abusive ou nulle.
+- Lettre de rupture d'essai : aucun motif n'est exigé, un motif écrit peut se retourner contre l'employeur.
+- CDD, essai en jours ou semaines : repos et fériés comptent, sauf convention ou contrat contraire ; 2 semaines commencées un lundi finissent le second dimanche à minuit.
+- CDD, essai trop court : aucun renouvellement possible, même d'un commun accord.
+- CDD rompu pendant l'essai : pas d'indemnité de fin de contrat ni de règles de rupture anticipée (L1242-11).
+- CDD rompu après l'essai pour un sinistre de force majeure : une indemnité égale aux salaires jusqu'au terme reste due.
+- Convocation à l'entretien préalable : elle indique objet, date, heure, lieu et droit d'être assisté par une personne de l'entreprise.
+- Convocation à l'entretien préalable : elle n'annonce aucune décision déjà prise.
+- Sans représentants du personnel : la convocation mentionne le conseiller du salarié et les adresses de l'inspection du travail et de la mairie où lire la liste (L1232-4).
+
+## Ce qu'on oublie de lui dire
+
+- Clause de non-concurrence : l'employeur y renonce clairement, selon le contrat, la convention ou l'accord d'entreprise, et au plus tard au départ effectif en cas de dispense de préavis ; si rien n'est prévu, il faut l'accord du salarié. Sinon, la contrepartie financière est due dès que la clause s'applique.
+- Convention collective ou contrat : un essai plus court ou une prévenance plus favorable peut s'appliquer.
+- Essai qui finit bientôt : aucune forme n'est imposée, mais la remise en main propre contre signature fixe la date.
+- Congés payés acquis et non pris : l'employeur les paie au départ.
+- Caisse de congés payés obligatoire (bâtiment, travaux publics notamment) : c'est elle qui paie ces congés (L3141-30).
+- Salarié qui part de lui-même : salaire dû jusqu'au départ, sans indemnité de rupture ni de prévenance.
+- Salarié qui part : un courriel ou une lettre datée fixe le début du délai.
+- Contrat de quelques jours : certificat de travail, document d'assurance chômage et solde de tout compte sont dus.
+- Mutuelle ou prévoyance : le certificat de travail signale leur maintien si la rupture ouvre droit au chômage, sauf faute lourde.
+- Informations d'assurance chômage : l'employeur les transmet sans délai, par voie électronique dès 11 salariés (R1234-9).
+- Reçu pour solde de tout compte signé : il se dénonce pendant 6 mois, puis libère l'employeur pour les seules sommes mentionnées (L1234-20).
+- Licenciement avant 6 mois d'ancienneté, si un préavis est dû : sa durée est fixée par la convention collective ou, à défaut, les usages.
+- Essai rompu après un arrêt maladie : face à des indices de discrimination, l'employeur doit prouver un motif objectif.
+
+---
+
+## La méthode complète
 
 # Mettre fin à une période d'essai
 
 ## Rendre la réponse
 
-- **Répondre d'abord** : l'essai est-il encore en cours (sinon le dire en premier : c'est un licenciement), quel délai, quel dernier jour, ce qui est dû.
-- **Reprendre les dates du dirigeant telles quelles** et écrire chaque décompte : fin de l'essai de quantième à quantième, **prolongée des jours d'absence** (maladie, congés) quand il y en a ou qu'on ne sait pas s'il y en a eu (demander), présence au jour de la notification, fin de la prévenance.
-- **Si un fait manque** (renouvellement écrit ou non, nature d'un arrêt, catégorie du salarié), dérouler **chaque branche avec ses dates** (fin d'essai, fin de prévenance, dernier jour), le cas protégé ou le plus probable d'abord, puis poser une seule question à la fin.
-- **Pendant l'essai, on parle de délai de prévenance, pas de préavis** : aucun préavis de licenciement n'est dû. Ne jamais écrire que « le préavis reste dû » ; si l'essai est fini, la rupture est un licenciement, avec sa procédure et son préavis (règles non relevées ici, fiche `licenciement-employeur-fr`).
-- Ne parler ni de la fiche, ni de la méthode, ni d'un outil : la règle se cite par son article et sa date de lecture.
+- **Ce qui décide** : l'essai est-il encore en cours (sinon c'est un licenciement en CDI, une rupture anticipée en CDD), quel délai, quel dernier jour, ce qui est dû.
+- **Les décomptes** : fin de l'essai de quantième à quantième, **prolongée des jours d'absence** (maladie, congés) quand il y en a eu (une absence non signalée fausse la date), présence au jour de la notification, fin de la prévenance.
+- **Faits qui changent les dates** (fin d'essai, fin de prévenance, dernier jour) : renouvellement écrit ou non, nature d'un arrêt, catégorie du salarié.
+- **Pendant l'essai, on parle de délai de prévenance, pas de préavis** : aucun préavis de licenciement n'est dû. Ne jamais écrire que « le préavis reste dû » ; si l'essai est fini, la rupture est un licenciement, avec sa procédure et son préavis (fiche `licenciement-employeur-fr`).
 
 ## Quand l'utiliser
 
@@ -35,7 +126,7 @@ possible : arrêter la préparation et orienter vers un avocat ou un juriste.
 Valeurs du Code du travail relevées sur Légifrance le 07/10/2026. La convention collective ou le contrat peut
 prévoir un essai plus court ou une prévenance plus favorable : à lire pour chaque dossier. Les dates de relevé
 des sources ne sont jamais la date du jour : tout calcul part de la date donnée par la personne (« aujourd'hui »
-dans sa question), et la réponse donne la date de fin pour une notification ce jour-là.
+dans sa question) ; la date de fin se calcule pour une notification ce jour-là.
 
 Pendant l'essai, chacun peut rompre **sans motif ni procédure de licenciement**, à trois
 conditions :
@@ -48,7 +139,7 @@ conditions :
   **salarié y consent par écrit ou par mail pendant l'essai initial** (Entreprendre Service-Public F1643,
   vérifié le 12/08/2026, lu le 10/10/2026). Pratique prudente : faire écrire et dater par le salarié une mention
   d'accord explicite sur le renouvellement, plutôt qu'une simple signature de la lettre ; qu'une simple signature
-  suffise ou non dépend de la jurisprudence, non relevée ici (à confirmer). Faute d'accord valable, la rupture
+  suffise ou non dépend de la jurisprudence. Faute d'accord valable, la rupture
   après la fin de l'essai initial est un licenciement ; durées impératives, seulement réductibles
   (L1221-22, version en vigueur depuis le 09/09/2023, lue le 07/10/2026 : seules des durées **plus courtes**
   fixées par un accord conclu après la loi du 25 juin 2008, ou par le contrat, sont admises). Un accord de
@@ -65,10 +156,10 @@ conditions :
   prolonge l'essai du temps de l'absence, en jours calendaires sauf clause contraire (Cass. soc.
   11/09/2019, n° 17-21.976) : on ajoute les jours d'absence à la fin normale (2 mois depuis le 09/03, fin
   le 08/05 ; 10 jours d'arrêt : fin le 18/05). Une rupture notifiée **après la fin de l'essai est un
-  licenciement**. Quand l'essai est peut-être déjà fini (durée trop longue, date douteuse), le dire **en
-  premier**, avant tout délai de prévenance ; quand la nature d'un arrêt est inconnue, traiter d'abord le cas
-  protégé (accident du travail ou maladie professionnelle : ne rien notifier, conseil d'un avocat) puis le cas
-  ordinaire, et poser la question à la fin.
+  licenciement**. Un essai peut-être déjà fini (durée trop longue, date douteuse) se vérifie avant tout délai de
+  prévenance, qui n'a plus d'objet s'il l'est ; tant que la nature d'un arrêt est inconnue, c'est le cas
+  protégé qui commande (accident du travail ou maladie professionnelle : ne rien notifier, conseil d'un avocat) ; le cas
+  ordinaire ne vaut qu'une fois la nature de l'arrêt connue.
 
 La rupture reste interdite quand elle repose sur un motif sans lien avec les compétences
 professionnelles (santé, grossesse, activité syndicale, dénonciation d'un harcèlement, motif
@@ -90,7 +181,7 @@ avantages que le salarié aurait perçus jusqu'au bout de la prévenance, **inde
 comprise** (L1221-25). Si l'employeur dispense le salarié de travailler pendant tout ou partie de la prévenance, c'est une inexécution
 du délai : il lui doit l'indemnité compensatrice jusqu'au terme de la prévenance (même article), sauf faute grave.
 Le délai court de la notification : une remise en main propre contre signature fixe la date sans discussion ;
-avec une lettre recommandée, la date retenue (envoi ou réception) n'est pas relevée ici (à confirmer), d'où
+avec une lettre recommandée, la date retenue (envoi ou réception) n'est pas relevée ici, d'où
 l'intérêt de la remise en main propre quand l'essai finit bientôt. Aucune forme n'est imposée par la loi, mais un écrit daté (remise en main propre
 contre signature, ou lettre recommandée avec accusé de réception) prouve la date. Pendant l'essai d'un CDD,
 ni la rupture anticipée du CDD ni l'indemnité de fin de contrat ne s'appliquent (L1242-11).
@@ -105,17 +196,17 @@ pour le salarié, d'après les informations transmises par l'employeur, qui en r
 l'obtenir ; il le remettra encore lui-même si ces informations sont incomplètes ou inexactes, ou s'il n'est pas tenu à la
 déclaration de fin de contrat ([décret n° 2026-1214 du 21/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108), art. 1 et 2).
 
-**Ce que l'employeur paie, dans tous les cas** : le salaire jusqu'au dernier jour du contrat, l'indemnité
-compensatrice des congés payés acquis et non pris (solde de tout compte, Service-Public F21789, lu le 10/10/2026),
+**Ce que l'employeur paie** : le salaire jusqu'au dernier jour du contrat, l'indemnité
+compensatrice des congés payés acquis et non pris, sauf s'il est tenu d'adhérer à une caisse de congés payés, qui les règle alors elle-même (L3141-30, lu le 25/12/2026) (solde de tout compte, Service-Public F21789, lu le 10/10/2026),
 et, seulement si la prévenance n'est pas exécutée en entier (fin de l'essai avant son terme, ou dispense),
 l'indemnité de prévenance de L1221-25. Pas d'indemnité de licenciement ni de préavis de licenciement, puisque la
 rupture se fait sans procédure de licenciement ; en CDD, pas d'indemnité de fin de contrat (L1242-11).
 **Quand c'est le salarié qui part** : il prévient 48 heures à l'avance (24 heures sous 8 jours de présence,
 L1221-26), sans motif ; l'employeur ne lui doit ni indemnité de rupture ni indemnité de prévenance, mais le
-salaire jusqu'au départ, les congés payés acquis et les mêmes documents de fin. Le délai de deux semaines
+salaire jusqu'au départ, les congés payés acquis (réglés par la caisse de congés payés si l'employeur est tenu d'y adhérer, L3141-30) et les mêmes documents de fin. Le délai de deux semaines
 ou d'un mois ne vaut que pour l'employeur : le salarié n'en doit pas plus de 48 heures, et le salaire du temps
 travaillé ne peut pas être retenu pour « compenser » un délai (une retenue punitive serait une sanction
-pécuniaire interdite : texte non relevé ici, à confirmer). Demander un écrit daté (courriel
+pécuniaire interdite ; texte à lire sur Légifrance). Demander un écrit daté (courriel
 ou lettre) pour fixer le point de départ du délai. **Sans clause d'essai écrite** (L1221-23), il n'y a pas d'essai :
 rompre est un licenciement, avec sa procédure (fiche `licenciement-employeur-fr`).
 
@@ -134,11 +225,25 @@ rompre est un licenciement, avec sa procédure (fiche `licenciement-employeur-fr
   plus une rupture d'essai mais un licenciement (procédure, préavis et, dès 8 mois d'ancienneté, indemnité
   légale, L1234-9).
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Exception : quand l'employeur est tenu d'adhérer à une caisse de congés payés (entreprises relevant des conventions collectives du bâtiment et des travaux publics notamment, [D3141-12](https://code.travail.gouv.fr/code-du-travail/d3141-12)), il ne verse pas lui-même l'indemnité compensatrice de congés payés de L3141-28 ([L3141-30](https://code.travail.gouv.fr/code-du-travail/l3141-30)). La caisse règle les congés des salariés déclarés, au prorata des périodes cotisées si l'employeur n'a pas payé ses cotisations ([D3141-31](https://code.travail.gouv.fr/code-du-travail/d3141-31)). À la rupture, l'employeur remet au salarié un certificat en double exemplaire indiquant les heures travaillées pendant l'année de référence, le dernier salaire horaire, le nom et l'adresse de la caisse ([D3141-34](https://code.travail.gouv.fr/code-du-travail/d3141-34)), lu le 25/12/2026.
+- Si le salarié était couvert par la mutuelle d'entreprise ou par la prévoyance d'entreprise (décès, incapacité de travail, invalidité), que la rupture n'est pas due à une faute lourde et qu'elle ouvre droit à l'assurance chômage, l'employeur signale le maintien de ces garanties dans le certificat de travail, en plus des mentions de D1234-6, et informe la mutuelle et l'organisme de prévoyance de la fin du contrat. Le maintien dure autant que l'indemnisation chômage, dans la limite de la durée du dernier contrat (ou des derniers contrats consécutifs chez le même employeur) et de 12 mois. Si c'est le salarié qui rompt, vérifier d'abord que son départ ouvre droit au chômage ([Service-Public F20744](https://www.service-public.gouv.fr/particuliers/vosdroits/F20744), vérifié le 26/11/2025, qui renvoie à l'article L911-8 du code de la sécurité sociale, lu le 25/12/2026).
+- Avant de notifier, chercher une clause de non-concurrence dans le contrat : l'employeur qui n'en veut pas y renonce clairement, dans les conditions prévues par le contrat, la convention collective ou l'accord d'entreprise, par lettre recommandée avec avis de réception si l'un d'eux le prévoit ; si rien n'est prévu, il lui faut l'accord du salarié. Si l'employeur dispense le salarié de préavis, il doit renoncer au plus tard le jour du départ effectif, même si le contrat ou la convention prévoit un délai plus long ([Cass. soc. 21/01/2015, n° 13-24.471, commentée par Jurimidipy](https://jurimidipy.wordpress.com/2015/01/27/dispense-de-preavis-attention-au-delai-de-renonciation-a-la-clause-de-non-concurrence/), lu le 25/12/2026). Sans renonciation valable, la contrepartie financière est due dès que la clause est applicable. La fiche ne traite pas de la rupture pendant l'essai : lire la clause elle-même pour savoir si elle joue dans ce cas ([Service-Public F1910](https://www.service-public.gouv.fr/particuliers/vosdroits/F1910), vérifié le 03/12/2026, lu le 25/12/2026).
+- Si l'entreprise propose un dispositif d'épargne salariale (PEE, PEI ou Perco notamment), le salarié qui en bénéficie reçoit aussi à son départ un état récapitulatif de ses avoirs. Cet état précise si les frais de tenue de compte sont pris en charge par l'entreprise ou prélevés sur ses avoirs ([L3341-7](https://code.travail.gouv.fr/code-du-travail/l3341-7) ; [Service-Public F21789](https://www.service-public.gouv.fr/particuliers/vosdroits/F21789), vérifié le 23/12/2026 ; lu le 25/12/2026).
+- L'essai d'un CDD, fixé en jours ou en semaines, se décompte en jours calendaires à partir du premier jour de travail, jours de repos et jours fériés compris, sauf disposition conventionnelle ou contractuelle contraire. Deux semaines commencées un lundi finissent donc le dimanche de la semaine suivante à minuit, même si ce jour est férié, et cet essai ne se renouvelle pas, même d'un commun accord ([Service-Public F1643](https://www.service-public.gouv.fr/particuliers/vosdroits/F1643?quest0=0&quest1=2), vérifié le 12/08/2026 ; [Cass. soc. 28/04/2011, n° 09-40.464, citée par Tissot](https://www.editions-tissot.fr/actualite/droit-du-travail/periode-d-essai-decompter-de-maniere-calendaire-pas-en-jours-travailles) ; lu le 25/12/2026).
+- En CDD, une fois l'essai fini, l'employeur ne peut rompre avant le terme qu'en cas de faute grave, de force majeure, d'inaptitude constatée par le médecin du travail ou d'accord du salarié ([L1243-1](https://code.travail.gouv.fr/code-du-travail/l1243-1)). Hors de ces cas, il doit des dommages et intérêts au moins égaux aux rémunérations que le salarié aurait perçues jusqu'au terme, sans préjudice de l'indemnité de fin de contrat. Si la rupture vient d'un sinistre relevant de la force majeure, il doit quand même une indemnité égale à ces rémunérations ([L1243-4](https://code.travail.gouv.fr/code-du-travail/l1243-4) ; [Service-Public F40](https://www.service-public.gouv.fr/particuliers/vosdroits/F40), vérifié le 22/01/2024 ; lu le 25/12/2026). Le coût minimal se chiffre en additionnant les salaires bruts du lendemain de la rupture jusqu'au terme, mois incomplets au prorata des jours calendaires, plus l'indemnité de fin de contrat quand elle est due (10 % de la rémunération totale brute, [L1243-8](https://code.travail.gouv.fr/code-du-travail/l1243-8) ; 6 % si un accord de branche étendu ou d'entreprise le prévoit avec des contreparties, comme un accès privilégié à la formation, [L1243-9](https://code.travail.gouv.fr/code-du-travail/l1243-9)) : le vrai choix est de rompre avant la fin de l'essai ou de garder le salarié jusqu'au terme.
+- Une lettre de fin d'essai notifiée après le terme de l'essai s'analyse en licenciement sans cause réelle et sérieuse, et le juge n'a pas à examiner les motifs qu'elle contient ([Cass. soc. 03/07/2024, n° 22-17.452, commentée par Tissot](https://www.editions-tissot.fr/actualite/droit-du-travail/periode-dessai-une-rupture-apres-son-terme-est-un-licenciement-sans-cause-reelle-et-serieuse) et [Legisocial](https://www.legisocial.fr/actualites-sociales/6979-rompre-periode-expiration-conduit-licenciement-cause-reelle-serieuse.html)). En CDI, le document à remettre à la place est une convocation à un entretien préalable, par lettre recommandée ou en main propre contre décharge, qui indique l'objet, la date, l'heure et le lieu de l'entretien et le droit de se faire assister par une personne de l'entreprise, sans annoncer de décision déjà prise. Sans représentants du personnel, elle mentionne aussi le conseiller du salarié et les adresses de l'inspection du travail et de la mairie où consulter la liste ([L1232-4](https://code.travail.gouv.fr/code-du-travail/l1232-4) ; [L1232-2](https://code.travail.gouv.fr/code-du-travail/l1232-2) ; [Service-Public F2839](https://www.service-public.gouv.fr/particuliers/vosdroits/F2839), vérifié le 11/05/2026 ; lu le 25/12/2026).
+- L'entretien préalable ne peut pas se tenir moins de cinq jours ouvrables après la première présentation de la lettre recommandée ou la remise en main propre : ni ce jour, ni celui de l'entretien, ni le jour de repos hebdomadaire (en général le dimanche), ni les jours fériés habituellement non travaillés dans l'entreprise ne comptent, le samedi compte s'il n'est pas ce jour de repos, et un délai qui expire un samedi, un dimanche ou un jour férié ou chômé est prolongé jusqu'au jour ouvrable suivant (remise un mardi sans jour férié : entretien au plus tôt le mardi suivant). La lettre de licenciement, motivée et envoyée en recommandé avec avis de réception, ne peut pas être expédiée moins de deux jours ouvrables après la date prévue de l'entretien (entretien un lundi : envoi à partir du jeudi), de sorte qu'un jour férié non travaillé dans l'intervalle repousse d'autant la date de sortie. Pour un licenciement disciplinaire, elle doit partir au plus tard un mois après la date de l'entretien ([Service-Public F2839](https://www.service-public.gouv.fr/particuliers/vosdroits/F2839), vérifié le 11/05/2026 ; [L1232-2](https://code.travail.gouv.fr/code-du-travail/l1232-2), [L1232-6](https://code.travail.gouv.fr/code-du-travail/l1232-6), [R1231-1](https://code.travail.gouv.fr/code-du-travail/r1231-1) ; lu le 25/12/2026).
+- Quand un CDD s'est poursuivi en CDI, le salarié conserve l'ancienneté acquise au terme du CDD ([L1243-11](https://code.travail.gouv.fr/code-du-travail/l1243-11)) : l'ancienneté se compte donc depuis le début du CDD, pour l'indemnité légale de licenciement comme pour le barème prud'homal. Si le licenciement est jugé sans cause réelle et sérieuse, l'indemnité est fixée par le juge dans les limites du tableau de [L1235-3](https://code.travail.gouv.fr/code-du-travail/l1235-3), selon l'ancienneté en années complètes et la taille de l'entreprise ([Service-Public F33999](https://www.service-public.gouv.fr/particuliers/vosdroits/F33999), vérifié le 12/03/2026 ; lu le 25/12/2026).
+- Quand l'essai est fini et que la rupture devient un licenciement, le préavis dépend de l'ancienneté au jour d'envoi de la lettre de licenciement : avant six mois, durée fixée par la convention ou l'accord collectif ou, à défaut, par les usages de la localité et de la profession ; un mois de six mois à moins de deux ans ; deux mois à partir de deux ans, sauf règle plus favorable au salarié dans la convention, le contrat ou les usages ([L1234-1](https://code.travail.gouv.fr/code-du-travail/l1234-1)). Il court dès la première présentation de la lettre recommandée, même non retirée ([Service-Public F2855](https://www.service-public.gouv.fr/particuliers/vosdroits/F2855), vérifié le 07/08/2026). Pour un travailleur handicapé, la durée est doublée, dans la limite de trois mois ([L5213-9](https://code.travail.gouv.fr/code-du-travail/l5213-9)). Aucun préavis n'est dû notamment en cas de faute grave ou lourde, d'inaptitude ou d'acceptation du contrat de sécurisation professionnelle. Si l'employeur dispense le salarié de préavis, il lui paie une indemnité compensatrice, congés payés compris, et la date de fin du contrat ne change pas ([L1234-5](https://code.travail.gouv.fr/code-du-travail/l1234-5) ; lu le 25/12/2026).
+- Si le salarié conteste une rupture d'essai comme discriminatoire (état de santé, par exemple) et présente des éléments de fait qui le laissent supposer, c'est à l'employeur de prouver que sa décision repose sur des éléments objectifs étrangers à toute discrimination ; une rupture qui suit de près un arrêt maladie peut faire partie de ces éléments ([L1134-1](https://code.travail.gouv.fr/code-du-travail/l1134-1) ; [L1132-1](https://code.travail.gouv.fr/code-du-travail/l1132-1) ; [Service-Public F317](https://www.service-public.gouv.fr/particuliers/vosdroits/F317), vérifié le 28/04/2026). Avant de notifier, l'employeur réunit donc les pièces datées qui montrent l'insuffisance dans le travail (documents erronés, courriels de rectification, points d'étape, réclamations), si possible antérieures à l'arrêt, et les conserve sans avoir à motiver la lettre. Pendant un arrêt pour accident du travail ou maladie professionnelle, ces pièces ne suffisent pas : en CDI, la rupture n'est possible que pour faute grave ou impossibilité de maintenir le contrat pour un motif étranger à l'accident ou à la maladie ([L1226-9](https://code.travail.gouv.fr/code-du-travail/l1226-9)) ; en CDD, elle n'est possible que pour faute grave ou force majeure ([L1226-18](https://code.travail.gouv.fr/code-du-travail/l1226-18) ; lu le 25/12/2026).
+
 ## Pièges fréquents
 
 - **Rompre au dernier jour sans compter la prévenance** (24 h, 48 h, 2 semaines ou un mois selon la présence) : l'indemnité est due, l'essai n'est pas prolongé.
-- **Rompre après la fin de l'essai**, ou pendant un essai renouvelé sans accord de branche : c'est un licenciement.
-- **Oublier une absence** du salarié : elle décale la fin de l'essai du nombre de jours calendaires d'absence, sauf clause contraire (à faire confirmer).
+- **Rompre après la fin de l'essai**, ou pendant un essai renouvelé sans accord de branche : en CDI c'est un licenciement ; en CDD c'est une rupture anticipée, permise seulement en cas de faute grave, de force majeure, d'inaptitude constatée par le médecin du travail ou d'accord du salarié (L1243-1), faute de quoi les rémunérations restant à courir jusqu'au terme sont dues au minimum, comme en cas de sinistre relevant de la force majeure (L1243-4).
+- **Oublier une absence** du salarié : elle décale la fin de l'essai du nombre de jours calendaires d'absence, sauf clause contraire.
 - **Motiver la lettre** par autre chose que les compétences, ou la motiver tout court sans nécessité.
 - **Rompre juste après une annonce de grossesse, un arrêt de travail ou une alerte.**
 - **Oublier les documents de fin de contrat**, dus même pour quelques jours de travail.
@@ -158,20 +263,8 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+2. **Ne jamais inventer** : ce qui manque ou reste incertain est signalé comme tel.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -184,7 +277,7 @@ fiches `contrat-travail-fr`, `rupture-conventionnelle-fr` et `licenciement-emplo
 | `delais_rh_calculer` (`essai`) | Fin de l'essai (calculée de quantième à quantième depuis `duree_essai_mois` ou `duree_essai_jours` si `date_fin_essai` manque), temps de présence, délai de prévenance, fin de la prévenance, date de fin du contrat, jours non effectués | L'essai est valable |
 | `indemnites_calculer` (`preavis`) | Ordre de grandeur de l'indemnité pour la prévenance non effectuée, sur le salaire mensuel | Des jours de prévenance tombent après l'essai |
 | `convention_collective` (nom servi : `originskill_convention_collective`) | Retrouver la convention collective de l'employeur (IDCC) et lire le texte daté de la clause de période d'essai ou de prévenance (`theme: periode_essai`), qui peut fixer des durées différentes. IDCC lu en direct (DSN, en retard de plusieurs mois) ou fourni par le client ; intitulé et texte ne sortent qu'une fois vérifiés par la veille sur KALI, sinon IDCC, lien KALI et manquant, jamais devinés | Une clause conventionnelle s'applique ou peut s'appliquer, ou le client ne sait pas quelle convention le lie |
-| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, renvoyer vers le texte de la convention sur Légifrance (liste des IDCC) sans citer d'article de mémoire.** |
+| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le texte de la convention se lit sur Légifrance (liste des IDCC), aucun article n'étant cité de mémoire.** |
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /
 `garanti`. Un signal d'escalade arrête la préparation de la rupture.
@@ -194,13 +287,13 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 | Usage | Attitude | Outils |
 | --- | --- | --- |
 | Question simple (« quel délai après 2 mois ? ») | Répondre avec la règle et sa source | `delais_rh_calculer` si un calcul aide |
-| Objectif précis (« je veux rompre vendredi ») | Vérifier l'essai et les risques, puis calculer ; restituer la date de fin et ce qui manque | `situation_verifier`, `delais_rh_calculer` |
+| Objectif précis (« je veux rompre vendredi ») | Vérifier l'essai et les risques, puis calculer | `situation_verifier`, `delais_rh_calculer` |
 | Suivre une méthode (« accompagne-moi ») | Proposer la rupture en quatre temps puis la sortie propre | les trois, selon l'étape |
 | Explorer (« peut-on rompre sans motif ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

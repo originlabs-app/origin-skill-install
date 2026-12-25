@@ -4,7 +4,95 @@ description: "Réduire ses dépenses. Méthode professionnelle, avec ses pièges
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 29/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Contrat à durée fixe : il court jusqu'au terme, même si l'on trouve moins cher ailleurs.
+- Contrat à durée fixe avec clause de reconduction : sans refus reçu avant la date limite (échéance moins préavis), on est réengagé pour la période prévue.
+- Contrat à durée fixe poursuivi après son terme, sans clause de reconduction : il devient à durée indéterminée et se quitte avec préavis.
+- Contrat à durée indéterminée : il cesse à tout moment, avec le préavis prévu ou, à défaut, un délai raisonnable.
+- Hausse en cours de contrat à durée fixe, sans clause de prix : elle exige l'accord du client, et son silence n'en est pas un.
+- Hausse par indexation : le prix se recalcule avec l'indice et la formule du contrat.
+- Hausse en contrat-cadre où le fournisseur fixe seul le prix : il doit motiver le montant si le client conteste.
+- Bail commercial : départ du locataire à la fin de chaque période de trois ans, congé donné au moins six mois avant (F31707).
+- Bail commercial de plus de neuf ans, de bureaux ou de stockage : le bail peut exclure ce départ triennal.
+- Bail commercial, retraite ou invalidité (entrepreneur individuel, associé unique d'EURL, gérant majoritaire de SARL depuis deux ans) : départ possible hors période, avec six mois de préavis (F31707).
+- Bail professionnel : le locataire part à tout moment, avec six mois de préavis (F39641).
+- Retard Urssaf, sans autre retard depuis 24 mois, déclarations faites et majorations sous 4 005 € (4 075 € en 2027) : payer ou obtenir un plan dans les 30 jours de la date limite, et le respecter, évite toute majoration (F38145).
+- Retard Urssaf hors de ces conditions ou au-delà de 30 jours : 5 % dès le premier jour, plus 0,2 % par mois ou fraction de mois.
+- Contrat signé dans ses locaux après démarchage, cinq salariés au plus, objet hors activité principale : rétractation sans motif pendant 14 jours (Code de la consommation, L221-3).
+- Même contrat démarché, mais muet sur ce droit : douze mois de plus pour se rétracter.
+- Contrat professionnel signé à distance ou sur un salon : ce droit de rétractation n'existe pas.
+- Télécoms, sous 50 salariés, 15 M€ de chiffre d'affaires et 7,5 M€ de bilan : engagement plafonné à 24 mois, hors financement du raccordement à la fibre.
+- Télécoms, sous ces mêmes seuils, contrat reconduit : sortie avec 10 jours de préavis au plus.
+- Télécoms, seuils dépassés ou renonciation expresse à la signature : seul le contrat s'applique.
+- Prime prévue au contrat ou à la convention collective : la procédure des usages ne permet pas de la supprimer.
+- Prime générale, constante et fixe, hors contrat et convention collective : l'employeur peut la supprimer sans motif, en suivant la procédure des usages (F311).
+
+## Ce qui vient de changer
+- Commandes réduites fortement pendant la négociation d'un contrat : depuis le 20/08/2026, cela peut être une rupture brutale à réparer (Code de commerce, L442-1, II).
+- Loyer commercial payé au trimestre, locataire sans retard de loyers ni de charges : depuis le 28/05/2026, même pour un bail en cours, le bailleur ne peut pas refuser le paiement mensuel (F31925).
+- Loyer mensuel, locaux concernés : commerce de détail ou de gros, services commerciaux ou artisanaux, pas les bureaux ni les entrepôts.
+- Loyer mensuel demandé : il s'applique dès l'échéance qui suit la demande.
+- Loyer mensuel, sommes déjà contestées : elles ne comptent pas comme un retard.
+- Facture payée en retard : le taux de référence des pénalités est de 12,40 % au 2e semestre 2026, 12,90 % au 1er semestre 2027.
+- Frais bancaires, moins de 10 salariés et moins de 2 M€ de chiffre d'affaires ou de bilan : à partir du 26 mai 2027, relevé annuel remis en janvier (F37369).
+
+## Les pièges
+- « Je bloque le prélèvement » : rien n'est résilié, la somme reste due avec pénalités.
+- « On ne m'a pas prévenu du renouvellement, donc je sors » : ce rappel protège les particuliers, presque jamais une société commerciale, même hors de son métier (F33991, INC).
+- « Je réduis seulement les volumes » : même partielle et sans contrat écrit, la rupture d'une relation établie sans préavis écrit suffisant oblige à réparer.
+- « 18 mois de préavis sont obligatoires » : cette durée met à l'abri d'un reproche, ce n'est pas un minimum.
+- « Une mise en demeure suffit » : pour jouer la clause résolutoire, elle doit la citer expressément, sauf effet automatique prévu au contrat.
+- « Pas de résultats, donc faute » : seulement si un résultat, un délai ou un livrable était promis.
+- « Tout le monde est d'accord pour supprimer la prime » : sans information du CSE s'il existe, lettre à chaque salarié et délai suffisant, elle reste due (F311).
+- « Ma responsabilité civile couvre le chantier » : elle ne remplace pas la décennale (F39041).
+- « La mobilité bancaire s'en charge » : l'aide légale est réservée aux particuliers.
+
+## Ce qu'on oublie de lui dire
+- Fournisseurs payés hors délai légal : amende jusqu'à 75 000 € en entreprise individuelle, 2 M€ en société (F23211).
+- Fournisseurs payés hors délai, récidive sous deux ans : l'amende est doublée.
+- Facture en retard : les pénalités courent dès le lendemain, sans rappel.
+- Chaque facture en retard : 40 € de plus.
+- Cotisations Urssaf impossibles à payer, part salariale entièrement versée : délai possible jusqu'à 12 mois (F38100).
+- Délai Urssaf demandé en ligne : réponse sous 48 heures.
+- Majorations Urssaf, 30 jours passés : une remise gracieuse se demande au directeur de l'Urssaf.
+- Contrat à quitter : une même lettre peut y mettre fin à la première date permise et proposer un départ d'un commun accord à une date précise.
+- Lettre de fin de contrat : elle doit être reçue avant la date limite, en recommandé avec avis de réception et par courriel.
+- Bail commercial hors période : un accord écrit y met fin à tout moment, en fixant date, loyers et dépôt de garantie.
+- Accord de fin de bail : le bailleur peut refuser ou demander une contrepartie.
+- Accord de fin de bail, créanciers inscrits sur le fonds : il n'est définitif qu'un mois après leur notification (F31707).
+- Bail cédé avec le fonds : le bailleur ne peut pas s'y opposer (F32781).
+- Client qui réduit ses commandes : la protection contre la rupture brutale joue aussi pour le dirigeant.
+- Opérateur télécom qui modifie le contrat d'une petite entreprise : résiliation sans frais dans les quatre mois suivant la notification.
+- Mutuelle : l'économie maximale est la part employeur au-delà de 50 % (F33754).
+- Litige commercial : le Médiateur des entreprises est gratuit.
+- Médiateur des entreprises saisi : il prend contact sous 7 jours.
+- Médiation en cours devant le Médiateur des entreprises : les délais de recours sont suspendus.
+- Litige d'énergie, sous 10 salariés et 2 M€ de chiffre d'affaires : le médiateur de l'énergie est ouvert deux mois après une réclamation écrite sans solution.
+- Liste de dépenses incomplète : chiffre d'affaires moins résultat moins dépenses listées donne les dépenses non détaillées, où peut se trouver l'économie manquante.
+- Assurance des biens pro à tacite reconduction, microentreprise ou PME : résiliation à tout moment après 1 an, effet un mois après notification, seulement si conclue ou reconduite après le décret d'application et non exclue par lui.
+
+---
+
+## La méthode complète
 
 # Réduire ses dépenses
 
@@ -23,7 +111,7 @@ Quand **ne pas** l'utiliser, sauf pour la règle courte donnée ci-dessous : né
 Règle, condition, délai et point de départ, lien, puis **le fait à demander**. Détail : [Règles détaillées (France et Union européenne)](references/regles-detaillees.md).
 
 **1. « Je veux économiser X € par an, voici mes dépenses »**
-- Faire tout le calcul, visible : total, objectif en % du total, puis une cible en euros par poste **jusqu'à 100 % de l'objectif** (section 1) ; s'il manque une part, écrire combien. Chaque cible porte son geste, sa date de début, son effet sur la première année, ses frais de sortie.
+- Le calcul : total, objectif en % du total, puis une cible en euros par poste **jusqu'à 100 % de l'objectif** (section 1) ; s'il manque une part, écrire combien. Chaque cible porte son geste, sa date de début, son effet sur la première année, ses frais de sortie.
 - Dire ce qui manque : chiffre d'affaires − résultat − dépenses listées = dépenses non détaillées.
 - **Un seul contrat** (assurance, abonnement) : aucun pourcentage de baisse « cible » sans devis ; l'économie ne se connaît qu'avec deux ou trois devis à garanties égales.
 - Fait à demander : pour les trois plus gros postes, la date de fin du contrat et la date limite pour prévenir.
@@ -48,7 +136,7 @@ Règle, condition, délai et point de départ, lien, puis **le fait à demander*
 - Fait à demander : l'effectif exact le jour de la signature.
 
 **5. Arrêter ou réduire un fournisseur de longue date**
-- Rompre brutalement, **même en partie**, une relation commerciale établie sans préavis écrit suffisant oblige à réparer, même sans contrat écrit. Le préavis tient compte de la durée de la relation et des usages ; aucun barème ; 18 mois respectés mettent à l'abri d'un reproche de durée, sans être un minimum ; pas de préavis en cas d'inexécution de l'autre ou de force majeure ([Code de commerce, article L442-1, II, version en vigueur depuis le 20/08/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054716237)). **Modifié par la loi n° 2026-796 du 18/08/2026** : vise aussi une réduction substantielle des commandes pendant la négociation d'un contrat ; les pages d'avant août 2026 ne le disent pas, le signaler.
+- Rompre brutalement, **même en partie**, une relation commerciale établie sans préavis écrit suffisant oblige à réparer, même sans contrat écrit. Le préavis tient compte de la durée de la relation et des usages ; aucun barème ; 18 mois respectés mettent à l'abri d'un reproche de durée, sans être un minimum ; pas de préavis en cas d'inexécution de l'autre ou de force majeure ([Code de commerce, article L442-1, II, version en vigueur depuis le 20/08/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054716237)). **Modifié par la loi n° 2026-796 du 18/08/2026** : vise aussi une réduction substantielle des commandes pendant la négociation d'un contrat ; les pages d'avant août 2026 ne le disent pas.
 - Donc deux courriers séparés : la demande de prix, puis, si besoin, le préavis écrit avec volumes maintenus. Nombre de mois pour un cas précis : avocat. La règle protège aussi la personne quand un client réduit ses commandes.
 - Fait à demander : depuis quand, et quelle part de son chiffre d'affaires vous pesez chez lui.
 
@@ -59,8 +147,8 @@ Règle, condition, délai et point de départ, lien, puis **le fait à demander*
 - Fait à demander : la nature du bail, sa date d'effet et ses clauses sur le congé.
 
 **7. Payer plus tard : fournisseurs, Urssaf, escompte**
-- **Fournisseurs** : 30 jours après réception sans accord ; au plus 60 jours après l'émission de la facture, ou 45 jours fin de mois, si c'est écrit. En retard : pénalités dès le lendemain de la date de règlement, sans rappel (au moins 3 fois le taux légal ; taux de référence : 12,40 % au 2e semestre 2026), 40 € par facture, amende jusqu'à 75 000 € (entreprise individuelle) ou 2 millions d'euros (société) ([Service-Public Entreprendre F23211, vérifié le 07/08/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23211)). Une proposition de loi sur les retards de paiement est en cours : [Règles détaillées (France et Union européenne)](references/regles-detaillees.md).
-- **Urssaf** : le retard coûte 5 % dès le premier jour, plus 0,2 % par mois ou fraction de mois. Rien n'est appliqué si l'on paie, ou si l'on obtient un plan de délais, **dans les 30 jours** de la date limite, à trois conditions : aucun retard dans les 24 derniers mois, déclarations faites, majorations inférieures à 4 005 € ([Service-Public Entreprendre F38145, vérifié le 01/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F38145)). Délai de paiement : déclarations transmises et **toute la part salariale versée** ; réponse sous 48 heures en ligne, 15 jours sinon ; **12 mois au plus** ; expliquer l'origine de la difficulté ([F38100, vérifié le 15/07/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F38100)). Demander avant l'échéance ; rien n'est acquis sans accord écrit.
+- **Fournisseurs** : 30 jours après réception sans accord ; au plus 60 jours après l'émission de la facture, ou 45 jours fin de mois, si c'est écrit ; pour une facture périodique, 45 jours au plus après l'émission. Les 45 jours fin de mois se prévoient au contrat, sans abus envers le fournisseur, et leur calcul se convient d'avance : fin du mois d'émission plus 45 jours, ou émission plus 45 jours puis fin du mois. Plafond plus court dans certains secteurs : 30 jours après l'émission de la facture pour le transport routier de marchandises, le fret aérien, les intermédiaires du transport et la location de véhicules, les autres transports suivant la règle générale ; 30 jours après la livraison pour les produits agricoles et alimentaires périssables, la viande et le poisson congelés ou surgelés et les plats cuisinés (facture périodique : 30 jours après la fin de la période de dix jours où a lieu la livraison) ; 20 jours après la livraison pour le bétail vivant et la viande fraîche ; 30 jours après la fin du mois de livraison pour les alcools soumis aux droits de consommation ([Service-Public Entreprendre F33343, vérifié le 07/08/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F33343)). En retard : pénalités dès le lendemain de la date de règlement, sans rappel (au moins 3 fois le taux légal ; taux de référence : 12,40 % au 2e semestre 2026, 12,90 % au 1er semestre 2027), 40 € par facture, amende jusqu'à 75 000 € (entreprise individuelle) ou 2 millions d'euros (société) ([Service-Public Entreprendre F23211, vérifié le 07/08/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23211)). Une proposition de loi sur les retards de paiement est en cours : [Règles détaillées (France et Union européenne)](references/regles-detaillees.md).
+- **Urssaf** : le retard coûte 5 % dès le premier jour, plus 0,2 % par mois ou fraction de mois. Rien n'est appliqué si, **dans les 30 jours** de la date limite, l'on paie ou l'on obtient un plan de délais, ensuite respecté, à trois conditions : aucun retard dans les 24 derniers mois, déclarations faites, majorations inférieures à 4 005 € (4 075 € en 2027) ([Service-Public Entreprendre F38145, vérifié le 01/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F38145)). Délai de paiement : déclarations transmises et **toute la part salariale versée** ; réponse sous 48 heures en ligne, 15 jours sinon ; **12 mois au plus** ; expliquer l'origine de la difficulté ([F38100, vérifié le 15/07/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F38100)). Demander avant l'échéance ; rien n'est acquis sans accord écrit.
 - **Comparer** sur la même durée : majorations = montant × (5 % + 0,2 % × mois) ; découvert = montant × taux × jours ÷ 365 ; taux annuel équivalent = coût ÷ montant × 365 ÷ jours. Chiffrer aussi **le repli si le délai est refusé** (découvert sur le seul solde, acompte des clients).
 - **Escompte pour paiement anticipé** : gain = achats × taux d'escompte ; coût = montant financé × taux du découvert × jours gagnés ÷ 365. **Une seule base** du début à la fin (toutes taxes si la TVA est avancée) : taux de découvert limite = gain ÷ (montant financé × jours ÷ 365) ; escompte minimal = coût ÷ achats. La formule courante « escompte ÷ (1 − escompte) × 365 ÷ jours » finance le net hors taxes : ne pas l'accoler à un calcul toutes taxes. Vérifier le plafond du découvert ; faire écrire les conditions.
 - Fait à demander : le délai écrit sur les factures ; pour l'Urssaf, un retard dans les 24 derniers mois.
@@ -73,13 +161,11 @@ Règle, condition, délai et point de départ, lien, puis **le fait à demander*
 
 **9. Salariés : prime versée par habitude, mutuelle, salaire**
 - **Prime ou avantage ni au contrat ni à la convention collective** : c'est un usage s'il est général, constant et fixe. Pour le supprimer : informer le CSE s'il existe, **puis chaque salarié par lettre individuelle**, avec un délai de prévenance suffisant (aucune durée fixée ; exemple de la page : prévenir en mai pour un 13e mois de décembre). Réunion, affichage ou note ne suffisent pas ; la procédure s'impose même si les salariés sont d'accord ; aucun motif à donner ; sinon l'usage continue et le salarié saisit les prud'hommes ([Service-Public F311, vérifié le 22/04/2026](https://www.service-public.gouv.fr/particuliers/vosdroits/F311)). Donc, annoncée trop tard, la prime de l'année reste due : lancer la procédure maintenant pour l'an prochain, preuve de remise gardée. Faire revérifier la convention collective des bulletins de paie, même si la personne dit l'avoir lue.
-- **Mutuelle** : obligatoire, l'employeur paie **au moins 50 %** ([Service-Public Entreprendre F33754, vérifié le 20/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F33754)). Économie maximale : (part actuelle − 50 %) × cotisation. Modifier l'acte, baisser un salaire : non relevé, avocat.
+- **Mutuelle** : obligatoire, l'employeur paie **au moins 50 %** ([Service-Public Entreprendre F33754, vérifié le 20/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F33754)). Économie maximale : (part actuelle − 50 %) × cotisation. Modifier l'acte, baisser un salaire : avocat.
 - Fait à demander : un CSE existe-t-il, et quelle convention figure sur les bulletins ?
 
 **10. Le litige s'installe** : Médiateur des entreprises, gratuit, confidentiel, que l'autre partie peut refuser ([justice.fr, 27/11/2024](https://www.justice.fr/fiche/prevenir-resoudre-litiges-commerciaux-grace-mediateur-entreprises)) ; énergie : [Règles détaillées (France et Union européenne)](references/regles-detaillees.md).
 ## Les faits qui changent la réponse
-
-Répondre avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le plus la réponse.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -89,7 +175,7 @@ Répondre avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait abse
 
 ## Connaissances du métier
 
-**Ce qu'une réponse complète contient.** (1) Le poste ou le contrat et son montant annuel ; (2) le calcul complet ; (3) le geste, et **le repli si l'autre refuse** ; (4) la règle, sa condition, son exception, son lien et la date de version ; (5) chaque date limite calculée, avec son point de départ ; (6) le risque si l'on coupe ; (7) à qui s'adresser. Une rubrique sans règle lue se dit « source à vérifier ».
+**Ce qui permet de juger une économie** : le montant annuel du poste ou du contrat ; le geste, et **le repli si l'autre refuse** ; la règle, sa condition, son exception ; chaque date limite, avec son point de départ ; le risque si l'on coupe ; à qui s'adresser.
 
 Réduire ses dépenses est une méthode de gestion, sans règle officielle, recoupée sur des pages d'organismes publics ([BDC, 20/02/2026](https://www.bdc.ca/en/articles-tools/operations/operational-efficiency/how-cut-costs-your-operation) ; Business Queensland, [Liens officiels](references/liens-officiels.md)) : les plus gros coûts d'abord, frais fixes remis en concurrence, ne pas couper ce qui prépare les ventes.
 
@@ -104,6 +190,12 @@ Exemple fictif : 10 000 € sur 200 000 €, soit 5 % ; achats 120 000 € × 4 
 Revue ([Méthode : la revue des dépenses en une journée](references/methode-revue-des-depenses.md)) : sortir douze mois de relevés, une ligne par fournisseur ; classer (obligatoire, nécessaire, utile, sans usage connu) ; lire les contrats des plus gros postes ; un geste par ligne ; dater. Gros et facile d'abord. **Renégocier** : demande écrite, offre concurrente réelle.
 
 À ne pas couper sans y regarder à deux fois (méthode, pas règle) : publicité, formation, entretien, assurance, contrôles obligatoires, sauvegardes. Hors de France : la méthode vaut partout, les règles citées sont françaises.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Loyer commercial : depuis le 28/05/2026, y compris pour un bail en cours, le locataire qui n'a aucun retard de loyers ni de charges peut demander au bailleur de payer chaque mois, et le bailleur ne peut pas refuser ; les sommes que le locataire avait déjà contestées ne comptent pas comme un retard. Le paiement mensuel s'applique à partir de l'échéance de paiement qui suit la demande, pour les locaux de commerce de détail ou de gros et de prestations de services commerciales ou artisanales, pas pour les bureaux ni les entrepôts. Cela étale la trésorerie sans baisser le loyer (Code de commerce, article L145-32-1, créé par la loi n° 2026-403 du 26/05/2026, article 62 ; [Service-Public Entreprendre F31925, vérifié le 28/05/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F31925) ; [actualité A18929 du 29/05/2026](https://entreprendre.service-public.gouv.fr/actualites/A18929) ; lu le 25/12/2026).
+- Reporter le paiement d'une facture fournisseur se demande, cela ne s'annonce pas : un délai autre que les 30 jours de principe n'existe que s'il figure aux conditions générales de vente ou s'il est convenu entre les deux professionnels, et sans accord les pénalités courent dès le lendemain de la date de règlement portée sur la facture ([Service-Public Entreprendre F33343, vérifié le 07/08/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F33343) ; [F23211, vérifié le 07/08/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23211) ; lu le 25/12/2026). La demande part avant l'échéance, cite le numéro et le montant de la facture, propose une date ferme qui ne dépasse pas 60 jours après l'émission de la facture, ou 45 jours fin de mois si le contrat le prévoit (45 jours après l'émission pour une facture périodique) et demande un accord écrit ; tant que le fournisseur n'a pas répondu par écrit, la date d'origine reste due. Les 45 jours fin de mois ne doivent pas être abusifs envers le fournisseur, et leur calcul se convient d'avance : fin du mois d'émission plus 45 jours, ou émission plus 45 jours puis fin du mois. Selon la méthode, l'échéance peut changer de 15 jours. Exception : certains secteurs ont un plafond plus court, que même un accord ne peut pas dépasser. C'est 30 jours après l'émission de la facture pour le transport routier de marchandises, le fret aérien, les intermédiaires du transport et la location de véhicules. Les autres transports suivent la règle générale. C'est 30 jours après la livraison pour les produits agricoles et alimentaires périssables, la viande et le poisson congelés ou surgelés et les plats cuisinés. Si leur facture est périodique, les 30 jours partent de la fin de la période de dix jours où a lieu la livraison. C'est 20 jours après la livraison pour le bétail vivant et la viande fraîche. C'est 30 jours après la fin du mois de livraison pour les alcools soumis aux droits de consommation.
+- Assurance des biens professionnels (locaux, matériel, stock) : une microentreprise ou une PME peut résilier sans frais ni pénalités, à tout moment après un an, un contrat à tacite reconduction couvrant les dommages directs à ces biens, avec effet un mois après la notification ([Code des assurances, article L113-15-2-1, créé par la loi n° 2026-403 du 26/05/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054136980), lu le 25/12/2026). Ce droit ne vaut que pour les contrats conclus ou tacitement reconduits à compter de la publication d'un décret en Conseil d'État, qui fixe aussi les contrats exclus ; un contrat plus ancien n'y entre qu'à sa première reconduction après ce décret ([Sénat, séance du 15/04/2026, article 14 du projet, devenu article 30 de la loi](https://www.senat.fr/seances/s202604/s20260415/s20260415004.html), lu le 25/12/2026). Vérifier sur Légifrance que le décret est paru avant d'invoquer ce droit ; sinon, résilier à l'échéance avec le préavis de la police, sauf autre cas de résiliation prévu par le contrat ou le Code. La responsabilité civile n'est pas visée. La fiche [Service-Public Entreprendre F37365, vérifiée le 07/07/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F37365) annonce « tout contrat » résiliable après un an sans mentionner ces limites : ne pas s'y fier seule (lu le 25/12/2026). Depuis le 28/05/2026, l'assureur qui résilie doit motiver sa décision, y compris pour un contrat professionnel (Code des assurances, article L113-12-1, lu le 25/12/2026).
 
 ## Pièges fréquents
 
@@ -120,34 +212,23 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, jamais une date de lecture (« consultée le ») (sauf la date de relevé ou de vérification rendue par un outil, citée accolée au lien officiel) ni un nom de
-   circulaire sans lien ; ce qui n'est pas relu en ligne le dit (« source à vérifier ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; jamais de valeur implicite, un fait manquant donne une question.
+1. Toute règle ou tout chiffre affirmé vient avec son **lien officiel** et la date de sa version ou de sa publication, jamais une date de lecture (« consultée le »), sauf la date de relevé ou de vérification rendue par un outil, accolée au lien officiel, ni un nom de circulaire sans lien ; ce qui n'a pas été relu en ligne ne porte jamais de mention de vérification.
+2. **Ne jamais inventer** : aucune valeur implicite ; une hypothèse retenue faute de fait est donnée comme hypothèse, ce qui n'est pas relevé n'est pas comblé par une supposition, et un fait manquant se demande à la personne.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-Dans chaque réponse, en plus :
+En plus :
 
-- **La fiche vient en plus** : répondre à toute la question, et chercher soi-même à la source officielle la règle propre au métier ou au contrat en cause si la fiche ne la donne pas.
-- **Faire les calculs en entier**, opération visible, puis **les recouper** : un seuil ou un taux limite annoncé doit se retrouver avec la base du calcul principal.
+- **La fiche ne couvre pas tout** : si elle ne donne pas la règle propre au métier ou au contrat en cause, la chercher à la source officielle.
+- **Recouper les calculs** : un seuil ou un taux limite annoncé doit se retrouver avec la base du calcul principal.
 - **Calculer les dates limites** : jour exact et jour de la semaine, avec une hypothèse de réception réaliste ; ne reporter un dernier jour tombant un samedi, un dimanche ou un jour férié que si la règle lue le prévoit, sinon agir le dernier jour ouvré d'avant.
 - **Aucune décision de justice citée avec une date ou un numéro non lus à la source** : écrire « les tribunaux jugent en général que…, à confirmer par un avocat ». Aucun pourcentage d'économie sans devis.
-- **Dire le repli** si l'autre partie refuse (banque, Urssaf, bailleur, fournisseur).
-- **Nommer la source officielle** de chaque règle, avec son lien ; **signaler une page périmée ou contredite**.
+- L'autre partie (banque, Urssaf, bailleur, fournisseur) peut refuser : un repli se prévoit d'avance.
+- **Une page officielle périmée ou contredite** par une autre source se relève comme telle.
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Sans outil dédié, chiffrer les économies à partir des montants fournis. Sans montants : la méthode, l'exemple dit exemple, puis la question.
+Sans outil dédié, chiffrer les économies à partir des montants fournis.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -157,8 +238,8 @@ La fiche ne consomme aucun fait de la mémoire d'entreprise. Sauf réglage contr
 
 | Usage | Attitude |
 | --- | --- |
-| Question simple (« puis-je résilier ? ») | La règle, sa condition, la date calculée, le lien ; puis la question sur le contrat |
-| Objectif précis (« je veux 30 000 € ») | Répartir tout l'objectif poste par poste, hypothèses dites |
+| Question simple (« puis-je résilier ? ») | Ce qui tranche : le contrat, la règle et sa condition, la date calculée |
+| Objectif précis (« je veux 30 000 € ») | L'objectif entier se répartit poste par poste |
 | Suivre une méthode | Proposer la revue ; la personne choisit le rythme |
 | Explorer | Conversation libre, faits justes, sans trancher à sa place |
 

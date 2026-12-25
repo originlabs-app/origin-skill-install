@@ -4,7 +4,7 @@
 | --- | --- |
 | Charge | Dépense passée directement en résultat l'année de l'achat. |
 | Immobilisation | Bien durable inscrit à l'actif, dont le coût est réparti sur plusieurs exercices par l'amortissement. |
-| Seuil de 500 € | Un matériel, outillage, mobilier de bureau ou logiciel dont la valeur unitaire hors taxes n'excède pas 500 € peut passer directement en charges. |
+| Seuil de 500 € | Un matériel, outillage, mobilier de bureau ou logiciel dont la valeur unitaire hors taxes n'excède pas 500 € peut passer directement en charges ; pour le mobilier, seulement en renouvellement courant, pas pour l'équipement initial ni le renouvellement complet. |
 | Amortissement | Répartition systématique du coût d'un bien sur sa durée d'utilisation. |
 | Base amortissable | Coût à répartir : hors taxes si la TVA est récupérable, toutes taxes comprises sinon. |
 | Dotation | Amortissement d'un exercice. |

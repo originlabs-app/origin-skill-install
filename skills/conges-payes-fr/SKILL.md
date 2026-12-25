@@ -4,7 +4,93 @@ description: "Calculer les congés payés d'un salarié. Méthode professionnell
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Arrêt pour maladie ou accident non professionnel : le salarié acquiert 2 jours ouvrables par mois, 24 au plus par période de référence (L3141-5-1).
+- Accident du travail, maladie professionnelle, maternité, paternité, adoption ou congés payés : 2,5 jours ouvrables par mois (L3141-5).
+- Congé sans solde ou absence injustifiée : aucun jour acquis.
+- Congés impossibles à prendre pendant la période de prise à cause d'un arrêt : report de quinze mois, à partir du jour où le salarié, après sa reprise, reçoit l'information de l'employeur (L3141-19-1).
+- Information jamais reçue après la reprise, hors arrêt d'au moins un an : le report de quinze mois n'a pas commencé, et les jours restent dus sans date d'expiration.
+- Contrat suspendu depuis au moins un an à la fin de la période de référence : pour les congés acquis pendant l'arrêt, les quinze mois partent de la fin de cette période (L3141-19-2).
+- Reprise après un arrêt d'au moins un an : le report non expiré est suspendu jusqu'à ce que le salarié reçoive l'information.
+- Indemnité de congé : le dixième du brut de la période et le maintien de salaire se comparent en euros, pour le même nombre de jours ; le plus élevé est dû (L3141-24).
+- Salaire de 2 400 €, 10 jours sur 30 acquis, 24 000 € de brut sur la période : dixième 800 €, maintien 923,08 € (2 400 ÷ 26 × 10) ; 923,08 € sont dus.
+- Salaire de 2 400 €, 10 jours sur 30 acquis, 30 000 € de brut sur la période : dixième 1 000 €, maintien 923,08 € ; 1 000 € sont dus.
+- Jours à payer sur plusieurs périodes : chaque période a son calcul, car la méthode la plus favorable peut changer d'une année à l'autre.
+- Départ du salarié : les jours restants de la période précédente s'ajoutent à ceux de la période en cours, s'ils n'ont pas expiré.
+- Préavis dispensé par l'employeur : le salaire reste dû et les congés s'acquièrent jusqu'à la fin du préavis, sauf faute grave (L1234-5).
+- Préavis dispensé à la demande du salarié, avec l'accord de l'employeur : l'indemnité de préavis n'est pas due.
+- Convention collective : elle peut donner plus de jours ou une meilleure indemnité.
+- Période de référence : du 1er juin au 31 mai, sauf convention ou accord qui retient le 1er janvier ou une autre date.
+- Année complète : 30 jours ouvrables ou 25 jours ouvrés.
+- Vendredi posé par un salarié du lundi au vendredi : 2 jours ouvrables décomptés, ou 1 jour ouvré.
+- Congé en Alsace-Moselle : le 26 décembre est férié et ne se décompte pas.
+- Antilles, Guyane, La Réunion, Mayotte : des jours fériés propres s'ajoutent.
+
+## Ce qui vient de changer
+
+- Salarié malade pendant un congé déjà commencé : depuis l'arrêt de la Cour de cassation du 10 septembre 2025, les jours couverts par l'arrêt de travail reviennent à son compteur, s'il a notifié cet arrêt à l'employeur.
+- Maladie non professionnelle : elle donne des congés depuis le 24 avril 2024 (loi n° 2024-364 du 22 avril 2024).
+- Reprise après un arrêt : depuis la même réforme, l'employeur doit informer le salarié dans le mois (L3141-19-3).
+- Report de quinze mois : en vigueur depuis le 24 avril 2024.
+- Arrêts anciens, survenus depuis le 1er décembre 2009 : l'action de deux ans ouverte par la loi a pris fin le 24 avril 2026 (article 37, II).
+
+## Les pièges
+
+- Mois de maladie non professionnelle dans la base du dixième : ils y entrent à 80 % de la rémunération correspondante.
+- Base du dixième : l'indemnité de congé de l'année précédente s'y ajoute (L3141-24).
+- Base du dixième : n'y entrent pas la prime de fin d'année, la prime de bilan, l'intéressement, la participation, les frais professionnels, ni le 13e mois ou la prime d'ancienneté versés pour l'année entière, congés compris (Service-Public F33359).
+- Maintien calculé avec 26 (21,67 en jours ouvrés) : ce diviseur est une moyenne, que le Code du travail ne fixe pas.
+- Écart faible entre dixième et maintien : le maintien sur l'horaire réel, reconnu par les juges, peut changer le montant dû (Service-Public F33359).
+- Date limite de report après un arrêt : un accord d'entreprise ou d'établissement ou, à défaut, de branche peut prévoir plus de quinze mois (L3141-21-1).
+- Arrêt commencé avant le départ en congé : les congés se prennent pendant la période de prise, ou plus tard en accord avec l'employeur.
+- Maladie pendant le congé, période de prise encore assez longue pour poser les jours rendus : par analogie, sans source officielle, la date limite est la fin de cette période, pas quinze mois.
+- Notification de tout arrêt maladie : le salarié prévient l'employeur sans délai, par tout moyen ; l'usage est de 48 heures, sauf délai fixé par la convention ou un accord (Service-Public F303).
+- Licenciement pour faute lourde : l'indemnité compensatrice reste due, comme pour toute rupture (décision 2015-523 QPC).
+- Mois incomplet : il se compte sur 24 jours de travail, pas en jours calendaires (L3141-4).
+- Total de jours non entier : il s'arrondit à l'entier supérieur (L3141-7).
+- Mois partagé entre travail et maladie non professionnelle : sans règle dans la loi, on peut compter le travail d'abord (jours du lundi au samedi sur 24), puis le reste en maladie, dans la limite d'un mois.
+- Maladie non professionnelle du 5 janvier au 31 mars 2026 : 9,125 mois × 2,5 + 2,875 mois × 2, soit 29 jours acquis sur la période.
+
+## Ce qu'on oublie de lui dire
+
+- Information après un arrêt : elle donne le nombre de jours disponibles et la date limite pour les prendre (L3141-19-3).
+- Forme de l'information après un arrêt : le bulletin de paie suffit, comme tout moyen donnant date certaine.
+- Contrat rompu avec des congés non pris : l'indemnité compensatrice s'ajoute au dernier salaire et aux éventuelles indemnités de rupture (L3141-28).
+- Indemnité compensatrice : c'est un montant brut, soumis aux cotisations comme un salaire.
+- Congé principal pris en partie hors du 1er mai au 31 octobre, après au moins 12 jours ouvrables continus dans cette période : 3 à 5 jours donnent 1 jour ouvrable en plus, 6 ou plus en donnent 2, hors 5e semaine et sauf accord collectif différent (L3141-23).
+- Jours de fractionnement sans renonciation claire du salarié : ils sont dus, sauf accord collectif différent.
+- Renonciation aux jours de fractionnement : c'est à l'employeur de la prouver.
+- Dates de départ : elles se communiquent au salarié un mois avant (D3141-6).
+- Dernier mois avant le départ : l'employeur ne change plus les dates, sauf circonstances exceptionnelles ou accord collectif différent (L3141-16).
+- Période de prise : elle comprend toujours le 1er mai au 31 octobre (L3141-13).
+- Bornes de la période de prise : une convention ou un accord collectif les fixe ; à défaut, l'employeur, après avis du CSE s'il existe. Elles s'annoncent au moins deux mois avant l'ouverture (Service-Public F2258).
+- Ancien montant déjà payé : l'écart se régularise sur un bulletin.
+- Trop-perçu par le salarié : la retenue ne dépasse pas 10 % du salaire net par paie (Service-Public F2308).
+- Réclamation sur des congés d'avant 2024 : elle relève d'un avocat ou d'un juriste en droit du travail.
+
+---
+
+## La méthode complète
 
 # Calculer les congés payés d'un salarié
 
@@ -31,8 +117,7 @@ ou une réclamation de congés d'avant 2024 (avocat ou juriste en droit du trava
 
 ## Les faits du calcul
 
-Donner le résultat avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui
-change le résultat, une seule d'abord.
+Le calcul se fait avec ce que l'on sait ; l'hypothèse retenue pour chaque fait absent est dite, et le fait qui manque le plus est celui dont la réponse change le résultat.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -41,7 +126,7 @@ change le résultat, une seule d'abord.
 | Les absences : dates et **nature exacte** (maladie ou accident non professionnel, accident du travail ou maladie professionnelle, maternité, congé sans solde) | Chaque nature n'acquiert pas pareil : 2,5 jours par mois, 2 jours par mois, ou rien. |
 | Les congés pris : premier jour, dernier jour, reprise | Le décompte suit le calendrier (samedis, dimanches, jours fériés par zone). |
 | Décompte en jours ouvrables (défaut, celui de la loi) ou en jours ouvrés | Change le nombre de jours, pas le droit. |
-| Rémunération brute de la période de référence | Sert au dixième. |
+| Rémunération brute de la période de référence, sans les sommes exclues du dixième (prime de fin d'année, intéressement, participation, frais professionnels, 13e mois versé pour l'année entière) | Sert au dixième. |
 | Salaire mensuel brut habituel, primes régulières comprises | Sert au maintien de salaire et à la valeur des absences assimilées. |
 | Après un arrêt : date de reprise et date à laquelle le salarié a reçu l'information de l'employeur | Fixent le point de départ du report de quinze mois. |
 | Convention collective | Peut donner plus de jours, une autre période de référence, une indemnité plus favorable. |
@@ -67,7 +152,7 @@ les périodes d'arrêt pour maladie ou accident non professionnel comptent aussi
 de référence** (L3141-5 et L3141-5-1). Une absence non assimilée (congé sans solde, absence injustifiée) ne donne aucun jour et retranche ses jours du travail effectif.
 Le texte ne dit pas comment répartir un mois qui mêle travail et maladie : le calcul donne le travail d'abord et le reste en maladie, dans la limite d'un mois, et le dit.
 
-**Le solde et la prise.** Les congés se prennent dans une période qui comprend dans tous les cas le 1er mai au 31 octobre (L3141-13) ; l'employeur en fixe les bornes et
+**Le solde et la prise.** Les congés se prennent dans une période qui comprend dans tous les cas le 1er mai au 31 octobre (L3141-13) ; une convention ou un accord collectif en fixe les bornes ; à défaut, l'employeur les fixe après avis du CSE, s'il existe (L3141-15 et L3141-16 ; Service-Public F2258, lus le 25/12/2026). L'employeur
 en informe les salariés au moins deux mois avant l'ouverture (article D3141-5, vu par résultat de recherche). À défaut d'une date donnée, le calcul retient un 30 avril suivant la période de référence (du 1er mai
 au 30 avril), dit comme hypothèse. Le solde est le nombre de jours acquis moins les jours pris ; un solde négatif signale des congés pris par anticipation ou une erreur de
 décompte. Les jours non pris à la fin de la période de prise sont perdus, sauf report : et l'employeur ne peut pas compter un jour comme perdu s'il n'a pas mis le salarié en
@@ -76,7 +161,8 @@ mesure de le prendre (point de jurisprudence non relevé sur une source officiel
 **Décompter un congé.** On compte en jours ouvrables : le premier jour décompté est le premier jour où le salarié aurait dû travailler, puis tous les jours ouvrables jusqu'à
 la reprise ; le jour férié chômé qui tombe dans le congé n'est pas décompté (Service-Public A17755). Un salarié qui travaille du lundi au vendredi et prend un vendredi :
 vendredi et samedi sont décomptés (2 jours ouvrables), parce qu'il ne reprend que le lundi. En jours ouvrés, ce même vendredi compte un jour. Les jours fériés dépendent de la
-zone (le vendredi saint et le 26 décembre sont fériés en Alsace-Moselle, par exemple).
+zone (en Alsace-Moselle, le 26 décembre est férié, et le vendredi saint aussi, mais seulement dans les communes qui ont un temple protestant ou une église mixte :
+[Code du travail, L3134-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902635), lu le 25/12/2026).
 
 **Après un arrêt : le report de quinze mois.** Un salarié qui n'a pas pu prendre ses congés acquis à cause d'une maladie ou d'un accident bénéficie d'une période de report de
 quinze mois, qui débute le jour où il reçoit, après sa reprise, l'information de l'employeur (L3141-19-1). L'employeur doit l'informer, dans le mois qui suit la reprise, par
@@ -88,7 +174,7 @@ pause : à la réception de l'information, le report reprend avec le temps resta
 point de départ, non relevée sur une source officielle : à reconfirmer.
 
 **Deux méthodes d'indemnité, la plus favorable est due.** L'indemnité de congé est égale au **dixième de la rémunération brute totale** de la période de référence, sans pouvoir être
-inférieure à la rémunération que le salarié aurait perçue s'il avait continué à travailler, le **maintien de salaire** (L3141-24 ; Service-Public F33359). Pour le dixième, la base comprend
+inférieure à la rémunération que le salarié aurait perçue s'il avait continué à travailler, le **maintien de salaire** (L3141-24 ; Service-Public F33359). Tout le brut n'entre pas dans le dixième. Sont exclus : la prime de fin d'année, la prime de bilan, l'intéressement, la participation, les frais professionnels, et le 13e mois ou la prime d'ancienneté versés pour l'année entière, congés compris (Service-Public F33359, lu le 25/12/2026). Pour le dixième, la base comprend
 l'indemnité de congé de l'année précédente et les périodes assimilées, réputées rémunérées sur l'horaire de l'établissement, celles de maladie non professionnelle à 80 % de la rémunération
 correspondante. Le dixième est ensuite rapporté aux jours acquis (un jour vaut le dixième divisé par les jours acquis) : 30 000 € de brut et 30 jours donnent 100 € le jour. Le maintien
 se calcule ici par jour en divisant le salaire mensuel par **26 jours ouvrables** (21,67 jours ouvrés) : c'est le nombre moyen de jours par mois
@@ -104,6 +190,18 @@ QPC du 2 mars 2016). Elle se calcule par période (les jours de la période en c
 
 **Les arrêts d'avant 2024.** La loi de 2024 a été appliquée aux arrêts depuis le 1er décembre 2009, avec une action ouverte pendant deux ans à compter de l'entrée en vigueur de la loi (article 37, II, lu le 29/11/2026), soit jusqu'au 24 avril 2026
 (date déduite de l'entrée en vigueur au lendemain de la publication au JORF du 23/04/2024) : cette date est passée au 30/09/2026 ; toute demande de ce genre relève d'un avocat ou d'un juriste en droit du travail.
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Jours de fractionnement : sauf accord d'entreprise ou, à défaut, convention de branche fixant d'autres règles (qui peuvent aller jusqu'à supprimer ces jours sans accord de chaque salarié), le salarié qui a pris au moins 12 jours ouvrables continus de congé principal entre le 1er mai et le 31 octobre gagne 1 jour ouvrable s'il en prend 3 à 5 entre le 1er novembre et le 30 avril, 2 jours s'il en prend 6 ou plus ; les jours au-delà de 24 (5e semaine) ne comptent pas. Sa demande de partir hors période ne vaut pas renonciation : il faut son accord individuel, clair et sans ambiguïté, que l'employeur doit pouvoir prouver ([Code du travail, L3141-23](https://code.travail.gouv.fr/code-du-travail/l3141-23) ; [Code du travail numérique, jours supplémentaires pour fractionnement](https://code.travail.gouv.fr/contribution/conges-payes-les-jours-supplementaires-pour-fractionnement) ; [Service-Public F2258](https://www.service-public.gouv.fr/particuliers/vosdroits/F2258) ; lus le 25/12/2026).
+- Préavis non effectué : si c'est l'employeur qui dispense le salarié, salaires, avantages et indemnité de congés payés restent dus jusqu'à l'expiration du préavis, sauf faute grave, où aucune indemnité de préavis n'est due ([Code du travail, L1234-5](https://code.travail.gouv.fr/code-du-travail/l1234-5)). Si c'est le salarié qui demande la dispense et que l'employeur l'accepte, l'indemnité compensatrice de préavis n'est pas due, et un écrit est conseillé ([Service-Public F2883](https://www.service-public.gouv.fr/particuliers/vosdroits/F2883) pour la démission, [F2855](https://www.service-public.gouv.fr/particuliers/vosdroits/F2855) pour le licenciement). Dans ce second cas, ces fiches ne disent pas si des congés s'acquièrent encore après le départ : la fiche F2855 indique seulement que la dispense ne modifie pas la date de fin du contrat (lus le 25/12/2026).
+- L'ordre des départs en congé est communiqué à chaque salarié, par tout moyen, un mois avant son départ ([Code du travail, D3141-6](https://code.travail.gouv.fr/code-du-travail/d3141-6)). À défaut de règle fixée par une convention ou un accord collectif, l'employeur ne peut pas, sauf circonstances exceptionnelles, modifier l'ordre et les dates de départ moins d'un mois avant la date prévue ([L3141-16](https://code.travail.gouv.fr/code-du-travail/l3141-16) ; [Service-Public F2258](https://www.service-public.gouv.fr/particuliers/vosdroits/F2258) ; lus le 25/12/2026).
+- Les quinze mois de report après un arrêt sont un minimum : un accord d'entreprise ou d'établissement ou, à défaut, une convention ou un accord de branche peut fixer une durée supérieure à celle de l'article L3141-19-1, et le texte ne prévoit pas de durée plus courte. La date limite indiquée au salarié dépend donc de l'accord applicable à l'entreprise ([Code du travail, L3141-21-1](https://code.travail.gouv.fr/code-du-travail/l3141-21-1) ; [Service-Public F2258](https://www.service-public.gouv.fr/particuliers/vosdroits/F2258) ; lus le 25/12/2026).
+- Quand un nombre de jours ou un montant de congés est corrigé, l'ancien chiffre reste faux dans chaque écrit déjà parti : courrier au salarié, message au comptable ou au gestionnaire de paie, bulletin, solde de tout compte. Si un tiers fait la paie, lui envoyer un rectificatif qui donne l'ancien et le nouveau nombre de jours, l'ancien et le nouveau montant, et précise qu'il annule le précédent ; si l'ancien montant a déjà été payé, l'écart reste à régulariser sur un bulletin (raisonnement de métier, sans source officielle, 25/12/2026). Si le salarié a trop perçu, la retenue ne peut pas dépasser 10 % de son salaire net par paie. Un écart plus élevé s'étale sur plusieurs paies, sauf remboursement convenu à l'amiable ([Service-Public F2308](https://www.service-public.gouv.fr/particuliers/vosdroits/F2308), lu le 25/12/2026).
+- L'indemnité de congé résulte d'une comparaison entre le dixième de la rémunération brute totale de la période de référence et le maintien de salaire, et « c'est le montant le plus avantageux qui est versé ». N'entrent pas dans ce brut : la prime de fin d'année, la prime de bilan, l'intéressement, la participation, les frais professionnels, et le 13e mois ou la prime d'ancienneté versés pour l'année entière, congés compris ([Service-Public F33359](https://www.service-public.gouv.fr/particuliers/vosdroits/F33359) ; [Code du travail, L3141-24](https://code.travail.gouv.fr/code-du-travail/l3141-24) ; lus le 25/12/2026). La base du dixième changeant à chaque période de référence, la comparaison se refait pour chaque période, avec les deux montants en euros pour le même nombre de jours. Exemple : pour 2 400 € de salaire mensuel et 10 jours sur 30 acquis, le maintien au diviseur moyen de 26 jours ouvrables donne 923,08 €, contre un dixième de 800 € avec 24 000 € de brut et de 1 000 € avec 30 000 €.
+- Maladie pendant un congé déjà commencé : depuis l'arrêt de la Cour de cassation du 10 septembre 2025, le salarié a droit au report des jours de congé qui coïncident avec son arrêt de travail, à condition d'avoir notifié cet arrêt à l'employeur ; ces jours ne sont donc pas décomptés comme congés pris et reviennent au compteur ([Service-Public F2262](https://www.service-public.gouv.fr/particuliers/vosdroits/F2262) ; [Code du travail numérique, arrêt maladie pendant les congés](https://code.travail.gouv.fr/contribution/si-le-salarie-est-malade-pendant-ses-conges-quelles-en-sont-les-consequences) ; lus le 25/12/2026). Ces deux pages ne précisent ni la forme ni le délai de la notification. La règle générale des arrêts maladie est de prévenir l'employeur sans délai, par tout moyen, et de lui transmettre le volet n° 3 de l'arrêt. L'usage est de prévenir dans les 48 heures, sauf délai fixé par la convention collective ou un accord d'entreprise ([Service-Public F303](https://www.service-public.gouv.fr/particuliers/vosdroits/F303), lu le 25/12/2026).
+- Avant de recréditer des jours (maladie pendant le congé, congé écourté), recompter tout le congé d'origine sur le calendrier, jours fériés chômés écartés, et comparer au nombre réellement retiré du compteur : le nombre qui doit rester décompté est le congé recompté moins les jours rendus, et si davantage a été retiré, l'écart entier est à remettre, pas seulement les jours de l'arrêt (raisonnement de métier, sans source officielle, 25/12/2026).
+- Le report de quinze mois ne s'ouvre que si la maladie ou l'accident a mis le salarié dans l'impossibilité de prendre ses congés « au cours de la période de prise de congés » ([Code du travail, L3141-19-1](https://code.travail.gouv.fr/code-du-travail/l3141-19-1), lu le 25/12/2026). Après un arrêt commencé avant le départ, les congés se prennent au cours de la période de prise, ou plus tard en accord avec l'employeur ([Code du travail numérique](https://code.travail.gouv.fr/contribution/si-le-salarie-est-malade-pendant-ses-conges-quelles-en-sont-les-consequences), lu le 25/12/2026). Pour une maladie pendant le congé, cette page reconnaît le report sans dire quand prendre les jours rendus. Par analogie (raisonnement de métier, sans source officielle) : tant que la période de prise laisse le temps de les poser, c'est sa date de fin qui s'annonce au salarié, pas une échéance à quinze mois.
 
 ## Pièges fréquents
 
@@ -135,17 +233,6 @@ Exemples chiffrés : [Exemples calculés](references/exemples-calcules.md). Ques
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'est pas relu en ligne le dit, avec la formule « relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir ».
 2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait (période de référence, décompte, période de prise, absences, diviseur du maintien) et ce qui n'est pas relevé.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`) : l'acquisition pendant les arrêts et le report de quinze mois datent du 24 avril 2024.
-
-« Réponse d'abord », « une question au maximum » et l'ordre des temps sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -184,25 +271,25 @@ conversation prime sur la mémoire. Après un changement, confirmer seulement le
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« combien de jours de congés en un an ? », « l'arrêt maladie donne-t-il des congés ? ») | Répondre d'abord avec le chiffre et sa règle, poser la question qui manque ensuite | `conges_payes_calculer` si des dates sont données |
-| Objectif précis (« voici les dates de mon salarié, combien lui reste-t-il et jusqu'à quand ? ») | Appeler le calcul tout de suite, rendre la réponse d'abord (jours, solde, date), puis le détail et les hypothèses | `conges_payes_calculer` |
+| Question simple (« combien de jours de congés en un an ? », « l'arrêt maladie donne-t-il des congés ? ») | Le chiffre et sa règle | `conges_payes_calculer` si des dates sont données |
+| Objectif précis (« voici les dates de mon salarié, combien lui reste-t-il et jusqu'à quand ? ») | Le calcul se lance dès que les dates sont données : il rend les jours, le solde, la date, le détail et les hypothèses | `conges_payes_calculer` |
 | Suivre une méthode (« guide-moi pour solder ses congés à son départ ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
-| Explorer (« dixième ou maintien, lequel est le plus avantageux ? ») | Conversation libre, exemples chiffrés côte à côte, sans trancher à sa place | outil seulement si des chiffres sont donnés |
+| Explorer (« dixième ou maintien, lequel est le plus avantageux ? ») | Les deux méthodes se comparent sur des exemples chiffrés | outil seulement si des chiffres sont donnés |
 
 ## Sans abonnement
 
-Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
+Les connaissances, les pièges, les méthodes et les questions à poser restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue. La mémoire d’entreprise est réservée aux offres Pro et Entreprise, selon la disponibilité indiquée sur [la page des tarifs](https://originskill.ai/tarif).
 
 ## Documents
 
-Le résultat est rendu en chiffres dans la conversation : la fiche ne produit aucun bulletin de paie, aucun courrier d'information au salarié ni aucun fichier. Si l'employeur veut écrire au salarié après un arrêt (nombre de jours et date limite),
-le LLM rédige un projet à relire à partir du calcul, sans jamais prétendre l'avoir envoyé ni créé un fichier.
+La fiche ne produit aucun bulletin de paie, aucun courrier d'information au salarié ni aucun fichier. Si l'employeur veut écrire au salarié après un arrêt (nombre de jours et date limite),
+l'assistant rédige un projet à relire à partir du calcul, sans jamais prétendre l'avoir envoyé ni créé un fichier.
 
 ## Ce qui n'est pas relevé
 
 La décision exacte de la Cour de cassation du 16/09/2026 et la jurisprudence sur la perte des congés non pris ; le décret qui fixe le début de la période de référence au 1er juin ; la répartition d'un mois mixte (travail et maladie) ; les jours de fractionnement,
 les jours supplémentaires et la période de référence de chaque convention collective ; le temps partiel, le forfait en jours, le compte épargne-temps, les apprentis et les salariés de moins de 21 ans ; les cotisations sur l'indemnité ; l'indemnité de fin de CDD ;
-le texte de la loi du 22 avril 2024 et la réclamation des congés d'avant 2024. Pour chacun, le dire et orienter vers la convention collective, un avocat ou un juriste en droit du travail.
+le texte de la loi du 22 avril 2024 et la réclamation des congés d'avant 2024. Ces points se lisent dans la convention collective ou à la source officielle, ou se voient avec un avocat ou un juriste en droit du travail.
 
 ## Annexes
 

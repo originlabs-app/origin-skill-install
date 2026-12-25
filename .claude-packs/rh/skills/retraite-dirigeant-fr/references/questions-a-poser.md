@@ -10,6 +10,6 @@ Une question n'est posée que si la réponse change le résultat, jamais en têt
 | Trimestres déjà validés | Combien de trimestres figurent sur votre relevé de carrière, tous régimes ? | Les trimestres manquants et la décote. |
 | Date de départ | À quelle date voulez-vous partir ? | Les trimestres projetés et la décote. |
 | Majorations et date du relevé | Le relevé comprend-il déjà les trimestres de l'année en cours et les majorations pour enfants ? | Les trimestres projetés ; un trimestre compté deux fois change la date possible. |
-| Rachat | Combien de trimestres, pour le taux seul ou pour le taux et la durée, et quelle est votre moyenne annuelle de salaires ou de revenus ? | Le coût au barème 2026. |
+| Rachat | Combien de trimestres, pour le taux seul ou pour le taux et la durée, et quels ont été vos revenus professionnels de chacune des trois années civiles retenues (2023, 2024 et 2025 pour une demande déposée du 1er juillet 2026 au 30 juin 2027) ? | Le coût au barème 2026. |
 | Cumul | À quelle date votre première retraite de base a-t-elle pris effet ou doit-elle prendre effet ? Toutes vos retraites sont-elles obtenues, quel total mensuel de retraites et quel revenu pour la nouvelle activité ? | Anciennes ou nouvelles règles (1er janvier 2027), puis plafond ou réduction. |
-| Rachat : études ou années incomplètes | Avez-vous un diplôme pour ces années d'études, dans quel régime avez-vous été affilié en premier, quels revenus sur les 12 derniers mois ? | L'éligibilité et la tranche du barème. |
+| Rachat : études ou années incomplètes | Avez-vous un diplôme pour ces années d'études, dans quel régime avez-vous été affilié en premier, quels revenus pour chacune des trois années civiles retenues ? | L'éligibilité et la tranche du barème. |

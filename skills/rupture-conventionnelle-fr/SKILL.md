@@ -4,7 +4,99 @@ description: "Se séparer d'un salarié d'un commun accord (rupture conventionne
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Litige, pression, harcèlement, grossesse ou arrêt pour accident du travail : le consentement est contestable, un avocat ou un juriste intervient avant toute signature.
+- CDD ou période d'essai en cours : la rupture conventionnelle n'est pas ouverte.
+- Salarié protégé : l'autorisation de l'inspecteur du travail remplace l'homologation.
+- Salarié protégé : 2 mois sans réponse de l'inspecteur valent rejet.
+- Élu ou représentant syndical au CSE, entre autres mandats : le CSE est consulté avant la signature.
+- Départ prévu par un accord de gestion des emplois, un plan de sauvegarde de l'emploi ou une rupture collective : la voie individuelle est exclue. Hors de ce cadre, elle reste ouverte, sauf pour contourner un licenciement économique.
+- Minimum légal : 1/4 de mois de salaire par année jusqu'à 10 ans, 1/3 par année à partir de 10 ans.
+- Ancienneté : elle court jusqu'à la fin du contrat, et non jusqu'à la signature.
+- Convention collective plus favorable que la loi : son montant devient le minimum.
+- Entreprise hors du champ de l'accord interprofessionnel de 2008 : seul le minimum légal s'impose, un juriste le confirme.
+- Ancienneté ou date de départ modifiée : le barème conventionnel peut changer, sa clause se relit sur Légifrance.
+- Date de départ choisie : elle fixe un dernier jour de réception de la demande, reports du samedi et des jours fériés compris.
+- Départ le 31/10/2027 : demande reçue au plus tard le 12/10 ; reçue le 13/10, la rupture glisse au 03/11.
+- Arrêt maladie ou temps partiel thérapeutique récent : le salaire de référence est celui des 12 ou 3 mois qui le précèdent, bulletins à réunir.
+- Arrêt pour maladie non professionnelle ou accident de trajet : sa durée se retire de l'ancienneté, sinon le minimum légal est surévalué.
+- Convention collective comptant la maladie : sa clause se lit avant de retirer ces mois.
+- Arrêt pour accident du travail ou maladie professionnelle, ou congé de maternité : il compte en entier dans l'ancienneté.
+- Congé parental à temps plein : il compte pour moitié dans l'ancienneté.
+- Autre congé : sa règle propre se lit avant toute déduction.
+- Prime annuelle ou exceptionnelle versée dans les 3 derniers mois : elle compte au prorata dans leur moyenne.
+- Prime versée plus tôt, dans les 12 derniers mois : elle ne compte que dans la moyenne des 12 mois.
+- Prime non confirmée par la paie : elle ne s'inscrit pas comme acquise dans la convention.
+- Travail en Alsace-Moselle, commune avec temple protestant ou église mixte : le Vendredi saint est férié et peut repousser la fin d'un délai.
+## Ce qui vient de changer
+- Contribution patronale : 40 % de la part exonérée de cotisations depuis le 01/01/2026, et non plus 30 %.
+- Contrat finissant à compter du 01/09/2026, avant 55 ans : chômage de 15 mois au plus (20 dans les départements d'outre-mer hors Mayotte), même si la convention a été signée avant.
+- Contrat finissant à compter du 01/09/2026, à partir de 55 ans : chômage de 20,5 mois au plus (30 dans les départements d'outre-mer hors Mayotte).
+- Chômage à partir de 55 ans : une prolongation peut se demander à France Travail, sous conditions.
+- Indemnité élevée, à partir du 01/01/2027 : l'exonération de cotisations s'arrête à 97 800 € (2 PASS).
+- Indemnité de plus de 489 000 € (10 PASS), à partir du 01/01/2027 : cotisations sur la totalité.
+- Jusqu'au 31/12/2026 : ces seuils de 2 et 10 PASS sont de 96 120 € et 480 600 € ; en 2027, 97 800 € et 489 000 €.
+- Net du salarié : les budgets 2027, non promulgués au 25/12/2026, pourraient réduire ses exonérations.
+- Attestation France Travail : elle s'appelle « document d'assurance chômage » depuis le 23/12/2026.
+- À partir du 01/07/2027 : France Travail mettra ce document en ligne, l'employeur restant responsable des informations.
+- À partir du 01/07/2027 : l'employeur devra dire au salarié comment obtenir ce document.
+- Employeur non tenu à la déclaration de fin de contrat, ou informations inexactes ou incomplètes : il remettra encore ce document lui-même.
+## Les pièges
+- « On est d'accord, on signe tout de suite » : au moins un entretien doit précéder la signature.
+- « Le projet est prêt, on le signe » : si l'ancienneté, un salaire ou la date de départ a changé, le minimum se recalcule avant.
+- Indemnité sous le minimum : l'homologation peut être refusée.
+- « Moins de 8 mois d'ancienneté, pas d'indemnité » : elle est due au prorata ; 6 mois à 2 400 € donnent 300 €.
+- « Un mois suffit » : 15 jours calendaires puis 15 ouvrables font environ 5 semaines entre signature et rupture.
+- « Le samedi ne compte pas dans l'instruction » : il compte, seuls dimanches et jours fériés sont exclus.
+- « Le silence vaut accord au quinzième jour ouvrable » : si c'est un samedi, l'homologation n'est acquise qu'au premier jour ouvrable suivant.
+- « Sa rétractation est arrivée trop tard » : envoyée dans les 15 jours calendaires, elle est valable ; sa date d'envoi se vérifie avant la demande d'homologation.
+- « J'envoie ma rétractation à l'administration » : la lettre s'adresse à l'autre partie.
+- « Une convention homologuée est définitive » : elle peut être annulée si le consentement n'était pas libre.
+- « Il y a un préavis » : aucun, le contrat se poursuit jusqu'à la rupture.
+- « Un arrêt ou des congés repoussent le départ » : la date convenue ne change pas.
+## Ce qu'on oublie de lui dire
+- Convention signée : un exemplaire est remis au salarié, sans quoi elle peut être annulée.
+- Budget du départ : la contribution s'ajoute au chèque ; 300 € entièrement exonérés coûtent 420 €, hors dernier salaire et congés payés.
+- Part exonérée de cotisations : elle dépend du dossier du salarié, la paie la fournit.
+- Employeur qui change d'avis : il a lui aussi 15 jours calendaires pour se rétracter.
+- Lettre de rétractation : sa date de réception doit être prouvable, la preuve de dépôt se conserve.
+- Demande reçue avant le lendemain de la fin de la rétractation : elle est irrecevable.
+- Demande d'homologation : le dépôt en ligne sur TéléRC est obligatoire.
+- Invitation à l'entretien : elle dit au salarié qu'il peut se faire assister.
+- Sans représentants du personnel : l'invitation cite le conseiller du salarié et donne les coordonnées de l'inspection du travail et de la mairie du domicile du salarié (du lieu de travail s'il habite un autre département).
+- Employeur assisté à l'entretien : seulement si le salarié l'est aussi.
+- Date de départ déplacée par l'un, même pour tenir les délais : l'autre doit l'accepter avant la signature.
+- Indemnité au minimum légal ou conventionnel : le salarié ne paie ni cotisations, ni CSG-CRDS, ni impôt (règles 2026).
+- Indemnité au-dessus de ce minimum : la CSG-CRDS est due sur la part qui dépasse.
+- Impôt au-dessus de ce minimum : exonéré jusqu'à 2 fois le salaire brut annuel ou la moitié de l'indemnité, le plus élevé des deux, 288 360 € au plus.
+- Salarié qui peut déjà toucher une retraite : l'impôt porte sur toute l'indemnité.
+- Droit à une retraite : il ne change pas les exonérations de cotisations et de CSG-CRDS (règles 2026).
+- Désaccord : employeur et salarié ont 12 mois après l'homologation ou son refus pour saisir les prud'hommes.
+- Fin du contrat : l'employeur remet certificat de travail, document d'assurance chômage et solde de tout compte.
+- Solde de tout compte signé : il peut être dénoncé pendant 6 mois.
+
+---
+
+## La méthode complète
 
 # Se séparer d'un salarié d'un commun accord (rupture conventionnelle)
 
@@ -26,10 +118,10 @@ avant toute signature.
 
 Valeurs du Code du travail et du Code de la sécurité sociale relevées sur Légifrance le 07/10/2026, sauf
 mention contraire. La convention collective peut prévoir une indemnité plus élevée : elle devient alors le
-minimum, à lire pour chaque dossier.
+minimum, à lire pour chaque dossier, sauf si l'entreprise est hors du champ de l'accord interprofessionnel de 2008.
 
 La rupture conventionnelle est un **accord libre** entre l'employeur et le salarié en
-**CDI** (L1237-11). Aucun ne peut l'imposer à l'autre. Elle est exclue dans un accord de gestion des
+**CDI** (L1237-11). Aucun ne peut l'imposer à l'autre. Elle est exclue quand le départ est prévu par un accord de gestion des
 emplois, un plan de sauvegarde de l'emploi ou une rupture conventionnelle collective (L1237-16) ; un salarié
 protégé passe par l'autorisation de l'inspecteur du travail, pas par l'homologation (L1237-15).
 
@@ -75,7 +167,7 @@ fiche du ministère du Travail consultée le 28/08/2026).
   vient de la paie, jamais d'une estimation.
 
 Le salarié peut ensuite percevoir l'allocation chômage ; pour les ruptures à partir du 01/09/2026, sa
-durée maximale est réduite (loi n° 2026-470 du 11/06/2026) : la durée n'est pas chiffrée ici, la vérifier
+durée maximale est réduite (loi n° 2026-470 du 11/06/2026) : les plafonds par âge sont donnés dans cette fiche, la durée réelle du salarié se vérifie
 auprès de France Travail. Après la rupture : certificat de travail (L1234-19, D1234-6), **document
 d'assurance chômage** (R1234-9), solde de tout compte dénonçable dans les **6 mois** de sa signature (L1234-20).
 Depuis le 23/12/2026, « document d'assurance chômage » est le nom officiel de l'attestation France Travail. À partir du **01/07/2027**, France Travail le mettra lui-même en ligne
@@ -95,8 +187,9 @@ pas le délai général de L1471-1.
   jours) ; demande au plus tôt le jeudi 17/09. Si elle est reçue ce jour-là : 15 jours ouvrables du 18/09
   au lundi 05/10/2026 (dimanches exclus) ; rupture au plus tôt le mardi 06/10/2026.
 - *Jour férié selon la région.* Signature le jeudi 19/03/2026 : fin de la rétractation le vendredi
-  03/04/2026 en métropole ; en Alsace-Moselle, le Vendredi saint (03/04) est férié, puis samedi, dimanche
-  et lundi de Pâques : prorogée au mardi 07/04/2026.
+  03/04/2026 en métropole ; en Alsace-Moselle, dans une commune qui a un temple protestant ou
+  une église mixte ([L3134-13](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006902635), lu le 25/12/2026), le Vendredi saint (03/04) est férié, puis samedi, dimanche
+  et lundi de Pâques : prorogée au mardi 07/04/2026. Ailleurs en Alsace-Moselle, 03/04/2026.
 - *Minimum et montant convenu.* Entrée le 01/03/2016, fin le 31/08/2026 (10 ans et 6 mois), 12 salaires de
   3 000 € : 3 000 × 10 × 1/4 = 7 500 € plus 3 000 × 6/12 × 1/3 = 500 €, minimum **8 000 €** ; une indemnité
   convenue de 7 000 € est insuffisante.
@@ -104,6 +197,24 @@ pas le délai général de L1471-1.
   2 400 × 6/12 × 1/4 = **300 €** au minimum ; convenue 300 €, entièrement exonérée selon la paie :
   contribution 300 × 40 % = 120 €, coût indemnité plus contribution **420 €** (hors salaire, congés payés et
   cotisations du dernier mois).
+
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Chômage après une rupture conventionnelle, contrat prenant fin à compter du 01/09/2026, même si la convention a été signée avant : durée maximale de 15 mois avant 55 ans (18 auparavant) et de 20,5 mois à partir de 55 ans (22,5 mois à 55-56 ans et 27 mois à partir de 57 ans auparavant). Outre-mer hors Mayotte : 20 mois avant 55 ans (24 auparavant) et 30 mois à partir de 55 ans (30 mois à 55-56 ans et 36 mois à partir de 57 ans auparavant) ; les sources ne donnent pas de durée pour Mayotte. Ce sont des plafonds ; à partir de 55 ans, une prolongation peut être demandée à France Travail, sous certaines conditions que sa page ne détaille pas. Ils sont fixés par un avenant à la convention d'assurance chômage agréé par arrêté du 19/06/2026, en application de la loi n° 2026-470 du 11/06/2026 ([Code du travail numérique](https://code.travail.gouv.fr/actualite/rupture-conventionnelle-et-chomage-les-nouvelles-durees-dindemnisation-a-partir-du-1er-septembre-2026), mis à jour le 26/10/2026, et [France Travail](https://www.francetravail.fr/employeur/des-conseils-pour-gerer-vos-ress/decryptage-culture-gestion-rh/rupture-conventionnelle-ce-que-l.html), lus le 25/12/2026).
+- La convocation à l'entretien indique que le salarié peut se faire assister : par un salarié de l'entreprise ou, sans représentants du personnel, aussi par un conseiller du salarié ; elle donne alors les coordonnées de l'inspection du travail et de la mairie, où se trouve la liste : mairie du domicile du salarié s'il habite le département de l'entreprise, sinon mairie du lieu de travail. Aucune forme n'est imposée, mais un écrit sert de preuve. Le salarié assisté prévient l'employeur avant l'entretien ; l'employeur, qui ne peut être assisté que si le salarié l'est, le prévient aussi : par un membre du personnel ou, sous 50 salariés, également par un membre de son organisation patronale ou un employeur de la même branche ([L1237-12](https://code.travail.gouv.fr/code-du-travail/l1237-12) ; [Service-Public F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030), vérifié le 07/12/2026, lus le 25/12/2026).
+- Un salarié qui veut partir pour créer ou reprendre une entreprise peut aussi avoir droit au chômage après une démission, à des conditions strictes : CDI de droit privé, 1 300 jours travaillés dans les 60 mois précédents (1 825 à Mayotte ; l'Unédic parle de 5 ans d'activité continue), conseil en évolution professionnelle sollicité avant de démissionner, projet reconnu réel et sérieux par la commission Transitions Pro, puis inscription à France Travail dans les 6 mois suivant cette validation. S'il démissionne avant la validation, ou si la commission refuse, il n'a pas droit à l'allocation. Après un refus, il a 2 mois à compter de la notification pour exercer un recours et demander un réexamen ([Unédic](https://www.unedic.org/l-assurance-chomage-et-vous/demandeur-d-emploi-ou-salarie/mes-droits-en-fonction-de-mon-parcours/je-demissionne-pour-mener-un-projet-professionnel-ai-je-droit-aux-allocations-chomage), page datée du 11/03/2022 ; [Service-Public F89](https://www.service-public.gouv.fr/particuliers/vosdroits/F89), vérifié le 01/04/2025 ; lus le 25/12/2026).
+- Pour le salarié, règles 2026 : la part égale au minimum légal ou conventionnel est exonérée de cotisations, de CSG-CRDS et d'impôt sur le revenu. Au-delà de ce minimum, la CSG-CRDS est due ; cotisations et impôt restent exonérés jusqu'au plus élevé de deux montants : 2 fois la rémunération brute de l'année précédant la rupture, ou la moitié de l'indemnité. L'exonération de cotisations et de CSG-CRDS s'arrête à 96 120 € (2 PASS) ; celle d'impôt au-delà du minimum, à 288 360 €. Exceptions : s'il peut bénéficier d'une pension de retraite, l'impôt s'applique dès le premier euro, mais les exonérations de cotisations et de CSG-CRDS restent les mêmes ; au-delà de 480 600 € (10 PASS), cotisations et CSG-CRDS portent sur toute l'indemnité ([Service-Public F31539](https://www.service-public.gouv.fr/particuliers/vosdroits/F31539), vérifié le 09/12/2026, lu le 25/12/2026). Les lois de financement de la sécurité sociale et de finances pour 2027, adoptées le 18/12/2026 et déférées au Conseil constitutionnel, ne sont pas promulguées au 25/12/2026 ([dossier de l'Assemblée nationale](https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027), lu le 25/12/2026) : selon des commentaires d'avocats non vérifiés sur le texte officiel, elles réduiraient ces exonérations pour les ruptures prenant effet à partir du 01/01/2027 et, pour l'impôt, dès les indemnités versées en 2026.
+- Une prime annuelle ou exceptionnelle n'entre au prorata dans la moyenne des 3 derniers mois que si elle a été versée pendant cette période ; versée plus tôt, dans les 12 derniers mois, elle ne compte que dans la moyenne des 12 mois ([R1234-4](https://code.travail.gouv.fr/code-du-travail/r1234-4) ; [Service-Public F987](https://www.service-public.gouv.fr/particuliers/vosdroits/F987), vérifié le 20/11/2026 ; lus le 25/12/2026). Tant que la paie n'a pas confirmé son versement, elle ne s'inscrit pas comme acquise dans la convention : comptée à tort, elle engage l'employeur sur un montant trop élevé ; oubliée à tort, elle peut faire passer l'indemnité sous le minimum. Ce point se vérifie sur les bulletins de paie avant la signature.
+- Quand l'ancienneté, un salaire ou la date de départ change, le projet de convention déjà écrit ne se signe plus en l'état : le minimum se recalcule d'abord, puis le document se corrige. Une indemnité inférieure au minimum est un motif de refus de l'homologation ([Service-Public F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030), vérifié le 07/12/2026, lu le 25/12/2026).
+- Une date de départ choisie fixe un dernier jour de réception de la demande : on remonte les 15 jours ouvrables, sans compter le jour de réception, avec report si le délai expire un samedi, un dimanche ou un jour férié ([R1231-1](https://code.travail.gouv.fr/code-du-travail/r1231-1), lu le 25/12/2026). Exemple pour un départ le dimanche 31/10/2027 : demande reçue au plus tard le mardi 12/10/2027 (échéance le vendredi 29/10), donc convention signée au plus tard le 26/09/2027 (rétractation jusqu'au 11/10). Reçue le 13/10, l'échéance tombe le samedi 30/10, est reportée au mardi 02/11 car le lundi 01/11 est férié, et la rupture n'est possible que le 03/11/2027.
+- La convention, signée par les deux parties, fixe la date de rupture ([L1237-13](https://code.travail.gouv.fr/code-du-travail/l1237-13), lu le 25/12/2026) : cette date se convient donc à deux, comme l'indemnité. Si l'un la déplace, même pour respecter les délais, l'accord de l'autre s'obtient avant la signature, de préférence par écrit.
+- Pour un salarié protégé, la rupture conventionnelle est soumise à l'autorisation de l'inspecteur du travail, et non à l'homologation ; elle ne prend effet qu'à partir du lendemain de l'autorisation ([L1237-15](https://code.travail.gouv.fr/code-du-travail/l1237-15), lu le 25/12/2026). Pour un élu du CSE, un représentant syndical au CSE, un représentant de proximité et certains autres mandats, le CSE est consulté avant la signature ; le procès-verbal de sa réunion est joint à la demande. La demande est adressée à l'inspecteur du travail dès le lendemain de la fin du délai de rétractation ; sans réponse dans un délai de 2 mois, elle est considérée comme rejetée ([Service-Public F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030), vérifié le 07/12/2026, lu le 25/12/2026).
+- L'indemnité ne peut pas être inférieure à l'indemnité légale de licenciement ou conventionnelle ([Service-Public F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030), vérifié le 07/12/2026, lu le 25/12/2026), alors que le Code ne vise que l'indemnité légale ([L1237-13](https://code.travail.gouv.fr/code-du-travail/l1237-13), lu le 25/12/2026). Le barème d'une convention collective peut varier avec l'ancienneté : si l'ancienneté est corrigée ou si la date de départ change, la clause se relit dans le texte officiel sur Légifrance, le résumé d'un site privé ne suffisant pas pour arrêter le montant. Le minimum conventionnel ne s'impose pas à toutes les entreprises. L'avenant n° 4 du 18/05/2009 à l'accord interprofessionnel du 11/01/2008 ne lie pas celles qui ne sont pas membres d'une organisation signataire et dont l'activité ne relève pas d'une convention de branche signée par une fédération adhérente : elles ne doivent que le minimum légal ([Cass. soc., 27/06/2018, n° 17-15.948](https://juricaf.org/arret/FRANCE-COURDECASSATION-20180627-1715948), lu le 25/12/2026 sur Juricaf, Légifrance ayant refusé l'accès) : avant de s'en tenir au seul minimum légal, un juriste le confirme.
+- Quand le salarié a été en arrêt de travail pour maladie ou en temps partiel thérapeutique au cours des derniers mois, le salaire de référence est celui des 12 ou des 3 derniers mois qui précèdent l'arrêt ou le temps partiel thérapeutique, et non les mois de paie réduite ([Service-Public F987](https://www.service-public.gouv.fr/particuliers/vosdroits/F987), vérifié le 20/11/2026, lu le 25/12/2026). Les bulletins à réunir sont donc ceux d'avant l'arrêt.
+- Pour le minimum légal, une suspension du contrat ne rompt pas l'ancienneté mais sa durée n'y entre pas ([L1234-11](https://code.travail.gouv.fr/code-du-travail/l1234-11), lu le 25/12/2026) : les mois d'arrêt pour maladie non professionnelle ou pour accident de trajet se retirent, pour le droit comme pour le montant (Cass. soc., 11 mars 2026, n° 24-13.123, publié, d'après [GHR](https://www.ghr.fr/social/actualites/indemnite-legale-de-licenciement-l-arret-pour-accident-de-trajet-n-entre-pas), lu le 25/12/2026). La loi compte pourtant certaines suspensions, qui ne se déduisent pas : en entier, l'arrêt pour accident du travail ou maladie professionnelle (L1226-7) et le congé de maternité ([L1225-24](https://code.travail.gouv.fr/code-du-travail/l1225-24), lu le 25/12/2026) ; pour moitié, le congé parental d'éducation à temps plein ([L1225-54](https://code.travail.gouv.fr/code-du-travail/l1225-54), lu le 25/12/2026). Tout autre congé a sa règle propre, à lire avant de déduire. Une convention collective peut aussi compter la maladie : sa clause se lit avant de déduire. Le barème de R1234-2 s'applique ensuite à l'ancienneté ainsi réduite, en années et mois complets ; sans cette déduction, le minimum est surévalué.
+- Une rupture conventionnelle peut être conclue pendant une suspension du contrat pour maladie, accident du travail ou maladie professionnelle, ou congé de maternité : il n'y a pas à attendre la reprise, et la date de fin convenue n'est pas repoussée par la suspension ([Service-Public F19030](https://www.service-public.gouv.fr/particuliers/vosdroits/F19030) et [fiche employeur F23261](https://entreprendre.service-public.gouv.fr/vosdroits/F23261), vérifiés le 07/12/2026, lus le 25/12/2026). Le consentement doit rester libre : dans ces situations, il est plus facilement contesté.
+- Pour la rétractation, c'est la date d'envoi de la lettre qui compte : envoyée dans les 15 jours calendaires, elle produit ses effets même si l'autre partie la reçoit après le délai, que la rétractation vienne du salarié (Cass. soc., 14 février 2018, n° 17-10.035) ou de l'employeur (Cass. soc., 19 juin 2019, n° 18-22.897, d'après [LégiSocial](https://www.legisocial.fr/jurisprudences-sociales/1017-cas-rupture-conventionnelle-lettre-retractation-produit-effets-recue-delai-legal.html), lu le 25/12/2026). La lettre s'adresse à l'autre partie, pas à l'administration, par un moyen qui prouve la date de réception ([L1237-13](https://code.travail.gouv.fr/code-du-travail/l1237-13), lu le 25/12/2026) : la preuve de dépôt se conserve. À l'inverse, une lettre de l'autre partie reçue après le délai peut encore être valable : sa date d'envoi se vérifie avant de demander l'homologation.
+- Après une rétractation faite dans le délai, la demande d'homologation ne se dépose pas : elle ne se fait qu'en l'absence de rétractation, et la validité de la convention est subordonnée à son homologation ([L1237-14](https://code.travail.gouv.fr/code-du-travail/l1237-14) ; [Service-Public F23261](https://entreprendre.service-public.gouv.fr/vosdroits/F23261), vérifié le 07/12/2026 ; lus le 25/12/2026). Il s'en déduit que la convention ne produit aucun effet : le contrat se poursuit aux mêmes conditions et l'indemnité convenue n'est pas due. Une nouvelle rupture conventionnelle suppose de reprendre la procédure depuis l'entretien.
 
 ## Pièges fréquents
 
@@ -127,21 +238,9 @@ La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** (les outils la donnent).
-2. **Ne jamais inventer** : dire ce qui manque ou ce qui est incertain.
+1. Toute règle ou tout chiffre affirmé s'appuie sur une **source datée** (les outils la donnent).
+2. **Rien d'inventé** : ce qui manque ou ce qui est incertain est dit comme tel.
 3. **Prévenir** quand une règle vient de changer (champ `prudence` des outils).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de
-bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -154,7 +253,7 @@ fiches `contrat-travail-fr`, `rupture-periode-essai-fr` et `licenciement-employe
 | `delais_rh_calculer` (`rupture_conventionnelle`) | Fin de la rétractation, dépôt au plus tôt, fin de l'instruction, date de rupture au plus tôt | Une date de signature est prévue ou connue |
 | `indemnites_calculer` (`indemnite_legale`, `motif: rupture_conventionnelle`) | Ancienneté, salaire de référence, indemnité minimale, contrôle du montant convenu, contribution patronale sur la part exonérée fournie | Les salaires sont connus |
 | `convention_collective` (nom servi : `originskill_convention_collective`) | Retrouver la convention collective de l'employeur (IDCC) et lire le texte daté de la clause d'indemnité (`theme: rupture_conventionnelle`), l'indemnité conventionnelle pouvant dépasser le minimum légal. IDCC lu en direct (DSN, en retard de plusieurs mois) ou fourni par le client ; intitulé et texte ne sortent qu'une fois vérifiés par la veille sur KALI, sinon IDCC, lien KALI et manquant, jamais devinés | Une clause conventionnelle s'applique ou peut s'appliquer, ou le client ne sait pas quelle convention le lie |
-| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, renvoyer vers le texte de la convention sur Légifrance (liste des IDCC) sans citer d'article de mémoire.** |
+| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le texte de la convention se lit sur Légifrance (liste des IDCC) ; aucun article n'est cité de mémoire.** |
 | `parametres_sociaux` (nom servi : `originskill_parametres_sociaux`) | Lire le PASS de l'année de la rupture et chiffrer 2 PASS (exonération de cotisations) et 10 PASS (assujettissement total) sur l'indemnité (`multiples_pass`). Seule une valeur vérifiée sort un chiffre (SMIC 2026 et PASS 2026, vérifiés le 29/09/2026) ; une valeur non vérifiée sort en manquant avec le lien officiel, sans chiffre ; ne rend ni taux de cotisation ni coût employeur | Un seuil ou un plancher exprimé en SMIC ou en PASS doit être chiffré |
 
 Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `prudence` /
@@ -163,16 +262,16 @@ Chaque outil répond sous la forme unique `resultat` / `regles` / `manquant` / `
 
 ## Quatre usages
 
-| Usage | Attitude | Outils |
+| Usage | Ce qui sert | Outils |
 | --- | --- | --- |
-| Question simple (« délai de rétractation ? ») | Répondre avec la règle et sa source | `delais_rh_calculer` si un calcul aide |
-| Objectif précis (« combien ça nous coûte ? ») | Vérifier les risques, calculer, restituer le minimum, le coût et ce qui manque | les trois |
-| Suivre une méthode (« organise la rupture ») | Proposer le calendrier à rebours puis le chiffrage | selon l'étape |
-| Explorer (« le salarié aura-t-il le chômage ? ») | Conversation libre, faits justes et sourcés | outils seulement s'ils aident |
+| Question simple (« délai de rétractation ? ») | La règle du calendrier ou de l'indemnité | `delais_rh_calculer` si un calcul aide |
+| Objectif précis (« combien ça nous coûte ? ») | Les risques, l'indemnité minimale, le coût employeur et ce qui manque pour les établir | les trois |
+| Suivre une méthode (« organise la rupture ») | Le calendrier à rebours et le chiffrage | selon l'étape |
+| Explorer (« le salarié aura-t-il le chômage ? ») | Les connaissances de la fiche, justes et sourcées (par exemple les règles de chômage d'« À connaître aussi ») | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 

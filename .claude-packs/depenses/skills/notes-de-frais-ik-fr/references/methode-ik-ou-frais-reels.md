@@ -13,7 +13,7 @@ professionnel. Ce sont les kilomètres de l'année qui font pencher la comparais
 
 1. **Chiffrer le barème** avec l'outil : véhicule (puissance fiscale, électrique ou non), déplacements de l'année, cumul annuel. Lire le montant du barème dans le bilan du véhicule.
 2. **Chiffrer les frais réels** avec les chiffres de la personne : carburant, entretien, assurance, amortissement ou loyer du véhicule, au prorata des kilomètres professionnels sur le total annuel. L'outil ne connaît
-   pas ces coûts : la personne les donne, le LLM additionne.
+   pas ces coûts : la personne les donne, l'assistant additionne.
 3. **Comparer** les deux montants et dire l'écart. Le barème couvre aussi la dépréciation : un véhicule neuf et cher peut faire pencher vers les frais réels, un gros kilométrage vers le barème. Ne pas annoncer de
    règle générale.
 4. **Vérifier les effets** : les frais réels exigent des justificatifs au nom de l'entreprise pour la TVA ; le barème n'ouvre aucune TVA récupérable.

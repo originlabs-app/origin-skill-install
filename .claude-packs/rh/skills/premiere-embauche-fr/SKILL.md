@@ -4,7 +4,106 @@ description: "Embaucher mon premier salarié. Méthode professionnelle français
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 23/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Convention collective : elle peut imposer un essai plus court, une meilleure mutuelle, un préavis plus long ou un salaire minimum ; à lire avant de signer.
+- Salarié déjà en poste sans DPAE : déclaration en retard, à faire sans attendre.
+- Essai signé après la prise de poste : il risque d'être écarté, et sa rupture jugée licenciement sans cause réelle et sérieuse.
+- Essai prévu : contrat ou lettre d'engagement à signer et dater avant le début du travail.
+- CDI, ouvrier ou employé : essai de 2 mois au plus, 4 avec renouvellement.
+- CDI, agent de maîtrise ou technicien : essai de 3 mois au plus, 6 avec renouvellement.
+- CDI, cadre : essai de 4 mois au plus, 8 avec renouvellement.
+- Renouvellement de l'essai : une seule fois, si un accord de branche étendu le prévoit, si le contrat l'écrit et si le salarié l'accepte par écrit pendant l'essai initial ; sinon, il garde sa durée initiale.
+- Cadre ou assimilé : la mutuelle ne suffit pas ; l'employeur paie seul une prévoyance de 1,50 % du salaire sous le plafond de la sécurité sociale, d'abord pour le décès.
+- Décès d'un cadre sans contrat de prévoyance : l'employeur doit aux ayants droit trois plafonds annuels, soit 144 180 € pour un décès en 2026, 146 700 € en 2027.
+- Mutuelle du cadre : la part patronale peut compter dans le 1,50 %, sauf s'il est dispensé de mutuelle.
+- Branche du cadre : son accord peut fixer un autre taux ; à lire avant de souscrire.
+- CDD de six mois au plus : un jour d'essai par semaine entière, 14 jours au plus.
+- CDD de plus de six mois : un jour d'essai par semaine entière, un mois au plus.
+- Stage de fin d'études suivi d'une embauche dans les trois mois : sa durée réduit l'essai, de moitié au plus si le poste ne correspond pas au stage.
+- CDD suivi d'un CDI dans la même entreprise : sa durée se déduit de l'essai.
+- Poste à risques particuliers : examen médical d'aptitude avant l'affectation.
+- Travail de nuit, moins de 18 ans ou agents biologiques du groupe 2 : visite d'information et de prévention avant l'affectation.
+- Autres postes : visite d'information dans les trois mois de la prise de poste.
+- Salarié déjà couvert par une mutuelle : dispense s'il la demande et la justifie ; sans demande, l'affiliation est due.
+- Mutuelle individuelle en cours à l'embauche, même celle d'un parent ou du conjoint qui le couvre : dispense sur demande, jusqu'à la prochaine échéance du contrat seulement.
+- CDD de moins de 3 mois : dispense de mutuelle sur demande, avec preuve d'une couverture responsable.
+
+## Ce qui vient de changer
+- Salaire au SMIC : 12,51 € brut l'heure depuis le 01/12/2026, soit 1 897,35 € par mois à 35 heures.
+- Salaire promis avant le 01/12/2026 : à relever avant la signature s'il est sous le SMIC ou sous le minimum conventionnel.
+- Salaire payé sous le SMIC : amende de 1 500 € et dommages et intérêts.
+- Embauche sans DPAE : pénalité de 1 317 € par salarié depuis le 01/12/2026 (1 305 € du 01/06 au 30/11/2026).
+- Entretien de parcours professionnel : dans l'année suivant l'embauche, puis tous les quatre ans.
+
+## Les pièges
+- « Il vient une journée à l'essai, on signera après. » Tenir le poste est du travail : DPAE avant, contrat et salaire dès la première heure.
+- Vrai test avant embauche : épreuve très courte, hors des conditions normales d'emploi, non payée sauf disposition conventionnelle.
+- Employeur qui rompt avant 8 jours de présence un essai d'au moins une semaine : prévenir 24 heures avant. Essai plus court : pas de délai légal.
+- Employeur qui rompt l'essai entre 8 jours et 1 mois de présence : prévenir 48 heures avant.
+- Employeur qui rompt l'essai après 1 mois de présence : prévenir deux semaines avant.
+- Employeur qui rompt l'essai après 3 mois de présence : prévenir un mois avant.
+- Prévenance qui dépasse la fin de l'essai : le contrat s'arrête au plus tard le dernier jour de l'essai, renouvellement compris.
+- Prévenance non effectuée : sauf faute grave, indemnité égale aux salaires et avantages perdus, congés payés compris.
+- Essai de plus de trois mois : mieux vaut décider la veille des trois mois de présence, tant que deux semaines suffisent.
+- Trois mois de présence dépassés : prévenir un mois avant la fin de l'essai évite l'indemnité ; la rupture reste possible jusqu'au dernier jour.
+- « Mon code APE donne ma convention. » C'est l'activité principale réelle qui décide.
+- « Aucune convention à mon SIREN, donc aucune. » Une entreprise sans salarié est souvent absente des fichiers publics.
+- « La convention permet un essai plus long. » En CDI, elle peut seulement raccourcir le plafond légal.
+- « Quatre mois depuis le 2 novembre finissent le 2 mars. » L'essai finit le 1er mars à minuit.
+- « Paie versée en février, DSN en mars. » Le mois travaillé compte : embauche le 11 janvier 2027, première DSN le 15 février.
+- « La DSN est due le 5. » Sous 50 salariés, c'est le 15 du mois suivant.
+- DSN due un samedi, un dimanche ou un jour férié : reportée au jour ouvrable suivant.
+- « La mutuelle commence après l'essai. » Elle est due dès le premier jour.
+- « Un temps partiel de 15 heures ou moins dispense de mutuelle. » Il faut aussi un accord ou une décision de l'employeur prévoyant le versement santé.
+- « Le document unique commence à onze salariés. » Il est dû dès le premier.
+- Document unique à partir de onze salariés : mise à jour au moins chaque année.
+- Conjoint qui travaille régulièrement sans rémunération ni statut déclaré : il devient automatiquement conjoint salarié.
+- Salarié citoyen de l'Union européenne : aucun titre de travail nécessaire.
+
+## Ce qu'on oublie de lui dire
+- DPAE : à faire à l'Urssaf dans les 8 jours avant l'embauche, toujours avant la prise de poste.
+- DPAE omise volontairement : jusqu'à trois ans de prison et 45 000 € d'amende, 225 000 € pour une société.
+- DPAE omise, même sans intention : amende de 1 500 € et cotisations régularisées.
+- Rupture après un travail dissimulé : six mois de salaire dus au salarié.
+- Salarié sans numéro de sécurité sociale : DPAE possible avec un numéro technique temporaire.
+- Employeur qui utilise le TESE : la DPAE y est intégrée.
+- CDD sans écrit ou sans motif précis : réputé CDI.
+- CDD : à transmettre dans les deux jours ouvrables après l'embauche, sous peine d'une amende de 3 750 €.
+- CDD transmis en retard : jusqu'à un mois de salaire pour le salarié.
+- Mutuelle à créer : accord collectif ou, à défaut, décision unilatérale avec information écrite des salariés.
+- Cotisation de mutuelle : l'employeur paie au moins la moitié.
+- Service de santé au travail : adhérer avant la DPAE, qui en demande les coordonnées.
+- Examens médicaux d'embauche non organisés : amende de 1 500 €.
+- Essentiel du poste par écrit : au plus tard le 7e jour calendaire, jour d'embauche compris.
+- Congés, formation, rupture, convention et prévoyance : information écrite au plus tard un mois après l'embauche.
+- Document unique absent ou pas à jour : contravention de 5e classe.
+- Registre du personnel : obligatoire dès le premier salarié.
+- Affichages oubliés : lieu où consulter le document unique, nom de l'inspecteur du travail, service contre les discriminations (09 69 39 00 00).
+- Congés payés : période annoncée deux mois avant son ouverture.
+- Temps partiel sans contrat écrit (durée, répartition) : présumé temps plein, rappel de salaire possible sauf preuve de l'employeur.
+
+---
+
+## La méthode complète
 
 # Embaucher mon premier salarié
 
@@ -32,8 +131,8 @@ stagiaire, le particulier employeur, la fonction publique ; le salarié étrange
 
 ## Les faits qui décident du plan
 
-Sept faits décident du plan. Les connaître, sinon donner le plan pour ce que l'on sait (les plafonds des
-trois catégories, les délais en durée) et poser la question de ce qui manque **en fin de réponse**.
+Sept faits décident du plan. Même quand l'un d'eux manque, les plafonds des trois catégories et les délais en durée
+restent connus.
 
 - **Le premier jour de travail** (la prise effective du poste) : il ancre toutes les dates. Sans lui, les
   délais sont donnés en durée, pas en date.
@@ -92,7 +191,7 @@ autres suivent : informations écrites à 7 jours et à 1 mois, visite d'informa
   moitié par l'employeur, garanties au moins égales au panier de soins minimal (article L911-7 du Code de la
   sécurité sociale ; Service Public, page vérifiée le 20/01/2026). Une convention de branche peut imposer
   plus. Un salarié peut demander à être dispensé dans des cas listés (CDD ou mission dont la couverture dure moins de 3 mois, renouvellement compris, avec une
-  couverture responsable ; déjà couvert par ailleurs), avec justificatif : la dispense ne se présume pas. **À trois mois exactement**, le Code
+  couverture responsable ; déjà couvert par ailleurs, même par le contrat d'un parent ou du conjoint), avec justificatif : la dispense ne se présume pas. Si cette couverture est un contrat individuel, la dispense ne vaut que jusqu'à sa prochaine échéance ([Service Public, fiche F20740](https://www.service-public.gouv.fr/particuliers/vosdroits/F20740), lu le 25/12/2026). **À trois mois exactement**, le Code
   écrit « inférieure » à trois mois ([L911-7, III](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031686110)) et le Bulletin officiel de la Sécurité
   sociale admet trois mois compris pour le versement santé (§ 840, lu le 22/12/2026) : garder la demande écrite et le justificatif, sans dire la dispense acquise. Un temps
   partiel de 15 heures ou moins ne donne pas ce droit à lui seul : il faut un accord ou une décision de l'employeur qui prévoie le versement santé (L911-7-1, III). Sans contrat collectif, il se met en place par accord collectif ou, à défaut, par
@@ -150,8 +249,7 @@ notent quand ils surviennent (D1221-25). Les mentions se gardent **cinq ans apr�
   mois après : droit à la formation, congés payés, procédure de rupture, convention collective et accords
   applicables, régimes de retraite et de prévoyance, contrats de santé et de prévoyance (article R1221-35).
   À l'embauche, le salarié est aussi informé de son entretien de parcours professionnel.
-- *Visite d'information et de prévention.* Dans un délai qui n'excède pas **trois mois à compter de la
-  prise effective du poste** (article R4624-10). Pour un poste à risques particuliers, un examen médical
+- *Visite d'information et de prévention.* Dans un délai qui n'excède pas **trois mois à compter de la prise effective du poste** (article R4624-10), sauf pour un travailleur de nuit, un salarié de moins de 18 ans (article R4624-18) ou un salarié exposé à des agents biologiques du groupe 2 (article R4426-7), pour qui elle précède l'affectation au poste. Pour un poste à risques particuliers, un examen médical
   d'aptitude précède l'affectation. Ne pas organiser les examens médicaux d'embauche : amende de 1 500 €
   (Service Public, page vérifiée le 01/06/2026).
 - *Entretien de parcours professionnel.* Au cours de la première année suivant l'embauche, puis tous les
@@ -176,8 +274,8 @@ notent quand ils surviennent (D1221-25). Les mentions se gardent **cinq ans apr�
 
 Ces durées sont **impératives** : une convention collective ou le contrat peut prévoir plus court, jamais
 plus long (article L1221-22). Le renouvellement est possible **une seule fois**, seulement si un accord de
-branche étendu le prévoit et si le contrat l'écrit (article L1221-21). Un stage de fin d'études suivi d'une
-embauche dans les trois mois, ou un CDD précédent, se déduit de l'essai. La fin se compte de quantième à
+branche étendu le prévoit, si le contrat l'écrit (article L1221-21) et si le salarié donne son accord écrit pendant l'essai initial (Service Public, fiche F1643). Un stage de fin d'études suivi d'une
+embauche dans la même entreprise dans les trois mois se déduit en entier de l'essai si le poste correspond aux activités du stage. Sinon, il réduit l'essai de moitié au plus, sauf accord collectif plus favorable. Un CDD suivi d'un CDI dans la même entreprise se déduit aussi de l'essai. La fin se compte de quantième à
 quantième : 4 mois depuis le 02/11/2026 finissent le 01/03/2027 à minuit. L'essai d'un CDD a son plafond :
 un jour par semaine entière de contrat, sans dépasser deux semaines (14 jours) si le CDD dure six mois au
 plus, ni **un mois** dans les autres cas (article L1242-10). Le plafond est le plus petit des deux : un CDD
@@ -191,6 +289,21 @@ l'ouverture de la DPAE le dimanche 25/10, les informations écrites le dimanche 
 dimanche 15/11, lue au lundi 16/11, et la date limite du mois de l'embauche au 01/11 (dimanche et jour de
 la Toussaint). Ces décalages, ces fériés et ces fins d'essai ne se tiennent pas de tête.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Exception au délai de trois mois : pour un travailleur de nuit au sens de l'article L3122-5 (au moins trois heures de nuit au moins deux fois par semaine, ou un nombre minimal d'heures de nuit sur une période de référence) et pour tout salarié de moins de 18 ans, la visite d'information et de prévention a lieu avant l'affectation au poste ([article R4624-18](https://code.travail.gouv.fr/code-du-travail/r4624-18), lu le 25/12/2026 ; confirmé par [Service Public, fiche F34061](https://www.service-public.gouv.fr/particuliers/vosdroits/F34061), vérifiée le 20/10/2025). Même règle pour un salarié exposé à des agents biologiques du groupe 2 ([article R4426-7](https://code.travail.gouv.fr/code-du-travail/r4426-7), lu le 25/12/2026).
+- Un CDD est transmis au salarié au plus tard dans les deux jours ouvrables suivant l'embauche ([article L1242-13](https://code.travail.gouv.fr/code-du-travail/l1242-13)). Le seul retard n'entraîne pas la requalification en CDI mais ouvre droit à une indemnité d'un mois de salaire au plus ([article L1245-1](https://code.travail.gouv.fr/code-du-travail/l1245-1)), et ne pas transmettre le contrat dans ce délai est puni d'une amende de 3 750 €, portée à 7 500 € avec six mois d'emprisonnement en cas de récidive ([article L1248-7](https://code.travail.gouv.fr/code-du-travail/l1248-7)). Sans écrit ou sans définition précise du motif, le CDD est réputé conclu pour une durée indéterminée (article L1242-12) ; [Service Public, fiche F36](https://www.service-public.gouv.fr/particuliers/vosdroits/F36), vérifiée le 21/08/2026, lu le 25/12/2026.
+- Le conjoint, partenaire de Pacs ou concubin qui travaille régulièrement et activement dans l'entreprise doit avoir un statut déclaré par le chef d'entreprise (collaborateur, associé ou salarié ; le conjoint d'un micro-entrepreneur ne peut pas être conjoint salarié) ; s'il y travaille sans rémunération ni statut choisi, il est automatiquement considéré comme conjoint salarié. En société, le statut de collaborateur est réservé au conjoint du gérant associé unique ou majoritaire d'une SARL ou d'une SELARL. Ce statut dure cinq ans au plus, toutes périodes et entreprises confondues, puis bascule vers celui de salarié faute d'autre déclaration ; pour les statuts les plus anciens, la fiche fixe la limite au 31/12/2026, ou à 67 ans pour une personne née en 1964 ou avant ([Service Public, fiche F32266](https://entreprendre.service-public.gouv.fr/vosdroits/F32266), vérifiée le 01/12/2026, lu le 25/12/2026 ; code de commerce, articles L121-4 à L121-8, cités par la fiche). La loi de financement de la Sécurité sociale pour 2027 étend cette dérogation d'âge aux personnes nées avant le 1er janvier 1970. Adoptée le 18/12/2026, elle n'est ni promulguée ni publiée au 25/12/2026, le Conseil constitutionnel ayant été saisi le 21/12/2026 ([dossier législatif](https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027), lu le 25/12/2026 ; mesure connue par [Juritravail](https://www.juritravail.com/Actualite/projet-de-loi-de-financement-de-la-securite-sociale-plfss-2027-quest-il-prevu/Id/378605), texte adopté non relu). Pour un conjoint né de 1965 à 1969, la règle applicable au 01/01/2027 dépend donc de la publication de cette loi.
+- L'omission intentionnelle de la DPAE est un travail dissimulé (article L8221-5), puni de trois ans d'emprisonnement et de 45 000 € d'amende pour une personne physique ([article L8224-1](https://code.travail.gouv.fr/code-du-travail/l8224-1)) et de 225 000 € d'amende pour une société ([Service Public, fiche F23107](https://entreprendre.service-public.gouv.fr/vosdroits/F23107), vérifiée le 01/06/2026). Si la relation de travail est rompue, le salarié ainsi employé a droit à une indemnité forfaitaire égale à six mois de salaire ([article L8223-1](https://code.travail.gouv.fr/code-du-travail/l8223-1)) ; textes lus le 25/12/2026.
+- L'article L1221-23 ne fixe pas le moment de la signature ; le geste sûr est de faire signer et dater le contrat ou la lettre d'engagement qui stipule l'essai avant le début du travail, avec un exemplaire signé conservé par l'employeur ([article L1221-23](https://code.travail.gouv.fr/code-du-travail/l1221-23), lu le 25/12/2026 ; [Service Public, fiche F1643](https://www.service-public.gouv.fr/particuliers/vosdroits/F1643), vérifiée le 12/08/2026 : l'essai ne s'applique que s'il est prévu au contrat ou à la lettre d'engagement). Si l'essai est écarté, le contrat est ferme dès le premier jour et une « rupture d'essai » s'expose à être jugée comme un licenciement sans cause réelle et sérieuse. La cour d'appel de Nîmes l'aurait jugé ainsi le 2 décembre 2025 (n° 24/01903) pour un contrat signé 11 jours après la prise de poste, d'après le seul [commentaire de Me Labrugère](https://www.labrugere-avocat-lyon.fr/non-classe/la-signature-dune-periode-dessai-apres-lembauche/), lu le 25/12/2026 : arrêt non relu, non retrouvé sur une source officielle, pourvoi éventuel inconnu. La solution n'est pas isolée : pour la Cour de cassation, l'essai se fixe dès l'engagement du salarié ([28 juin 2000, n° 98-45.182](https://juricaf.org/arret/FRANCE-COURDECASSATION-20000628-9845182)), et elle a statué en ce sens pour des contrats signés après la prise de poste ([25 janvier 2006, n° 04-45.429](https://juricaf.org/arret/FRANCE-COURDECASSATION-20060125-0445429) ; [31 octobre 2007, n° 06-44.048](https://juricaf.org/arret/FRANCE-COURDECASSATION-20071031-0644048)) ; arrêts lus sur Juricaf le 25/12/2026.
+- Un essai professionnel (test avant embauche) est une épreuve de très courte durée, réalisée avant toute embauche, qui ne constitue pas une période d'emploi et se déroule hors des conditions normales d'emploi des salariés ; il n'est en principe pas rémunéré, sauf disposition conventionnelle ([ministère du Travail, la période d'essai](https://code.travail.gouv.fr/fiche-ministere-travail/la-periode-dessai) ; [Service Public, fiche F309](https://www.service-public.gouv.fr/particuliers/vosdroits/F309), vérifiée le 20/02/2026 ; lu le 25/12/2026). Tenir le poste ou servir la clientèle pendant une ou plusieurs journées n'est pas un test mais du travail : il faut une DPAE avant la prise de poste, un contrat et un salaire dès la première heure, faute de quoi l'employeur s'expose aux sanctions du défaut de DPAE et du travail dissimulé décrites plus haut.
+- Le SMIC a été relevé hors du calendrier habituel : depuis le 1er décembre 2026, il est de 12,51 € brut l'heure, soit 1 897,35 € brut par mois à 35 heures, contre 12,31 € et 1 867,02 € auparavant (décret n° 2026-1082 du 25 novembre 2026 ; [Service Public, fiche F2300](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), vérifiée le 01/12/2026 ; [DREETS Normandie](https://normandie.dreets.gouv.fr/Revalorisation-annuelle-du-SMIC-au-1er-decembre-2026) ; lu le 25/12/2026). Un salaire négocié ou promis avant cette date se compare de nouveau à ce montant, et au minimum conventionnel s'il est plus élevé, avant la signature : s'il est en dessous, il se relève, car payer sous le SMIC expose à une amende de 1 500 € et à des dommages et intérêts selon la même fiche.
+- Une DSN déposée en retard entraîne une pénalité de 60 € par salarié et par mois de retard, tout mois entamé comptant en entier, calculée sur l'effectif de la dernière DSN transmise ; l'oubli d'un salarié coûte le même montant, sauf régularisation dans les 30 jours ; pour un retard de 5 jours au plus, la pénalité est plafonnée à 6 008 € par entreprise, une seule fois par année civile ([Service Public, fiche F34059](https://entreprendre.service-public.gouv.fr/vosdroits/F34059), vérifiée le 04/05/2026, lu le 25/12/2026). L'article R243-12 du Code de la sécurité sociale fixe la pénalité à 1,5 % et son plafond à 150 % du plafond mensuel de la sécurité sociale : les montants en euros suivent donc ce plafond. La page Urssaf n'a pas pu être ouverte. La première paie se prépare donc assez tôt pour que la personne qui établit la DSN ait les éléments avant le 15.
+- L'employeur qui rompt un essai d'au moins une semaine prévient le salarié 24 heures avant en dessous de 8 jours de présence, 48 heures entre 8 jours et 1 mois, deux semaines après 1 mois et un mois après 3 mois de présence ([article L1221-25](https://code.travail.gouv.fr/code-du-travail/l1221-25) ; [Service Public, fiche F1643](https://www.service-public.gouv.fr/particuliers/vosdroits/F1643), vérifiée le 12/08/2026 ; lu le 25/12/2026). Ce délai ne prolonge jamais l'essai, renouvellement compris : le contrat s'arrête au plus tard le dernier jour de l'essai et, sauf faute grave, la part de délai non effectuée est due en indemnité égale aux salaires et avantages que le salarié aurait perçus, indemnité de congés payés comprise. Pour un essai de plus de trois mois, la date utile pour décider n'est donc pas la fin de l'essai : c'est la veille des trois mois de présence, tant que deux semaines suffisent, puis un mois avant la fin de l'essai. Passé cette date, la rupture reste possible jusqu'au dernier jour de l'essai, avec l'indemnité.
+- Une nouvelle visite d'information et de prévention n'est pas requise quand le salarié en a eu une dans les cinq ans précédant l'embauche, à trois conditions cumulées : emploi identique présentant des risques d'exposition équivalents, dernière attestation de suivi ou dernier avis d'aptitude entre les mains du professionnel de santé, aucun avis d'inaptitude ni mesure individuelle d'aménagement du poste sur ces cinq années ([article R4624-15](https://code.travail.gouv.fr/code-du-travail/r4624-15) ; [Service Public, dispense de visite d'embauche](https://code.travail.gouv.fr/fiche-service-public/un-salarie-peut-il-etre-dispense-de-la-visite-medicale-dembauche), mise à jour le 11/06/2026 ; lu le 25/12/2026). Le délai tombe à trois ans pour un travailleur handicapé, un titulaire d'une pension d'invalidité ou un travailleur de nuit. L'employeur demande donc l'attestation au salarié et la transmet au service de santé au travail, sans décider seul de la dispense.
+- Pour un cadre ou un assimilé cadre, la complémentaire santé ne suffit pas : l'employeur verse, à sa charge exclusive, une cotisation de prévoyance égale à 1,50 % de la part du salaire inférieure au plafond de la sécurité sociale, affectée par priorité au décès (article 1 de l'accord national interprofessionnel du 17 novembre 2017, cité par [CMS Francis Lefebvre](https://cms.law/fr/fra/a-la-une/obligation-de-versement-du-1-5-ta-en-prevoyance-pour-les-cadres-la-cour-de-cassation-se-prononce-pour-la-premiere-fois) et [AG2R La Mondiale](https://www.ag2rlamondiale.fr/culture-branches/reperes-pour-negocier/obligations-a-respecter/conseil-obligation-de-cotisation-pour-les-cadres-1-50-ta), lu le 25/12/2026 ; accord non relu sur Légifrance). Sans contrat, le décès du cadre oblige l'employeur à verser aux ayants droit trois fois le plafond annuel en vigueur au jour du décès, soit 144 180 € pour un décès en 2026 et 146 700 € en 2027 (plafond annuel de 48 060 €, puis 48 900 € par arrêté du 18/11/2026 : [Service Public](https://www.service-public.gouv.fr/particuliers/actualites/A15386)). La part patronale de la complémentaire santé peut compter dans le 1,50 % (Cour de cassation, chambre sociale, 30 mars 2022, n° 20-15.022, d'après le commentaire CMS), sauf pour un cadre dispensé de la santé, et un accord de branche peut fixer un taux différent : la convention collective se lit avant de souscrire.
+- Le contrat à temps partiel est obligatoirement écrit. Il mentionne la qualification, la rémunération, la durée hebdomadaire ou mensuelle, sa répartition entre les jours de la semaine ou les semaines du mois, les cas et la nature des modifications possibles de cette répartition, la façon dont les horaires de chaque journée sont communiqués par écrit et les limites des heures complémentaires ; la répartition n'est pas exigée dans l'aide à domicile ni sous un accord collectif d'aménagement du temps de travail ([article L3123-6](https://code.travail.gouv.fr/code-du-travail/l3123-6) ; [Service Public, fiche F32428](https://www.service-public.gouv.fr/particuliers/vosdroits/F32428), vérifiée le 19/11/2026 ; lu le 25/12/2026). Sans écrit fixant la durée et, quand elle est exigée, sa répartition, l'emploi est présumé à temps complet, ce qui expose à un rappel de salaire sur la base d'un temps plein. L'employeur n'écarte cette présomption qu'en prouvant à la fois la durée exacte convenue et que le salarié pouvait prévoir son rythme de travail sans devoir se tenir constamment à sa disposition. Tout avenant modifiant la durée ou sa répartition doit aussi être écrit ([Cour de cassation, chambre sociale, 8 février 2023, n° 21-15.863](https://juricaf.org/arret/FRANCE-COURDECASSATION-20230208-2115863), lu sur Juricaf le 25/12/2026). L'absence d'écrit comportant la durée, la répartition quand elle est exigée et les limites des heures complémentaires est aussi punie d'une amende de cinquième classe par salarié concerné ([article R3124-5](https://code.travail.gouv.fr/code-du-travail/r3124-5), lu le 25/12/2026).
+
 ## Pièges fréquents
 
 - **DPAE trop tôt ou trop tard.** Plus de 8 jours avant l'embauche, elle n'est pas possible ; après la prise
@@ -199,7 +312,7 @@ la Toussaint). Ces décalages, ces fériés et ces fins d'essai ne se tiennent p
   jour, sauf dispense demandée par le salarié et justifiée.
 - **Un essai non écrit, trop long ou renouvelé sans accord de branche.** Il n'existe pas, ou il est
   raccourci : le contrat écrit doit le prévoir expressément.
-- **Oublier de déduire un stage ou un CDD précédent** de la période d'essai.
+- **Oublier de déduire un stage ou un CDD précédent dans la même entreprise** de la période d'essai.
 - **Identifier la convention collective par le seul code APE.** C'est l'activité principale réelle qui
   décide ; une convention oubliée fait perdre un essai plus court, des garanties ou un préavis.
 - **Oublier le registre du personnel** ou les affichages, que l'inspection du travail contrôle en premier.
@@ -229,24 +342,10 @@ revenir en arrière. Trois exemples datés et calculés : [Exemples calculés](r
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : le plan la donne pour chaque étape ;
-   ce qui n'a pas été relu en ligne le dit.
-2. **Ne jamais inventer** : dire ce qui manque (convention collective, catégorie, durée d'essai, effectif) et
-   ce qui n'est pas relevé (régimes particuliers de la visite médicale, dispenses de la complémentaire
-   santé).
+1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** : le plan la donne pour chaque étape ; ce qui n'a pas été relu en ligne le dit.
+2. **Ne jamais inventer** : ni ce qui manque (convention collective, catégorie, durée d'essai, effectif), ni ce qui n'est pas relevé (régimes particuliers de la visite médicale, dispenses de la complémentaire santé).
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand
-la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Outils (description ouverte)
 
@@ -259,7 +358,7 @@ calculs d'embauche et d'essai de `delais_rh_calculer`) et avec le calcul des éc
 | `delais_rh_calculer` (calculs `embauche`, `essai`) | La prévenance d'une rupture d'essai et la fin d'essai d'une durée donnée | Pour aller plus loin que le plan, ou rompre l'essai |
 | `situation_verifier` (bloc `essai`) | Contrôler une durée d'essai, son renouvellement et la déduction d'un stage ou d'un CDD précédent | Dès qu'un stage, un CDD précédent ou un renouvellement entre en jeu |
 | `convention_collective` (nom servi : `originskill_convention_collective`) | L'IDCC par le SIREN ou un IDCC donné, et le texte daté d'une clause (essai, préavis) | Quand la convention est à identifier ou à lire |
-| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, renvoyer vers le texte de la convention sur Légifrance (liste des IDCC) sans citer d'article de mémoire.** |
+| `convention_article` (nom servi : `originskill_convention_article`) | Lire dans LA convention collective du client (IDCC connu) le texte des articles d'un thème (`theme` : `periode_essai`, `preavis`, `indemnite_licenciement`, `rupture_conventionnelle`, `salaires_minima`, `duree_travail`, `conges`, `depart_retraite`, `maladie`), cité tel quel avec son identifiant KALIARTI, son numéro et sa date de version, jamais résumé comme une règle ; articles repérés par l'intitulé des sections, applicabilité non jugée (avenants, version à la date des faits, comparaison avec le Code du travail à faire avec le client) | Après `convention_collective`, quand une clause conventionnelle doit être lue. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le texte de la convention se lit sur Légifrance (liste des IDCC) ; aucun article n'est cité de mémoire.** |
 | `echeances_diverses` (`dsn_cotisations`, nom servi : `originskill_echeances_diverses`) | Les échéances mensuelles de la DSN suivantes | Après la première DSN |
 | `article_texte` (nom servi : `originskill_article_texte`) | Lire le texte officiel d'un article cité | Quand la personne veut vérifier une règle |
 
@@ -277,8 +376,8 @@ Lire la réponse : `resultat.reponse` porte la synthèse en quelques phrases **e
 étapes par ordre de date, chacune avec sa `date_limite`, sa `nature_de_la_date` (`legale`, `calculee` ou
 `repere`), son `statut` (à venir, à faire maintenant, dernier jour, date passée), ses `sources` et ce qu'il
 y a à faire ; `resultat.essai` donne le plafond de chaque catégorie et la fin d'essai (si la durée stipulée dépasse le plafond légal, `depasse_le_plafond` est vrai et `resultat.reponse` commence par dire que la date de fin n'est pas valable : ne jamais la reprendre comme une date à inscrire au contrat) ; `resultat.dsn` donne
-la première DSN (mois déclaré, date limite) ; `hypotheses` se dit, `manquant` devient la question à
-poser, `prudence` se dit une fois. Chaque appel répond sous la forme unique `resultat` / `regles` /
+la première DSN (mois déclaré, date limite) ; `hypotheses` donne ce que le calcul a supposé, `manquant` les faits qui lui
+manquent, `prudence` les points de vigilance, dont les règles qui viennent de changer. Chaque appel répond sous la forme unique `resultat` / `regles` /
 `manquant` / `prudence` / `garanti`.
 
 Le plan calcule des dates et un ordre ; il ne rédige aucun contrat, ne déclare rien à l'Urssaf et n'envoie
@@ -288,14 +387,14 @@ rien. La DPAE, le contrat, l'adhésion et l'inscription au registre restent à l
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« quelle période d'essai pour un cadre ? ») | Répondre avec la règle et sa source ; donner les trois catégories si elle manque | `premiere_embauche_plan` si une date est donnée |
-| Objectif précis (« j'embauche le 2 novembre, que dois-je faire ? ») | Appeler le plan tout de suite, rendre la réponse d'abord (ce qui est à faire maintenant, les dates clés), puis les étapes ; poser la question de la convention en fin de réponse | `premiere_embauche_plan` |
+| Question simple (« quelle période d'essai pour un cadre ? ») | La durée dépend de la catégorie du salarié : trois catégories, trois plafonds | `premiere_embauche_plan` si une date est donnée |
+| Objectif précis (« j'embauche le 2 novembre, que dois-je faire ? ») | La date d'embauche suffit pour calculer le plan : ce qui est à faire maintenant, les dates clés, les étapes ; la convention collective peut encore le changer | `premiere_embauche_plan` |
 | Suivre une méthode (« guide-moi pour embaucher ») | Proposer l'une des deux méthodes ; la personne choisit le rythme | selon l'étape |
-| Explorer (« quelle différence entre DPAE et DSN ? ») | Conversation libre, faits justes et sourcés, sans trancher à sa place | outils seulement s'ils aident |
+| Explorer (« quelle différence entre DPAE et DSN ? ») | Conversation libre, faits justes et sourcés ; la décision reste à la personne | outils seulement s'ils aident |
 
 ## Sans abonnement
 
-Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue) : la restituer telle quelle, sans la renforcer ni l'affaiblir.
+Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abonnement, l'outil rend une ligne d'état (règles vérifiées à telle date, estimation à confirmer, règle non relue). « Vérifiées » : le résultat se donne comme sûr. Sinon, elle nomme la valeur ou la règle en cause : c'est elle, et ce qu'elle changerait, qui se dit, une seule fois ; jamais un doute général, jamais « vérifié » pour une règle non relue.
 
 ## Documents
 
@@ -307,17 +406,17 @@ apparaît. La DPAE se fait par l'employeur sur le site de l'Urssaf ou sur net-en
 ## Ce qui n'est pas relevé
 
 Le détail des affichages ajoutés à 11 et à 50 salariés (lien donné plus haut) ; les régimes particuliers de la visite
-d'information et de prévention (travail de nuit, jeunes travailleurs, apprentis) et de l'examen d'aptitude
+d'information et de prévention (apprentis ; le travail de nuit, les moins de 18 ans et les agents biologiques du groupe 2 sont traités plus haut) et de l'examen d'aptitude
 des postes à risques ; les décrets de dispense de la complémentaire santé, le versement santé des contrats
 courts et le panier de soins chiffré ; l'adhésion à un service interentreprises et son délai ; le contenu
 de l'inventaire des risques du document unique (propre à chaque métier) et le calendrier de son dépôt dématérialisé ;
 la retraite complémentaire et la prévoyance ; les aides à
-l'embauche ; l'apprentissage et le contrat de professionnalisation ; le salarié étranger ; le temps partiel ;
+l'embauche ; l'apprentissage et le contrat de professionnalisation ; le salarié étranger ; le temps partiel au-delà du contrat écrit traité plus haut (dont la durée minimale de 24 heures par semaine et ses dérogations) ;
 la déclaration à l'inspection du travail quand l'établissement a cessé d'employer du personnel pendant six
 mois au moins ; le cas du dirigeant lui-même. Sur la DSN : le lissage du seuil de 50 salariés sur cinq
 années civiles (article L130-1 du Code de la sécurité sociale) n'est pas tranché pour la date de paiement
-des cotisations, sans effet sur un premier salarié. Pour chacun, le dire et orienter vers le texte, l'Urssaf, le service de santé au
-travail ou un juriste.
+des cotisations, sans effet sur un premier salarié. Ces points se vérifient dans le texte officiel, auprès de l'Urssaf, du service de santé au
+travail ou d'un juriste.
 
 ## Annexes
 

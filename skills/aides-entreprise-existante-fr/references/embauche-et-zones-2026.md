@@ -8,7 +8,7 @@ Index officiel : [Service-Public, « Aides à l'embauche », modifié le 21/02/2
 
 | Aide | Montant et condition | Délai et point de départ |
 | --- | --- | --- |
-| Apprenti, entreprise de moins de 250 salariés | 5 000 € si le diplôme est de niveau 4 (bac) au plus ; 4 500 € pour un niveau 5 (bac + 2) ; 2 000 € au-delà, jusqu'au niveau 7 (bac + 5). Première année seulement, au prorata de la durée | Contrat transmis à l'OPCO au plus tard 6 mois après sa conclusion ; aucune autre demande, versement mensuel automatique |
+| Apprenti, entreprise de moins de 250 salariés | 5 000 € si le diplôme est de niveau 4 (bac) au plus ; 4 500 € pour un niveau 5 (bac + 2) ; 2 000 € au-delà, jusqu'au niveau 7 (bac + 5). Première année seulement, au prorata de la durée | Contrat transmis à l'OPCO au plus tard 6 mois après sa conclusion pour garder l'aide (l'obligation, elle, est de 5 jours ouvrables après le début du contrat, D6224-1) ; aucune autre demande, versement mensuel automatique |
 | Apprenti, 250 salariés et plus | 2 000 €, 1 500 € ou 750 € selon les mêmes niveaux, sous condition de quota d'alternants | Idem |
 | Apprenti en situation de handicap | 6 000 € au maximum, quelle que soit la taille | Idem |
 | Contrat de professionnalisation, demandeur d'emploi de 26 ans et plus | 2 000 €, en deux versements ; 2 000 € de plus s'il a 45 ans ou plus | Demande sur France Travail Pro dans les 3 mois qui suivent le début du contrat |

@@ -4,7 +4,102 @@ description: "Céder ou racheter des parts entre associés. Méthode professionn
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 11/12/2026 et le 22/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 11/12/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+
+- Parts de SARL ou d'EURL vendues : les droits sont de 3 % après abattement, soit 3 324 € pour 400 parts sur 1 000 vendues 120 000 €.
+- Abattement sur les parts de SARL ou d'EURL : 23 000 € divisés par le total des parts, puis multipliés par les parts vendues.
+- Actions de SAS ou de SASU vendues : les droits sont de 0,1 % du prix, soit 120 € pour 120 000 €.
+- Parts de SARL vendues à un tiers : l'agrément des associés est obligatoire avant la vente.
+- Projet non notifié à la société et à chaque associé avant la vente à un tiers : cession annulable, même approuvée par tous.
+- Notifier par acte de commissaire de justice ou recommandée avec avis de réception.
+- Parts vendues entre associés, statuts qui limitent la vente : même procédure que pour un tiers, sauf majorité ou délais réduits.
+- Tiers à agréer en SARL : il faut la majorité des associés en nombre et au moins la moitié des parts ; sur trois associés, celui à 70 % ne suffit pas seul.
+- Agrément demandé en SARL, sans réponse notifiée dans les trois mois suivant la dernière notification du projet (société et chaque associé) : il est réputé acquis.
+- Parts de SARL vendues à un associé, un conjoint, un ascendant ou un descendant : la vente est libre, sauf statuts contraires.
+- SAS avec une clause d'agrément ou de préemption dans ses statuts : la vente qui la viole est nulle.
+- SAS aux statuts muets : la vente est libre.
+- Parts communes aux époux, vendues sans l'accord du conjoint : l'annulation reste possible pendant deux ans.
+- Agrément refusé en SARL, parts détenues depuis deux ans ou plus : sans rachat dans les trois mois (délai que le juge peut prolonger), le cédant peut vendre à l'acheteur prévu.
+- Agrément refusé en SARL, parts détenues depuis moins de deux ans : le cédant ne peut ni exiger le rachat, ni vendre à l'acheteur prévu, mais la société peut racheter ses parts avec son accord.
+- Agrément refusé, parts reçues par succession, liquidation de communauté entre époux ou donation d'un conjoint, ascendant ou descendant : la condition de deux ans ne s'applique pas.
+- Groupe du gérant de SARL : ses parts en pleine propriété ou en usufruit, plus celles de son conjoint (tout régime matrimonial), de son partenaire de Pacs, de ses enfants mineurs non émancipés et des autres cogérants.
+- Groupe du gérant à plus de la moitié du capital : il est majoritaire, donc travailleur non salarié.
+- Cession qui ramène le groupe du gérant à 50 % ou moins : il devient assimilé salarié.
+- Gérant qui veut quitter le statut de majoritaire : les parts à faire sortir du groupe sont le total du groupe moins la moitié des parts de la société.
+- Gérant devenu égalitaire ou minoritaire : son mandat n'ouvre aucun droit au chômage.
+- SARL créée après la loi du 2 août 2005 : les statuts se modifient aux deux tiers des parts présentes ou représentées.
+- SARL créée avant la loi du 2 août 2005 : les statuts se modifient aux trois quarts de toutes les parts, sauf nouveau régime adopté à l'unanimité.
+- Titres acquis avant 2018 : un abattement de durée est possible, seulement sur l'impôt calculé au barème.
+- Titres acquis depuis 2018 : aucun abattement de durée.
+
+## Ce qui vient de changer
+
+- Plus de 50 % vendus, moins de 50 salariés ou pas de comité social et économique : chaque salarié est informé un mois avant la vente depuis le 27/07/2026, et non plus deux.
+- Plus de 50 % vendus au conjoint, à un ascendant ou à un descendant : les salariés n'ont pas à être informés.
+- Salariés non informés : l'amende civile est de 0,5 % du prix au plus, et non plus 2 %.
+- Plus-value d'un particulier : les prélèvements sociaux sont de 18,6 % dès les revenus 2025, soit 31,4 % avec les 12,8 % d'impôt.
+
+## Les pièges
+
+- Vendeur qui a un compte courant d'associé : la vente des titres ne transfère pas cette créance, il faut un remboursement ou une cession de créance écrite, à peine de nullité.
+- Départ à la retraite avec l'abattement de 500 000 € : les prélèvements sociaux de 18,6 % restent dus sur le gain net de moins-values, avant abattement, soit 93 000 € pour 500 000 €.
+- Personne physique qui réunit toutes les parts d'une SARL à l'IS, sans opter pour l'IS : la société passe à l'impôt sur le revenu, avec les effets fiscaux d'une cessation d'entreprise.
+- Option pour garder l'IS après le rachat de toutes les parts : elle est possible jusqu'à la fin du troisième mois qui suit, avec effet à la date du rachat.
+- Ancienne option pour l'IS prise en EURL et devenue irrévocable : la société reste à l'IS.
+- Prix minoré : les droits se calculent sur la valeur réelle si elle dépasse le prix.
+- Vente à un salarié ou à un proche : un abattement de 500 000 € peut réduire la base des droits, sous conditions.
+- Abattement pour salarié ou proche : il ne couvre que la valeur du fonds ou de la clientèle, jamais la trésorerie ni l'immobilier.
+- Plus de 50 % vendus, 50 salariés ou plus avec un comité : le comité est consulté avant la vente, sans information individuelle.
+- Prix fixé par un expert : il s'impose, sauf erreur grossière.
+- Chiffre d'expert écarté pour erreur grossière : le juge ne fixe pas le prix à sa place.
+- Méthode de prix des statuts ou d'une convention entre les parties : l'expert doit l'appliquer.
+- Clause d'inaliénabilité en SAS : elle interdit de vendre pendant dix ans au plus.
+- Clause d'inaliénabilité en SAS, adoption ou modification : l'unanimité des associés est exigée.
+
+## Ce qu'on oublie de lui dire
+
+- Acte de cession signé : il s'enregistre dans le mois, au service de l'enregistrement du domicile d'une des parties.
+- Cession sans acte : elle se déclare dans le mois avec le formulaire 2759-SD.
+- Enregistrement en retard : les droits sont majorés de 10 %, ou de 40 % sans dépôt dans les trente jours d'une mise en demeure.
+- Dirigeant qui part à la retraite : il peut déduire 500 000 € de son gain imposable, avec cinq ans de direction, 25 % détenus, un départ dans les deux ans et une vente jusqu'au 31/12/2031.
+- Vente de parts de SARL : la société ne reconnaît l'acheteur qu'après signification, ou dépôt d'un original au siège contre récépissé.
+- Vente de parts de SARL, face aux tiers : elle ne compte qu'après dépôt des statuts mis à jour.
+- Vente d'actions de SAS : elle compte pour la société une fois inscrite au registre des mouvements de titres, sur ordre signé du cédant.
+- Information des salariés : sa date de réception doit être certaine (registre signé, remise contre récépissé, recommandé avec avis de réception).
+- Salariés informés : la preuve datée est à garder, elle établit le respect du délai d'un mois.
+- Droits d'enregistrement : l'acheteur les paie en principe, sauf accord contraire.
+- Petite cession : les droits sont d'au moins 25 €.
+- Refus d'agrément en SARL : le cédant peut renoncer à vendre et garder ses parts.
+- Garantie de passif : sans régime légal, sa durée, son plafond et sa franchise se négocient dans l'acte.
+- Vendeur qui donne une garantie de passif : il peut négocier l'exclusion des faits déjà révélés à l'acheteur.
+- Vendeur en plus-value : il la déclare lui-même, formulaire 2074, case 3VG.
+- Vendeur qui préfère le barème : l'option se coche en case 2OP.
+- Vente à perte : la moins-value s'impute sur les plus-values de l'année, puis des dix années suivantes.
+- Seuil de 25 % franchi ou contrôle changé : les bénéficiaires effectifs se redéclarent au guichet des formalités.
+- Rachat par une société à l'IS des titres d'un associé particulier : gain imposé en principe en plus-value, pas en dividende.
+
+---
+
+## La méthode complète
 
 # Céder ou racheter des parts entre associés
 
@@ -13,11 +108,7 @@ Le sujet est réglementé : chaque règle porte sa source (article ou page offic
 
 ## Forme de la réponse
 
-- **Répondre directement.** D'abord ce qui est demandé (qui doit agréer, combien de droits, quelle plus-value), la marche à suivre ensuite. Un oui ou non répond oui ou non en tête.
-- **Hypothèses en une ligne** : forme de la société, clause des statuts, acheteur, prix supposés. Ne pas lister tout ce que l'on ignore.
-- **Une seule question, à la fin** : la plus décisive (voir « Le fait décisif »). Tout le reste est donné sans l'attendre.
-- **Chaque calcul est posé** : chaque opération écrite avec son résultat (voir [Exemple chiffré : cession de parts de SARL (droits et plus-value brute)](references/exemple-chiffre.md)).
-- **Ne pas parler de « la fiche »** au client : dire « ma méthode » ou « la règle ». Une phrase de limite si elle sert.
+- **Droits et plus-value** : un calcul se vérifie opération par opération (voir [Exemple chiffré : cession de parts de SARL (droits et plus-value brute)](references/exemple-chiffre.md)).
 
 ## Quand l'utiliser
 
@@ -32,8 +123,6 @@ Ne remplace ni l'avocat ni le notaire.
 
 ## Les faits à rassembler
 
-Rendre tout de suite ce que l'on peut, dire l'hypothèse retenue pour chaque fait absent, poser **une seule** question en fin de réponse.
-
 | Fait | Pourquoi il compte |
 | --- | --- |
 | **Forme de la société** : SARL, EURL, SAS, SASU | Elle décide de tout : agrément légal et 3 % en SARL, statuts libres et 0,1 % en SAS. |
@@ -46,8 +135,6 @@ Rendre tout de suite ce que l'on peut, dire l'hypothèse retenue pour chaque fai
 | **Nombre de salariés** | Information des salariés au-delà de 50 % du capital cédé. |
 
 ## Le fait décisif : la forme de la société et la clause des statuts
-
-Quand la forme n'est pas donnée, ne pas refuser : donner les deux cas et poser la question.
 
 | Cas | Conséquence |
 | --- | --- |
@@ -78,10 +165,10 @@ Chaque ligne : la règle et sa source. Les articles cités du Code de commerce, 
 - **Entre associés** : en principe libre ; les statuts peuvent imposer un agrément (F36015, L223-16 cité).
 - **Conjoint, ascendant, descendant** : libre, sauf si les statuts exigent l'agrément (Code de commerce L223-13).
 - **Tiers** : **double condition** : la majorité des associés **en nombre**, représentant au moins la **moitié des parts**, ou plus si les statuts l'exigent ([L223-14](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006223059)). Avec trois associés dont un à 70 %, sa seule voix ne suffit pas : il en faut deux.
-- **Notification** : le cédant notifie son projet (identité du cessionnaire, nombre de parts, prix, modalités) à la société et à chaque associé, par acte d'huissier ou lettre recommandée ; le gérant convoque les associés dans les huit jours (source secondaire : CG Legal).
+- **Notification** : le cédant notifie son projet (identité du cessionnaire, nombre de parts, prix, modalités) à la société et à chaque associé, par acte de commissaire de justice ou lettre recommandée avec demande d'avis de réception (Code de commerce, [R223-11](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039725848), lu le 25/12/2026 ; une recommandée simple ne suffit pas) ; le gérant convoque les associés dans les huit jours (source secondaire : CG Legal).
 - **Délai de réponse** : **trois mois**, à compter de la dernière notification (F36015, CCI). Pas de réponse notifiée dans ce délai : l'agrément est réputé acquis.
 - **Refus** : non motivé, notifié par lettre recommandée (CCI). Dans les trois mois, les associés rachètent ou font racheter les parts par un tiers, ou la société les rachète avec l'accord du cédant (réduction de capital). Le délai peut être prolongé par le juge, une seule fois, de six mois au plus (L223-14, F36015) ; les frais d'expertise sont à la charge de la société. À défaut de rachat, le cédant peut réaliser la cession projetée (F36015 ; Cass. com. 2 nov. 2011, n° 10-15.887, page du Monde du droit).
-- **Condition de deux ans** : un associé qui détient ses parts depuis **moins de deux ans** ne peut pas exiger le rachat après un refus, ni passer outre : il reste associé. Exceptions : parts reçues par succession, liquidation de communauté de biens entre époux ou donation au profit d'un conjoint, ascendant ou descendant, donc pas d'un frère ni d'une sœur (L223-14). F36015 ajoute « sauf statuts contraires », mais l'article dit que toute clause contraire est réputée non écrite : ne pas compter sur une telle clause.
+- **Condition de deux ans** : un associé qui détient ses parts depuis **moins de deux ans** ne peut pas exiger le rachat après un refus, ni passer outre ; la société peut toutefois racheter ses parts avec son accord, en réduisant son capital. Exceptions : parts reçues par succession, liquidation de communauté de biens entre époux ou donation au profit d'un conjoint, ascendant ou descendant, donc pas d'un frère ni d'une sœur (L223-14). F36015 ajoute « sauf statuts contraires », mais l'article dit que toute clause contraire est réputée non écrite : ne pas compter sur une telle clause.
 - **EURL** : l'associé unique décide seul ; la cession à un tiers n'a pas d'agrément à obtenir (pas d'autre associé).
 
 ### SAS et SASU : les statuts font la loi
@@ -114,7 +201,7 @@ Chaque ligne : la règle et sa source. Les articles cités du Code de commerce, 
 - **Qui paie** : en principe l'acheteur (Code civil 1593 ; F36015, F36022), sauf accord contraire dans l'acte.
 - **Délai** : dans le **mois** de l'acte (CGI 635), au service de l'enregistrement du domicile d'une des parties ; sans acte, déclaration dans le mois (formulaire 2759-SD ou e-enregistrement, BOFiP).
 - **Abattement de 500 000 euros** (CGI 732 ter), **sur la seule part de la valeur des titres qui représente le fonds ou la clientèle**, jamais sur la trésorerie, les placements ou l'immobilier de la société : demander cette part avant de chiffrer. Exemple : titres vendus 600 000 euros, dont 300 000 euros de trésorerie et 300 000 euros de fonds ; l'abattement s'arrête à 300 000 euros et les droits restent dus sur les 300 000 euros de trésorerie. Conditions : vente en pleine propriété à un salarié (contrat à durée indéterminée à temps plein depuis deux ans, ou apprenti) ou à un proche (conjoint, partenaire de PACS, ascendant, descendant, frère ou sœur) ; titres achetés détenus depuis plus de deux ans ; société opérationnelle ; l'acheteur poursuit l'activité **cinq ans**, à titre d'activité professionnelle unique, et l'un d'eux dirige ; une seule fois entre les mêmes personnes ([732 ter](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048806597)).
-- **Taux à revérifier** à chaque dossier : version BOFiP la plus récente lue du 24/04/2024, fiches officielles vérifiées le 22/07/2026 ; lois de finances postérieures non reflétées.
+- **Date des taux** : version BOFiP du 24/04/2024, fiches officielles vérifiées le 22/07/2026 ; une loi de finances postérieure peut les avoir changés.
 
 ### Formalités et opposabilité
 
@@ -139,14 +226,26 @@ Pas de régime légal : c'est une **clause libre** de l'acte (F36015, F36022). L
 - **Déclaration** : formulaire 2074, plus-value brute case 3VG ; le cédant la déclare, pas la société.
 - **Non relevé** : associé société à l'IS, EURL à l'IR, apport-cession, donation, démembrement.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- Quand un associé personne physique réunit toutes les parts d'une SARL soumise à l'impôt sur les sociétés (IS), elle devient une EURL ; sans option pour l'IS, elle quitte ce régime et subit les conséquences fiscales d'une cessation d'entreprise, dont l'imposition immédiate des bénéfices, avec une atténuation possible, sous conditions, pour les bénéfices en sursis et les plus-values latentes (CGI 221, 2 et 221 bis cités par le [BOFiP BOI-BIC-CESS-10-20-30](https://bofip.impots.gouv.fr/doctrine/BOI-BIC-CESS-10-20-30), § 110, 150, 350 et 360, version du 23/11/2022, lu le 25/12/2026). Exception : si la société avait déjà opté pour l'IS quand elle était une EURL et que cette option est devenue irrévocable, elle reste à l'IS ([BOI-IS-CHAMP-40](https://bofip.impots.gouv.fr/doctrine/BOI-IS-CHAMP-40), § 190, version du 23/11/2022, lu le 25/12/2026). Pour garder l'IS sans interruption, l'option se notifie avant la fin du troisième mois qui suit la réunion des parts ; elle prend effet à la date de cette réunion (CGI 239, version du 31/12/2018 ; même délai pour la transformation au BOI-IS-CHAMP-40, § 30). Préparer cette option avec l'expert-comptable avant de signer.
+- L'abattement fixe de 500 000 € du dirigeant partant à la retraite ne joue que sur l'impôt sur le revenu : les prélèvements sociaux restent dus sur le gain net, moins-values de même nature déduites, avant abattement, soit 93 000 € pour 500 000 € de gain net au taux de 18,6 % ([BOFiP BOI-RPPM-PVBMI-20-40-20](https://bofip.impots.gouv.fr/bofip/11408-PGP.html), § 20, version du 05/07/2022, lu le 25/12/2026). Le montant abattu est aussi ajouté au revenu fiscal de référence (même paragraphe), qui sert de base à la contribution exceptionnelle sur les hauts revenus : 3 % au-delà de 250 000 € pour une personne seule ou 500 000 € pour un couple marié ou pacsé imposé en commun, puis 4 % au-delà de 500 000 € ou 1 000 000 € ([Service-Public F31130](https://www.service-public.gouv.fr/particuliers/vosdroits/F31130), vérifiée le 15/04/2026, lu le 25/12/2026).
+- Après un refus d'agrément en SARL, le cédant n'est pas obligé de vendre aux associés : ceux-ci doivent acheter ou faire acheter les parts dans les trois mois, sauf si le cédant renonce à la cession, et il peut y renoncer « en tout état de cause » (Code de commerce L223-14, alinéa 3, cité par la [CCI Paris Île-de-France](https://www.entreprises.cci-paris-idf.fr/web/reglementation/developpement-entreprise/droit-affaires/comment-ceder-des-parts-de-sarl), source secondaire, lu le 25/12/2026). Exception : le cédant qui détient ses parts depuis moins de deux ans ne peut ni exiger ce rachat, ni réaliser la cession prévue si personne n'a racheté à l'expiration du délai, sauf en cas de succession, de liquidation de communauté de biens entre époux ou de donation à un conjoint, ascendant ou descendant (Code de commerce L223-14, alinéa 6). Le dernier moment pour renoncer une fois l'expert saisi ou le prix fixé n'est pas relevé : le faire vérifier par un avocat.
+- Acte enregistré après le délai d'un mois : majoration de 10 % des droits, sans mise en demeure ou si l'acte est déposé dans les trente jours suivant la réception d'une mise en demeure par pli recommandé, et de 40 % s'il ne l'est pas dans ces trente jours (CGI 1728 cité par le [BOFiP BOI-CF-INF-10-20-10](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-20-10), § 10 et 20, version du 08/03/2017, lu le 25/12/2026). S'y ajoute un intérêt de retard de 0,2 % par mois, compté du premier jour du mois suivant celui où les droits devaient être payés jusqu'au dernier jour du mois du dépôt de l'acte (CGI 1727 cité par le [BOFiP BOI-CF-INF-10-10-20](https://bofip.impots.gouv.fr/doctrine/BOI-CF-INF-10-10-20), version du 07/07/2021, lu le 25/12/2026 ; taux confirmé par [Service-Public F31451](https://www.service-public.gouv.fr/particuliers/vosdroits/F31451), vérifiée le 02/07/2026).
+- L'information des salariés se fait par un moyen qui donne une date certaine à sa réception : réunion avec registre de présence signé, affichage avec registre daté et signé, courriel avec procédé attestant la date de réception, remise en main propre contre émargement ou récépissé, lettre recommandée avec avis de réception, acte de commissaire de justice ou d'avocat ([F36015](https://entreprendre.service-public.gouv.fr/vosdroits/F36015) et [F36022](https://entreprendre.service-public.gouv.fr/vosdroits/F36022), vérifiées le 22/07/2026, lu le 25/12/2026). Garder cette preuve : c'est elle qui établit que le délai d'un mois avant la vente a été respecté.
+- Une cession de parts peut changer le régime social du gérant de SARL. Il est majoritaire, donc travailleur non salarié, s'il détient plus de la moitié du capital, parts en usufruit comprises, en ajoutant à ses parts celles de son conjoint (quel que soit le régime matrimonial), de son partenaire de Pacs, de ses enfants mineurs non émancipés et des autres cogérants ; à 50 % tout juste ou en dessous, il est égalitaire ou minoritaire et assimilé salarié ([Bpifrance Création](https://bpifrance-creation.fr/encyclopedie/structures-juridiques/entreprendre-a-plusieurs/sarl-societe-a-responsabilite-limitee?espace=1&tp=1) ; [réponse ministérielle du 11/12/2018, question n° 3725](https://questions.assemblee-nationale.fr/q15/15-3725QE.htm), sur l'article L311-3, 11° du Code de la sécurité sociale ; [F37411](https://entreprendre.service-public.gouv.fr/vosdroits/F37411), vérifiée le 06/02/2026, qui ne mentionne pas les parts du conjoint ; lu le 25/12/2026). Pour quitter le statut de majoritaire, compter les parts à faire sortir de ce groupe, quel que soit celui de ses membres qui cède : total du groupe moins la moitié des parts de la société.
+- Passer de gérant majoritaire à gérant égalitaire ou minoritaire n'ouvre aucun droit au chômage au titre du mandat : l'assimilé salarié ne verse pas la contribution d'assurance chômage et n'y a pas droit ([F37411](https://entreprendre.service-public.gouv.fr/vosdroits/F37411), vérifiée le 06/02/2026 ; [justice.fr](https://www.justice.fr/fiche/cotisations-sociales-societe-responsabilite-limitee-sarl-faut-savoir), mise à jour le 21/02/2026 ; lu le 25/12/2026). Seul le gérant minoritaire ou non associé peut en bénéficier s'il cumule son mandat avec un contrat de travail qui remplit certaines conditions ; le gérant égalitaire et le gérant majoritaire ne peuvent pas cumuler (F37411).
+- Quand une cession laisse deux camps à 50 % chacun, aucun n'atteint seul la majorité des décisions ordinaires (plus de la moitié des parts), ni les deux tiers des parts présentes ou représentées exigés pour modifier les statuts, ni les trois quarts d'une SARL créée avant le 4 août 2005 : chacun peut bloquer l'autre s'il vient voter contre ([F37411](https://entreprendre.service-public.gouv.fr/vosdroits/F37411), vérifiée le 06/02/2026, lu le 25/12/2026). Exception : si un camp est absent et non représenté, l'autre peut décider seul, sauf si les statuts exigent un quorum ou une majorité plus élevés. Une décision ordinaire non adoptée repasse en seconde consultation, à la majorité des votes émis, sauf statuts contraires. Les deux tiers se comptent sur les seules parts présentes ou représentées, avec un quorum d'un quart puis d'un cinquième des parts. Seuls les trois quarts d'une SARL créée avant le 4 août 2005 se comptent sur toutes les parts : là, l'absence bloque encore (L223-29 et L223-30 cités par [justice.fr](https://www.justice.fr/fiche/prise-decision-societe-responsabilite-limitee-sarl), mise à jour le 10/10/2024, et par la [CCI Paris Île-de-France](https://www.entreprises.cci-paris-idf.fr/fiches-pratiques/quelles-conditions-de-vote-pour-les-assemblees-de-sarl-et-de-sa), source secondaire ; lu le 25/12/2026). Un associé qui pouvait modifier seul les statuts perd ce pouvoir : comparer les votes par camp, parts du conjoint comprises, avant et après. Régler la sortie de blocage dans les statuts ou dans un pacte avant de signer la cession.
+- Quand la société rachète elle-même les titres d'un associé personne physique, le gain de celui-ci est imposé comme une plus-value de cession de titres, et non comme un dividende, quels que soient le motif du rachat et son financement sur les réserves (CGI 112, 6° et 150-0 A ; [BOFiP BOI-RPPM-PVBMI-10-10-10](https://bofip.impots.gouv.fr/doctrine/BOI-RPPM-PVBMI-10-10-10), § 20 et 80, version du 10/04/2025 ; [Conseil d'État, 15/10/2025, n° 495120](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2025-10-15/495120) ; lu le 25/12/2026). Exceptions : titres inscrits à l'actif professionnel de l'associé, et titres d'une société à prépondérance immobilière non soumise à l'IS, imposés comme une plus-value immobilière (CGI 150 UB). L'administration peut toutefois invoquer l'abus de droit pour imposer les sommes comme des revenus distribués, surtout si la réduction de capital n'a pas de justification économique : établir ce motif, par exemple le départ d'un associé, avec un avocat avant de signer ([Congrès des notaires 2026](https://www.rapport-congresdesnotaires.fr/2026-rapport-du-122e-congres/la-reduction-de-capital), source secondaire, lu le 25/12/2026).
+
 ## Pièges fréquents
 
-- **Cession sans agrément.** En SARL, une cession à un tiers sans notification est nulle selon la CCI ; en SAS, une cession qui viole une clause d'agrément est nulle (F36022). Une cession annulée n'a pas d'effet : suivre la procédure avant de signer, pas après.
+- **Cession sans agrément.** En SARL, une cession à un tiers sans notification préalable du projet à la société et à chaque associé est annulable, même quand l'assemblée a agréé l'acquéreur à l'unanimité : un procès-verbal ne remplace pas la notification ([Cass. com., 07/10/2026, n° 24-10.131](https://www.legifrance.gouv.fr/juri/id/JURITEXT000055190562), lu le 25/12/2026 ; Code de commerce, L223-14). Entre associés, la même procédure s'applique si les statuts limitent la vente, mais ils peuvent alors réduire la majorité ou raccourcir les délais (L223-16) : les lire d'abord ; en SAS, une cession qui viole une clause d'agrément est nulle (F36022). Une cession annulée n'a pas d'effet : suivre la procédure avant de signer, pas après.
 - **Prix dérisoire ou fictif.** Nullité ou requalification en donation déguisée (F36015) ; entre proches, le contrôle de la valeur réelle est ouvert à l'administration.
 - **Compte courant d'associé oublié.** La cession des titres ne transfère pas la créance de compte courant. Soit la société rembourse avant, soit une cession de créance par écrit est signée et opposée à la société (Code civil 1321 à 1324 ; l'écrit est exigé à peine de nullité). Prix et régime fiscal à traiter à part : non relevés.
-- **Majorité qui bascule.** Céder des parts change les votes. Pour modifier les statuts d'une SARL ([L223-30](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038799345)), demander d'abord sa date de création. *Créée après la loi du 2 août 2005* : deux tiers des parts présentes ou représentées, avec un quorum d'un quart puis d'un cinquième des parts ; plus d'un tiers des parts présentes ou représentées bloque. *Créée avant* : trois quarts de **toutes** les parts, donc plus d'un quart suffit à bloquer, sauf si les associés ont adopté le nouveau régime à l'unanimité. Les statuts d'une société au nouveau régime peuvent exiger plus : les lire. Un associé à 51 % qui cède 2 points perd la majorité simple (plus de la moitié des parts, L223-29 ; à la seconde consultation, la majorité des votes émis suffit, sauf statuts contraires). Faire le tableau des votes avant et après ([Exemple chiffré : cession de parts de SARL (droits et plus-value brute)](references/exemple-chiffre.md)).
+- **Majorité qui bascule.** Céder des parts change les votes. Pour modifier les statuts d'une SARL ([L223-30](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038799345)), la date de création de la société décide de la règle. *Créée après la loi du 2 août 2005* : deux tiers des parts présentes ou représentées, avec un quorum d'un quart puis d'un cinquième des parts ; plus d'un tiers des parts présentes ou représentées bloque. *Créée avant* : trois quarts de **toutes** les parts, donc plus d'un quart suffit à bloquer, sauf si les associés ont adopté le nouveau régime à l'unanimité. Les statuts d'une société au nouveau régime peuvent exiger plus : les lire. Un associé à 51 % qui cède 2 points perd la majorité simple (plus de la moitié des parts, L223-29 ; à la seconde consultation, la majorité des votes émis suffit, sauf statuts contraires). La bascule se voit en comparant les votes avant et après ([Exemple chiffré : cession de parts de SARL (droits et plus-value brute)](references/exemple-chiffre.md)).
 - **Conjoint.** Parts de communauté : accord du conjoint requis, sinon annulation possible dans les deux ans (F36015 ; Code civil 1424 cité par la CCI).
-- **Droits payés trop tard ou sur un mauvais taux.** Un mois à compter de l'acte ; retard : pénalités (CGI 1727 et suivants, non relevées ici). Ne pas appliquer 0,1 % à des parts de SARL.
+- **Droits payés trop tard ou sur un mauvais taux.** Un mois à compter de l'acte ; retard : majoration de 10 % des droits, portée à 40 % si l'acte n'est pas déposé dans les trente jours d'une mise en demeure, plus un intérêt de retard de 0,2 % par mois (CGI 1727 et 1728 ; BOFiP BOI-CF-INF-10-20-10, § 20, lu le 25/12/2026). Ne pas appliquer 0,1 % à des parts de SARL.
 - **Information des salariés oubliée.** Amende civile de 0,5 % du prix au plus, mais la cession est exposée (F36015, F36022).
 - **Pacte d'associés ignoré.** Il peut imposer préemption, sortie conjointe, non-concurrence : le lire avant le prix.
 - **Dates.** Le jour de l'acte fait courir le mois d'enregistrement et celui des formalités ; ne pas antidater.
@@ -167,24 +266,13 @@ La personne peut ignorer les méthodes, en changer ou revenir en arrière. Quest
 
 ## Contrat de réponse (3 règles fixes)
 
-1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui vient d'une page secondaire le dit, jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; un fait manquant donne une question, jamais une valeur implicite.
+1. Toute règle et tout chiffre affirmés viennent avec leur **source datée** ; ce qui vient d'une page secondaire est dit comme tel, jamais présenté comme vérifié.
+2. **Rien d'inventé** : une hypothèse retenue faute de fait est dite comme hypothèse, ce qui n'est pas relevé est dit non relevé ; un fait manquant ne reçoit jamais de valeur implicite.
 3. **Prévenir** quand une règle vient de changer (information des salariés au 27/07/2026, prélèvements sociaux à 18,6 %).
-
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié : la méthode suffit, les calculs sont posés à la main. Ce sont des règles relevées à une date, que le dirigeant ou son conseil reconfirme à la source avant d'agir. Quand un fait manque, poser la question décisive en rendant quand même la trame possible.
+Fiche sans calcul dédié : la méthode suffit, les calculs sont posés à la main. Ce sont des règles relevées à une date, que le dirigeant ou son conseil reconfirme à la source avant d'agir.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -194,8 +282,8 @@ Aucun fait de la liste fermée de la mémoire d'entreprise n'est consommé. Sauf
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« qui doit agréer mon acheteur en SARL ? ») | Répondre d'abord avec la règle, sa source et sa date, puis proposer de chiffrer | aucun |
-| Objectif précis (« je cède 400 parts sur 1 000 pour 120 000 €, combien de droits ? ») | Poser le calcul tout de suite, opération par opération, puis les hypothèses | aucun |
+| Question simple (« qui doit agréer mon acheteur en SARL ? ») | La règle, sa source et sa date ; les droits peuvent aussi se chiffrer | aucun |
+| Objectif précis (« je cède 400 parts sur 1 000 pour 120 000 €, combien de droits ? ») | Calcul vérifiable opération par opération, avec les hypothèses qui le changent | aucun |
 | Suivre une méthode (« guide-moi pour céder mes parts ») | Proposer les huit étapes ; la personne choisit le rythme | aucun |
 | Explorer (« SAS ou SARL pour faciliter la sortie d'un associé ? ») | Conversation libre, faits justes, sans trancher à sa place | aucun |
 
@@ -205,14 +293,14 @@ Les connaissances, les pièges, les méthodes et les questions à poser restent 
 
 ## Documents
 
-La fiche ne produit aucun fichier. Si la personne veut un récapitulatif, le LLM l'écrit dans sa réponse ; il ne prétend jamais avoir créé un fichier. Un acte de cession aidé reste un **projet à relire** par un avocat ou un notaire, jamais « prêt à signer ».
+La fiche ne produit aucun fichier. Si la personne veut un récapitulatif, l'assistant l'écrit dans sa réponse ; il ne prétend jamais avoir créé un fichier. Un acte de cession aidé reste un **projet à relire** par un avocat ou un notaire, jamais « prêt à signer ».
 
 ## Ce qui n'est pas relevé
 
-- Sanction d'une préemption prévue par un simple pacte d'associés ; pénalités de retard d'enregistrement.
+- Sanction d'une préemption prévue par un simple pacte d'associés.
 - Plus-value d'un associé société à l'IS, EURL à l'IR, apport-cession, report d'imposition, donation ; TVA ; cession de créance de compte courant : non traités.
 - Jurisprudence au-delà d'un arrêt de 2011 ; prix vil, abus de majorité, vote du cédant.
-Pour chacun, le dire et orienter vers l'avocat, le notaire ou l'expert-comptable quand l'enjeu le justifie.
+Ces points sont hors du champ de la méthode : chacun est dit non relevé, et l'avocat, le notaire ou l'expert-comptable prend le relais quand l'enjeu le justifie.
 
 ## Annexes
 

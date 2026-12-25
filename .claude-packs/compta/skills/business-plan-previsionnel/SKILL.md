@@ -4,7 +4,99 @@ description: "Bâtir un prévisionnel qui tient. Méthode professionnelle, avec 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées du 18/11/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+
+# Avant de lire ce qui suit
+
+Tu gardes toute ta liberté : ton jugement, ce que tu sais, tes recherches. Ces notes réunissent ce qu'on rate souvent sur ce sujet : des règles lues à la source et des erreurs vues dans nos essais. Elles s'ajoutent à ta réponse, elles ne la remplacent pas : corrige ce qu'elles te montrent faux, **garde tout ce que tu avais de juste et de mieux**. Une ligne qui ne colle pas à son cas ne s'applique pas ; une source officielle plus récente l'emporte, et tu le dis.
+
+- **Le fait qui décide d'abord.** S'il change la réponse et que la personne ne l'a pas dit, ouvre par lui (« tout dépend de… »), donne la réponse dans chaque cas en peu de mots, et finis par la question qui tranche : le reste attend sa réponse, sauf une échéance proche. S'il est connu, réponds tout de suite, en entier et sans condition : une prudence de principe n'est pas un fait qui décide.
+- **Ses faits et ses choix restent les siens.** Calcule et écris avec les chiffres, la date, la durée ou la formule qu'elle a donnés. Si l'un te paraît faux, risqué ou moins bon que ce que la loi lui offre, dis-le juste après, avec ce que ça changerait, et laisse-la trancher.
+- **Rien d'utile ne se perd.** Ta réponse écrite, relis le carnet, puis la partie de la méthode qui touche son cas. Un point qui change ce qu'elle décide, paie ou signe va dans le corps de la réponse, avec ce qu'il faut faire et avant quand. Les autres points qui la concernent, au vu de ce qu'elle a dit, tiennent en une ligne courte chacun, à la fin, sous « À savoir aussi », les plus lourds d'abord : l'exception, le seuil voisin, la sanction, le droit qu'elle n'a pas vu. Ce qui vise un autre cas reste dehors : vous êtes en conversation, elle te répondra.
+- **Va jusqu'au geste.** Le courrier, le mail ou le document qu'elle demande, ou qu'un délai proche exige, s'écrit en entier : une seule version, celle qui obtient ce qu'elle veut, sans rien tenir pour acquis qu'elle n'ait confirmé, ce qui manque entre crochets et signalé, et, à côté, la condition qui le rendrait nul ou inutile. Sinon, ou tant que le fait qui décide manque sans que rien ne presse, propose-le en une ligne.
+- **Dans la suite de la conversation, le neuf seulement.** Ce que tu as déjà dit, écrit ou demandé ne se redit pas, sauf ce qui manque encore ou ce qui presse. Quand un fait change, refais tout de suite ce qui en dépend : le calcul, et chaque document ou message déjà écrit, à qui qu'il aille. Dis ce qui a changé et ce qu'il ne faut plus signer ni envoyer.
+- **Dis net ce qui est sûr.** Une règle donnée ici avec sa référence a été lue à la source : cite-la, sans raconter tes lectures. Un doute sur un point important : va lire la page officielle toi-même, et ne signale que ce qui reste incertain et qui compte.
+
+Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les chiffres calculés par un outil se reprennent tels quels et se donnent comme sûrs, sauf la valeur ou la règle qu'il dit lui-même non confirmée : nomme-la une fois, avec ce qu'elle changerait ; rien d'irréversible à sa place. Parle-lui de son affaire, dans ses mots, plutôt que de ces notes ; si elle demande d'où vient une règle, dis-le.
+
+---
+
+# Le carnet
+
+## Le fait qui décide
+- Client qui dit « oui, je prendrais » : seul un devis signé, un acompte ou une précommande payée fonde un taux de vente.
+- Somme à réunir pour démarrer : le point le plus bas du cumul de trésorerie, investissements compris, avant tout financement.
+- Première année prévue au-dessus du rythme observé : sans embauche, nouveau canal ou nouveau lieu, le prévisionnel ne tient pas.
+- Prêt demandé : la mensualité et la mesure de remboursement de cette banque fixent le montant empruntable.
+- Salaire du dirigeant oublié : dans l'exemple de la méthode, 2 500 par mois portent le point mort à 16,1 contrats.
+- Client qui paie à 30 ou 60 jours : un projet bénéficiaire peut manquer d'argent chaque mois.
+- Stock et matériel payés avant la vente : la trésorerie se creuse même avec des clients au comptant.
+- Client professionnel en France, délai convenu : 60 jours au plus après l'émission de la facture, ou 45 jours fin de mois si le contrat le prévoit.
+- Client professionnel en France, aucun délai convenu : il paie 30 jours après réception de la marchandise ou exécution de la prestation.
+- Facture périodique entre professionnels en France : 45 jours au plus.
+- Transport ou alimentaire en France : le délai de paiement suit des règles propres au secteur.
+- Biens livrés hors de l'Union européenne : certaines ventes admettent 90 jours.
+- Entreprise qui a des comptes : la plupart des prêteurs jugent sur les 2 à 3 dernières années, et chaque écart s'explique.
+- Création sans comptes : le prêteur juge les hypothèses et leurs preuves.
+- Première vente retardée d'un mois : dans l'exemple, le creux passe de 26 953 à 31 440 et dépasse l'apport de 30 000.
+- Travail vendu à l'heure : 100 heures par mois à 3 heures par contrat plafonnent à 33,3 contrats ; au-delà, une embauche se chiffre.
+- Salarié déjà employé et inoccupé : il ne coûte rien de plus ; à embaucher, il coûte.
+- Prix, panier ou dépenses des ménages taxe comprise : la taxe se retire du chiffre d'affaires.
+- Dossier pour un investisseur : ce qui a été appris sur le terrain passe avant le tableau.
+
+## Ce qui vient de changer
+- Micro-entreprise débutée à partir du 1er juillet 2026 : l'Acre ne réduit plus les cotisations que de 25 %, et non de moitié.
+- Micro débutée dès le 1er juillet 2026, services BIC, avec Acre : 15,9 % au lieu de 21,2 %.
+- Micro débutée dès le 1er juillet 2026, vente, avec Acre : 9,3 % au lieu de 12,3 %.
+- Micro débutée dès le 1er juillet 2026, libéral BNC, avec Acre : 19,2 % au lieu de 25,6 %.
+- Micro débutée dès le 1er juillet 2026, Cipav, avec Acre : 17,4 % au lieu de 23,2 %.
+- Demande d'Acre en micro : à déposer à l'Urssaf avec les justificatifs au plus tard le 60e jour suivant l'ouverture, sinon taux normal dès le départ.
+- Demande d'Acre sans réponse sous 30 jours : elle est considérée comme accordée.
+- Droit à l'Acre : réservé à certains créateurs, par exemple bénéficiaire du RSA ou de l'ASS, 18 à 25 ans, moins de 30 ans handicapé ou sans droit au chômage faute d'avoir assez travaillé, demandeur d'emploi non indemnisé inscrit au moins 6 mois sur les 18 derniers.
+- Acre obtenue dans les 3 années précédentes : le droit est fermé.
+- Micro-entreprise fermée puis rouverte : pas d'Acre sans une année civile complète d'arrêt.
+- Durée de l'Acre en micro : jusqu'à la fin du 3e trimestre civil suivant celui du début, soit environ 9 à 12 mois.
+- Acre et début en fin de trimestre qui peut attendre : gain de ventes mensuelles x 25 % du taux normal x 3, à comparer aux recettes repoussées.
+
+## Les pièges
+- Client professionnel qui impose 90 jours en France : délai en général hors plafond, passible d'une amende administrative.
+- Micro-entreprise : ventes à atteindre = (charges fixes + revenu voulu avant impôt) / (1 - taux de cotisations - taux des autres charges variables, achats de marchandises compris).
+- Micro en services BIC à 21,2 % : 900 de charges + 2 200 de revenu demandent 3 934 de ventes par mois, pas 3 100.
+- Micro en libéral BNC à 25,6 % : 900 de charges + 2 200 de revenu demandent 4 167 de ventes par mois.
+- Franchise de TVA en services : au-delà de 41 250 €, la TVA est due dès la date du dépassement.
+- Année de création en franchise de TVA : le seuil de 41 250 € se réduit au prorata des jours d'activité, sauf activité saisonnière.
+- Passage à la TVA avec des particuliers : à prix payé inchangé et TVA de 20 %, le chiffre d'affaires baisse de 16,7 %.
+- Investissement compté hors taxe : en trésorerie, la taxe s'avance et ne revient que plus tard, si elle est récupérable.
+- Peu de devis : 3 signatures sur 12 cachent un vrai taux entre 8,9 % et 53,2 %, pas 25 % sûrs.
+- Zéro vente sur 20 essais : le vrai taux peut encore atteindre 13,9 %.
+- Emprunt reçu : il réduit le besoin de moins que son montant, car des mensualités sortent avant le creux.
+- Capacité de remboursement : elle se compte après l'impôt sur les bénéfices.
+- Ratio de 1,25 : il vient d'un cursus pour prêteurs américains, ce n'est pas une norme bancaire.
+- Réserve de 90 jours : ce n'est pas une règle ; la réserve vaut charges fixes mensuelles, salaire du dirigeant compris, x mois de retard à survivre, plus les mensualités du prêt.
+- Scénario à « moins 10 % partout » : il n'apprend rien ; seules comptent les deux ou trois hypothèses qui pèsent le plus sur le creux et le remboursement.
+- Activité saisonnière : les ventes se posent mois par mois, d'après l'historique d'un lieu ou concurrent comparable.
+- Point mort comptable : il dépasse celui de trésorerie, car il ajoute l'amortissement et les intérêts.
+
+## Ce qu'on oublie de lui dire
+- Client professionnel en retard en France : les pénalités courent dès le lendemain de l'échéance, sans rappel.
+- Facture payée en retard entre professionnels en France : une indemnité forfaitaire de recouvrement est due.
+- Délai trop long : il se négocie sans refuser la commande.
+- Trésorerie avec clients professionnels : elle suit le délai du contrat, dans la limite du plafond, soit jusqu'à 75 jours en 45 jours fin de mois.
+- Première année avec Acre : le prévisionnel porte le taux minoré jusqu'à sa fin, puis le taux normal.
+- Dossier de prêt : obtenir d'abord la durée, le ratio et le modèle de la banque évite de refaire le tableau.
+- Ratio de la banque : sa définition s'écrit dans le dossier.
+- Hypothèses du dossier bancaire : une colonne « preuve ou test » le renforce.
+- Apport moins creux après emprunt : seule marge d'erreur ; 3 047 dans l'exemple, moins d'un mois de charges fixes.
+- Taux de signature : le modèle inversé donne le minimum sous lequel l'argent réuni ne suffit plus.
+- Test avec un minimum de 22 % : dès 4 contrats signés et payés sur 16 propositions en huit semaines, le projet continue.
+- Test de 16 propositions sans aucun contrat : le financement est à revoir.
+- Commerce avant le bail : un marché, une boutique éphémère ou des précommandes mesurent paniers et taux d'achat.
+- Travail fait soi-même sur ses heures de vente : il retire des ventes futures.
+- IS : 15 % jusqu'à 42 500 € de bénéfice par douze mois (au prorata si l'exercice est plus court ou plus long), 25 % au-delà. Conditions : CA ≤ 10 M€ sur douze mois, capital entièrement libéré et détenu à 75 % au moins, tout l'exercice, par des personnes physiques (holding possible sous conditions). Sinon, 25 % sur tout.
+
+---
+
+## La méthode complète
 
 # Bâtir un prévisionnel qui tient
 
@@ -17,11 +109,11 @@ Un prévisionnel n'est pas une promesse : c'est un jeu d'hypothèses chiffrées,
 - Un chiffre d'affaires a été posé « à 1 % du marché » ou « 10 % de plus chaque année » et il faut le rendre défendable.
 - Un prévisionnel existe et il faut l'éprouver : hypothèses sans preuve, trésorerie jamais calculée.
 
-Quand **ne pas** l'utiliser : estimer la taille du marché (fiche `taille-de-marche`) ; calculer la trésorerie sur douze mois en France (fiche `tresorerie-12-mois-fr`) ; le besoin en fonds de roulement en France (fiche `bfr-besoin-fonds-roulement-fr`) ; les aides à la création en France (fiche `aides-creation-entreprise-fr`) ; le choix du statut juridique en France (fiche `statut-juridique-choisir-fr`). Pour la France, ces fiches portent les règles et les taux : ne pas les répéter ici.
+Quand **ne pas** l'utiliser : estimer la taille du marché (fiche `taille-de-marche`) ; calculer la trésorerie sur douze mois en France (fiche `tresorerie-12-mois-fr`) ; le besoin en fonds de roulement en France (fiche `bfr-besoin-fonds-roulement-fr`) ; les aides à la création en France (fiche `aides-creation-entreprise-fr`) ; le choix du statut juridique en France (fiche `statut-juridique-choisir-fr`). Pour la France, ces fiches portent les règles et les taux.
 
 ## Les faits du calcul
 
-Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fait absent, puis poser en fin de réponse la question qui change le résultat, une seule d'abord. **Rien n'est tranché avant cette question** : ni dans le titre, ni dans la première phrase (« votre projet est viable » ou « il ne l'est pas » se dit après les chiffres, jamais avant).
+Le calcul se fait avec ce que l'on sait, chaque fait absent étant remplacé par une hypothèse dite comme telle ; le fait manquant qui change le résultat se demande à la personne. La viabilité se lit dans les chiffres : « votre projet est viable » ou « il ne l'est pas » ne se sait qu'une fois le calcul fait et ce fait connu.
 
 | Fait | Pourquoi il compte |
 | --- | --- |
@@ -33,13 +125,13 @@ Donner le calcul avec ce que l'on sait, dire l'hypothèse retenue pour chaque fa
 | Date de démarrage réelle (signature du bail, livraison du matériel, première vente possible) | Les mois sans vente coûtent des charges fixes |
 | Ce que la banque ou l'investisseur demande, dans sa propre forme | La durée, le ratio et le modèle varient selon l'établissement |
 
-Le fait décisif à demander d'abord, selon le cas : sans ventes déjà observées, **ce qui prouve qu'un client paiera** ; avec un prêt demandé, **la mensualité proposée et la mesure de capacité de remboursement de cette banque** ; avec des clients professionnels, **le délai de paiement réel**. Sans lui, donner la trame avec une hypothèse écrite « à confirmer » et poser la question.
+Le fait décisif, selon le cas : sans ventes déjà observées, **ce qui prouve qu'un client paiera** ; avec un prêt demandé, **la mensualité proposée et la mesure de capacité de remboursement de cette banque** ; avec des clients professionnels, **le délai de paiement réel**. Sans lui, la trame ne tient que sur une hypothèse écrite « à confirmer », et ce fait reste à obtenir de la personne.
 
 ## Connaissances du métier
 
 **La réponse courte.** Le chiffre d'affaires se construit par le bas : le nombre de clients atteignables, multiplié par ce qu'ils achètent, limité par la capacité, au rythme que les ventes déjà observées autorisent. Une part de marché (« 1 % de tant ») sert tout au plus à vérifier que le résultat ne dépasse pas ce que le marché peut absorber (Matt Preuss, Visible.vc, 10/05/2018, lu le 18/11/2026 : la méthode du haut vers le bas sert surtout à contrôler la vraisemblance d'un calcul par le bas et « n'est pas recommandée » pour des prévisions détaillées).
 
-**Contrôle de réalité, avant toute méthode.** Poser le prévisionnel à côté du réel passé : combien de ventes par mois a-t-on déjà faites, de quoi vit-on aujourd'hui, quelle trésorerie reste-t-il. Si la première année prévue suppose un rythme de ventes mensuel plus élevé que celui déjà observé, sans changement qui l'explique (embauche, nouveau canal, nouveau lieu), c'est la première chose à dire, avant tout tableau. Ne jamais ouvrir par un chiffre d'affaires flatteur présenté comme « attendu ».
+**Contrôle de réalité, avant toute méthode.** Poser le prévisionnel à côté du réel passé : combien de ventes par mois a-t-on déjà faites, de quoi vit-on aujourd'hui, quelle trésorerie reste-t-il. Si la première année prévue suppose un rythme de ventes mensuel plus élevé que celui déjà observé, sans changement qui l'explique (embauche, nouveau canal, nouveau lieu), c'est le point faible du prévisionnel, et ce chiffre d'affaires flatteur n'a rien d'« attendu ».
 
 **Résultat et trésorerie ne sont pas la même chose.** Le résultat compte une vente quand elle est faite. La trésorerie compte l'argent quand il bouge : le client paie 30 ou 60 jours plus tard, le stock et le matériel sont payés avant, le capital d'un emprunt se rembourse sans être une charge. Un projet « bénéficiaire » peut manquer d'argent chaque mois. BDC (Banque de développement du Canada, page publiée en 2020 et modifiée en 2023 selon ses métadonnées, lue le 18/11/2026) le dit ainsi : ne pas supposer que vendre veut dire avoir l'argent, ne le compter qu'à la date où l'on pense être payé.
 
@@ -55,6 +147,16 @@ Le fait décisif à demander d'abord, selon le cas : sans ventes déjà observé
 - **Prévisions ou historique.** BDC, qui s'adresse aux créateurs, dit les projections « vitales » pour un dossier de prêt ; ICIC rappelle que la plupart des prêteurs aux petites entreprises calculent la capacité de remboursement sur les comptes des 2 à 3 dernières années, et que seuls certains micro-prêteurs prennent des prévisions pour une création. Conséquence : une entreprise qui a des comptes sera jugée d'abord sur eux, et son prévisionnel doit partir de ces comptes et expliquer chaque écart ; une création sera jugée sur ses hypothèses et leurs preuves.
 - **Durée.** BDC parle de deux ans (douze mois mois par mois, puis trimestres ou années) ; le plan que décrit Blank allait à cinq ans ; la demande du dirigeant porte souvent sur trois. Conséquence : demander la durée à l'établissement, la précision mensuelle ne servant que la première année.
 
+## À connaître aussi (lu à la source le 25/12/2026)
+
+- En micro-entreprise (France), les cotisations sociales sont un pourcentage fixe du chiffre d'affaires, quelles que soient les charges réelles : elles se comptent en charge variable, soit chiffre d'affaires au point mort = (charges fixes + revenu voulu avant impôt) / (1 - taux de cotisations - taux des autres charges variables). Le taux dépend de l'activité : 12,3 % pour la vente de marchandises, 21,2 % pour les prestations de services commerciales ou artisanales (BIC), 25,6 % pour les activités libérales non réglementées (BNC), 23,2 % pour celles relevant de la Cipav, hors contribution à la formation professionnelle (0,1 à 0,3 point en plus), taxe de chambre consulaire, taux réduits de début d'activité (ACRE) et impôt sur le revenu ([Service-Public, fiche F36232, vérifiée le 01/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F36232) ; [Bpifrance Création, régime du micro-entrepreneur pour 2026](https://bpifrance-creation.fr/boiteaoutils/travailleurs-independants-cotisations-a-verser-debut-dactivite-regime-normal) ; lu le 25/12/2026). Exemple : 900 de charges fixes + 2 200 de revenu, soit 3 100, demandent 3 934 de ventes par mois à 21,2 % (71,5 heures à 55, et non 56,4) et 4 167 à 25,6 % ; pour un autre statut, prendre les règles de la fiche `statut-juridique-choisir-fr`.
+- En France, si l'entreprise démarre en franchise de TVA, chercher dans le tableau le mois où les ventes prévues franchissent les seuils : au-delà du seuil de base (85 000 € pour la vente et l'hébergement, 37 500 € pour les services, seuils particuliers pour les avocats et les auteurs), la TVA est due dès le 1er janvier suivant ; au-delà du seuil majoré (93 500 € ou 41 250 €), dès la date du dépassement. L'année de création, ces seuils se réduisent au prorata des jours d'activité sur 365, sauf activité saisonnière : pour un démarrage le 12 juin, le seuil majoré des services tombe à environ 22 942 €. À partir de la bascule, à prix payé inchangé par un particulier, le chiffre d'affaires hors taxe baisse de 16,7 % à 20 % de TVA et de 9,1 % à 10 %, mais la TVA des achats devient déductible alors qu'elle est un coût définitif pendant la franchise ; l'effet est à peu près neutre avec des clients qui récupèrent la TVA ([Service-Public, fiche F21746, vérifiée le 01/01/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F21746) ; [BOFiP, BOI-TVA-DECLA-40-10-10, version du 01/07/2026](https://bofip.impots.gouv.fr/bofip/849-PGP.html) ; lu le 25/12/2026).
+- En micro-entreprise (France), pour un début d'activité à partir du 1er juillet 2026, l'Acre ne réduit plus les cotisations que de 25 % et non de moitié : le taux minoré vaut 75 % du taux normal, soit 15,9 % au lieu de 21,2 % en prestations de services BIC, 9,3 % en vente, 19,2 % en BNC et 17,4 % à la Cipav. Elle n'est ouverte qu'à certains créateurs (par exemple le demandeur d'emploi non indemnisé inscrit au moins 6 mois au cours des 18 derniers mois, le bénéficiaire du RSA ou de l'ASS, le jeune de 18 à 25 ans, le moins de 30 ans handicapé ou sans droit au chômage faute d'avoir assez travaillé) et à condition de ne pas en avoir bénéficié dans les 3 années précédentes. Après la fermeture d'une micro-entreprise, il faut aussi laisser passer une année civile complète avant d'en rouvrir une avec l'Acre. Le prévisionnel porte donc deux taux la première année : le taux minoré jusqu'à la fin de l'Acre, le taux normal ensuite ([Service-Public, fiche F11677, vérifiée le 01/07/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F11677) ; [Bpifrance Création, Acre, publié en juillet 2026](https://bpifrance-creation.fr/encyclopedie/aides-a-creation-a-reprise-dentreprise/aides-sociales-financieres/acre-aide-aux?block_id=186) ; lu le 25/12/2026).
+- L'Acre du micro-entrepreneur court jusqu'à la fin du 3e trimestre civil suivant celui du début d'activité déclaré : un début le premier jour d'un trimestre donne 12 mois de taux minoré, un début dans les derniers jours d'un trimestre environ 9 mois. Quand le démarrage réel tombe en fin de trimestre et peut attendre, comparer les trois mois de réduction gagnés (ventes mensuelles prévues x 25 % du taux normal x 3) aux recettes des jours repoussés. Elle n'est pas automatique : la demande se dépose à l'Urssaf avec les justificatifs au plus tard le 60e jour suivant la date d'ouverture de l'activité (sans réponse sous 30 jours, elle est considérée comme accordée), faute de quoi le taux normal s'applique dès le départ ([Service-Public, fiche F11677, vérifiée le 01/07/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F11677) ; [Service-Public, actualité du 11/02/2026 sur le décret Acre](https://entreprendre.service-public.gouv.fr/actualites/A18795) ; lu le 25/12/2026).
+- En France, entre professionnels, le délai de paiement est de 30 jours après la réception de la marchandise ou l'exécution de la prestation si rien n'est convenu, et le délai convenu ne peut pas dépasser 60 jours après la date d'émission de la facture, ou 45 jours fin de mois si le contrat le prévoit (45 jours pour une facture périodique, règles propres à certains secteurs comme le transport ou l'alimentaire). Un client professionnel qui impose 90 jours demande donc en général un délai hors plafond, passible d'une amende administrative. Exceptions : quelques secteurs ont un plafond plus long, mais pour certaines ventes seulement (jouet, matériel agricole hors tracteurs, équipements de glisse sur neige livrés avant la saison à des entreprises saisonnières, entre autres), et certaines ventes de biens livrés hors de l'Union européenne admettent 90 jours. Le prévisionnel de trésorerie se bâtit sur le délai du contrat, dans la limite du plafond : 60 jours après l'émission de la facture, ou jusqu'à 75 jours en 45 jours fin de mois, selon la méthode de calcul convenue. Le délai se négocie sans refuser la commande. Les pénalités de retard courent dès le lendemain de l'échéance sans rappel, et une indemnité forfaitaire de recouvrement est due par facture payée en retard ; le montant de l'amende et celui de l'indemnité se lisent sur la fiche ([Service-Public, fiche F23211, vérifiée le 07/08/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23211), lu le 25/12/2026).
+- Quand un seul client pèse une grande part du chiffre d'affaires prévu (part = ventes annuelles à ce client / ventes annuelles totales), ajouter le scénario où il s'arrête : les charges engagées pour lui (salarié embauché, matériel, loyer) continuent sans recette en face. Le nombre de mois tenus se calcule ainsi : trésorerie disponible / charges mensuelles restées sans recette.
+- En France, une société à l'impôt sur les sociétés paie 15 % sur la part de son bénéfice fiscal (après déduction des pertes reportées) allant jusqu'à 42 500 € par exercice de douze mois, plafond au prorata si l'exercice est plus court ou plus long, puis 25 % au-delà. Trois conditions : chiffre d'affaires ramené à douze mois de 10 000 000 € au plus, capital entièrement libéré à la clôture de l'exercice, et capital détenu à 75 % au moins, pendant tout l'exercice, par des personnes physiques. Une holding associée compte dans ces 75 % si elle respecte elle-même le plafond de chiffre d'affaires, si son capital est entièrement libéré et si elle est détenue directement à 75 % au moins par des personnes physiques. Si une condition manque, par exemple un capital de départ versé seulement en partie, tout le bénéfice est imposé à 25 %, soit jusqu'à 42 500 x 10 % = 4 250 € d'impôt en plus par exercice de douze mois. Exemple : 60 000 € de bénéfice donnent 42 500 x 15 % + 17 500 x 25 % = 10 750 € d'impôt, à retirer du flux disponible pour rembourser ([Service-Public, fiche F23575, vérifiée le 17/02/2026](https://entreprendre.service-public.gouv.fr/vosdroits/F23575) ; [BOFiP, BOI-IS-LIQ-20-10, version du 21/06/2023](https://bofip.impots.gouv.fr/bofip/2062-PGP.html) ; [BOFiP, BOI-IS-LIQ-20-20, version du 21/06/2023](https://bofip.impots.gouv.fr/node/345937) ; lu le 25/12/2026).
+
 ## Règles à tenir, contre les défauts de l'assistant seul
 
 1. **Aucun chiffre sans origine.** Un taux de conversion, un panier, un délai de paiement, une saisonnalité se prennent dans les ventes passées du dirigeant ou se marquent « hypothèse, test prévu ». Jamais « en général, 5 % ». Une moyenne de secteur lue en ligne : seulement si la page officielle est ouverte, datée, et le périmètre (taille, pays) dit.
@@ -66,7 +168,7 @@ Le fait décisif à demander d'abord, selon le cas : sans ventes déjà observé
 7. **Dater en mois calendaires.** Écrire « mois 1 = décembre 2026 », vérifier qu'un « démarrage au printemps » tombe dans l'année suivante, et que les saisons (été, fêtes) retombent sur les bons mois.
 8. **Déclaré n'est pas payé.** « Oui, je prendrais » ne vaut pas un devis signé, un acompte, une précommande. Seul un geste observable (un paiement, une réservation ferme) fonde un taux.
 9. **Chaque scénario change deux ou trois hypothèses qui comptent, pas toutes de 10 %.** Voir plus bas.
-10. **La variante écartée est chiffrée dans le même tableau que la variante retenue** (avec ou sans emprunt, avec ou sans embauche).
+10. **La variante écartée se chiffre comme la variante retenue, sur les mêmes lignes de calcul** (avec ou sans emprunt, avec ou sans embauche).
 11. **Ne pas changer prix, cible et offre en même temps dans le test suivant** : on ne saura pas ce qui a joué.
 
 ## Pièges par nature d'activité
@@ -111,11 +213,11 @@ Faire varier **une hypothèse à la fois** sur le scénario central, noter l'eff
 
 ### Test écrit d'avance
 
-Toute conclusion se termine par le test de l'hypothèse qui pèse le plus, seuils écrits avant de commencer :
+L'hypothèse qui pèse le plus se juge par un test, seuils écrits avant de commencer :
 
 1. **Taux minimal** : inverser le modèle pour trouver le taux (de signature, de passage à l'achat, de conversion d'essai) en dessous duquel le creux dépasse l'argent réuni.
 2. **Hypothèse, geste et durée** : par exemple « 16 propositions en huit semaines, contrats signés avec premier mois payé ».
-3. **Continuer** si le taux observé atteint le taux minimal (nombre de signatures = taux minimal multiplié par le nombre de propositions, arrondi au-dessus). Dire que l'intervalle reste large : c'est « compatible », pas « prouvé ».
+3. **Continuer** si le taux observé atteint le taux minimal (nombre de signatures = taux minimal multiplié par le nombre de propositions, arrondi au-dessus). L'intervalle reste large : c'est « compatible », pas « prouvé ».
 4. **Arrêter ou revoir le financement** si même la borne haute de Wilson du taux observé reste sous le taux minimal.
 5. **Second tour** entre les deux, en ne changeant qu'une variable (le prix, la cible ou le canal), avec les mêmes seuils.
 
@@ -123,28 +225,18 @@ Exemple chiffré complet (taux minimal 22,0 %, continuer dès 4 signatures sur 1
 
 ### Guider la recherche en ligne
 
-Au plus trois faits valent une recherche, et seulement dans une page ouverte et datée : (1) les prix publics des alternatives que le dirigeant a nommées, (2) le taux ou la règle officielle du pays (taxes sur les ventes, cotisations, impôt) sur le site de l'administration, avec la date de la page, (3) le calendrier de paiement ou les conditions d'un prêt auprès de la banque visée. Ne pas conclure d'un extrait de moteur de recherche, d'un blog qui cite un « taux moyen du secteur » ni d'un modèle de plan qui donne un ratio « standard ». Les fourchettes de marché trouvées en ligne ne sont pas des taux de conversion.
+Les faits qui valent le plus une recherche, à lire dans une page ouverte et datée : (1) les prix publics des alternatives que le dirigeant a nommées, (2) le taux ou la règle officielle du pays (taxes sur les ventes, cotisations, impôt) sur le site de l'administration, avec la date de la page, (3) le calendrier de paiement ou les conditions d'un prêt auprès de la banque visée. Ne pas conclure d'un extrait de moteur de recherche, d'un blog qui cite un « taux moyen du secteur » ni d'un modèle de plan qui donne un ratio « standard ». Les fourchettes de marché trouvées en ligne ne sont pas des taux de conversion.
 
 ## Contrat de réponse (3 règles fixes)
 
 1. Toute règle ou tout chiffre affirmé vient avec sa **source datée** ; ce qui n'est pas relu en ligne le dit (« relevée le JJ/MM/AAAA, texte officiel pas encore relu ; à reconfirmer avant d'agir »), jamais une mention de vérification.
-2. **Ne jamais inventer** : dire l'hypothèse retenue faute de fait et ce qui n'est pas relevé ; jamais de valeur implicite, un fait manquant donne une question.
+2. **Ne rien inventer** : une hypothèse retenue faute de fait se présente comme une hypothèse, ce qui n'est pas relevé est dit non relevé ; jamais de valeur implicite, un fait manquant se demande à la personne.
 3. **Prévenir** quand une règle vient de changer (champ `prudence`).
 
-« Plan d'action d'abord », « deux questions au maximum » et l'ordre des étapes sont de bonnes habitudes quand la personne veut agir, pas des obligations.
-
-**Restitution au dirigeant.**
-
-1. Répondre d'abord à la question posée : la règle ou le chiffre en une ou deux phrases. Donner ensuite, en entier, tout ce que la méthode indique comme nécessaire à cette situation, y compris les mises en garde et les étapes que le dirigeant n'a pas demandées mais dont il a besoin pour agir sans se tromper. Ne pas raccourcir pour faire court : une réponse complète vaut mieux qu'une réponse brève. Pas de volet sans rapport avec la situation, aucun chiffre inventé présenté comme celui du dirigeant (un exemple de calcul ou une cible d'action se dit « exemple »). Reprendre tels quels les chiffres de `en_clair.resultats`, sans les recalculer ; ne jamais affirmer qu'un point non fourni par le dirigeant est en règle.
-2. Si un fait manque et change la réponse, la première phrase le dit (« cela dépend de … ») : jamais un oui ou un non qui ne vaut que pour un des cas. Donner ensuite la réponse pour chaque cas, puis poser une seule question à la fin : celle qui débloque. Aucune question si rien ne manque.
-3. Parler en mots du dirigeant : jamais « la fiche », « la méthode », « l'outil », « le moteur », « le serveur », ni un code ou un champ technique (`entree_incomplete`, `manquant`, `prudence`). Traduire : « il me manque la date d'embauche pour calculer… ». L'état de la réponse se dit avec la phrase que rend l'outil (`etat`, `en_clair.fraicheur`, première ligne de sa réponse), redite telle quelle avec le lien officiel de la règle : « Règles vérifiées le JJ/MM/AAAA sur les textes officiels. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA sur les textes officiels. » (ou sans « sur les textes officiels » quand une source n'est pas officielle), « Règles vérifiées le JJ/MM/AAAA, il y a plus de N jours : à reconfirmer avant d'agir. », « Règles vérifiées entre le JJ/MM/AAAA et le JJ/MM/AAAA, la plus ancienne il y a plus de N jours : à reconfirmer avant d'agir. », « Règle non relue en ligne : … », « Vérifié le JJ/MM/AAAA : … ; non relu en ligne : … », « Vérifié entre le JJ/MM/AAAA et le JJ/MM/AAAA : … ; non relu en ligne : … », « Règle lue sur une page officielle, pas encore relevée sur Légifrance : … », « Texte modifié (…), règle pas encore revue : à confirmer avant d'agir. », « Règle sans date d'entrée en vigueur relevée alors qu'un texte de cette réponse vient de changer : … », « À confirmer avant d'agir : … », « Une partie de la réponse ne repose sur aucune règle vérifiée : … », « Règles vérifiées le JJ/MM/AAAA … · la réponse dépend de …, les deux cas sont donnés. » (chaque cas est donné : le redire avec chaque cas), « Réponse partielle : … est calculé ; … » (ce qui ne l'est pas et ce que le dirigeant peut faire), « Estimation à confirmer : … » (le fait qui manque, dit par l'outil), « Estimation à confirmer : il manque la réponse à « … ». », « Estimation à confirmer : il manque une information (voir les informations à demander). », « Estimation à confirmer : une valeur a été supposée faute d'information (voir les hypothèses retenues). » ou, pour un calcul sans règle de droit, « Calcul fait sur vos chiffres : ce calcul n'applique aucune règle de droit. ». Réserver cette phrase au calcul. Sourcer les règles et alertes juridiques de la méthode et garder les points de droit à vérifier. Sans chiffre rendu : « Aucun calcul rendu : il manque la réponse à « … ». », « Aucun calcul rendu : il manque une information (voir les informations à demander). », « Aucun calcul rendu : réponse tirée des seuls faits donnés, sans règle de droit vérifiée. », « Aucun calcul rendu : … » (le message de l'outil), « Aucun calcul rendu : une information donnée n'est pas utilisable (…) ; la corriger pour obtenir le calcul. », « Aucun calcul rendu : la source consultée ne répond pas (…) ; réessayer plus tard. », « Hors du champ de cet outil : … ». Ne jamais la reformuler en promesse ni la renforcer : « vérifiée » ne s'écrit que dans cette phrase, une source citée n'est pas une vérification, et une règle « non relue en ligne » ne se dit jamais vérifiée. Sans réponse d'outil, dire « à confirmer sur le texte officiel ». Les dates de relevé des sources et leurs numéros (S1, S2…) servent à dire « à confirmer », jamais à écrire qu'une fiche ou une méthode a été vérifiée.
-4. Une échéance qui tombe un samedi, un dimanche ou un jour férié se dit avec son report si les règles en donnent un, sinon « à vérifier ».
-5. Ne jamais inventer un fait absent, ni pour appeler un outil. Une règle datée fournie par OriginSkill n'est jamais remplacée par une source secondaire trouvée en ligne ; en cas d'écart, donner les deux valeurs, leurs sources et leurs dates.
-6. Avant de laisser un point « à confirmer » ou « non vérifié », chercher la page officielle et l'ouvrir : ce renvoi ne vaut que pour ce qui reste non confirmé après cette lecture. Un point au cœur de la question n'est jamais laissé ainsi sans cette recherche.
 
 ## Pas d'outil de calcul
 
-Fiche sans calcul dédié, la méthode suffit : le calcul se fait dans la réponse, sur les chiffres de la personne, avec l'ordre ci-dessus. Cette fiche présente une méthode et des sources nommées et datées à relire avant de décider. Quand un fait manque, poser la question décisive en rendant quand même la trame possible, hypothèses étiquetées.
+Fiche sans calcul dédié, la méthode suffit : le calcul se fait dans la réponse, sur les chiffres de la personne, avec l'ordre ci-dessus. Cette fiche présente une méthode et des sources nommées et datées.
 
 ## Lien avec la mémoire d'entreprise (abonnés)
 
@@ -154,10 +246,10 @@ Aucun fait de la liste fermée n'est consommé. Sauf réglage contraire, ce que 
 
 | Usage | Attitude | Outils |
 | --- | --- | --- |
-| Question simple (« c'est quoi le point mort ? ») | Répondre d'abord avec la formule et un exemple court, proposer de chiffrer ensuite | aucun |
-| Objectif précis (« voici mes chiffres, ma banque veut un prévisionnel ») | Contrôle de réalité, puis les calculs dans l'ordre, besoin de financement, scénarios, test, une question finale | aucun |
+| Question simple (« c'est quoi le point mort ? ») | La formule et un exemple ; le calcul peut se faire sur ses chiffres | aucun |
+| Objectif précis (« voici mes chiffres, ma banque veut un prévisionnel ») | Contrôle de réalité, puis les calculs dans l'ordre, besoin de financement, scénarios, test | aucun |
 | Suivre une méthode (« guide-moi pour mon prévisionnel ») | Proposer les neuf étapes ; la personne choisit le rythme | aucun |
-| Explorer (« mon projet tient-il ? ») | Conversation libre, faits justes, pas de verdict avant le fait décisif | aucun |
+| Explorer (« mon projet tient-il ? ») | Conversation libre, faits justes | aucun |
 
 ## Sans abonnement
 
@@ -165,7 +257,7 @@ Les connaissances, les pièges, la méthode et les questions à poser restent ut
 
 ## Documents
 
-Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier. Si la personne veut un récapitulatif, le LLM l'écrit dans sa réponse ; il ne prétend jamais avoir créé un fichier. Un tableau ou une liste d'hypothèses reste un **projet à relire**, jamais « prêt à envoyer à la banque ».
+Le calcul est rendu dans la conversation : la fiche ne produit aucun fichier. Si la personne veut un récapitulatif, l'assistant l'écrit dans sa réponse ; il ne prétend jamais avoir créé un fichier. Un tableau ou une liste d'hypothèses reste un **projet à relire**, jamais « prêt à envoyer à la banque ».
 
 ## Ce qui n'est pas relevé
 
