@@ -22,6 +22,7 @@ OriginSkill apprend à votre IA les métiers d’une entreprise française : com
 
 - **claude.ai et l’appli Claude** · Dans le menu de gauche, ouvrez Plugins, cliquez sur « Ajouter », puis sur « Télécharger un plugin », et choisissez le fichier zip tel quel. Si votre menu affiche Personnaliser à la place : ouvrez Compétences, cliquez sur « + », puis « Créer une compétence » et « Télécharger une compétence ». L’exécution de code doit être activée dans Paramètres, puis Capacités.
 - **ChatGPT** · Ouvrez le zip et ajoutez le fichier `SKILL.md` aux fichiers d’un projet, ou collez son texte dans la conversation. Pour inclure les annexes, ajoutez aussi les fichiers du dossier `references` si le dossier est présent.
+- **Gemini** · Ouvrez le zip. Dans Gemini, cliquez sur « Ajouter des fichiers », joignez le fichier `SKILL.md`, puis posez votre question. Pour inclure les annexes, joignez aussi les fichiers du dossier `references` si le dossier est présent. Gemini accepte 10 fichiers par message : s’il en reste, joignez-les au message suivant. Recommencez à chaque nouvelle conversation.
 - **Claude Code, Codex, Cursor** · Sur la page de la compétence, ouvrez « Sans compte : où mettre le fichier ? ». Copiez cette instruction et collez-la à votre assistant.
 
 **Dans un terminal** (la fenêtre où l’on tape des commandes), pour Claude Code, Codex, Cursor et d’autres :
@@ -325,9 +326,9 @@ Un dossier qui contient un fichier `SKILL.md` : une méthode que l’assistant o
 
 Téléchargez le fichier ZIP d’une compétence dans le [catalogue](https://originskill.ai/skills?ref=github&utm_source=github&utm_medium=depot-public), puis ajoutez-le dans Claude. Dans Claude Code, Codex ou Cursor, une seule commande suffit. [Voir les étapes](#installer-en-une-étape).
 
-### Est-ce que ça marche avec ChatGPT ?
+### Est-ce que ça marche avec ChatGPT ou Gemini ?
 
-Le texte, oui : ajoutez le fichier `SKILL.md` à un projet ou collez-le dans la conversation. Le service OriginSkill se branche à part ; l’état de chaque assistant est écrit [plus haut](#brancher-le-service-originskill).
+Le texte, oui : dans ChatGPT, ajoutez le fichier `SKILL.md` à un projet ou collez-le dans la conversation ; dans Gemini, joignez-le à votre question. Le service OriginSkill se branche à part ; l’état de chaque assistant est écrit [plus haut](#brancher-le-service-originskill).
 
 ### Quel skill pour la facture électronique ?
 
@@ -345,7 +346,7 @@ Non. Ils préparent une décision, un calcul ou un document. Lisez les limites c
 
 Une compétence est une aide pour préparer une décision. OriginSkill ne fournit ni consultation juridique, ni expertise comptable, ni conseil fiscal personnalisé et ne se substitue à aucun professionnel habilité. Les règles changent : lisez les dates lorsqu’elles figurent en tête de la compétence et vérifiez la source avant d’agir.
 
-Claude est un produit d’Anthropic ; ChatGPT et Codex sont des produits d’OpenAI. OriginSkill n’est affilié ni à l’un ni à l’autre.
+Claude est un produit d’Anthropic ; ChatGPT et Codex sont des produits d’OpenAI ; Gemini est un produit de Google. OriginSkill n’est affilié à aucun d’eux.
 
 ## Signaler une erreur
 
