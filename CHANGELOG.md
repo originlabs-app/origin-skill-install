@@ -5,3 +5,59 @@ Une entrée par date de relevé la plus récente.
 ## 2026-12-23
 
 - 114 compétences publiées, règles datées entre le 26/06/2026 et le 23/12/2026.
+
+## 2026-12-17
+
+- 114 compétences publiées, règles datées entre le 26/06/2026 et le 17/12/2026.
+
+## 2026-12-16
+
+- 114 compétences publiées, règles datées entre le 26/06/2026 et le 16/12/2026.
+
+## 2026-12-14
+
+- 114 compétences publiées, règles datées entre le 26/06/2026 et le 14/12/2026.
+
+## 2026-12-12
+
+- 114 compétences publiées, règles datées entre le 26/06/2026 et le 12/12/2026.
+
+## 2026-12-11
+
+- 114 compétences publiées, règles datées entre le 26/06/2026 et le 11/12/2026.
+
+## 2026-12-10
+
+- 114 compétences publiées, règles datées entre le 26/06/2026 et le 10/12/2026.
+
+## 2026-12-06
+
+- 114 compétences publiées, règles datées entre le 26/06/2026 et le 06/12/2026.
+
+## 2026-12-04
+
+- 107 compétences publiées, règles datées entre le 26/06/2026 et le 04/12/2026.
+
+## 2026-12-03
+
+- 106 compétences publiées, règles datées entre le 26/06/2026 et le 03/12/2026.
+
+## 2026-12-02
+
+- 106 compétences publiées, règles datées entre le 26/06/2026 et le 02/12/2026.
+
+## 2026-11-30
+
+- 104 compétences publiées, règles datées entre le 26/06/2026 et le 30/11/2026.
+
+## 2026-10-10
+
+- 68 compétences publiées, règles datées entre le 26/06/2026 et le 10/10/2026.
+
+## 2026-10-04
+
+- 60 compétences publiées, règles datées entre le 26/06/2026 et le 04/10/2026.
+
+## 2026-10-03
+
+- 60 compétences publiées, règles datées entre le 26/06/2026 et le 03/10/2026.
