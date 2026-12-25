@@ -1,12 +1,12 @@
 [![OriginSkill. Reprenez le contrôle de votre entreprise.](images/banniere.jpg)](https://originskill.ai/?ref=github&utm_source=github&utm_medium=depot-public)
 
-# 114 compétences gratuites pour gérer votre entreprise avec votre IA
+# 114 skills Claude gratuits, en français, pour gérer votre entreprise
 
 **Gérez vos obligations, comprenez tout, avancez vite. Avec l’IA que vous avez déjà.**
 
-OriginSkill apprend à votre assistant les métiers d’une entreprise française : TVA, paie, embauche, factures, impayés, prix, clients, appels d’offres. Chaque compétence est un texte ouvert.
+OriginSkill apprend à votre IA les métiers d’une entreprise française : comptabilité, TVA, paie, droit du travail, facture électronique, impayés, marchés publics, prix et vente. Un skill, ou compétence, est un texte ouvert qui s’installe dans Claude, Claude Code, Codex ou Cursor. Les règles de droit viennent de [sources citées et datées](CREDITS.md).
 
-**[Choisir une compétence](https://originskill.ai/skills?ref=github&utm_source=github&utm_medium=depot-public)** · [Installer](#installer-en-une-étape) · [Compte gratuit](https://originskill.ai/creer-compte?ref=github&utm_source=github&utm_medium=depot-public) · [Nos tests](#testé-à-laveugle-défaites-comprises)
+**[Choisir une compétence](https://originskill.ai/skills?ref=github&utm_source=github&utm_medium=depot-public)** · [Installer](#installer-en-une-étape) · [Les 114 skills](#les-114-skills-par-métier) · [Nos tests](#testé-à-laveugle-défaites-comprises) · [In English](#in-english)
 
 ## Un exemple
 
@@ -27,7 +27,7 @@ OriginSkill apprend à votre assistant les métiers d’une entreprise français
 **Dans un terminal** (la fenêtre où l’on tape des commandes), pour Claude Code, Codex, Cursor et d’autres :
 
 ```sh
-npx skills add originlabs-app/origin-skill-install
+npx skills add originlabs-app/skills-entreprise-france
 ```
 
 Pour une seule compétence, ajoutez son nom, par exemple `--skill relances-impayes-fr`.
@@ -43,14 +43,14 @@ Pour une seule compétence, ajoutez son nom, par exemple `--skill relances-impay
 | [Fixer un prix qui laisse une marge](https://originskill.ai/skills/prix-et-marge?ref=github&utm_source=github&utm_medium=depot-public) | Prix, marge et remise maximale, calculés. | [lire](skills/prix-et-marge/SKILL.md) |
 | [Payer le juste impôt sur les sociétés](https://originskill.ai/skills/is-acomptes-solde-fr?ref=github&utm_source=github&utm_medium=depot-public) | Acomptes, solde et déficits : montants et dates. | [lire](skills/is-acomptes-solde-fr/SKILL.md) |
 
-[Voir les 114 compétences, par besoin](#les-114-compétences-par-besoin)
+[Voir les 114 skills, par métier](#les-114-skills-par-métier)
 
 ## Gratuit, et plus si vous voulez
 
 Les ventes sont ouvertes depuis le 25 décembre 2026.
 
 - **Ici, gratuit et sans compte.** Toutes les compétences sont lisibles et téléchargeables.
-- **Découverte, gratuit et sans carte.** 50 appels gratuits par mois pour les outils de calcul et les données officielles en accès libre.
+- **Découverte, gratuit et sans carte.** 50 appels gratuits par mois pour les outils de calcul et les données officielles en accès libre. [Créer mon compte](https://originskill.ai/creer-compte?ref=github&utm_source=github&utm_medium=depot-public).
 - **Pro, 1 € TTC le premier mois** pour un abonnement pris jusqu’au 15 janvier 2027 inclus, puis 60 € TTC par mois, sans engagement. 3 000 appels inclus par mois, et les données officielles dont OriginSkill paie l’accès, selon leur disponibilité.
 
 Un appel est une demande envoyée par votre assistant au service OriginSkill, par exemple pour faire un calcul. L’abonnement Pro est prélevé chaque mois jusqu’à sa résiliation. [Voir les offres](https://originskill.ai/tarif?ref=github&utm_source=github&utm_medium=depot-public).
@@ -89,105 +89,63 @@ Il faut un compte OriginSkill gratuit.
 
 [Le détail de nos essais](https://originskill.ai/bancs/detail?ref=github&utm_source=github&utm_medium=depot-public) publie les questions, les résultats et leurs limites.
 
-## Les 114 compétences, par besoin
+## Les 114 skills, par métier
 
-Les règles datées s’étendent du 26/06/2026 au 23/12/2026. Ouvrez un besoin pour voir ses compétences.
+Les règles datées s’étendent du 26/06/2026 au 23/12/2026.
+
+### Fiscalité : TVA, impôt sur les sociétés, CFE
+
+Franchise de TVA, déclaration CA3, acomptes d’impôt sur les sociétés, liasse 2033, crédit d’impôt recherche, holding, contrôle fiscal.
 
 <details>
-<summary><b>Dépenser moins et mieux</b> (10)</summary>
+<summary><b>Voir les 11 compétences</b></summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
-| Réduire ses dépenses | [`reduire-ses-depenses`](skills/reduire-ses-depenses/SKILL.md) | [voir](https://originskill.ai/skills/reduire-ses-depenses?ref=github&utm_source=github&utm_medium=depot-public) |
-| Aides pour une entreprise déjà créée | [`aides-entreprise-existante-fr`](skills/aides-entreprise-existante-fr/SKILL.md) | [voir](https://originskill.ai/skills/aides-entreprise-existante-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Lever des fonds sans trop me diluer | [`lever-des-fonds-dilution-fr`](skills/lever-des-fonds-dilution-fr/SKILL.md) | [voir](https://originskill.ai/skills/lever-des-fonds-dilution-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Toucher les aides à la création | [`aides-creation-entreprise-fr`](skills/aides-creation-entreprise-fr/SKILL.md) | [voir](https://originskill.ai/skills/aides-creation-entreprise-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Savoir combien me verser | [`remuneration-dirigeant-fr`](skills/remuneration-dirigeant-fr/SKILL.md) | [voir](https://originskill.ai/skills/remuneration-dirigeant-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Rembourser frais et kilomètres | [`notes-de-frais-ik-fr`](skills/notes-de-frais-ik-fr/SKILL.md) | [voir](https://originskill.ai/skills/notes-de-frais-ik-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Amortir un achat | [`amortir-un-achat-fr`](skills/amortir-un-achat-fr/SKILL.md) | [voir](https://originskill.ai/skills/amortir-un-achat-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Faire financer une formation | [`opco-financement-fr`](skills/opco-financement-fr/SKILL.md) | [voir](https://originskill.ai/skills/opco-financement-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Savoir ce que chaque produit me rapporte | [`marge-par-produit-fr`](skills/marge-par-produit-fr/SKILL.md) | [voir](https://originskill.ai/skills/marge-par-produit-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Acheter ou louer un équipement | [`acheter-ou-louer-fr`](skills/acheter-ou-louer-fr/SKILL.md) | [voir](https://originskill.ai/skills/acheter-ou-louer-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Savoir si je facture la TVA | [`tva-franchise-ou-reel-fr`](skills/tva-franchise-ou-reel-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-franchise-ou-reel-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Déclarer ma TVA | [`tva-ca3-fr`](skills/tva-ca3-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-ca3-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Payer la juste CFE | [`cfe-premiere-annee-fr`](skills/cfe-premiere-annee-fr/SKILL.md) | [voir](https://originskill.ai/skills/cfe-premiere-annee-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Préparer ma liasse fiscale | [`liasse-2033-fr`](skills/liasse-2033-fr/SKILL.md) | [voir](https://originskill.ai/skills/liasse-2033-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Payer le juste impôt sur les sociétés | [`is-acomptes-solde-fr`](skills/is-acomptes-solde-fr/SKILL.md) | [voir](https://originskill.ai/skills/is-acomptes-solde-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Savoir quand la TVA est due | [`tva-autoliquidation-encaissements-fr`](skills/tva-autoliquidation-encaissements-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-autoliquidation-encaissements-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Facturer la bonne TVA en Europe | [`tva-ecommerce-europe-oss-fr`](skills/tva-ecommerce-europe-oss-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-ecommerce-europe-oss-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Savoir si une holding vaut le coup | [`holding-fr`](skills/holding-fr/SKILL.md) | [voir](https://originskill.ai/skills/holding-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Préparer un contrôle fiscal | [`controle-fiscal-fr`](skills/controle-fiscal-fr/SKILL.md) | [voir](https://originskill.ai/skills/controle-fiscal-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Savoir si j’ai droit au crédit d’impôt recherche ou innovation | [`cir-cii-jei-fr`](skills/cir-cii-jei-fr/SKILL.md) | [voir](https://originskill.ai/skills/cir-cii-jei-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Vendre ou transmettre mon entreprise | [`vendre-transmettre-entreprise-fr`](skills/vendre-transmettre-entreprise-fr/SKILL.md) | [voir](https://originskill.ai/skills/vendre-transmettre-entreprise-fr?ref=github&utm_source=github&utm_medium=depot-public) |
 
 </details>
 
+### Comptabilité, trésorerie et facture électronique
+
+Mentions d’une facture, facture électronique 2026 et 2027, dépôt des comptes, besoin en fonds de roulement, contrôle de l’URSSAF.
+
 <details>
-<summary><b>Trouver plus de clients</b> (13)</summary>
+<summary><b>Voir les 12 compétences</b></summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
-| Savoir qui appeler en premier | [`prospects-prioritaires`](skills/prospects-prioritaires/SKILL.md) | [voir](https://originskill.ai/skills/prospects-prioritaires?ref=github&utm_source=github&utm_medium=depot-public) |
-| Construire ma liste de prospects | [`liste-de-prospects-fr`](skills/liste-de-prospects-fr/SKILL.md) | [voir](https://originskill.ai/skills/liste-de-prospects-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Trouver les appels d’offres qui me correspondent | [`trouver-appels-offres-fr`](skills/trouver-appels-offres-fr/SKILL.md) | [voir](https://originskill.ai/skills/trouver-appels-offres-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Décider d’y aller sur un appel d’offres | [`appel-offres-public-fr`](skills/appel-offres-public-fr/SKILL.md) | [voir](https://originskill.ai/skills/appel-offres-public-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Monter ma candidature à un marché | [`dume-dc1-dc2-fr`](skills/dume-dc1-dc2-fr/SKILL.md) | [voir](https://originskill.ai/skills/dume-dc1-dc2-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Préparer mon mémoire technique | [`memoire-technique-marche-public-fr`](skills/memoire-technique-marche-public-fr/SKILL.md) | [voir](https://originskill.ai/skills/memoire-technique-marche-public-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Augmenter mon chiffre d’affaires | [`augmenter-chiffre-affaires-fr`](skills/augmenter-chiffre-affaires-fr/SKILL.md) | [voir](https://originskill.ai/skills/augmenter-chiffre-affaires-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Trouver des clients avec mon budget | [`plan-acquisition-clients-fr`](skills/plan-acquisition-clients-fr/SKILL.md) | [voir](https://originskill.ai/skills/plan-acquisition-clients-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Lancer une publicité en ligne rentable | [`publicite-en-ligne-fr`](skills/publicite-en-ligne-fr/SKILL.md) | [voir](https://originskill.ai/skills/publicite-en-ligne-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Tester une idée avant de la lancer | [`tester-une-idee`](skills/tester-une-idee/SKILL.md) | [voir](https://originskill.ai/skills/tester-une-idee?ref=github&utm_source=github&utm_medium=depot-public) |
-| Interroger ses clients avant de construire | [`entretiens-clients-decouverte`](skills/entretiens-clients-decouverte/SKILL.md) | [voir](https://originskill.ai/skills/entretiens-clients-decouverte?ref=github&utm_source=github&utm_medium=depot-public) |
-| Estimer la taille de mon marché | [`taille-de-marche`](skills/taille-de-marche/SKILL.md) | [voir](https://originskill.ai/skills/taille-de-marche?ref=github&utm_source=github&utm_medium=depot-public) |
-| Lancer une offre en 90 jours | [`lancement-90-jours`](skills/lancement-90-jours/SKILL.md) | [voir](https://originskill.ai/skills/lancement-90-jours?ref=github&utm_source=github&utm_medium=depot-public) |
+| Savoir si mon compte tient 12 mois | [`tresorerie-12-mois-fr`](skills/tresorerie-12-mois-fr/SKILL.md) | [voir](https://originskill.ai/skills/tresorerie-12-mois-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Vérifier une facture | [`facture-conforme-fr`](skills/facture-conforme-fr/SKILL.md) | [voir](https://originskill.ai/skills/facture-conforme-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Passer à la facture électronique | [`facturation-electronique-2026`](skills/facturation-electronique-2026/SKILL.md) | [voir](https://originskill.ai/skills/facturation-electronique-2026?ref=github&utm_source=github&utm_medium=depot-public) |
+| Savoir si la facture électronique me concerne | [`diagnostic-facture-electronique`](skills/diagnostic-facture-electronique/SKILL.md) | [voir](https://originskill.ai/skills/diagnostic-facture-electronique?ref=github&utm_source=github&utm_medium=depot-public) |
+| Déposer mes comptes annuels | [`depot-comptes-annuels-fr`](skills/depot-comptes-annuels-fr/SKILL.md) | [voir](https://originskill.ai/skills/depot-comptes-annuels-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Ne rater aucune échéance | [`calendrier-obligations-fr`](skills/calendrier-obligations-fr/SKILL.md) | [voir](https://originskill.ai/skills/calendrier-obligations-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Calculer un délai au jour près | [`delais-jours-feries-fr`](skills/delais-jours-feries-fr/SKILL.md) | [voir](https://originskill.ai/skills/delais-jours-feries-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Calculer mon besoin en fonds de roulement | [`bfr-besoin-fonds-roulement-fr`](skills/bfr-besoin-fonds-roulement-fr/SKILL.md) | [voir](https://originskill.ai/skills/bfr-besoin-fonds-roulement-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Préparer ma clôture annuelle | [`cloture-annuelle-fr`](skills/cloture-annuelle-fr/SKILL.md) | [voir](https://originskill.ai/skills/cloture-annuelle-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Préparer un contrôle de l’URSSAF | [`controle-urssaf-fr`](skills/controle-urssaf-fr/SKILL.md) | [voir](https://originskill.ai/skills/controle-urssaf-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Bâtir un prévisionnel qui tient | [`business-plan-previsionnel`](skills/business-plan-previsionnel/SKILL.md) | [voir](https://originskill.ai/skills/business-plan-previsionnel?ref=github&utm_source=github&utm_medium=depot-public) |
+| Suivre mon activité chaque mois | [`tableau-de-bord-mensuel`](skills/tableau-de-bord-mensuel/SKILL.md) | [voir](https://originskill.ai/skills/tableau-de-bord-mensuel?ref=github&utm_source=github&utm_medium=depot-public) |
 
 </details>
 
-<details>
-<summary><b>Soigner mon image de marque</b> (4)</summary>
+### Paie, embauche et droit du travail
 
-| Je veux | Compétence | Page |
-|---|---|---|
-| Clarifier mon offre | [`clarifier-mon-offre`](skills/clarifier-mon-offre/SKILL.md) | [voir](https://originskill.ai/skills/clarifier-mon-offre?ref=github&utm_source=github&utm_medium=depot-public) |
-| Analyser ma concurrence | [`analyse-concurrence-fr`](skills/analyse-concurrence-fr/SKILL.md) | [voir](https://originskill.ai/skills/analyse-concurrence-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Positionner ma marque | [`plateforme-de-marque`](skills/plateforme-de-marque/SKILL.md) | [voir](https://originskill.ai/skills/plateforme-de-marque?ref=github&utm_source=github&utm_medium=depot-public) |
-| Protéger mon nom et mon logo | [`depot-marque-fr`](skills/depot-marque-fr/SKILL.md) | [voir](https://originskill.ai/skills/depot-marque-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-
-</details>
+Contrat de travail, CDD, Smic, heures supplémentaires, congés payés, arrêt maladie, rupture conventionnelle, licenciement.
 
 <details>
-<summary><b>Faire un marketing qui rapporte</b> (9)</summary>
-
-| Je veux | Compétence | Page |
-|---|---|---|
-| Avis clients et visibilité locale | [`avis-clients-visibilite-locale`](skills/avis-clients-visibilite-locale/SKILL.md) | [voir](https://originskill.ai/skills/avis-clients-visibilite-locale?ref=github&utm_source=github&utm_medium=depot-public) |
-| Écrire les textes de mon site qui font vendre | [`textes-site-qui-vendent`](skills/textes-site-qui-vendent/SKILL.md) | [voir](https://originskill.ai/skills/textes-site-qui-vendent?ref=github&utm_source=github&utm_medium=depot-public) |
-| Utiliser images, musiques et polices sans risque | [`images-musiques-polices-droits-fr`](skills/images-musiques-polices-droits-fr/SKILL.md) | [voir](https://originskill.ai/skills/images-musiques-polices-droits-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Annoncer une promotion, des soldes ou un jeu-concours en règle | [`promotions-soldes-jeux-fr`](skills/promotions-soldes-jeux-fr/SKILL.md) | [voir](https://originskill.ai/skills/promotions-soldes-jeux-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Lancer une prospection en séquence | [`sequence-multicanale`](skills/sequence-multicanale/SKILL.md) | [voir](https://originskill.ai/skills/sequence-multicanale?ref=github&utm_source=github&utm_medium=depot-public) |
-| Savoir si j’ai le droit de démarcher | [`droit-de-contacter-fr`](skills/droit-de-contacter-fr/SKILL.md) | [voir](https://originskill.ai/skills/droit-de-contacter-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Choisir mes réseaux sociaux | [`reseaux-sociaux-fr`](skills/reseaux-sociaux-fr/SKILL.md) | [voir](https://originskill.ai/skills/reseaux-sociaux-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Trouver une idée de campagne | [`idees-creatives-campagne-fr`](skills/idees-creatives-campagne-fr/SKILL.md) | [voir](https://originskill.ai/skills/idees-creatives-campagne-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Être trouvé sur Google | [`seo-contenu`](skills/seo-contenu/SKILL.md) | [voir](https://originskill.ai/skills/seo-contenu?ref=github&utm_source=github&utm_medium=depot-public) |
-
-</details>
-
-<details>
-<summary><b>Vendre plus et mieux</b> (17)</summary>
-
-| Je veux | Compétence | Page |
-|---|---|---|
-| Augmenter ses prix | [`augmenter-ses-prix`](skills/augmenter-ses-prix/SKILL.md) | [voir](https://originskill.ai/skills/augmenter-ses-prix?ref=github&utm_source=github&utm_medium=depot-public) |
-| Préparer mon rendez-vous découverte | [`preparer-mon-rendez-vous-decouverte`](skills/preparer-mon-rendez-vous-decouverte/SKILL.md) | [voir](https://originskill.ai/skills/preparer-mon-rendez-vous-decouverte?ref=github&utm_source=github&utm_medium=depot-public) |
-| Relancer un devis qui dort | [`relance-devis-fr`](skills/relance-devis-fr/SKILL.md) | [voir](https://originskill.ai/skills/relance-devis-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Fixer un prix qui laisse une marge | [`prix-et-marge`](skills/prix-et-marge/SKILL.md) | [voir](https://originskill.ai/skills/prix-et-marge?ref=github&utm_source=github&utm_medium=depot-public) |
-| Me faire payer une facture en retard | [`relances-impayes-fr`](skills/relances-impayes-fr/SKILL.md) | [voir](https://originskill.ai/skills/relances-impayes-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Vendre à un client européen | [`tva-intracom-client-fr`](skills/tva-intracom-client-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-intracom-client-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Faire un devis avec les mentions obligatoires | [`devis-conforme-fr`](skills/devis-conforme-fr/SKILL.md) | [voir](https://originskill.ai/skills/devis-conforme-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Vérifier un client ou un fournisseur avant de signer | [`verifier-client-fournisseur-fr`](skills/verifier-client-fournisseur-fr/SKILL.md) | [voir](https://originskill.ai/skills/verifier-client-fournisseur-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Fixer mon tarif journalier | [`tarif-journalier-freelance-fr`](skills/tarif-journalier-freelance-fr/SKILL.md) | [voir](https://originskill.ai/skills/tarif-journalier-freelance-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Bien démarrer avec un nouveau client | [`onboarding-client`](skills/onboarding-client/SKILL.md) | [voir](https://originskill.ai/skills/onboarding-client?ref=github&utm_source=github&utm_medium=depot-public) |
-| Garder mes clients plus longtemps | [`fideliser-reduire-attrition`](skills/fideliser-reduire-attrition/SKILL.md) | [voir](https://originskill.ai/skills/fideliser-reduire-attrition?ref=github&utm_source=github&utm_medium=depot-public) |
-| Négocier un prix ou un contrat | [`negocier-un-contrat`](skills/negocier-un-contrat/SKILL.md) | [voir](https://originskill.ai/skills/negocier-un-contrat?ref=github&utm_source=github&utm_medium=depot-public) |
-| Répondre aux objections d’un client | [`repondre-aux-objections`](skills/repondre-aux-objections/SKILL.md) | [voir](https://originskill.ai/skills/repondre-aux-objections?ref=github&utm_source=github&utm_medium=depot-public) |
-| Écrire une proposition commerciale | [`proposition-commerciale`](skills/proposition-commerciale/SKILL.md) | [voir](https://originskill.ai/skills/proposition-commerciale?ref=github&utm_source=github&utm_medium=depot-public) |
-| Rémunérer mes commerciaux | [`remuneration-variable-commerciaux`](skills/remuneration-variable-commerciaux/SKILL.md) | [voir](https://originskill.ai/skills/remuneration-variable-commerciaux?ref=github&utm_source=github&utm_medium=depot-public) |
-| Prévoir mes ventes des prochains mois | [`previsions-ventes-pipeline`](skills/previsions-ventes-pipeline/SKILL.md) | [voir](https://originskill.ai/skills/previsions-ventes-pipeline?ref=github&utm_source=github&utm_medium=depot-public) |
-| Fixer le prix d’un abonnement | [`prix-abonnement`](skills/prix-abonnement/SKILL.md) | [voir](https://originskill.ai/skills/prix-abonnement?ref=github&utm_source=github&utm_medium=depot-public) |
-
-</details>
-
-<details>
-<summary><b>Gérer mes RH</b> (23)</summary>
+<summary><b>Voir les 23 compétences</b></summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -217,47 +175,12 @@ Les règles datées s’étendent du 26/06/2026 au 23/12/2026. Ouvrez un besoin 
 
 </details>
 
-<details>
-<summary><b>Tenir ma comptabilité</b> (12)</summary>
+### Droit des sociétés, contrats et RGPD
 
-| Je veux | Compétence | Page |
-|---|---|---|
-| Savoir si mon compte tient 12 mois | [`tresorerie-12-mois-fr`](skills/tresorerie-12-mois-fr/SKILL.md) | [voir](https://originskill.ai/skills/tresorerie-12-mois-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Vérifier une facture | [`facture-conforme-fr`](skills/facture-conforme-fr/SKILL.md) | [voir](https://originskill.ai/skills/facture-conforme-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Passer à la facture électronique | [`facturation-electronique-2026`](skills/facturation-electronique-2026/SKILL.md) | [voir](https://originskill.ai/skills/facturation-electronique-2026?ref=github&utm_source=github&utm_medium=depot-public) |
-| Savoir si la facture électronique me concerne | [`diagnostic-facture-electronique`](skills/diagnostic-facture-electronique/SKILL.md) | [voir](https://originskill.ai/skills/diagnostic-facture-electronique?ref=github&utm_source=github&utm_medium=depot-public) |
-| Déposer mes comptes annuels | [`depot-comptes-annuels-fr`](skills/depot-comptes-annuels-fr/SKILL.md) | [voir](https://originskill.ai/skills/depot-comptes-annuels-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Ne rater aucune échéance | [`calendrier-obligations-fr`](skills/calendrier-obligations-fr/SKILL.md) | [voir](https://originskill.ai/skills/calendrier-obligations-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Calculer un délai au jour près | [`delais-jours-feries-fr`](skills/delais-jours-feries-fr/SKILL.md) | [voir](https://originskill.ai/skills/delais-jours-feries-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Calculer mon besoin en fonds de roulement | [`bfr-besoin-fonds-roulement-fr`](skills/bfr-besoin-fonds-roulement-fr/SKILL.md) | [voir](https://originskill.ai/skills/bfr-besoin-fonds-roulement-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Préparer ma clôture annuelle | [`cloture-annuelle-fr`](skills/cloture-annuelle-fr/SKILL.md) | [voir](https://originskill.ai/skills/cloture-annuelle-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Préparer un contrôle de l’URSSAF | [`controle-urssaf-fr`](skills/controle-urssaf-fr/SKILL.md) | [voir](https://originskill.ai/skills/controle-urssaf-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Bâtir un prévisionnel qui tient | [`business-plan-previsionnel`](skills/business-plan-previsionnel/SKILL.md) | [voir](https://originskill.ai/skills/business-plan-previsionnel?ref=github&utm_source=github&utm_medium=depot-public) |
-| Suivre mon activité chaque mois | [`tableau-de-bord-mensuel`](skills/tableau-de-bord-mensuel/SKILL.md) | [voir](https://originskill.ai/skills/tableau-de-bord-mensuel?ref=github&utm_source=github&utm_medium=depot-public) |
-
-</details>
+Choix du statut, assemblée annuelle, cession de parts, bail commercial, conditions générales de vente, registre RGPD, Qualiopi.
 
 <details>
-<summary><b>Maîtriser ma fiscalité</b> (11)</summary>
-
-| Je veux | Compétence | Page |
-|---|---|---|
-| Savoir si je facture la TVA | [`tva-franchise-ou-reel-fr`](skills/tva-franchise-ou-reel-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-franchise-ou-reel-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Déclarer ma TVA | [`tva-ca3-fr`](skills/tva-ca3-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-ca3-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Payer la juste CFE | [`cfe-premiere-annee-fr`](skills/cfe-premiere-annee-fr/SKILL.md) | [voir](https://originskill.ai/skills/cfe-premiere-annee-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Préparer ma liasse fiscale | [`liasse-2033-fr`](skills/liasse-2033-fr/SKILL.md) | [voir](https://originskill.ai/skills/liasse-2033-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Payer le juste impôt sur les sociétés | [`is-acomptes-solde-fr`](skills/is-acomptes-solde-fr/SKILL.md) | [voir](https://originskill.ai/skills/is-acomptes-solde-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Savoir quand la TVA est due | [`tva-autoliquidation-encaissements-fr`](skills/tva-autoliquidation-encaissements-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-autoliquidation-encaissements-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Facturer la bonne TVA en Europe | [`tva-ecommerce-europe-oss-fr`](skills/tva-ecommerce-europe-oss-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-ecommerce-europe-oss-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Savoir si une holding vaut le coup | [`holding-fr`](skills/holding-fr/SKILL.md) | [voir](https://originskill.ai/skills/holding-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Préparer un contrôle fiscal | [`controle-fiscal-fr`](skills/controle-fiscal-fr/SKILL.md) | [voir](https://originskill.ai/skills/controle-fiscal-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Savoir si j’ai droit au crédit d’impôt recherche ou innovation | [`cir-cii-jei-fr`](skills/cir-cii-jei-fr/SKILL.md) | [voir](https://originskill.ai/skills/cir-cii-jei-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-| Vendre ou transmettre mon entreprise | [`vendre-transmettre-entreprise-fr`](skills/vendre-transmettre-entreprise-fr/SKILL.md) | [voir](https://originskill.ai/skills/vendre-transmettre-entreprise-fr?ref=github&utm_source=github&utm_medium=depot-public) |
-
-</details>
-
-<details>
-<summary><b>Faire en interne</b> (15)</summary>
+<summary><b>Voir les 15 compétences</b></summary>
 
 | Je veux | Compétence | Page |
 |---|---|---|
@@ -279,13 +202,154 @@ Les règles datées s’étendent du 26/06/2026 au 23/12/2026. Ouvrez un besoin 
 
 </details>
 
+### Vente, prix, devis et factures impayées
+
+Mentions d’un devis, hausse de prix, marge, objections, proposition commerciale, pénalités de retard, injonction de payer.
+
+<details>
+<summary><b>Voir les 17 compétences</b></summary>
+
+| Je veux | Compétence | Page |
+|---|---|---|
+| Augmenter ses prix | [`augmenter-ses-prix`](skills/augmenter-ses-prix/SKILL.md) | [voir](https://originskill.ai/skills/augmenter-ses-prix?ref=github&utm_source=github&utm_medium=depot-public) |
+| Préparer mon rendez-vous découverte | [`preparer-mon-rendez-vous-decouverte`](skills/preparer-mon-rendez-vous-decouverte/SKILL.md) | [voir](https://originskill.ai/skills/preparer-mon-rendez-vous-decouverte?ref=github&utm_source=github&utm_medium=depot-public) |
+| Relancer un devis qui dort | [`relance-devis-fr`](skills/relance-devis-fr/SKILL.md) | [voir](https://originskill.ai/skills/relance-devis-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Fixer un prix qui laisse une marge | [`prix-et-marge`](skills/prix-et-marge/SKILL.md) | [voir](https://originskill.ai/skills/prix-et-marge?ref=github&utm_source=github&utm_medium=depot-public) |
+| Me faire payer une facture en retard | [`relances-impayes-fr`](skills/relances-impayes-fr/SKILL.md) | [voir](https://originskill.ai/skills/relances-impayes-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Vendre à un client européen | [`tva-intracom-client-fr`](skills/tva-intracom-client-fr/SKILL.md) | [voir](https://originskill.ai/skills/tva-intracom-client-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Faire un devis avec les mentions obligatoires | [`devis-conforme-fr`](skills/devis-conforme-fr/SKILL.md) | [voir](https://originskill.ai/skills/devis-conforme-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Vérifier un client ou un fournisseur avant de signer | [`verifier-client-fournisseur-fr`](skills/verifier-client-fournisseur-fr/SKILL.md) | [voir](https://originskill.ai/skills/verifier-client-fournisseur-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Fixer mon tarif journalier | [`tarif-journalier-freelance-fr`](skills/tarif-journalier-freelance-fr/SKILL.md) | [voir](https://originskill.ai/skills/tarif-journalier-freelance-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Bien démarrer avec un nouveau client | [`onboarding-client`](skills/onboarding-client/SKILL.md) | [voir](https://originskill.ai/skills/onboarding-client?ref=github&utm_source=github&utm_medium=depot-public) |
+| Garder mes clients plus longtemps | [`fideliser-reduire-attrition`](skills/fideliser-reduire-attrition/SKILL.md) | [voir](https://originskill.ai/skills/fideliser-reduire-attrition?ref=github&utm_source=github&utm_medium=depot-public) |
+| Négocier un prix ou un contrat | [`negocier-un-contrat`](skills/negocier-un-contrat/SKILL.md) | [voir](https://originskill.ai/skills/negocier-un-contrat?ref=github&utm_source=github&utm_medium=depot-public) |
+| Répondre aux objections d’un client | [`repondre-aux-objections`](skills/repondre-aux-objections/SKILL.md) | [voir](https://originskill.ai/skills/repondre-aux-objections?ref=github&utm_source=github&utm_medium=depot-public) |
+| Écrire une proposition commerciale | [`proposition-commerciale`](skills/proposition-commerciale/SKILL.md) | [voir](https://originskill.ai/skills/proposition-commerciale?ref=github&utm_source=github&utm_medium=depot-public) |
+| Rémunérer mes commerciaux | [`remuneration-variable-commerciaux`](skills/remuneration-variable-commerciaux/SKILL.md) | [voir](https://originskill.ai/skills/remuneration-variable-commerciaux?ref=github&utm_source=github&utm_medium=depot-public) |
+| Prévoir mes ventes des prochains mois | [`previsions-ventes-pipeline`](skills/previsions-ventes-pipeline/SKILL.md) | [voir](https://originskill.ai/skills/previsions-ventes-pipeline?ref=github&utm_source=github&utm_medium=depot-public) |
+| Fixer le prix d’un abonnement | [`prix-abonnement`](skills/prix-abonnement/SKILL.md) | [voir](https://originskill.ai/skills/prix-abonnement?ref=github&utm_source=github&utm_medium=depot-public) |
+
+</details>
+
+### Prospection, appels d’offres et marchés publics
+
+Liste de prospects, publicité en ligne, DUME, DC1, DC2, mémoire technique.
+
+<details>
+<summary><b>Voir les 13 compétences</b></summary>
+
+| Je veux | Compétence | Page |
+|---|---|---|
+| Savoir qui appeler en premier | [`prospects-prioritaires`](skills/prospects-prioritaires/SKILL.md) | [voir](https://originskill.ai/skills/prospects-prioritaires?ref=github&utm_source=github&utm_medium=depot-public) |
+| Construire ma liste de prospects | [`liste-de-prospects-fr`](skills/liste-de-prospects-fr/SKILL.md) | [voir](https://originskill.ai/skills/liste-de-prospects-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Trouver les appels d’offres qui me correspondent | [`trouver-appels-offres-fr`](skills/trouver-appels-offres-fr/SKILL.md) | [voir](https://originskill.ai/skills/trouver-appels-offres-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Décider d’y aller sur un appel d’offres | [`appel-offres-public-fr`](skills/appel-offres-public-fr/SKILL.md) | [voir](https://originskill.ai/skills/appel-offres-public-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Monter ma candidature à un marché | [`dume-dc1-dc2-fr`](skills/dume-dc1-dc2-fr/SKILL.md) | [voir](https://originskill.ai/skills/dume-dc1-dc2-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Préparer mon mémoire technique | [`memoire-technique-marche-public-fr`](skills/memoire-technique-marche-public-fr/SKILL.md) | [voir](https://originskill.ai/skills/memoire-technique-marche-public-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Augmenter mon chiffre d’affaires | [`augmenter-chiffre-affaires-fr`](skills/augmenter-chiffre-affaires-fr/SKILL.md) | [voir](https://originskill.ai/skills/augmenter-chiffre-affaires-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Trouver des clients avec mon budget | [`plan-acquisition-clients-fr`](skills/plan-acquisition-clients-fr/SKILL.md) | [voir](https://originskill.ai/skills/plan-acquisition-clients-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Lancer une publicité en ligne rentable | [`publicite-en-ligne-fr`](skills/publicite-en-ligne-fr/SKILL.md) | [voir](https://originskill.ai/skills/publicite-en-ligne-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Tester une idée avant de la lancer | [`tester-une-idee`](skills/tester-une-idee/SKILL.md) | [voir](https://originskill.ai/skills/tester-une-idee?ref=github&utm_source=github&utm_medium=depot-public) |
+| Interroger ses clients avant de construire | [`entretiens-clients-decouverte`](skills/entretiens-clients-decouverte/SKILL.md) | [voir](https://originskill.ai/skills/entretiens-clients-decouverte?ref=github&utm_source=github&utm_medium=depot-public) |
+| Estimer la taille de mon marché | [`taille-de-marche`](skills/taille-de-marche/SKILL.md) | [voir](https://originskill.ai/skills/taille-de-marche?ref=github&utm_source=github&utm_medium=depot-public) |
+| Lancer une offre en 90 jours | [`lancement-90-jours`](skills/lancement-90-jours/SKILL.md) | [voir](https://originskill.ai/skills/lancement-90-jours?ref=github&utm_source=github&utm_medium=depot-public) |
+
+</details>
+
+### Marketing, référencement Google et réseaux sociaux
+
+Contenu pour Google, avis clients, textes de site, soldes et jeux-concours, droit de démarcher.
+
+<details>
+<summary><b>Voir les 9 compétences</b></summary>
+
+| Je veux | Compétence | Page |
+|---|---|---|
+| Avis clients et visibilité locale | [`avis-clients-visibilite-locale`](skills/avis-clients-visibilite-locale/SKILL.md) | [voir](https://originskill.ai/skills/avis-clients-visibilite-locale?ref=github&utm_source=github&utm_medium=depot-public) |
+| Écrire les textes de mon site qui font vendre | [`textes-site-qui-vendent`](skills/textes-site-qui-vendent/SKILL.md) | [voir](https://originskill.ai/skills/textes-site-qui-vendent?ref=github&utm_source=github&utm_medium=depot-public) |
+| Utiliser images, musiques et polices sans risque | [`images-musiques-polices-droits-fr`](skills/images-musiques-polices-droits-fr/SKILL.md) | [voir](https://originskill.ai/skills/images-musiques-polices-droits-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Annoncer une promotion, des soldes ou un jeu-concours en règle | [`promotions-soldes-jeux-fr`](skills/promotions-soldes-jeux-fr/SKILL.md) | [voir](https://originskill.ai/skills/promotions-soldes-jeux-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Lancer une prospection en séquence | [`sequence-multicanale`](skills/sequence-multicanale/SKILL.md) | [voir](https://originskill.ai/skills/sequence-multicanale?ref=github&utm_source=github&utm_medium=depot-public) |
+| Savoir si j’ai le droit de démarcher | [`droit-de-contacter-fr`](skills/droit-de-contacter-fr/SKILL.md) | [voir](https://originskill.ai/skills/droit-de-contacter-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Choisir mes réseaux sociaux | [`reseaux-sociaux-fr`](skills/reseaux-sociaux-fr/SKILL.md) | [voir](https://originskill.ai/skills/reseaux-sociaux-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Trouver une idée de campagne | [`idees-creatives-campagne-fr`](skills/idees-creatives-campagne-fr/SKILL.md) | [voir](https://originskill.ai/skills/idees-creatives-campagne-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Être trouvé sur Google | [`seo-contenu`](skills/seo-contenu/SKILL.md) | [voir](https://originskill.ai/skills/seo-contenu?ref=github&utm_source=github&utm_medium=depot-public) |
+
+</details>
+
+### Marque, positionnement et concurrence
+
+Offre claire, étude de la concurrence, dépôt de marque.
+
+<details>
+<summary><b>Voir les 4 compétences</b></summary>
+
+| Je veux | Compétence | Page |
+|---|---|---|
+| Clarifier mon offre | [`clarifier-mon-offre`](skills/clarifier-mon-offre/SKILL.md) | [voir](https://originskill.ai/skills/clarifier-mon-offre?ref=github&utm_source=github&utm_medium=depot-public) |
+| Analyser ma concurrence | [`analyse-concurrence-fr`](skills/analyse-concurrence-fr/SKILL.md) | [voir](https://originskill.ai/skills/analyse-concurrence-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Positionner ma marque | [`plateforme-de-marque`](skills/plateforme-de-marque/SKILL.md) | [voir](https://originskill.ai/skills/plateforme-de-marque?ref=github&utm_source=github&utm_medium=depot-public) |
+| Protéger mon nom et mon logo | [`depot-marque-fr`](skills/depot-marque-fr/SKILL.md) | [voir](https://originskill.ai/skills/depot-marque-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+
+</details>
+
+### Dépenses, aides et rémunération du dirigeant
+
+Salaire ou dividendes, notes de frais, indemnités kilométriques, aides à la création, formation financée par un OPCO, levée de fonds.
+
+<details>
+<summary><b>Voir les 10 compétences</b></summary>
+
+| Je veux | Compétence | Page |
+|---|---|---|
+| Réduire ses dépenses | [`reduire-ses-depenses`](skills/reduire-ses-depenses/SKILL.md) | [voir](https://originskill.ai/skills/reduire-ses-depenses?ref=github&utm_source=github&utm_medium=depot-public) |
+| Aides pour une entreprise déjà créée | [`aides-entreprise-existante-fr`](skills/aides-entreprise-existante-fr/SKILL.md) | [voir](https://originskill.ai/skills/aides-entreprise-existante-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Lever des fonds sans trop me diluer | [`lever-des-fonds-dilution-fr`](skills/lever-des-fonds-dilution-fr/SKILL.md) | [voir](https://originskill.ai/skills/lever-des-fonds-dilution-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Toucher les aides à la création | [`aides-creation-entreprise-fr`](skills/aides-creation-entreprise-fr/SKILL.md) | [voir](https://originskill.ai/skills/aides-creation-entreprise-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Savoir combien me verser | [`remuneration-dirigeant-fr`](skills/remuneration-dirigeant-fr/SKILL.md) | [voir](https://originskill.ai/skills/remuneration-dirigeant-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Rembourser frais et kilomètres | [`notes-de-frais-ik-fr`](skills/notes-de-frais-ik-fr/SKILL.md) | [voir](https://originskill.ai/skills/notes-de-frais-ik-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Amortir un achat | [`amortir-un-achat-fr`](skills/amortir-un-achat-fr/SKILL.md) | [voir](https://originskill.ai/skills/amortir-un-achat-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Faire financer une formation | [`opco-financement-fr`](skills/opco-financement-fr/SKILL.md) | [voir](https://originskill.ai/skills/opco-financement-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Savoir ce que chaque produit me rapporte | [`marge-par-produit-fr`](skills/marge-par-produit-fr/SKILL.md) | [voir](https://originskill.ai/skills/marge-par-produit-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+| Acheter ou louer un équipement | [`acheter-ou-louer-fr`](skills/acheter-ou-louer-fr/SKILL.md) | [voir](https://originskill.ai/skills/acheter-ou-louer-fr?ref=github&utm_source=github&utm_medium=depot-public) |
+
+</details>
+
+## Questions fréquentes
+
+### Qu’est-ce qu’un skill Claude ?
+
+Un dossier qui contient un fichier `SKILL.md` : une méthode que l’assistant ouvre quand votre demande la concerne. Le format est ouvert et s’appelle [Agent Skills](https://agentskills.io/specification).
+
+### Comment installer un skill dans Claude ?
+
+Téléchargez le fichier ZIP d’une compétence dans le [catalogue](https://originskill.ai/skills?ref=github&utm_source=github&utm_medium=depot-public), puis ajoutez-le dans Claude. Dans Claude Code, Codex ou Cursor, une seule commande suffit. [Voir les étapes](#installer-en-une-étape).
+
+### Est-ce que ça marche avec ChatGPT ?
+
+Le texte, oui : ajoutez le fichier `SKILL.md` à un projet ou collez-le dans la conversation. Le service OriginSkill se branche à part ; l’état de chaque assistant est écrit [plus haut](#brancher-le-service-originskill).
+
+### Quel skill pour la facture électronique ?
+
+Les entreprises concernées doivent pouvoir en recevoir depuis le 1er septembre 2026. À partir du 1er septembre 2027, les PME et les micro-entreprises devront en émettre pour leurs ventes soumises à l’obligation, en général celles faites à d’autres entreprises en France. Les ventes à des particuliers n’en demandent pas : leurs données se transmettent à l’administration. Commencez par [savoir si vous êtes concerné](skills/diagnostic-facture-electronique/SKILL.md), puis [préparez votre passage](skills/facturation-electronique-2026/SKILL.md).
+
+### Ces skills remplacent-ils un expert-comptable ou un avocat ?
+
+Non. Ils préparent une décision, un calcul ou un document. Lisez les limites ci-dessous.
+
+## In English
+
+**114 free Claude skills for running a business in France.** They are written in French and cover French rules: VAT, payroll, labour law, e-invoicing, corporate tax, company law, public tenders, pricing and sales. Each skill is an open `SKILL.md` file under CC BY 4.0, for Claude, Claude Code, Codex and Cursor. Install them with `npx skills add originlabs-app/skills-entreprise-france`.
+
 ## Limites
 
 Une compétence est une aide pour préparer une décision. OriginSkill ne fournit ni consultation juridique, ni expertise comptable, ni conseil fiscal personnalisé et ne se substitue à aucun professionnel habilité. Les règles changent : lisez les dates lorsqu’elles figurent en tête de la compétence et vérifiez la source avant d’agir.
 
+Claude est un produit d’Anthropic ; ChatGPT et Codex sont des produits d’OpenAI. OriginSkill n’est affilié ni à l’un ni à l’autre.
+
 ## Signaler une erreur
 
-Une règle fausse ou dépassée ? [Ouvrez un signalement](https://github.com/originlabs-app/origin-skill-install/issues/new) avec la compétence, la phrase et la source officielle. Ne mettez aucune donnée personnelle ni donnée de votre entreprise. Contact : support@originlabs.app.
+Une règle fausse ou dépassée ? [Ouvrez un signalement](https://github.com/originlabs-app/skills-entreprise-france/issues/new) avec la compétence, la phrase et la source officielle. Ne mettez aucune donnée personnelle ni donnée de votre entreprise. Contact : support@originlabs.app.
 
 ## Licence et sources
 
