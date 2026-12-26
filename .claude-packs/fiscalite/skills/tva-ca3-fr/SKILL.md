@@ -4,7 +4,7 @@ description: "Remplir ma déclaration de TVA mensuelle ou trimestrielle. Méthod
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/07/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/07/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -61,7 +61,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Plusieurs cadeaux au même client à partir de 2027 : seuls les articles de même nature s'additionnent sur l'année.
 - Passage de la TVA au CIBS : 01/01/2027, et non plus 01/09/2026.
 - Référence au CGI : elle reste admise jusqu'au 30/06/2028.
-- Simplifié en 2026 : chiffre d'affaires de 2025 jusqu'à 945 000 € (commerce, restauration) ou 286 000 € (autres services), celui de 2026 jusqu'à 1 040 000 € ou 323 000 €, TVA annuelle sous 15 000 €, ni importation ni achat de biens dans l'Union.
+- Simplifié en 2026 : chiffre d'affaires de 2025 jusqu'à 945 000 € (commerce, restauration) ou 286 000 € (autres services), celui de 2026 jusqu'à 1 040 000 € ou 323 000 €, TVA exigible de 2025 au plus égale à 15 000 €, ni importation ni achat de biens dans l'Union.
 
 ## Les pièges
 
@@ -255,15 +255,14 @@ simplifié, que dois-je déposer l'an prochain ? », « trimestriel ou mensuel ?
 - **Seuils 2026 du simplifié** (service-public.gouv.fr F23566, vérifiée le 06/11/2026) : chiffre
   d'affaires N-1 jusqu'à 945 000 EUR (commerce, restauration, logement hors meublé) ou 286 000 EUR
   (autres prestations de services, meublé compris), seuils majorés de 1 040 000 et 323 000 EUR pour l'année en cours (s'ils sont dépassés, le réel normal s'applique dès le premier jour de l'exercice et une CA3 récapitulative est due le mois suivant le dépassement : BOI-TVA-DECLA-20-20-30-10, § 100 et 120, lu le 25/12/2026) ; la
-  TVA exigible de l'année doit en outre rester **inférieure à 15 000 EUR** (au-delà, réel normal
-  l'année suivante, et CA3 mensuelle). Une importation ou un achat de biens dans l'Union (acquisition intracommunautaire) fait aussi passer du simplifié à la CA3 : mensuelle, ou trimestrielle sous 4 000 EUR de TVA annuelle (BOI-TVA-DECLA-20-20-30-10, § 425, lu le 25/12/2026). Aucun seuil de 840 000 EUR ni de 254 000 EUR dans cette fiche officielle : ne pas les citer.
+  TVA exigible de 2025 doit être **au plus égale à 15 000 EUR** ([CGI, art. 287, 3 bis](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048826856), lu le 26/12/2026). Au-delà, réel normal et CA3 mensuelle en 2026. Une importation ou un achat de biens dans l'Union (acquisition intracommunautaire) fait aussi passer du simplifié à la CA3 : mensuelle, ou trimestrielle sous 4 000 EUR de TVA annuelle (BOI-TVA-DECLA-20-20-30-10, § 425, lu le 25/12/2026). Aucun seuil de 840 000 EUR ni de 254 000 EUR dans cette fiche officielle : ne pas les citer.
 - **Franchise en base** (même fiche) : au 1er janvier, chiffre d'affaires N-1 d'au plus 85 000 EUR (vente,
   logement) ou 37 500 EUR (prestations de services), sans condition de montant de TVA ; sortie immédiate, en cours
   d'année, au-delà de 93 500 EUR ou 41 250 EUR ([CGI, art. 293 B](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052488142), lu le 25/12/2026).
   Seuils inchangés pour 2026. Un traiteur ou un restaurateur est à classer selon la part vente à
   emporter ou sur place et prestation : l'activité décide du seuil.
 - **Quel régime pour une petite entreprise de 118 000 EUR ?** Au-dessus de la franchise, c'est le
-  simplifié si la TVA exigible reste sous 15 000 EUR, le chiffre d'affaires sous les seuils, sans importation ni achat de biens dans l'Union, sinon le
+  simplifié si la TVA exigible de l'année précédente ne dépasse pas 15 000 EUR, le chiffre d'affaires sous les seuils, sans importation ni achat de biens dans l'Union, sinon le
   réel normal. En 2026, le trimestre en CA3 suppose une TVA annuelle **sous 4 000 EUR** : à
   118 000 EUR de chiffre d'affaires, ce n'est vraisemblablement pas le cas. **Le régime en vigueur se
   lit dans l'espace professionnel** ; il décide entre « vous n'avez rien à demander » et « vous devez

@@ -1133,7 +1133,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 
 - Boss, « La charte du cotisant contrôlé » <https://boss.gouv.fr/portail/charte>, relevée le 22/12/2026
 - Justice.fr, obtenir des délais de paiement auprès de la CCSF <https://www.justice.fr/fiche/obtenir-delais-paiement-aupres-commission-chefs-services-financiers-ccsf>, relevée le 25/12/2026
-- Légifrance, Code de la sécurité sociale, article R243-59 (version en vigueur depuis le 01/01/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053220874>, relevée le 29/11/2026
+- Légifrance, Code de la sécurité sociale, article R243-59 (version du 01/01/2026 au 20/12/2026, à conserver pour les contrôles engagés avant le 01/01/2027) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053220874>, relevée le 29/11/2026
 - Légifrance, Code de la sécurité sociale, articles L244-1 à L244-14 <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006156312/>, relevée le 18/11/2026
 - Légifrance, Code de la sécurité sociale, articles R243-16 à R243-21 (majorations, remise, délais de paiement) <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006186436/>, relevée le 18/11/2026
 - Légifrance, Code de la sécurité sociale, articles R243-59-1 à R243-60-1 (section Contrôle) <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006073189/LEGISCTA000006173356/>, relevée le 18/11/2026
@@ -3848,7 +3848,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code général des impôts, article 298 septies <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044983740>, relevée le 22/12/2026
 - Comment traiter une facture d'avoir sur ma declaration de TVA ? <https://www.impots.gouv.fr/professionnel/questions/comment-traiter-une-facture-davoir-sur-ma-declaration-de-tva>, relevée le 22/12/2026
 - Conseil national de l'ordre des experts-comptables <https://www.experts-comptables.fr/>, relevée le 18/07/2026
-- Entreprendre Service Public - Déclarer et payer la TVA (F23566, vérifiée le 06/11/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23566>, relevée le 22/12/2026
+- Entreprendre Service Public - Déclarer et payer la TVA (F23566, vérifiée le 06/11/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23566>, relevée le 26/12/2026
 - Entreprendre Service Public - Déduction de la TVA sur les achats professionnels (F23569, vérifiée le 24/09/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23569>, relevée le 22/12/2026
 - LexisNexis, D.O Actualité du 15/10/2026, reprenant l'actualité DGFiP du 22/09/2026 <https://www.lexisnexis.com/blogs/fr-juridique/b/droit-fiscal/posts/tva-modalites-de-bascule-du-regime-simplifie-de-declaration-vers-le-regime-reel-normal-au-1er-janvier-2027>, relevée le 25/12/2026
 - Mentions obligatoires d'une facture (F23208, vérifiée le 07/08/2026) <https://entreprendre.service-public.gouv.fr/vosdroits/F23208>, relevée le 25/12/2026
@@ -3906,7 +3906,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, ordonnance n° 2026-671 du 27 juillet 2026 portant divers ajustements du code des impositions sur les biens et services <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054497160>, relevée le 11/12/2026
 - Mathez Compliance, TVA : la recodification dans le CIBS reportée au 1er janvier 2027 (10/06/2026, source secondaire) <https://www.mathez-compliance.com/cibs-tva-report-2027/>, relevée le 22/12/2026
 - Ordonnance n° 2025-1247 du 17 décembre 2025, article 46 (références au CGI admises) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053091516>, relevée le 22/12/2026
-- Service-Public Entreprendre, Déclarer et payer la TVA (F23566), vérifiée le 06/11/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23566>, relevée le 19/11/2026
+- Service-Public Entreprendre, Déclarer et payer la TVA (F23566), vérifiée le 06/11/2026 <https://entreprendre.service-public.gouv.fr/vosdroits/F23566>, relevée le 26/12/2026
 - Service-Public Entreprendre, F34344, Affichage des prix : règles à respecter <https://entreprendre.service-public.gouv.fr/vosdroits/F34344>, relevée le 25/12/2026
 - Service-Public Entreprendre, actualité A17995, Franchise en base de TVA : suppression du seuil unique d'exonération à 25 000 € <https://entreprendre.service-public.gouv.fr/actualites/A17995>, relevée le 22/12/2026
 - Service-Public Entreprendre, fiche F21746, Franchise en base de TVA <https://entreprendre.service-public.gouv.fr/vosdroits/F21746>, relevée le 22/12/2026

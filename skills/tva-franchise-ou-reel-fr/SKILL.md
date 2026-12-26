@@ -4,7 +4,7 @@ description: "Dois-je facturer la TVA, et à partir de quand ?. Méthode profess
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 18/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 18/11/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -54,7 +54,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Factures en franchise dès le 01/01/2027 : la mention devient « TVA non applicable, article L. 233-3 du Code des impositions sur les biens et services (CIBS) ».
 - Ancienne mention « art. 293 B du CGI » : elle reste admise jusqu'au 30/06/2028.
 - Franchise en 2027 : les plafonds ne changent pas.
-- Régime simplifié de TVA (CA12) : il disparaît au 01/01/2027, et le réel normal s'applique d'office, sans démarche.
+- Régime simplifié de TVA (CA12) : en 2026, 15 000 € de TVA exigible en 2025 restent admis, au-delà le réel normal s’impose. Passage automatique au réel normal le 01/01/2027 en exercice civil. En exercice décalé, le simplifié dure jusqu'à la clôture de l'exercice comprenant le 31/12/2026.
 - Hors franchise en 2027 : CA3 trimestrielle jusqu'à 1 000 000 € de chiffre d'affaires l'année précédente et 1 100 000 € l'année en cours, mensuelle au-delà.
 - Ventes ou prestations à des particuliers ou à des clients étrangers : dès le 01/09/2027, données envoyées à l'administration par plateforme agréée, même en franchise.
 - Achats imposables en France à des fournisseurs étrangers, hors importations : même transmission dès le 01/09/2027, même en franchise.
@@ -310,12 +310,12 @@ ne peuvent pas récupérer de TVA sur vos factures.
 
 **Après la franchise : simplifié ou normal.** Jusqu'au 31/12/2026, le régime simplifié (une déclaration annuelle, la
 CA12, avec deux acomptes) s'applique de plein droit entre les plafonds de la franchise et les plafonds du régime
-simplifié de déclaration, si la TVA exigible est inférieure à 15 000 €. Pour le régime de 2026, **945 000 € (ventes) et 286 000 € (services)**, comparés au
+simplifié de déclaration, si la TVA exigible de l'année précédente ne dépasse pas 15 000 € ([CGI, art. 287, 3 bis](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048826856), lu le 26/12/2026). Pour le régime de 2026, **945 000 € (ventes) et 286 000 € (services)**, comparés au
 chiffre d'affaires de 2025 ([CIBS, article L162-4](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051216656)) ; 840 000 € et 254 000 € ne valaient que pour les régimes de 2023 à 2025 (BOFiP BOI-BAREME-000036, version du 01/07/2026 ; Service-Public
 F23566, vérifié le 06/11/2026 ; lus le 19/11/2026). Au-delà, le réel normal (CA3, mensuelle sauf TVA exigible annuelle
 inférieure à 4 000 €, règle valable jusqu'au 31/12/2026). L'outil applique les plafonds de l'année : 945 000 € et
 286 000 € pour le régime de 2026.
-**Le régime simplifié de TVA est supprimé à compter du 01/01/2027** (loi de finances pour 2025, art. 38 ; page
+**En exercice civil, le régime simplifié de TVA est supprimé à compter du 01/01/2027** (loi de finances pour 2025, art. 38 ; page
 impots.gouv.fr du 22/09/2026, modifiée le 23/09/2026, lue le 19/11/2026) : toute entreprise hors franchise est alors au
 réel normal, avec une CA3 **trimestrielle** quand son chiffre d'affaires majoré des acquisitions taxables n'excède ni
 1 000 000 € l'année civile précédente ni 1 100 000 € l'année en cours ([CGI art. 287, 3, version du 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051190827),
@@ -325,7 +325,7 @@ périodicité sur la dernière déclaration annuelle déposée, trimestrielle s'
 CA12 pour 2026 au plus tard le 04/05/2027, première CA3 pour janvier ou pour le 1er trimestre 2027
 ([impots.gouv.fr, 22/09/2026](https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027), relue le 29/11/2026). Une page qui décrit encore le régime
 simplifié (Service-Public F23566 : « en vigueur jusqu'au 31 décembre 2026 ») décrit l'année 2026 et ne contredit pas
-cette suppression : ne pas en conclure que la CA12 continue en 2027, ne pas non plus l'annoncer pour 2026. Tant que le
+cette suppression. **Exercice décalé** : si l'entreprise est au simplifié le 31/12/2026, elle le conserve jusqu'à la clôture de l'exercice comprenant cette date. La CA3 concerne les opérations réalisées après la clôture ([loi de finances pour 2025, art. 38, VI](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051168007), lu le 26/12/2026). Tant que le
 chiffre d'affaires de l'année en cours n'est pas final, la périodicité reste à confirmer : l'outil rend alors les deux
 issues (mensuelle et trimestrielle) avec leurs fenêtres de dépôt. Ne pas confondre avec le réel simplifié des
 bénéfices (liasse 2033), qui a ses propres plafonds.
@@ -334,7 +334,7 @@ bénéfices (liasse 2033), qui a ses propres plafonds.
 paiement de la TVA (CGI art. 293 F) : effet au premier jour du mois de la demande, engagement de deux années
 civiles dont celle de la demande, puis reconduction par périodes de deux ans sauf dénonciation écrite. **Tant que l'option
 court, la TVA se facture même sous les plafonds** : pas de mention de franchise, TVA déductible, et des déclarations, en
-principe au régime simplifié (CA12) jusqu'au 31/12/2026, puis en CA3 (BOFiP BOI-TVA-DECLA-40-10-20, § 250, lu le 23/12/2026).
+principe au régime simplifié (CA12) jusqu'au 31/12/2026 en exercice civil, puis en CA3 (BOFiP BOI-TVA-DECLA-40-10-20, § 250, lu le 23/12/2026).
 L'option ne taxe que les opérations taxables : celles que la loi exonère (formation avec attestation, soins, location
 nue) le restent (§ 220). Après un remboursement de TVA, la reconduction pour deux ans est obligatoire (§ 230).
 Option de plus de deux ans : demander si elle a été dénoncée avant de conclure. Personne déjà au réel avec des chiffres

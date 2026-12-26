@@ -196,10 +196,10 @@ autres suivent : informations écrites à 7 jours et à 1 mois, visite d'informa
   sociale admet trois mois compris pour le versement santé (§ 840, lu le 22/12/2026) : garder la demande écrite et le justificatif, sans dire la dispense acquise. Un temps
   partiel de 15 heures ou moins ne donne pas ce droit à lui seul : il faut un accord ou une décision de l'employeur qui prévoie le versement santé (L911-7-1, III). Sans contrat collectif, il se met en place par accord collectif ou, à défaut, par
   décision unilatérale de l'employeur, avec information écrite des salariés.
+- Consigne incendie affichée de façon très apparente dans les établissements où plus de 50 personnes peuvent se trouver habituellement réunies ou occupées, ou qui manipulent les matières inflammables visées à l'article R4227-22, quel que soit l'effectif. Ailleurs, établir des instructions d'évacuation. Le 01/01/2027, seul le renvoi sur l'évacuation change ([R4227-34](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018532067), [R4227-37 avant](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024769379) et [à partir du 01/01/2027](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000052645197), lus le 26/12/2026).
 - *Affichages.* Coordonnées de l'inspection du travail (et nom de l'inspecteur), du médecin du travail ou du
   service de santé au travail et des secours d'urgence (article D4711-1) ; horaire collectif affiché dans
-  chaque lieu de travail (article D3171-2) ; consignes d'incendie affichées de façon très apparente
-  (article R4227-37) ; avis indiquant où consulter le document unique (article R4121-4) ; intitulé de la
+  chaque lieu de travail (article D3171-2) ; avis indiquant où consulter le document unique (article R4121-4) ; intitulé de la
   convention collective et lieu où la consulter ; textes sur l'égalité de rémunération ; information sur le
   harcèlement sexuel. S'y ajoutent, dès le premier salarié : le numéro du service d'accueil contre les
   discriminations (09 69 39 00 00), les textes du Code pénal sur le harcèlement moral (222-33-2), le

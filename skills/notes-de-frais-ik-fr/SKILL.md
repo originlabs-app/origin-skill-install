@@ -73,8 +73,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Véhicule loué fourni depuis le 01/02/2025, usage privé, carburant payé par l'employeur : avantage de 67 % du coût annuel, tout le carburant compris, ou 50 % hors carburant plus le carburant privé réel.
 - Carburant d'un véhicule personnel : aucune TVA récupérable.
 - Essence ou gazole d'une voiture de tourisme de l'entreprise : TVA récupérable à 80 %.
-- Recharge d'une voiture de tourisme tout électrique de l'entreprise : TVA récupérable à 100 %.
-- Recharge d'une voiture de tourisme hybride de l'entreprise : aucune TVA récupérable.
+- Recharge professionnelle sur facture, droit intégral : TVA à 100 % pour le tout électrique. Hybride de tourisme : 0 % jusqu'en 2026, 100 % dès le 01/01/2027.
 - Hausse de 3,2 % des indemnités, du 1er juin au 31 décembre 2026 : réservée aux agents de l'État.
 
 ## Ce qu'on oublie de lui dire
@@ -243,9 +242,10 @@ le lundi 16 novembre, date que fixe aussi le calendrier officiel des déclaratio
 - *Hébergement* (nuit d'hôtel) du personnel et des dirigeants : TVA exclue du droit à déduction (CGI, annexe II, art. 206, IV) ; elle reste déductible pour des tiers (clients).
 - *Restaurant* : TVA déductible si la dépense est engagée dans l'intérêt de l'entreprise et justifiée par une facture ou un ticket au nom de l'entreprise, avec la TVA, le nom
   des participants et l'objet du repas. Le taux de TVA se lit sur le justificatif.
-- *Carburant d'un véhicule de l'entreprise* : 80 % de la TVA déductible pour un véhicule de tourisme (essence ou gazole), 100 % pour un utilitaire ; la recharge d'un véhicule de tourisme 100 %
+- *Carburant d'un véhicule de l'entreprise jusqu'au 31/12/2026* : 80 % de la TVA déductible pour un véhicule de tourisme (essence ou gazole), 100 % pour un utilitaire ; la recharge d'un véhicule de tourisme 100 %
   s'il est exclusivement électrique, aucune TVA s'il est hybride rechargeable : 120 € de recharge, 20 € récupérables dans le premier cas, 0 € dans le second. Sans savoir lequel, demander
   (BOFiP, BOI-TVA-DED-30-30-40 ; [CGI 273 septies B](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304317), lus le 23/12/2026).
+- *Recharge électrique à partir du 01/01/2027* : l'article 273 septies B est abrogé. L'électricité ne figure pas parmi les carburants exclus du droit à déduction. Sur facture au nom de l'entreprise et pour des opérations ouvrant toutes droit à déduction, TVA déductible à 100 % sur la recharge, y compris pour un hybride rechargeable (20 € sur 120 € TTC à 20 %). En cas d'usage mixte, vérifier la part déductible. Le taux de 80 % sur l'essence et le gazole d'une voiture de tourisme reste inchangé ([CIBS, L221-2, L221-30 à L221-39 et L223-2 à L223-3](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054497160), lus le 26/12/2026).
 - *Péages* : TVA déductible quelle que soit la catégorie du véhicule (voiture de tourisme de l'entreprise, voiture de location, voiture personnelle du salarié
   remboursée en plus des indemnités kilométriques, utilitaire), pour un déplacement utile à l'activité, sur un reçu portant l'identification complète de
   l'entreprise, inscrite par l'usager ; il y note aussi l'immatriculation, le conducteur et l'objet du déplacement, pour justifier le trajet. Abonnement ou carte accréditive : il faut une facture portant toutes les mentions obligatoires (BOFiP, BOI-TVA-DED-40-40, § 260 et 330, lu le 25/12/2026). Aucune

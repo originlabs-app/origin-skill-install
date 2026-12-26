@@ -9,6 +9,7 @@ Une entrée par date de relevé la plus récente.
 - « Estimer la taille de son marché » : contrats récurrents comptés en contrats entiers, à la fréquence promise.
 - « TVA avec un client de l'Union européenne » : la règle particulière d'un service se vérifie avant de préparer la facture.
 - « Faire financer une formation » : examen payé par le CPF et manqué, qui juge le motif et sur quels justificatifs (décret n° 2026-1250 du 22/12/2026, en vigueur le 27/12/2026).
+- Règles de janvier 2027 dans neuf compétences. Par exemple : une TVA de l'année précédente de 15 000 € pile laisse encore au régime simplifié en 2026 ; un exercice décalé garde ce régime jusqu'à sa clôture ; l'aide exceptionnelle pour un apprenti demande un début de contrat au plus tard le 31/12/2026.
 
 ## 2026-12-25
 

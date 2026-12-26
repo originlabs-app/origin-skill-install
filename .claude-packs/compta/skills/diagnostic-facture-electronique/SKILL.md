@@ -28,7 +28,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Entreprise établie en France et assujettie à la TVA : elle est concernée par la réforme, quelle que soit sa taille.
 - ETI ou grande entreprise : émission électronique et e-reporting sont obligatoires depuis le 1er septembre 2026 (loi n° 2023-1322, article 91).
 - PME ou micro-entreprise hors groupe TVA : émission et e-reporting deviennent obligatoires le 1er septembre 2027 (même loi, arrêté du 27/07/2026).
-- Effectif de 250 à 4 999 personnes sur le dernier exercice clos avant le 1er janvier 2025 : l'émission est déjà obligatoire, même sans connaître le chiffre d'affaires.
+- Effectif de 250 à moins de 5 000 personnes sur le dernier exercice clos avant le 1er janvier 2025 : l'émission est déjà obligatoire, même sans connaître le chiffre d'affaires.
 - Moins de 250 personnes, mais plus de 50 M€ de chiffre d'affaires et plus de 43 M€ de bilan : l'entreprise n'est plus une PME et doit déjà émettre, si ce dépassement se lit sur le dernier exercice clos avant le 1er janvier 2025 (décret n° 2008-1354, article 3 ; FAQ impots.gouv du 01/09/2026).
 - Moins de 250 personnes et au plus un de ces deux plafonds dépassé : l'entreprise est PME ou micro et émet au 1er septembre 2027.
 - Société membre d'un groupe TVA (assujetti unique, CGI, article 256 C), même petite : elle doit émettre depuis le 1er septembre 2026 (décret n° 2022-1299, article 3, lu sur une reproduction).
@@ -229,7 +229,7 @@ Lire la réponse :
 - `resultat.concerne` et les deux dates (`reception`, `emission_et_e_reporting`) : la réponse
   elle-même, chaque date avec la règle et la source renvoyées dans `regles`.
 - `resultat.a_la_date` : ce qui s'applique à la date demandée (`doit_recevoir`, `doit_emettre`).
-- `taille: eti_ou_grande` : effectif de 250 à 4 999 sans chiffre d'affaires ; ETI et grande
+- `taille: eti_ou_grande` : effectif de 250 à moins de 5 000 sans chiffre d'affaires ; ETI et grande
   entreprise ont la même date, le chiffre manquant ne change rien au diagnostic.
 - `taille: micro_ou_pme` : effectif de moins de 10 personnes sans chiffres ; micro-entreprise et
   PME ont la même date d'émission (1er septembre 2027). Pour dire laquelle des deux, demander le
