@@ -10,8 +10,9 @@ Elle sert avant chaque vente à un client d'un autre État membre.
 - Vend-on des biens qui partent de France vers son pays, ou un service ? La suite en dépend.
 - Le client est-il dans l'Union ? Hors de l'Union, c'est une exportation, autre sujet.
 
-Si un fait manque, donner la réponse pour chaque cas (tableau de la fiche) puis poser la question
-en fin de réponse.
+Si un fait incertain peut inverser la réponse, même dans l'urgence, la question utile porte sur
+la pièce qui tranche. Un calcul sous hypothèse peut aider en attendant. La ligne à envoyer au
+client se prépare avec les faits confirmés.
 
 ## 2. Vérifier le numéro, le jour de l'opération
 

@@ -32,7 +32,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Service rattaché à un immeuble en France (travaux, architecte, agence, hôtel) : TVA française, même pour un client étranger.
 - Restauration sur place, accès à un salon ou à un spectacle en France : TVA française, même pour un client étranger.
 - Transport de passagers : TVA française sur la distance parcourue en France.
-- Véhicule remis en France pour une location de trente jours au plus : TVA française.
+- Véhicule terrestre remis en France pour trente jours au plus : TVA française. Vérifier lieu, dates et heures sur les bons de remise et retour.
 - VIES ou pays en panne : rien n'est tranché ; relancer plus tard, ou obtenir une attestation d'assujettissement du fisc du client.
 - Client particulier de l'Union : TVA française en principe, régime des ventes à distance à examiner.
 - Sous-traitant de travaux en France pour une entreprise assujettie : facture hors taxe, mention « Autoliquidation », TVA payée par le donneur d'ordre.
@@ -108,9 +108,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 # Facturer un client professionnel d'un autre pays de l'Union européenne
 
-Une seule tâche : facturer un client d'un autre État membre sans se tromper sur la TVA, avec la
-preuve qui protège l'exonération. Tout part d'un fait : le client est-il un professionnel dont le
-numéro de TVA est actif le jour de l'opération ?
+Pour facturer un professionnel de l'Union, le numéro de TVA ne suffit pas. La nature de
+l'opération détermine les faits à vérifier avant de choisir la mention et le montant à envoyer.
 
 Pour les ventes à distance à des particuliers dans l’Union européenne, consulter la fiche `tva-ecommerce-europe-oss-fr`.
 
@@ -132,13 +131,13 @@ CA3 relève de `tva-ca3-fr`, le contrôle d'une facture mention par mention de `
 
 ## Le client : un fait de profil
 
-Trois faits décident de tout.
+Trois repères pour commencer.
 
 - **Le client est-il un professionnel** (il a un numéro de TVA) ou un particulier ?
 - **Son numéro de TVA est-il actif aujourd'hui ?** Seul VIES répond, en direct.
 - **Que vend-on** : des biens expédiés de France vers un autre État membre, ou un service ?
 
-Le tableau des cas ci-dessous donne la facturation selon ces faits.
+Pour un service, vérifier aussi si une règle particulière s'applique avant de retenir la règle générale.
 
 ## Connaissances du métier
 
@@ -346,10 +345,11 @@ Les connaissances, les pièges et les méthodes restent utiles. Avec ou sans abo
 
 ## Documents
 
-Facture, courrier au client pour obtenir une attestation d'assujettissement, note de dossier de
-vente : un **projet à relire** par la personne avant l'envoi. Le modèle de la personne
-rédige à partir des mentions ci-dessus ; chaque mention porte la règle qui la fonde et sa source ;
-ce qui n'est pas relevé reste signalé. La fiche ne produit aucun fichier et ne dépose aucune
+Le délai d'envoi d'une facture concerne la facture elle-même. Pour une ligne à copier, le
+montant, le traitement de la TVA et la mention applicable suffisent. Les sources et les
+formalités du vendeur restent à côté. Une explication orale peut tenir en une phrase.
+Un courrier au client est utile si la personne le demande ou s'il manque une pièce à obtenir.
+Chaque projet est à relire avant envoi. La fiche ne produit aucun fichier et ne dépose aucune
 déclaration.
 
 ## Annexes

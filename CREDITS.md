@@ -4002,6 +4002,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail numérique, article L8224-1 (version du 01/05/2008 affichée) <https://code.travail.gouv.fr/code-du-travail/l8224-1>, relevée le 02/12/2026
 - Code du travail numérique, article L8254-1 <https://code.travail.gouv.fr/code-du-travail/l8254-1>, relevée le 29/11/2026
 - Code du travail numérique, article R8222-1 <https://code.travail.gouv.fr/code-du-travail/r8222-1>, relevée le 29/11/2026
+- Code du travail, article D8222-7 (en vigueur depuis le 01/01/2012) <https://code.travail.gouv.fr/code-du-travail/d8222-7>, relevée le 26/12/2026
 - Commission européenne, Your Europe, Vérifier un numéro de TVA (système VIES), vérifié le 18/06/2026 <https://europa.eu/youreurope/business/taxation/vat/check-vat-number-vies/index_fr.htm>, relevée le 22/12/2026
 - FNTP, Loi relative à la lutte contre les fraudes sociales et fiscales : principales mesures en droit du travail (09/07/2026) <https://www.fntp.fr/loi-relative-a-la-lutte-contre-les-fraudes-sociales-et-fiscales-principales-mesures-en-droit-du-travail/>, relevée le 29/11/2026
 - INPI, Personnes pouvant accéder aux données des bénéficiaires effectifs (publiée le 16/01/2025) <https://www.inpi.fr/beneficiaires-effectifs>, relevée le 29/11/2026
@@ -4010,6 +4011,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, Code de commerce, article L441-10 (en vigueur depuis le 26/04/2019) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038414392>, relevée le 29/11/2026
 - Légifrance, Code de commerce, articles L624-9 à L624-18 (revendication, réserve de propriété) <https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000005634379/LEGISCTA000006161365/>, relevée le 29/11/2026
 - Légifrance, Code du travail, article D8222-5 (en vigueur depuis le 01/01/2023) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046078939>, relevée le 29/11/2026
+- Légifrance, Code du travail, article D8222-8 (en vigueur depuis le 01/05/2008) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018520694>, relevée le 26/12/2026
 - Légifrance, Code du travail, article L8222-1-1 (créé par la loi n° 2026-534, art. 95 ; opérations engagées à compter du 25/12/2026) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335512>, relevée le 22/12/2026
 - Légifrance, Code du travail, article L8222-5 (en vigueur depuis le 12/07/2014) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029236559>, relevée le 02/12/2026
 - Légifrance, Loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales (JO du 26/06/2026) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429>, relevée le 29/11/2026
@@ -4022,6 +4024,7 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Légifrance, article L8222-2 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904824>, relevée le 29/11/2026
 - Légifrance, article L8222-3 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904825>, relevée le 29/11/2026
 - Légifrance, décret n° 2026-1213 du 18/12/2026 (prélèvement par les plateformes, lutte contre la fraude aux cotisations sociales) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054>, relevée le 22/12/2026
+- Légifrance, décret n° 2026-1253 du 25/12/2026 (vigilance du maître de l'ouvrage, travail dissimulé) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346401>, relevée le 26/12/2026
 - Légifrance, décret n° 99-658 du 30/07/1999, article 1 (en vigueur depuis le 06/11/2014) <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029716750/2025-01-26>, relevée le 02/12/2026
 - Notaires du Grand Paris, Entrepreneurs : le fichier des interdits de gérer <https://paris.notaires.fr/fr/actualites/entrepreneurs-le-fichier-des-interdits-de-gerer>, relevée le 29/11/2026
 - Service Public F21000, justificatif d’immatriculation <https://entreprendre.service-public.gouv.fr/vosdroits/F21000>, relevée le 29/11/2026

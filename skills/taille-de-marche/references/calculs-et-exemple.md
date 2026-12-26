@@ -9,7 +9,7 @@ Chiffres de l'exemple vérifiés par calcul. Ce sont des hypothèses d'école (a
 3. **Segments.** Au moins deux si les paniers, les fréquences ou les temps de service diffèrent. Classer chacun : probable (il achète déjà ce service, dans la zone), plausible (il fait autrement, raison de changer connue), possible (il ne le fait pas). Seul le probable entre dans le calcul de base.
 4. **Clients atteignables par segment** = population de la zone (statistique officielle datée) x part concernée x part qui achète aujourd'hui ce service. Chaque part est un fait mesuré ou une hypothèse étiquetée. Pour une vente aux entreprises, compter des acheteurs, pas des établissements.
 5. **Chiffre d'affaires du segment** = clients x passages par an x panier hors taxes. Additionner les segments ; ne jamais appliquer un panier moyen mélangé à un seul segment.
-6. **Plafond de capacité** : si la demande en heures (ou couverts, unités) dépasse la capacité, chiffre d'affaires atteignable = chiffre d'affaires du marché x capacité / demande, au mélange de segments actuel.
+6. **Plafond de capacité** : si la demande dépasse la capacité, le marché × capacité / demande donne un plafond théorique à répartition constante. Pour des contrats récurrents identiques, compter les contrats entiers possibles à la fréquence promise dans chaque période et retenir le minimum. Les créneaux restants ne valent pas un contrat.
 7. **Concurrents en place** : parts égales = marché / (1 + nombre de concurrents), une hypothèse et non un plancher. La corriger par leur capacité (somme de leurs heures ou places comparée à la demande), leur délai de premier rendez-vous et leurs comptes publiés.
 8. **Point mort** = coûts fixes annuels / taux de marge ; en clients : coûts fixes / marge par client et par an.
 9. **Calcul à l'envers** : si le point mort dépasse ce que la capacité ou la zone permettent, chercher le segment qui rapporte le plus par heure de capacité et calculer le volume minimal qu'il faut y vendre : heures du segment fort = (point mort - capacité x chiffre par heure du segment faible) / (chiffre par heure du segment fort - chiffre par heure du segment faible). Comparer ce volume à la population de ce segment dans la zone.
@@ -56,7 +56,7 @@ Formule : intervalle de Wilson à 95 %, pour k succès sur n contacts. Zéro suc
 | 10 sur 100 | 10 % | 5,5 à 17,4 % |
 | 20 sur 200 | 10 % | 6,6 à 14,9 % |
 
-Interdit : conclure sur un taux mesuré sans donner l'intervalle, ou le remplacer par l'approximation normale (elle donne une borne négative ou nulle aux petits nombres).
+L'intervalle mesure la variation d'un tirage aléatoire sous les hypothèses du modèle. Si la sélection des répondants est inconnue ou dépend des rencontres, il ne garantit pas la représentativité. Le taux observé et la réserve « si les autres se comportent comme les répondants » suffisent pour une projection simple ([Statistique Canada, échantillonnage non probabiliste](https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/nonprob/5214898-fra.htm), lu le 26/12/2026).
 
 Contacts nécessaires pour qu'un zéro succès écarte un taux t (règle des trois, n = 3/t) : t = 2 % demande 150 contacts, 5 % demande 60, 10 % demande 30, 20 % demande 15.
 
@@ -66,4 +66,4 @@ Contacts nécessaires pour qu'un zéro succès écarte un taux t (règle des tro
 - **Central** : taux observé x population atteignable, plafonné par la capacité.
 - **Haut** : borne haute de Wilson x population, plausible compris s'il a donné des paiements, plafonnée par la capacité et par la demande que les concurrents ne servent pas.
 
-Toujours ajouter l'hypothèse qui fait le plus bouger la fourchette, et la comparer au point mort.
+Si la décision dépend du point mort, comparer les bornes à ce seuil et repérer l'hypothèse qui le fait franchir.

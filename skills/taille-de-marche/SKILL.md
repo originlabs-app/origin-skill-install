@@ -26,7 +26,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 ## Le fait qui décide
 - Projet à chiffrer : le seuil à atteindre est le point mort, soit coûts fixes / taux de marge.
 - Point mort au-dessus du marché de la zone ou de ce que les heures permettent de vendre : il faut changer de segment, de zone ou de coûts.
-- Demande supérieure aux heures, couverts ou unités disponibles : chiffre atteignable = marché x capacité / demande.
+- Contrats récurrents : comparer la part visée aux créneaux, à fréquence inchangée. Par période, diviser les créneaux par les visites dues par client, arrondir en dessous et retenir le minimum.
 - Plusieurs types de clients : celui qui rapporte le plus par heure peut sauver le projet, si la zone en contient assez.
 - Premier rendez-vous trop lointain pour le client chez trois concurrents : une demande attend d'être servie.
 - Premier rendez-vous rapide chez eux : chaque client se prend à quelqu'un et exige une raison de changer.
@@ -70,7 +70,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Parts égales : hypothèse souvent haute, car un nouveau venu ne vaut pas d'emblée un concurrent installé.
 - Concurrents offrant plus d'heures que la demande calculée : s'ils tiennent, la demande est peut-être sous-estimée.
 - Calculs par le bas et par le haut divergents : la moyenne ne vaut rien, une hypothèse explique l'écart.
-- Deux ventes sur 20 contacts : le vrai taux se situe entre 2,8 % et 30,1 % (confiance 95 %).
+- Enquête de rue : extrapolation fragile, sans marge d'erreur fiable.
+- Deux ventes sur 20 essais indépendants de même probabilité : intervalle à 95 % de 2,8 % à 30,1 %.
 - Aucune vente sur 20 contacts : un taux de 10 % reste possible.
 - Contacts sans aucune vente : il en faut 30 pour écarter un taux de 10 %, 60 pour écarter 5 %.
 - Zone à domicile élargie : plus de clients mais moins d'heures ; la marge se juge par heure, trajet compris.
@@ -101,7 +102,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 # Estimer la taille de son marché
 
-Le dirigeant veut un nombre de clients et un chiffre d'affaires à viser. La réponse utile n'est pas « le marché vaut X milliards » : c'est une **fourchette de ce qu'il peut vraiment servir**, plafonnée par sa capacité de production, rabotée par les concurrents déjà là, et un test à faire avant de dépenser. Fiche relue le 18/11/2026.
+Le dirigeant veut un nombre de clients et un chiffre d'affaires à viser. Au tarif proposé, la demande estimée vaut clients potentiels × fréquence × prix. S'il a déjà choisi une part à conquérir, elle se compare directement à ce marché, puis aux créneaux disponibles. S'il cherche encore son objectif, une fourchette de ce qu'il peut vraiment servir, plafonnée par sa capacité et rabotée par les concurrents, puis un test avant de dépenser, l'aident à le fixer.
 
 ## Quand l'utiliser
 
@@ -127,7 +128,7 @@ Le calcul se fait avec ce que l'on sait ; un fait absent y entre comme une hypot
 
 ## Connaissances du métier
 
-**La réponse courte.** Le contrôle de réalité passe en premier : le chiffre trouvé est comparé à ce que l'entreprise a réellement fait (ventes passées, cadence, capacité, trésorerie) ; un chiffre flatteur n'est pas un chiffre « attendu ». Ensuite deux chemins, à faire tous les deux. Par le bas : clients atteignables x fréquence x panier, segment par segment, plafonné par la capacité et raboté par les concurrents. Par le haut : un total officiel daté (foyers, entreprises de la cible) multiplié par une part, ou la somme de ce que vendent déjà les concurrents de la zone. Le bas est vérifiable chiffre par chiffre ; le haut ne sert qu'au contrôle et ne donne jamais, à lui seul, un chiffre à viser. Quand les deux divergent, on ne fait pas la moyenne : on cherche, ligne par ligne, l'hypothèse qui explique l'écart ; si l'un passe le point mort et l'autre non, rien n'est conclu avant d'avoir vérifié cette hypothèse.
+**La réponse courte.** Le contrôle de réalité passe en premier : le chiffre trouvé est comparé à ce que l'entreprise a réellement fait (ventes passées, cadence, capacité, trésorerie) ; un chiffre flatteur n'est pas un chiffre « attendu ». Deux approches peuvent se recouper. Par le bas : clients atteignables x fréquence x panier, segment par segment, plafonné par la capacité et raboté par les concurrents. Par le haut : un total officiel daté (foyers, entreprises de la cible) multiplié par une part, ou la somme de ce que vendent déjà les concurrents de la zone. Le bas est vérifiable chiffre par chiffre ; le haut ne sert qu'au contrôle et ne donne jamais, à lui seul, un chiffre à viser. Quand les deux divergent, on ne fait pas la moyenne : on cherche, ligne par ligne, l'hypothèse qui explique l'écart ; si l'un passe le point mort et l'autre non, rien n'est conclu avant d'avoir vérifié cette hypothèse.
 
 **Le calcul à l'envers.** Le calcul le plus utile part souvent de la fin : ce qu'il faut vendre pour couvrir les coûts, segment par segment, comparé à ce que la zone contient. La question n'est plus « quelle est la taille du marché ? » mais « faut-il plus de clients que la zone n'en a ? ».
 
@@ -228,7 +229,7 @@ Un extrait de résultat de recherche, un blog ou un rapport vendu qui ne montre 
 
 Pour cette fiche, en pratique :
 
-- **Fourchette**, jamais un chiffre unique : bas, central, haut, avec la donnée qui fait la différence.
+- **Estimation demandée** : un tableau peut se limiter au marché au tarif proposé et à la part choisie, avec l'hypothèse qui les rend plausibles. Une fourchette aide quand l'incertitude change la décision.
 - **Rien de tranché avant le fait décisif** : celui que le calcul à l'envers désigne (la capacité, le segment qui paie le plus par heure, le délai des concurrents, ce que le client fait aujourd'hui à la place).
 - **Aucun seuil inventé** : le seuil est le point mort, la capacité ou le coût du dirigeant, calculé en une ligne.
 - **Une dépense se juge par un test écrit d'avance** (annexe) : un geste payant, un nombre de contacts, des issues chiffrées.
@@ -247,7 +248,7 @@ La fiche peut lire, si elle existe, la capacité de production et la marge par p
 | Usage | Attitude | Outils |
 | --- | --- | --- |
 | Question simple (« mon marché est-il assez grand ? ») | La réponse est une fourchette plafonnée par la capacité et comparée au point mort | aucun |
-| Objectif précis (« voici mes chiffres, combien de clients ? ») | Contrôle de réalité, calcul par segment, fourchette, test écrit d'avance | aucun |
+| Objectif précis (« voici mes chiffres, combien de clients ? ») | Marché estimé, objectif choisi et capacité disponible, dans les mêmes unités | aucun |
 | Suivre une méthode (« guide-moi pour chiffrer mon marché ») | Proposer le calcul par le bas puis le contrôle par le haut ; la personne choisit le rythme | aucun |
 | Explorer (« c'est quoi un TAM, un SAM ? ») | Conversation libre : définir, montrer le désaccord entre auteurs, sans trancher à sa place | aucun |
 

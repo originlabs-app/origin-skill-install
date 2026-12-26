@@ -4,7 +4,7 @@ description: "Vérifier un client ou un fournisseur avant de signer. Méthode pr
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 29/11/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 29/11/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -45,7 +45,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - SARL, SAS ou SA sans avis au BODACC pour l'exercice : comptes non déposés, car même un dépôt confidentiel y paraît.
 
 ## Ce qui vient de changer
-- Maître de l'ouvrage, opération engagée à partir du 25/12/2026 : il vérifie aussi les sous-traitants qu'il accepte, dès 5 000 € HT et jusqu'à la fin du contrat (L8222-1-1).
+- Maître de l'ouvrage, opération engagée à partir du 25/12/2026 : il vérifie aussi les sous-traitants qu'il accepte, dès 5 000 € HT (L8222-1-1).
+- Ses documents, fixés depuis le 26/12/2026 : ceux du donneur d'ordre, authentifiés, à la conclusion du contrat de sous-traitance puis tous les six mois jusqu'à la fin (D8222-1-2).
+- Sous-traitant établi à l'étranger : autre liste, celle de D8222-7 (numéro de TVA, situation sociale, registre professionnel), en français ou avec une traduction (D8222-8).
 - Particulier qui contracte pour lui, son conjoint, partenaire de pacs ou concubin, ses parents, grands-parents, enfants ou petits-enfants : il échappe à la vigilance du maître de l'ouvrage.
 - Donneur d'ordre ou maître de l'ouvrage appelé en solidarité, contrôle engagé à partir du 25/12/2026 : pas de majorations pour travail dissimulé s'il paie tout le reste, ou obtient un échelonnement, dans les 30 jours de la notification de la mise en demeure (R243-60-2).
 - Virement SEPA en euros, depuis le 09/10/2025 : la banque compare le nom et l'IBAN, c'est obligatoire et gratuit.
@@ -168,8 +170,9 @@ Un registre décrit le passé : aucune vérification ne garantit qu'une entrepri
 - Calcul : contrat signé le 15/01/2027 → attestation datée d'après le 15/07/2026 à la signature, puis nouvelle attestation au plus tard le 15/07/2027, et ainsi de suite.
 - Sans ces vérifications, en cas de travail dissimulé du cocontractant : **solidarité financière** : impôts, cotisations, pénalités et majorations, aides publiques à rembourser, rémunérations dues ([L8222-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904824)), **à proportion de la valeur des travaux ou services** ([L8222-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006904825)). Aucun plafond en euros ne s'en déduit : demander le calcul à l'organisme. Réclamation reçue : réunir les attestations obtenues et leurs dates, vérifier le montant du contrat retenu, répondre dans le délai écrit sur le courrier ; une attestation obtenue après coup ne répare pas le passé.
 - **Signalement écrit** (agent de contrôle, syndicat, association professionnelle, représentants du personnel) que le cocontractant emploie sans déclarer : **enjoindre aussitôt** par écrit de faire cesser sans délai, même avec des attestations à jour ; à défaut, même solidarité ([L8222-5, en vigueur depuis le 12/07/2014](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029236559)). Notre conseil : recommandé daté du jour d'envoi, faits au conditionnel, auteur du signalement non nommé, justificatifs sous délai court, attestations authentifiées de nouveau, suspension si cela dure. Méconnaître les interdictions de L8221-1 : 3 ans d'emprisonnement et 45 000 € d'amende ([L8224-1](https://code.travail.gouv.fr/code-du-travail/l8224-1)).
+- **Prestataire établi à l'étranger**, mêmes dates : un document avec son numéro de TVA (son identité et son adresse, ou son représentant fiscal en France, seulement s'il n'est pas tenu d'avoir ce numéro), un document attestant sa situation sociale régulière au regard du règlement européen n° 883/2004 ou d'une convention, avec la preuve que ses cotisations sont à jour quand la loi de son pays la prévoit (à défaut, l'attestation de l'Urssaf, authentifiée), et son inscription au registre professionnel si elle est obligatoire dans son pays ([article D8222-7](https://code.travail.gouv.fr/code-du-travail/d8222-7), version du 01/01/2012). Tous ces documents sont **en français ou accompagnés d'une traduction en français** ([article D8222-8](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018520694), en vigueur depuis le 01/05/2008).
 - Salariés étrangers : même logique ([article L8254-1](https://code.travail.gouv.fr/code-du-travail/l8254-1)) ; à la signature, obtenir la liste nominative des salariés étrangers soumis à autorisation de travail ([article D8254-2](https://code.travail.gouv.fr/code-du-travail/d8254-2)).
-- **Ce qui change** (chaîne de sous-traitance ou maître de l’ouvrage seulement) : le nouvel [L8222-1-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335512) oblige aussi le maître de l'ouvrage à vérifier, jusqu'à la fin du contrat, les sous-traitants qu'il accepte, dès **5 000 € HT**, pour les **opérations engagées à partir du 25/12/2026** ([décret n° 2026-1213 du 18/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054), art. 4 et 5). En est exclu le particulier qui contracte pour son usage ou celui de son conjoint, partenaire de pacs, concubin, parents, grands-parents, enfants ou petits-enfants. Ce décret ne donne pas la liste des documents : demander les mêmes que ci-dessus (notre conseil). Contrôle engagé à partir du 25/12/2026 : le donneur d'ordre ou le maître de l'ouvrage appelé en solidarité échappe aux majorations pour travail dissimulé s'il paie tout le reste, ou fait accepter un échelonnement, dans les 30 jours de la notification de la mise en demeure ([R243-60-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055307886)).
+- **Ce qui change** (chaîne de sous-traitance ou maître de l’ouvrage seulement) : le nouvel [L8222-1-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054335512) oblige aussi le maître de l'ouvrage à vérifier, jusqu'à la fin du contrat, les sous-traitants qu'il accepte, dès **5 000 € HT**, pour les **opérations engagées à partir du 25/12/2026** ([décret n° 2026-1213 du 18/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054), art. 4 et 5). En est exclu le particulier qui contracte pour son usage ou celui de son conjoint, partenaire de pacs, concubin, parents, grands-parents, enfants ou petits-enfants. Il est réputé en règle s'il obtient, **à la conclusion du contrat de sous-traitance puis tous les six mois jusqu'à la fin**, les mêmes documents que le donneur d'ordre et s'assure de leur authenticité : ceux de D8222-5 pour un sous-traitant établi en France, ceux de D8222-7 s'il est établi à l'étranger (article D8222-1-2, [décret n° 2026-1253 du 25/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055346401), en vigueur le 26/12/2026). Contrôle engagé à partir du 25/12/2026 : le donneur d'ordre ou le maître de l'ouvrage appelé en solidarité échappe aux majorations pour travail dissimulé s'il paie tout le reste, ou fait accepter un échelonnement, dans les 30 jours de la notification de la mise en demeure ([R243-60-2](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055307886)).
 - Fait décisif : le montant total de la mission et qui contracte avec qui (direct, ou sous-traitant de son prestataire).
 
 ## 6. Travaux de bâtiment : sous-traitant de mon entreprise principale
@@ -280,10 +283,9 @@ La fiche ne produit aucun fichier et n'envoie rien ; une demande de pièces, une
 
 ## Ce qui n'est pas relevé
 
-- La liste des documents et la périodicité propres à l'article L8222-1-1 (la loi dit « périodiquement ») : absentes du décret du 18/12/2026.
 - L'article 14 de la loi de 1975 (forme de la caution).
 - Le capital minimum des sociétés, l'agrément des sociétés de domiciliation, le contenu de L8221-1, l'obligation de dépôt des comptes hors sociétés citées.
-- L'accès « intérêt légitime » aux bénéficiaires effectifs ; l'aide de VIES (non lue) ; la vigilance pour un prestataire établi à l'étranger (D8222-7).
+- L'accès « intérêt légitime » aux bénéficiaires effectifs ; l'aide de VIES (non lue).
 
 ## Annexes
 
