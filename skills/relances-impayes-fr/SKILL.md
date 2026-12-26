@@ -33,8 +33,8 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Travaux ou service : la prescription part en principe de l'achèvement, non de l'échéance.
 - Client particulier en retard : ni pénalités commerciales ni 40 €.
 - Client particulier, sans clause acceptée : intérêts au taux légal dès réception de la mise en demeure.
-- Paiement partiel ou tardif reçu : sauf accord, il règle d'abord les pénalités.
-- Part de facture restant due : les pénalités continuent de courir.
+- Sauf accord, un versement couvre d'abord les intérêts. Le principal restant en produit encore.
+- Avoir non rattaché : quelle facture corrige-t-il ? Introuvable, ne réclamer que le solde net, avoir déduit, sans pénalités.
 - Client en redressement ou liquidation judiciaire : déclaration de créance à la place de la relance, avec des délais propres.
 - Impayé de tout montant, commerçants ou non : injonction de payer ouverte si la créance est échue, chiffrée, non prescrite et sans contestation sérieuse.
 - Vendeur ou client non commerçant, 5 000 € au plus avec intérêts : procédure des petites créances, si le client accepte.
@@ -297,9 +297,19 @@ client sont tous deux commerçants) fait choisir la bonne procédure, et `date_j
 établissement public) : marché public, BCE + 8 points, dit sans montant. Un paiement en retard
 s'impute d'abord sur les pénalités, puis sur la facture, sauf accord (C. civ. 1343-1) : même égal
 à la facture, il en laisse une part impayée qui porte encore des pénalités, et les 40 EUR restent
-dus (`statut: paye_en_retard`). Un avoir se déduit de la facture qu'il corrige : redonner celle-ci à
-son montant corrigé. Plusieurs clients : un appel par client, puis classer (méthode de
-priorisation).
+dus (`statut: paye_en_retard`). Dans le décompte, distinguer le principal et les intérêts restant
+dus des pénalités cumulées, qui incluent la part déjà payée.
+
+Un avoir réduit la facture qu'il corrige. Tant qu'on ignore laquelle, la demander avant de relancer
+ce client. Dès qu'elle est identifiée, la recalculer à son montant corrigé, sans déduire l'avoir une
+seconde fois. Si elle reste introuvable, une relance reste possible sur `net_sans_rattachement_ttc` :
+factures échues, paiements et avoir déduits, sans pénalités. Champ absent : une facture ou un
+paiement reste ambigu, le faire préciser d'abord.
+Facture émise après le jugement d'ouverture : payable à l'échéance si la commande est régulière
+et le travail fait après le jugement, pour la procédure, pendant la période d'observation ou le
+maintien autorisé de l'activité ; dans le doute, demander au mandataire ou au liquidateur. La
+redonner alors seule, sans `date_jugement_ouverture`. Sinon, elle se déclare (C. com. L622-17, L622-24 et L641-13).
+Plusieurs clients : un appel par client, puis classer (méthode de priorisation).
 
 Lire la réponse :
 - `manquant` : ce qui manque à l'outil pour calculer, et que la personne doit fournir. Un taux de semestre non servi ne se complète
