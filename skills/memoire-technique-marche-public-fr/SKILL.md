@@ -51,7 +51,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Travaux de moins de six mois : l'acheteur peut déroger à la clause sociale.
 - Variantes : depuis le 28/05/2026, la loi les autorise sauf mention contraire du DCE (L2151-2).
 - Fournitures ou services sous 60 000 € HT : depuis le 01/04/2026, l'achat peut se faire sans publicité ni mise en concurrence (R2122-8).
-- Travaux sous 100 000 € HT : depuis le 01/04/2026, l'achat peut se faire sans publicité ni mise en concurrence (R2122-8).
+- Travaux sous 100 000 € HT, ou sous 140 000 € HT si la consultation est engagée à compter du 01/01/2027 (dès maintenant pour une pompe à chaleur ou le réseau de chaleur urbain) : achat possible sans publicité ni mise en concurrence.
 - Achat sous les seuils de R2122-8 : un simple devis peut suffire, sans mémoire.
 
 ## Les pièges
@@ -189,7 +189,10 @@ lue le 19/11/2026) : avant de dire « mon dossier est complet », lister les pi�
   échantillons, maquettes ou prototypes (R2151-15) et **exige** que le candidat justifie son prix quand l'offre paraît
   anormalement basse (R2152-3) ; une forte baisse de prix pour rattraper des points y expose.
 - **Petits marchés** : sous 60 000 € HT (fournitures, services) ou 100 000 € HT (travaux), l'acheteur peut
-  contracter sans publicité ni mise en concurrence (R2122-8, en vigueur depuis le 01/04/2026) : un simple devis peut
+  contracter sans publicité ni mise en concurrence (R2122-8, en vigueur depuis le 01/04/2026) ; pour les travaux, le
+  seuil est déjà de 140 000 € HT jusqu'au 31/12/2026 pour les pompes à chaleur et le raccordement au réseau de chaleur urbain
+  ([décret n° 2026-792 du 15/08/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054696464/2026-08-19)), et le devient pour tous quand la consultation est engagée à compter du 01/01/2027 ([loi n° 2026-403, art. 13](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054133232),
+  et [avis du 04/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182842), lus le 25/12/2026) : un simple devis peut
   suffire, sans mémoire. Le RC ou la lettre de consultation dit ce qui est demandé.
 
 **Exemple chiffré** (à refaire à la main), taille indicative des sections : RC avec prix 40 et valeur

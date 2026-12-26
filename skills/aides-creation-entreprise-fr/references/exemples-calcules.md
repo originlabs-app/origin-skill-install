@@ -60,8 +60,8 @@ l'article L5141-1 du code du travail et à l'Urssaf pour confirmer.
 
 ## 5. Micro-entrepreneur qui vend, début le lundi 1er février 2027 (calcul à la main, taux 2026)
 
-Salarié en CDI, commune en zone France ruralités revitalisation, 3 000 € de vente par mois. Les règles de 2027 ne sont pas
-publiées : le calcul prend les taux 2026 et le dit.
+Salarié en CDI, commune en zone France ruralités revitalisation, 3 000 € de vente par mois. Aucun texte propre à 2027
+n'est paru au 25/12/2026 : le calcul prend les taux 2026 et le dit.
 
 - Éligibilité : le CDI n'ouvre pas le droit, la zone oui (activité implantée dans une commune de la liste ; justificatif d'adresse).
 - Période : début au premier trimestre 2027, fin le **31 décembre 2027** : 11 mois, soit 33 000 € de chiffre d'affaires (pas 36 000 €).

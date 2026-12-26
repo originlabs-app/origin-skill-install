@@ -10,7 +10,7 @@
 | Brut, net avant impôt, net après impôt | Brut : avant cotisations salariales. Net avant impôt : après cotisations et CSG-CRDS. Net après impôt : après l'impôt sur le revenu estimé. |
 | Cotisations patronales, salariales | Les premières sont payées par la société en plus du brut, les secondes sont retenues sur le brut. |
 | CSG, CRDS | Contributions sociales sur les revenus d'activité (9,2 % et 0,5 % en 2026) et, avec d'autres prélèvements, sur les revenus du capital (CSG à 10,6 % depuis le 01/01/2026). |
-| Plafond de la Sécurité sociale | Montant annuel (48 060 € en 2026) qui sépare les tranches de plusieurs cotisations. |
+| Plafond de la Sécurité sociale | Montant annuel (48 060 € en 2026, 48 900 € en 2027) qui sépare les tranches de plusieurs cotisations. |
 | Impôt sur les sociétés (IS) | Impôt sur le bénéfice de la société : 15 % sur les premiers 42 500 € sous conditions, 25 % sinon. |
 | IS économisé | Différence entre l'impôt que la société paierait sans rémunération et celui qu'elle paie avec : le salaire est une charge déductible, pas le dividende. |
 | Dividende | Part du bénéfice distribuée aux associés après impôt sur les sociétés, réserve légale et décision des associés. Jamais déductible. |

@@ -167,7 +167,7 @@ un gérant minoritaire de SARL ou un directeur général de SA le sont s'ils cum
 ## Méthodes proposées (jamais imposées)
 
 1. **Vérifier la couverture de son statut** : forme et fonction, tableau de l'Unédic, trois conditions du cumul, rescrit si le doute demeure ; ajouter ATI et assurance privée pour ce qui n'est pas couvert. Détails : [Méthode : vérifier la couverture de son statut](references/methode-verifier-sa-couverture.md).
-2. **Préparer l'après-salariat** : ARCE ou maintien de l'ARE, Acre à demander dans les 60 jours, trésorerie. Détails : [Méthode : créer son entreprise après un salariat](references/methode-creer-apres-salariat.md).
+2. **Préparer l'après-salariat** : ARCE ou maintien de l'ARE, Acre à demander dans les 60 jours (en micro, pour les créations ou reprises depuis le 01/07/2026, décret 2026-69, art. 2 et 3), trésorerie. Détails : [Méthode : créer son entreprise après un salariat](references/methode-creer-apres-salariat.md).
 
 La personne peut ignorer les méthodes, en changer, sauter une étape ou revenir en arrière. Questions à poser : [Questions à poser](references/questions-a-poser.md). Vocabulaire : [Glossaire](references/glossaire.md).
 

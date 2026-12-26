@@ -27,7 +27,7 @@ s'arrête**. Les cinq questions servent à le voir pour la personne devant soi.
    restants est possible si l'activité cesse ou est suspendue ; au plafond de 60 %, la poursuite du cumul pour les 40 %
    restants passe par une demande à l'instance paritaire régionale, sans rémunération ni dividendes depuis la création.
    Le détail de la reprise après un maintien n'est pas relevé : à demander au conseiller.
-5. **Ai-je l'Acre ?** L'ARCE suppose l'attestation d'admission à l'Acre. Depuis 2026, l'Acre se demande sous 60 jours et
+5. **Ai-je l'Acre ?** L'ARCE suppose l'attestation d'admission à l'Acre. Depuis 2026, l'Acre se demande sous 60 jours (en micro, création ou reprise depuis le 01/07/2026) et
    dépend de la situation : si elle est refusée ou hors délai, l'ARCE n'est plus possible. Vérifier d'abord le volet Acre.
 
 ## Comment s'en servir

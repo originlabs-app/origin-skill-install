@@ -4,7 +4,7 @@
 | --- | --- |
 | Indemnités journalières | Somme versée chaque jour d'arrêt maladie à partir du quatrième jour (trois jours de carence). |
 | Revenu d'activité annuel moyen | Moyenne des revenus d'activité des trois dernières années civiles d'un indépendant, base de son indemnité (1/730). |
-| Plafond annuel de la Sécurité sociale | Montant fixé chaque année (48 060 euros en 2026) qui limite les revenus pris en compte et sert de base aux plafonds Madelin. |
+| Plafond annuel de la Sécurité sociale | Montant fixé chaque année (48 060 euros en 2026, 48 900 euros en 2027) qui limite les revenus pris en compte et sert de base aux plafonds Madelin. |
 | Insaisissabilité | Protection d'un bien contre les créanciers : de droit pour la résidence principale de l'entrepreneur individuel face à ses créanciers professionnels. |
 | Déclaration d'insaisissabilité | Acte notarié publié qui protège un autre bien foncier non professionnel, pour les dettes professionnelles nées après sa publication. |
 | Renonciation | Acte notarié par lequel l'entrepreneur renonce à l'insaisissabilité au profit d'un créancier. |

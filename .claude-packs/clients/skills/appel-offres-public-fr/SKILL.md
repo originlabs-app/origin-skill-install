@@ -29,14 +29,14 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - Dette à régulariser : payer, garantir ou obtenir l'accord avant de déposer, par prudence (CJUE, C-268/25).
 - Marché en plusieurs lots : la valeur de tous les lots, options et reconductions comprises, fixe la procédure, pas le seul lot visé.
 - Nettoyage : le gagnant reprend notamment les agents et chefs d'équipe du sortant en CDI, affectés au marché depuis 6 mois et pour 30 % de leur temps au moins.
-- Salariés repris en nettoyage : rémunération maintenue, à chiffrer d'après la liste du DCE.
+- Salariés repris en nettoyage : salaire maintenu, à chiffrer selon la liste du DCE.
 - Fournitures ou services, procédure formalisée : dès 140 000 € HT pour l'État, 216 000 € pour une collectivité, 432 000 € pour une entité adjudicatrice.
 - Travaux, procédure formalisée : dès 5 404 000 € HT pour tout acheteur.
 - Appel d'offres ouvert : 35 jours minimum entre l'envoi de l'avis et la date limite, ou 30 si le dépôt électronique est possible.
 ## Ce qui vient de changer
-- Fournitures ou services sous 60 000 € HT, pas à 60 000 € pile : dispense de mise en concurrence possible depuis le 01/04/2026 (avant : 40 000 €).
-- Travaux, jusqu'au 31/12/2026 : dispense possible sous 100 000 € HT.
-- Travaux, consultation engagée ou avis envoyé dès le 01/01/2027 : dispense annoncée sous 140 000 € HT.
+- Fournitures ou services sous 60 000 € HT, pas à 60 000 € pile : dispense possible depuis le 01/04/2026 (avant : 40 000 €).
+- Travaux, jusqu'au 31/12/2026 : dispense possible sous 100 000 € HT (140 000 € : pompe à chaleur, réseau de chaleur urbain).
+- Travaux, consultation engagée ou avis envoyé dès le 01/01/2027 : dispense sous 140 000 € HT.
 - Consultation engagée ou avis envoyé depuis le 21/08/2026 : critère environnemental obligatoire, le prix seul ne suffit plus.
 - Chiffre d'affaires minimal, consultation engagée depuis le 01/01/2026 : plafond de 1,5 fois le montant estimé, sauf justification.
 - Nouveau marché, depuis le 22/08/2026 : condition d'exécution environnementale imposée, même sans mise en concurrence.
@@ -132,16 +132,16 @@ seuils relu le 03/10/2026) :
 
 | Seuil | Fournitures et services | Travaux |
 | --- | --- | --- |
-| **Dispense** de publicité et de mise en concurrence : montant **strictement inférieur** au seuil (R2122-8) | **60 000 €** depuis le 01/04/2026 (décret n° 2025-1386) ; inchangé au 01/01/2027 | **100 000 €** valable jusqu'au 31/12/2026 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle : **140 000 €** annoncés pour les consultations engagées ou les avis envoyés à la publication à compter du 01/01/2027 (loi n° 2026-403 du 26/05/2026, art. 13, lue le 04/10/2026) |
+| **Dispense** de publicité et de mise en concurrence : montant **strictement inférieur** au seuil (R2122-8) | **60 000 €** depuis le 01/04/2026 (décret n° 2025-1386) ; inchangé au 01/01/2027 | **100 000 €** jusqu'au 31/12/2026, déjà **140 000 €** pour installer des pompes à chaleur dans un bâtiment ou le raccorder au réseau de chaleur urbain ([décret n° 2026-792 du 15/08/2026](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054696464/2026-08-19)) ; **140 000 €** pour les consultations engagées ou les avis envoyés à la publication à compter du 01/01/2027 ([loi n° 2026-403 du 26/05/2026, art. 13](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054133232), et [avis publié au Journal officiel du 04/12/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182842), lus le 25/12/2026) |
 | **Documents** gratuits sur le **profil d'acheteur**, avec avis d'appel à la concurrence (R2132-2) | dès **60 000 €** | dès **60 000 €** |
-| **Procédure formalisée** (seuils européens 2026-2027, avis du 26/12/2025) | État et autorités centrales **140 000 €** ; collectivités et autres pouvoirs adjudicateurs **216 000 €** ; entités adjudicatrices **432 000 €** | **5 404 000 €** |
+| **Procédure formalisée** (seuils européens 2026-2027, avis du 26/12/2025, repris à l'identique au 01/01/2027 par l'avis du 04/12/2026) | État et autorités centrales **140 000 €** ; collectivités et autres pouvoirs adjudicateurs **216 000 €** ; entités adjudicatrices **432 000 €** | **5 404 000 €** |
 
 Les seuils européens valent pour 2026 et 2027, jusqu'au 31/12/2027 ; ensuite, la nouvelle valeur est dans
 le service ou sur la source officielle. Le seuil de dispense des travaux de 2027 n'est pas écrit dans la loi :
-elle renvoie au seuil européen des fournitures et services des autorités centrales (140 000 € dans l'avis du
-26/12/2025) ; si l'avis change, il suit. À compter du 01/01/2027, des lots de travaux sous ce seuil peuvent
-aussi être dispensés si leur montant cumulé ne dépasse pas **20 %** de la valeur de tous les lots. Une
-annonce changée ou annulée reste possible : relire la loi avant une consultation de travaux engagée en 2027.
+elle renvoie au seuil européen des fournitures et services des autorités centrales, 140 000 € dans l'avis en
+vigueur au 01/01/2027. L'article R2122-8 du code affiche encore 100 000 € : pour une consultation engagée en 2027,
+c'est la loi qui s'applique. À compter du 01/01/2027, des lots de travaux sous ce seuil peuvent
+aussi être dispensés si leur montant cumulé ne dépasse pas **20 %** de la valeur de tous les lots.
 Entre la dispense et le seuil formalisé : procédure adaptée (MAPA) aux modalités fixées par l'acheteur.
 Les lots de fournitures ou de services d'un marché alloti peuvent être passés sans publicité ni mise en
 concurrence s'ils sont sous le seuil de dispense et si leur montant cumulé ne dépasse pas 20 % de la valeur
@@ -223,7 +223,7 @@ l'acheteur, pour une offre irrégulière seulement (R2152-2). Avec négociation,
   plus de dispense (comparaison stricte), profil d'acheteur obligatoire, procédure adaptée (sous 216 000 €).
   Fournitures de l'État à 150 000 € : procédure formalisée (140 000 € atteint).
 - *Bascule des travaux.* Travaux à 120 000 € HT : avis envoyé le 31/12/2026, au-dessus de 100 000 €, pas de
-  dispense ; avis envoyé le 01/02/2027, sous 140 000 €, dispense possible. À 140 000 € pile le 01/01/2027 :
+  dispense, sauf pompes à chaleur dans un bâtiment ou raccordement au réseau de chaleur urbain (déjà 140 000 €) ; avis envoyé le 01/02/2027, sous 140 000 €, dispense possible. À 140 000 € pile le 01/01/2027 :
   pas de dispense.
 - *Délai.* Appel d'offres ouvert, avis envoyé le 01/09/2026, date limite le 06/10/2026 : 35 jours, minimum
   respecté. Date limite le 05/10/2026 : 34 jours, respecté seulement si le dépôt est électronique (30 jours
@@ -317,8 +317,11 @@ elle n'est jamais devinée. Une visite obligatoire se passe à `pieces_exigees`
 (`visite_obligatoire`) et à `delais_calculer` (`date_visite`). Les seuils de publicité
 (BOAMP, journal d'annonces légales, JOUE) ne sont pas servis par l'outil : pour « faut-il une
 annonce ? », utiliser le tableau de publicité ci-dessus et situer le montant avec l'outil. Pour des
-travaux, l'avis au BOAMP ou dans un journal habilité est obligatoire à partir de **100 000 €** HT, et non
-90 000 € (Service-Public F23371, vérifiée le 21/08/2026, lue le 19/11/2026).
+travaux de l'État, d'une collectivité ou de leurs établissements (sauf établissements industriels et commerciaux de l'État), l'avis au BOAMP ou dans un journal habilité est obligatoire
+à partir de **100 000 €** HT, et non 90 000 € (Service-Public F23371, vérifiée le 21/08/2026, lue le 19/11/2026) ; les autres
+acheteurs choisissent leur publicité (R2131-13). L'acheteur peut s'en passer sous **140 000 €** HT : jusqu'au 31/12/2026
+pour les pompes à chaleur dans un bâtiment et le raccordement au réseau de chaleur urbain (décret n° 2026-792), puis pour
+tous les travaux si la consultation est engagée à compter du 01/01/2027 (loi n° 2026-403, art. 13).
 
 Le dépôt de la réponse : `delais_calculer` (bloc `seuils`) et `pieces_exigees` (bloc `depot`) disent s'il
 est obligatoirement dématérialisé. À 60 000 € HT et plus, la réponse se dépose sur le profil d'acheteur,

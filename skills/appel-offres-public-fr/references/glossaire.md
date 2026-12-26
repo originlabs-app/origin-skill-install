@@ -22,8 +22,9 @@ Les sigles des marchés publics, expliqués en langage courant.
   formulaires DC1 et DC2 (Code de la commande publique, R2143-4).
 - **MAPA**: marché à procédure adaptée, dont les modalités sont fixées par l'acheteur
   dans le respect des principes de la commande publique ; entre le seuil de dispense
-  (60 000 EUR HT en fournitures et services ; 100 000 EUR HT en travaux jusqu'au 31/12/2026,
-  140 000 EUR HT annonces à compter du 01/01/2027) et le seuil de procédure formalisée
+  (60 000 EUR HT en fournitures et services ; 100 000 EUR HT en travaux jusqu'au 31/12/2026, déjà
+  140 000 EUR HT pour les pompes à chaleur dans un bâtiment et le raccordement au réseau de chaleur urbain, puis
+  140 000 EUR HT pour tous les travaux d'une consultation engagée à compter du 01/01/2027) et le seuil de procédure formalisée
   (Code de la commande publique R2122-8, relevé le 07/10/2026).
 - **Plafond de chiffre d'affaires**: le chiffre d'affaires annuel minimal exigé d'un candidat ne peut
   dépasser 1,5 fois le montant estimé du marché ou du lot, sauf justification liée à l'objet ou aux

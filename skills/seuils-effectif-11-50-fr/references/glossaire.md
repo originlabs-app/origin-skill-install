@@ -12,4 +12,4 @@
 | RSP | Réserve spéciale de participation, somme à partager entre salariés |
 | BDESE | Base de données économiques, sociales et environnementales mise à disposition du CSE |
 | Forfait social | Contribution patronale sur certaines sommes exonérées de cotisations |
-| Plafond annuel de la sécurité sociale | Montant de référence de certaines cotisations, 48 060 euros en 2026 |
+| Plafond annuel de la sécurité sociale | Montant de référence de certaines cotisations, 48 060 euros en 2026, 48 900 euros en 2027 |

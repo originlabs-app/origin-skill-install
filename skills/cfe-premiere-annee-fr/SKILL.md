@@ -62,7 +62,7 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 - « J'ai facturé 2 000 €, je suis exonéré » : pour une création au 10 décembre, ces 22 jours ramenés à l'année donnent 33 181,82 €, donc la troisième tranche.
 - « Je travaille chez moi ou chez mes clients, donc pas de CFE » : au-delà de 5 000 € de chiffre d'affaires ramené à douze mois, la cotisation minimum est due dans la commune de domiciliation, sauf si l'activité est exonérée.
 - « Sous 5 000 €, je ne dois rien » : avec un local, une CFE sur la valeur locative reste possible.
-- Moins de 5 000 € de chiffre d'affaires : la déclaration initiale 1447-C-SD reste à faire.
+- Jusqu'à 5 000 € de chiffre d'affaires : la déclaration initiale 1447-C-SD reste à faire.
 - Acompte ou solde tombant un samedi, un dimanche ou un jour férié : paiement possible jusqu'au premier jour ouvrable suivant.
 - « L'acompte est dû le 31 mai » : c'est la date d'exigibilité ; il se paie au plus tard le 15 juin.
 - « Base multipliée par taux donne le total » : l'avis ajoute des frais de chambre de commerce ou de métiers et des frais de gestion.
@@ -119,7 +119,7 @@ Le calcul se fait avec les faits connus ; chaque fait absent y est remplacé par
 | Fait | Pourquoi il compte |
 | --- | --- |
 | **Date de création** (jour exact) | Elle donne l'année sans CFE, la première année d'imposition, la date limite de la 1447-C et le prorata du chiffre d'affaires. |
-| **Chiffre d'affaires hors taxes** depuis la création (ou prévu pour une année pleine) | Décide de l'exonération sous 5 000 € et de la tranche de cotisation minimum. |
+| **Chiffre d'affaires hors taxes** depuis la création (ou prévu pour une année pleine) | Décide de l'exonération jusqu'à 5 000 € et de la tranche de cotisation minimum. |
 | **Forme** (micro-entrepreneur ou non) | Sans effet sur les règles de la CFE ; pour un micro-entrepreneur le chiffre d'affaires est celui encaissé hors taxes. |
 | **Base minimum et taux de la commune** (sur l'avis de CFE) | Ils sont votés par la commune ou son groupement : ils donnent le montant en euros. Sans eux, pas de montant, jamais de taux supposé. |
 | **Local ou biens imposables ?** | Avec un local, la CFE se calcule sur la valeur locative ; la cotisation minimum n'est alors qu'un plancher. |
@@ -189,7 +189,7 @@ Détail : [Divergences des sources](references/divergences-des-sources.md).
 ## Pièges fréquents
 
 - **Croire qu'il n'y a rien à faire l'année de création.** La CFE n'est pas due, mais la déclaration initiale 1447-C est à déposer au plus tard le 31 décembre inclus ; elle conditionne l'exonération de la première année d'après Service-Public.
-- **Se croire exonéré sous 5 000 € sans annualiser.** Un chiffre d'affaires d'une création tardive est multiplié : 2 000 € en 22 jours deviennent 33 181,82 €.
+- **Se croire exonéré jusqu'à 5 000 € sans annualiser.** Un chiffre d'affaires d'une création tardive est multiplié : 2 000 € en 22 jours deviennent 33 181,82 €.
 - **Confondre les deux avantages.** L'année de création, la CFE n'est pas due ; l'année suivante, la base est réduite de moitié ; ce sont deux années différentes.
 - **Prévoir une demi-cotisation la première année.** Sans local, la cotisation minimum est due en entier : la réduction de moitié ne joue que sur une base réelle supérieure à la base minimum.
 - **Croire que l'exonération de 5 000 € dispense de tout.** Elle supprime la cotisation minimum ; avec un local, la CFE sur la valeur locative reste possible, et la déclaration reste à faire.
@@ -225,7 +225,7 @@ L'exécution exacte est servie par le connecteur, avec le service de calcul de l
 
 | Outil | Sert à | Appeler quand |
 | --- | --- | --- |
-| `cfe_premiere_annee` (nom servi : `originskill_cfe_premiere_annee`) | La CFE des trois premières années ligne par ligne : année de création, première année d'imposition (base réduite de moitié), deuxième ; chiffre d'affaires de référence ramené à douze mois, exonération sous 5 000 €, tranche et fourchette de la base, cotisation estimée, déclaration 1447-C, acompte et solde avec jour de la semaine et alerte de jour non ouvré, paiement dématérialisé | Dès qu'il y a une date de création et un chiffre d'affaires, ou une date limite à donner |
+| `cfe_premiere_annee` (nom servi : `originskill_cfe_premiere_annee`) | La CFE des trois premières années ligne par ligne : année de création, première année d'imposition (base réduite de moitié), deuxième ; chiffre d'affaires de référence ramené à douze mois, exonération jusqu'à 5 000 €, tranche et fourchette de la base, cotisation estimée, déclaration 1447-C, acompte et solde avec jour de la semaine et alerte de jour non ouvré, paiement dématérialisé | Dès qu'il y a une date de création et un chiffre d'affaires, ou une date limite à donner |
 | `cfe_taux_commune` (nom servi : `originskill_cfe_taux_commune`) | Lire, par le code INSEE de la commune (`commune_insee`, 5 caractères, pas le code postal) et si possible le chiffre d'affaires annuel, le taux de CFE voté (parts communale et intercommunale) et les bases minimum des six tranches dans le fichier REI de la DGFiP, avec le millésime du fichier et la date de consultation ; taxes additionnelles et frais de gestion non inclus | La commune est connue par son code INSEE et la question « quel est le taux de ma commune ? » serait posée. **Outil ouvert progressivement : il n'existe que s'il figure dans la liste `outils` rendue par `originskill_fiche` ; sinon, le taux et la base se lisent sur l'avis de CFE ou auprès du service des impôts des entreprises ; aucun taux n'est cité de mémoire.** |
 
 Entrées : `date_creation` (AAAA-MM-JJ ; JJ/MM/AAAA accepté), `forme` (micro ou non_micro), `ca_annee_creation` (chiffre d'affaires HT réalisé de la création au

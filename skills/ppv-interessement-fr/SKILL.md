@@ -159,7 +159,7 @@ des cotisations mais soumis à la CSG-CRDS, et au forfait social de 20 % à part
   soit 6 000 € de coût par salarié. Dans une entreprise de moins de 250 salariés, pas de forfait social.
 - *Une prime dans une entreprise de 300 salariés.* 4 000 € sans intéressement : plafond de 3 000 €, donc 3 000 € exonérés de cotisations et 1 000 € soumis comme un salaire ; forfait social de 20 % de la part exonérée
   (la prime est assimilée à l'intéressement), soit 600 €, et 4 600 € de coût, hors cotisations sur le dépassement et hors réduction générale perdue si le salarié est sous trois Smic (règle 6). Dans une entreprise de moins de 250 salariés, pas de forfait social sur la prime.
-- *Un intéressement placé sur un plan d'épargne.* Jusqu'à 36 045 € en 2026, il est exonéré d'impôt sur le revenu ; versé en espèces, il est imposable. Cette limite d'impôt se lit l'année où la somme est perçue.
+- *Un intéressement placé sur un plan d'épargne.* Jusqu'à 36 045 € en 2026 et 36 675 € en 2027 (75 % du plafond de la Sécurité sociale), il est exonéré d'impôt sur le revenu ; versé en espèces, il est imposable. Cette limite d'impôt se lit l'année où la somme est perçue.
 - *40 000 € d'intéressement versés en mai 2027 pour l'exercice 2026.* 36 045 € au plus (plafond de 2026), pas 36 675 € (plafond de 2027) : le plafond par salarié suit l'exercice récompensé (L3314-8).
 
 **Ce qui change et prête à confusion.** L'exonération d'impôt et de CSG-CRDS de la prime est temporaire : elle s'arrête aux primes versées après le 31 décembre 2026 ; la règle actuelle au-delà et la prolongation votée, pas encore publiée, sont décrites à la règle 7 plus haut. Le relèvement à 6 000 € suppose un

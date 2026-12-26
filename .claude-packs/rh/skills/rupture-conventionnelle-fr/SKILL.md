@@ -162,8 +162,8 @@ fiche du ministère du Travail consultée le 28/08/2026).
   rupture de fin 2025, faire confirmer par la paie.
 - **Part exonérée de cotisations** dans la limite de **2 PASS** ; une indemnité supérieure à **10 PASS** est
   entièrement soumise (L242-1). PASS 2026 : **48 060 €** (arrêté du 22/12/2025, relevé le 29/09/2026), soit
-  **96 120 €** et **480 600 €** ; valable jusqu'au 31/12/2026 ; ensuite, la nouvelle valeur est dans le
-  service ou sur la source officielle. Le montant exact de la part exonérée dépend du dossier du salarié et
+  **96 120 €** et **480 600 €** ; PASS 2027 : **48 900 €** ([arrêté du 18/11/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295), lu le 25/12/2026), soit
+  **97 800 €** et **489 000 €**. Le montant exact de la part exonérée dépend du dossier du salarié et
   vient de la paie, jamais d'une estimation.
 
 Le salarié peut ensuite percevoir l'allocation chômage ; pour les ruptures à partir du 01/09/2026, sa

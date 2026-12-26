@@ -12,7 +12,7 @@
 | Tranche | Palier de chiffre d'affaires (10 000, 32 600, 100 000, 250 000, 500 000 €) qui fixe la fourchette de la base minimum. |
 | Période de référence | Période dont le chiffre d'affaires sert de référence ; ramené à douze mois. Pour une création, la période de la création au 31 décembre. |
 | Chiffre d'affaires de référence | Chiffre d'affaires hors taxes de la période de référence, corrigé pour correspondre à une année pleine. |
-| Exonération sous 5 000 € | Pas de cotisation minimum quand le chiffre d'affaires de référence est inférieur ou égal à 5 000 €. |
+| Exonération jusqu'à 5 000 € | Pas de cotisation minimum quand le chiffre d'affaires de référence est inférieur ou égal à 5 000 €. |
 | Valeur locative | Base d'imposition d'un local ou de biens imposables : la CFE peut alors dépasser la cotisation minimum. |
 | Acompte | 50 % de la CFE de l'année précédente, au 15 juin, si elle était d'au moins 3 000 €. |
 | Solde | Reste de la CFE, à payer au plus tard le 15 décembre. |

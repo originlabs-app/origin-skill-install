@@ -5,7 +5,7 @@ Taux relevés le 18/11/2026 : FNAL (Urssaf, vérifié le 14/10/2026), PEEC (Serv
 ## Passage à 50, effet complet : méthode
 
 1. Masse salariale brute annuelle = salaire brut moyen x effectif.
-2. FNAL : avant, 0,10 % de la rémunération limitée au plafond (48 060 euros) ; après, 0,50 % de toute la rémunération. Coût en plus = différence.
+2. FNAL : avant, 0,10 % de la rémunération limitée au plafond (48 060 euros en 2026, 48 900 euros en 2027) ; après, 0,50 % de toute la rémunération. Coût en plus = différence.
 3. PEEC : 0,45 % de la masse de l'année précédente.
 4. Budget de fonctionnement du CSE : 0,20 % de la masse brute.
 5. Heures de délégation : nombre de titulaires x heures par mois (R2314-1 : 25 à 49 : 2 x 10 ; 50 à 74 : 4 x 18), différence x 12 mois x coût horaire. Crédit maximum, pas consommation réelle ; le nombre d'élus est celui fixé à l'élection par le protocole préélectoral.

@@ -3,7 +3,7 @@
 | Terme | Définition courte |
 | --- | --- |
 | Brut | Ce qui est dû au salarié avant cotisations : salaire de base, heures supplémentaires, primes, avantages en nature. |
-| Plafond de la Sécurité sociale | Montant fixé chaque année (4 005 € par mois en 2026). Il sépare la tranche 1 (jusqu'au plafond) de la tranche 2 (au-dessus, jusqu'à 8 fois le plafond) pour certaines cotisations. |
+| Plafond de la Sécurité sociale | Montant fixé chaque année (4 005 € par mois en 2026, 4 075 € en 2027). Il sépare la tranche 1 (jusqu'au plafond) de la tranche 2 (au-dessus, jusqu'à 8 fois le plafond) pour certaines cotisations. |
 | Cotisation salariale, patronale | Part payée par le salarié (déduite du brut) ou par l'employeur (en plus du brut). |
 | CSG, CRDS | Contributions sociales calculées sur 98,25 % du brut (jusqu'à 4 plafonds) ; une partie de la CSG est déductible de l'impôt, la CSG non déductible et la CRDS ne le sont pas. |
 | Agirc-Arrco | Régime de retraite complémentaire des salariés du privé : tranche 1, tranche 2, contribution d'équilibre général (CEG) et technique (CET). |

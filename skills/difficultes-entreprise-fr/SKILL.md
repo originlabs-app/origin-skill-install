@@ -226,7 +226,8 @@ Détail de chacune, durées, coûts : [Procédures comparées et arbre de choix]
 
 - **Garantie des salaires (AGS)** : l'AGS avance les sommes dues aux salariés quand l'entreprise est en sauvegarde, redressement ou liquidation et n'a pas les fonds ; elle ne paie pas directement le
   salarié, le mandataire judiciaire établit un relevé. En sauvegarde, elle ne couvre que les indemnités des licenciements économiques faits pendant l'observation ou le mois suivant le plan. Plafonds
-  2026 (Service-Public F31409, vérifiée le 01/01/2026) : 96 120, 80 100 ou 64 080 euros selon que le contrat a plus de 2 ans, entre 6 mois et 2 ans, ou moins de 6 mois à l'ouverture. Les mandataires
+  2026 (Service-Public F31409, vérifiée le 01/01/2026) : 96 120, 80 100 ou 64 080 euros selon que le contrat a été conclu au moins 2 ans avant le jugement d'ouverture, entre 6 mois et moins de 2 ans avant, ou moins de 6 mois avant. Le plafond est celui de la date où la créance est due, au plus tard celle du jugement qui arrête le plan ou prononce la liquidation. S'il s'apprécie en 2027 : 97 800, 81 500 ou 65 200 euros, par le même calcul sur le plafond de la Sécurité sociale de 2027
+  ([D3253-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018533639), lu le 25/12/2026). Les mandataires
   sociaux non salariés (président de SAS) n'en bénéficient pas.
 - **Cautions** : sauvegarde et redressement suspendent les poursuites contre la personne physique caution jusqu'au jugement qui arrête le plan ou prononce la liquidation ; le tribunal peut ensuite lui
   accorder jusqu'à 2 ans de délais (L622-28, applicable au redressement par L631-14). Une fois le plan arrêté, la caution personne physique peut se prévaloir de ses délais et remises (L626-11,

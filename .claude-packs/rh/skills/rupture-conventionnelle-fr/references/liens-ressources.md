@@ -32,7 +32,7 @@ justificatifs d'ancienneté, Cerfa n°14598*01 (convention de rupture).
 - Contribution patronale spécifique 2026: **40 %** sur la part de l'indemnité exonérée de
   cotisations sociales (Code de la sécurité sociale L.137-12). Plafonds 2026 (arrêté du
   22/12/2025) : PASS 48 060 EUR, 2 PASS 96 120 EUR, 10 PASS 480 600 EUR, valables jusqu'au
-  31/12/2026 ; ensuite, la nouvelle valeur est dans le service ou sur la source officielle.
+  31/12/2026. Plafonds 2027 (arrêté du 18/11/2026) : PASS 48 900 EUR, 2 PASS 97 800 EUR, 10 PASS 489 000 EUR.
 
 ## Sources officielles (primaires)
 

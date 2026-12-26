@@ -6,7 +6,7 @@ de calculer faute d'un fait. La question décisive de l'outil (`question_decisiv
 | Fait absent | Question | Hypothèse retenue en attendant | Ce que la réponse change |
 | --- | --- | --- | --- |
 | Date de création | « Quelle est la date de création (ou de début d'activité) de l'entreprise ? » | Aucune : les règles générales sont rendues | Tout : l'année sans CFE, le prorata, la date limite de la 1447-C |
-| Chiffre d'affaires | « Quel chiffre d'affaires hors taxes prévoyez-vous, ou avez-vous réalisé, depuis la création ? » | Aucune : tranche et exonération non calculées | L'exonération sous 5 000 € et la tranche |
+| Chiffre d'affaires | « Quel chiffre d'affaires hors taxes prévoyez-vous, ou avez-vous réalisé, depuis la création ? » | Aucune : tranche et exonération non calculées | L'exonération jusqu'à 5 000 € et la tranche |
 | Base minimum et taux de la commune | « Quels sont la base minimum et le taux de CFE de votre commune (sur l'avis de CFE) ? » | Aucun taux ni aucune base supposés : pas de montant | Le montant en euros |
 | Local | « Avez-vous un local ou des biens imposables (boutique, atelier, entrepôt) ? » | Aucun local supposé : cotisation minimum | Avec un local, la CFE se calcule sur la valeur locative |
 | Avis de l'année précédente | « Quel est le montant de votre avis de CFE de l'année dernière ? » | Acompte inconnu, dit | L'acompte du 15 juin (dû à partir de 3 000 €) |

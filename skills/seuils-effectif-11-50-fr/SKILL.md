@@ -239,7 +239,7 @@ Une valeur datée se lit sur ces pages officielles ; des blogs de cabinets, des 
 | FNAL, forfait social, versement mobilité, formation | pages Urssaf du même nom ; taux du versement mobilité par commune : moteur de recherche Urssaf « versement mobilité » |
 | PEEC, index, alerte, participation | F22583, F35103, F32031 ; Urssaf, « Participation » |
 | Projet de loi sur la transparence salariale | senat.fr, dossier législatif pjl25-944 |
-| Plafond de la sécurité sociale | urssaf.fr, « Plafonds de la Sécurité sociale » (48 060 € en 2026) |
+| Plafond de la sécurité sociale | urssaf.fr, « Plafonds de la Sécurité sociale » (48 060 € en 2026) ; 48 900 € en 2027, arrêté du 18/11/2026 |
 
 ## À connaître aussi (lu à la source le 25/12/2026)
 

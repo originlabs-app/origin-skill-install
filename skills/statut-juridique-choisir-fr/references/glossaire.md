@@ -21,7 +21,7 @@
 | Dividende | Part du bénéfice distribuée aux associés après impôt sur les sociétés ; jamais déductible. |
 | Flat tax | Prélèvement forfaitaire sur les dividendes : 31,4 % en 2026 ; option possible pour le barème. |
 | Franchise en base de TVA | Dispense de facturer la TVA sous un plafond de chiffre d'affaires : 37 500 € en services, 85 000 € en vente (plafonds de base). |
-| Acre | Aide à la création : exonération partielle de cotisations la première année, depuis 2026 sous conditions de situation, à demander dans les 60 jours. |
+| Acre | Aide à la création : exonération partielle de cotisations la première année, depuis 2026 sous conditions de situation, à demander dans les 60 jours (en micro, pour les créations ou reprises depuis le 01/07/2026, décret 2026-69, art. 2 et 3). |
 | ARE | Allocation de retour à l'emploi : revenu imposable du foyer, à mettre dans les autres revenus ; cumul avec l'activité voir `aides-creation-entreprise-fr`. |
 | Net avant, net après impôt | Net avant impôt : ce qui reste après cotisations. Net après impôt : après l'impôt sur le revenu estimé. |
 | Classement indicatif | Ordre des nets d'une année, sans la retraite ni la protection : ce n'est pas une recommandation. |

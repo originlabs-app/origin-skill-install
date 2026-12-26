@@ -19,7 +19,7 @@ de la première période.
    d'obtenir l'Acre.
 3. **À la création : le justificatif du guichet unique.** Il porte la date de début d'activité ; il sert à la demande
    d'Acre et, pour l'ARCE, avec le Kbis ou la synthèse du guichet unique.
-4. **Dans les 60 jours : la demande d'Acre** à l'Urssaf (micro : autoentrepreneur.urssaf.fr ; autres :
+4. **Dans les 60 jours** (en micro, seulement pour un début depuis le 01/07/2026), déposer la demande d’Acre à l'Urssaf (micro : autoentrepreneur.urssaf.fr ; autres :
    urssaf.fr, motif « Aide à la création d'activité »). Si le 60e jour tombe un samedi, un dimanche ou un férié, aucun
    report n'est relevé : déposer avant (le calcul donne le dernier jour ouvré).
 5. **Après l'attestation d'admission à l'Acre : la demande d'ARCE** auprès du conseiller, avec l'attestation et le

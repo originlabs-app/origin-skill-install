@@ -2,14 +2,14 @@
 
 Les règles de l'Acre, du taux micro, de la CFE, des plafonds du régime micro, de l'ARCE et du cumul de l'ARE ont été **lues sur la page
 officielle le 19/11/2026** (Légifrance, service-public.gouv.fr, Unédic) : les présenter comme lues à cette date, avec l'état de la page
-(mise à jour du site) quand il est affiché. Les autres lignes (aides sans calcul) restent à relire. Les règles de 2027 ne sont pas publiées.
+(mise à jour du site) quand il est affiché. Les autres lignes (aides sans calcul) restent à relire. Au 25/12/2026, aucun texte propre à 2027 n'est paru : les taux habituels (D613-4) et le calcul du taux réduit (D131-6-3) restent ceux de 2026.
 Quand une règle est décisive pour la personne, la faire relire à la source (colonne « Où la relire »).
 
 ## Acre
 
 | Règle | Valeur | En vigueur depuis | Où la relire |
 | --- | --- | --- | --- |
-| Demande de l'Acre | À l'Urssaf, au plus tard le soixantième jour qui suit la date d'ouverture de l'activité du justificatif de création (D131-6-1, IV) ; plus automatique ; réponse sous 30 jours, silence = accord | 01/01/2026 | Légifrance, D131-6-1 ; service-public.gouv.fr, F11677 ; loi n° 2025-1403 du 30/12/2025, article 23 |
+| Demande de l'Acre | À l'Urssaf, au plus tard le soixantième jour qui suit la date d'ouverture de l'activité du justificatif de création (D131-6-1, IV). En micro, ce délai concerne les créations et reprises depuis le 01/07/2026 seulement (D131-6-3, III, décret 2026-69, art. 2 et 3) ; plus automatique ; réponse sous 30 jours, silence = accord ; Code du travail, R5141-12 : plus d'un mois depuis le récépissé, retenir la date la plus tardive | 01/01/2026 | Légifrance, D131-6-1 ; service-public.gouv.fr, F11677 ; loi n° 2025-1403 du 30/12/2025, article 23 |
 | Qui peut l'avoir | Situations de l'article L5141-1 du code du travail : indemnisé ; non indemnisé inscrit six mois sur dix-huit ; RSA ou ASS ; 18 à moins de 26 ans ; moins de 30 ans handicapé ou sans durée d'activité suffisante ; repreneur en procédure collective ; CAPE ; quartier prioritaire (QPV) ; PreParE ; ou activité en ZFRR ou ZFRR+ (article L131-6-4) | 01/01/2026 | Légifrance, L5141-1 et L131-6-4 ; service-public.gouv.fr, F11677 (à jour au 01/07/2026) |
 | Exclusions | Personnes de l'article L642-4-2 du code de la sécurité sociale (médecins remplaçants et assimilés) ; professions libérales réglementées : modalités propres | 01/01/2026 | Légifrance, L131-6-4 |
 | Trois ans | Ne pas avoir eu l'Acre au cours des trois années précédentes | date non relevée | service-public.gouv.fr, F11677 |
@@ -41,6 +41,7 @@ Quand une règle est décisive pour la personne, la faire relire à la source (c
 | Demande d'Acre tardive | Le texte fixe le délai (au plus tard le soixantième jour) ; la conséquence exacte d'une demande tardive n'est pas dite par la source lue (refus possible selon des extraits non officiels) ; un refus prive de l'ARCE | 01/01/2026 | Légifrance, D131-6-1 ; Urssaf |
 | Plafond du cumul | 60 % des droits restants à la création : les versements d'ARE cessent à l'atteinte du plafond ; 40 % restants sur demande à l'instance paritaire régionale (activité poursuivie, aucun revenu d'activité ni dividende) ; la date d'entrée en vigueur (01/04/2025) n'est pas rappelée par la page | 01/04/2025 | Unédic, fiche cumul ARE-rémunération (à jour au 05/10/2026) |
 | Plafond de la Sécurité sociale 2026 | 48 060 € par an (arrêté du 22/12/2025) | 01/01/2026 | table des déclarations sociales d'OriginSkill, recoupée avec les règles RH d'OriginSkill |
+| Plafond de la Sécurité sociale 2027 | 48 900 € par an, 4 075 € par mois ([arrêté du 18/11/2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295)) | 01/01/2027 | Légifrance, lu le 25/12/2026 |
 
 ## Aides sans calcul
 
