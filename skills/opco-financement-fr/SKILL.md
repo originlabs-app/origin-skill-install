@@ -4,7 +4,7 @@ description: "Faire financer une formation par l'OPCO. Méthode professionnelle 
 license: CC-BY-4.0
 ---
 
-> **Version gratuite : règles datées entre le 04/08/2026 et le 25/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
+> **Version gratuite : règles datées entre le 04/08/2026 et le 26/12/2026.** Les règles changent (SMIC, TVA, seuils…). Avec un compte OriginSkill, même gratuit, votre assistant reçoit la règle à jour, avec sa source et sa date.
 
 # Avant de lire ce qui suit
 
@@ -43,6 +43,9 @@ Trois limites seulement : aucun chiffre inventé présenté comme le sien ; les 
 
 ## Ce qui vient de changer
 
+- Absence à un examen de certification financé par le CPF dès le 27/12/2026 : la Caisse des dépôts apprécie les justificatifs, y compris professionnels ou familiaux.
+- Motif légitime d'absence : la cause doit échapper à la volonté du titulaire et être imprévisible, irrésistible ou extérieure.
+- Absence sans motif légitime à cet examen : le CPF ne paie pas et la Caisse réclame les sommes déjà utilisées.
 - Contrat d'apprentissage signé après le 31/12/2026, ou débutant à partir du 01/01/2027 : les aides de 2026 ne valent plus, le nouveau montant est à vérifier avant de signer.
 - Apprenti de niveau 3 ou 4, moins de 250 salariés, signature du 08/03 au 31/12/2026 : aide de 5 000 € au plus.
 - Apprenti de niveau 5, moins de 250 salariés, signature du 08/03 au 31/12/2026 : aide de 4 500 € au plus.
@@ -179,6 +182,10 @@ est `false`, dire « à partir du 01/10/2026 (dans N jours) », au futur, et ne 
 - Contrat d'apprentissage, quel que soit l'OPCO : il statue sur la prise en charge dans les 20 jours qui suivent la réception de l'ensemble des documents (contrat et convention de formation), et son silence à l'issue de ce délai vaut refus, non accord ([C. trav. R6224-3](https://code.travail.gouv.fr/code-du-travail/r6224-3) ; [Service-Public F2918](https://www.service-public.gouv.fr/particuliers/vosdroits/F2918), vérifié le 01/12/2026, lu le 25/12/2026). Relancer l'OPCO avant l'échéance et ne rien annoncer comme acquis au CFA sans accord exprès.
 - CPF et permis du groupe léger (A1, A2, B1, B, BE), depuis le 21/02/2026 (décret n° 2026-127 du 24/02/2026) : une personne qui n'est pas demandeur d'emploi inscrit à France Travail ne peut mobiliser son CPF que si un tiers (employeur, OPCO, région, État) finance au moins 100 €, et le CPF ne paie jamais plus de 900 €, quel que soit le solde du compte ([Service-Public A17164](https://www.service-public.gouv.fr/particuliers/actualites/A17164), lu le 25/12/2026). Ce plafond ne vise que les droits CPF et non les cofinancements : l'employeur peut verser plus de 100 €, jusqu'à couvrir tout le reste du prix, et ce qui dépasse 900 € plus sa part reste à la charge du salarié ([Service-Public F10705](https://www.service-public.gouv.fr/particuliers/vosdroits/F10705), vérifié le 27/06/2026, lu le 25/12/2026). Les permis du groupe lourd (C, D et leurs variantes) ne sont soumis ni au plafond ni au cofinancement.
 - Permis financé par le CPF : le titulaire remet à l'école de conduite une attestation sur l'honneur que le permis sert un projet professionnel ou sécurise son parcours, et qu'il ne fait l'objet d'aucune suspension ni interdiction de le solliciter. Pour un permis du groupe léger autre que le BE, il ne doit détenir aucun permis en cours de validité en France, ce que l'école puis la Caisse des dépôts contrôlent ([C. trav. D6323-8](https://code.travail.gouv.fr/code-du-travail/d6323-8), lu le 25/12/2026). L'école doit être agréée et certifiée Qualiopi.
+
+### Absence à un examen de certification financé par le CPF
+
+Une absence aux épreuves prévues par le certificateur ou le ministère, sans motif légitime, prive le titulaire du financement CPF et la Caisse des dépôts lui réclame les sommes déjà utilisées ([L6323-6, I, loi du 25/06/2026, art. 59](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429)). À partir du 27/12/2026, la Caisse juge les faits et les justificatifs du titulaire. La circonstance doit échapper à sa volonté et être imprévisible, irrésistible ou extérieure. La situation personnelle, familiale, professionnelle ou médicale du titulaire ou des membres de son foyer et toute autre circonstance exceptionnelle comptent ([D6323-1 B, décret n° 2026-1250 du 22/12/2026, art. 1](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909)).
 
 ## Pièges fréquents
 

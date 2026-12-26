@@ -2370,7 +2370,9 @@ Les compétences peuvent s’appuyer sur des textes officiels (lois, décrets, c
 - Code du travail - Article R6332-26 <https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053603252>, relevée le 22/12/2026
 - Code du travail, article L6321-6 <https://code.travail.gouv.fr/code-du-travail/l6321-6>, relevée le 25/12/2026
 - Communiqué Mobilians du 12/03/2026 sur ProPulsion <https://www.mobilians.fr/presse/communiques-de-presse/propulsion-le-nouveau-programme-triennal-de-formation-continue-au-service-des-entreprises-des-services-de-l-automobile/>, relevée le 25/12/2026
+- Décret n° 2026-1250 du 22 décembre 2026, article 1 (D6323-1 B) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909>, relevée le 26/12/2026
 - France competences - Trouver mon OPCO <https://www.francecompetences.fr/ameliorer/trouver-mon-opco/>, relevée le 11/12/2026
+- Loi n° 2026-534 du 25 juin 2026, article 59, I (L6323-6) <https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429>, relevée le 26/12/2026
 - Monde de la propreté : budget conventionnel 2026 géré par l'entreprise <https://www.monde-proprete.com/demandes-conventionnelle>, relevée le 25/12/2026
 - OPCO EP - Criteres de financement 2026, branche Librairie 184 <https://www.opcoep.fr/criteres-de-financement?branche=184>, relevée le 04/08/2026
 - OPCO Mobilités : plan de développement des compétences, version de janvier 2026 <https://www.opcomobilites.fr/dispositifs-formation/le-plan-de-developpement-des-competences/?branche=29&region=metropolitan_all>, relevée le 25/12/2026

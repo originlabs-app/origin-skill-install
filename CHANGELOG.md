@@ -8,6 +8,7 @@ Une entrée par date de relevé la plus récente.
 - « Vérifier un client ou un fournisseur » : documents que le maître de l'ouvrage demande à ses sous-traitants, fixés par le décret n° 2026-1253 du 25/12/2026, et règles pour un prestataire établi à l'étranger.
 - « Estimer la taille de son marché » : contrats récurrents comptés en contrats entiers, à la fréquence promise.
 - « TVA avec un client de l'Union européenne » : la règle particulière d'un service se vérifie avant de préparer la facture.
+- « Faire financer une formation » : examen payé par le CPF et manqué, qui juge le motif et sur quels justificatifs (décret n° 2026-1250 du 22/12/2026, en vigueur le 27/12/2026).
 
 ## 2026-12-25
 

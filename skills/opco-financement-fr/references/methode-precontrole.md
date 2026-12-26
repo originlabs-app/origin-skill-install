@@ -21,3 +21,7 @@ souvent les circuits de l'OPCO, mais la demande et la trésorerie restent celles
 l'entreprise : la méthode lui garde ces décisions.
 
 L'outil prépare, il ne dépose rien.
+
+## Absence à un examen de certification financé par le CPF
+
+Une absence aux épreuves prévues par le certificateur ou le ministère, sans motif légitime, prive le titulaire du financement CPF et la Caisse des dépôts lui réclame les sommes déjà utilisées ([L6323-6, I, loi du 25/06/2026, art. 59](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054309429)). À partir du 27/12/2026, la Caisse juge les faits et les justificatifs du titulaire. La circonstance doit échapper à sa volonté et être imprévisible, irrésistible ou extérieure. La situation personnelle, familiale, professionnelle ou médicale du titulaire ou des membres de son foyer et toute autre circonstance exceptionnelle comptent ([D6323-1 B, décret n° 2026-1250 du 22/12/2026, art. 1](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055345909)). Une urgence professionnelle justifiée peut donc compter, sans dispense automatique. Une attestation datée peut établir ce qui a empêché la présence à l'épreuve.
